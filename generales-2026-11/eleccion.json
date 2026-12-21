@@ -1,0 +1,68 @@
+{
+ "id": "generales-2026-11",
+ "nombre": "Elecciones generales del 29 de noviembre de 2026",
+ "tipo": "generales",
+ "fecha": "2026-11-29",
+ "legislatura": "XVI",
+ "camaras": [
+  "congreso",
+  "senado"
+ ],
+ "resultados": "provisional",
+ "escrutado": {
+  "congreso": 99.99,
+  "senado": 99.38
+ },
+ "fecha_escrutinio": {
+  "congreso": "2026-11-30T02:12:39.010+00:00",
+  "senado": "2026-11-30T04:20:47.011+00:00"
+ },
+ "fuentes": [
+  {
+   "archivo": "boe.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23103",
+   "descripcion": "BOE-A-2026-23103 (BOE núm. 273, 3-11-2026): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+   "descargado": "2026-12-17T15:00:25+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2026-23383.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23383",
+   "descripcion": "BOE-A-2026-23383 (BOE núm. 278, 7-11-2026): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-17T15:35:53+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2026-24503.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24503",
+   "descripcion": "BOE-A-2026-24503 (BOE núm. 290, 21-11-2026): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-17T15:35:55+01:00"
+  },
+  {
+   "archivo": "interior-candidaturas.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/nomenclator/getPartidosColorAgrup",
+   "descripcion": "Ministerio del Interior: catálogo de candidaturas por elección (2 Congreso, 3 Senado) y convocatoria, con siglas, nombre y agrupación",
+   "descargado": "2026-12-17T14:25:59+01:00"
+  },
+  {
+   "archivo": "interior-congreso.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/2",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Congreso, total y por provincia",
+   "descargado": "2026-12-17T15:30:17+01:00"
+  },
+  {
+   "archivo": "interior-senado.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/3",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Senado, total y por comunidad autónoma",
+   "descargado": "2026-12-17T15:30:18+01:00"
+  },
+  {
+   "archivo": "interior-senado-circunscripciones.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getScopeDataCircunsTopPartidosGanadores/00000000000000000000000b/2/3/1/1",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Senado por circunscripción (provincia o isla), con las candidaturas que obtienen senadores",
+   "descargado": "2026-12-17T15:35:26+01:00"
+  }
+ ],
+ "fecha_datos": "2026-12-17",
+ "fecha_programas": "2026-11-18",
+ "fuente": "Candidaturas: BOE-A-2026-23103 (candidaturas proclamadas, 3-11-2026) con sus correcciones BOE-A-2026-23383 y BOE-A-2026-24503, Agencia Estatal Boletín Oficial del Estado. Resultados: escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es). Programas: Programas 29N (github.com/Jamarlli/programas29N), a partir de los programas que publicó cada partido. El texto de los programas es de cada partido. La traducción al castellano de los que están en otra lengua es automática, de Programas 29N, y no tiene licencia propia. Titulares, clasificación y posturas son de Programas 29N, hechos con IA, bajo CC BY 4.0.",
+ "web": "https://programas29n.jamarlli.workers.dev"
+}

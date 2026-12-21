@@ -1,0 +1,37 @@
+{
+ "boe.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23103",
+  "descripcion": "BOE-A-2026-23103 (BOE núm. 273, 3-11-2026): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+  "descargado": "2026-12-17T15:00:25+01:00"
+ },
+ "boe-correccion-BOE-A-2026-23383.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23383",
+  "descripcion": "BOE-A-2026-23383 (BOE núm. 278, 7-11-2026): corrección de errores de las candidaturas proclamadas",
+  "descargado": "2026-12-17T15:35:53+01:00"
+ },
+ "boe-correccion-BOE-A-2026-24503.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24503",
+  "descripcion": "BOE-A-2026-24503 (BOE núm. 290, 21-11-2026): corrección de errores de las candidaturas proclamadas",
+  "descargado": "2026-12-17T15:35:55+01:00"
+ },
+ "interior-candidaturas.json": {
+  "url": "https://resultados.29neleccionesgenerales.es/backend-difu/nomenclator/getPartidosColorAgrup",
+  "descripcion": "Ministerio del Interior: catálogo de candidaturas por elección (2 Congreso, 3 Senado) y convocatoria, con siglas, nombre y agrupación",
+  "descargado": "2026-12-17T14:25:59+01:00"
+ },
+ "interior-congreso.json": {
+  "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/2",
+  "descripcion": "Ministerio del Interior: escrutinio provisional del Congreso, total y por provincia",
+  "descargado": "2026-12-17T15:30:17+01:00"
+ },
+ "interior-senado.json": {
+  "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/3",
+  "descripcion": "Ministerio del Interior: escrutinio provisional del Senado, total y por comunidad autónoma",
+  "descargado": "2026-12-17T15:30:18+01:00"
+ },
+ "interior-senado-circunscripciones.json": {
+  "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getScopeDataCircunsTopPartidosGanadores/00000000000000000000000b/2/3/1/1",
+  "descripcion": "Ministerio del Interior: escrutinio provisional del Senado por circunscripción (provincia o isla), con las candidaturas que obtienen senadores",
+  "descargado": "2026-12-17T15:35:26+01:00"
+ }
+}
