@@ -1,0 +1,1008 @@
+[
+ {
+  "id": "sumar-0427",
+  "subtema": "viv-general",
+  "otros": [],
+  "titular": "Garantizar vivienda asequible sin destinar más del 30 % de los ingresos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0428",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "La movilidad como derecho básico, servicio esencial y climáticamente neutra antes de 2050",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0429",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Aprobar una ley de movilidad sostenible y reconocer la movilidad como derecho",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0430",
+  "subtema": "trans-publico",
+  "otros": [
+   "trans-ferrocarril"
+  ],
+  "titular": "Financiar desde el Estado más transporte público y prorrogar bonificaciones de los bonos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0431",
+  "subtema": "trans-publico",
+  "otros": [
+   "viv-suelo"
+  ],
+  "titular": "Territorios de los 30 minutos y ciudades de los 15 minutos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0432",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Implantar un billete único de transporte con pago asociado a la renta",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0433",
+  "subtema": "trans-publico",
+  "otros": [
+   "trans-carreteras"
+  ],
+  "titular": "Planes de transporte al trabajo financiados por empresas de más de 500 personas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0434",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Trasladar por ferrocarril el 80 % de las mercancías en 2040",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0435",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Redirigir inversión de alta velocidad a Cercanías y al ferrocarril convencional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0436",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "amb-biodiversidad"
+  ],
+  "titular": "Conectar los puertos por ferrocarril y restringir sus ampliaciones innecesarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0437",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "amb-clima"
+  ],
+  "titular": "Limitar los jets privados y gravar los viajes frecuentes en avión",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0438",
+  "subtema": "trans-general",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Crear un fondo de compensación territorial por las infraestructuras de transporte radiales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0439",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Dotar el fondo del transporte público con al menos 0,25 % del PIB",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0440",
+  "subtema": "trans-publico",
+  "otros": [
+   "trans-ferrocarril",
+   "trans-aeropuertos"
+  ],
+  "titular": "Proteger el taxi, limitar las VTC y financiar establemente el transporte público",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con las licencias de VTC frente al taxi? → limitarlas para proteger el taxi como servicio público"
+ },
+ {
+  "id": "sumar-0441",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Diagnóstico: desigualdad, pobreza y dificultades en las distintas etapas de la vida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0442",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Diagnóstico: crisis de los cuidados, baja natalidad y problemas de salud mental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0443",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Renovar y reforzar un Estado de bienestar insuficiente ante los nuevos retos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0444",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Derechos sociales compatibles con la crisis ecológica y un crecimiento distinto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0445",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Diagnóstico: Estado de bienestar desigual, con una red asistencial limitada y fragmentada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0446",
+  "subtema": "soc-familias",
+  "otros": [
+   "der-igualdad-laboral"
+  ],
+  "titular": "Diagnóstico: los cuidados recaen mayoritariamente sobre las mujeres y en condiciones precarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0447",
+  "subtema": "soc-pobreza",
+  "otros": [
+   "mig-prestaciones"
+  ],
+  "titular": "Ampliar el IMV a jóvenes desde 18 años y migrantes en situación irregular",
+  "ejes": [
+   {
+    "eje": "eje-ingreso-minimo-2023",
+    "posicion": "ampliar"
+   },
+   {
+    "eje": "eje-prestaciones-extranjeros",
+    "posicion": "universal"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0448",
+  "subtema": "soc-pobreza",
+  "otros": [],
+  "titular": "Sacar las ayudas de emergencia social de la Ley de Subvenciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0449",
+  "subtema": "soc-servicios",
+  "otros": [],
+  "titular": "Reconocer por ley el acceso a los servicios sociales como derecho subjetivo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0450",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Aprobar una ley de cuidados y crear un sistema público universal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0451",
+  "subtema": "soc-servicios",
+  "otros": [],
+  "titular": "Aprobar una ley de promoción de la acción comunitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0452",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Duplicar el Plan Corresponsables con 200 millones anuales adicionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0453",
+  "subtema": "amb-costas",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "Reconocer el confort climático como derecho social y crear refugios climáticos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0454",
+  "subtema": "soc-servicios",
+  "otros": [
+   "agri-rural"
+  ],
+  "titular": "Mejorar los servicios sociales en el medio rural con atención en los pueblos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0455",
+  "subtema": "soc-pobreza",
+  "otros": [],
+  "titular": "Financiar y desplegar la Estrategia Nacional contra el sinhogarismo 2023-2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0456",
+  "subtema": "san-general",
+  "otros": [],
+  "titular": "Recuperar la sanidad pública tras la privatización, la precarización y la corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0457",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Impulsar un pacto por la salud y una Ley General de Salud",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0458",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Aumentar el gasto sanitario medio punto del PIB anual y revertir privatizaciones",
+  "ejes": [
+   {
+    "eje": "eje-gestion-sanidad",
+    "posicion": "revertir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0459",
+  "subtema": "san-sns",
+  "otros": [
+   "san-salud-publica"
+  ],
+  "titular": "Ampliar prestaciones sanitarias y fijar por ley tiempos máximos de espera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0460",
+  "subtema": "san-profesionales",
+  "otros": [],
+  "titular": "Acabar con la temporalidad del personal sanitario y reformar el Estatuto Marco",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0461",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Plan de choque con financiación directa para fortalecer la atención primaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0462",
+  "subtema": "san-profesionales",
+  "otros": [
+   "edu-universidad"
+  ],
+  "titular": "Ampliar plazas universitarias sanitarias y de formación MIR, EIR y PIR",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0463",
+  "subtema": "san-mental",
+  "otros": [],
+  "titular": "Plan de choque y pacto de Estado por la salud mental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0464",
+  "subtema": "san-medicamentos",
+  "otros": [],
+  "titular": "Crear una empresa farmacéutica pública y eliminar progresivamente el copago farmacéutico",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Debe haber una empresa farmacéutica pública? → crearla"
+ },
+ {
+  "id": "sumar-0465",
+  "subtema": "san-salud-publica",
+  "otros": [],
+  "titular": "Crear un impuesto a las bebidas azucaradas y los alimentos ultraprocesados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0466",
+  "subtema": "san-ive",
+  "otros": [
+   "san-salud-publica"
+  ],
+  "titular": "Financiar más anticonceptivos y garantizar el aborto en la sanidad pública",
+  "ejes": [
+   {
+    "eje": "eje-aborto-2023",
+    "posicion": "garantizar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0467",
+  "subtema": "san-ive",
+  "otros": [],
+  "titular": "Plan de apoyo a la maternidad, el parto respetuoso y la lactancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0468",
+  "subtema": "san-medicamentos",
+  "otros": [],
+  "titular": "Regular la condición de persona enferma crónica en el Sistema Nacional de Salud",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0469",
+  "subtema": "san-salud-publica",
+  "otros": [],
+  "titular": "Incrementar las plazas públicas de tratamiento de adicciones en comunidades terapéuticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0470",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Integrar en la sanidad pública a mutualistas de MUFACE, MUGEJU e ISFAS",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la asistencia sanitaria privada de las mutualidades de funcionarios (MUFACE)? → integrar a sus mutualistas en la sanidad pública"
+ },
+ {
+  "id": "sumar-0471",
+  "subtema": "san-salud-publica",
+  "otros": [],
+  "titular": "Regular íntegramente el cannabis, las asociaciones de autoconsumo y el uso medicinal",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la regulación del cannabis? → despenalizar el autoconsumo y legalizar el uso medicinal"
+ },
+ {
+  "id": "sumar-0472",
+  "subtema": "jus-penal",
+  "otros": [
+   "san-sns"
+  ],
+  "titular": "Culminar la transferencia de la sanidad penitenciaria a las comunidades autónomas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0473",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Diagnóstico: baja inversión en infancia, pobreza infantil y dificultades de crianza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0474",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Crear un sistema de protección social universal de la infancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0475",
+  "subtema": "soc-infancia",
+  "otros": [
+   "mig-menores"
+  ],
+  "titular": "Introducir el enfoque de derechos en la atención a la infancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0476",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Crear una prestación universal por hijo de 200 € al mes",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Debe haber una prestación universal por hijo? → crearla, de 200 € al mes hasta los 18 años"
+ },
+ {
+  "id": "sumar-0477",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Elevar la inversión en familia e infancia a la media europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0478",
+  "subtema": "edu-centros",
+  "otros": [],
+  "titular": "Asegurar plazas gratuitas y de calidad de educación infantil de 0 a 3 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0479",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Implantar progresivamente comedores escolares gratuitos en toda la enseñanza obligatoria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0480",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Crear una prestación por reducción de jornada para cuidados familiares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0481",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Remunerar y ampliar el permiso parental a diez semanas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0482",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Ampliar el permiso para cuidadores de cinco a siete días",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0483",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Ampliar a 32 semanas la prestación por nacimiento para familias monoparentales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0484",
+  "subtema": "amb-costas",
+  "otros": [
+   "edu-general"
+  ],
+  "titular": "Garantizar condiciones de confort térmico adecuadas en todos los centros educativos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0485",
+  "subtema": "soc-infancia",
+  "otros": [
+   "cul-general"
+  ],
+  "titular": "Impulsar servicios públicos de cultura, ocio y tecnología para la infancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0486",
+  "subtema": "soc-infancia",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Crear fiscalía y juzgados especializados en violencia contra la infancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0487",
+  "subtema": "san-mental",
+  "otros": [],
+  "titular": "Garantizar prevención, detección precoz y atención de la salud mental infantil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0488",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Reconocer la atención temprana como derecho universal, público y gratuito",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0489",
+  "subtema": "mig-menores",
+  "otros": [],
+  "titular": "Pacto de Estado para acoger a niños y niñas migrantes no acompañados",
+  "ejes": [
+   {
+    "eje": "eje-menores-migrantes",
+    "posicion": "integrar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0490",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Garantizar foros de participación infantil en todos los niveles",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0491",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Aprobar una ley de familias que equipare monoparentales y numerosas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0492",
+  "subtema": "soc-familias",
+  "otros": [
+   "der-lgtbi"
+  ],
+  "titular": "Mejorar la adopción internacional y eliminar restricciones a familias LGTBI+",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0493",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Diagnóstico: el envejecimiento exige corresponsabilidad pública en los cuidados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0494",
+  "subtema": "soc-dependencia",
+  "otros": [
+   "trab-pensiones"
+  ],
+  "titular": "Complementar las pensiones más bajas y ayudar a adaptar las viviendas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0495",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Reformar la Ley de Dependencia y cofinanciarla al 50 % con las comunidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0496",
+  "subtema": "soc-dependencia",
+  "otros": [
+   "der-igualdad-laboral"
+  ],
+  "titular": "Priorizar la atención domiciliaria y dignificar el trabajo de cuidados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0497",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Aprobar la Estrategia Estatal de Desinstitucionalización y aumentar la financiación de la dependencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0498",
+  "subtema": "soc-dependencia",
+  "otros": [
+   "viv-publica"
+  ],
+  "titular": "Revisar la normativa de residencias: ratios, inspección y unidades de convivencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0499",
+  "subtema": "viv-suelo",
+  "otros": [
+   "soc-dependencia"
+  ],
+  "titular": "Diseñar entornos urbanos inclusivos para las personas mayores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0500",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Impulsar un pacto intergeneracional contra la discriminación por edad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0501",
+  "subtema": "san-sns",
+  "otros": [
+   "soc-dependencia"
+  ],
+  "titular": "Atención sanitaria específica para mayores y financiar el 80 % de los audífonos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0502",
+  "subtema": "soc-dependencia",
+  "otros": [
+   "san-mental"
+  ],
+  "titular": "Programa de apoyo psicológico y social a mayores en soledad no deseada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0503",
+  "subtema": "san-eutanasia",
+  "otros": [],
+  "titular": "Garantizar cuidados paliativos en el domicilio y una muerte digna",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0504",
+  "subtema": "soc-dependencia",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Promover la investigación sobre el envejecimiento y los cambios demográficos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0505",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Garantizar que las personas con discapacidad desarrollen su proyecto vital sin barreras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0506",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "cul-lenguas-oficiales"
+  ],
+  "titular": "Reformar el artículo 49 de la Constitución y reconocer las lenguas de signos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0507",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Acabar con la institucionalización forzosa y generalizar la asistencia personal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0508",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "viv-suelo"
+  ],
+  "titular": "Exigir la accesibilidad universal y reformar la Ley de Propiedad Horizontal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0509",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "der-violencia-genero"
+  ],
+  "titular": "Erradicar la violencia contra mujeres con discapacidad y su brecha de empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0510",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Regular el empleo con apoyo y aumentar su presupuesto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0511",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "soc-servicios"
+  ],
+  "titular": "Fiscalidad favorable a la discapacidad y asignación social del 1 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0512",
+  "subtema": "inst-electoral",
+  "otros": [
+   "soc-discapacidad"
+  ],
+  "titular": "Eliminar obstáculos al voto autónomo de las personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0513",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Favorecer la inclusión social, educativa, deportiva y cultural de personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0514",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Diagnóstico: inequidad generacional y falta de políticas para jóvenes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0515",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Reconocer el derecho de sufragio a partir de los 16 años",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la edad mínima para votar? → rebajarla a los 16 años"
+ },
+ {
+  "id": "sumar-0516",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Impulsar un pacto de Estado por la juventud",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0517",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Aprobar una ley de participación juvenil que regule el asociacionismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0518",
+  "subtema": "san-mental",
+  "otros": [],
+  "titular": "Plan integral de salud mental para jóvenes con prevención del suicidio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0519",
+  "subtema": "san-ive",
+  "otros": [],
+  "titular": "Garantizar el acceso gratuito y universal a métodos anticonceptivos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0520",
+  "subtema": "soc-juventud",
+  "otros": [
+   "viv-compra"
+  ],
+  "titular": "Plan de emancipación juvenil con medidas urgentes de acceso a la vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0521",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Ampliar las becas y abonarlas en el primer trimestre del curso",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0522",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Impulsar la inversión pública en formación profesional y acreditar competencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0523",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Reconocer y acreditar el voluntariado juvenil y la educación no formal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0524",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Impulsar el INJUVE y la Comisión Interministerial de la Juventud",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0525",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Reforma estructural contra la discriminación de las personas inmigradas y racializadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0526",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Impulsar una ley integral contra el racismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0527",
+  "subtema": "mig-extranjeria",
+  "otros": [
+   "mig-emigracion"
+  ],
+  "titular": "Digitalizar y simplificar los trámites consulares y de extranjería",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0528",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Reformar la ley y el reglamento de extranjería para simplificar la residencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0529",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Reformar la LOEX con un procedimiento de regularización permanente",
+  "ejes": [
+   {
+    "eje": "eje-regularizacion-2023",
+    "posicion": "regularizar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0530",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Permitir solicitar asilo en embajadas y consulados de España",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0531",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Reforzar la inclusión financiera de migrantes y simplificar la homologación de títulos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0532",
+  "subtema": "mig-menores",
+  "otros": [],
+  "titular": "Determinar la edad de menores migrantes con métodos no invasivos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0533",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Promover la participación política de las personas migrantes en las elecciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0534",
+  "subtema": "mig-prestaciones",
+  "otros": [
+   "san-sns"
+  ],
+  "titular": "Garantizar la cobertura sanitaria universal, también a migrantes en situación irregular",
+  "ejes": [
+   {
+    "eje": "eje-prestaciones-extranjeros",
+    "posicion": "universal"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0535",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Cerrar los Centros de Internamiento para Extranjeros (CIEs)",
+  "ejes": [
+   {
+    "eje": "eje-cie-2023",
+    "posicion": "cerrar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0536",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Aplicar la transversalidad de género en todas las políticas públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0537",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "El feminismo como movimiento con capacidad de movilizar y lograr cambios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "sumar-0538",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Un feminismo transformador que redistribuya poder y recursos para la mayoría",
+  "ejes": [],
+  "nota": ""
+ }
+]

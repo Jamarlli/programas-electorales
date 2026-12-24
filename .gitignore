@@ -1,1 +1,9 @@
 __pycache__/
+
+# Documentos originales de los partidos y sus copias con OCR: pesan demasiado y
+# está por decidir dónde se guardan. Su origen y su sha256 están en los JSON.
+*/fuentes/programas/
+*/proceso/ocr/*.pdf
+
+# Se rehace con pipeline/exportar.py; construir.py lo deja en la raíz de la elección
+*/proceso/exportar/

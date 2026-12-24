@@ -1,0 +1,86 @@
+[
+ {
+  "eje": "eje-ebau-2023",
+  "id": "pp-0191",
+  "posicion": "comun",
+  "cita": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (EBAU) COMÚN para todo el territorio nacional"
+ },
+ {
+  "eje": "eje-ebau-2023",
+  "id": "vox-0056",
+  "posicion": "comun",
+  "cita": "Implantación de una prueba única de acceso a la Universidad en todo el territorio nacional"
+ },
+ {
+  "eje": "eje-ebau-2023",
+  "id": "pnv-0290",
+  "posicion": "propia",
+  "cita": "Seguiremos incidiendo en que se respete nuestro modelo de EBAU, y que se tenga en cuenta la cultura de trabajo de nuestro propio profesorado"
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "id": "sumar-0207",
+  "posicion": "limitar",
+  "cita": "limitando los vuelos en distancias que pueden ser fácilmente sustituibles por tren"
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "id": "erc-0784",
+  "posicion": "limitar",
+  "cita": "Prioritzar el transport per tren davant l’avió, tant de persones com de mercaderies, imposant limitacions als vols quan hi ha alternativa en tren"
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "id": "sumar-0440",
+  "posicion": "prohibir",
+  "cita": "Medidas de reducción de los graves impactos sociales, ambientales y climáticos del transporte aéreo, como pueden ser la eliminación de los vuelos domésticos entre ciudades para los que exista una alternativa ferroviaria"
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "id": "ecp-0436",
+  "posicion": "prohibir",
+  "cita": "Inclourem la prohibició de vols de curta distància amb alternativa ferroviària com recentment ha fet França"
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "id": "compromis-0094",
+  "posicion": "prohibir",
+  "cita": "Eliminació dels vols curts que comptem amb una alternativa en tren de menys de 4 hores de duració"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "psoe-1618",
+  "posicion": "impulsar",
+  "cita": "continuaremos impulsando el desarrollo de la industria española de Defensa, asegurando así nuestra autonomía estratégica, en ámbitos innovadores, en el I+D+i, cada vez con un carácter más dual"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "psoe-1621",
+  "posicion": "impulsar",
+  "cita": "Nos comprometemos con la investigación, el desarrollo y la innovación (I+D+i) aplicadas a la Defensa y Seguridad"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "erc-0191",
+  "posicion": "reducir",
+  "cita": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics, així com en aquells altres Ministeris on es pressupostin partides destinades a la recerca i desenvolupament de la indústria armamentística"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "erc-0654",
+  "posicion": "reducir",
+  "cita": "que es retornin els préstecs d’R+D+I militar per tal de poder-los invertir en R+D+I civil"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "erc-0673",
+  "posicion": "reducir",
+  "cita": "Fiscalitzar que la despesa declarada en R+D+i no vagi destinada a la recerca i desenvolupament de la indústria militar"
+ },
+ {
+  "eje": "eje-idi-militar",
+  "id": "ecp-0803",
+  "posicion": "reducir",
+  "cita": "Revisar i modificar la despesa (I+D+i) dels pressupostos generals de l’Estat amb l’objectiu de reduir, fins a la seva eliminació, la recerca militar"
+ }
+]

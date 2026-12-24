@@ -449,6 +449,76 @@
   "url_web": "https://programas29n.jamarlli.workers.dev/ca/"
  },
  {
+  "id": "cca",
+  "titulo": "Defiende Canarias. Bases del programa electoral de Coalición Canaria y Municipalistas Primero Canarias para las elecciones generales",
+  "corto": "Coalición Canaria",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://coalicioncanaria.org/wp-content/uploads/2026/11/CCA-26-Programa_Electoral-29NOV.pdf",
+  "url_origen": "https://coalicioncanaria.org/wp-content/uploads/2026/11/CCA-26-Programa_Electoral-29NOV.pdf",
+  "origen": "oficial (coalicioncanaria.org)",
+  "paginas": 23,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 127,
+  "avisos": [
+   "El documento se presenta como «bases del programa electoral»; en la web del partido no hay otro para estas elecciones.",
+   "La acción 11 está cortada en el propio PDF: acaba en «desplazamientos interinsulares por»."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "arames",
+  "titulo": "Programa electoral",
+  "corto": "Ara Més",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://media.timtul.com/media/web_mespermallorca/ProgramaElectoral29N_Corregit%20(1)_20261117173133.pdf",
+  "url_origen": "https://media.timtul.com/media/web_mespermallorca/ProgramaElectoral29N_Corregit%20(1)_20261117173133.pdf",
+  "origen": "oficial (enlazado desde aramesfrontampli.cat), versión corregida del 17 de noviembre de 2026",
+  "paginas": 9,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 161,
+  "avisos": [
+   "Es la versión corregida, del 17-11-2026; la web de la candidatura enlaza también la del día anterior."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "upn-pp",
+  "titulo": "Compromisos",
+  "corto": "UPN-PP",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://upn-pp.es/",
+  "url_origen": "https://upn-pp.es/",
+  "origen": "oficial (upn-pp.es), publicado solo como página web: la sección «Compromisos»",
+  "paginas": 3,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 36,
+  "avisos": [
+   "Son los «Compromisos» de su web de campaña, un resumen. El programa conjunto que anunciaba el pacto no se ha encontrado publicado.",
+   "Se publicó como página web: las páginas son las de un PDF generado a partir de ella."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "ahi",
+  "titulo": "Mis compromisos",
+  "corto": "AHI",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://ahi-elhierro.es/29n-defender/",
+  "url_origen": "https://ahi-elhierro.es/29n-defender/",
+  "origen": "oficial (ahi-elhierro.es), publicado solo como tres páginas web: «Defender», «Conseguir» y «Trabajar»",
+  "paginas": 3,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 24,
+  "avisos": [
+   "Son los «compromisos» que publicó en tres páginas web (Defender, Conseguir y Trabajar): las páginas son las de un PDF generado a partir de ellas."
+  ],
+  "url_web": null
+ },
+ {
   "id": "psc-manifest",
   "titulo": "Manifest",
   "corto": "Manifest del PSC",

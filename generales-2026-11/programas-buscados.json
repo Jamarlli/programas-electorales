@@ -1,0 +1,373 @@
+{
+ "eleccion": "generales-2026-11",
+ "fecha_busqueda": "2026-12-21",
+ "fuentes_representacion": [
+  {
+   "archivo": "boe.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23103",
+   "descripcion": "BOE-A-2026-23103 (BOE núm. 273, 3-11-2026): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+   "descargado": "2026-12-17T15:00:25+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2026-23383.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23383",
+   "descripcion": "BOE-A-2026-23383 (BOE núm. 278, 7-11-2026): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-17T15:35:53+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2026-24503.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24503",
+   "descripcion": "BOE-A-2026-24503 (BOE núm. 290, 21-11-2026): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-17T15:35:55+01:00"
+  },
+  {
+   "archivo": "interior-candidaturas.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/nomenclator/getPartidosColorAgrup",
+   "descripcion": "Ministerio del Interior: catálogo de candidaturas por elección (2 Congreso, 3 Senado) y convocatoria, con siglas, nombre y agrupación",
+   "descargado": "2026-12-17T14:25:59+01:00"
+  },
+  {
+   "archivo": "interior-congreso.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/2",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Congreso, total y por provincia",
+   "descargado": "2026-12-17T15:30:17+01:00"
+  },
+  {
+   "archivo": "interior-senado.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getHome/3",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Senado, total y por comunidad autónoma",
+   "descargado": "2026-12-17T15:30:18+01:00"
+  },
+  {
+   "archivo": "interior-senado-circunscripciones.json",
+   "url": "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getScopeDataCircunsTopPartidosGanadores/00000000000000000000000b/2/3/1/1",
+   "descripcion": "Ministerio del Interior: escrutinio provisional del Senado por circunscripción (provincia o isla), con las candidaturas que obtienen senadores",
+   "descargado": "2026-12-17T15:35:26+01:00"
+  }
+ ],
+ "candidaturas": [
+  {
+   "id": "cca",
+   "nombre": "Coalición Canaria-Primero Canarias",
+   "siglas": "CCa",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cca/CCA-26-Programa_Electoral-29NOV.pdf",
+     "titulo": "Defiende Canarias. Bases del programa electoral de Coalición Canaria y Municipalistas Primero Canarias para las elecciones generales 29N",
+     "url_origen": "https://coalicioncanaria.org/",
+     "url_descarga": "https://coalicioncanaria.org/wp-content/uploads/2026/11/CCA-26-Programa_Electoral-29NOV.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «BASES DEL PROGRAMA ELECTORAL DE COALICIÓN CANARIA Y MUNICIPALISTAS PRIMERO CANARIAS PARA LAS ELECCIONES GENERALES 29N»; p. 2: «El 29 de noviembre de 2026 está en juego cuánto va a contar Canarias»; p. 3: «29 DE NOVIEMBRE DE 2026 [...] concurrimos unidos a estas elecciones generales».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "3c40c0a6e38d8dd80ae1061d94b614f4e3f1b6492ec8c801834fb497f337044e",
+     "paginas": 23,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Son «bases del programa», no un programa extenso; en la web oficial no hay otro documento para el 29N (revisado también https://coalicioncanaria.org/programas-electorales/, que solo lista programas de 2011-2024).",
+      "Enlazado desde la portada de coalicioncanaria.org con el texto «Descargar Programa electoral». Last-Modified del servidor: 08-11-2026.",
+      "Mismo fichero (mismo sha256) que el que Programas 29N tenía sin procesar en descargas/candidaturas/cca-1can/.",
+      "La p. 23 no tiene texto (contraportada). El PDF pesa 69 MB.",
+      "Verificación (22-12-2026): sha256, 23 páginas y capa de texto comprobados; las p. 1 y 23 casi no tienen texto (portada y contraportada), el resto sí. Metadatos: creado 27-10-2026, modificado 08-11-2026."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "Portada https://coalicioncanaria.org/ (enlace al PDF)",
+    "https://coalicioncanaria.org/programas-electorales/",
+    "CDX Wayback coalicioncanaria.org/* PDF 2026 (respuesta parcial, Gateway Time-out)",
+    "WebSearch \"CCA-26-Programa_Electoral-29NOV\"",
+    "Verificación: lectura del texto del PDF (p. 1 a 4) y metadatos"
+   ]
+  },
+  {
+   "id": "upn-pp",
+   "nombre": "UPN-PP",
+   "siglas": "UPN-PP",
+   "escanos": {
+    "congreso": 2,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "UPN",
+    "PP"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/upn-pp/index.html",
+     "titulo": "UPN-PP | Elecciones generales 29N: «Compromisos» (Por España, por Navarra, por fin)",
+     "url_origen": "https://upn-pp.es/#compromisos",
+     "url_descarga": "https://upn-pp.es/",
+     "origen": "oficial (web de campaña de la coalición, upn-pp.es)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Título de la página: «UPN-PP | Elecciones generales 29N»; carta de Cristina Ibarrola: «El próximo 29 de noviembre tenemos una oportunidad decisiva para que la voz de Navarra vuelva a tener el peso que merece en España»; «En Navarra elegimos a 5 diputados/as para el Congreso y 4 senadores/as»; lista de candidatos (Leticia San Martín, Sergio Sayas... al Congreso; Javier Esparza... al Senado). Es una página web, sin páginas.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "44724216c9820a09bfcd018c1987ce9356b13ed474a5cadb3975ddb531a6f705",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Es un resumen de compromisos (unos 14 bloques con viñetas), no un programa completo. El programa conjunto que anunciaba el pacto («el programa electoral de la coalición será el que se redacte y apruebe por una comisión redactora de ambos partidos», upn.org, 13-10-2026) no se ha encontrado publicado ni en upn-pp.es (revisada su API de medios: solo hay PDF de transparencia publicitaria) ni en upn.org.",
+      "Noticias de Navarra (18-11-2026, https://www.noticiasdenavarra.com/elecciones-generales/2026/11/18/programa-electoral-pp-upn-29-11769427.html) titula «Programa electoral de PP-UPN para el 29-N» y enlaza un PDF suyo (https://estaticosgn-cdn.deia.eus/gn/public/content/file/original/2026/1118/09/programa-electoral-de-upn-pp-para-el-29-n-2bd6d83.pdf) que es idéntico byte a byte (sha256 ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c) al del PP, «Reconstrucción Nacional» (https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf). Lo dice un periódico, no la coalición, y el PDF no nombra a UPN: NO se ha atribuido como 'declarado'. Hay que decidir si esa nota de prensa basta.",
+      "La página es dinámica (WordPress/Elementor) y puede cambiar; la copia guardada es la del 21-12-2026, ya con noticias del 23 al 26-11.",
+      "Verificación (22-12-2026): sha256 comprobado. Texto de la página: 14 bloques de «Compromisos» con viñetas (unas 1.850 palabras con el resto de la página). Se ha vuelto a leer el artículo de Noticias de Navarra: dice que «el Partido Popular, en coalición con UPN en Navarra, ha presentado de manera íntegra su programa de gobierno» y enlaza el PDF «Reconstrucción Nacional» del PP. Es la prensa quien lo presenta como «Programa electoral de PP-UPN»; ni la coalición ni UPN lo dicen, así que no se atribuye como 'declarado'. En la API de medios de upn-pp.es hay además un «CONTRATO-UPN-PP-ELECCIONES-GENERALES-2026.pdf»: es un acuerdo de publicidad con Diario de Navarra, no un programa."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://upn-pp.es/ y su API https://upn-pp.es/wp-json/wp/v2/media, /pages, /search?search=programa",
+    "https://www.upn.org/category/elecciones/, /actualidad/ (3 páginas) y búsqueda ?s=programa",
+    "ppnavarra.es (no responde)",
+    "WebSearch: UPN PP programa electoral elecciones generales 29 noviembre 2026 Navarra; UPN-PP programa Reconstrucción Nacional Navarra",
+    "Noticias de Navarra 18-11-2026",
+    "Verificación: upn-pp.es/wp-json/wp/v2/media?mime_type=application/pdf (solo transparencia publicitaria y un contrato de publicidad); upn.org/wp-json/wp/v2/posts?search=programa desde 01-10-2026 (solo la nota del pacto del 13-10-2026) y medios PDF desde 01-10-2026 (solo un informe de fiscalización); artículo de Noticias de Navarra del 18-11-2026 y cabeceras del PDF enlazado (Last-Modified 18-11-2026)"
+   ]
+  },
+  {
+   "id": "arames",
+   "nombre": "Aramés-Front Ampli",
+   "siglas": "Aramés",
+   "escanos": {
+    "congreso": 1,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/arames/ProgramaElectoral29N_Corregit%20(1)_20261117173133.pdf",
+     "titulo": "Programa electoral. Eleccions 29 novembre 2026",
+     "url_origen": "https://aramesfrontampli.cat/",
+     "url_descarga": "https://media.timtul.com/media/web_mespermallorca/ProgramaElectoral29N_Corregit%20(1)_20261117173133.pdf",
+     "origen": "oficial (enlazado desde aramesfrontampli.cat; alojado en media.timtul.com, el gestor de la web de Més per Mallorca)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL Eleccions 29 novembre 2026»; la web que lo enlaza dice: «Coneix el programa electoral d’ARA-MÉS–Front Ampli per a les eleccions generals del 29 de novembre [...] descarrega el programa electoral complet». El texto habla de las Illes Balears y del Congrés y el Senat.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "bf04ba9f297d88520fd91cccf33fdd86615abb2a3c73a4baeff59f160134fa17",
+     "paginas": 9,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "La web enlaza dos versiones. Se toma la corregida (Last-Modified 17-11-2026 17:31, 9 p.). También se ha guardado la anterior, fuentes/programas/arames/ProgramaElectoral29N_20261116175411.pdf (Last-Modified 16-11-2026 17:54, 17 p., sha256 75149b3b5db92d0a8de0332b005c5114f04c63062fa5cda932eacf65c9f8a6f8), con casi el mismo número de palabras (7025 frente a 7078) y otra maquetación.",
+      "Las dos versiones ya estaban subidas el 17-11, el día de la búsqueda de Programas 29N, que lo dio por no publicado.",
+      "El PDF no nombra a Aramés ni al Front Ampli: la atribución sale de la web de la candidatura que lo enlaza.",
+      "El nombre del fichero es el de la URL tal cual lo guarda curl -O (con %20).",
+      "Verificación (22-12-2026): sha256, páginas y capa de texto comprobados en las dos versiones; la portada (p. 1) solo tiene el título. Los dos enlaces siguen en aramesfrontampli.cat y el servidor da los mismos Last-Modified y tamaños. El PDF nombra «MÉS» solo en el lema «LA VIDA MÉS FÀCIL»; la atribución sigue saliendo de la web que lo enlaza."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://aramesfrontampli.cat/ (enlaces a los PDF)",
+    "https://arames.cat/",
+    "WebSearch: Aramés Front Ampli programa electoral eleccions generals 29N 2026",
+    "Verificación: portada de aramesfrontampli.cat (texto «descarrega el programa electoral complet» y los dos enlaces) y cabeceras HTTP de los dos PDF en media.timtul.com"
+   ]
+  },
+  {
+   "id": "asg",
+   "nombre": "Agrupación Socialista Gomera",
+   "siglas": "ASG",
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [],
+   "sin_programa": {
+    "estado": "papel",
+    "nota": "Sigue sin copia en internet. ASG dice que presentó «un programa articulado en diez grandes ejes» y que «el programa que se distribuirá por la isla incorpora un código QR» para recoger propuestas. No hay PDF en su web (API de medios desde 09-2026 sin PDF) ni en prensa. La nota del 13-11-2026 enumera los diez ejes (fiscalidad justa; vivienda; servicios públicos e igualdad de oportunidades; reto demográfico; conectividad; juventud y talento; transición energética y sostenibilidad…), pero no enlaza ningún documento. Verificado el 22-12-2026.",
+    "fuente": "https://www.agrupacionsocialistagomera.es/asg-inicia-la-campana-electoral-con-un-programa-abierto-a-las-aportaciones-de-todos-los-gomeros-y-gomeras/ (13-11-2026); también https://www.agrupacionsocialistagomera.es/asg-cierra-este-viernes-su-campana-electoral-con-dos-actos-en-playa-de-santiago-y-la-lomada/"
+   },
+   "busquedas": [
+    "https://www.agrupacionsocialistagomera.es/ y su API wp-json (posts con «programa», «senado», «Yaiza Castilla», «generales» desde 01-10-2026; medios desde 01-09-2026)",
+    "WebSearch: Agrupación Socialista Gomera programa elecciones generales 29 noviembre 2026 Senado",
+    "Verificación: wp-json posts?search=programa desde 01-10-2026 (27 entradas, ninguna con documento); todos los medios desde 01-09-2026 (135, todos imágenes); medios PDF de toda la web (solo fichas de afiliación de 2016 y 2025 y un documento de 2016); la nota del 13-11-2026 no enlaza ningún PDF"
+   ]
+  },
+  {
+   "id": "ahi",
+   "nombre": "Agrupación Herreña Independiente",
+   "siglas": "AHI",
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/ahi/29n-defender.html",
+     "titulo": "29N Defender. Nuestra identidad, nuestros derechos y nuestro territorio (Mis Compromisos, 1 de 3)",
+     "url_origen": "https://ahi-elhierro.es/29n-defender/",
+     "url_descarga": "https://ahi-elhierro.es/29n-defender/",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Título «29N Defender», publicado el 26-10-2026 (API de WordPress); siete compromisos, el 7.º «Nuestra voz propia en Madrid». La portada de ahi-elhierro.es dice «ELECCIONES AL SENADO 2026 [...] Resultados 29N ¡Gracias! por defender, conseguir y trabajar por El Hierro», con el candidato Javier Armas. Es una página web, sin páginas.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "8fe63d0119c6057fff2e0c5530411d04be0d50aaf89f471ecb292f1be6dac209",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Son tres páginas («Mis Compromisos»: Defender, Conseguir, Trabajar) con 7 compromisos cada una; juntas forman el programa. No hay PDF.",
+      "El texto de las páginas no nombra el Senado ni la fecha: el vínculo a la elección sale del título «29N», de la fecha de publicación y de la portada. Programas 29N no las encontró el 17-11, aunque ya estaban publicadas.",
+      "Verificación (22-12-2026): sha256 de las tres páginas comprobado. La API de WordPress da como fecha de publicación 26-10-2026 (01:31, 10:01 y 10:49) y de modificación 26-10-2026 (10:58) para las tres entradas. La web no las llama «programa» sino «Mis Compromisos»; la portada no las enlaza con esas palabras, pero dice «¡Gracias! por defender, conseguir y trabajar por El Hierro»."
+     ]
+    },
+    {
+     "archivo": "fuentes/programas/ahi/29n-conseguir.html",
+     "titulo": "29N Conseguir. Medidas concretas para mejorar la vida de los herreños (Mis Compromisos, 2 de 3)",
+     "url_origen": "https://ahi-elhierro.es/29n-conseguir/",
+     "url_descarga": "https://ahi-elhierro.es/29n-conseguir/",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Título «29N Conseguir», publicado el 26-10-2026; propone, entre otras cosas, «Una deducción del 60% en el IRPF» y la OSP con La Palma, medidas estatales. Ver la portada citada en «29N Defender».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "92ee27c367a2ba10fc20bd09218a515cd3565d6307234523f1a27c420307d2f1",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Parte 2 de 3 del mismo programa web."
+     ]
+    },
+    {
+     "archivo": "fuentes/programas/ahi/29n-trabajar.html",
+     "titulo": "29N Trabajar. Proyectos y actuaciones para construir el futuro de nuestra isla (Mis Compromisos, 3 de 3)",
+     "url_origen": "https://ahi-elhierro.es/29n-trabajar/",
+     "url_descarga": "https://ahi-elhierro.es/29n-trabajar/",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Título «29N Trabajar», publicado el 26-10-2026; servicios del Estado en la isla (Seguridad Social, Delegación del Gobierno, Correos, puerto de La Estaca). Ver la portada citada en «29N Defender».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c15eac893e453f41da316a71c50d45fb569307dffa32c4d9bc7b2440dd8ecb1a",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Parte 3 de 3 del mismo programa web."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://ahi-elhierro.es/ y su API wp-json (posts con «programa», «senado», «propuestas», «elecciones» desde 15-09-2026; páginas; medios desde 01-09-2026, sin PDF)",
+    "WebSearch: Agrupación Herreña Independiente AHI Senado elecciones generales 2026 programa propuestas",
+    "Verificación: ahi-elhierro.es/wp-json/wp/v2/posts?slug=29n-defender, 29n-conseguir y 29n-trabajar (fechas); páginas de WordPress (solo un programa de fiestas de 2025 y el programa de las autonómicas del 28M de 2023); portada"
+   ]
+  },
+  {
+   "id": "senado-de-progreso",
+   "nombre": "Senado de Progreso y coaliciones al Senado del PSOE (SDP-PSOE-IU-MS y variantes, Acord de Progrés per Mallorca, Formentera al Senat)",
+   "siglas": "SDP",
+   "escanos": {
+    "congreso": null,
+    "senado": 56,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "PSOE",
+    "IU",
+    "MS"
+   ],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "Sigue sin programa común publicado, y no se ha encontrado ninguna fuente que diga qué programa usan las listas del Senado de Progreso ni sus variantes (Acord de Progrés per Mallorca, Formentera al Senat, Menorca y Eivissa al Senat, SDP de Ceuta). No hay web propia de la coalición. Los programas del PSOE y del Frente Amplio no nombran al «Senado de Progreso» ni a candidaturas conjuntas al Senado. Que usen el del PSOE sigue siendo una deducción. Abarca las candidaturas sdp-psoe-iu-ms (32 senadores), sdp-psoe-ezan-iu-ms (7), sdp-psoe-cha-iu-ms (5), sdp-psoe-ms (4), sdp-psoe-compromis-eupv (3), sdp-psoe-iun-neb-ms-batzarre (2), sdp-psoe-mm-iu-ms (1), acord-progres-mallorca (1) y formentera-al-senat (1): 56 senadores según candidaturas.json, no 55. Sin escaño: menorca-al-senat, eivissa-al-senat y sdp-ceuta. Verificado el 22-12-2026.",
+    "fuente": "Búsqueda del 21-12-2026: WebSearch («Senado de Progreso» programa 29N…); es.wikipedia.org/wiki/Senado_de_Progreso (no cita programa); senadodeprogreso.es/.com/.org (no existen); texto de PSOE_2026_programa.pdf y FRENTEAMPLIO_2026_programa.pdf de Programas 29N (sin mención)"
+   },
+   "busquedas": [
+    "WebSearch: \"Senado de Progreso\" programa electoral 29N PSOE IU Más Madrid Sumar",
+    "WebSearch: \"Senado de Progreso\" \"programa\" senadores 29N compromisos",
+    "es.wikipedia.org/wiki/Senado_de_Progreso",
+    "senadodeprogreso.es / .com / .org",
+    "Búsqueda de «Senado de Progreso» en los PDF del PSOE y del Frente Amplio",
+    "laregion.es 16-10-2026, psoeporleon.es 26-10-2026, enfoques.gal (sin la palabra «programa»)",
+    "Verificación: CDX de Wayback para senadodeprogreso.es (capturas del 26-10-2026) y senadodeprogreso.com (23-10-2026): todas son registros 'revisit' con el mismo digest y recursos de una plantilla («frontend-skin-thunder»), lo que apunta a una página de aparcamiento del dominio. No se pudo abrir la captura: Wayback respondió «Temporarily Offline». No comprobado.",
+    "Verificación: no se pudieron hacer búsquedas web nuevas (límite de búsquedas agotado)"
+   ]
+  },
+  {
+   "id": "eh-bildu-erc",
+   "nombre": "EH Bildu-ERC (Senado: Álava, Bizkaia, Gipuzkoa y Navarra)",
+   "siglas": "EH BILDU-ERC",
+   "escanos": {
+    "congreso": null,
+    "senado": 5,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "EH Bildu",
+    "ERC"
+   ],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "No hay programa común publicado. El buscador lo había atribuido como 'declarado' al programa de EH Bildu («Posible egin», https://ehbildu.eus/media/dokumentuak/posibleegin-programa-cas.pdf, sha256 ceb655c9c8ebb036a15fa7829865d6e2d178525eb7db92629d702ac5e8d16047) porque en la p. 4 dice: «este programa recoge las principales líneas de actuación que llevaremos a cabo en el Congreso y en el Senado durante la próxima legislatura». Se ha comprobado la cita, pero es una frase de EH Bildu sobre su propio trabajo, no nombra a la coalición EH Bildu-ERC ni dice que la coalición use ese programa. Atribuirlo es que la coalición herede el programa de un socio, que es lo que la regla no permite (README, «La regla de los programas», que nombra expresamente a EH Bildu-ERC). Queda como indicio para decidirlo.",
+    "fuente": "Texto del PDF de EH Bildu (p. 4); infobae.com 10-10-2026 (solo una «propuesta común»): https://www.infobae.com/espana/2026/10/10/erc-y-bildu-reeditaran-su-coalicion-al-senado-la-union-de-fuerzas-ha-dado-sus-frutos-durante-las-ultimas-legislaturas/"
+   },
+   "busquedas": [
+    "WebSearch: «EH Bildu ERC Senado 2026 programa común coalición elecciones generales»",
+    "WebSearch: «EH Bildu-ERC Senadorako hautagaitza programa 2026»",
+    "WebSearch (extended): «\"Senado\" EH Bildu ERC programa electoral conjunto 29N propuestas senadores candidatura»",
+    "https://ehbildu.eus/es (sin enlaces a programa de la coalición); https://ehbildu.eus/es/hauteskundeak da 404",
+    "https://www.infobae.com/espana/2026/10/10/erc-y-bildu-reeditaran-su-coalicion-al-senado-la-union-de-fuerzas-ha-dado-sus-frutos-durante-las-ultimas-legislaturas/ (solo una «propuesta común», sin documento)",
+    "Búsqueda de «Senado/Senat/Bildu/ERC» en el texto de los programas de EH Bildu (cas y eus) y de ERC (e2026-programa.pdf) de la copia de programas29N",
+    "Verificación: lectura de todas las menciones de «Senado» y «legislatura» en el PDF de EH Bildu (p. 4, 22, 24 y 25); ninguna nombra a ERC ni a la coalición"
+   ]
+  },
+  {
+   "id": "erc-eh-bildu",
+   "nombre": "ERC-EH Bildu (Senado: Cataluña)",
+   "siglas": "ERC-EH BILDU",
+   "escanos": {
+    "congreso": null,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "ERC",
+    "EH Bildu"
+   ],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "No hay programa común publicado. El programa de ERC (e2026-programa.pdf) dice «Eleccions al Congrés 2026» en 44 de sus 48 páginas y no nombra el Senado, así que no declara que sea el de la lista al Senado. Las noticias del pacto (10-10-2026) solo hablan de una «propuesta común» sin documento. Verificado el 22-12-2026 en la copia de Programas 29N: «Senat» no aparece en ninguna página.",
+    "fuente": "Texto del programa de ERC (sin rastro de «Senat»); Infobae 10-10-2026 (https://www.infobae.com/espana/2026/10/10/erc-y-bildu-reeditaran-su-coalicion-al-senado-la-union-de-fuerzas-ha-dado-sus-frutos-durante-las-ultimas-legislaturas/); esquerra.cat/ca/eleccions sin programa para el Senado a 21-12-2026."
+   },
+   "busquedas": [
+    "WebSearch: «esquerra.cat programa Senat 2026 ERC-EH Bildu candidatura Senat eleccions 29 de novembre»",
+    "https://www.esquerra.cat/ca/eleccions (solo el manifiesto ALE y artículos históricos)",
+    "Búsqueda de «Senat», «Bildu», «eleccions generals» y «29 de novembre» en el texto de e2026-programa.pdf (solo aparece Bildu en la p. 18, de pasada)"
+   ]
+  }
+ ],
+ "avisos": [
+  "Repaso de las candidaturas con escaño que el 17-11-2026 estaban sin programa (campo sin_programa de candidaturas.json). Verificado el 22-12-2026.",
+  "El encargo agrupaba EH Bildu-ERC y ERC-EH Bildu en una sola entrada (9 senadores); aquí van separadas, eh-bildu-erc (5) y erc-eh-bildu (4), como en candidaturas.json.",
+  "senado-de-progreso agrupa nueve candidaturas de candidaturas.json (ver su nota). Suman 56 senadores, no 55 como decía el encargo.",
+  "La suma de senadores de candidaturas.json da 209, uno más que los 208 de elección directa. Los resultados son provisionales (escrutinio del Senado al 99,38 %). No se ha investigado cuál sobra.",
+  "Socios: el encargo da socios vacíos para Aramés y CCa, pero el BOE (socios_boe en candidaturas.json) da ARAMÉS, EU, MS y FRONT AMPLI para Aramés, y CCa y 1.ºCAN para CCa. El nombre oficial de CCa es «Coalición Canaria-Municipalistas Primero Canarias».",
+  "Borrado fuentes/programas/eh-bildu-erc/posibleegin-programa-cas.pdf (y su carpeta): no se atribuye a la coalición y es el mismo fichero (mismo sha256) que el programa de EH Bildu que ya está en la elección. Se puede volver a descargar de la URL oficial si se decide que la frase de la p. 4 basta.",
+  "Hay que decidir: (1) si la frase de la p. 4 del programa de EH Bildu basta para 'declarado' en eh-bildu-erc; (2) si el titular de Noticias de Navarra basta para atribuir a UPN-PP el programa del PP; (3) si los «compromisos» web de UPN-PP y AHI se aceptan como programa, aunque sean resúmenes.",
+  "No se pudieron hacer búsquedas web nuevas en la verificación: se agotó el límite de búsquedas. Se repitió por otras vías (APIs de WordPress de las webs oficiales, CDX de Wayback, prensa ya localizada). Wayback dio «Temporarily Offline» varias veces."
+ ]
+}

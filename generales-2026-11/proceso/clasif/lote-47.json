@@ -1,0 +1,1607 @@
+[
+ {
+  "id": "arames-0001",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Portada: elecciones del 29 de noviembre de 2026",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0002",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "SMI propio para Baleares y SMI estatal del 60 % del salario medio",
+  "ejes": [
+   {
+    "eje": "eje-smi",
+    "posicion": "subir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0003",
+  "subtema": "trab-pensiones",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Complemento insular para las pensiones en Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0004",
+  "subtema": "eco-consumo-precios",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Topar los carburantes a un 5 % sobre el precio medio peninsular",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0005",
+  "subtema": "eco-consumo-precios",
+  "otros": [],
+  "titular": "Controlar los precios de alimentos básicos y fijar máximos si hay abusos",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Controlar o topar los precios de los alimentos básicos? → sí"
+ },
+ {
+  "id": "arames-0006",
+  "subtema": "imp-iva-indirectos",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "IVA propio reducido para Baleares y eliminarlo en el transporte de mercancías",
+  "ejes": [
+   {
+    "eje": "eje-iva",
+    "posicion": "bajar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0007",
+  "subtema": "fam-natalidad",
+  "otros": [
+   "edu-becas"
+  ],
+  "titular": "Prestación universal de 200 € por menor y comedor escolar público gratuito",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0008",
+  "subtema": "eco-consumo-precios",
+  "otros": [],
+  "titular": "Bono social automático, tarifas sociales y prohibir cortes a hogares vulnerables",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0009",
+  "subtema": "trab-contratos-despido",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Transferir la inspección laboral y reforzarla en Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0010",
+  "subtema": "trab-empleo",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Garantizar una atención suficiente del SEPE en todas las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0011",
+  "subtema": "trab-jornada",
+  "otros": [],
+  "titular": "Reducir la jornada a 32 horas semanales sin reducción salarial",
+  "ejes": [
+   {
+    "eje": "eje-jornada",
+    "posicion": "reducir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0012",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Mejorar los salarios en Baleares según el coste real de la vida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0013",
+  "subtema": "trab-sindicatos",
+  "otros": [
+   "trab-salarios"
+  ],
+  "titular": "Reforzar la negociación colectiva y promover complementos salariales territoriales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0014",
+  "subtema": "trab-empleo",
+  "otros": [
+   "trab-contratos-despido"
+  ],
+  "titular": "Empleo estable todo el año y 12 meses de sueldo para fijos discontinuos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0015",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Transparencia salarial desde la oferta de trabajo contra la brecha salarial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0016",
+  "subtema": "trab-contratos-despido",
+  "otros": [
+   "fam-dependencia"
+  ],
+  "titular": "Plan de choque contra la precariedad en limpieza, cuidados, comercio y hostelería",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0017",
+  "subtema": "trab-pensiones",
+  "otros": [],
+  "titular": "Jubilación anticipada sin penalización para las camareras de piso (kellys)",
+  "ejes": [
+   {
+    "eje": "eje-jubilacion",
+    "posicion": "adelantar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0018",
+  "subtema": "infra-transporte-publico",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Financiación estatal del transporte público gratuito para todos los residentes",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Transporte público gratuito? → sí, para todos los residentes"
+ },
+ {
+  "id": "arames-0019",
+  "subtema": "infra-transporte-publico",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Garantizar la dotación del Régimen Especial balear para movilidad y transporte público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0020",
+  "subtema": "infra-tren",
+  "otros": [],
+  "titular": "Convenio ferroviario para financiar los trenes a Llevant, Llucmajor y Alcúdia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0021",
+  "subtema": "infra-tren",
+  "otros": [],
+  "titular": "Que el tren de Sóller cumpla las condiciones de servicio público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0022",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Techo de precio en vuelos con la península y perseguir fraudes al descuento",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0023",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Mejorar los vuelos de Menorca e Ibiza, con Menorca-Barcelona a 35 € máximo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0024",
+  "subtema": "vivienda-especulacion",
+  "otros": [],
+  "titular": "Prohibir comprar vivienda que no sea habitual y la compra por empresas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Prohibir la compra de vivienda que no sea para residencia propia? → sí, prohibirla"
+ },
+ {
+  "id": "arames-0025",
+  "subtema": "vivienda-alquiler",
+  "otros": [],
+  "titular": "Declaración obligatoria y automática de las zonas tensionadas",
+  "ejes": [
+   {
+    "eje": "eje-ley-vivienda",
+    "posicion": "mantener-ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0026",
+  "subtema": "vivienda-alquiler",
+  "otros": [],
+  "titular": "Limitar el alquiler al 25 % de la renta y contratos indefinidos",
+  "ejes": [
+   {
+    "eje": "eje-alquiler",
+    "posicion": "si"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0027",
+  "subtema": "vivienda-compra",
+  "otros": [],
+  "titular": "Escudo hipotecario de hasta 300 € al mes para familias de clase media",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0028",
+  "subtema": "vivienda-publica",
+  "otros": [],
+  "titular": "Ceder viviendas estatales y de la SAREB para alquiler público asequible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0029",
+  "subtema": "vivienda-publica",
+  "otros": [],
+  "titular": "Vivienda protegida en Son Busquets y ceder residencias militares de Ibiza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0030",
+  "subtema": "vivienda-especulacion",
+  "otros": [
+   "vivienda-fiscalidad"
+  ],
+  "titular": "Extinguir licencias turísticas en zonas tensionadas en tres años y gravarlas más",
+  "ejes": [
+   {
+    "eje": "eje-iva",
+    "posicion": "subir-lujo"
+   }
+  ],
+  "nota": "EJE NUEVO: ¿Prohibir los pisos turísticos? → extinguir sus licencias en zonas tensionadas"
+ },
+ {
+  "id": "arames-0031",
+  "subtema": "vivienda-fiscalidad",
+  "otros": [
+   "vivienda-compra"
+  ],
+  "titular": "Eximir del ITP la primera vivienda y recargos del 200 % y 1000 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0032",
+  "subtema": "vivienda-fiscalidad",
+  "otros": [
+   "vivienda-especulacion",
+   "inst-local"
+  ],
+  "titular": "IBI progresivo, impuesto a la especulación y fin de ventajas a las SOCIMI",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0033",
+  "subtema": "vivienda-fiscalidad",
+  "otros": [],
+  "titular": "Más tramos en la imputación de rentas del IRPF y penalizar viviendas vacías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0034",
+  "subtema": "vivienda-especulacion",
+  "otros": [
+   "vivienda-suelo-construccion"
+  ],
+  "titular": "Reforma de viviendas, tanteo y retracto y expropiación de las vacías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0035",
+  "subtema": "vivienda-alquiler",
+  "otros": [
+   "vivienda-okupacion-desahucios",
+   "igu-racismo"
+  ],
+  "titular": "Perseguir cláusulas abusivas y racismo inmobiliario y prohibir empresas de desocupación",
+  "ejes": [
+   {
+    "eje": "eje-okupacion",
+    "posicion": "proteger-vulnerables"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0036",
+  "subtema": "vivienda-okupacion-desahucios",
+  "otros": [],
+  "titular": "Vivienda digna, protección de víctimas y freno a los desahucios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0037",
+  "subtema": "vivienda-publica",
+  "otros": [
+   "igu-violencia"
+  ],
+  "titular": "Acceso prioritario a vivienda pública para víctimas de violencia machista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0038",
+  "subtema": "vivienda-okupacion-desahucios",
+  "otros": [
+   "fam-infancia"
+  ],
+  "titular": "Prohibir desahucios de familias con menores sin alternativa habitacional",
+  "ejes": [
+   {
+    "eje": "eje-okupacion",
+    "posicion": "proteger-vulnerables"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0039",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "eco-turismo-comercio"
+  ],
+  "titular": "Reorientar puertos y aeropuertos para reducir la presión turística, vuelos y pasajeros",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Ampliar los grandes aeropuertos y puertos? → no, reducir vuelos y pasajeros"
+ },
+ {
+  "id": "arames-0040",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Detener ampliaciones de aeropuertos y construir la torre de control de Menorca",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Ampliar los grandes aeropuertos y puertos? → no, detener las ampliaciones de aeropuertos"
+ },
+ {
+  "id": "arames-0041",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Aprobar la ley de cogestión aeroportuaria del Parlamento balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0042",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Prohibir los vuelos privados en los aeropuertos insulares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0043",
+  "subtema": "imp-iva-indirectos",
+  "otros": [
+   "eco-turismo-comercio",
+   "imp-verdes"
+  ],
+  "titular": "IVA del 21 % a establecimientos turísticos y más impuestos a yates",
+  "ejes": [
+   {
+    "eje": "eje-iva",
+    "posicion": "subir-lujo"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0044",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "eco-turismo-comercio"
+  ],
+  "titular": "Limitar la llegada de cruceros a los puertos estatales de Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0045",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "eco-turismo-comercio"
+  ],
+  "titular": "Revisar la política de puertos contra la elitización y masificación del mar Balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0046",
+  "subtema": "infra-carreteras",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Instrumentos jurídicos insulares para limitar la entrada y circulación de vehículos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0047",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-turismo-comercio"
+  ],
+  "titular": "Incentivar empresas de sectores estratégicos y eliminar incentivos al sector turístico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0048",
+  "subtema": "eco-turismo-comercio",
+  "otros": [],
+  "titular": "Proteger el pequeño comercio y controlar los precios del alquiler comercial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0049",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-autonomos-pymes"
+  ],
+  "titular": "Fondo de capital público copropietario de empresas en sectores estratégicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0050",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-publico-banca"
+  ],
+  "titular": "Fondo de inversión público que canalice el ahorro familiar a empresas productivas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0051",
+  "subtema": "trab-empleo",
+  "otros": [],
+  "titular": "Más recursos para políticas activas de empleo y reconversión de trabajadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0052",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Destinar los sobrantes de financiación estatal a la diversificación económica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0053",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Defender el corredor mediterráneo para la industria balear y su conexión europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0054",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Reservas de pesca exclusivas para los pescadores isleños",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0055",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Aumentar la cuota de pesca del atún para la flota balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0056",
+  "subtema": "rural-agro",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Compensar los costes de la insularidad al campo con el REIB y la PAC",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0057",
+  "subtema": "rural-agro",
+  "otros": [
+   "clima"
+  ],
+  "titular": "Apoyar al campo y la pesca en la adaptación al cambio climático",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0058",
+  "subtema": "rural-agro",
+  "otros": [
+   "naturaleza"
+  ],
+  "titular": "Ayudas a agricultores y ganaderos por los beneficios ambientales que generan",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0059",
+  "subtema": "rural-agro",
+  "otros": [
+   "imp-iva-indirectos"
+  ],
+  "titular": "Equiparar el gasóleo agrícola y pesquero al de otros territorios no peninsulares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0060",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Ayudas al valor añadido agrario y pesquero, con énfasis en las cooperativas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0061",
+  "subtema": "rural-agro",
+  "otros": [
+   "inst-local"
+  ],
+  "titular": "Revertir Mercapalma al Ayuntamiento de Palma y apoyar a los pequeños productores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0062",
+  "subtema": "ener-modelo",
+  "otros": [],
+  "titular": "Régimen económico de renovables para Baleares, sobre cubiertas y espacios antropizados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0063",
+  "subtema": "ener-modelo",
+  "otros": [
+   "clima"
+  ],
+  "titular": "Reducir progresivamente los combustibles fósiles en las centrales térmicas de Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0064",
+  "subtema": "ener-modelo",
+  "otros": [
+   "naturaleza"
+  ],
+  "titular": "Ajustar las renovables a cada isla y evaluar rigurosamente la eólica marina",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0065",
+  "subtema": "ener-modelo",
+  "otros": [],
+  "titular": "Segunda interconexión eléctrica de Mallorca con Menorca y con Ibiza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0066",
+  "subtema": "ener-modelo",
+  "otros": [],
+  "titular": "Modelo energético descentralizado, con autoconsumo compartido y comunidades energéticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0067",
+  "subtema": "vivienda-suelo-construccion",
+  "otros": [],
+  "titular": "Plan de adecuación y eficiencia energética de viviendas contra el calor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0068",
+  "subtema": "inst-financiacion-autonomica",
+  "otros": [],
+  "titular": "Nuevo modelo de financiación con ordinalidad y condonación de deuda por infrafinanciación",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-autonomica",
+    "posicion": "si"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0069",
+  "subtema": "rural-despoblacion",
+  "otros": [
+   "inst-financiacion-autonomica"
+  ],
+  "titular": "Cumplir y mejorar el Régimen Especial balear, con carácter indefinido",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0070",
+  "subtema": "inst-financiacion-autonomica",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Financiación e inversiones que compensen la doble y triple insularidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0071",
+  "subtema": "agua",
+  "otros": [
+   "infra-inversion-territorial"
+  ],
+  "titular": "Plan estatal de inversiones para la disponibilidad y calidad del agua balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0072",
+  "subtema": "inst-local",
+  "otros": [],
+  "titular": "Financiación local estable y más participación municipal en los tributos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0073",
+  "subtema": "infra-inversion-territorial",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Incluir la insularidad en el reparto de los fondos europeos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0074",
+  "subtema": "inst-local",
+  "otros": [
+   "trab-empleo-publico"
+  ],
+  "titular": "Que el Estado asuma el plus de insularidad de ayuntamientos y consejos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0075",
+  "subtema": "rural-despoblacion",
+  "otros": [],
+  "titular": "Mesa bilateral para adaptar a las islas las ayudas estatales en crisis",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0076",
+  "subtema": "trab-empleo-publico",
+  "otros": [],
+  "titular": "Cubrir las vacantes estatales en Baleares y reforzar el complemento de residencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0077",
+  "subtema": "inst-administracion",
+  "otros": [
+   "seg-justicia"
+  ],
+  "titular": "Nuevos juzgados en Formentera, Ciutadella y Palma y centro postal en Menorca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0078",
+  "subtema": "san-sexual-reproductiva",
+  "otros": [
+   "fam-natalidad"
+  ],
+  "titular": "Ampliar la protección por duelo perinatal e inscribir la pérdida gestacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0079",
+  "subtema": "fam-dependencia",
+  "otros": [],
+  "titular": "Elevar la inversión en dependencia al 1,7 % del PIB en 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0080",
+  "subtema": "edu-modelo",
+  "otros": [],
+  "titular": "Revisar las transferencias en educación para que cubran su coste real",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0081",
+  "subtema": "edu-infantil",
+  "otros": [],
+  "titular": "Financiación estatal para universalizar la educación de 0 a 3 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0082",
+  "subtema": "edu-escuela",
+  "otros": [],
+  "titular": "Eliminar progresivamente los conciertos educativos y prohibir las cuotas obligatorias",
+  "ejes": [
+   {
+    "eje": "eje-concertada",
+    "posicion": "reducir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0083",
+  "subtema": "edu-becas",
+  "otros": [
+   "edu-universidad"
+  ],
+  "titular": "Complemento de insularidad en las becas estatales para universitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0084",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Universidades públicas al 1,5 % del PIB, sin fondos públicos para las privadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0085",
+  "subtema": "edu-universidad",
+  "otros": [
+   "eco-innovacion",
+   "inst-territorial"
+  ],
+  "titular": "Transferir la UNED, los centros del CSIC y las becas a Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0086",
+  "subtema": "san-modelo",
+  "otros": [
+   "san-profesionales"
+  ],
+  "titular": "Más financiación sanitaria, complementos por insularidad y fidelización del personal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0087",
+  "subtema": "san-modelo",
+  "otros": [],
+  "titular": "Incluir la población flotante en el Fondo de Cohesión y la financiación sanitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0088",
+  "subtema": "san-listas-espera",
+  "otros": [],
+  "titular": "Garantizar especialidades básicas en los hospitales de Menorca, Ibiza y Formentera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0089",
+  "subtema": "san-listas-espera",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Compensar el desplazamiento y alojamiento de pacientes y acompañantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0090",
+  "subtema": "san-mental",
+  "otros": [],
+  "titular": "Salud mental como derecho universal y 10 profesionales por 100.000 habitantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0091",
+  "subtema": "fam-dependencia",
+  "otros": [],
+  "titular": "Inversión en dependencia del 1,7 % del PIB y copago máximo del 30 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0092",
+  "subtema": "fam-dependencia",
+  "otros": [],
+  "titular": "Duplicar la ayuda a domicilio y reconocer el derecho al relevo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0093",
+  "subtema": "fam-pobreza",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Traspasar el IMV a las comunidades y adaptarlo al coste de la vida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0094",
+  "subtema": "fam-pobreza",
+  "otros": [
+   "fam-juventud"
+  ],
+  "titular": "Conceder el IMV de oficio y ampliarlo a jóvenes de 18 a 30",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0095",
+  "subtema": "fam-pobreza",
+  "otros": [],
+  "titular": "Reformar el IMV como complemento salarial para erradicar la pobreza severa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0096",
+  "subtema": "igu-mujeres",
+  "otros": [
+   "igu-violencia"
+  ],
+  "titular": "Destinar a igualdad el 5 % del presupuesto y blindar el Pacto de Estado",
+  "ejes": [
+   {
+    "eje": "eje-violencia-genero",
+    "posicion": "mantener-reforzar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0097",
+  "subtema": "igu-violencia",
+  "otros": [
+   "seg-justicia"
+  ],
+  "titular": "Más Juzgados de Violencia sobre la Mujer y dos nuevos centros de crisis",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0098",
+  "subtema": "igu-violencia",
+  "otros": [],
+  "titular": "Ampliar la definición de violencia vicaria y reforzar VioGén",
+  "ejes": [
+   {
+    "eje": "eje-violencia-genero",
+    "posicion": "mantener-reforzar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0099",
+  "subtema": "igu-violencia",
+  "otros": [
+   "seg-penal"
+  ],
+  "titular": "Reformar la ley del «solo sí es sí» con el consentimiento como eje",
+  "ejes": [
+   {
+    "eje": "eje-violencia-genero",
+    "posicion": "mantener-reforzar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0100",
+  "subtema": "igu-vida",
+  "otros": [
+   "san-sexual-reproductiva",
+   "inst-constitucion"
+  ],
+  "titular": "Blindar en la Constitución la ley de salud sexual y el aborto",
+  "ejes": [
+   {
+    "eje": "eje-aborto",
+    "posicion": "blindar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0101",
+  "subtema": "igu-violencia",
+  "otros": [
+   "inm-regularizacion"
+  ],
+  "titular": "Residencia para víctimas de trata sin depender de su colaboración policial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0102",
+  "subtema": "igu-violencia",
+  "otros": [
+   "seg-penal"
+  ],
+  "titular": "Reformar el Código Penal contra la violencia digital machista y por IA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0103",
+  "subtema": "igu-lgtbi",
+  "otros": [],
+  "titular": "Desplegar la Ley Trans y reconocer a las personas no binarias",
+  "ejes": [
+   {
+    "eje": "eje-trans",
+    "posicion": "desplegar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0104",
+  "subtema": "fam-juventud",
+  "otros": [
+   "inst-constitucion"
+  ],
+  "titular": "Derecho a votar y a ser elegido desde los 16 años",
+  "ejes": [
+   {
+    "eje": "eje-voto16",
+    "posicion": "si"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0105",
+  "subtema": "edu-fp",
+  "otros": [
+   "trab-empleo"
+  ],
+  "titular": "Reforzar la FP, la formación dual y la inserción laboral juvenil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0106",
+  "subtema": "trab-empleo",
+  "otros": [
+   "fam-juventud"
+  ],
+  "titular": "Programas de cualificación para jóvenes y prácticas siempre remuneradas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0107",
+  "subtema": "fam-juventud",
+  "otros": [],
+  "titular": "Programas de retorno para los jóvenes formados fuera de Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0108",
+  "subtema": "vivienda-alquiler",
+  "otros": [
+   "imp-irpf"
+  ],
+  "titular": "Deducir hasta 1.000 € del IRPF a menores de 35 años en alquiler",
+  "ejes": [
+   {
+    "eje": "eje-irpf",
+    "posicion": "bajar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0109",
+  "subtema": "san-mental",
+  "otros": [
+   "fam-juventud"
+  ],
+  "titular": "Reforzar la prevención del suicidio, las plazas PIR y los profesionales en escuelas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0110",
+  "subtema": "dig-plataformas",
+  "otros": [
+   "edu-escuela"
+  ],
+  "titular": "Prohibir redes a menores de 16 sin verificar edad y limitar pantallas escolares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0111",
+  "subtema": "naturaleza",
+  "otros": [],
+  "titular": "Vigilancia efectiva del mar Balear y reducción de impactos ambientales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0112",
+  "subtema": "naturaleza",
+  "otros": [
+   "clima",
+   "agua"
+  ],
+  "titular": "Financiación suficiente para el medio ambiente y los espacios protegidos de Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0113",
+  "subtema": "naturaleza",
+  "otros": [],
+  "titular": "Crear nuevas reservas marinas y un parque nacional en el canal de Mallorca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0114",
+  "subtema": "naturaleza",
+  "otros": [],
+  "titular": "Asegurar la vigilancia y gestión de los espacios marinos protegidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0115",
+  "subtema": "naturaleza",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Transferir a Baleares los terrenos de Defensa con interés ambiental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0116",
+  "subtema": "naturaleza",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Pacto por el Mar entre el Estado y Baleares, con financiación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0117",
+  "subtema": "residuos",
+  "otros": [],
+  "titular": "Financiación estatal para trasladar los residuos de Formentera a Ibiza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0118",
+  "subtema": "naturaleza",
+  "otros": [
+   "clima"
+  ],
+  "titular": "Programa estatal de adaptación de la costa al cambio climático",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0119",
+  "subtema": "eco-consumo-precios",
+  "otros": [
+   "eco-autonomos-pymes"
+  ],
+  "titular": "Consumo responsable, decrecimiento, comercio justo y compra pública responsable",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0120",
+  "subtema": "inst-territorial",
+  "otros": [
+   "seg-justicia",
+   "seg-policia"
+  ],
+  "titular": "Reclamar las competencias de justicia, gestión penitenciaria e inmigración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0121",
+  "subtema": "inst-territorial",
+  "otros": [
+   "inst-constitucion"
+  ],
+  "titular": "Plurinacionalidad confederal, derecho a la autodeterminación y república feminista",
+  "ejes": [
+   {
+    "eje": "eje-territorial",
+    "posicion": "federal"
+   },
+   {
+    "eje": "eje-territorial",
+    "posicion": "autodeterminacion"
+   },
+   {
+    "eje": "eje-jefatura",
+    "posicion": "republica"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0122",
+  "subtema": "inst-territorial",
+  "otros": [
+   "deporte"
+  ],
+  "titular": "Transferir inmuebles de Defensa y de la Seguridad Social para uso social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0123",
+  "subtema": "edu-lenguas",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Promover la oficialidad del catalán en la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0124",
+  "subtema": "edu-lenguas",
+  "otros": [
+   "inst-administracion",
+   "trab-empleo-publico"
+  ],
+  "titular": "Ley de lenguas para relacionarse en catalán con la Administración del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0125",
+  "subtema": "edu-lenguas",
+  "otros": [
+   "eco-consumo-precios"
+  ],
+  "titular": "Derecho a recibir en catalán contratos, facturas y atención al cliente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0126",
+  "subtema": "edu-lenguas",
+  "otros": [],
+  "titular": "Ampliar el uso del catalán en el Senado y los órganos constitucionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0127",
+  "subtema": "edu-lenguas",
+  "otros": [],
+  "titular": "Programa para aprender catalán en la empresa privada en horario laboral",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0128",
+  "subtema": "edu-lenguas",
+  "otros": [
+   "cultura"
+  ],
+  "titular": "Inversión en lengua catalana proporcional a la destinada a la castellana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0129",
+  "subtema": "inst-medios",
+  "otros": [
+   "edu-lenguas"
+  ],
+  "titular": "Ampliar las emisiones de RTVE en catalán y llevar 2Cat a Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0130",
+  "subtema": "inst-medios",
+  "otros": [
+   "edu-lenguas"
+  ],
+  "titular": "Facilitar la recepción recíproca de los medios públicos de habla catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0131",
+  "subtema": "inst-medios",
+  "otros": [
+   "edu-lenguas",
+   "cultura"
+  ],
+  "titular": "Asegurar la presencia del catalán en televisiones, radios y plataformas audiovisuales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0132",
+  "subtema": "cultura",
+  "otros": [],
+  "titular": "Más inversión en patrimonio cultural y financiación estable para la Menorca Talayótica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0133",
+  "subtema": "cultura",
+  "otros": [],
+  "titular": "Garantizar la apertura del Museo Arqueológico de Ibiza con recursos suficientes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0134",
+  "subtema": "cultura",
+  "otros": [],
+  "titular": "Promover el retorno del patrimonio histórico balear depositado fuera de las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0135",
+  "subtema": "cultura",
+  "otros": [
+   "edu-lenguas"
+  ],
+  "titular": "Incorporar la insularidad a las políticas culturales y apoyar el catalán",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0136",
+  "subtema": "igu-libertades",
+  "otros": [],
+  "titular": "Derogar la ley mordaza y democratizar los cuerpos policiales y la justicia",
+  "ejes": [
+   {
+    "eje": "eje-mordaza",
+    "posicion": "derogar-sustituir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0137",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Elaborar una ley de integridad pública contra la ocultación del poder económico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0138",
+  "subtema": "igu-laicidad",
+  "otros": [],
+  "titular": "Revisar los Acuerdos de 1979 con la Santa Sede y otras confesiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0139",
+  "subtema": "igu-memoria",
+  "otros": [],
+  "titular": "Acabar con los vestigios de la dictadura franquista en Maó y Palma",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0140",
+  "subtema": "igu-memoria",
+  "otros": [],
+  "titular": "Devolver a los herederos los bienes requisados durante la guerra civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0141",
+  "subtema": "igu-memoria",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Transferir a Baleares espacios de memoria democrática como el fortín de Illetes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0142",
+  "subtema": "igu-racismo",
+  "otros": [
+   "inm-regularizacion"
+  ],
+  "titular": "Ley integral contra el racismo y más medios para la oficina de extranjería",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0143",
+  "subtema": "inm-fronteras",
+  "otros": [
+   "inm-asilo"
+  ],
+  "titular": "Reconocer la ruta Argelia-Baleares, reforzar Salvamento Marítimo y garantizar la acogida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0144",
+  "subtema": "inm-integracion",
+  "otros": [],
+  "titular": "Empadronamiento flexible, cuentas bancarias garantizadas y homologación ágil de títulos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0145",
+  "subtema": "inm-asilo",
+  "otros": [
+   "inm-regularizacion"
+  ],
+  "titular": "Aplicar con garantías el Pacto Europeo de Migración y proteger al menor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0146",
+  "subtema": "imp-irpf",
+  "otros": [],
+  "titular": "Suprimir la «ley Beckham»",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0147",
+  "subtema": "inm-integracion",
+  "otros": [],
+  "titular": "Sufragio activo y pasivo de las personas migrantes en las municipales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0148",
+  "subtema": "ext-politica",
+  "otros": [
+   "seg-emergencias"
+  ],
+  "titular": "Priorizar la Vecindad Sur y crear una Fuerza Mediterránea de protección civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0149",
+  "subtema": "seg-defensa",
+  "otros": [],
+  "titular": "Reducir el gasto militar, rechazar el 5 % y salir de la OTAN",
+  "ejes": [
+   {
+    "eje": "eje-defensa",
+    "posicion": "contener"
+   },
+   {
+    "eje": "eje-otan",
+    "posicion": "salir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0150",
+  "subtema": "ext-conflictos",
+  "otros": [],
+  "titular": "Embargo integral de armas a Israel y suspender el Acuerdo de Asociación",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Embargo de armas y ruptura de relaciones con Israel? → sí, embargo y suspender el Acuerdo de Asociación UE-Israel"
+ },
+ {
+  "id": "arames-0151",
+  "subtema": "ext-conflictos",
+  "otros": [],
+  "titular": "Apoyar la autodeterminación del Sáhara Occidental y retirar el apoyo al plan marroquí",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Sáhara Occidental: plan de autonomía marroquí o referéndum de autodeterminación? → retirar el apoyo al plan marroquí y referéndum"
+ },
+ {
+  "id": "arames-0152",
+  "subtema": "ext-conflictos",
+  "otros": [
+   "ext-politica"
+  ],
+  "titular": "Papel activo de Exteriores en la resolución de conflictos y la paz",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0153",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Destinar el 0,7 % del PIB a cooperación internacional transformadora",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0154",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Educación para la transformación social con enfoque feminista, ecosocial y decolonial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0155",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Priorizar en cooperación a las ONGD y organizaciones del Sur Global",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0156",
+  "subtema": "ext-cooperacion",
+  "otros": [
+   "inst-local"
+  ],
+  "titular": "Facilitar la cooperación descentralizada y eliminar las trabas de la LRSAL",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0157",
+  "subtema": "animales",
+  "otros": [
+   "rural-tradiciones"
+  ],
+  "titular": "Erradicar la tauromaquia, derogar la Ley 18/2013 y eliminar sus subvenciones",
+  "ejes": [
+   {
+    "eje": "eje-tauromaquia",
+    "posicion": "retirar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0158",
+  "subtema": "animales",
+  "otros": [],
+  "titular": "Regular delfinarios y zoológicos y prohibir espectáculos con animales en circos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0159",
+  "subtema": "animales",
+  "otros": [],
+  "titular": "Extender la ley de bienestar a todos los animales y endurecer sanciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "arames-0160",
+  "subtema": "animales",
+  "otros": [
+   "imp-iva-indirectos"
+  ],
+  "titular": "Reducir el IVA veterinario",
+  "ejes": [
+   {
+    "eje": "eje-iva",
+    "posicion": "bajar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "arames-0161",
+  "subtema": "animales",
+  "otros": [
+   "eco-turismo-comercio"
+  ],
+  "titular": "Fin del turismo de explotación animal y sustituir calesas por carruajes eléctricos",
+  "ejes": [],
+  "nota": ""
+ }
+]

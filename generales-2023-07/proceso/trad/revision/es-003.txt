@@ -1,0 +1,80 @@
+# erc-0405: falta de concordancia calcada: el sujeto son los «recortes» (regla 11)
+@@@ erc-0405
+@t
+Pero esta transformación estructural no puede esperar. La ciudadanía necesita medidas paliativas inmediatas para hacer frente a la pérdida de bienestar social y económico que está sufriendo. Hay que reforzar los mecanismos de protección social. Hay que evitar los desahucios sin garantía habitacional, los cortes de suministros básicos o los recortes en servicios esenciales.
+
+Pero para financiar todas estas políticas hace falta una nueva concepción redistributiva y equitativa en el plano fiscal. Es necesario que quienes más tienen contribuyan más al bien común. Hay que luchar contra el fraude fiscal, la evasión de capitales y los paraísos fiscales. Hay que crear impuestos sobre las grandes fortunas, las transacciones financieras o las emisiones de CO2. Hay que evitar recortes en las políticas públicas y derechos de la ciudadanía que nos llevarían a un escenario de regresión, precarización y empobrecimiento.
+
+La crisis de inflación ha provocado una gran presión sobre los precios de los bienes y servicios, reduciendo de manera drástica la capacidad adquisitiva de las familias. El aumento de los costes de producción, las restricciones en la cadena de suministro global y la contención de la demanda han contribuido a esta situación. Esto ha afectado principalmente a las capas más vulnerables de la población, ya que los precios de los alimentos, la energía y otros productos básicos han aumentado, poniendo una carga adicional sobre las economías domésticas.
+@q
+Hay que crear impuestos sobre las grandes fortunas, las transacciones financieras o las emisiones de CO2.
+# erc-0409: falta de concordancia calcada: el sujeto es «la ciudadanía» (regla 11), como «acabe» en erc-0502
+@@@ erc-0409
+@t
+Las grandes empresas que generan beneficios millonarios pagan menos impuestos que las pymes. Del mismo modo, las rentas del capital y especulativas tributan mucho menos que las rentas del trabajo.
+
+El sistema fiscal continúa gravando con más intensidad el trabajo de la ciudadanía que el capital que tenga. Se bonifican los impuestos de patrimonio y sucesiones, incluso para las grandes fortunas, y se permite la ingeniería fiscal que fomenta la elusión del impuesto de sociedades.
+# erc-0434: concordancia corregida a medias: parecía que lo asumido eran los años y no la deuda (regla 11)
+@@@ erc-0434
+@t
+- Exigir al Estado el cumplimiento de la ley de dependencia igualando, como mínimo, la aportación que realizan las comunidades autónomas en esta materia, así como el pago de la deuda histórica de la Dependencia correspondiente a los últimos 10 años, asumida por la Generalitat de Catalunya que correspondía al Estado y que supone 5.700 millones de euros.
+# erc-0478: falta de concordancia calcada con sujeto coordinado (regla 11)
+@@@ erc-0478
+@t
+El deporte y la actividad física son una competencia exclusiva de las comunidades autónomas. A pesar de ello, el Estado siempre ha instrumentalizado la proyección del deporte para imponer su visión del nacionalismo español, coaccionando a las federaciones y deportistas a participar en las selecciones españolas en detrimento de otras, especialmente vascas y catalanas, o boicoteando directamente los intentos de las selecciones catalanas de ser reconocidas internacionalmente. Una españolización que también se aplica a competiciones y acontecimientos deportivos de proyección internacional.
+
+En Cataluña, la política deportiva la decide y la ejecuta el Gobierno de la Generalitat de acuerdo con lo que establece el artículo 134 del EAC y en los últimos años, nuestra acción de gobierno ha puesto en valor el deporte, liderando la transformación hacia el país deportivo que queremos, con igualdad de oportunidades de práctica para todo el mundo, reforzando el protagonismo del deporte femenino y dando apoyo a todos los agentes del sistema deportivo.
+# erc-0533: «Encara més» es «aún más», no «encima»
+@@@ erc-0533
+@t
+Tanto el sector de la banca como el de la energía, son dos sectores que se han ido concentrando progresivamente y que, además, actúan como un oligopolio. Esto comporta que obtengan unos beneficios más relacionados con su poder de mercado que con el servicio que prestan a la ciudadanía.
+
+Aún más, son dos sectores que, para su buen funcionamiento, dependen en última instancia del sector público. Ya sea en la confianza de un rescate por parte del Estado, como pasó en el caso del sector bancario, o bien en la explotación de bienes y recursos públicos, por el sector de la energía.
+
+Por tanto, es imprescindible que garanticemos que estos sectores oligopolísticos y con tendencia a la captura regulatoria no solo socialicen los costes, sino que compartan los beneficios. Y, además, que estos se destinen a compensar las externalidades negativas de su actividad económica.
+
+Por este motivo, Esquerra apuesta por convertir los impuestos extraordinarios a la banca y las empresas energéticas en figuras permanentes y que, consecuentemente, un 50 % de lo recaudado se transfiera directamente a las comunidades autónomas, atendiendo a que son las principales responsables del gasto social.
+@q
+Esquerra apuesta por convertir los impuestos extraordinarios a la banca y las empresas energéticas en figuras permanentes
+# erc-0535: falta de concordancia calcada con sujeto coordinado (regla 11)
+@@@ erc-0535
+@t
+El fraude fiscal y la elusión fiscal en el Estado español superan los 70.000 MEUR anuales, casi el doble del presupuesto de la Generalitat de Catalunya. Este fraude atenta contra la equidad del sistema fiscal y reduce de manera drástica la financiación del Estado de Bienestar. Por eso, desde Esquerra Republicana continuaremos impulsando medidas para acabar con estas prácticas que ejercen grandes empresas y fortunas con medidas como incrementar la dotación de recursos humanos destinados a la lucha contra el fraude y elusión fiscal, mejorar los sistemas informáticos avanzados que permitan el cruce de grandes bases de datos y mediante mecanismos que impiden la contratación pública a empresas que operan en paraísos fiscales, por ellas mismas o sus filiales.
+
+Y también impulsaremos otras medidas para garantizar una fiscalidad justa y de progreso, como:
+# erc-0541: falta de concordancia calcada: se refiere a «proporción» (regla 11)
+@@@ erc-0541
+@t
+- Exigir que la recaudación de la parte proporcional de los nuevos impuestos a las entidades financieras y a las empresas energéticas sea efectuada por la Generalitat de Catalunya. Se trata de una medida que ayudaría a acabar con el proceso de desequilibrio vertical de los últimos años, que ha provocado que los ingresos de la administración estatal aumenten en proporción muy superior a la de las CCAA.
+# erc-0555: falta de concordancia calcada: el sujeto son los «conocimientos» (regla 11)
+@@@ erc-0555
+@t
+El desequilibrio territorial, que hace años que afecta al país, se debe a que las nuevas generaciones se forman en conocimientos que, en el desarrollo de su proyecto profesional, les llevan a vivir y a trabajar en la ciudad y, por tanto, a que se marchen de las zonas rurales de origen. Este hecho tiene una repercusión directa en el relevo generacional del sector primario ya que se ve afectado por esta marcha de jóvenes.
+
+Pero hay otras causas que dependen exclusivamente de la actividad del sector primario. Por un lado, la dificultad para acceder a la tierra, ya sea a causa de los precios provocados, en parte, por la aparición de capitales inversores que acaparan este recurso básico y que dificulta el dimensionamiento de las empresas familiares agrarias, arraigadas en el territorio y que forman parte de la historia del país. Un dimensionamiento que les debe permitir seguir produciendo alimentos de calidad, sanos, buenos y seguros, asegurar su seguridad alimentaria y compitiendo en un mercado global, cumpliendo, además, con todos los requerimientos que piden los diferentes niveles de la administración.
+# erc-0557: «que asseguren» es indicativo en catalán (el subjuntivo sería «assegurin»): se afirma, no se desea
+@@@ erc-0557
+@t
+El futuro del sector agrario pasa por ser sostenible desde el punto de vista económico, ambiental y social. La sostenibilidad desde el punto de vista económico tiene su base en la competitividad, para poder operar en un mercado globalizado y en su rentabilidad para garantizar la continuidad, en el futuro, de unas empresas, muchas de base familiar, que aseguran una producción de alimentos seguros y de calidad, con el objetivo de alcanzar el máximo nivel de soberanía alimentaria.
+
+La sostenibilidad desde el punto de vista ambiental ligada a trabajar una utilización de los recursos de manera respetuosa con el entorno y el medio, de manera que el efecto sobre estos sea lo más neutro posible, y que le debe permitir contribuir a la adaptación, de nuestro país, a la situación de cambio climático. La sostenibilidad social se basa en asegurar la base familiar de las empresas agrarias, que son las que están ligadas al territorio y aseguran el respeto, la gestión y el equilibrio territorial y la consolidación de población en el territorio.
+# erc-0572: «que afecten» es indicativo en catalán (el subjuntivo sería «afectin»)
+@@@ erc-0572
+@t
+- Pedir intervenir directamente en la gestión de la cuenca del Segre, para poder tomar las decisiones necesarias. Decisiones que afectan directamente a las empresas catalanas. Esta gestión incluye la capacidad de decidir sobre el potencial excedente de agua generado con la modernización del Urgell.
+# erc-0577: «varietats de vinya» son variedades de vid (la planta), no de viña (el terreno)
+@@@ erc-0577
+@t
+- Creación de un centro de caracterización e identificación de variedades de vid en Cataluña.
+# erc-0578: «varietats de vinya» son variedades de vid (la planta), no de viña (el terreno)
+@@@ erc-0578
+@t
+- Modificación del mecanismo de experimentación en variedades experimentales de vid.
+# erc-0579: falta de concordancia calcada con sujeto coordinado (regla 11)
+@@@ erc-0579
+@t
+Unas de las grandes perjudicadas por la crisis fueron las pequeñas y medianas empresas, que fueron excluidas del acceso al crédito, tanto de la banca privada como del mismo ICO.
+
+El Estado español lejos de garantizar la competitividad de las pymes y ayudarlas a desarrollarse, ha aplicado sistemáticamente políticas que nos han llevado a un escenario de agravio comparativo de las pymes respecto a las grandes empresas del IBEX35. Especialmente grave en el caso catalán, en tanto que las pequeñas y medianas empresas son la base del tejido productivo de Cataluña, ya que suponen el 99,8 % del total de empresas y el 69,9 % del empleo.
+
+La concentración empresarial y situaciones de dominio del mercado producidas en los últimos años, sin las medidas de protección y regulación necesarias, han comportado una situación de desigualdad de condiciones a la hora de operar en el mercado entre las grandes empresas y las pymes.

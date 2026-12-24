@@ -1,0 +1,41 @@
+# bng-0238: concordancia: el sujeto solo puede ser el plural «infraestructuras y servicios» (regla 11)
+@@@ bng-0238
+@t
+Las políticas de transporte del futuro pasan, necesariamente, por una apuesta decidida por el transporte ferroviario, pues este permite una movilidad sostenible, eficaz y eficiente al tiempo que facilita una transición climática que garantiza la cohesión social. Por todo esto, es preciso dotar a Galicia de unas infraestructuras y servicios ferroviarios adecuados que pasen por:
+# ecp-0014: «de» sobrante del original, error gramatical con el sentido claro (regla 11)
+@@@ ecp-0014
+@t
+- Crear una moratoria (moratorias en situaciones de vulnerabilidad), especialmente los bancos que han sido rescatados.
+ - Someter a los bancos privados a una estricta regulación para evitar que excedan un cierto volumen, limitando sus actividades especulativas y separando la banca comercial de la banca de inversión.
+ - Reinstaurar las limitaciones tradicionales de la actividad bancaria, como son la separación entre banca comercial y banca de inversión, la prohibición de dar crédito a la bolsa y la obligación de consolidar en el balance todas las sociedades satélites (SIV).
+ - Prohibir en la bolsa las prácticas que de siempre se sabe que son nocivas (venta a crédito, compra a crédito, etc.) y las inventadas recientemente, como los productos derivados y los sintéticos.
+ - Establecer tasas que graven fuertemente las operaciones sin periodo de maduración y especialmente las relacionadas con el mercado intradía en la bolsa.
+ - Impulsar la existencia de muchas licencias bancarias en manos de bancos pequeños que compitan entre ellos y que en caso de incumplimiento normativo puedan ser cerrados sin causar riesgo sistémico.
+# ecp-0021: verbo sin sujeto en el original; arreglo mínimo con el sentido claro (regla 11)
+@@@ ecp-0021
+@t
+- Establecer por ley que, independientemente de las reglas de gasto y equilibrio financiero y respetando las competencias de todas las administraciones, se prohíba reducir el importe total anual del gasto en salud, en cuidados y en servicios sociales.
+# ecp-0031: calco: «que per la seva fabricació» es la relativa «para cuya fabricación»; «por su fabricación» sonaba a causa
+@@@ ecp-0031
+@t
+- Aumentar la carga impositiva sobre la venta de productos industriales para cuya fabricación no se pueda demostrar la utilización de un porcentaje por determinar de materias primas recuperadas en su proceso de fabricación.
+# ecp-0043: «porten» es indicativo, no subjuntivo
+@@@ ecp-0043
+@t
+- Mantener las limitaciones a la instalación de equipamientos comerciales fuera de la trama urbana consolidada (TUC) y controlar las operaciones urbanísticas de gran magnitud que llevan aparejadas actuaciones comerciales siguiendo este modelo.
+# ecp-0056: calco: «d'altres» es «otros»; el «de» cambiaba la relación (se coordinan con la AEAT y con otros organismos)
+@@@ ecp-0056
+@t
+- Incrementar fuertemente los efectivos humanos y los recursos técnicos y legales de la Agencia Estatal de Administración Tributaria y de los órganos autonómicos equivalentes con el fin de perseguir el fraude fiscal y la economía sumergida. Las agencias y las inspecciones tributarias autonómicas deberán trabajar coordinadamente con la Agencia Estatal de Administración Tributaria y otros organismos de fuera de España para cooperar en la lucha contra el fraude fiscal y luchar contra la evasión fiscal. Con el objetivo de reducir un 30 % el fraude fiscal, cuya consecución permitiría obtener alrededor de 27.000 millones de euros si consideramos el fraude fiscal de 90.000 millones de euros estimado en España para 2013.
+# ecp-0118: calco: «les mateixes administracions» es «las propias administraciones»
+@@@ ecp-0118
+@t
+Consideramos el despliegue de infraestructuras de telecomunicaciones desde el sector público para la ciudadanía, las empresas y las propias administraciones, como la mejor garantía para poder disponer de nuevos servicios, de calidad, a precios competitivos y en todo el país. Es la garantía de que estas infraestructuras sean de propiedad pública y ofrezcan un servicio público.
+
+Por tanto:
+# ecp-0129: «reequilibrar… y fortaleciendo» es agramatical; infinitivo dependiente de «han permitido» (regla 11)
+@@@ ecp-0129
+@t
+El Gobierno de Coalición, con el Ministerio de Trabajo al frente, ha iniciado reformas legales que han permitido reequilibrar las relaciones laborales, la capacidad de imposición unilateral de las empresas, y fortalecer el sistema de negociación colectiva. Pero hay que seguir profundizando este cambio en el modelo de relaciones laborales en el estado español. Con el fin de hacerlo posible proponemos:
+@q
+Pero hay que seguir profundizando este cambio en el modelo de relaciones laborales en el estado español

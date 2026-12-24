@@ -1,0 +1,30 @@
+# erc-0020: «fent veure» es aparentar algo falso; «haciendo ver» en castellano es mostrar (falso amigo)
+@@@ erc-0020
+@t
+El rey cobra casi 8,5 millones de euros al año, lo que significa que cobra más de 23.000 euros al día, es decir, cobra en un día más que un mileurista en todo el año y en cinco días más que el mismo presidente del gobierno español (90.010 euros anuales). El régimen intenta confundir a la ciudadanía haciendo creer que este gasto es para sostener todas las responsabilidades del jefe de estado y toda la casa real. Esto no es cierto, ya que se incorporan otras partidas presupuestarias en otros ministerios dedicadas a sostener la actividad y las funciones del jefe de estado y al mantenimiento de su infraestructura. Sea como sea, entre la asignación constitucional y otros posibles negocios opacos, la revista Forbes sitúa a Juan Carlos de Borbón como una de las mayores fortunas mundiales, una fortuna que cifra en unos 2.000 millones de euros. Durante la última legislatura, el Gobierno PSOE-UP ha incrementado el salario del rey en más de medio millón de euros.
+# erc-0076: impersonal con «a»: el verbo va en singular
+@@@ erc-0076
+@t
+La República Catalana debe ser sinónimo de respeto absoluto a los derechos fundamentales, así como un país referente con la máxima calidad democrática. En este sentido, la Constitución Catalana y la legislación consiguiente debe garantizar estos fundamentos de derechos y libertades.
+
+Esto se concreta también en la separación de poderes, como es deseable y debería ser realidad en todas partes. También en la garantía de que ninguna persona puede ser perseguida ni mucho menos criminalizada por sus ideas democráticas. De hecho, los cambios de criterios del Departamento de Interior para dejar de aplicar en Cataluña la ley mordaza, por la que se deja de multar a aquellas personas que se manifiestan pacíficamente, es un buen ejemplo de la dirección en la que queremos caminar, a partir de la cual se priorizan los derechos como el de la libertad de expresión o de manifestación.
+
+El país que queremos construir está alineado con las directrices de los principales organismos referentes en defensa de los Derechos Humanos, y reposa sobre el firme convencimiento de que solo con una ciudadanía libre, empoderada, crítica y formada, se podrá garantizar la libertad colectiva.
+# erc-0099: «hasta a trece» se lee como «incluso a trece»; es un máximo («fins a tretze»)
+@@@ erc-0099
+@t
+La involución del sistema judicial español queda patente ante las continuas advertencias de instituciones y tribunales europeos e internacionales (ONU, Consejo de Europa, Comisión Europea, TEDH...) que alertan de la falta de independencia del poder judicial y de vulneración de derechos fundamentales.
+
+Según la Constitución española, todo el mundo es igual ante la ley, pero a la hora de la verdad el derecho se aplica de forma discrecional, tanto por razón de renta de los afectados como por razones ideológicas.
+
+De la misma manera, los tribunales y juzgados no actúan igual si se atenta contra principios considerados como primarios de la nación española, como es el caso de la unidad territorial. Este es el meollo del sistema judicial, que no duda en aplicar medidas preventivas y penas desproporcionadas para mantener la indisolubilidad de España y garantizar el estado constitucional por encima de cualquier otro principio.
+
+Casos como el de las presas y presos políticos independentistas, el caso de Dani Gallardo, represaliado por las protestas contra la sentencia del TS en Madrid o de los ocho chicos de Alsasua, condenados a hasta trece años de cárcel por una pelea de bar con dos guardias civiles que fueron acusados de terrorismo por la fiscalía son un claro ejemplo de medidas de venganza y que, lejos de actuar con justicia, denotan la falta de voluntad de reconciliación por parte del estado español.
+# erc-0139: calco de la dislocación catalana («N’hi ha d’altres, d’estafes»), que no se entiende en castellano
+@@@ erc-0139
+@t
+Estafas como el rescate de las autopistas radiales de Madrid ejemplifican a la perfección la naturaleza del Estado. Unas autopistas tan innecesarias desde una perspectiva social como lo demuestra el hecho de que haya nueve que ya han quebrado y que hayan tenido que ser rescatadas con dinero público. Hay numerosas evidencias de que no se hicieron para satisfacer el interés general, sino a unas empresas concesionarias determinadas. Unas empresas vinculadas con tramas de corrupción y que ofrecían donaciones a partidos al mismo tiempo que recibían adjudicación de obras. Hay otras estafas, como la del Castor, un proyecto que inicialmente tenía que costar 500 millones y que ha acabado costando más de 5.000, que ha tenido que pagar la ciudadanía. Más allá de la indemnización que ya ha cobrado Florentino Pérez a pesar del gran fracaso del proyecto y de que no ha habido una fiscalización pública del dinero invertido, es importante esclarecer cuál es el motivo por el que se autoriza un proyecto mastodóntico que no responde a una demanda específica de consumo, sino a previsiones que nunca se han alcanzado.
+# erc-0157: calco de «a fi i a efecte de»
+@@@ erc-0157
+@t
+Más recientemente, se constituyó otra comisión de investigación a fin de esclarecer la implicación de diversos mandos policiales y responsables políticos en la denominada “Operación Cataluña”, en especial por la derivada que se hizo pública hace un tiempo que vinculaba estas irregularidades destinadas a calumniar y perseguir a líderes independentistas catalanes con una intromisión en la soberanía del Principado de Andorra y que, presuntamente, acabó causando el cierre de una de las principales entidades bancarias del país. Este asunto está judicializado hasta el punto de que, desde Andorra, se ha imputado al expresidente del gobierno español Mariano Rajoy. La disolución prematura de las Cortes españolas no ha permitido finalizar los trabajos de esta comisión.

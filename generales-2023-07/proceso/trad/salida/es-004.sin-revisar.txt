@@ -1,0 +1,840 @@
+@@@ erc-0590
+@t
+- Exigir al Estado el cumplimiento de la inversión pendiente en las infraestructuras necesarias para la movilidad y la conectividad para el desarrollo empresarial:
+ - a) Construcción del corredor mediterráneo de mercancías para el País Valenciano y Cataluña.
+ - b) Impulsar las interconexiones de ferrocarril a los puertos y aeropuertos.
+ - c) Corregir el déficit de inversiones en Rodalies.
+@@@ erc-0591
+@t
+- Revocar la reforma eléctrica española para eliminar el impuesto al autoconsumo e instaurar un sistema de primas razonables a las energías renovables.
+@@@ erc-0592
+@t
+- Incrementar los instrumentos de inversión y conversión pública en empresas deeptech, basadas en descubrimientos científicos y tecnológicos punteros, en los que Cataluña y el País Valenciano destacan gracias a la potente red de instituciones científicas y tecnológicas.
+@@@ erc-0593
+@t
+- Exigir una mayor participación de la Generalitat de Catalunya en la ordenación de los procesos de reindustrialización. Las competencias en industria son exclusivas y, por lo tanto, la acción de la administración catalana no puede quedar debilitada.
+@@@ erc-0594
+@t
+- Aumentar los recursos para la formación profesional en línea con las nuevas revoluciones industriales, la digitalización, la ciberseguridad y la electrificación del transporte. También apostar por el reciclaje profesional y la adquisición de nuevas competencias profesionales.
+@@@ erc-0595
+@t
+- Apostar por la digitalización del sector industrial y empresarial, impulsando nuevos sectores económicos a la vez que se apoyen los procesos de transformación digital de las empresas ya existentes.
+@@@ erc-0596
+@t
+- Fomentar la inversión en las mejores técnicas disponibles para aumentar la competitividad del sector industrial, a la vez que contribuir a alcanzar los objetivos en materia de transición energética de más eficiencia y menores emisiones. Fomentar la cogeneración y el agua regenerada para paliar los efectos de la crisis energética y la sequía.
+@@@ erc-0597
+@t
+- Establecer un marco jurídico y normativo para un buen desarrollo de una red de infraestructuras de puntos de recarga de vehículos eléctricos y de hidrógeno, alineados con los objetivos de la Unión Europea.
+@@@ erc-0598
+@t
+- Facilitar la transición verde de las pymes, adaptando la regulación a su singularidad.
+@@@ erc-0599
+@t
+- Exigir al Estado una gestión de los fondos europeos de recuperación Next Generation UE más descentralizada y adaptada a las necesidades de los territorios. Asimismo, garantizar que el Estado corrija las ineficiencias en el mecanismo de distribución de los fondos para no perder el potencial transformador de estos recursos y asegurar su acceso a las pymes
+@@@ erc-0600
+@t
+- Implementar un régimen sancionador que desincentive la morosidad empresarial entre las grandes empresas y las pymes y trabajadores autónomos. La morosidad no puede ser una herramienta financiera al margen de la libre competencia que asfixie económicamente a las pymes, impida su crecimiento y llegue a poner en peligro su viabilidad.
+@@@ erc-0601
+@t
+- Incentivar el emprendimiento femenino para eliminar el techo de cristal y la brecha de género en el ecosistema empresarial.
+@@@ erc-0602
+@t
+- Garantizar la segunda oportunidad a los empresarios y empresarias.
+@@@ erc-0603
+@t
+- Reclamar el pleno reconocimiento de la banca pública de Cataluña para garantizar el acceso al crédito de las pymes
+@q
+Reclamar el pleno reconocimiento de la banca pública de Cataluña para garantizar el acceso al crédito de las pymes
+@@@ erc-0604
+@t
+- Impulsar medidas que mejoren el acceso de las pymes a la contratación pública.
+@@@ erc-0605
+@t
+- Impulsar un sistema fiscal para favorecer la economía productiva, con un régimen simplificado del impuesto de sociedades (IS) a las pymes.
+@@@ erc-0606
+@t
+- Reservar para las pymes un mínimo del 30 % de los Fondos, créditos y subvenciones destinados a las empresas, como por ejemplo los FIEM, CESCE, ICO, etc...
+@@@ erc-0607
+@t
+Cataluña tiene la competencia exclusiva en materia de consumo, reconocida por el bloque de la constitucionalidad, y por lo tanto velaremos por controlar, e impugnar si procede, cualquier actuación de las instituciones estatales que pretendan condicionar esta competencia.
+
+En este sentido, tenemos un caso reciente, ya que mediante el Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la UE en diversas materias el Estado llevó a cabo una modificación del Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, modificación que se llevó a la Comisión Bilateral Generalitat-Estado por considerar que vulneraba el marco competencial en materia de consumo.
+
+La Comisión Bilateral, mediante la Subcomisión de Seguimiento Normativo, Prevención y Solución de Conflictos, llegó a un acuerdo, publicado en el BOE del 15 de septiembre de 2022 mediante la Resolución de 31 de agosto de la Secretaría General de Coordinación Territorial. Velaremos por el cumplimiento íntegro de este acuerdo, así como por el despliegue de los diversos compromisos que se prevén en él.
+@@@ erc-0608
+@t
+Una República socialmente responsable y solidaria tiene que promover un consumo responsable y consciente de su ciudadanía, que democratice la economía ante oligopolios y grandes intereses empresariales y que vele por garantizar la protección de los derechos de las personas consumidoras, como agentes sociales y económicos, mediante la implicación de organismos públicos nacionales de consumo con autonomía organizativa y presupuestaria y con el impulso y el cumplimiento de normas jurídicas propias.
+@@@ erc-0609
+@t
+1. **Fomentar el consumo responsable** de acuerdo con criterios de responsabilidad social, sostenibilidad medioambiental y diversidad cultural y lingüística.
+@@@ erc-0610
+@t
+2. **Democratizar la economía** con el impulso de la economía cooperativa de crédito y de consumo y garantizando la libre elección y la competencia leal para evitar las situaciones de dominio del mercado.
+@@@ erc-0611
+@t
+3. **Garantizar los derechos de las personas consumidoras** mediante una política de estado pionera que implante unos servicios públicos de consumo, supervisando las empresas mediante las actuaciones de control de mercado adecuadas y la adopción de medidas disciplinarias suficientemente disuasorias contra las vulneraciones de los derechos de los consumidores.
+@@@ erc-0612
+@t
+4. **Asegurar la plena eficacia de los sistemas alternativos de resolución de conflictos** en materia de consumo que hemos impulsado y desarrollado desde la Agencia Catalana del Consumo, como son la mediación y el arbitraje, proponiendo la obligatoriedad del arbitraje de consumo en los conflictos de los consumidores con las empresas prestadoras de servicios básicos.
+@@@ erc-0613
+@t
+5. **Impulsar políticas comunitarias** al servicio de unos sistemas de protección adecuados y del desarrollo armónico del mercado interior.
+@@@ erc-0614
+@t
+- Evitar posiciones de dominio del mercado, sea de empresa o de formato, que cuestionen los intereses de las personas consumidoras.
+@@@ erc-0615
+@t
+- Fomentar medidas de empoderamiento de las personas consumidoras en el marco del consumo responsable, la transición ecológica y la economía circular.
+@@@ erc-0616
+@t
+- Impulsar medidas para mejorar la transparencia, la trazabilidad y, en general, la información sobre productos y servicios dirigidos a los consumidores.
+@@@ erc-0617
+@t
+- Promover la presencia de nuestros organismos e instituciones en los diferentes foros internacionales que velan por los derechos de las personas consumidoras.
+@q
+Promover la presencia de nuestros organismos e instituciones en los diferentes foros internacionales que velan por los derechos de las personas consumidoras
+@@@ erc-0618
+@t
+- Proponer las modificaciones legales adecuadas en relación con los organismos regulatorios estatales como por ejemplo AESA, Banco de España, CNMC para delimitar debidamente las competencias concurrentes en el ámbito del consumo con estos organismos.
+@@@ erc-0619
+@t
+- Asegurar la asistencia en catalán en cualquier servicio de atención a la clientela.
+@@@ erc-0620
+@t
+- Aumentar el impuesto al juego al 30 % y eliminar los privilegios fiscales de Ceuta y Melilla.
+@@@ erc-0621
+@t
+Las políticas públicas en materia de comercio son competencia exclusiva de las autonomías y, por lo tanto, son sus estatutos los que definen su marco normativo. Igualmente, el Estado conserva la facultad de establecer las bases del comercio interior, con la Ley de Ordenación del Comercio Minorista como eje central. Así pues, desde el Congreso de los Diputados y el Senado hay que vigilar y combatir las invasiones competenciales, habituales en la acción política del Estado español.
+
+Se han presentado diversas iniciativas en defensa del comercio minorista, luchando por el retorno competencial en materia de horarios comerciales y periodos de rebajas. También para luchar contra el fraude y los falsos descuentos, exigiendo un aumento de los recursos y mejores herramientas para las inspecciones.
+
+Es prioritaria, pues, la defensa del comercio minorista en los Países Catalanes y su ordenamiento jurídico, exigiendo su traspaso competencial total.
+@q
+Se han presentado diversas iniciativas en defensa del comercio minorista, luchando por el retorno competencial en materia de horarios comerciales y periodos de rebajas
+@q
+Es prioritaria, pues, la defensa del comercio minorista en los Países Catalanes y su ordenamiento jurídico, exigiendo su traspaso competencial total.
+@@@ erc-0622
+@t
+El comercio es un pilar fundamental de la actividad económica y social en los municipios. La República tiene que favorecer un modelo de comercio urbano con equilibrio de formatos, que consolide el criterio de la localización preferente dentro de las tramas urbanas consolidadas, como elemento fundamental de una actividad comercial sostenible y con responsabilidad social que vertebre y cohesione nuestros pueblos, barrios y ciudades. Un modelo comercial que cubra las necesidades de las personas y que se adapte a los nuevos hábitos de consumo a través del uso de las tecnologías de la información y la comunicación. Un modelo que garantice la pervivencia de una amplia oferta de comercio independiente y eficiente, que resista las tendencias de integración vertical del sector.
+@@@ erc-0623
+@t
+1. **Fomentar el comercio sostenible y de proximidad** desde el producto y durante toda la cadena de suministro hasta llegar al cliente y dar apoyo a las empresas y a los actores que intervienen para hacerlo posible.
+@@@ erc-0624
+@t
+2. **Apostar por la digitalización** para facilitar el acceso a todo el comercio de proximidad, no solo con la finalidad de hacer compras en línea, sino con el objetivo de conectar el comercio con las personas consumidoras, aparte de contribuir al análisis de datos del sector.
+@@@ erc-0625
+@t
+3. **Llevar a cabo una actuación pública que garantice el equilibrio de formatos comerciales** y una oferta sin posiciones de dominio en beneficio de las personas.
+@@@ erc-0626
+@t
+4. **Fomentar las empresas eficientes, competitivas y sostenibles** que adecúen la oferta a los nuevos hábitos de consumo y que den respuesta a las nuevas necesidades de los consumidores responsables.
+@@@ erc-0627
+@t
+5. **Preservar el comercio urbano** para que los municipios sean más vivos, integradores, seguros y activos en el dinamismo social y económico.
+@@@ erc-0628
+@t
+- Revertir las invasiones competenciales del Estado en materia de comercio, que han vaciado de contenido las competencias exclusivas de la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears en materia de comercio, y garantizar así el desarrollo de un modelo comercial de calidad y sostenible propio.
+@@@ erc-0629
+@t
+- Velar por el modelo propio de comercio, defender las competencias en materia de horarios comerciales, frente al modelo comercial liberal y desregulador impuesto por el gobierno del PP con las sucesivas modificaciones de la ley 1/2004, de 21 de diciembre de horarios comerciales, y recuperar el marco competencial pactado el 14 de septiembre de 2005, en materia de horarios comerciales definido por acuerdo con el gobierno socialista en el seno de la Comisión Bilateral Estado – Generalitat, Acuerdo que el Gobierno socialista no quiere volver a implementar.
+@q
+recuperar el marco competencial pactado el 14 de septiembre de 2005, en materia de horarios comerciales
+@@@ erc-0630
+@t
+- Evitar la invasión competencial en materia de APEUs, ya que la regulación de las áreas de promoción económica urbana corresponde a la Generalitat de Catalunya, en virtud del Estatuto de autonomía que otorga a la Generalitat competencia exclusiva en materia de comercio y en materia de promoción de la actividad económica y de la ley 15/2020.
+@@@ erc-0631
+@t
+- Reclamar las competencias propias en materia de fomento y en consecuencia la transferencia de la totalidad de las dotaciones presupuestarias destinadas a ayudas y subvenciones en el ámbito de comercio, incluidos los correspondientes al Plan Next Generation que correspondan a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0632
+@t
+- La defensa de las competencias exclusivas en materia de comercio y ferias otorgadas por el Estatuto de Autonomía de Cataluña (EAC) a la Generalitat, de manera detallada, lo cual implica que, en esta materia, el derecho catalán tiene que ser “preferente” sobre cualquier otro, que implica poder llevar a cabo políticas propias, para desplegar un modelo comercial propio, de calidad y sostenible.
+@@@ erc-0633
+@t
+- Exigir el traspaso competencial de lo que dicta la normativa de ordenación del comercio minorista y también los recursos necesarios para combatir las estafas y los falsos descuentos en los periodos de rebajas.
+@q
+Exigir el traspaso competencial de lo que dicta la normativa de ordenación del comercio minorista
+@@@ erc-0634
+@t
+- Exigir la presencia de la lengua catalana en los productos y establecimientos comerciales.
+@@@ erc-0635
+@t
+El monocultivo del turismo en los Países Catalanes arrastra graves problemas estructurales de estacionalidad, precarización laboral y masificación, además de cuestiones ambientales de gran relevancia como por ejemplo los grandes cruceros o los viajes en avión de corta distancia. Se trata de un modelo turístico caduco que, debido a la pandemia, hemos tenido la ocasión de replantear.
+
+El Estado español se ha caracterizado por un turismo de sol y playa, de bajo valor añadido y con profesionales de baja cualificación. Por eso hay que dar la vuelta al modelo, buscando un turismo de calidad, duradero a lo largo del año, con condiciones laborales dignas y que no malogren el medio ambiente.
+
+Las políticas públicas de turismo son competencia exclusiva de las comunidades autónomas y, como en muchas otras cuestiones, hay que seguir luchando contra la centralización y la invasión competencial tan habituales en el Estado español. De esta manera, se podrá poner en marcha un nuevo modelo de futuro.
+@@@ erc-0636
+@t
+La República tendrá que velar también por la continuidad de la especialización turística para convertirse en un destino de calidad, fundamentado en un turismo de alto valor añadido –que no quiere decir exclusivamente de lujo–, con una oferta diversificada que nos permita asegurar la sostenibilidad económica, social y ambiental de la actividad turística, y que contribuya a dar a conocer en todo el mundo los rasgos que nos distinguen como nación.
+@@@ erc-0637
+@t
+1. **Una actuación pública para un turismo equilibrado** que fomente un reparto territorial de la actividad turística frente a un modelo de concentración de masas.
+@@@ erc-0638
+@t
+2. **Una oferta turística de calidad y sostenible** para atraer un turismo de valor añadido y generar empleo de calidad.
+@@@ erc-0639
+@t
+3. **Un turismo regenerativo** que se convierte en agente de transformación positiva para contribuir a mejorar la calidad de vida con la aspiración de realizar el potencial individual y colectivo y que beneficios netos para todos los agentes implicados, convirtiendo el país en un centro de atracción más que en un mero destino de atención.
+@@@ erc-0640
+@t
+4. **La promoción del patrimonio tangible e intangible como un factor de singularidad** para atraer un turismo responsable y vinculado a nuestra cultura y la historia.
+@@@ erc-0641
+@t
+5. **El fomento de la profesionalización y la competitividad empresarial** adecuando la oferta a los nuevos hábitos y dando respuesta a las nuevas necesidades de la demanda global, que permita la mejora salarial de sus trabajadores.
+@@@ erc-0642
+@t
+6. **Una cogobernanza del turismo** que apueste por la gestión integral de la actividad turística a través de la cooperación entre territorios, instituciones y agentes económicos.
+@@@ erc-0643
+@t
+- Disolver la empresa estatal Paradores SA y traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes.
+@q
+traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes
+@q
+Disolver la empresa estatal Paradores SA y traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes
+@@@ erc-0644
+@t
+- Exigir la parte equivalente de los recursos y presupuestos de TURESPAÑA, dado que las autonomías tienen la competencia exclusiva en materia de turismo.
+@@@ erc-0645
+@t
+- Poner fin a las invasiones competenciales en materia de turismo, dado que las competencias ya son exclusivas de la Generalitat de Catalunya, y garantizar así el desarrollo de un modelo turístico de más calidad y más sostenible para nuestro país.
+@@@ erc-0646
+@t
+- Luchar para eliminar la precariedad laboral y la temporalidad en el sector turístico. Dignificarlo y garantizar el cumplimiento de los convenios colectivos, exigiendo la mejora de los recursos para las inspecciones laborales. Garantizar el incremento de salarios progresivo por encima del coste de la vida, con especial atención al segmento de las camareras de piso. Poner obstáculos a la externalización masiva de servicios en los ámbitos y favorecer las condiciones laborales de los autónomos en el sector.
+@@@ erc-0647
+@t
+- Exigir la parte equivalente de los recursos en los Presupuestos Generales del Estado en el ámbito de las ayudas, fomento y promoción del turismo, dado que las autonomías tienen la competencia exclusiva en materia de turismo.
+@@@ erc-0648
+@t
+- Modificar la legislación para que sean considerados municipios turísticos a efectos fiscales aquellos que tengan una población superior a los 10.000 habitantes, ya que actualmente se sitúa en los 20.000. También que se consideren municipios turísticos aquellos en los que las plazas hoteleras superen el 50 % de la población empadronada, independientemente del número de habitantes.
+@@@ erc-0649
+@t
+- Exigir una mayor participación del IVA para que los ingresos de los municipios y áreas más turísticas vayan en relación con el consumo turístico y por lo tanto con el consumo real generado.
+@@@ erc-0650
+@t
+- Exigir una equiparación del IVA en la actividad de alojamiento en viviendas con la del resto de establecimientos turísticos
+@@@ erc-0651
+@t
+- Modificar el Texto Refundido de la Ley del Suelo y Rehabilitación Urbana para favorecer al máximo la reconversión urbanística de los destinos turísticos obsoletos.
+@@@ erc-0652
+@t
+- La cesión de la titularidad de las infraestructuras de movilidad determinantes para el modelo turístico como son los puertos y aeropuertos, y la infraestructura ferroviaria de los trenes regionales y cercanías (ADIF), con la correspondiente compensación económica en este último caso por su necesaria modernización.
+@q
+La cesión de la titularidad de las infraestructuras de movilidad determinantes para el modelo turístico como son los puertos y aeropuertos
+@@@ erc-0653
+@t
+En la defensa del país también hay una pata imprescindible que es su modernización y, en especial, el valor añadido que aporta el conocimiento y su transferencia a todos los ámbitos de la sociedad. Más allá de esta base y de nuestro compromiso histórico es evidente que la pandemia puso de manifiesto, más que nunca, la necesidad de un sistema de I+D+i fuerte.
+
+En este sentido, durante esta legislatura, apostamos por negociar y conseguir un nuevo marco normativo a partir de la nueva ley de ciencia que redundara en el refuerzo de los parques científicos catalanes, el establecimiento de garantías para la consolidación de las carreras científicas y técnicas y una mejora en la consecución de un modelo de investigación asimilable al de otros países europeos que evitara la denominada “fuga de talentos”.
+@@@ erc-0654
+@t
+Hay que recordar que, en el marco de la negociación de la nueva ley y el del reparto de los Fondos Europeos, conseguimos el compromiso explícito del Gobierno español de presentar y negociar una propuesta de nueva financiación basal del sistema de centros de I+D+i basado en el modelo de centros catalanes que anteponga siempre la excelencia por delante de otras consideraciones. Hay que desplegar y hacer efectivo, pues, este compromiso para corregir la anomalía que supone tener proyectos punteros en todo el mundo que se ven lastrados por la falta de financiación o bien a expensas de subvenciones puntuales con el riesgo que supone para el personal investigador y la continuidad de sus carreras.
+
+Finalmente hay que señalar el importante peso que ha mantenido la I+D+i militar (en buena parte créditos que no han sido devueltos) en detrimento de la I+D+i civil. Es por eso que Esquerra Republicana hace años que defiende que se priorice la I+D+i civil hasta situarla en la media europea, que se contabilice la I+D+i militar como gasto militar y que se devuelvan los préstamos de I+D+i militar para poderlos invertir en I+D+i civil.
+@q
+que se devuelvan los préstamos de I+D+i militar para poderlos invertir en I+D+i civil
+@@@ erc-0655
+@t
+Es prioritario construir un sistema de investigación integral que englobe universidades, centros de investigación, centros tecnológicos, tejido empresarial y administraciones públicas en un engranaje conjunto para crear una economía de alto valor añadido y una sociedad avanzada. La innovación y la transferencia de conocimiento, como motor de la sociedad, permite generar oportunidades de país en un mundo globalizado.
+
+En este ámbito, los pilares de la República son:
+@@@ erc-0656
+@t
+1. **Un sistema de investigación con visión integral** que dé estabilidad e incentive sinergias entre universidades, hospitales, centros de investigación, centros tecnológicos, grandes infraestructuras y administraciones.
+@@@ erc-0657
+@t
+2. **Un sistema de investigación que aborde los retos globales** en salud, seguridad alimentaria, economía verde, emergencia climática, nuevas tecnologías, inteligencia artificial y nuevos materiales, entre otros.
+@@@ erc-0658
+@t
+3. **Una investigación de excelencia** que se base en la autonomía, la transparencia, la evaluación y la rendición de cuentas, facilitando la participación de los investigadores e investigadoras en la gestión del sistema.
+@@@ erc-0659
+@t
+4. **Inversión en investigación para el desarrollo social y económico** del país de manera estable, independientemente de la coyuntura económica, y diversificada para grandes infraestructuras, centros, recursos humanos y proyectos.
+@@@ erc-0660
+@t
+5. **Un estado emprendedor como motor de innovación** a través de políticas transversales y de mecanismos de compra pública innovadora.
+@@@ erc-0661
+@t
+6. **Transferencia efectiva del conocimiento** que revierta en la economía mediante una buena coordinación entre el sistema universitario y de investigación y el tejido empresarial y social para garantizar el éxito.
+@@@ erc-0662
+@t
+7. **Cataluña como marca de innovación** con una visión amplia que incentive la cultura de la innovación de manera transversal.
+@@@ erc-0663
+@t
+8. **Un sistema de investigación competitivo** a nivel europeo capaz de atraer talento y proyectos de las inversiones europeas en investigación e innovación.
+@@@ erc-0664
+@t
+- Asegurar que el gobierno español presente, negocie y apruebe un nuevo sistema de financiación basal de la red de centros de investigación y desarrollo, inspirado en el modelo catalán. Es decir, que premie la excelencia.
+@@@ erc-0665
+@t
+- Establecer un calendario estable de las convocatorias públicas y asociado a una estrategia consistente. Garantizar que las resoluciones definitivas de las convocatorias de un año estén resueltas antes del 1 de enero de aquel ejercicio.
+@@@ erc-0666
+@t
+- Reconocimiento de la investigación y el desarrollo como actividad económica, de acuerdo con la normativa de la UE, para que, con carácter retroactivo, las universidades, centros de investigación y OPIs tengan derecho a la devolución íntegra del IVA soportado. En este sentido, se tienen que establecer mecanismos que hagan cumplir la normativa internacional vigente en esta materia.
+@@@ erc-0667
+@t
+- Excluir de las instituciones a las que se aplican tasas de reposición a las universidades públicas, los centros de investigación públicos y los OPI para incrementar la estabilidad laboral.
+@@@ erc-0668
+@t
+- Considerar elegibles los gastos de personal con independencia de la tipología del contrato laboral con la institución de investigación, para fomentar la estabilidad laboral
+@@@ erc-0669
+@t
+- Modificar las bases reguladoras de las convocatorias públicas de I+D para contemplar el hecho de que la duración de muchos proyectos de investigación va más allá del periodo financiado en una convocatoria (habitualmente, 2 o 3 años).
+@@@ erc-0670
+@t
+- Modificar los criterios de justificación de los proyectos de investigación financiados con convocatorias públicas de I+D, para dar más importancia al grado de consecución de los objetivos científicos propuestos que a los procedimientos de gasto.
+@@@ erc-0671
+@t
+- Flexibilizar la gobernanza de las universidades públicas, los centros de investigación públicos y los OPI haciendo más eficientes los controles económicos y de legalidad a que los somete la administración a las actuaciones que hayan sido financiadas por la administración auditora.
+@@@ erc-0672
+@t
+- Ratificación del acuerdo de la Patente Unitaria y adhesión al espacio europeo de patente unitaria.
+@@@ erc-0673
+@t
+- Fiscalizar que el gasto declarado en I+D+i no vaya destinado a la investigación y desarrollo de la industria militar.
+@q
+Fiscalizar que el gasto declarado en I+D+i no vaya destinado a la investigación y desarrollo de la industria militar
+@@@ erc-0674
+@t
+El Estado español se ha caracterizado por el uso indebido de la tecnología digital y la vulneración de la protección de datos personales, que se hizo patente en múltiples casos concretos durante el Procés, como la publicación de fotografías del DNI de jueces y juezas en ejercicio o el gran ciberataque al referéndum del 1 de octubre.
+
+Últimamente hemos conocido que el Estado ha estado espiando a decenas de políticos, activistas y abogados catalanes en el caso del Catalangate, dejándolos en una situación de indefensión jurídica alarmante, ya que en la mayoría de los casos no se ha acreditado que constara una autorización judicial, ante esto nos encontramos con un doble muro, el del ejecutivo y legislativo español que se niegan a darnos respuestas y el judicial, con unas investigaciones que avanzan a un ritmo mucho más lento que las investigaciones sobre espionaje a miembros del Gobierno español.
+
+El principal avance normativo del Estado español en este ámbito ha sido la aprobación de la nueva ley general de Telecomunicaciones. Aunque esta ley era requerida para actualizar el marco necesario para el impulso de las telecomunicaciones, una vez más, volvía a mostrar la visión más centralista del Estado. Así pues, la ley vuelve a reforzar y consolidar en la Administración central las competencias de telecomunicaciones sin contar con el resto de administraciones territoriales e ignorando el principio de subsidiariedad.
+@@@ erc-0675
+@t
+La República Catalana tiene que convertirse en un estado de bienestar digital, donde la transformación digital y la innovación consoliden la transformación democrática, social, verde y feminista. Los Países Catalanes son el ecosistema ideal para ser el polo tecnológico europeo y mediterráneo, atrayendo y generando talento y haciendo crecer el que ya tenemos. De hecho, ya podemos decir que a estas alturas gran parte de este ecosistema ya existe, especialmente concentrado en Barcelona y su área de influencia. Una tierra innovadora y referente en el mundo, donde los nuevos modelos disruptivos que la tecnología facilita puedan evolucionar para ser socialmente responsables y que permita aumentar el empoderamiento de la ciudadanía y su calidad de vida, que mejore la competitividad de las empresas y que favorezca la calidad de los servicios y la eficiencia de las administraciones públicas. O dicho de otra manera, apostamos por poner la potencia de la tecnología al servicio de la democracia y la cohesión social, así como mejorar el impacto de este ecosistema en el resto de sectores económicos. Esta soberanía tecnológica ciudadana será la base de una democracia más plena y más justa.
+
+En el ámbito digital, los ejes son los siguientes:
+@@@ erc-0676
+@t
+1. **Un modelo que sitúe a la ciudadanía en el centro del círculo de la innovación tecnológica**. Un modelo que apuesta hacia la generación de bienestar a través de la tecnología y la transformación digital.
+@@@ erc-0677
+@t
+2. **Crear infraestructuras digitales para conectar todo el territorio**, mejorar la eficiencia de los servicios y la competitividad mediante un buen despliegue de banda ancha, fibra óptica, y redes móviles en todo el territorio.
+@@@ erc-0678
+@t
+3. **Impulsar una administración innovadora, ágil, cibersegura y cercana** gracias a la incorporación de procesos eficaces que faciliten la interacción de la ciudadanía ‒empoderándola‒, y las empresas con la administración pública.
+@@@ erc-0679
+@t
+4. **Poner la transferencia tecnológica al servicio de la empresa, el emprendimiento y la innovación social** mediante un sector tecnológico potente que ayude a las empresas, las instituciones y la sociedad a implementar la innovación.
+@@@ erc-0680
+@t
+5. Entender **la tecnología como herramienta transversal de transformación social y de economía colaborativa**, al servicio de las relaciones humanas y las actividades vitales para cada territorio.
+@@@ erc-0681
+@t
+6. **Poner la tecnología al alcance de todo el mundo**, facilitando la integración de colectivos en riesgo de exclusión digital, la participación ciudadana y la conciliación laboral y familiar.
+@@@ erc-0682
+@t
+7. **Un país con ciudades y pueblos inteligentes**, para mejorar los servicios y la calidad de vida de las personas y orientar nuestras vidas hacia la sostenibilidad.
+@@@ erc-0683
+@t
+8. **Combatir todas las brechas tecnológicas** impulsando la formación en competencias TIC y potenciando el talento femenino.
+@@@ erc-0684
+@t
+9. **Garantizar los derechos digitales de toda la ciudadanía**, impulsando su propia soberanía digital e integrando los mismos en el diseño tecnológico.
+@@@ erc-0685
+@t
+10. **Crear un modelo de uso de los datos ético, transparente y abierto** a la ciudadanía.
+@@@ erc-0686
+@t
+11. **Velar por la neutralidad de la red** para garantizar el acceso a los servicios y a los contenidos digitales y evitar prácticas que condicionen el acceso a infraestructuras o que vulneren la libre competencia.
+@@@ erc-0687
+@t
+- Incluir a las comunidades autónomas como autoridades públicas competentes específicas en materia de telecomunicaciones.
+@@@ erc-0688
+@t
+- Desplegar la prestación de servicio de comunicaciones electrónicas con un ancho de banda mínimo (superior a los 20 Mbps actuales en el Estado español) en cualquier punto del territorio.
+@@@ erc-0689
+@t
+- Desarrollar las redes de alta velocidad de fibra óptica hasta el hogar en el 100 % del territorio, incluyendo los polígonos industriales y las zonas de actividad económica.
+@@@ erc-0690
+@t
+- Habilitar a las entidades locales a desarrollar las ordenanzas pertinentes respecto a la implementación de telecomunicaciones dentro de su ámbito municipal, que será de obligado cumplimiento para las operadoras.
+@@@ erc-0691
+@t
+- Empoderar a las comunidades autónomas a la hora de hacer propuestas a la CNMC de modificación y supresión de las opciones y paquetes de tarifas ofrecidos por los operadores a las personas consumidoras con rentas bajas o necesidades sociales especiales, con el objetivo de proteger a la ciudadanía y el territorio.
+@@@ erc-0692
+@t
+- Crear el servicio universal de 5G a través de un fondo generado a partir de los beneficios de las propias operadoras de manera que se garantice el despliegue rápido y homogéneo en todo el territorio.
+@@@ erc-0693
+@t
+- Combatir la brecha digital estableciendo como hito que en 2025 no haya analfabetismo digital, impulsando así el desarrollo social y económico del país.
+@@@ erc-0694
+@t
+- Permitir a las comunidades autónomas el uso soberano de tecnologías innovadoras como el blockchain en el diseño de servicios públicos.
+@@@ erc-0695
+@t
+- Impulsar regulaciones para procurar el bienestar mental de los usuarios en las redes en clave de formación, lucha contra el ciberbullying y ciberprotección.
+@@@ erc-0696
+@t
+- Creación de una comisión de investigación para aclarar el espionaje de Pegasus y otros malware.
+@@@ erc-0697
+@t
+La crisis económica de 2008 generó una oleada de destrucción de empleo sin precedentes y situó al Estado español en una situación de emergencia social. En aquel momento, a pesar de estarse pagando unos salarios comparativamente muy escasos, España decidió implantar una serie de reformas laborales, la última de ellas en 2012, y el resultado fue una devaluación de las condiciones laborales y una precarización del mercado laboral que supuso la proliferación de trabajadores pobres: personas en situación de trabajar, que a menudo lo hacían a jornada completa y que, a pesar de ello, percibían un salario que no les permitía mantener un nivel de vida digno.
+@@@ erc-0698
+@t
+En el año 2020 y sin que el gobierno español hubiera adoptado ninguna medida laboral de impacto destacable, llegó la pandemia de la Covid-19. En aquellos momentos, recordados por la necesaria gestión de las suspensiones colectivas de contratos temporales, ya se empezaron a producir los primeros incumplimientos por parte del Gobierno español. Por un lado, en el reconocimiento de derechos, entre los que destaca la promesa nunca materializada de otorgar una prestación a todas las personas trabajadoras que no pudieran asistir a su puesto de trabajo por tener que atender el confinamiento de un menor o persona dependiente a cargo. Por otro lado, en el abono de las prestaciones derivadas de los ERTEs, que dio lugar a situaciones de insostenible injusticia con pagos que se retrasaron varios meses dejando a personas trabajadoras sin ningún ingreso en un momento de especial incertidumbre y vulnerabilidad.
+@@@ erc-0699
+@t
+En lo que respecta a los trabajadores autónomos, durante la presente legislatura el Gobierno español ha pretendido asumir la gran reivindicación de Esquerra Republicana: la cotización según beneficios reales. Esta propuesta republicana se enmarca dentro de la tendencia necesaria a la equiparación de derechos con el resto de personas trabajadoras y aborda un asunto complejo desde postulados progresistas y redistributivos: quien más gana, más aporta. Sin embargo el planteamiento del Gobierno del Estado fue cobarde e ineficiente. El proyecto de ley instado por el ejecutivo llevaba a una tributación según el volumen de ingresos más que según los beneficios reales. Y, además, establecía unos tramos de cotización que no mejoraban las condiciones de trabajadores con beneficios de tan solo 1.600 o 1.700 euros mensuales. De esta manera, una buena idea se convirtió en una ley inútil para los objetivos que tendría que haber perseguido.
+@@@ erc-0700
+@t
+En cuanto a las condiciones de los trabajadores asalariados, superada la etapa más aguda de la crisis sanitaria, el Gobierno del Estado, empujado por los grupos parlamentarios de Esquerra Republicana y EH Bildu, ha realizado tímidos avances en algunos aspectos de la legislación laboral. Lo hemos podido ver en ámbitos como el de las trabajadoras del hogar o el de los llamados _riders_ . Sin embargo, en los aspectos troncales de la legislatura, el Ministerio de Trabajo ha adoptado iniciativas totalmente insuficientes apoyándose en la derecha de la cámara y negociando grandes acuerdos con la CEOE.
+@@@ erc-0701
+@t
+A pesar de los compromisos de derogación de las reformas laborales anteriores adoptados por el PSOE y Unidas Podemos, la Reforma Laboral de 2022 dejó inalterada la rebaja de indemnizaciones por despido, las causas de extinción objetiva de contratos, la práctica desaparición de los salarios de tramitación y la autorización administrativa de los EREs impuesta, diez años antes, por el Partido Popular de Mariano Rajoy. De hecho, incluso promesas que se incluyeron en el programa de gobierno, como por ejemplo la limitación de las subcontrataciones de personal a actividades ajenas a la principal de la empresa, fueron totalmente ignoradas por la reforma laboral de este mismo gobierno.
+@@@ erc-0702
+@t
+Como consecuencia de todo esto, si bien se han conseguido mejoras estadísticas en aspectos exigidos por las instituciones europeas como la temporalidad en el trabajo, vemos que se han cronificado y agravado los principales problemas del mercado laboral del estado español. Durante el año 2022, los salarios reales en el Estado español disminuyeron un 5,4 %, una de las caídas más acentuadas de la OCDE. Y esta alarmante cifra que muestra la pérdida de poder adquisitivo de las personas trabajadoras no es fruto de una pérdida de competitividad sino del incremento de la desigualdad. Así se puede apreciar al observar que durante el primer trimestre del año 2023, el conjunto de salarios del Estado español representó el porcentaje más bajo del PIB de los últimos 5 años (el 45,8 %) mientras el porcentaje que suponen los beneficios empresariales ha tocado techo (43,8 %). Además, incluso dentro del tejido empresarial se ha acentuado la tendencia al crecimiento de la desigualdad: mientras los beneficios empresariales del año 2022 crecieron un nada despreciable 26 % en las pequeñas y medianas empresas, los de las grandes empresas se dispararon hasta el 92 %.
+@@@ erc-0703
+@t
+Igualmente, en relación directa con las medidas adoptadas y no adoptadas por la reforma laboral, hemos podido apreciar cómo durante el primer trimestre de 2023 se han producido más de 300.000 despidos en el Estado español. Esto supone la cifra más alta de la última década y un 48 % más que el año anterior. Del mismo modo, en lo que respecta a las personas jóvenes el Estado español continúa liderando todos los rankings de paro juvenil.
+
+Así, las conclusiones más alarmantes de la reforma laboral de 2021 son las evidencias políticas que desenmascara. Durante esta legislatura hemos podido comprobar cómo, ni siquiera con la posibilidad de crear una mayoría parlamentaria holgada con las izquierdas independentistas, que le exigían la derogación real de las reformas laborales de 2010 y 2012, el autoproclamado gobierno español más progresista de la historia no ha sido capaz de revertir los recortes de derechos sociales aplicados por Zapatero y Rajoy durante la última década. Tanto con el Partido Popular como con el Partido Socialista, en el Estado español, año tras año, las clases trabajadoras sufren unos salarios más bajos y una desprotección absoluta ante los despidos injustos y arbitrarios.
+@@@ erc-0704
+@t
+La República Catalana tiene que garantizar el derecho a un trabajo y salario dignos, velar por los derechos laborales de todas las personas trabajadoras, sin discriminaciones y con igualdad efectiva, rompiendo con la segmentación horizontal y vertical entre mujeres y hombres.
+
+La República Catalana tiene que ser capaz de construir un mercado laboral que garantice una buena empleabilidad de las personas para que puedan ejercer su derecho y deber al trabajo, digno y de calidad, en igualdad de condiciones, con seguridad en el trabajo, con participación en la toma de decisiones de las empresas y con concertación social en las relaciones laborales.
+
+El modelo catalán de relaciones laborales tiene que permitir que las personas trabajadoras puedan desarrollar su tarea profesionalmente sin discriminaciones ni intimidaciones. Las relaciones laborales tienen que estar basadas en la negociación colectiva y la mediación, el diálogo social y el reconocimiento de las partes. E implantando un modelo de cogestión y corresponsabilidad de los trabajadores y trabajadoras en la empresa, impulsando la economía social y solidaria y garantizando unos servicios públicos de calidad para la generación de empleo.
+@@@ erc-0705
+@t
+La pluralidad sindical es un claro reflejo de la pluralidad de la sociedad. Un sindicalismo nacional y de clase fuerte tiene que ser una de las principales herramientas para avanzar en la cohesión social y combatir las desigualdades, ya sea en los centros de trabajo a través de la negociación colectiva o en su tarea como interlocutores sociales. La República tiene que trabajar para fortalecer un sindicalismo nacional y de clase como contrapoder de las grandes corporaciones y del sistema económico del gran capital para construir una sociedad más justa e igualitaria. Las trabajadoras y trabajadores serán la base de la República.
+
+En el ámbito laboral y sindical, los ejes son los siguientes:
+@@@ erc-0706
+@t
+1. **Un marco catalán de relaciones laborales** que garantice el derecho al trabajo digno y a un sistema de protección social adecuado en que la negociación colectiva y el diálogo social sean vertebradores de las relaciones laborales, con la mediación y el arbitraje como ejes principales, con corresponsabilidad y cogestión en la empresa, impulso de la economía social y servicios públicos de calidad.
+@@@ erc-0707
+@t
+2. **El pleno empleo como política pública**, con un salario digno y la reducción de las desigualdades salariales, con el incremento del salario mínimo interprofesional a 1.250 euros y con el establecimiento de una escala salarial 1/12 para una equidad retributiva más justa y la erradicación de la brecha salarial.
+@q
+el incremento del salario mínimo interprofesional a 1.250 euros
+@@@ erc-0708
+@t
+3. **Reforma horaria y un nuevo modelo productivo sostenible** que gestione la eficiencia por encima de la presencia, que incentive el teletrabajo y que redistribuya el uso del tiempo para conciliar la vida personal, familiar y laboral.
+@@@ erc-0709
+@t
+4. **Impulso de la formación profesional y de la formación permanente a lo largo de la vida** para garantizar un acceso con cualificación adecuada al mercado laboral, que acompañe a las personas en la mejora continua de su trayectoria profesional y que se adapte a las necesidades reales y cambiantes de las empresas.
+@@@ erc-0710
+@t
+5. **Apoyo al emprendimiento y al trabajo autónomo**, con una administración ágil, con progresividad contributiva en función de los ingresos de la actividad, bajando la cuota a niveles homologables europeos, fomentando medidas como bonificaciones y vacaciones fiscales y con la equiparación de derechos con las personas trabajadoras por cuenta ajena.
+@@@ erc-0711
+@t
+6. **Un gran acuerdo social y económico** para definir el nuevo modelo sociolaboral y de generación de empleo, el modelo sindical de representatividad, la legislación, el fondo de garantía salarial, el modelo de indemnizaciones, las causas de la contratación y una legislación propia de empresas en crisis, todo ligado al mantenimiento de la actividad y de los puestos de trabajo.
+@@@ erc-0712
+@t
+7. **Un acceso a la jubilación más real y justo**, con unos requisitos que se ajusten a todas las etapas de una persona en el transcurso de su vida laboral y con el mantenimiento de la aportación de la cotización de los trabajadores para garantizar y mejorar el actual nivel retributivo de las pensiones.
+@@@ erc-0713
+@t
+8. **Un sindicalismo republicano comprometido con la clase trabajadora**, impregnado de los valores republicanos de libertad, igualdad y fraternidad, a los que se tienen que sumar los valores feministas y ecologistas para afrontar con garantías los retos sociales y tecnológicos que presenta el mundo laboral de hoy y del futuro.
+@@@ erc-0714
+@t
+- Derogar las reformas laborales impulsadas por los gobiernos del PP y del PSOE los años 2010 y 2012 respectivamente, entre ellas:
+ - a) Recuperación de una indemnización mínima de 45 días de salario por año trabajado con un tope de 42 mensualidades para despidos improcedentes y prever legislativamente la posibilidad de incrementarlas atendiendo a las circunstancias de cada caso concreto de acuerdo con el artículo 24 de la Carta Social Europea.
+ - b) Recuperación de los salarios de tramitación para todos aquellos casos de declaración de despido improcedente como medida para equilibrar la fuerza negociadora desigual entre las partes de un contrato de trabajo.
+ - c) Objetivar las causas de despido para no dejarlas a discreción casi absoluta del empresario
+ - d) Restablecer la autorización administrativa previa que permita paralizar procesos de despido colectivo sin causa.
+@q
+Derogar las reformas laborales impulsadas por los gobiernos del PP y del PSOE los años 2010 y 2012
+@q
+Recuperación de una indemnización mínima de 45 días de salario por año trabajado con un tope de 42 mensualidades para despidos improcedentes
+@@@ erc-0715
+@t
+- Traspaso integral de la Inspección de Trabajo y Seguridad Social a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears incluyendo sus servicios, funciones, personal y financiación.
+@q
+Traspaso integral de la Inspección de Trabajo y Seguridad Social a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears
+@@@ erc-0716
+@t
+- Recuperación de la autorización administrativa previa a la aplicación de cualquier despido colectivo, suspensión colectiva de contratos o reducción colectiva de jornada.
+@q
+Recuperación de la autorización administrativa previa a la aplicación de cualquier despido colectivo, suspensión colectiva de contratos o reducción colectiva de jornada
+@@@ erc-0717
+@t
+- Obligación de devolución a las arcas públicas de cualquier ayuda, financiación o facilidad otorgada a empresas que deslocalicen injustificadamente centros de trabajo.
+@@@ erc-0718
+@t
+- Equiparación real y efectiva de todas las condiciones laborales de las personas trabajadoras por medio de empresas subcontratadas con las de la empresa principal, incluyendo jornada, horarios, permisos, descansos, lugares de prestación de servicios, etc.
+@@@ erc-0719
+@t
+- Prohibición de subcontratación de servicios inherentes a la propia actividad de la empresa garantizando una pertenencia a la empresa principal del núcleo productivo, incluido el supuesto de las camareras de piso en la limpieza de habitaciones de hoteles.
+@@@ erc-0720
+@t
+- Equiparación de derechos de las trabajadoras del hogar con los trabajadores pertenecientes al régimen general, incluyendo indemnizaciones, causas de despido y acceso inmediato a las prestaciones sociales de acuerdo con los años trabajados.
+@@@ erc-0721
+@t
+- Eliminar la brecha salarial de género, promoviendo la transparencia retributiva en las empresas, así como el refuerzo y el cumplimiento de la igual remuneración en el trabajo, teniendo en cuenta que las mujeres suponen el mayor porcentaje del total de asalariados menos retribuidos.
+@@@ erc-0722
+@t
+- Evitar que la subcontratación sea usada como un mecanismo para reducir costes salariales, igualando el salario de subcontratados y contratados, desarticulando la cesión legal de trabajadores y falsos autónomos y evitando que las externalizaciones signifiquen una justificación para el despido procedente.
+@@@ erc-0723
+@t
+- Asegurar la implementación de la Ley Rider y avanzar en la regulación de la economía de las plataformas.
+@@@ erc-0724
+@t
+- Habilitación a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears para establecer Salarios Mínimos Interprofesionales propios que superen el Salario Mínimo estatal. Hay que ganar soberanía y garantizar unas remuneraciones mínimas de acuerdo con el coste de la vida real de cada territorio.
+@q
+Habilitación a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears para establecer Salarios Mínimos Interprofesionales propios que superen el Salario Mínimo estatal
+@@@ erc-0725
+@t
+- Establecimiento por ley de una revalorización anual mínima de salarios. Del mismo modo que la ley marca un Salario mínimo que puede ser incrementado por los convenios y los contratos, es necesario que la ley marque unos porcentajes mínimos de subida anual de salario para impedir la continuada pérdida de poder adquisitivo de las personas trabajadoras
+@@@ erc-0726
+@t
+- Establecer una escala salarial 1/12 para garantizar una mayor equidad retributiva, en que la parte fija del salario más alto no supere más de doce veces el salario más bajo. Esta medida permitiría regular las diferencias máximas dentro de las empresas y la administración pública.
+@@@ erc-0727
+@t
+- Disminución de cotizaciones sociales de todos los tramos inferiores hasta los 2.030 euros para garantizar que los trabajadores autónomos con rentas más humildes no se ven perjudicados por la reforma del sistema de cotización según ingresos reales.
+@@@ erc-0728
+@t
+- Establecimiento de un plazo máximo de pago de 30 días en las transacciones entre las grandes empresas y los trabajadores autónomos.
+@@@ erc-0729
+@t
+- Equiparación de derechos entre trabajadores asalariados y trabajadores autónomos en las condiciones de acceso a la pensión no contributiva para personas mayores de 52 años.
+@@@ erc-0730
+@t
+- Establecer un marco fiscal para el trabajador autónomo que implique la posibilidad de diferir el pago del IRPF en los primeros años de actividad con el objetivo de aligerar la carga fiscal del trabajo, así como un sistema de cotización reducida para todos aquellos trabajadores autónomos con una facturación inferior a la del salario mínimo interprofesional.
+@@@ erc-0731
+@t
+- Equivalencia de derechos entre trabajadores asalariados y trabajadores autónomos en cuanto a los permisos retribuidos regulados en el artículo 37 del Estatuto de los Trabajadores. Hay que desarrollar los mecanismos necesarios para que las situaciones personales y sociales protegidas para unos trabajadores lo estén en igualdad de condiciones también para quienes trabajan por cuenta propia.
+@@@ erc-0732
+@t
+- Creación de tramos de cotización superior para trabajadores autónomos con beneficios netos a partir de 100.000 y 200.000 euros para financiar el sistema con criterios de redistribución y progresividad.
+@@@ erc-0733
+@t
+- Modificación de los criterios de cómputo de ingresos para determinar la pertenencia al tramo de cotización, aumentando las posibilidades de reinversión en la propia actividad, para que las aportaciones pasen a depender de los beneficios obtenidos y no de los ingresos generados.
+@@@ erc-0734
+@t
+- Establecimiento de medidas de estímulo a la pequeña empresa de restauración y apoyo a las condiciones de trabajo de los trabajadores autónomos por medio del plan Ticket-restaurante: fijar como gasto deducible todas las dietas de los trabajadores autónomos.
+@@@ erc-0735
+@t
+- Establecimiento de medidas de control y registro de oficio de los TRADE (Trabajadores Autónomos Dependientes Económicamente) a través de los porcentajes de negocio declarados en su tributación.
+@@@ erc-0736
+@t
+- Equiparación de derechos entre trabajadores asalariados y trabajadores autónomos a efectos de cobertura de lagunas de cotización por periodos en que no se han podido prestar servicios.
+@@@ erc-0737
+@t
+- Fortalecer la negociación colectiva y hacer visible el espacio sindical como herramienta de cohesión social.
+@@@ erc-0738
+@t
+- Mejorar la ley de trabajo a distancia y plantear la semana de 4 días como herramientas para conciliar la vida personal con la laboral.
+@@@ erc-0739
+@t
+- Políticas laborales para favorecer la llegada al mercado laboral de los jóvenes y reducir la tasa de paro y la precariedad que sufren. El futuro del país depende de nuestros jóvenes y hay que acabar con la precariedad endémica que sufren (muy formados para trabajos muy mal retribuidos y con pésimas condiciones laborales) y no les permite emanciparse.
+@@@ erc-0740
+@t
+- Continuar profundizando en la igualdad real y reducir la brecha laboral y salarial entre hombres y mujeres promoviendo normativas que den más derechos en materia de conciliación real (salario y tiempo de trabajo) y que fomenten la corresponsabilidad. Hay que acabar con la precariedad de todos los sectores feminizados y a la vez promover permisos retribuidos que sean universales no únicamente para la crianza, también para el cuidado de nuestra gente mayor.
+@@@ erc-0741
+@t
+- Desarrollar e implementar las políticas laborales para conseguir la no discriminación en el entorno laboral del colectivo LGTBI, tal como marca la Ley. Establecer las políticas activas de empleo para aquellas personas del colectivo con situación de precariedad, en especial a las personas trans, que den acceso a formación y puestos de trabajo más cualificados.
+@@@ erc-0742
+@t
+Estamos transitando por una época de mucha dificultad, en la que se superponen la crisis medioambiental y de recursos; la crisis económica, que comporta un empobrecimiento generalizado de la población; y la crisis política, que se manifiesta en la pérdida de derechos humanos y en los conflictos bélicos. Por eso es más necesario que nunca avanzar hacia un modelo productivo y económico que dé respuestas innovadoras a los retos medioambientales y socioeconómicos, que potencie un crecimiento inteligente, sostenible e integrador, centrado en las personas, responsable y transparente. Una economía inclusiva, arraigada en el territorio, con proyectos generadores de empleo estable y de calidad.
+
+Reconocer y promover la economía social y solidaria como parte integrante de una economía plural, con la voluntad de avanzar hacia la democratización económica, y contribuir a la consolidación y el desarrollo cualitativo y cuantitativo, tiene que ser un factor fundamental en el camino de la construcción republicana.
+@@@ erc-0743
+@t
+La base de la economía social y solidaria tiene sus raíces históricas en la tradición del cooperativismo en Cataluña, donde se encuentra muy arraigado desde mediados del siglo XIX. De hecho, ha sido la precursora del movimiento cooperativo en el Estado español. El movimiento obrero ha sido su gran impulsor. El cooperativismo nace para que el trabajador no sea explotado por el capitalista, sino que sea responsable y beneficiario de su esfuerzo, creando nueva riqueza, asociándose para alcanzar los objetivos, para remunerar el trabajo y no el capital.
+
+Las empresas de la economía social y solidaria generan empleo estable y tienen voluntad de permanencia, y son una opción sólida a largo plazo, a la vez que favorecen el desarrollo de la economía local. Son organizaciones gestionadas democráticamente por los socios, que participan activamente en la definición de políticas y la toma de decisiones.
+@@@ erc-0744
+@t
+En épocas de bonanza y también durante crisis anteriores, la iniciativa social en Cataluña ha dado muestras de firmeza, sacando adelante su actividad; las empresas sociales, ya sea en forma de cooperativa, sociedad laboral, centro especial de empleo, empresa de inserción o cualquiera de las otras fórmulas jurídicas, han trabajado duro para contribuir, desde propuestas diferentes de las clásicas, pero eficientes y modernas, a hacer crecer la economía catalana y a colaborar con las administraciones desde planteamientos de emprendimiento colectivo para hacer frente a necesidades y demandas sociales.
+
+La atención a las personas es uno de los retos más actuales de nuestra sociedad y también del futuro. Las empresas de la economía social y solidaria le dan respuesta desde una cultura empresarial basada en principios, que pone a las personas por delante del capital, y prioriza la búsqueda de calidad, la participación y la gestión responsable de los recursos. Por eso, la economía social y solidaria tiene que continuar desarrollándose y tiene que ser uno de los motores del desarrollo económico y de empleo, y por eso necesitamos dar un salto adelante en su reconocimiento.
+@@@ erc-0745
+@t
+La República Catalana tiene que construir un modelo catalán de economía por el bien común que sea plural y centrado en las personas, impulsando la democratización de todas las fases del ciclo económico y priorizando la satisfacción de las necesidades y las aspiraciones de las ciudadanas y los ciudadanos por encima del lucro.
+@@@ erc-0746
+@t
+1. **Transversalización de las políticas públicas promotoras y dinamizadoras de la economía social y solidaria**. Incorporación de la economía social y solidaria en todos los ámbitos formativos y educativos.
+@@@ erc-0747
+@t
+2. **Impulso de un mercado social** que fomente el consumo y el ahorro responsable y ético entre la ciudadanía y los diferentes agentes económicos.
+@@@ erc-0748
+@t
+3. **Desarrollo de la economía social y solidaria contando con los municipios**.
+@@@ erc-0749
+@t
+4. **Despliegue de un sistema fiscal** favorable a la economía social y solidaria, con la finalidad de mantener el empleo y de promover la reactivación económica.
+@@@ erc-0750
+@t
+5. **Emprendimiento colectivo** como forma de generación de nuevas empresas y actividad económica, específicamente en el ámbito del cooperativismo.
+@@@ erc-0751
+@t
+6. **Uso y gestión comunitaria de bienes públicos** mediante el reconocimiento y la promoción de experiencias ciudadanas relacionadas con el uso comunitario de espacios públicos susceptibles de ser cedidos a las iniciativas de la economía social y solidaria que impulsen la transformación social a través de la economía de los cuidados, el consumo, el acceso a la vivienda y la salud, entre otros.
+@@@ erc-0752
+@t
+- Promover un cambio legislativo para la creación de sociedades cooperativas de interés colectivo (SCIC) para promover la economía social y solidaria. Por ejemplo, las SCIC francesas son un modelo a seguir pero que actualmente la legislación española no contempla este tipo de entidades que básicamente constituyen una forma societaria público-comunitaria; en las SCIC participan agentes de la ESS y entidades públicas para llevar a cabo proyectos empresariales que respondan a intereses de la comunidad en cuestión, sería una buena nueva forma para vehicular empresarialmente las estrategias de los consejos municipales y comarcales de la ESS en caso de que estos se puedan constituir.
+@@@ erc-0753
+@t
+El sistema público de pensiones es una conquista de la clase trabajadora que, desde los valores de la solidaridad, ha conseguido esta medida de garantía de las condiciones materiales de vida de las personas trabajadoras en los momentos en que no pueden cubrir sus necesidades por medio de la percepción de un salario.
+
+Los sistemas de pensiones de reparto, como es el caso del español, funcionan a partir de las aportaciones que mensualmente hacen las personas trabajadoras. Las aportaciones se ingresan en la caja única de la Seguridad Social, desde donde se afrontan los pagos de las prestaciones contributivas de jubilación, de incapacidad, etc. Con el esfuerzo de quienes trabajan hoy, se abonan las pensiones de quienes las cobran en este mismo momento. Así, se crea un sistema de solidaridad de clase e intergeneracional. En este tipo de sistemas, hay una relación directa entre la sostenibilidad de las pensiones y la salud del mercado de trabajo. A más trabajo, y a más trabajo de calidad, más resistencia del sistema.
+@@@ erc-0754
+@t
+Hoy, la realidad estadística nos demuestra que, atendiendo a los ingresos por vía de cotizaciones a la Seguridad Social y a los gastos en forma de prestaciones contributivas, a pesar de la magra situación del mercado laboral español, la sostenibilidad del sistema público de pensiones es firme y robusta. De hecho, lo único que ha puesto en peligro este balance positivo han sido las ilegítimas e ilegales gestiones de los diferentes gobiernos del Partido Popular y del Partido Socialista, que han empleado el dinero de la caja de la Seguridad Social para financiar políticas públicas que tendrían que haberse afrontado desde las arcas del estado. En este sentido, el pasado año 2022, el Tribunal de Cuentas acreditó una primera cantidad de 103.000 millones de euros que fueron indebidamente asumidos por parte de la Seguridad Social entre 1989 y 2018.
+
+Desenmascarar esta gestión fraudulenta ha sido una de las tareas que ha liderado Esquerra Republicana en el Congreso de Diputados conjuntamente con los diferentes movimientos de pensionistas. Fruto de esta reivindicación, por primera vez, la Comisión de Seguimiento y Evaluación de los Acuerdos del Pacto de Toledo empezó a reconocer las irregularidades bajo el eufemismo de “gastos impropios” y estableció como objetivo alcanzar la “separación de fuentes”.
+@@@ erc-0755
+@t
+Así pues, resulta imprescindible profundizar y cuantificar la totalidad del saqueo a la caja de la seguridad social. Conocer aquel importe tiene una triple utilidad: 1. Acreditar que ha sido la clase trabajadora quien ha financiado doblemente la construcción del estado del bienestar durante las últimas décadas; 2. Demostrar la solvencia del sistema de pensiones y dejar en evidencia los discursos interesados de la derecha que tienen como objetivo privatizar el sistema; y 3. Garantizar la conquista de derechos sociales y la mejora de las condiciones de las personas trabajadoras en situación de jubilación en forma de incrementos de pensiones y rebaja de la edad de jubilación.
+@@@ erc-0756
+@t
+La República Catalana tiene que tener un sistema de pensiones de reparto sostenible, que tiene que pivotar sobre dos patas: contributiva y universal. La contributiva tiene que ser sostenible por sí misma a partir de las aportaciones de los trabajadores, sin que su financiación pueda quedar afectada por la vertiente universal o no contributiva. Este sistema contributivo, público y de reparto, tiene que permitir pensiones justas a las personas, y tiene que estar en relación con la cotización a lo largo de toda la vida laboral, pero, a la vez, tiene que tener unos mínimos que garanticen un nivel de ingresos adecuado.
+
+La vertiente universal, o no contributiva, tiene que permitir a las personas un nivel de suelo social que les permita una vida digna cuando no puedan acreditar cotizaciones, y tiene que estar vinculada, por un lado, a las situaciones de necesidad equiparables a las situaciones de prestaciones contributivas (jubilación, viudedad, incapacidad permanente, etc.), pero también, por otro lado, al sistema de garantía de ingresos de rentas garantizadas o de ciudadanía que se puedan establecer, y tiene que ser financiada por las aportaciones de los presupuestos públicos, no por las aportaciones de los trabajadores en activo.
+@@@ erc-0757
+@t
+- Rebaja de la edad ordinaria de jubilación a los 65 años de manera no condicionada a ninguna cotización mínima.
+@q
+Rebaja de la edad ordinaria de jubilación a los 65 años de manera no condicionada a ninguna cotización mínima
+@@@ erc-0758
+@t
+- Capacidad de elección de los 15 mejores años de entre toda la carrera de cotización a efectos de cómputo de la pensión de jubilación.
+@@@ erc-0759
+@t
+- Realizar una auditoría a las cuentas de la Seguridad Social en los términos de la Disposición Adicional sexta de la Ley 21/2021, de 28 de diciembre, para desenmascarar el saqueo de la Seguridad Social a través de todas las partidas destinadas a finalidades ajenas a los objetivos de la Seguridad social.
+@@@ erc-0760
+@t
+- Establecer un mecanismo eficaz y eficiente de gestión, estudio y reconocimiento de las solicitudes de jubilación anticipada por medio de coeficientes reductores en un plazo máximo de 3 meses desde su presentación.
+@@@ erc-0761
+@t
+- Rebaja de la edad ordinaria de jubilación en sectores o puestos de trabajo de especial exigencia o desgaste para las personas trabajadoras.
+@@@ erc-0762
+@t
+- Establecer un plan de compensación y retorno de las cantidades sustraídas de la caja de la Seguridad Social por medio de gastos impropios.
+@@@ erc-0763
+@t
+- Incrementar las pensiones mínimas y establecer revalorizaciones automáticas anclándolas a la evolución del Salario Mínimo Interprofesional dando cumplimiento a las exigencias de la Carta Social Europea.
+@@@ erc-0764
+@t
+- Garantizar la cotización correspondiente al 100 % de la jornada a todos los efectos y sin límite temporal en aquellos casos de reducción de jornada, interrupción en la prestación de servicios o excedencia con la finalidad de cuidar de hijos a cargo.
+@@@ erc-0765
+@t
+- Garantizar la cotización correspondiente al 100 % de la jornada a todos los efectos y sin límite temporal en situaciones de riesgo durante el embarazo o la lactancia natural.
+@@@ erc-0766
+@t
+- Incrementar el complemento contra la brecha de género en las pensiones para acabar con la discriminación machista del mercado de trabajo que se ve reproducida y amplificada en forma de discriminación en la percepción de prestaciones públicas.
+@@@ erc-0767
+@t
+- Mejorar el mecanismo de cobertura de lagunas de cotización complementando hasta 84 mensualidades por importe de la cotización media de la persona trabajadora para luchar contra la brecha de género en las pensiones.
+@@@ erc-0768
+@t
+- Transferir a las autonomías la gestión de las políticas pasivas de empleo y, en concreto, la de las prestaciones y subsidios de paro en el marco de un modelo de gestión integral territorializada de las políticas de empleo.
+@q
+Transferir a las autonomías la gestión de las políticas pasivas de empleo y, en concreto, la de las prestaciones y subsidios de paro
+@@@ erc-0769
+@t
+La liberalización del suelo impulsada por el PP y la burbuja inmobiliaria posterior comportaron también un crecimiento urbanístico desorbitado que cambió absolutamente el paisaje de pueblos y ciudades, especialmente grave en la costa, donde hizo desaparecer buena parte de los espacios naturales. Después, el gobierno socialista de Zapatero no tuvo el coraje de detener la burbuja inmobiliaria y la fiebre constructora –y destructora–. Y cuando el PP volvió al poder impulsó unas reformas legislativas en el ámbito medioambiental –obviando las directivas europeas– que han supuesto un importante retroceso en la protección del medio ambiente desde una óptica neoliberal y han abierto el camino de su privatización y mercantilización. Asimismo, estas reformas supusieron una importante recentralización e invasión competencial. Un modelo que no ha sido revertido por el Gobierno de PSOE y Unidas Podemos.
+
+El actual contexto de emergencia climática ha agudizado las consecuencias de las profundas carencias en materia medioambiental descritas anteriormente. Aun así, los últimos años han sido claves en legislación en materia de protección medioambiental, dado que la Unión Europea ha aprobado el llamado paquete “Fit for 55”, que establece un objetivo para la Unión de reducción de las emisiones netas de gases de efecto invernadero (las emisiones una vez deducidas las absorciones) en, al menos, un 55 % en 2030 respecto a los niveles de 1990.
+@@@ erc-0770
+@t
+En la misma línea, el estado español aprobó en el año 2021 la ley 7/2021, de cambio climático y transición energética. Esta ley establece el marco básico que tiene que marcar el camino hacia una descarbonización de la economía y una transición energética justa. A pesar de los avances de esta ley, que mejoró en gran parte gracias a las enmiendas introducidas durante la tramitación parlamentaria, se acabó aprobando un texto poco ambicioso e inconcreto en materias capitales para la protección del medio ambiente. Además, la ley ya nació obsoleta porque ya establecía unos objetivos de descarbonización inferiores a los marcados por Europa (la ley española establece una reducción del 23 % para el año 2030).
+
+Tampoco han estado alejadas de polémica algunas de las reformas introducidas por el ejecutivo español para favorecer la implementación de renovables. A pesar de la evidente necesidad de establecer un marco normativo que favoreciera el despliegue de las energías renovables en un contexto de crisis de precios y alta dependencia de las energías fósiles, el gobierno aprobó una normativa que permitía que los macroproyectos de renovables, aquellos de más de 50MW y que, por lo tanto, tienen un impacto mayor sobre el territorio, vieran relajados hasta el extremo los requisitos necesarios para la aprobación de los informes preceptivos de evaluación ambiental.
+@@@ erc-0771
+@t
+El Estado español también aprobó la ley 7/2022, de residuos y suelos contaminados, que comportaba avances significativos en materia de economía circular, como la introducción del sistema de Responsabilidad Ampliada del Productor, bajo el principio de “quien contamina paga”, o el impuesto a los plásticos no reutilizables. No obstante, el Estado español ocupa las primeras posiciones del ranking europeo en cuanto a incumplimiento de objetivos y dista mucho de un desarrollo adecuado de medidas técnicas y económicas que permitan avanzar hacia el residuo cero.
+
+Por eso, ante la evidente crisis ambiental, climática y de biodiversidad actual, es imprescindible continuar trabajando por una transformación profunda de los actuales modelos energéticos y productivos y avanzar hacia una sociedad de residuo cero.
+@@@ erc-0772
+@t
+La ley de costas ampara la destrucción de los ecosistemas y el mantenimiento de la especulación urbanística que tanto ha afectado a la costa, especialmente, con la desproporcionada reducción de la servidumbre de protección, la ampliación de la moratoria a 75 años y, además, permitiendo el derecho a compraventa.
+
+Medioambientalmente, esta ley supone la sentencia de muerte para determinados ecosistemas y paisajes costeros, con una especial afectación en humedales, salinas, dunas y acantilados. Asimismo, se legitima y ampara la destrucción de valiosos espacios naturales como es Trenc en sa Ràpita. Más allá de la pérdida de capital natural, esta ley obliga a hacer mayores inversiones públicas para frenar los efectos de la agudización de temporales y la subida del nivel del mar como consecuencia de la emergencia climática.
+@@@ erc-0773
+@t
+La República Catalana implantará un modelo medioambiental sostenible, innovador e integral en que la salud y el bienestar de las personas, la calidad del aire y la calidad del agua, integrando la producción y el respeto y la protección del entorno natural, sean sus ejes centrales. Una república que apueste decididamente por la sostenibilidad y el residuo cero, que impulse la transición energética hacia las energías 100 % renovables, que implante una nueva cultura del agua y que lleve a cabo una política integral de gestión del territorio que haga posible la explotación racional y sostenible de sus recursos naturales.
+
+En un planeta donde los recursos naturales son finitos y el cambio climático es un hecho, la República Catalana tendrá el deber y la responsabilidad de cambiar hacia un modelo productivo sostenible y de consumo responsable que garantice las necesidades de las generaciones futuras.
+
+En el ámbito del medio ambiente los pilares de la República son:
+@@@ erc-0774
+@t
+1. **Acción hacia la emergencia climática** con el compromiso de tomar medidas para la reducción de emisiones contaminantes y la mejora de la calidad del aire.
+@@@ erc-0775
+@t
+2. **Energía 100 % renovable, democrática y de proximidad** que garantice el acceso a la energía a precios asequibles.
+@@@ erc-0776
+@t
+3. **Una estrategia de gestión hacia el residuo cero**, con la implementación de sistemas de economía circular para una transformación de los residuos con ecodiseño y procesos de gestión innovadores.
+@@@ erc-0777
+@t
+4. **Una nueva cultura del agua eficiente y sostenible**, con un sistema integrado del ciclo del agua que tienda a la gestión pública, garantizando un suministro mínimo y recuperando los acuíferos y los caudales ecológicos.
+@@@ erc-0778
+@t
+5. **Preservación y conservación de la biodiversidad**, hecha desde la gestión del medio natural, poniendo en valor los servicios ecosistémicos y su carácter multifuncional, y los usos económicos y de ocio que el medio natural tiene.
+@@@ erc-0779
+@t
+- Impulsar acciones para garantizar el cumplimiento de la Agenda 2030 de objetivo de desarrollo sostenible.
+@q
+Impulsar acciones para garantizar el cumplimiento de la Agenda 2030 de objetivo de desarrollo sostenible
+@@@ erc-0780
+@t
+- Incrementar los objetivos de descarbonización previstos en la Ley 7/2021 hasta el 55 % en el año 2030 en relación con las emisiones de 1990, en línea con lo acordado por la Unión Europea
+@q
+Incrementar los objetivos de descarbonización previstos en la Ley 7/2021 hasta el 55 % en el año 2030
+@@@ erc-0781
+@t
+- Establecer medidas urgentes contra las emisiones de partículas contaminantes de los barcos de gran tonelaje en los puertos.
+@@@ erc-0782
+@t
+- Impulsar medidas de lucha contra la contaminación lumínica.
+@@@ erc-0783
+@t
+- Luchar contra la deforestación importada. Instar al Gobierno español a continuar defendiendo en las instituciones europeas medidas de minimización del riesgo de deforestación y degradación de los bosques asociados a los productos comercializados en la UE
+@@@ erc-0784
+@t
+- Priorizar el transporte por tren ante el avión, tanto de personas como de mercancías, imponiendo limitaciones a los vuelos cuando hay alternativa en tren.
+@q
+Priorizar el transporte por tren ante el avión, tanto de personas como de mercancías, imponiendo limitaciones a los vuelos cuando hay alternativa en tren
+@@@ erc-0785
+@t
+- Desplegar con agilidad y eficiencia los puntos de recarga rápida para vehículos eléctricos.
+@@@ erc-0786
+@t
+- Electrificar las zonas portuarias para conectar los barcos y cruceros
+@@@ erc-0787
+@t
+- Implementar un impuesto al transporte aéreo, impulsar las acciones necesarias para aplicar un gravamen sobre el queroseno a toda la navegación aérea en el marco de la UE.
+@@@ erc-0788
+@t
+- Avanzar en la reducción de los productos de un solo uso, que tienen un fuerte impacto ambiental
+@@@ erc-0789
+@t
+- Impulsar el etiquetado con la huella de carbono que soportan los productos de consumo, para facilitar la compra ambientalmente responsable
+@@@ erc-0790
+@t
+- Desplegar las políticas necesarias para garantizar que los productos que se convierten en residuos no contengan sustancias ni aditivos perjudiciales para la salud humana ni los ecosistemas terrestres y acuáticos. En concreto:
+@@@ erc-0791
+@t
+- Implantación y control de la implantación de la prohibición de uso de ftalatos y bisfenol A en los envases, especialmente alimentarios.
+@@@ erc-0792
+@t
+- Obligación a productores y distribuidores a indicar el contenido de sustancias químicas en el etiquetado de los productos, especialmente en los productos de higiene íntima (compresas, tampones, pañales...) y cosmética.
+@@@ erc-0793
+@t
+- Contribución al desarrollo europeo de normativas a favor del residuo y los tóxicos cero, tal como la nueva Directiva de Ecodiseño, la Directiva de Claims Ambientales, la Directiva de productos químicos en contacto con alimentos etc. y su rápida y correcta transposición al marco normativo estatal.
+@@@ erc-0794
+@t
+- Adoptar medidas concretas para promover un aumento efectivo de la reutilización e incentivar su demanda así como poner freno a la obsolescencia prematura de los productos de consumo. En este sentido, se propone:
+@@@ erc-0795
+@t
+- Garantizar el derecho a la reparación de las personas consumidoras.
+@@@ erc-0796
+@t
+- Dar apoyo, incentivar (también fiscalmente) y visibilizar las iniciativas existentes de reducción, recuperación, reparación, reutilización y reciclaje, y aquellas otras que merezca la pena trasladar a nuestra realidad dada su probada eficacia
+@@@ erc-0797
+@t
+- Impulsar la rápida ratificación del Estado Español del Tratado de los Océanos de la ONU.
+@@@ erc-0798
+@t
+- Modificar la Ley del Suelo: régimen jurídico del suelo, valoraciones y responsabilidad patrimonial que permita a la Generalitat de Catalunya, a la Generalitat Valenciana y al Govern de les Illes Balears ser más ambiciosos en el proceso iniciado de revisión del planeamiento urbanístico aprobado las últimas décadas, cuando prevé crecimientos excesivos incompatibles con un modelo de desarrollo urbanístico sostenible.
+@@@ erc-0799
+@t
+- Modificar la Ley de costas por un modelo más respetuoso con la distribución competencial de la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, que acerque el centro de decisión a la ciudadanía y articule un modelo de gestión integral que permita abordar los retos del cambio climático.
+@q
+Modificar la Ley de costas por un modelo más respetuoso con la distribución competencial de la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears
+@@@ erc-0800
+@t
+- Traspasar todas las competencias de gestión del Delta del Ebro a la Generalitat de Catalunya.
+@q
+Traspasar todas las competencias de gestión del Delta del Ebro a la Generalitat de Catalunya.
+@@@ erc-0801
+@t
+- Traspasar todas las competencias de gestión de la Albufera a la Generalitat Valenciana.
+@q
+Traspasar todas las competencias de gestión de la Albufera a la Generalitat Valenciana.
+@@@ erc-0802
+@t
+- Modificar el Plan Hidrológico del Ebro para garantizar los caudales ecológicos, el equilibrio medioambiental y hacer un uso eficiente del agua.
+@@@ erc-0803
+@t
+- Impulsar proyectos de aguas regeneradas y fomentar su uso para consumos no de boca.
+@@@ erc-0804
+@t
+- Aprobar un fondo de ayudas estatal de lucha contra la sequía, como ya ha hecho la Generalitat de Catalunya.
+@@@ erc-0805
+@t
+Los últimos años han dejado en evidencia, una vez más, las debilidades del oligopolio eléctrico del estado español. Ante el contexto global de incremento exponencial del precio de la electricidad y del gas, las implicaciones en el caso español se han visto agravadas por la falta de competencia dentro del sector energético.
+
+En el estado español hay monopolios territoriales de facto, con compañías dominantes en los segmentos de generación, distribución y comercialización repartidas por zonas, lo que permite, entre otros, hacer un uso cautivo de la energía hidráulica que no contribuye a controlar el precio de la energía en momentos excepcionales como los que hemos sufrido. Además, este sistema centralizado tanto de concepción, como de operadores que reducen el nivel de competencia, también distorsionan un despliegue de renovables adecuado a la realidad territorial.
+@@@ erc-0806
+@t
+Al insostenible encarecimiento de los precios de la electricidad tampoco ha ayudado el actual sistema de fijación de precios de la electricidad, basado en un sistema marginalista. Este modelo, el mismo para todos los estados miembros de la UE, fija el precio de la electricidad en una subasta, donde las empresas generadoras de electricidad expresan cuánta energía pueden producir y a qué precio. El sistema marginalista de fijación de precios comporta que se empiece a cubrir la demanda con las ofertas más baratas y la última tecnología en entrar, la más cara, marque el precio del resto. En la práctica, sin embargo, ni la competencia es perfecta, ni la tecnología, la información y los recursos están al alcance de todo el mundo. Así, las ineficiencias económicas que puede implicar el sistema marginalista (en situaciones como la de precios muy altos del gas) se tendrán que corregir para garantizar que no hay extracción de rentas a las personas consumidoras.
+@q
+las ineficiencias económicas que puede implicar el sistema marginalista (en situaciones como la de precios muy altos del gas) se tendrán que corregir
+@@@ erc-0807
+@t
+Además, esta situación se agrava según lo imperfecta que sea la competencia, y así pasó en el caso del mercado oligopolista español; donde encontramos empresas que operan con más de una tecnología y pueden ajustar lo que producen con una u otra para fijar el precio que les garantiza los máximos beneficios que, en cambio, no llega a las personas consumidoras. Así, aunque está claro que la innovación aporta disrupción técnica que permite resolver el sistema energético de manera más limpia y eficiente, estas eficiencias económicas no tienen que recaer solo en los operadores, sino que también tienen que llegar a los consumidores. Para hacerlo posible, es necesario que los ciudadanos y las empresas pasen de ser "solo consumidores" a poder aportar servicios al conjunto del sistema por los que puedan tener ingresos. De esta manera se reducirá su coste energético y el del conjunto del sistema.
+@@@ erc-0808
+@t
+Así pues, esta evidente falta de competencia, más allá del contexto geopolítico, ha comportado un encarecimiento de los precios de la electricidad como nunca se había visto. Por todo ello, hay que incrementar de manera clara la competencia en todos los segmentos y añadir nuevos actores al sistema, en la línea de lo que establece la Directiva de Mercado Interior de la Electricidad. También tiene que ser una prioridad máxima emprender todas aquellas acciones que tengan como objetivo facilitar las condiciones de acceso al autoconsumo.
+@@@ erc-0809
+@t
+La década de los años 20 nos ha puesto sobre la mesa el trilema energético. Hemos visto ponerse en riesgo la seguridad de suministro, la afectación a familias, empresas y al conjunto de la economía de los altos precios energéticos y asistimos a los peores escenarios de emisiones de CO2, que nos obligan a tomar medidas drásticas de reducción de las mismas. Esto hace necesario, primero dotarnos de nuevas herramientas normativas que actualicen el sistema energético sobre la base de las Directivas y Reglamentos del Clean Energy package de la UE. Y, por otro lado, de una revisión profunda de la fiscalidad del conjunto de productos energéticos (electricidad, gas, gasolinas, diésel, etc.) en base a las emisiones de CO2 que ordene el desbarajuste y heterogeneidad actual que, a menudo, da señales contradictorias. Estas dos grandes reformas, a la que se sumaría la reforma de las redes eléctricas e interconexiones, tienen que dotar los fundamentos para desplegar un sistema energético descarbonizado que nos garantice durante la próxima década un suministro fiable y competitivo.
+
+La transición energética solo puede avanzar si transformamos un modelo energético centralizado y vertical en un modelo descentralizado y distribuido, que priorice la generación de km0 y facilite al consumidor ejercer sus derechos.
+@@@ erc-0810
+@t
+La transformación verde tiene que ser una de las grandes apuestas de la República Catalana en la que se tiene que transitar hacia un modelo energético renovable, democrático y de proximidad con complicidad con el territorio y que garantice a toda la ciudadanía el acceso a la energía a precios asequibles. Una transición energética que nos tiene que permitir alcanzar los compromisos internacionales sobre la emergencia climática y cumplir con los objetivos de desarrollo sostenible de la Agenda 2030.
+
+La transición energética hacia las energías renovables es una auténtica revolución del modelo de vida que vivimos. Tenemos que avanzar hacia un modelo de energía 100 % renovable, de mayor eficiencia, que se base en la producción de proximidad, fomentando el cooperativismo y el autoconsumo, las redes inteligentes de gestión y la democratización del mercado energético, libre de monopolios y con unos precios justos, que garantice el acceso a la energía a toda la ciudadanía.
+
+En definitiva, una República que apueste decididamente por la sostenibilidad ambiental, la energía renovable y la democratización de la producción contando con el territorio.
+
+En energía, los ejes son los siguientes:
+@q
+Una transición energética que nos tiene que permitir alcanzar los compromisos internacionales sobre la emergencia climática y cumplir con los objetivos de desarrollo sostenible de la Agenda 2030
+@@@ erc-0811
+@t
+1. **Una estrategia energética de país y de futuro sostenible** con una apuesta por las energías 100 % renovables.
+@@@ erc-0812
+@t
+2. **Producción de kilómetro cero** a través del cooperativismo, el autoconsumo, redes inteligentes de gestión y comunidades energéticas locales.
+@@@ erc-0813
+@t
+3. **Complicidad con el territorio** a la hora de promover infraestructuras eólicas y fotovoltaicas.
+@@@ erc-0814
+@t
+4. **Democratización del mercado energético** con unos precios justos y libres de monopolios.
+@@@ erc-0815
+@t
+- Promover medidas para la reducción de consumos a nivel particular y empresarial (aislamientos de los edificios, subvenciones para la renovación de los aparatos eléctricos por otros más eficientes (categoría A), cambios de hábitos con información fiable y útil, etc.)
+@@@ erc-0816
+@t
+- Impulsar una nueva ley del sector eléctrico y una ley de los gases renovables (en sustitución de la de hidrocarburos) que transponga las directivas del Clean Energy package y actualice la realidad del sector a los retos climáticos, de seguridad energética y económicos que tenemos planteados durante la próxima década.
+@@@ erc-0817
+@t
+- Reforma de la fiscalidad energética para alcanzar una fiscalidad consistente y coherente entre los diferentes usos finales de energía y los objetivos ambientales y de redistribución de rentas.
+@@@ erc-0818
+@t
+- Aplicar un impuesto sobre el carbono para desincentivar su emisión y estimular la aparición de un nuevo modelo de producción y consumo descarbonizado y basado en la economía circular.
+@@@ erc-0819
+@t
+- Establecer un marco jurídico y normativo para un buen desarrollo de una red de infraestructuras de puntos de recarga de vehículos eléctricos y de hidrógeno, alineados con los objetivos de la Unión Europea.
+@@@ erc-0820
+@t
+- Impulsar una auditoría de los costes reales del sistema eléctrico: modelos de producción, transporte y distribución, con el objetivo de modificar el actual sistema de subasta eléctrica y situar la deuda real de tarifa eléctrica.
+@q
+Impulsar una auditoría de los costes reales del sistema eléctrico: modelos de producción, transporte y distribución, con el objetivo de modificar el actual sistema de subasta eléctrica
+@@@ erc-0821
+@t
+- Facilitar la tramitación de las instalaciones de autoconsumo compartido: Agilizar los trámites de legalización de las instalaciones de autoconsumo compartido y garantizar una buena calidad de la señal eléctrica de la red de distribución.
+@@@ erc-0822
+@t
+- Impedir las prácticas oligopolísticas en los sectores energéticos, mediante la modificación de las leyes básicas, para:
+ - a) romper la integración vertical del sistema eléctrico
+ - b) impulsar que las redes de distribución sean de titularidad pública
+@@@ erc-0823
+@t
+- Recuperar y traspasar la gestión y la titularidad pública de las centrales hidroeléctricas a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears.
+@q
+Recuperar y traspasar la gestión y la titularidad pública de las centrales hidroeléctricas a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears.
+@q
+Recuperar y traspasar la gestión y la titularidad pública de las centrales hidroeléctricas a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears
+@@@ erc-0824
+@t
+- Velar por que, mediante la transposición de la Directiva 2019/944 de Mercado Interior, se contemple abrir los mercados de la energía, como el de la regulación primaria o FCR, a la participación de la demanda y almacenamiento, con especial atención a la figura del agregador independiente y las comunidades locales de energía.

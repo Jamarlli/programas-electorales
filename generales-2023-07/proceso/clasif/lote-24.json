@@ -1,0 +1,2618 @@
+[
+ {
+  "id": "junts-0151",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Exigir mejores dotaciones para el aeropuerto del Prat mientras no haya gestión individualizada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0152",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Aumentar inversiones y reducir tasas en los aeropuertos de Girona y Reus",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0153",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Agilizar la navegación por GPS y abrir a vuelos extra-Schengen Andorra-la Seu",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0154",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Asumir las competencias estatales en aviación civil y crear una administración aeroportuaria",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe gestionar los aeropuertos de las comunidades? → traspasar las competencias a la Generalitat"
+ },
+ {
+  "id": "junts-0155",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Reclamar la titularidad y administración de toda la red ferroviaria de Cataluña",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe ser titular de la red ferroviaria de Rodalies y Cercanías? → la Generalitat, con fondos suficientes"
+ },
+ {
+  "id": "junts-0156",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Unificar en IFERCAT la gestión de toda la red ferroviaria de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0157",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Garantizar servicios ferroviarios de calidad en Rodalies, Media Distancia y Alta Velocidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0158",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Transformar Rodalies en líneas de metro regionales en seis comarcas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0159",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Exigir el cumplimiento del traspaso de Rodalies de 2010 y su financiación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0160",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Eliminar los pasos a nivel y soterrar vías en Montcada, l'Hospitalet y Sant Feliu",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0161",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Ejecutar la agenda catalana del Corredor Mediterráneo, con accesos a los puertos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0162",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Participar en los órganos europeos de desarrollo del Corredor Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0163",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Finalizar la estación intermodal de la Sagrera y la rehabilitación de su entorno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0164",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Impulsar el Pacto para las infraestructuras del Camp de Tarragona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0165",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "amb-costas"
+  ],
+  "titular": "Ejercer las plenas competencias de Cataluña en puertos y costas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0166",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Traspasar la titularidad y gestión de los puertos de Barcelona y Tarragona",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe gestionar los puertos de interés general? → traspasar su titularidad y gestión a la Generalitat"
+ },
+ {
+  "id": "junts-0167",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Desregular la normativa portuaria para que los puertos fijen sus tasas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0168",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Aprobar una ley de puertos que transfiera capitanías marítimas y marina mercante",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0169",
+  "subtema": "amb-costas",
+  "otros": [],
+  "titular": "Gestionar la franja costera y su protección respetando las concesiones existentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0170",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Convertir Palamós en puerto Schengen",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0171",
+  "subtema": "trans-general",
+  "otros": [
+   "trans-publico"
+  ],
+  "titular": "Transporte público como cuarta pata del estado del bienestar y movilidad sostenible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0172",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Aumentar la aportación del Estado a la Autoridad del Transporte Metropolitano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0173",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Reclamar financiación estatal para los consorcios de transporte de Girona, Lleida y Tarragona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0174",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Asumir la competencia del transporte nacional e internacional de viajeros y mercancías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0175",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Crear servicios regionales de alta velocidad entre las capitales catalanas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0176",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Revisar las normas para fomentar la bicicleta y la seguridad de los ciclistas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0177",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Aprobar una ley de aguas para que la Generalitat gestione todas las cuencas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0178",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Presentar un inventario de concesiones de agua y obras hidráulicas a asumir",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0179",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Derogar los caudales mínimos de la desembocadura del Ebro para conservar el Delta",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los caudales ecológicos del tramo final del Ebro? → aumentarlos para conservar el Delta"
+ },
+ {
+  "id": "junts-0180",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Asumir la titularidad de la red viaria que gestiona el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0181",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Implantar el pago por uso en todas las vías con recaudación para la Generalitat",
+  "ejes": [
+   {
+    "eje": "eje-peajes",
+    "posicion": "pago-por-uso"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0182",
+  "subtema": "trans-carreteras",
+  "otros": [
+   "trans-ferrocarril"
+  ],
+  "titular": "Priorizar obras pendientes: accesos al puerto de Barcelona, N-II, N-260 y A-27",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0183",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Establecer un plan de urgencia para mantener la red estatal de carreteras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0184",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "La conectividad como motor de desarrollo económico, territorial y de cohesión social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0185",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "Extender internet de alta velocidad e impulsar las tecnologías 5G y 6G",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0186",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "Modificar la Ley de telecomunicaciones para revertir la recentralización y traspasar competencias a ayuntamientos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0187",
+  "subtema": "dig-telecom",
+  "otros": [
+   "eco-comercio"
+  ],
+  "titular": "Traspasar a la Generalitat la defensa de los usuarios de telecomunicaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0188",
+  "subtema": "dig-telecom",
+  "otros": [
+   "soc-discapacidad"
+  ],
+  "titular": "Aprobar un nuevo reglamento del servicio universal y un bono social de telecomunicaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0189",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Solicitar que Cataluña designe su propio coordinador de servicios digitales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0190",
+  "subtema": "cul-medios",
+  "otros": [
+   "cul-lenguas-oficiales"
+  ],
+  "titular": "Modificar las cuotas audiovisuales en catalán y ampliar las competencias del CAC",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0191",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Estimular la implantación de empresas para formar clústeres TIC en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0192",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Potenciar la industria catalana de software y hardware con deducciones fiscales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0193",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Impulsar un clúster europeo de tecnologías del móvil en Barcelona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0194",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Establecer cooperación entre sector digital y universidades para retener talento",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0195",
+  "subtema": "dig-industria",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Apoyar la digitalización de las pymes y traspasar los fondos Next Generation",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0196",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Potenciar Barcelona como hub de la industria de los videojuegos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0197",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Promover la inteligencia artificial, el big data y otras tecnologías habilitadoras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0198",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Dotar de recursos a los macroproyectos tractores de base tecnológica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0199",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Difundir la industria del conocimiento y promover infraestructuras para la industria 4.0",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0200",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Corregir con formación el impacto laboral de la industria del conocimiento",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0201",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Debate riguroso sobre los beneficios y riesgos de la inteligencia artificial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0202",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Crear un registro obligatorio de los sistemas de IA que usan las empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0203",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Regular qué tipo de datos no puede utilizar la inteligencia artificial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0204",
+  "subtema": "dig-industria",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Dedicar grupos judiciales específicos al uso inadecuado de la inteligencia artificial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0205",
+  "subtema": "der-igualdad-laboral",
+  "otros": [
+   "dig-industria"
+  ],
+  "titular": "Legislar para que la inteligencia artificial sea igualitaria y sin sesgo machista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0206",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Transferir las competencias en ciberseguridad y protección de infraestructuras críticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0207",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Crear un marco legal alineado con la UE que priorice derechos y privacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0208",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Ampliar la capacidad de intervención de la Autoridad Catalana de Protección de Datos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0209",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Desplegar infraestructuras tecnológicas para el voto electrónico en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0210",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "Impulsar una ciudadanía digital capacitada y protegida y mejorar la gobernanza digital",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0211",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "Reducir la brecha digital por edad y por razones económicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0212",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Modelo de administración abierta, transparente y centrada en el ciudadano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0213",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Desarrollar una administración innovadora y digital centrada en las personas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0214",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Potenciar la interoperabilidad de las administraciones para facilitar los trámites",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0215",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Desarrollo económico basado en la tecnología frente a la vieja política económica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0216",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Pasar de una economía de salarios bajos a una innovadora y sostenible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0217",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Diagnóstico: paro, bajos salarios, precariedad y poca inversión en I+D del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0218",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "La inversión en I+D+I como garantía de crecimiento, salarios y pensiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0219",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Crítica a las prioridades económicas del Estado: centralización y deslocalización de empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0220",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Apostar por Cataluña y la economía catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0221",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Invertir de forma estable y sostenida en I+D+I",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0222",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Apostar por la digitalización y la industria 4.0",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0223",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Invertir en formación con un fuerte contenido ocupacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0224",
+  "subtema": "amb-general",
+  "otros": [],
+  "titular": "Definir una estrategia ambiciosa y realista para la transición energética",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0225",
+  "subtema": "amb-residuos",
+  "otros": [],
+  "titular": "Adoptar políticas de reducción de residuos y sostenibilidad ambiental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0226",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Idear una política orientada al tejido productivo de pymes y autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0227",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Defender los intereses económicos catalanes ante las instituciones del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0228",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Derogar la Ley de unidad de mercado",
+  "ejes": [
+   {
+    "eje": "eje-unidad-mercado",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0229",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Aumentar la inversión pública en I+D un 10 % anual hacia el 3 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0230",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Priorizar la investigación que mejore la competitividad de las empresas industriales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0231",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Subvencionar proyectos de alto riesgo tecnológico e impulsar startups y transferencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0232",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Dar financiación estable a centros tecnológicos y grupos universitarios de investigación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0233",
+  "subtema": "eco-pymes",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Establecer financiación ágil para las fases tempranas de proyectos emprendedores científicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0234",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Desplegar planes de adopción acelerada de tecnologías avanzadas en las empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0235",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Potenciar la formación dual adaptada a la estructura empresarial catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0236",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Establecer una estrategia de compra pública innovadora adaptada a las pymes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0237",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Reforzar el compromiso plurianual de los planes estatales de investigación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0238",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Convertir las deducciones por I+D+I en crédito fiscal si falta cuota",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0239",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Dotar los proyectos de la estrategia de investigación e innovación RIS3CAT",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0240",
+  "subtema": "edu-idi",
+  "otros": [
+   "amb-residuos"
+  ],
+  "titular": "Incentivar la inversión en ecoinnovación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0241",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "hac-general"
+  ],
+  "titular": "La infrafinanciación de Cataluña como causa de su alta fiscalidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0242",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Crítica a una fiscalidad estatal centrada en rentas laborales y clases medias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0243",
+  "subtema": "hac-general",
+  "otros": [
+   "amb-clima"
+  ],
+  "titular": "Ajustar la política fiscal contra la desigualdad sin aumentar la presión fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0244",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Promover una fiscalidad que estimule el empleo y alivie las rentas medias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0245",
+  "subtema": "hac-general",
+  "otros": [
+   "amb-clima"
+  ],
+  "titular": "Usar la política fiscal como estímulo de la competitividad y la sostenibilidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0246",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Preparar un sistema fiscal propio mientras no haya un estado pleno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0247",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Atribuir a la Generalitat la titularidad de todos los impuestos de Cataluña",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "recaudacion-propia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0248",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Recaudar y gestionar todos los tributos desde la Agencia Tributaria de Cataluña",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "recaudacion-propia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0249",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Dar a la Generalitat datos y competencias contra el fraude fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0250",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Modificar la fiscalidad estatal hacia un sistema más justo, eficiente y redistributivo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0251",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Analizar una moderación de cotizaciones para personas con baja ocupabilidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0252",
+  "subtema": "hac-irpf",
+  "otros": [],
+  "titular": "Revisar y reequilibrar la tributación de las rentas del trabajo en el IRPF",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0253",
+  "subtema": "hac-irpf",
+  "otros": [
+   "trab-autonomos"
+  ],
+  "titular": "Deflactar las escalas de todos los impuestos y reformar la tributación de autónomos",
+  "ejes": [
+   {
+    "eje": "eje-irpf-2023",
+    "posicion": "deflactar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0254",
+  "subtema": "hac-irpf",
+  "otros": [
+   "soc-familias"
+  ],
+  "titular": "Aumentar las deducciones por maternidad en el IRPF hasta los 18 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0255",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Reducir la presión fiscal sobre las empresas catalanas para evitar el dumping fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0256",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Corregir que las pymes paguen un tipo efectivo superior a las grandes empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0257",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Bajar el impuesto de sociedades de las pymes del 25 % al 20 %",
+  "ejes": [
+   {
+    "eje": "eje-sociedades-2023",
+    "posicion": "bajar-pymes"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0258",
+  "subtema": "amb-clima",
+  "otros": [],
+  "titular": "Adaptar la fiscalidad a un modelo verde sin aumentar la presión fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0259",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Legislar para que las multinacionales tributen por sus beneficios reales en el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0260",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Aplicar la normativa BEPS de la OCDE contra la planificación fiscal agresiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0261",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Crear una «tasa Google» sobre la publicidad de las grandes tecnológicas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la tasa digital («tasa Google») a las grandes tecnológicas? → implantarla, preferentemente en toda la UE"
+ },
+ {
+  "id": "junts-0262",
+  "subtema": "hac-riqueza",
+  "otros": [],
+  "titular": "Impulsar en la UE la tasa a las transacciones financieras",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la tasa a las transacciones financieras? → impulsarla en la UE con exenciones para deuda pública y mercados de pymes"
+ },
+ {
+  "id": "junts-0263",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Establecer una base imponible común europea del impuesto de sociedades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0264",
+  "subtema": "amb-clima",
+  "otros": [
+   "hac-sociedades"
+  ],
+  "titular": "Recuperar la deducción del 8 % por inversiones de mejora ambiental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0265",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Aumentar las deducciones por donaciones a fundaciones y entidades sin ánimo de lucro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0266",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Medidas fiscales puntuales para sectores y colectivos específicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0267",
+  "subtema": "hac-irpf",
+  "otros": [
+   "cul-industrias",
+   "cul-deporte"
+  ],
+  "titular": "Bajar el IVA de funerarias, peluquerías y deporte, y al 4 % la cultura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0268",
+  "subtema": "hac-irpf",
+  "otros": [],
+  "titular": "Aclarar que las subvenciones a entidades culturales, deportivas y de investigación no tributan IVA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0269",
+  "subtema": "hac-irpf",
+  "otros": [],
+  "titular": "Eximir de IVA la donación de alimentos por parte de empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0270",
+  "subtema": "hac-irpf",
+  "otros": [
+   "san-medicamentos"
+  ],
+  "titular": "Compensar a las familias con celiaquía con desgravación en IRPF y menor IVA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0271",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Defender un sistema financiero al lado de la economía productiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0272",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Dotar de licencia bancaria al Institut Català de Finances",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0273",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Estimular la competencia bancaria y diversificar los tipos de entidades financieras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0274",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Mejorar la regulación del crowdlending, el crowdfunding y la microfinanciación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0275",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Reestructurar el ICO para que aporte más recursos a las pymes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0276",
+  "subtema": "eco-pymes",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Fomentar la inversión en emprendimiento innovador de base científica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0277",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Evitar el sobreendeudamiento familiar y los intereses excesivos en el consumo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0278",
+  "subtema": "trab-general",
+  "otros": [
+   "trab-activas"
+  ],
+  "titular": "Descentralizar las políticas activas y pasivas de empleo para bajar el paro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0279",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Diagnóstico: la reforma laboral no ha reducido la precariedad ni mejorado el empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0280",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Reducir el paro y la precariedad y mejorar la calidad del empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0281",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Reducir el paro catalán al 6,3 % creando 185.000 puestos de trabajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0282",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Mejorar la calidad del empleo con cinco compromisos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0283",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Aumentar las políticas activas para colectivos concretos, gestionadas por la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0284",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Impulsar la actividad productiva y competitiva para crear y mejorar el empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0285",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Balance: aumento del SMI de 900 a 1.080 euros en la legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0286",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Fijar un SMI catalán desde 1.319 euros al mes según el coste de vida",
+  "ejes": [
+   {
+    "eje": "eje-smi-2023",
+    "posicion": "propio"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0287",
+  "subtema": "trab-legislacion",
+  "otros": [
+   "edu-fp"
+  ],
+  "titular": "Acompañar cualquier reforma laboral de formación y seguridad para el trabajador",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0288",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Crear un marco propio de relaciones laborales e impulsar los pactos de empresa",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué convenios deben prevalecer, los estatales o los autonómicos? → marco propio de relaciones laborales y pactos de empresa"
+ },
+ {
+  "id": "junts-0289",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Regular la «mochila austriaca» y un nuevo sistema de indemnizaciones por despido",
+  "ejes": [
+   {
+    "eje": "eje-despido-2023",
+    "posicion": "cuenta-individual"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0290",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Sancionar la contratación fraudulenta y dar más recursos a la Inspección de Trabajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0291",
+  "subtema": "trab-activas",
+  "otros": [
+   "edu-fp"
+  ],
+  "titular": "Destinar el 1 % del PIB a políticas activas gestionadas por la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0292",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Aumentar la plantilla de orientadores profesionales y modernizar la búsqueda de empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0293",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Vincular las prestaciones por desempleo a acciones de reincorporación al trabajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0294",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Traspasar las políticas pasivas de empleo a la Generalitat",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe gestionar las prestaciones por desempleo? → traspasarlas a la Generalitat"
+ },
+ {
+  "id": "junts-0295",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Regular las agencias globales de empleo y propiciar la colaboración público-privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0296",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Promover planes de recolocación en despidos colectivos sin mínimo de plantilla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0297",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Diagnóstico: el 45 % de la población activa tiene baja cualificación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0298",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Reformar la formación para el empleo con más protagonismo de las empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0299",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Adaptar la formación de los jóvenes con titulaciones flexibles y más formación dual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0300",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Orientar la formación a parados y recualificación, con gestión de la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0301",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Reforzar el reconocimiento de la experiencia y las competencias laborales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0302",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Mejorar el acceso de las pymes a la formación de sus trabajadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0303",
+  "subtema": "edu-fp",
+  "otros": [
+   "soc-juventud"
+  ],
+  "titular": "Integrar la formación profesional educativa y laboral y extender la formación dual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0304",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Adecuar las prestaciones por desempleo a quienes tienen hijos o dependientes a cargo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0305",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Recuperar el subsidio especial para parados mayores de 45 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0306",
+  "subtema": "soc-pobreza",
+  "otros": [],
+  "titular": "Implantar el ingreso mínimo vital y que llegue a la población prevista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0307",
+  "subtema": "soc-juventud",
+  "otros": [
+   "trab-jubilacion"
+  ],
+  "titular": "Combatir el paro joven con garantía juvenil gestionada por la Generalitat y becas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0308",
+  "subtema": "soc-juventud",
+  "otros": [
+   "trab-legislacion"
+  ],
+  "titular": "Reforzar la lucha contra el fraude laboral que más afecta a los jóvenes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0309",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Actualizar la normativa de trabajos prohibidos a la mujer y a los menores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0310",
+  "subtema": "edu-fp",
+  "otros": [
+   "soc-juventud"
+  ],
+  "titular": "Regular en el ámbito laboral las prácticas de estudiantes de FP superior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0311",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Potenciar la formación dual universitaria con títulos conjuntos y reconocimiento de prácticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0312",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Ofrecer oportunidades de retorno a los jóvenes formados que se marchan",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0313",
+  "subtema": "soc-juventud",
+  "otros": [
+   "trab-autonomos"
+  ],
+  "titular": "Reforzar el apoyo al autoempleo joven y facilitar el acceso a autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0314",
+  "subtema": "edu-fp",
+  "otros": [
+   "trab-activas"
+  ],
+  "titular": "Poner en marcha programas de formación y recualificación para mayores de 45 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0315",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Reducir costes sociales e incentivar la recolocación de mayores de 55 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0316",
+  "subtema": "trab-activas",
+  "otros": [
+   "trab-salarios"
+  ],
+  "titular": "Incorporar a los convenios cláusulas de no discriminación por edad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0317",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Balance: mejoras en el régimen de autónomos durante la pasada legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0318",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Promover un plan estratégico del trabajo autónomo y reformar su Estatuto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0319",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Regular todo el trabajo autónomo y equiparar derechos con el Régimen General",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0320",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Medidas sobre el Estatuto del trabajo autónomo y sus cotizaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0321",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Establecer cotizaciones progresivas de los autónomos según sus ingresos reales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0322",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Establecer una tarifa cero para autónomos no habituales o con ingresos bajos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0323",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Regular una tarifa plana reducida de dos años para nuevos autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0324",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Bonificar el 50 % de cotizaciones por el primer trabajador de un autónomo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0325",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Permitir aportaciones voluntarias de los autónomos a final de año",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0326",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Equiparar la prestación por cese de actividad a la de desempleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0327",
+  "subtema": "trab-autonomos",
+  "otros": [
+   "trab-activas"
+  ],
+  "titular": "Dar acceso al subsidio a los autónomos que agoten la prestación por cese",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0328",
+  "subtema": "trab-jubilacion",
+  "otros": [
+   "trab-autonomos"
+  ],
+  "titular": "Ampliar la jubilación activa a todos los autónomos, también los societarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0329",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Reglamentar de inmediato la figura del autónomo a tiempo parcial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0330",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Garantizar la presencia de representantes de los autónomos en el diálogo social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0331",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Regular el trabajo en plataformas digitales garantizando los derechos laborales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0332",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Simplificar la carga burocrática de los autónomos y darles ventajas fiscales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0333",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Aumentar los gastos deducibles de los autónomos en vehículo, suministros y combustible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0334",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Garantizar que los autónomos puedan aplazar el pago del IVA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0335",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Mantener los límites de facturación para tributar en estimación objetiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0336",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Revisar el funcionamiento del SII cuando los proveedores son autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0337",
+  "subtema": "trab-autonomos",
+  "otros": [
+   "hac-sociedades"
+  ],
+  "titular": "Permitir deducir las cuotas de autónomos societarios en el impuesto de sociedades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0338",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Revisar el marco de los TRADE para mejorar protección social y conciliación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0339",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Contemplar una cotización para TRADE a tiempo parcial o en cese programado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0340",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Eximir de tributación las indemnizaciones por cese de actividad de los TRADE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0341",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Dotar en los presupuestos apoyo financiero al emprendimiento a través de la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0342",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Establecer un régimen de infracciones y sanciones contra la morosidad comercial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0343",
+  "subtema": "trab-autonomos",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Dar más apoyo financiero a autónomos y emprendedores para expandir su actividad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0344",
+  "subtema": "trab-autonomos",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Articular un plan de segunda oportunidad para trabajadores por cuenta propia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0345",
+  "subtema": "trab-autonomos",
+  "otros": [],
+  "titular": "Crear mecanismos de alerta y ayuda para actividades autónomas con problemas de viabilidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0346",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Incluir las deudas con Hacienda y Seguridad Social en los acuerdos extrajudiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0347",
+  "subtema": "trab-autonomos",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Flexibilizar las moratorias de deudas públicas para autónomos que cesan involuntariamente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0348",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Avanzar en salud y prevención laboral según los conceptos de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0349",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Imputar a las empresas los gastos derivados de la falta de prevención",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0350",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Transferir a la Generalitat los fondos de prevención de riesgos laborales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0351",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Traspasar las mutualidades laborales a la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0352",
+  "subtema": "eco-economia-social",
+  "otros": [],
+  "titular": "Apoyar la economía social y solidaria, cooperativas y empresas de inserción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0353",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Aumentar la subvención por puesto en los centros especiales de trabajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0354",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Facilitar la contratación de personas con discapacidad en el mercado ordinario",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0355",
+  "subtema": "eco-economia-social",
+  "otros": [],
+  "titular": "Garantizar las ayudas a la contratación en empresas de inserción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0356",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Garantizar las bonificaciones a trabajadores con discapacidad cuando cambian de empresa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0357",
+  "subtema": "trab-activas",
+  "otros": [
+   "der-igualdad-laboral"
+  ],
+  "titular": "Avanzar en la erradicación de la discriminación laboral por edad y género",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0358",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Condicionar subvenciones y contratos públicos a la reserva de empleo por discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0359",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Aplicar cláusulas sociales efectivas en la contratación pública",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0360",
+  "subtema": "eco-general",
+  "otros": [],
+  "titular": "Políticas sectoriales de la Generalitat para adaptar la economía a las transformaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0361",
+  "subtema": "eco-comercio",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Exigir la retirada de los recursos de inconstitucionalidad contra leyes catalanes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0362",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Restituir las aportaciones estatales a políticas sectoriales y territorializar las subvenciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0363",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Canalizar los trámites empresariales por la Ventanilla Única Empresarial de la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0364",
+  "subtema": "agri-general",
+  "otros": [],
+  "titular": "Defender la agricultura y la pesca catalanas en agua, energía y comercio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0365",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Rectificar el Plan hidrológico del Ebro para garantizar el caudal del Delta",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los caudales ecológicos del tramo final del Ebro? → aumentarlos para conservar el Delta"
+ },
+ {
+  "id": "junts-0366",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Regular caudales para el riego catalán y eliminar el canon de vertidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0367",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Regionalizar los fondos de la PAC para definir desde Cataluña las políticas agrarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0368",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Exigir que la PAC estatal respete el Plan estratégico catalán agroalimentario",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0369",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Exigir que el Gobierno asuma el recorte del 5 % de la PAC",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0370",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Volver a financiar desde el Estado el 75 % del desarrollo rural catalán",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0371",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Definir como payés genuino a quien tenga un 25 % de ingresos agrarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0372",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Defender los intereses del sector agrario catalán ante la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0373",
+  "subtema": "agri-pac",
+  "otros": [
+   "eco-comercio-exterior"
+  ],
+  "titular": "Proteger ganado y cultivos catalanes de enfermedades y plagas importadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0374",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Apoyar al sector de la fruta dulce y cítrica ante la crisis de precios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0375",
+  "subtema": "eco-comercio-exterior",
+  "otros": [
+   "agri-pac"
+  ],
+  "titular": "Transferir a Cataluña la inspección sanitaria en origen, puertos y aeropuertos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0376",
+  "subtema": "agri-pesca",
+  "otros": [],
+  "titular": "Apoyar a las cofradías de pescadores y negociar indemnizaciones por paradas biológicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0377",
+  "subtema": "agri-pesca",
+  "otros": [],
+  "titular": "Redistribuir los fondos pesqueros en favor de la flota mediterránea de proximidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0378",
+  "subtema": "amb-biodiversidad",
+  "otros": [
+   "jus-policia"
+  ],
+  "titular": "Establecer protocolos de coordinación para incendios forestales transfronterizos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0379",
+  "subtema": "agri-pac",
+  "otros": [
+   "agri-pesca"
+  ],
+  "titular": "Agilizar trámites y pagos de ayudas a agricultores, ganaderos y pescadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0380",
+  "subtema": "agri-pac",
+  "otros": [
+   "hac-irpf"
+  ],
+  "titular": "Establecer la devolución trimestral del IVA en las explotaciones agrícolas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0381",
+  "subtema": "ener-renovables",
+  "otros": [
+   "amb-biodiversidad"
+  ],
+  "titular": "Potenciar la biomasa y el trabajo forestal para energía y prevención de incendios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0382",
+  "subtema": "agri-pac",
+  "otros": [
+   "eco-comercio"
+  ],
+  "titular": "Visibilizar obligatoriamente los productos de la UE en los puntos de venta",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0383",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Revisar y potenciar la Ley de la cadena alimentaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0384",
+  "subtema": "agri-pesca",
+  "otros": [],
+  "titular": "Revisar los planes de gestión pesquera con el consenso de los pescadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0385",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Potenciar la modernización de regadíos para optimizar el uso del agua",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0386",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Flexibilizar las normas de cierres controlados de la CHE en el Segre",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0387",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Exigir el cumplimiento de la resolución que garantiza los derechos de los payeses",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0388",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Posponer gradualmente la obligación del Cuaderno Integrado de Explotación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0389",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Flexibilizar los requisitos de la nueva PAC ante la sequía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0390",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Impulsar ayudas por las pérdidas de cosechas a causa de la sequía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0391",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Recuperar para la Generalitat las competencias exclusivas en comercio y horarios",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe regular los horarios comerciales? → la comunidad, con competencia exclusiva"
+ },
+ {
+  "id": "junts-0392",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Modificar leyes estatales para erradicar la venta ambulante ilegal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0393",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Profesionalizar las asociaciones comerciales y desplegar las áreas de promoción económica urbana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0394",
+  "subtema": "hac-sociedades",
+  "otros": [
+   "eco-comercio"
+  ],
+  "titular": "Regular la fiscalidad de las plataformas de venta en línea extranjeras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0395",
+  "subtema": "hac-sociedades",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Promover una reforma fiscal para pymes que exima los beneficios no distribuidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0396",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Aumentar las subvenciones para digitalizar el comercio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0397",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Promover campañas público-privadas de fomento del consumo y la actividad económica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0398",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Considerar estratégico y esencial el comercio de productos de primera necesidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0399",
+  "subtema": "hac-irpf",
+  "otros": [
+   "eco-comercio"
+  ],
+  "titular": "Reducir el IVA de todos los alimentos del 10 % al 4 %",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con el IVA de los alimentos? → bajarlo al 4 % en todos los productos"
+ },
+ {
+  "id": "junts-0400",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Exigir recursos contra la desertización comercial en centros urbanos y núcleos rurales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0401",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Garantizar el relevo generacional en el comercio con escuelas de oficios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0402",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Impulsar la innovación y la internacionalización como base de la política industrial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0403",
+  "subtema": "eco-industria",
+  "otros": [
+   "dig-industria"
+  ],
+  "titular": "Exigir recursos estatales para incorporar tecnologías digitales a la industria catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0404",
+  "subtema": "eco-industria",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Subvencionar proyectos industriales de riesgo tecnológico y nuevas startups",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0405",
+  "subtema": "amb-residuos",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Impulsar la economía circular en la industria con incentivos y fiscalidad verde",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0406",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Transferir ayudas para reindustrializar zonas perjudicadas por la crisis",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0407",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Dar estabilidad financiera a los centros tecnológicos de apoyo a la industria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0408",
+  "subtema": "eco-industria",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Transferir a la Generalitat competencias industriales y de propiedad industrial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0409",
+  "subtema": "trans-publico",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Desplegar puntos de carga de vehículos eléctricos con fondos Next Generation transferidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0410",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Atraer a Cataluña fábricas de baterías y vehículos eléctricos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0411",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Transferir a la Generalitat los recursos estatales de turismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0412",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Transferir a la Generalitat los paradores nacionales de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0413",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Atribuir a la Generalitat la señalización turística en las carreteras estatales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0414",
+  "subtema": "eco-turismo",
+  "otros": [
+   "eco-comercio"
+  ],
+  "titular": "Revisar las normas europeas sobre pasajeros aéreos y viajes combinados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0415",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "La competitividad de las pymes catalanas como clave del progreso económico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0416",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Derogar la parte vigente de la Ley de garantía de unidad de mercado",
+  "ejes": [
+   {
+    "eje": "eje-unidad-mercado",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0417",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Exigir recursos para un sistema más eficaz de créditos a la exportación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0418",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Promover una fiscalidad que estimule las exportaciones, sobre todo de las pymes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0419",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Transferir el 20 % del presupuesto del ICEX a ACCIÓ",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0420",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Facilitar visados a inversores, clientes y profesionales vinculados a empresas catalanas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0421",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Extender los bancos de pruebas reguladores para la innovación industrial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0422",
+  "subtema": "edu-idi",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Favorecer la colaboración público-privada en innovación y digitalización industrial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0423",
+  "subtema": "hac-irpf",
+  "otros": [],
+  "titular": "Agilizar la devolución del IVA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0424",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Mejorar los procesos de expatriación e impatriación, sobre todo en pymes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0425",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Adecuar los programas de internacionalización de las Cámaras a la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0426",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Centrar la I+D+I en desarrollo tecnológico e impacto industrial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0427",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Exigir la patente única europea y mejor protección de la propiedad intelectual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0428",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Mejorar los criterios fiscales de los proyectos de innovación e investigación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0429",
+  "subtema": "amb-residuos",
+  "otros": [],
+  "titular": "Incentivar fiscalmente la economía circular, el ecodiseño y los materiales reciclados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0430",
+  "subtema": "edu-idi",
+  "otros": [
+   "hac-irpf"
+  ],
+  "titular": "Eliminar el impacto del IVA sobre las subvenciones a centros de I+D+I",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0431",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Impulsar con garantías la compra pública innovadora",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0432",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Reformar la legislación de emprendimiento para equiparar los incentivos a economías avanzadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0433",
+  "subtema": "eco-pymes",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Redefinir el marco legal y fiscal para impulsar las empresas emergentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0434",
+  "subtema": "eco-pymes",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Establecer financiación ágil y de alto riesgo para proyectos emprendedores tecnológicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0435",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Revisar el marco legal y fiscal para facilitar la segunda oportunidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0436",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Limitar a un año la liquidación de empresas en quiebra no fraudulenta",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0437",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Garantizar financiación bancaria a pymes durante los acuerdos extrajudiciales de pagos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0438",
+  "subtema": "jus-administracion",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Regular el acceso de pymes en dificultades a la asistencia jurídica gratuita",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0439",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Crear un marco administrativo y fiscal favorable para captar talento foráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0440",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Defender una política económica específica para pymes y autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0441",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Modificar las leyes que dificultan el crecimiento de las pequeñas empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0442",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Abaratar y mejorar el acceso al crédito de pymes y autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0443",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Orientar el crédito oficial al crecimiento empresarial a largo plazo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0444",
+  "subtema": "hac-sociedades",
+  "otros": [
+   "hac-irpf"
+  ],
+  "titular": "Reducir sociedades e IRPF por los beneficios reinvertidos en la empresa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0445",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Simplificar la Ley de segunda oportunidad para autónomos y empresarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0446",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Modificar la Ley Concursal para condonar deudas públicas y salvar empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0447",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Establecer medidas laborales de apoyo a la creación de empleo en microempresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0448",
+  "subtema": "eco-pymes",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Simplificar trámites y licencias a empresas y potenciar la declaración responsable",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0449",
+  "subtema": "amb-general",
+  "otros": [
+   "amb-clima"
+  ],
+  "titular": "Emergencia climática y modelo energético seguro, competitivo y sostenible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0450",
+  "subtema": "amb-general",
+  "otros": [],
+  "titular": "Establecer una estrategia para electrificar la demanda energética",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0451",
+  "subtema": "viv-suelo",
+  "otros": [
+   "ener-renovables"
+  ],
+  "titular": "Apoyar la eficiencia energética y la rehabilitación en hogares y empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0452",
+  "subtema": "viv-suelo",
+  "otros": [],
+  "titular": "Activar un plan de rehabilitación energética con atención a hogares vulnerables",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0453",
+  "subtema": "eco-industria",
+  "otros": [
+   "amb-clima"
+  ],
+  "titular": "Acompañar al tejido industrial en la desfosilización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0454",
+  "subtema": "ener-mercado",
+  "otros": [],
+  "titular": "Revertir las tarifas de acceso eléctrico que penalizan a pymes y fábricas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0455",
+  "subtema": "ener-renovables",
+  "otros": [],
+  "titular": "Promover la instalación masiva de fotovoltaica particular sin barreras administrativas",
+  "ejes": [],
+  "nota": ""
+ }
+]

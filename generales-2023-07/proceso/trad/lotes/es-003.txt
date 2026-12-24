@@ -1,0 +1,750 @@
+@@@ erc-0404
+@t
+El model econòmic i social de l'Estat espanyol està en crisi des de fa anys i la pandèmia de la covid-19 així com les conseqüències de la invasió russa a Ucraïna han agreujat encara més la situació. Milions de persones pateixen l'atur, la pobresa, l'exclusió i la vulneració dels seus drets fonamentals. Aquesta realitat és insostenible i inacceptable i requereix una transformació estructural urgent que garanteixi condicions de vida dignes a mitjà i llarg termini.
+
+Per a aconseguir aquest objectiu, calen canvis profunds que transformin tots els paràmetres del sistema productiu, econòmic i social. Cal apostar per un model basat en la transició ecològica, la innovació tecnològica, la cohesió territorial, la igualtat de gènere i la justícia social. Cal impulsar sectors estratègics com les energies renovables, l'economia circular, l'agricultura sostenible, la indústria 4.0, els serveis públics de qualitat i l'economia social i solidària. Cal protegir els drets laborals, el salari mínim, les pensions, la sanitat, l'educació i la cultura. Cal garantir l'accés a l'habitatge, a la mobilitat, a la participació i a la diversitat.
+@@@ erc-0405
+@t
+Però aquesta transformació estructural no pot esperar. La ciutadania necessita mesures pal·liatives immediates per a fer front a la pèrdua de benestar social i econòmic que està patint. Cal reforçar els mecanismes de protecció social. Cal evitar els desnonaments sense garantia habitacional, els talls de subministraments bàsics o les retallades en serveis essencials.
+
+Però per a finançar totes aquestes polítiques cal una nova concepció redistributiva i equitativa en el pla fiscal. Cal que els qui més tenen contribueixin més al bé comú. Cal lluitar contra el frau fiscal, l'evasió de capitals i els paradisos fiscals. Cal crear impostos sobre les grans fortunes, les transaccions financeres o les emissions de CO2. Cal evitar retallades en les polítiques públiques i drets de la ciutadania que ens portaria a un escenari de regressió, precarització i empobriment.
+
+La crisi d’inflació ha provocat una gran pressió sobre els preus dels béns i serveis, reduint de manera dràstica la capacitat adquisitiva de les famílies. L'augment dels costos de producció, les restriccions en la cadena de subministrament global i la contenció de la demanda han contribuït a aquesta situació. Això ha afectat principalment les capes més vulnerables de la població, ja que els preus dels aliments, l'energia i altres productes bàsics han augmentat, posant una càrrega addicional sobre les economies domèstiques.
+@q
+Cal crear impostos sobre les grans fortunes, les transaccions financeres o les emissions de CO2.
+@@@ erc-0406
+@t
+S’han aguditzat també els problemes preexistents com l’accés a l'habitatge entre els joves. Les dificultats econòmiques han fet que moltes persones no puguin afrontar els pagaments del lloguer o les hipoteques, augmentant el risc d'exclusió i l'augment de les taxes de pobresa.
+
+Pel que fa a les condicions laborals, la darrera reforma laboral impulsada pel Govern de l'Estat no ha provocat, ni de lluny, els efectes de reducció de la precarietat que explicaven els seus promotors, sinó que ha desembocat en un augment de la precarietat del mercat de treball. La temporalitat i la inseguretat s’han convertit en estructurals. La incertesa econòmica i les dificultats de reactivació de certs sectors han generat una major inestabilitat en el mercat laboral, afectant especialment als treballadors més vulnerables.
+
+La manca d'ambició social del govern de l'Estat per protegir els més vulnerables i enfrontar-se als privilegiats que s'aprofiten d'aquesta situació d'inestabilitat ha generat que enlloc de prendre mesures contundents per garantir la protecció dels més desfavorits, el Govern espanyol ha apostat per protegir els interessos de les elits extractives i ha adoptat polítiques que agreugen encara més les desigualtats.
+@@@ erc-0407
+@t
+Les mesures adoptades pel Govern espanyol han estat insuficients per abordar les necessitats bàsiques de la població, com l'accés a l'habitatge, l'assistència sanitària i la protecció social. Aquesta manca d'ambició social del govern ha deixat moltes persones en una situació de precarietat i vulnerabilitat, sense els recursos ni el suport necessaris per fer front a aquesta crisi.
+@@@ erc-0408
+@t
+En lloc de buscar una distribució equitativa de la càrrega fiscal, el govern ha establert un sistema que pesa principalment sobre les classes mitjanes i treballadores, les pimes i els autònoms. Això significa que els que ja estan lluitant per sobreviure en aquest context de crisi econòmica i incertesa han de fer front a una càrrega fiscal elevada, mentre que els privilegiats continuen gaudint de beneficis fiscals i escapatòries legals que els permeten mantenir i augmentar les seves fortunes.
+
+Aquesta manca d'equitat fiscal és només una part del problema. El Govern espanyol també ha mostrat una manca d'interès en enfrontar-se als privilegiats que s'enriqueixen a partir d'aquesta situació d'inestabilitat. No s'han pres mesures per limitar els guanys exorbitants de les grans empreses i les persones més riques, ni s'han implementat polítiques per assegurar que aquests privilegiats contribueixin adequadament al benestar de la societat.
+
+La fiscalitat de les grans fortunes, que a través de figures com les sicavs permet l’elusió de bona part dels seus beneficis, converteix l’Estat espanyol en un dels estats europeus amb la pressió fiscal més baixa, malgrat que els tipus impositius estan a nivells relativament elevats des d’una òptica comparada.
+@@@ erc-0409
+@t
+Les grans empreses que generen beneficis milionaris paguen menys impostos que les pimes. De la mateixa manera, les rendes del capital i especulatives tributen molt menys que les rendes del treball.
+
+El sistema fiscal continua gravant amb més intensitat el treball de la ciutadania que el capital que tinguin. Es bonifiquen els impostos de patrimoni i successions, fins i tot per a les grans fortunes, i es permet l’enginyeria fiscal que fomenta l’elusió de l’impost de societats.
+@@@ erc-0410
+@t
+L’Estat va aprovar una llei de dependència el 2006 que havia de garantir una mínima cobertura per a totes aquelles persones en situació del vulnerabilitat. La realitat d’aquesta llei ha estat que l’Estat no ha aportat els recursos que preveia per garantir-ne el desplegament i ha traslladat tota la responsabilitat a les comunitats autònomes que han patit una situació d’asfíxia financera especialment severa durant els darrers anys de crisi econòmica.
+
+Coincidint amb el desè aniversari de la llei de dependència, la majoria dels grups parlamentaris al Congrés dels Diputats van signar un Pacte per la Dependència que havia de servir per impulsar el compromís de l’administració central per al desplegament de la llei. En totes les anàlisis d’evolució del sistema realitzades es constata que la insuficiència de finançament, agreujada molt especialment a partir del Reial decret llei 20/2012 aplicat pel govern Rajoy, és la principal causa de la desatenció en què s’està incorrent respecte a les persones en situació de dependència.
+
+La disminució del finançament a les autonomies des del juliol del 2012 fins al desembre del 2018 ha generat una xifra acumulada de deute no reconegut de 3.154 milions d’euros que han hagut d’assumir les comunitats autònomes, entre les quals Catalunya, el País Valencià i les Illes Balears han estat els territoris més castigats.
+@@@ erc-0411
+@t
+Malgrat tot, no s’ha previst ni intuït en cap projecte de pressupostos generals de l’Estat una estratègia per a la reversió de les retallades ni per al compliment dels compromisos de finançament 50-50% entre Estat i comunitats autònomes, uns compromisos que no s’han assolit en cap dels dotze exercicis des que s’aprova la llei.
+@@@ erc-0412
+@t
+A l’Estat espanyol s’estan retallant drets socials per mantenir la despesa militar. En primer lloc, perquè estan destinant recursos a armament en lloc de destinar-los a sanitat, dependència, educació o d’altres despeses socials. No en va, el finançament estatal per garantir el dret a la dependència (que és un dret) es xifrava en uns 800 milions d’euros, que és precisament la quantitat en què l’Estat incrementa anualment i de manera estructural, alterant els Pressupostos de l’Estat, la despesa militar amb l’excusa de pagar els grans projectes armamentístics.
+
+En segon lloc, perquè la despesa militar, disparada arran dels Governs Aznar i la cimera de l’OTAN de juny del 2022, ha contribuït de manera important amb més de 30.000 milions d’euros a la generació del deute amb què els governs espanyols han justificat les retallades socials i la manca d’inversió en polítiques socials. I finalment, perquè segueixen ampliant la despesa militar pressupostada ‒encara que no hi hagi diners‒ a compte de deute públic, obligant a noves retallades en el futur.
+@@@ erc-0413
+@t
+Els diferents governs espanyols han recorregut lleis aprovades pel Parlament de Catalunya, les Corts Valencianes o el Parlament de les Illes. En el cas de Catalunya, més de quaranta lleis catalanes han estat recorregudes al Tribunal Constitucional des de l’aprovació de l’Estatut d’Autonomia del 2006. Més de la meitat de recursos que l’executiu de l’Estat ha dirigit contra el Parlament han afectat polítiques socials i la recaptació d’impostos de la Generalitat. El bloqueig polític de la majoria conservadora del Congrés sobre el Parlament ha impedit a Catalunya desenvolupar polítiques socials més avançades. Malgrat l’existència a Catalunya de grans consensos respecte a drets socials bàsics, l’Estat ha bloquejat sistemàticament les iniciatives del Parlament. Aquelles formacions polítiques que com el PP són minoritàries a Catalunya han impedit que poguéssim avançar socialment. La gran majoria de lleis tombades pel TC s’han inspirat en lleis que són vigents en altres països del centre i el nord d’Europa. Una prova més que l’Estat vol evitar el canvi i la modernització per mantenir els privilegis.
+
+Un dels casos més greus va ser el de la llei de mesures urgents per afrontar l’emergència en l’àmbit de l’habitatge i la pobresa energètica. Fruit d’una ILP impulsada per entitats socials, va ser aprovada el 29 de juliol del 2015 per unanimitat, en una jornada que tothom va considerar històrica.
+@@@ erc-0414
+@t
+La llei prohibia l’execució de cap desnonament sense oferir abans un lloguer social, recollia la possibilitat de sancionar els grans tenidors d’habitatge i establia la necessitat de garantir els subministraments bàsics i d’aplicar les ajudes necessàries per evitar talls de subministrament, entre molts altres punts. El maig del 2016 molts dels articles que incloïa van quedar suspesos automàticament per l’admissió a tràmit del recurs d’inconstitucionalitat presentat pel govern espanyol.
+
+Aquesta no era la primera vegada que el Parlament legislava a favor d’aquestes famílies vulnerables. Dos anys abans, el desembre del 2013, es va aprovar el Decret llei 6/2013 de modificació del codi de consum, parcialment anul·lat pel TC el març del 2016. Uns mesos després de la suspensió de la Llei 24/2015, el Parlament va aprovar la llei de mesures de protecció del dret a l’habitatge de les persones en risc d’exclusió residencial i novament va ser suspesa.
+
+Moltes altres lleis aprovades pel Parlament els darrers anys també han estat totalment o parcialment tombades pel TC, com la llei d’igualtat entre homes i dones, en la qual els articles anul·lats fan referència a qüestions com l’assetjament sexual, la presència d’homes i dones en la negociació col·lectiva o la perspectiva de gènere en la prevenció de riscos laborals.
+@@@ erc-0415
+@t
+Gairebé tots els impostos creats els últims anys han estat a la diana de l’Estat. L’euro per recepta, l’impost sobre els dipòsits bancaris, a les centrals nuclears, a les operadores d’internet, als pisos buits... Aquests impostos intentaven redistribuir rendes i gravar activitats que generen externalitats negatives. En el cas de l’impost sobre els dipòsits bancaris, els magistrats del TC van considerar que era gairebé idèntic a un impost de valor 0 aprovat posteriorment pel govern espanyol amb l’objectiu de deixar-lo sense efecte per incompatibilitat. Aquestes impugnacions no són només un atac a la sobirania de Catalunya i a les possibilitats de desenvolupar el seu autogovern, sinó que hi ha una clara voluntat de protecció dels poders fàctics del règim del 78, que en el cas de l’impost sobre els dipòsits bancaris, és la banca.
+@@@ erc-0416
+@t
+La República Catalana ha de néixer amb el propòsit d’esdevenir una societat inclusiva i cohesionada que garanteixi els mateixos drets i oportunitats a tota la ciutadania.
+
+Una República de benestar que redistribueixi la riquesa per donar una vida digna a tothom, que lluiti contra les desigualtats per donar a tothom les mateixes oportunitats i que garanteixi els drets socials de tota la ciutadania, amb especial atenció a les persones en situació de vulnerabilitat o en situació de risc de pobresa.
+
+Una República on, a partir dels valors republicans, la ciutadania sigui corresponsable del progrés social i avanci solidàriament cap a una societat més justa i igualitària. Una República Catalana que pugui esdevenir un referent en la garantia de drets socials i la igualtat d’oportunitats.
+
+En drets socials, els pilars de la República són:
+@@@ erc-0417
+@t
+1. **Els valors republicans com a base de la societat** per a una ciutadania crítica, solidària, compromesa i amb vocació transformadora.
+@@@ erc-0418
+@t
+2. **Redistribució de la riquesa i lluita contra les desigualtats** per erradicar la pobresa i garantir una vida digna a tothom.
+@@@ erc-0419
+@t
+3. **Un envelliment actiu i saludable** dins la comunitat a través de la promoció, protecció i participació de les persones grans a la vida social i comunitària.
+@@@ erc-0420
+@t
+4. **Infància i adolescència amb reconeixement de drets**, protecció i igualtat d’oportunitats, especialment aquells que es troben en situacions de major vulnerabilitat, per garantir el seu desenvolupament i el respecte dels seus drets més bàsics, començant pel de viure en família.
+@@@ erc-0421
+@t
+5. **Dret a viure amb la màxima autonomia personal en l’entorn comunitari** de les persones amb discapacitats o diversitat funcional a través d’un model de suports i serveis de proximitat per a la vida independent i amb la persona al centre (atenció centrada en la persona).
+@@@ erc-0422
+@t
+6. **El valor del treball de cures com a xarxa de suport essencial** en totes les etapes de la vida, tant en l’àmbit personal i familiar com en el professional (majoritàriament exercí per dones).
+@@@ erc-0423
+@t
+7. **Reorganització dels usos del temps** per a la millora del benestar de les persones i de les famílies incentivant la corresponsabilitat entre dones i homes, la conciliació vital i la criança positiva. Impuls del dret al temps.
+@@@ erc-0424
+@t
+8. **Garantia de no-discriminació i lluita contra qualsevol forma de violència** que impedeixi a les persones la llibertat de viure el seu propi projecte personal, especialment la que s’exerceix contra les dones, els infants, les persones migrades, el col·lectiu LGTBI i les persones amb capacitats diverses.
+@@@ erc-0425
+@t
+- Defensar la implementació d’una Renda Bàsica d’àmbit europeu que garanteixi uns mínims vitals suficients per a garantir la no exclusió, fomentar l’autonomia personal i erradicar la pobresa.
+@@@ erc-0426
+@t
+- Completar el traspàs de la gestió de 0,7 de l’IRPF a les autonomies, donant compliment a les sentències del Tribunal Constitucional.
+@q
+Completar el traspàs de la gestió de 0,7 de l’IRPF a les autonomies
+@@@ erc-0427
+@t
+- Garantir que el 0,7% de l’Impost de Societats per a finalitats socials es territorialitzi i es transfereixi a les CCAA en virtut de l’exclusivitat de les competències en matèria social.
+@@@ erc-0428
+@t
+- Fer efectiu el traspàs de la gestió íntegra de l’Ingrés Mínim Vital a favor de Catalunya , el País Valencià i Illes Balears, així com la resta de prestacions no contributives de l’Estat realitzant, si s’escau, les modificacions legislatives oportunes i la formalització dels corresponents Convenis entre les dues Administracions. L’objectiu és millorar l’eficiència de cara a les persones de la gestió d’aquestes prestacions.
+@q
+Fer efectiu el traspàs de la gestió íntegra de l’Ingrés Mínim Vital a favor de Catalunya , el País Valencià i Illes Balears, així com la resta de prestacions no contributives de l’Estat
+@q
+Fer efectiu el traspàs de la gestió íntegra de l’Ingrés Mínim Vital a favor de Catalunya , el País Valencià i Illes Balears
+@@@ erc-0429
+@t
+- Establir una prestació universal per a la criança de fills, per fomentar la natalitat i que les persones puguin tenir els fills que vulguin tenir.
+@q
+Establir una prestació universal per a la criança de fills, per fomentar la natalitat
+@@@ erc-0430
+@t
+- Ampliar el permís per maternitat fins als sis mesos, perquè les mares que ho vulguin puguin allargar la lactància dels nadons i millorar la salut dels infants i les mares, com recomana l’Organització Mundial de la Salut (OMS).
+@q
+Ampliar el permís per maternitat fins als sis mesos, perquè les mares que ho vulguin puguin allargar la lactància dels nadons
+@@@ erc-0431
+@t
+- Establir un paquet de reformes en el sector de les cures amb l’objectiu de potenciar-lo, professionalitzar-lo i treure’l de l’economia submergida en la direcció adoptada per diferents països europeus i, concretament, a França amb la Llei Borloo. En aquest sentit cal abordar les reformes fiscals en IRPF, IVA i Impost de Societats, simplificar l’accés a aquest tipus de serveis per part de les famílies i garantir-ne la seva qualitat.
+@@@ erc-0432
+@t
+- Assumir la corresponsabilitat pública vers les cures i garantir la sostenibilitat i finançament plurianual dels serveis i accions iniciades amb el Plan Corresponsables.
+@@@ erc-0433
+@t
+- Impulsar formació obligatòria en la judicatura o especialització de figures en l’àmbit de les violències masclistes així com legislació en el marc digital.
+@@@ erc-0434
+@t
+- Exigir a l’Estat el compliment de la llei de dependència igualant, com a mínim, l’aportació que realitzen les comunitats autònomes en aquesta matèria, així com el pagament del deute històric de la Dependència corresponents als darrers 10 anys, assumits per la Generalitat de Catalunya que corresponien a l’Estat i que suposa 5.700 milions d’euros.
+@@@ erc-0435
+@t
+- Revisar el sistema de finançament de la Dependència per tal que aquest sigui viable tant a curt com a llarg termini. Serà necessari abordar una reforma del sistema de finançament de la Llei de Dependència per pal·liar el greuge en aquesta matèria, creant sistema de finançament finalista.
+@@@ erc-0436
+@t
+- Reformar la regulació del bo elèctric, establir sistemes automatitzats de condonació del deute energètic per a famílies i persones vulnerables, de tal manera que l’Administració de l’Estat agilitzi i faciliti la implementació automàtica del bo elèctric per als col·lectius que se’n puguin beneficiar i evitant així, la generació de sobre-endeutament vers les companyies subministradores.
+@@@ erc-0437
+@t
+- Cessió gratuïta dels actius que la SAREB té a Catalunya a favor de la Generalitat i ajuntaments per destinar-los a finalitats i necessitats socials.
+@@@ erc-0438
+@t
+- Augmentar les transferències a les autonomies per a actuacions inclusives adreçades al poble gitano.
+@@@ erc-0439
+@t
+- Multiplicar l’aportació econòmica del pla concertat a Catalunya per reforçar els serveis socials bàsics, ja que són serveis públics essencials, i el finançament estatal mitjançant el Plan Concertado tan sols representa un 1% del total que transfereix el Govern de la Generalitat als ens locals mitjançant el Contracte programa de Serveis socials.
+@@@ erc-0440
+@t
+- Adaptar la legislació espanyola sobre violència masclista per adequar-la al Conveni d’Istanbul i a la resta de normatives ratificades per l’Estat.
+@@@ erc-0441
+@t
+- Exigir a l’Estat transparència, informació i recursos per a aquells territoris que acullen amb garanties infants i joves migrats sols, per tal d’agilitzar processos i planificar l’arribada i l’atenció que garanteixi la integració d’aquests joves.
+@q
+recursos per a aquells territoris que acullen amb garanties infants i joves migrats sols, per tal d’agilitzar processos i planificar l’arribada i l’atenció que garanteixi la integració d’aquests joves
+@@@ erc-0442
+@t
+- Blindar les competències en matèria d’adopció internacional (LAI) mitjançant la modificació de l’article tercer i la disposició addicional tercera 1 de la Llei 26/2015, de 28 de juliol, de modificació del sistema de protecció a la infància i l’adolescència, que modificava la Llei 54/2007.
+@q
+Blindar les competències en matèria d’adopció internacional (LAI)
+@@@ erc-0443
+@t
+- Adequar la realitat social dels nous models de famílies després de divorcis o separacions i elaborar una llei específica per a famílies monoparentals mitjançant la modificació de la Llei 40/2003 de famílies nombroses, garantint el respecte al marc competencial de Catalunya.
+@@@ erc-0444
+@t
+- Adaptar la normativa sobre els drets de les persones amb discapacitat a la Convenció Internacional del 2006.
+@@@ erc-0445
+@t
+- Dotar de recursos i finançament per garantir l'autonomia i acompanyament social de les persones amb trastorns mentals: habitatge, suport social i sanitari i prestacions econòmiques cobertura necessitats bàsiques.
+@@@ erc-0446
+@t
+- Aprovació de la llei a l'oblit oncològic: fi de la discriminació de les persones que han superat un càncer en l’accés a productes financers i assegurances, així com en la renovació del carnet de conduir.
+@@@ erc-0447
+@t
+- Exigir la gestió directa dels Fons Socials Europeus.
+@@@ erc-0448
+@t
+- Incorporar mecanismes per garantir l’exercici del dret a sufragi amb plena autonomia de les persones amb discapacitat.
+@@@ erc-0449
+@t
+- Les aportacions territorials en polítiques finalistes han de tenir en compte el cost de la vida del territori.
+@@@ erc-0450
+@t
+- Ampliació dels permisos per defunció d'un cònjuge, parella de fet o parents fins al segon grau de consanguinitat.
+@@@ erc-0451
+@t
+- Realitzar les modificacions normatives necessàries per a assegurar la protecció dels menors enfront de les comunicacions comercials audiovisuals, assegurant que les comunicacions comercials no incorrin en la incitació de conductes nocives ni a la reproducció d'estereotips de caràcter sexista, racista, lgtbi-fòbic... o per raons de discapacitat.
+@@@ erc-0452
+@t
+- Realització, per part dels jutges o jutgesses, de judicis de proporcionalitat abans de prendre la decisió d'autoritzar un desnonament o entrada en un domicili familiar en el qual resideixin menors d'edat per procedir al seu desallotjament. Atenent, d'aquesta manera, als drets recollits en la Convenció dels Drets De l’Infant, el Pacte Internacional de Drets Econòmics, Socials i Culturals, i la Carta Social Europea Revisada.
+@@@ erc-0453
+@t
+- Promoure que en els procediments judicials per desnonaments en els quals els infants i adolescents tinguin menys de 12 anys, o bé tinguin capacitat per comparèixer davant dels tribunals, siguin escoltats i es tingui en compte la seva veu durant en el procediment.
+@@@ erc-0454
+@t
+- Incrementar de forma progressiva els recursos destinats a polítiques familiars fins a arribar a un 2,5% del PIB.
+@@@ erc-0455
+@t
+La competència en matèria sanitària és competència exclusiva de les comunitats autònomes, tot i això si que correspon a l’Administració General de l’Estat la de bases, sanitat exterior i la coordinació general de la sanitat, en cas d’una situació excepcional com pot ser una catàstrofe o una pandèmia. Amb aquest marc, correspon a la Generalitat de Catalunya, la Generalitat Valenciana i al Govern de les Illes Balears els procediments i la gestió d’acord amb la realitat social i pressupostària actual.
+
+Tot i això, els successius governs de l’Estat, governats pel règim del 78, no han complert el traspàs de competències pendents. No només això, sinó que han intentat envair competències de manera reiterada, a través d’iniciatives legislatives com les que hem vist recentment com els projectes de llei de modificació de diverses normes per consolidar l’equitat, universalitat i cohesió del Sistema Nacional de Salut, un projecte que no tenia en compte cap aspecte del model sanitari català, o el projecte de llei de creació de l’Agència Estatal de Salut Pública.
+
+La tasca d’Esquerra Republicana a Madrid ha de ser fiscalitzar que totes les millores que es vulguin introduir al sistema sanitari compleixin amb els principis de lleialtat institucional i que tinguin com a única obligació garantir un correcte finançament dels diferents sistemes de salut dels Països Catalans.
+@@@ erc-0456
+@t
+El sistema nacional de salut i social de la República Catalana estarà centrat en la persona i serà públic, universal, equitatiu i integral, garantirà la qualitat, serà finançat amb recursos públics i estarà orientat a preservar la salut i el benestar de la ciutadania. Un sistema en què la ciutadania es faci corresponsable de la seva salut, disposi de la màxima informació sobre el diagnòstic propi i tingui la capacitat de prendre decisions de manera compartida sobre el tractament que vol rebre.
+
+En salut, els eixos són:
+@@@ erc-0457
+@t
+1. **Una atenció integral centrada en la persona** d’acord amb els valors republicans, amb especial atenció als col·lectius més vulnerables, que vetlli pels drets i deures dels pacients i que tingui en compte la perspectiva de gènere en la pràctica sanitària.
+@@@ erc-0458
+@t
+2. **Un sistema públic, universal, de qualitat, sostenible i equitatiu**, que sigui considerat una inversió de benestar i capaç de generar prosperitat.
+@@@ erc-0459
+@t
+3. **Una ciutadania informada i corresponsable** de les polítiques públiques, subjectes actius de la seva salut.
+@@@ erc-0460
+@t
+4. **Una organització territorial integrada i en xarxa**, amb participació efectiva i vinculant dels professionals i representants de la ciutadania.
+@@@ erc-0461
+@t
+5. **Un model orientat a l’excel·lència**, fonamentat en la formació contínua per al desenvolupament professional i en la recerca i la innovació per impulsar la transferència del coneixement.
+@@@ erc-0462
+@t
+Al Congrés i al Senat hem d’anar a defensar el nostre sistema públic de salut i a aprofundir en el desplegament del dret a la salut per a tothom. Davant de qualsevol intent de pas enrere en el dret a la salut per a tothom, ens trobaran sempre al davant. I, en paral·lel, no podem desaprofitar cap ocasió per aprofundir i millorar en aspectes que són fonamentals per garantir el dret a la salut i a una vida digne que encara depenen de la normativa estatal. N’és un exemple la llei per garantir una mort digna que s’ha aprovat aquesta darrera legislatura, després de molts anys d’impuls de les entitats i el Parlament de Catalunya. Per això cal:
+@@@ erc-0463
+@t
+- Resoldre la insuficiència del sistema de finançament autonòmic. Cal revertir aquesta situació injusta on no es reconeix el dèficit estructural del Sistema Nacional de Salut.
+@@@ erc-0464
+@t
+- Condonar el deute històric de la Seguretat Social, que es va originar amb la Llei de Pressupostos Generals de l’Estat al 1995, que segons la Tresoreria General de la Seguretat Social és de 472M€.
+@@@ erc-0465
+@t
+- Fiscalitat saludable: IVA reduït per a tots aquells productes de salut alimentària (celíacs, etc.) i penalitzar els que afectin a la salut (begudes ensucrades, etc.). És important assegurar que qualsevol persona que tingui una malaltia crònica (hereditària o no) no li resulti més car el consum alimentari.
+@@@ erc-0466
+@t
+- Promoure les polítiques necessàries per fer front al dèficit de professionals especialistes. Com ara, regular el diploma d’acreditació de pal·liatius, flexibilitzar la jubilació per a tots els professionals que presten serveis en totes les especialitats -especialment les més deficitàries-, posar remei a l’elecció de places en formació sanitària especialitzada o resoldre les dificultats en l’acreditació de les especialitats infermeres, entre altres.
+@@@ erc-0467
+@t
+- Exigir el traspàs dels equipaments d’assistència sanitària que gestionen les comunitats autònomes però que encara formen part del patrimoni de la Seguretat Social.
+@@@ erc-0468
+@t
+- Gestió de les especialitats sanitàries. Aconseguir les transferències en matèria de formació sanitària especialitzada i el reconeixement de títols formatius estrangers. Funcions com l’acreditació de centres i unitats docents i l’avaluació del seu funcionament i qualitat, la participació en la prova d’accés a la Formació Sanitària Especialitzada (FSE) pel que fa al seu desenvolupament, gestió i avaluació.
+@@@ erc-0469
+@t
+- Reclamar la gratuïtat del 061, com una de les portes d’entrada al Sistema de Salut. Actualment és un número de telèfon conegut i familiaritzat per la població, d’ús habitual per les emergències, pel risc de suïcidi o consultes de caràcter administratiu.
+@@@ erc-0470
+@t
+- Incorporar noves prestacions i fàrmacs a la cartera de serveis a nivell estatal, ja que posteriorment han de ser finançats per les comunitats autònomes
+@@@ erc-0471
+@t
+- Millora dels mecanismes de compensació de l’atenció de població d’altres comunitats autònomes.
+@@@ erc-0472
+@t
+- Garantia de l’oblit oncològic per a les persones que hagin estat víctimes de càncer.
+@@@ erc-0473
+@t
+- Transferència financera per a l’aplicació efectiva dels plans de salut bucodental inclosos a la cartera de serveis.
+@@@ erc-0474
+@t
+- Revisar i revertir que les persones amb hipoacúsia congènita deixin d’estar protegides en el finançament de les pròtesis auditives als 26 anys.
+@@@ erc-0475
+@t
+- Resoldre les indemnitzacions de les víctimes de talidomida.
+@@@ erc-0476
+@t
+- Reconeixement de la Sensibilitat Química Múltiple.
+@@@ erc-0477
+@t
+- Reconeixement de l’ELA com a malaltia greu i mortal.
+@@@ erc-0478
+@t
+L’esport i l’activitat física és una competència exclusiva de les comunitats autònomes. Malgrat això, l’Estat sempre ha instrumentalitzat la projecció de l’esport per a imposar la seva visió del nacionalisme espanyol, coaccionat les federacions i esportistes a participar en les seleccions espanyoles en detriment d’altres, especialment basques i catalanes, o boicotejant directament els intents de les seleccions catalanes a ser reconegudes internacionalment. Una espanyolització que també s’aplica a competicions i esdeveniments esportius de projecció internacional.
+
+A Catalunya, la política esportiva la decideix i l’executa el Govern de la Generalitat d’acord amb el que estableix l’article 134 de l’EAC i en els darrers anys, la nostra acció de govern ha posat l’esport en valor, liderant la transformació cap al país esportiu que volem, amb igualtat d’oportunitats de pràctica per a tothom, reforçant el protagonisme de l’esport femení i donant suport a tots els agents del sistema esportiu.
+@@@ erc-0479
+@t
+Mentre no arribem a l’objectiu de la República Catalana, necessitem tenir la major capacitat negociadora a les Corts espanyoles per millorar les condicions amb les qual continuem transformant i liderant el país esportiu que volem. Major finançament, defensa de la nostra llengua, defensa de la nostra representació esportiva internacional i blindatge de les nostres competències és el que ens permetrà continuar posicionant l’esport com un dels fonaments de la futura República. Només si som forts a les Corts espanyoles podrem aturar els intents continuats i ja coneguts de reduir la capacitat del nostre Govern de transformar el país a través de l’esport; la darrera mostra la vam tenir en la negociació de la recent llei espanyola de l’Esport.
+@@@ erc-0480
+@t
+La República Catalana ha d’apostar decididament per l’esport com a instrument que, en base als valors republicans, beneficiï el creixement personal i la vida saludable de les persones i afavoreixi la cohesió social i la solidaritat humana de la comunitat. Un nou model esportiu basat en la concepció de l’esport com a pràctica universal d’interès públic, que afavoreixi la pràctica esportiva a totes les persones i al llarg de tot el seu procés vital. L’activitat esportiva demana una estreta complicitat entre una societat civil esportiva organitzada i una administració pública que planifiqui, dinamitzi i doni suport a l’esport com a servei públic de caràcter transversal en totes els seus vessants (econòmic, de salut, educatiu, social i de lleure).
+@@@ erc-0481
+@t
+1. **Foment de la pràctica de l’esport i de l’activitat física per a tothom** al llarg de tot el procés vital en base als valors republicans per assolir una societat saludable i cohesionada.
+@@@ erc-0482
+@t
+2. **Consideració de l’esport i l’activitat física com a bé essencial** atesa la seva contribució a la salut i el benestar de la població i pels seus valors ètics i cohesionadors de la societat.
+@@@ erc-0483
+@t
+3. **Contribució de l’esport als objectius de desenvolupament sostenible** (ODS) a través de la innovació i l’acció comuna per contribuir des de l’esport a un país de prosperitat compartida.
+@q
+Contribució de l’esport als objectius de desenvolupament sostenible (ODS) a través de la innovació i l’acció comuna
+@@@ erc-0484
+@t
+4. **L’esport de base i l’esport femení com a sectors estratègics** per estendre la pràctica esportiva de manera igualitària a tota la societat.
+@@@ erc-0485
+@t
+5. Una administració esportiva que lideri i doni **suport a l’esport com a realitat educativa**, econòmica, de lleure, de benestar i salut.
+@@@ erc-0486
+@t
+6. **Afavorir sinergies entre tots els agents de la indústria de l’esport** per tal de generar prosperitat i potenciar un sector estratègic per a la salut i el benestar de la ciutadania.
+@@@ erc-0487
+@t
+7. **Internacionalització de l’esport català** com a estratègia que permeti participar en els àmbits d’alt nivell de l’esport mundial i que projecti Catalunya al món com a país esportiu.
+@@@ erc-0488
+@t
+- Lluitar pel reconeixement de les seleccions esportives catalanes a nivell internacional.
+@q
+Lluitar pel reconeixement de les seleccions esportives catalanes a nivell internacional
+@@@ erc-0489
+@t
+- Llibertat d’elecció pel que fa convocatòries de seleccions esportives estatals.
+@@@ erc-0490
+@t
+- Ús de la llengua pròpia de forma prioritària en els esdeveniments esportius estatals i internacionals que s’organitzin en els territoris que tinguin llengua pròpia.
+@@@ erc-0491
+@t
+- Promoure l’ús de les llengües oficials diferents del castellà en tots els esdeveniments esportius internacionals.
+@@@ erc-0492
+@t
+- Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears.
+@q
+Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears.
+@@@ erc-0493
+@t
+- Defensar les competències pròpies i exclusives de la Generalitat de Catalunya, Generalitat Valenciana i el Govern de les Illes Balears.
+@q
+Defensar les competències pròpies i exclusives de la Generalitat de Catalunya, Generalitat Valenciana i el Govern de les Illes Balears
+@@@ erc-0494
+@t
+- Crear un règim especial a la seguretat social o una reducció de quotes de la seguretat social per al personal tècnic vinculat laboralment a les entitats esportives.
+@@@ erc-0495
+@t
+- Reducció de l’IVA de l’activitat física i esportiva. Aplicació del tipus reduït amb caràcter general i súper reduït o exempció en els casos d’activitat física prescrita facultativament per la recuperació o prevenció de patologies i/o lesions.
+@@@ erc-0496
+@t
+- Reducció a la base imposable en el tram estatal de l’IRPF de tota la despesa en activitat física i esportiva (quotes de gimnasos, inscripcions a activitats puntuals o continuades, fitxes federatives, etc.).
+@@@ erc-0497
+@t
+- Línia d’ajuts a través de les CCAA per a la reducció de l’impacte ambiental i la sostenibilitat de les instal·lacions esportives i esdeveniments esportius
+@@@ erc-0498
+@t
+- Compensar a entitats i clubs esportius pels sobrecostos de l’energia que han estat patint.
+@@@ erc-0499
+@t
+- Compensar a entitats locals i a la Generalitat de Catalunya, la Generalitat Valenciana i al Govern de les Illes Balears per les línies i fons d’ajuts que van activar per compensar a clubs, entitats i equipaments esportius per l’increment de preus de l’energia que van haver d’afrontar.
+@@@ erc-0500
+@t
+- Instar a l’Estat a corresponsabilitzar-se i contribuir econòmicament amb les candidatures olímpiques que presentin les institucions pròpies dels Països Catalans, com la de Piragüisme de Sort i La Seu de 2027.
+@@@ erc-0501
+@t
+- Obligar a l’Estat a fer efectiu, pressupostàriament, el dret a la pràctica de l'activitat física i esportiva, d’acord amb la Llei 39/2022, de 30 de desembre, de l’esport.
+@@@ erc-0502
+@t
+Segons les darreres estimacions, Catalunya pateix un dèficit fiscal de l’entorn de 20.000 M€ d’euros anuals. Tot i això, són estimacions perquè el govern espanyol es nega, des de l’any 2017, a proporcionar a la Generalitat de Catalunya les xifres necessàries per a poder calcular les balances fiscals entre el sector públic estatal i Catalunya.
+
+Si més no, és clar que té lloc un infrafinançament, conseqüència d’un sistema de finançament opac, arbitrari i poc redistributiu que provoca que la ciutadania més vulnerable de Catalunya acabin pagant les rebaixes fiscals als més rics dels territoris on governa la dreta.
+
+Des d’Esquerra s’exigirà un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament. I, conscients que Catalunya no podrà disposar plenament dels seus recursos sense un estat propi, mentre no ho aconseguim, treballarem per revertir el dèficit fiscal.
+
+L’impacte del dèficit fiscal es veu multiplicat per l’impacte del dèficit d’infraestructures, que ha suposat un cost de fins al 9,2% del PIB en el últims 14 anys i per tal de revertir-ho, exigirem un fons específic de compensació de les infraestructures pressupostades i no executades a Catalunya.
+@q
+Des d’Esquerra s’exigirà un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament
+@q
+conscients que Catalunya no podrà disposar plenament dels seus recursos sense un estat propi, mentre no ho aconseguim, treballarem per revertir el dèficit fiscal
+@@@ erc-0503
+@t
+- Exigir un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament. I, conscients que Catalunya no podrà disposar plenament dels seus recursos sense un Estat Propi, mentre no ho aconseguim, treballarem per revertir el dèficit fiscal.
+@q
+Exigir un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament
+@q
+conscients que Catalunya no podrà disposar plenament dels seus recursos sense un Estat Propi, mentre no ho aconseguim, treballarem per revertir el dèficit fiscal
+@@@ erc-0504
+@t
+- Exigir un fons específic de compensació de les infraestructures pressupostades i no executades a Catalunya, que inclogui l’import pressupostat i no executat de 2014 fins a 2022.
+@@@ erc-0505
+@t
+- Exigir un compromís ineludible de correcció dels greuges econòmics de l’Estat amb Catalunya. Les relacions econòmiques entre l’Estat i Catalunya disten molt de ser justes. Tanmateix, alguns dels greuges que caracteritzen aquesta relació no parteixen únicament d’un tracte que es considera injust, sinó de l’incompliment de la normativa vigent o dels principis més bàsics de lleialtat institucional entre dues administracions. Establir un compromís creïble de correcció d’aquests greuges esdevé una obligació ineludible per a qualsevol govern de l’Estat.
+@@@ erc-0506
+@t
+En el cas del País Valencià, la vergonyosa situació del finançament ha provocat, any rere any, que la renda per càpita valenciana hagi anat allunyant-se de la mitjana estatal en una situació que no dubtem a qualificar —i no som els únics— d'espoli fiscal.
+
+Per si això fos poc, l'actual sistema de finançament de les comunitats autònomes de règim no foral, ve del 2009 i segueix caducat, esperant una reforma que moltes vegades ha estat promesa, però que mai acaba d'arribar, independentment de quin sigui el color del Govern d'Espanya.
+
+Diversos informes, com el de la mateixa Comissió d'Experts per a la Revisió del Model de Finançament Autonòmic de 2017, encarregat pel Ministeri d'Hisenda de Cristóbal Montoro, explicita que si bé la mitjana espanyola de finançament objectiu per habitant (degudament ajustada a competències homogènies) se situava en 2.175 euros per càpita, els valencians i les valencianes ni tan sols arribaven als 2.000, situant-se concretament en 1.997 euros per càpita amb aquest sistema de finançament, la qual cosa suposa el 91,8% de la mitjana estatal. Una situació, sens dubte, insostenible.
+@@@ erc-0507
+@t
+Les dades als quals hem de fer referència —donada l'opacitat amb la qual l'Estat ha tractat històricament les balances fiscals amb la seva reiterada negativa a publicar-les— són els que es van publicar el 2008 fent referència a la situació del 2005; com indica el professor d'Economia de la Universitat Jaume I de Castelló Celestí Gimeno en el seu llibre L’espoli fiscal al País Valencià, en aquesta ocasió van ser utilitzades diverses metodologies, la més conservadora de les quals xifrava el dèficit del País Valencià en 2.838 milions d'euros anuals —un 3,22% del PIB— si es feia ús del mètode de càlcul carrega/benefici. La xifra arribava als 5575 milions —el 6,32% del PIB— si els càlculs es realitzaven amb el mètode del flux monetari, el més utilitzat a nivell internacional. Com veiem, amb qualsevol de les dues metodologies, el País Valencià és un aportador net que paga com si fos ric malgrat ser una comunitat pobra. Cal recordar, per si tot això no fos suficient, que el PIB per càpita del País Valencià (23.206 euros en 2019) és un 12,2% inferior a la mitjana espanyola (26.430 euros en 2019) amb el que hauria de ser receptor net de fons i no al contrari, com ve succeint.
+@@@ erc-0508
+@t
+Des de l'any 2002, les comunitats autònomes s'han fet càrrec pràcticament de tots els serveis socials que afecten directament els ciutadans. Els valencians, en aquest temps, ho han fet amb molts menys recursos dels necessaris per a sufragar aquesta despesa. Aquesta diferència suma des d'aquesta data uns 20.000 milions d'euros del que s'ha anomenat “deute històric”, segons dades de l'Institut Valencià d'Investigacions Econòmiques.
+@@@ erc-0509
+@t
+- Exigirem un nou sistema de finançament que situï el País Valencià com a receptor de fons i no com l’única Comunitat Autònoma que paga com a rica mentre està per sota de la mitjana. I, conscients que el País Valencià no podrà disposar plenament dels seus recursos sense un Estat Propi, mentre no ho aconseguim, treballarem per revertir el dèficit fiscal.
+@q
+Exigirem un nou sistema de finançament que situï el País Valencià com a receptor de fons i no com l’única Comunitat Autònoma que paga com a rica mentre està per sota de la mitjana
+@@@ erc-0510
+@t
+- Exigir un fons específic de compensació de les infraestructures pressupostades i no executades al País Valencià que inclogui l’import pressupostat i no executat de 2014 fins a 2022.
+@@@ erc-0511
+@t
+- Exigir la condonació del “Deute històric” del País Valencià
+@@@ erc-0512
+@t
+La República Catalana ha d’impulsar una economia que tingui com a objectiu principal el benestar de tota la seva ciutadania i on l’estat prengui un protagonisme actiu en l’estímul de la innovació i el desenvolupament sostenible. Un país pròsper, de benestar sostingut i de prosperitat compartida, construït sobre una forta base industrial i amb unes institucions eficients i independents dels poders econòmics. Un model que avanci cap a una societat basada en la llibertat i la responsabilitat personal, que aconsegueixi l’absència de dominació de qualsevol tipus, en especial de les grans corporacions i dels poders econòmics.
+@@@ erc-0513
+@t
+1. **Una economia per a la vida**, amb un nou model econòmic que estigui al servei de les persones, del teixit productiu de les empreses i del medi ambient, i no a l’inrevés.
+@@@ erc-0514
+@t
+2. **Un estat emprenedor amb un protagonisme actiu en l’economia**, que impulsi els nous sectors productius i que faci una aposta sostinguda per la innovació, a través d’un Fons Nacional per a la Innovació vinculat a una nova banca pública.
+@@@ erc-0515
+@t
+3. **Implantar una fiscalitat justa, verda i eficient** que garanteixi l’estat del benestar i la funció redistributiva dels recursos, que incentivi un desenvolupament econòmic sostenible i fomenti la competitivitat i la prosperitat compartida.
+@@@ erc-0516
+@t
+4. **Rescatar les finances de l’especulació** per posar-les al servei de la prosperitat, l’economia productiva i els drets de les persones consumidores, de manera que canalitzi l’estalvi cap al crèdit i la inversió a l’economia productiva.
+@@@ erc-0517
+@t
+5. **Regular els mercats al servei de l’interès general** amb una política de competència que eviti les situacions de domini del mercat (energia, telecomunicacions, etc.) i que incorpori criteris de responsabilitat social i ambiental.
+@@@ erc-0518
+@t
+El 2020 l’impacte de la covid va il·lustrar de forma clara els dos models d’entendre l’economia que hi havia a l’Estat Espanyol. Des de Catalunya, es va fer front a les conseqüències econòmiques de la covid amb conviccions republicanes: apostant per un estat emprenedor que garantís que no quedés ningú enrere, ni en l’àmbit sanitari, ni en l'econòmic. Des de Madrid, es va apostar per mantenir el privilegi dels més benestants sota l’excusa de la llibertat.
+
+I les conseqüències d’aquestes dues apostes han estat diferents en dues recuperacions desiguals. Mentre Madrid lidera el model de les rebaixes fiscals i increment de la desigualtat, Catalunya lidera en atracció d’inversions productives i reducció de l’atur.
+
+El proper 23 de Juliol es tornarà a dirimir aquest dilema entre republicanisme i l’economia del privilegi del règim del 78. En aquest context, només una Esquerra Republicana forta pot garantir una aposta per l’economia republicana. Perquè davant de l’agenda econòmica de l’IBEX-35, la dreta i l’extrema dreta, el PSOE és incapaç de donar una resposta ambiciosa i que qüestioni els privilegis dels de sempre de forma estructural.
+@@@ erc-0519
+@t
+Davant la proposta de mantenir privilegis, el que ens cal és redoblar una aposta per la redistribució de recursos, d’oportunitats i de poder. Una transformació econòmica que ens serveixi per assolir un model més equitatiu, més pròsper i més sostenible.
+
+Els propers anys seran claus per a construir aquest nou model per dos motius.
+@@@ erc-0520
+@t
+El 2024 les institucions europees reprendran les regles fiscals establertes en el Pacte d’Estabilitat i Creixement.
+
+Ho fan en un context en què la política monetària del Banc Central Europeu adopta postures més restrictives per a combatre la inflació. I en un moment on les economies europees s’estan recuperant de l’impacte de la covid i mobilitzant recursos per a liderar la transició cap a una economia més verda i més sostenible.
+
+En aquest context de recuperació del Pacte d’Estabilitat, el Govern de l’Estat ha enviat a les institucions Europees el “Programa d’Estabilitat 2023-2026”, que estableix un camí del dèficit que va del 4,8% de 2022 a un 3,9% a finals de 2023, un 3% el 2024 i un 2,5% el 2026.
+
+Un ajustament pressupostari que l’Estat càrrega sobre les comunitats autònomes i ajuntaments, però que també és un toc d’alerta sobre les intencions de l’administració de l’Estat. Així doncs, en el moment que és més necessari que mai que la consolidació pressupostària no impacti en la cohesió social i la inversió necessària per a impulsar la transició ecològica, aquesta podria quedar limitada per la decisió de l’Estat.
+@@@ erc-0521
+@t
+Les institucions Europees s’han marcat el 2050 per a convertir-se en una economia amb zero emissions de carboni. Aquest objectiu implica una transformació complerta del nostre model econòmic. No hi ha transició ecològica sense transformació econòmica, ni sense una repartició equitativa i progressiva dels seus costos i beneficis.
+
+Aquesta dècada, clau en la inversió, coincideix amb la recuperació econòmica i social de la pandèmia. Així, durant l’últim any hem vist com la inflació creada pels colls d’ampolla post covid s’ha combinat amb les conseqüències econòmiques de la guerra a Ucraïna, per esdevenir una crisi preocupant que ha repercutit en un important increment del cost de la vida. Tot i així, es tracta d’una crisi que no ha afectat a tothom per igual, atès que mentre uns veuen com van perdent capacitat adquisitiva, d’altres han vist com els seus beneficis es van multiplicant.
+
+Ha estat gràcies a la capacitat d'incidència d’Esquerra Republicanaal Congrés, que la lluita contra l’augment del cost de la vida s’ha fet des de la solidaritat i el compromís amb la igualtat: impulsant els impostos a beneficis extraordinaris, impulsant el salari mínim i regulant el preu de l’habitatge. I s’ha fet sense els resultats catastròfics que vaticinaven els profetes de la dreta: la inflació s’estabilitza.
+@@@ erc-0522
+@t
+Cal evitar els errors d’una dècada enrere, quan la resposta keynesiana inicial a la gran crisi financera de 2008 va virar cap a una dècada d’austeritat, destrucció econòmica i una recuperació lenta, carregada sota les esquenes dels més vulnerables.
+
+És per aquest motiu que, en la propera legislatura Esquerra Republicana aposta per un compromís per una economia justa, sostenible i de progrés.
+@@@ erc-0523
+@t
+L’any 2008 la primera resposta a la crisi va ser una resposta expansiva. En canvi, l’any 2010 les institucions europees van forçar un canvi de rumb propiciat per una diagnosi errònia que va provocar un cicle d’austeritat i retallades.
+
+El nostre compromís és evitar els mateixos errors. Per aquest motiu, considerem imprescindible blindar la despesa i la inversió en educació, sanitat, seguretat social i acció social.
+
+Qualsevol ruta de consolidació fiscal ha de passar per fer que els que més tenen, contribueixin més a la solidaritat comuna i per la reducció de despesa supèrflua, com pot ser la estructura administrativa de ministeris que tenen les competències transferides, l’elevat i injustificat cost de la diplomàcia de l’Estat, la despesa militar o la despesa associada a al casa real que es realitza pràcticament sense justificació, ni fiscalització.
+
+Un compromís que protegeixi Catalunya, garantint la inversió imprescindible per a la transició ecològica i la cohesió social.
+
+La represa del pacte d’estabilitat torna en un moment clau per a la transformació econòmica cap a un model d’emissions zero, circular i sostenible. Les mateixes institucions Europees són conscients d’aquest moment i volen conjugar la consolidació pressupostària amb l’aposta inversora que representen els fons Next Generation.
+@q
+per la reducció de despesa supèrflua, com pot ser la estructura administrativa de ministeris que tenen les competències transferides, l’elevat i injustificat cost de la diplomàcia de l’Estat, la despesa militar
+@@@ erc-0524
+@t
+No només es imprescindible un sector públic que sigui la punta de llança d’una transformació cap a una economia més verda, sinó que també ens cal assegurar la inversió per a garantir la cohesió social amb accions com ampliar i universalitzar el 0 a 3 gratuït o garantir l’accés a l’habitatge.
+
+El recent informe “El dèficit d’inversió en infraestructures a Catalunya 2009 – 2022” il·lustra clarament l’impacte de les polítiques d’austeritat post-2010 en la inversió a Catalunya, quan el gruix del dèficit inversor generat (assumint un objectiu inversor del 2,2% del PIB) es post-2011 i no es comença a recuperar fins la suspensió de les regles d’estabilitat pressupostària.
+
+Per aquest motiu, el compromís d’Esquerra Republicana és que qualsevol procés de consolidació pressupostària ha de ser compatible amb un sector públic actiu, que no renunciï a el paper estratègic de la inversió pública per a mobilitzar recursos privats i impulsi les transformacions necessàries cap a una model més inclusiu i sostenible.
+@@@ erc-0525
+@t
+Una distribució justa de la capacitat inversora i d’actuació financera i treballant per una distribució justa del marge de dèficit
+
+En el Programa d’Estabilitat remès a les institucions europees, el Govern de l’Estat torna a quedar-se la immensa totalitat del marge dèficit mentre exigeix dèficit zero a Catalunya i un superàvit del 0,2% a ajuntaments i altres ens municipals.
+
+No obstant, és la Generalitat de Catalunya i els ajuntaments que gestionen el gruix de la despesa corrent que sosté l’estat del benestar: sanitat, educació i acció social. Aquesta centralització del marge de dèficit per part del Govern de l’Estat suposa un perill real per al nostre Estat del Benestar.
+
+Per això, des d’Esquerra Republicana exigirem una nova distribució del marge de dèficit que tingui en compte la participació en la despesa associada a l’Estat del Benestar així com la modificació de la llei d’estabilitat pressupostària per tal de permetre als ajuntaments mobilitzar els romanents de tresoreria.
+
+Es per això, que en la propera legislatura, impulsarem les següents mesures:
+@q
+la modificació de la llei d’estabilitat pressupostària per tal de permetre als ajuntaments mobilitzar els romanents de tresoreria
+@@@ erc-0526
+@t
+- Impulsar una nova distribució del marge de dèficit que tingui en compte la participació en la despesa associada a l’Estat del Benestar.
+@@@ erc-0527
+@t
+- Modificar la llei d’estabilitat pressupostària per tal de permetre als ajuntaments mobilitzar els romanents de tresoreria.
+@q
+Modificar la llei d’estabilitat pressupostària per tal de permetre als ajuntaments mobilitzar els romanents de tresoreria
+@@@ erc-0528
+@t
+- Derogar la Llei 27/2023, Llei de Racionalització i Sostenibilitat de l’Administració Local (ARSAL).
+@q
+Derogar la Llei 27/2023, Llei de Racionalització i Sostenibilitat de l’Administració Local (ARSAL)
+@@@ erc-0529
+@t
+- Impulsar un fons de compensació pels ajuntaments a conseqüència de l’anul·lació de l’impost de la plusvàlua municipal.
+@@@ erc-0530
+@t
+Els ingressos del sector públic a l’Estat espanyol representen un 43% del PIB, un 4,1% per sota de la mitjana de la Unió Europea (47,1%) i substancialment per sota de països del nostre entorn com França (53,4%), Bèlgica (49,7%) o Alemanya (47,1%) i de social democràcies avançades com Finlàndia (48,9%) o Noruega (65,1%).
+
+En canvi, la despesa suposa el 49,7% del PIB, una xifra molt més propera de la mitjana Europea, que se situa en un 50,7%, i més pròxima a la despesa d’altres països del nostre entorn, com Alemanya (49,7%) i Bèlgica (53,5%).
+
+Atenent aquestes dades, sembla imprescindible la consolidació i l’ampliació del marge d’ingressos del sector públic. Per aquest motiu, des d’Esquerra Republicana s’aposta per:
+@@@ erc-0531
+@t
+Els informes de l’ OECD apunten que el sistema fiscal espanyol recapta relativament poc pel que fa als beneficis empresarials en comparació amb els països del seu entorn. En gran part perquè, sobre el paper, l’impost de societats és d’un 25%, a la pràctica el tipus efectiu és d’un 9,5% sobre el benefici. I de fet, per a les empreses més grans, acaba baixant fins al 5,4%. De fet, la pressió fiscal a l’Estat Espanyol és d’un 39%, segons dades d’Eurostat. Això suposa un 2,7% menys que la mitjana de la zona euro i un 8% per sota dels valors més elevats de països com França (47%)..
+
+Malgrat ser conscients de la necessitat d’una reforma integral que aposti per augmentar la progressivitat del sistema fiscal espanyol per tal d’augmentar-ne els ingressos, els avenços han estat mínims.
+@@@ erc-0532
+@t
+Actualment, l’IRPF discrimina de manera molt evident les rendes del treball respecte de les de l’estalvi. Una discriminació que suposa una de les bases de concentració de la riquesa en aquells segments de la societat més rics. Així doncs, mentre la majoria de la ciutadania viu gràcies a les rendes obtingudes pel treball, el 0,01% més ric obté la majoria dels seus ingressos de de rendes del capital.
+
+Per tal de corregir-ho, es proposa incrementar els tipus aplicats a les rendes del capital així com crear nous trams addicionals per a les rendes més altes.
+@q
+es proposa incrementar els tipus aplicats a les rendes del capital així com crear nous trams addicionals per a les rendes més altes
+@@@ erc-0533
+@t
+Tant el sector de la banca com el de l’energia, són dos sectors que s’han anat concentrat progressivament i que, a més, actuen com un oligopoli. Això comporta que obtinguin uns beneficis més relacionats amb el seu poder de mercat que no pas amb el servei que presten a la ciutadania.
+
+Encara més, són dos sectors que, per al seu bon funcionament, depenen en última instancia del sector públic. Ja sigui en la confiança d’un rescat per part de l’Estat, com va passar en el cas del sector bancari, o bé en l'explotació de béns i recursos públics, pel sector de l’energia.
+
+Per tant, és imprescindible que garantim que aquests sectors oligopolístics i amb tendència a la captura regulatoria no només socialitzen els costos, sinó que comparteixen els beneficis. I, a més, que aquests es destinin a compensar les externalitats negatives de la seva activitat econòmica.
+
+Per aquest motiu, Esquerra aposta per convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents i que, conseqüentment, un 50% del recaptat es transfereix directament a les comunitats autònomes, atenent que son els principals responsables de la despesa social.
+@q
+Esquerra aposta per convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents
+@@@ erc-0534
+@t
+Garantir que actua com a mecanisme de garantia d’ingressos davant el que l’OECD defineix com a “paradisos fiscals interns” dintre de l’Estat Espanyol, recuperant les esmenes que Esquerra Republicana va presentar a el Senat per a garantir-ne el bon funcionament.
+@@@ erc-0535
+@t
+El frau fiscal i l’elusió fiscal a l’Estat espanyol supera els 70.000 MEUR anuals, gairebé el doble del pressupost de la Generalitat de Catalunya. Aquest frau atempta contra l’equitat del sistema fiscal i redueix de manera dràstica el finançament de l’Estat de Benestar. Per això, des d’Esquerra Republicana continuarem impulsant mesures per acabar amb aquestes pràctiques que exerceixen grans empreses i fortunes amb mesures com incrementar la dotació de recursos humans destinats a la lluita contra el frau i elusió fiscal, millorar els sistemes informàtics avançats que permetin l’encreuament de grans bases de dades i mitjançant mecanismes que impedeixen la contractació pública a empreses que operen en paradisos fiscals, per elles mateixes o les seves filials.
+
+I també impulsarem altres mesures per a garantir una fiscalitat justa i de progrés, com:
+@@@ erc-0536
+@t
+- Modificar l’estructura de l’Impost sobre Transaccions Financeres (ITF) per incloure els productes més especulatius, com els contractes de derivats i les operacions d’alta freqüència, com a productes subjectes a l’impost.
+@@@ erc-0537
+@t
+- Revisar el tipus d’IVA dels béns de luxe, especialment aquells més contaminats com iots i jets privats
+@@@ erc-0538
+@t
+- Revisar el funcionament de l’impost de societats per a garantir un tipus mínim sobre beneficis del 15% per a grans empreses.
+@q
+Revisar el funcionament de l’impost de societats per a garantir un tipus mínim sobre beneficis del 15% per a grans empreses
+@@@ erc-0539
+@t
+- Implementar un impost sobre la utilització del transport aeri, per a tal de combatre els seus efectes nocius sobre el canvi climàtic, de caràcter progressiu, amb mesures per evitar que el seu cost recaigui sobre els viatgers de menor renda, incrementant l’impost per cada vol addicional anual i establint devolucions personalitzades segons nivell de renda.
+@@@ erc-0540
+@t
+- Continuar avançant cap a la plena sobirania fiscal. Ampliar les funcions de l’Agència Tributària de Catalunya (ATC) i fer possible els convenis amb les entitats que conformen el sector públic per recaptar i gestionar tots els tributs que es paguen a Catalunya.
+@q
+Ampliar les funcions de l’Agència Tributària de Catalunya (ATC) i fer possible els convenis amb les entitats que conformen el sector públic per recaptar i gestionar tots els tributs que es paguen a Catalunya
+@@@ erc-0541
+@t
+- Exigir que la recaptació de la part proporcional dels nous impostos a les entitats financeres i a les empreses energètiques sigui efectuada per la Generalitat de Catalunya. Es tracta d’una mesura que ajudaria a acabar amb el procés de desequilibri vertical dels darrers anys, que ha provocat que els ingressos de l’administració estatal augmentin en proporció molt superior al de les CCAA.
+@@@ erc-0542
+@t
+- Transferir a la Generalitat de Catalunya els ingressos procedents de la subhasta dels drets d’emissió perquè siguin destinats a la lluita contra el canvi climàtic.
+@@@ erc-0543
+@t
+- Modificació del Reial Decret Legislatiu 1/1993 i la Llei 29/1987 per a tal de millorar la eficiència dels mecanismes de Gestió Tributària que permeten assegurar que no es fa un us fraudulent de la figura del préstec amb l’únic objectiu d’evitar l’impost de donacions.
+@@@ erc-0544
+@t
+L’Estat espanyol s’ha caracteritzat per afavorir un model productiu basat en la concentració de poder en mans d’unes poques elits econòmiques. Aquesta estructura oligàrquica ha estat la responsable d’executar un model econòmic extractiu basat en el poder de la gran banca, el domini del mercat de les grans companyies de serveis privatitzades i la construcció de grans infraestructures deficitàries de l’Estat.
+
+A més, com hem vist adés, en moments de crisi econòmica aquest model de concentració de mercat afavoreix una distribució desigual dels guanys i costos de la crisi, atès el poder de mercat que posseeixen aquestes grans empreses.
+
+A mode d’exemple, els sis grans bancs que formen part de l'Ibex35 han augmentat els seus guanys un 13,9% el primer trimestre d'aquest any. Això suposa uns guanys finals de 5.696 milions d’euros. El Santander ha aconseguit beneficis rècord de 2.571 milions d'euros, seguit d'uns beneficis de 1.846 milions d'euros del BBVA i Caixabank ha obtingut uns guanys de 855 milions d'euros.
+@@@ erc-0545
+@t
+Però aquesta mateixa banca es troba a la cua d'Europa a l'hora de pagar als clients pels seus estalvis. Tot i que els bancs guanyen més fruit de la política d’increment de tipus d’interès, el que paguen pels dipòsits dels seus clients no creix a la mateixa velocitat. Al mes de març, segons dades del BCE, els bancs espanyols oferien un interès de l'1,31% (per sota de la mitjana europea del 2,1% -només a Xipre, Portugal, Irlanda i Eslovènia es paga menys-) i mentrestant, estan cobrant un interès del 3,54% per a les noves hipoteques.
+
+Per això, el model d’economia republicana que defensem ha de garantir una política de competència que eviti situacions de domini de mercat. De la mateixa manera, és necessari reforçar la protecció i els drets de les persones consumidores davant dels abusos de les entitats financeres.
+
+I per a tal de fer-ho, en aquesta legislatura farem possible un model econòmic més just:
+@@@ erc-0546
+@t
+- Modificarem la Llei 2/2012, d’estabilitat pressupostària, per a garantir les inversions necessàries que assegurin una transició energètica justa i l’Estat de Benestar.
+@q
+Modificarem la Llei 2/2012, d’estabilitat pressupostària, per a garantir les inversions necessàries que assegurin una transició energètica justa i l’Estat de Benestar
+@@@ erc-0547
+@t
+- Reclamarem el ple reconeixement de la banca pública de Catalunya.
+@q
+Reclamarem el ple reconeixement de la banca pública de Catalunya
+@@@ erc-0548
+@t
+- Derogarem la Llei d’Unitat de mercat.
+@q
+Derogarem la Llei d’Unitat de mercat
+@@@ erc-0549
+@t
+- Intensificarem les competències de l’Autoritat Catalana de la Competència (ACCO) perquè incrementi la seva tasca de defensa i promoció de la competència.
+@@@ erc-0550
+@t
+- Vetllarem per evitar i revertir posicions de domini del mercat, sigui d’empresa o de format, que qüestionin els interessos de les persones consumidores.
+@@@ erc-0551
+@t
+- Acabarem amb les pràctiques abusives exercides per les grans empreses constructores de l’Estat i implementar sancions realment desincentivadores per evitar els cartels d’empreses.
+@@@ erc-0552
+@t
+- Regularem per a garantir transparència en la cadena de producció i distribució alimentària, publicant els preus i marges de benefici dels diferents agents.
+@@@ erc-0553
+@t
+- Impulsarem mesures que millorin l’accés de les PIMES a la contractació pública.
+@@@ erc-0554
+@t
+- Aprovarem una regulació ambiciosa de deguda diligència de les grans empreses multinacionals en drets humans i mediambientals, que reconegui el paper del Centre de Drets Humans i Empresa –actualment en tràmit parlamentari– per a desplegar aquesta regulació a Catalunya.
+@@@ erc-0555
+@t
+El desequilibri territorial, que fa anys afecta el país, es deu a què les noves generacions es formen en coneixements que, en el desenvolupament del seu projecte professional, els porta a viure i a treballar a la ciutat i, per tant, que marxin de les zones rurals d’origen. Aquest fet té una repercussió directa en el relleu generacional del sector primari ja que es veu afectat per aquesta marxa de joves.
+
+Però hi ha altres causes que depenen exclusivament de l’activitat del sector primari. Per una banda, la dificultat per accedir a la terra, ja sigui a causa dels preus provocats, en part, per l’aparició de capitals inversors que acaparen aquest recurs bàsic i que dificulta el dimensionament de les empreses familiars agràries, arrelades al territori i que formen part de la història del país. Un dimensionament que les ha de permetre seguir produint aliments de qualitat, sans, bons i segurs, assegurar-ne la seguretat alimentària i competint en un mercat global, complint, a més a més, amb tots els requeriments que demanen els diferents nivells de l’administració.
+@@@ erc-0556
+@t
+Per altra banda, el desequilibri en la distribució del valor en la cadena agroalimentària, que fa que el valor afegit es concentri, majoritàriament, a la transformació i a la comercialització. Aquest desequilibri fa que, amb els preus que perceben les empreses familiars agràries, es mantinguin al llindar de la rendibilitat, o inclús per sota, el que posa en risc al seva viabilitat i per tant, la seva continuïtat, a més a més de fer-les molt dependents de les ajudes de la política europea i de les diferents administracions. I aquest no era, ni és l’objectiu principal de la PAC, que és el d’ajudar a la renda, no a ajudar a què sobrevisquin gràcies als ajuts. Per tant, s’ha de continuar desenvolupament i millorant la llei de mesures per millorar el funcionament de la cadena alimentària i la seva aplicació.
+
+És necessari incidir en la incorporació de la tecnologia disponible per la millora de les condicions de producció, tecnologia que ha de permetre fer-ho en millors condicions, amb més seguretat i fent un ús racional i sostenible dels recursos que necessita l’activitat primària, perquè l’objectiu és produir aliments per a tota la població, però també, i pensant en les generacions futures, deixar-los un sector primari viable i consolidat, que pugui cobrir, de manera segura, les seves necessitats.
+@@@ erc-0557
+@t
+El futur del sector agrari passa per ser sostenible des del punt de vista econòmic, ambiental i social. La sostenibilitat des del punt de vista econòmic té la seva base en la competitivitat, per poder operar un mercat globalitzat i en la seva rendibilitat per garantir la continuïtat, en el futur, d’unes empreses, moltes de base familiar, que asseguren una producció d’aliments segurs i de qualitat, amb l’objectiu d’assolir el màxim nivell de sobirania alimentària.
+
+La sostenibilitat des del punt de vista ambiental lligada a treballar una utilització dels recursos de manera respectuosa amb l’entorn i el medi, de manera que l’efecte sobre aquests sigui el més neutre possible, i que li ha de permetre contribuir a l’adaptació, del nostre país, a la situació de canvi climàtic. La sostenibilitat social es basa en assegurar la base familiar de les empreses agràries, que són les que estan lligades al territori i asseguren el respecte la gestió i l’equilibri territorial i la consolidació de població al territori.
+@@@ erc-0558
+@t
+1. **La qualitat i la seguretat alimentària com a base de la confiança** del consumidor en el sector agrari, amb productes agroalimentaris sans, segurs i de qualitat, amb l’objectiu de consolidar els mercats i d’atendre les demandes dels consumidors.
+@@@ erc-0559
+@t
+2. **La competitivitat i la sostenibilitat com a base d’un sector agrari fort**, que orienti les seves produccions als mercats, amb varietats rendibles i adaptades al medi, i acompanyat d’una bona regulació de la cadena alimentària.
+@@@ erc-0560
+@t
+3. **La implementació de pràctiques agràries mediambientalment sostenibles** amb l’objectiu d’adaptar les condicions de conreu al canvi climàtic, de modernitzar el regadiu per a un ús més eficient de l’aigua, de custodiar el territori, d’afavorir la biodiversitat, la reducció dels residus fitosanitaris i la gestió eficient dels fertilitzants orgànics i minerals, així com d’evitar la contaminació de les aigües, dels sòls i de l’aire i fomentar la ramaderia extensiva amb la transició de la ramaderia intensiva cap a un model més sostenible i de millora del benestar animal.
+@@@ erc-0561
+@t
+4. **La investigació, la recerca i la transferència tecnològica per garantir el futur,** amb l’obtenció de noves varietats pròpies orientades a les demandes del consumidor i del mercat, la modernització dels processos productius i de transformació dels productes agroalimentaris.
+@@@ erc-0562
+@t
+5. **La transformació digital del sector agroalimentari**, clau i necessària per mantenir la competitivitat i millorar-ne la sostenibilitat.
+@@@ erc-0563
+@t
+6. **L’enfortiment de la condició de potència marítima en l’àmbit euromediterrani**, amb l’establiment d’un sistema de governança marítima modern i eficient, que asseguri una gestió sostenible dels recursos pesquers i el ple desenvolupament dels sectors tradicionals i emergents de l’economia blava.
+@@@ erc-0564
+@t
+7. **El desenvolupament d’una política forestal sostenible** a partir del foment i la creació d’associacions i de la unió de la propietat forestal, per aprofitar els productes del bosc i valoritzar-lo com un element clau en la lluita contra el canvi climàtic i la prevenció d’incendis, amb la finalitat de buscar destins de major valor afegit, impulsant la construcció d’habitatges de fusta i fomentant la utilització de la biomassa forestal per a la generació d’energia.
+@@@ erc-0565
+@t
+- Treballar per un model descentralitzat d’aplicació de la PAC, (que haurà de ser de cara al proper període com començarà el 2028 però que s’haurà de començar a parlar a finals del 2025). Apropar la definició de la PAC al territori i a les empreses per fer la política agrícola europea més eficient per assegurar els objectius proposats.
+@@@ erc-0566
+@t
+- Refer el sistema de distribució dels fons europeus que penalitzen a Catalunya, de manera clara, i que beneficia a territoris que no executen tots els fons que se’ls atorguen, fet que amb el Pla Estratègic actual, penalitzarà la resta de territoris que fan els deures i tenen un alt novell d’execució.
+@@@ erc-0567
+@t
+- Impulsar un reequilibri dels fons financers europeus destinats a plans de desenvolupament rural. S’ha de preveure un nou mecanisme de distribució dels fons FEADER que tingui en compte el ritme d’execució, corregint els criteris establerts pels governs del Partit Popular i evitant que quedin fons sense executar com succeeix en l’actualitat.
+@@@ erc-0568
+@t
+- Modificar la llei de la cadena alimentària en la línia de la millora dels preus pels productors, l'equilibri i la transparència de la cadena.
+@@@ erc-0569
+@t
+- Modificar el sistema d’assegurances agràries per adaptar-lo a les noves necessitats i requeriments de les empreses agràries, per tal de transformar-los en una bona eina de compensació per danys a causa d’inclemències meteorològiques.
+@@@ erc-0570
+@t
+- Constituir la comissió estatal de simplificació administrativa agroalimentària que estableixi les bases per a què els territoris puguin adoptar mesures de simplificació en la gestió i tràmits de les empreses agroalimentàries i les explotacions.
+@@@ erc-0571
+@t
+- Reclamar al Govern de l’Estat, en la seva responsabilitat envers el sector primari, la participació pressupostària en la modernització les infraestructures de regadiu del país per a què puguin fer una gestió de l’aigua més eficient adaptada a la realitat climàtica de sequeres i fenòmens meteorològics extrems, especialment a la conca compartida (Ebre, Xúquer i Segura), però també a les conques internes.
+@@@ erc-0572
+@t
+- Demanar intervenir directament a la gestió de la conca del Segre, per poder prendre les decisions necessàries. Decisions que afecten directament a les empreses catalanes. Aquesta gestió inclou la capacitat de decidir sobre el potencial excedent d'aigua generat amb la modernització de l'Urgell.
+@@@ erc-0573
+@t
+- Exigir a l’Estat el traspàs o delegació de competències integrals en gestió pesquera en totes les aigües territorials de l’Estat contigües a Catalunya, el País Valencià i Illes Balears. L’Estat espanyol ha demostrat reiteradament la seva incapacitat d’atendre els interessos de la pesca dels Països Catalans i ha limitat l’aplicació del model d’èxit de gestió pesquera basat en la cogestió, que gaudeix del consens del territori i dels agents sectorials, científics i socials.
+@q
+Exigir a l’Estat el traspàs o delegació de competències integrals en gestió pesquera en totes les aigües territorials de l’Estat contigües a Catalunya, el País Valencià i Illes Balears.
+@@@ erc-0574
+@t
+- Exigir a l’Estat que permeti als governs de Catalunya, País Valencià i Illes Balears desenvolupar l’ordenació de l’espai marítim en el conjunt de les aigües costaneres del país, tal i com possibilita la Directiva 2014/89/UE del Parlament Europeu i del Consell, de 23 de juliol de 2014.
+@@@ erc-0575
+@t
+- Promoure una regulació del cànem amb finalitats industrials i el cànnabis no psicoactiu que protegeixi les persones que són conreadores, comercialitzadores i usuàries. Cal avançar en la regulació integral del cànnabis amb l’objectiu de donar seguretat jurídica a les activitats de producció, comercialització i consum dels productes derivats del cànem industrial, sempre respectant les competències autonòmiques i el principi de subsidiarietat en matèria de protecció de la seguretat ciutadana, sanitat i agricultura.
+@@@ erc-0576
+@t
+- Ampliar l’àmbit geogràfic a tots els territoris de l’Estat on es permet contractar l’assegurança del Míldiu, per acabar amb els greuges comparatius entre productors i entre territoris.
+@@@ erc-0577
+@t
+- Creació d’un centre de caracterització i identificació de varietats de vinya a Catalunya.
+@@@ erc-0578
+@t
+- Modificació del mecanisme d’experimentació en varietats experimentals de vinya.
+@@@ erc-0579
+@t
+Una de les grans perjudicades per la crisi van ser les petites i mitjanes d’empreses, que van ser excloses de l’accés al crèdit, tant de la banca privada com del mateix ICO.
+
+L’Estat espanyol lluny de garantir la competitivitat de les pimes i ajudar-les a desenvolupar-se, ha aplicat sistemàticament polítiques que ens han dut a un escenari de greuge comparatiu de les pimes envers les grans empreses de l’IBEX35. Especialment greu en el cas català, en tant que les petites i mitjanes empreses són la base del teixit productiu de Catalunya, ja que suposen el 99,8% del total d’empreses i el 69,9% de l’ocupació.
+
+La concentració empresarial i situacions de domini del mercat produïda en els darrers anys, sense les mesures de protecció i regulació necessàries, ha comportat una situació de desigualtat de condicions a l’hora d’operar en el mercat entre les grans empreses i les pimes.
+@@@ erc-0580
+@t
+Les petites i mitjanes empreses són les grans marginades d’una contractació pública que està dissenyada per beneficiar les grans empreses mitjançant la licitació de grans lots. No obstant això, un cop guanyats aquests grans lots, les grans empreses subcontracten a preus d’explotació les pimes, que són les que veritablement acaben implementant les obres, però sense tenir una justa correlació en els beneficis. I pitjor encara, les pimes són les que acaben finançant l’obra, assumint els riscos i patint l’escandalosa i legalment acceptada morositat en el pagament de les grans empreses.
+
+La morositat de les grans empreses amb les pimes és un problema persistent que llastra la competitivitat i dispara l’asfixia financera de les petites i mitjanes empreses. I per descomptat, aquest procés de precarització en la subcontractació de les pimes suposa també un procés de precarització de les condicions laborals i salarials de les treballadores i els treballadors. Ambdós són les víctimes d’un joc pervers en què els que més menys guanyen són els que veritablement posen els diners i l’esforç productiu. Un joc en perfecta sintonia amb el fet que l’economia productiva suporti major càrrega impositiva que les grans empreses.
+@@@ erc-0581
+@t
+Més enllà de la negativa incidència de la crisi i de les polítiques subsegüents, el procés regressiu que estan patint les petites i mitjanes empreses a l’Estat espanyol està clarament vinculat a una legislació que perjudica la seva competitivitat i compromet el seu futur.
+
+Com a exemple il·lustratiu de la situació de domini que genera desigualtats, hem de destacar que si els alts directius de les empreses de l’IBEX 35 cobraven fins a 23 vegades més que els seus treballadors, després de la crisi ja cobren 25 vegades més. Sembla, doncs, que aquells que prediquen austeritat i reformes laborals per abaixar els salaris als seus treballadors no se les apliquen a ells mateixos.
+@@@ erc-0582
+@t
+A l’actualitat ens trobem en una situació d’emergència climàtica i deslocalització de la indústria, agreujada per la pujada del preu de les matèries primeres i dels recursos energètics.
+
+L’increment del preu de l’energia està afectant de ple a la indústria intensiva en consum de gas, com la indústria de la ceràmica al País Valencià. La indústria representa un 36% del PIB a Castelló, on es concentra la major part d’aquesta indústria ceràmica a l’Estat espanyol. A més a més, en un context de sequera, cal tenir en compte com aquesta afecta a la indústria intensiva en consum d’aigua, com la càrnica o la tèxtil.
+
+L’electrificació del sector automobilístic és també un dels grans reptes del nostre país per combatre l’emergència climàtica. La prohibició de venta de motors de combustió necessita, com a resposta, el desenvolupament d’una xarxa de punts de recàrrega de vehicles elèctrics, el desenvolupament i producció de bateries i també l’expansió d’una xarxa d’hidrogen verd pel transport pesant i pel transport públic.
+@@@ erc-0583
+@t
+L’Estat espanyol ha desenvolupat una legislació que ha frenat el desenvolupament de la xarxa de punts de recàrrega de vehicles elèctrics i d’hidrogen, amb una excessiva burocràcia i terminis inaplicables, sumat a la falta de mà d’obra qualificada. Els Països Catalans s’estan quedant enrere degut a la ineficàcia de l’Estat. Per contrarestar-ho, Esquerra Republicana va impulsar la creació d’una subcomissió pel desplegament d’infraestructures de recàrrega del vehicle elèctric i d’hidrogen, per constatar què falla i quines mesures es poden dur a terme des de l’àmbit legislatiu.
+
+D’altra banda, i també a nivell legislatiu, no s’ha tirat endavant ni el Pacte d’Estat d’Indústria ni la llei d’indústria, que s’ha quedat al calaix del ministeri en forma d’avantprojecte. D’aquesta manera, la normativa que regula el sector segueix essent la de fa 30 anys, i per tant anacrònica.
+@@@ erc-0584
+@t
+El futur passa per un impuls decidit cap a l’electrificació del transport i de la indústria, que deixi de dependre dels recursos naturals de l’exterior. També per un augment de la mà d’obra qualificada, la formació amb noves competències i el reciclatge professional adequat a la nova revolució industrial. Cal posar el focus també amb la digitalització i, en conseqüència, amb la ciberseguretat en un món empresarial cada cop més interconnectat. Cal que la nova legislació vagi d’acord als nous processos industrials i que no es quedi ancorada en el passat.
+@@@ erc-0585
+@t
+Els Països Catalans tenen el repte d’esdevenir un dels motors econòmics d’Europa, i ser-ho per l’única via possible: un teixit empresarial divers, competitiu i sostenible. Per això hem de construir un model econòmic basat en l’economia productiva, la digitalització dels models de negoci i una xarxa logística capdavantera. I per fer-ho cal aprofitar el talent humà a partir de la formació, la recerca i la innovació, i mantenir l’estat del benestar per contribuir a una major igualtat social i sostenibilitat ambiental.
+@@@ erc-0586
+@t
+1. **El repte de pensar en gran**. Els Països Catalans no disposem de grans reserves de matèries primeres, per tant només podem ser competitius en capital humà, en valor afegit, en qualitat del treball, en intangibles com els nostres valors, o en la confiança entre institucions, administració i iniciativa privada, en la capacitat de col·laboració i coordinació.
+@@@ erc-0587
+@t
+2. **L’administració ha de tenir una visió emprenedora** i ha de contribuir a impulsar projectes estratègics per al país. I alhora, qualsevol projecte que busqui la complicitat de les administracions públiques ha de partir d’una inequívoca responsabilitat social. Ser capaços de posar en valor la visió emprenedora de l’administració i la responsabilitat social dels projectes empresarials té un efecte multiplicador. Per això, cal substituir la cultura de la desconfiança per la cultura de la col·laboració.
+@@@ erc-0588
+@t
+3. **De l’economia del volum a l’economia del valor**. L’economia del volum busca rendiments a curt termini, sense pensar en les conseqüències a mitjà i llarg termini. En canvi, el que necessitem és mirar cap al futur pensant en una economia de valor, que busca rendiments sòlids i sostenibles i que genera un sistema econòmic més estable. Els models de negoci basats únicament en el volum, que no incorporen les externalitats negatives que generen, han d’evolucionar cap a models centrats en el valor.
+@@@ erc-0589
+@t
+4. **L’equitat de gènere aporta benestar a les persones i rendibilitat a les empreses**. Defensar la igualtat de gènere sempre és, simplement, una qüestió de justícia, de drets i d’oportunitats. Però alhora, hem de saber aprofitar i reivindicar que quan les institucions, les organitzacions i, en general, quan qualsevol grup humà està equilibrat des del punt de vista de gènere s’enriqueix la intel·ligència col·lectiva, es prenen millors decisions i s’estableixen millors relacions interpersonals.

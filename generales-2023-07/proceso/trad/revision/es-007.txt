@@ -1,0 +1,32 @@
+# junts-0151: «pel/per la» con valor de «para» (destino de las dotaciones): «por» lo convertía en causa
+@@@ junts-0151
+@t
+- Mientras este modelo de gestión individualizada no se aplique, exigimos mejores dotaciones para el aeropuerto de El Prat, tanto para la licitación de contratos de servicios como para los de control y seguridad, como para la dotación de personal, hoy dependientes del Ministerio del Interior para el control de pasaportes.
+# junts-0183: «despeses pel manteniment» es el destino del gasto, como «inversions pel manteniment» en la misma frase; «por» lo convertía en causa
+@@@ junts-0183
+@t
+- Establecer un plan de urgencia de inversiones para el mantenimiento de la actual red estatal de carreteras, para paliar el déficit de inversiones y de gastos para el mantenimiento de los últimos años y conservar la red en unos estándares mínimos de servicio y seguridad.
+# junts-0228: glosario: «real decreto-ley»
+@@@ junts-0228
+@t
+- Derogar la Ley de unidad de mercado. No es admisible una ley de unidad de mercado que, al mismo tiempo, permite que se articule un real decreto-ley y una política concertada de las diferentes instituciones del Estado (Gobierno, Cortes Generales y Monarquía) para impulsar la salida exprés y la deslocalización de empresas catalanas hacia otros territorios del Estado.
+@q
+Derogar la Ley de unidad de mercado
+# junts-0237: «els primers mesos de l’any» es cuándo se adelantan las convocatorias; «a los» lo convertía en la fecha de destino
+@@@ junts-0237
+@t
+- Reforzar el compromiso plurianual de los planes estatales de investigación, y adelantar, en los primeros meses del año, sus convocatorias como garantía de ejecución de los recursos presupuestados. En la última década, el porcentaje de ejecución del gasto estatal en I+D ha sido muy bajo, a veces por debajo del 50 %.
+# junts-0241: relativa explicativa del original («els impostos, en els quals té competències, en valors»): sin las comas pasaba a especificativa (glosario)
+@@@ junts-0241
+@t
+Cataluña tiene un peso marginal en la definición de la política fiscal aplicada a personas y empresas de Cataluña, lo cual nos impide reformarla adecuadamente para impulsar la reactivación y la renovación económica, el crecimiento, la creación de empleo y para combatir las desigualdades.
+
+Por otra parte, la infrafinanciación de Cataluña, a causa del persistente déficit fiscal, hace que la Generalitat haya tenido que situar los impuestos, en los que tiene competencias, en valores superiores a los de otras comunidades; convirtiéndonos así en uno de los territorios que tiene la fiscalidad más alta. No podemos seguir solucionando la infrafinanciación incrementando los impuestos por encima de las comunidades autónomas que no sufren infrafinanciación, y hay que explicar a la sociedad cómo les afecta la infrafinanciación.
+# junts-0353: término técnico y sigla: «centres especials de treball (CET)» son los «centros especiales de empleo (CEE)», como en la revisión de es-006 (junts-0034)
+@@@ junts-0353
+@t
+- En el caso de los centros especiales de empleo (CEE), exigiremos al Estado que incremente la subvención por puesto de trabajo, con el objetivo de compensar a los CEE por el aumento de costes que les ha supuesto el incremento del SMI a 1.080 euros.
+# junts-0356: término técnico y sigla: «centre especial de treball (CET)» es el «centro especial de empleo (CEE)», como en junts-0353
+@@@ junts-0356
+@t
+- Se tiene que modificar la legislación para garantizar el reconocimiento de las bonificaciones a los trabajadores con discapacidad en su recorrido laboral, sea en el tránsito que pueda hacer de un centro especial de empleo (CEE) a la empresa ordinaria, de la empresa ordinaria al CEE, entre empresas de un mismo grupo o en función del carácter temporal o indefinido de su contrato.

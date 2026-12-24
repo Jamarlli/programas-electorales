@@ -1,0 +1,68 @@
+# ecp-0623: «el propietario no se trata de un gran tenedor» es agramatical en el original y en la traducción; el sentido está claro (regla 11)
+@@@ ecp-0623
+@t
+- Modificar la ley de enjuiciamiento civil para condicionar cualquier procedimiento judicial de desahucio a la comprobación previa de que el propietario o propietaria no es un gran tenedor de vivienda (entidades financieras, fondos buitre, inmobiliarias y otros). En este caso, el gran tenedor estará obligado a ofrecer una vivienda de alquiler social por un plazo de siete años, preferentemente en la misma vivienda.
+# ecp-0654: falta la preposición en el original («del 30% nou sostre»); el sentido está claro: el 30 % del nuevo techo (regla 11)
+@@@ ecp-0654
+@t
+- Desarrollar la normativa necesaria para implementar la medida, como la reserva del 30 % del nuevo techo resultante para vivienda protegida y en suelo urbano no consolidado que se incrementará a un 40 % en los municipios incluidos en las áreas de demanda residencial fuerte.
+# ecp-0662: falta la preposición de la relativa en el original («inferior al que… haurien pogut alliberar-se»); el sentido está claro (regla 11)
+@@@ ecp-0662
+@t
+Actualmente, las entidades financieras están vendiendo a fondos de inversión (fondos buitre), paquetes de deudas hipotecarias por un valor muy inferior a aquel por el que las personas deudoras habrían podido liberarse de la deuda. Esta injusticia empeora la situación de emergencia social de las personas afectadas por desahucio, que casi no reciben ayudas de ningún tipo para superar esta situación. Se obligará a las entidades financieras a ceder los préstamos hipotecarios a los titulares de las viviendas con las mismas rebajas y condiciones que los que ofrecen a estos fondos de inversión y, en todo caso, estableciendo el derecho de tanteo y retracto a favor de las administraciones públicas competentes en materia de vivienda para que se puedan mantener en las mismas personas ocupantes.
+
+En el caso de que la entidad financiera quiera llevar a cabo una operación de estas características, lo tendrá que comunicar con tres meses de antelación a las personas titulares de las hipotecas y a las administraciones que corresponda (Ayuntamiento o Generalitat) a fin de que puedan ejercer el derecho de tanteo y retracto.
+# ecp-0676: calco: «els mateixos Estatuts» es «los propios Estatutos», como en ecp-0118
+@@@ ecp-0676
+@t
+Consideramos que una educación pública de calidad es la única manera de garantizar la equidad y evitar las discriminaciones por razón de sexo o de criterios socioculturales. La libertad de enseñanza siempre tiene que estar subordinada al derecho a la educación, y por eso es imprescindible fortalecer un sistema de educación público y de calidad.
+
+Y en cuanto a la lengua, conviene recordar la animadversión que el PP y VOX han ido demostrando a lo largo de los años y que con los nuevos acuerdos de gobiernos autonómicos recientemente constituidos en este junio de 2023 definitivamente se posicionan por la pérdida del derecho al uso de la lengua propia y la vulneración de los propios Estatutos y la Carta Magna. Reiteramos, como ha hecho la LOMLOE, su importancia para garantizar la cohesión social y el aprendizaje de las lenguas en conocimientos y suficiencia superior en las escuelas del conjunto de los territorios del estado. En definitiva, un modelo de éxito.
+
+Desde En Comú Podem-Sumar proponemos:
+# ecp-0682: «segreguen» es indicativo en catalán (el subjuntivo sería «segreguin»): se afirma que segregan
+@@@ ecp-0682
+@t
+- Revocar de forma automática los conciertos de los centros escolares privados que segregan por razones de género, religión y élite económica
+# ecp-0698: subjuntivo suelto y régimen cruzado del original («eduquen i fomenten en»); el sentido está claro (regla 11)
+@@@ ecp-0698
+@t
+- Establecer un Plan estatal de apoyo económico para los comedores escolares de centros hacia su gratuidad, y garantizar, en el marco normativo correspondiente, que sean considerados como espacios educativos, los cuales dispongan de garantías laborales para todo el personal y tengan en cuenta las necesidades alimentarias específicas del alumnado, ya sean sociales, culturales o médicas. Que al mismo tiempo sean comedores que educan en y fomentan una alimentación saludable y de proximidad.
+# ecp-0713: «dels» por «els» en el original: a «incorporar» le faltaba el complemento directo, que solo puede ser «las enseñanzas artísticas» (regla 11)
+@@@ ecp-0713
+@t
+- Incorporar a la educación las enseñanzas artísticas en todos los espacios educativos formales, no formales o informales, con el objetivo de promover valores como la creatividad, la capacidad crítica o la sensibilidad. Para hacerlo, cada centro dispondrá de profesorado específico.
+# ecp-0751: «a la vez que profundizando» y «están pagando la mayoría» son errores gramaticales del original con el sentido claro (regla 11)
+@@@ ecp-0751
+@t
+El modelo de universidad de Sumar En Comú Podem se basa en reafirmar la autonomía universitaria para evitar injerencias por motivaciones políticas, ideológicas o bien económicas, a la vez que profundizar en el compromiso social de la universidad, combatiendo posibles elitismos o corporativismos internos y garantizando una verdadera participación democrática. La universidad es una pieza clave en la salida de la crisis, y por eso proponemos dotarla de recursos suficientes y no permitir que ninguna persona no pueda acceder a ella por motivos económicos.
+
+Los últimos años se habían producido brutales recortes de las inversiones en educación superior doblemente perversos por formar parte de la agenda privatizadora de CiU y el Partido Popular, pero siendo presentados como sacrificios coyunturales por culpa de la crisis económica que ya está pagando la mayoría de la gente.
+
+Con la aprobación de la LOSU, impulsada por nuestro ministro Subirats en el gobierno del Estado español en este último mandato se han construido las bases para una acción política firme para mantener y desarrollar un sistema universitario público, con autonomía y de calidad. Una institución social y colaborativa que permita el progreso social y económico de nuestro país.
+# ecp-0782: falta la preposición en el original («coordinació activitats»); el sentido está claro (regla 11)
+@@@ ecp-0782
+@t
+Reforzando la responsabilidad pública del conjunto del sistema, tanto de las universidades públicas como de las privadas, en todas las esferas (coordinación de actividades, titulaciones, dimensión social, transparencia, rendición de cuentas) y en el contexto y reconocimiento de la autonomía universitaria.
+# ecp-0786: falta de concordancia del original («entre centre i àrees»), con el sentido claro (regla 11), como «otros centros» en ecp-0813
+@@@ ecp-0786
+@t
+- Graduar la evaluación de acuerdo con la calidad y el impacto de la investigación realizada en cada momento, para valorar también las patentes, la movilidad entre centros y áreas, la organización de congresos y fundamentalmente la ejecución de proyectos colaborativos, sobre todo a nivel internacional.
+# ecp-0808: concordancia con el sujeto múltiple («el progreso… y el desarrollo…»): error solo gramatical del original, con sentido claro (regla 11)
+@@@ ecp-0808
+@t
+La financiación pública de la investigación es básica para la consecución de conocimientos científicos y culturales que redundan en el bien común. La inversión privada no tiene capacidad para grandes investigaciones que no dan un rendimiento inmediato. Después de los años de recortes estamos lejos del 2 % de la media europea y del 3 % que invierten países como Alemania o Finlandia. Eso hace que el progreso científico y cultural de nuestra sociedad y el desarrollo del país y de sus perspectivas económicas futuras peligren y provoca que el personal investigador emigre a otros países por falta de recursos.
+
+Por eso proponemos:
+# ecp-0815: «serveixi» es singular: el plural hacía sujeto a los sectores, y el original apunta más bien a «la inversión»
+@@@ ecp-0815
+@t
+- Invertir en los sectores de transferencia y promoción del conocimiento, para que se encarguen de forma efectiva de enlazar los proyectos de investigación, desarrollo e innovación (I+D+i) con las demandas del sector privado y las PYMES; para que se desarrolle la inversión realizada en cooperativas de la economía social y solidaria; y para que sirva para divulgar el conocimiento científico y tecnológico en la sociedad, especialmente en escuelas e institutos.
+# ecp-0864: «per superar… i doni estabilitat» es agramatical; arreglo mínimo con el mismo sentido (regla 11)
+@@@ ecp-0864
+@t
+- Continuar avanzando en el marco normativo del Estatuto del Artista para superar la precariedad y que dé estabilidad a la vez que reconozca las singularidades del sector en el ámbito laboral, fiscal, formativo y de representación en la negociación colectiva.
+# ecp-0885: «en» nunca se refiere al sujeto en catalán; «su protagonismo» se leía como el de los propios colectivos
+@@@ ecp-0885
+@t
+- Reequilibrar los presupuestos con acciones positivas para descentralizar y democratizar la cultura, para que los colectivos que se han visto discriminados tomen el protagonismo.

@@ -1,0 +1,47 @@
+general: «País Valencià» → «País Valenciano», «Països Catalans» → «Países Catalanes»; «Generalitat de Catalunya», «Rodalies», «Procés» y «Govern de les Illes Balears» en catalán, como en es-001 y es-002; «haver de» → «tener que»; «R+D+I» → «I+D+i»; «ocupació» laboral → «empleo»; «atur» → «paro».
+general: «emprenedoria» → «emprendimiento»; «desplegar/desplegament» → «desplegar/despliegue»; «recerca» → «investigación», salvo 0744 («la recerca de qualitat» → «la búsqueda de calidad», lectura dudosa: también podría ser «investigación»).
+erc-0592: «on Catalunya… destaquen» → «en los que» (los descubrimientos); el antecedente también podría ser las empresas.
+erc-0599, 0651, 0754 y otros: anglicismos y siglas copiados («Next Generation UE», «deeptech»). En 0651 y 0754 los nombres oficiales ya estaban en castellano en el original.
+erc-0607: «qualsevol actuació de les institucions estatals que pretenguin» → plural mantenido.
+erc-0629: «Acord al qual de Govern socialista no vol tornar a implementar» → «Acuerdo que el Gobierno socialista no quiere volver a implementar» (errata corregida).
+erc-0631: «dotacions… inclosos els corresponents» → «incluidos los correspondientes» (concordancia con «ayudas y subvenciones» o «dotaciones» irregular en el original, mantenida).
+erc-0635: «que no malmetin el medi ambient» → plural sin sujeto claro, mantenido; «tant habituals» → «tan habituales».
+erc-0639: «i que beneficis nets per tots els agents implicats» (falta un verbo) → literal, sin añadirlo.
+erc-0643: «illes Balears» y «govern» en minúscula → «gobierno de las islas Baleares».
+erc-0646: «externalització massiva de serveis en els àmbits» (no dice cuáles) → literal.
+erc-0647: «àmbit dels ajust, foment i promoció» → «ayudas, fomento y promoción», leído como errata de «ajuts» (0631 habla de «ajuts i subvencions»); la otra lectura sería «ajustes».
+erc-0650: «equiparació de l'IVA… amb la de la resta» → «con la del resto», femenino mantenido.
+erc-0652: «rodalies (ADIF)» en minúscula → «cercanías», genérico; «darrera cas» → «último caso».
+erc-0667: «Excloure de les institucions a les que s'apliquen taxes… les universitats» → «a las universidades».
+erc-0669, 0670: «convocatòries públiques l'R+D» → «convocatorias públicas de I+D» (falta el nexo en el original).
+erc-0671: «controls… a que els sotmet l'administració a les actuacions» → sintaxis irregular mantenida.
+erc-0674: «la visió més visió centralista» → «la visión más centralista» (palabra repetida); «la majoria dels casos» → «en la mayoría de los casos».
+erc-0676: «aposta cap a la generació» → «apuesta hacia la generación», literal.
+erc-0690: «que serà d'obligat compliment» → singular mantenido.
+erc-0697: «crisi de econòmica» → «crisis económica».
+erc-0698, 0701: «ERTOs» → «ERTEs», «EROs» → «EREs», con la -s del original.
+erc-0701: «l'autorització administrativa dels EROs imposada»: literal, aunque parece que quiere decir su supresión; «promeses… ignorats» → «ignoradas».
+erc-0703: «reforma laboral del 2021» aquí y «de 2022» en 0701: se mantienen las dos fechas.
+erc-0714: los años 2010 y 2012 «respectivament» no cuadran con el orden PP, PSOE: se copia; «entre elles» → «entre ellas».
+erc-0722: «cessió legal de treballadors» → «cesión legal», literal (parece errata de «il·legal»).
+erc-0723: «enconomia» → «economía».
+erc-0729: «autònoms a en les condicions» → «autónomos en las condiciones».
+erc-0734: «pla Tiquet-restaurant» → «plan Ticket-restaurante».
+erc-0739: «q» → «que».
+erc-0741: «Establin les polítiques actives ocupació» → «Establecer las políticas activas de empleo», como el infinitivo de la frase anterior; también cabría «Estableciendo». «en especial a les persones trans» → literal.
+erc-0748: «amb el municipis» → «con los municipios».
+erc-0752: «un model a seguir però que actualment la legislació… no contempla»: sintaxis suelta mantenida.
+erc-0756: «nivell de terra social» → «nivel de suelo social»; concordancias de «vessant» regularizadas en femenino.
+erc-0754: «Congrés de Diputats» → «Congreso de Diputados», sin artículo como en el original.
+erc-0770: «permetia als macros projectes… veiessin» → «permitía que los macroproyectos… vieran»; «Tampoc ha estat allunyada… algunes» → plural.
+erc-0771: «sòls contaminants» → «suelos contaminados» (nombre oficial de la Ley 7/2022; el original parece errata). Comprobar.
+erc-0772: «es Trenc» y «sa Ràpita» en su forma original; «com es Trenc» es el topónimo.
+erc-0779: «Agenda 2030 d'objectiu de desenvolupament sostenible» → singular mantenido.
+erc-0784: «davant l'avió» → «ante el avión», literal.
+erc-0793: «Directiva de Claims Ambientals» → «Claims» se deja en inglés.
+erc-0799: «Llei costes» → «Ley de costas»; «per un model» → «por un modelo».
+erc-0805: «aquest sistema… distorsionen» → plural irregular mantenido.
+erc-0809: «la que s'hi sumaria», «I, d'altra banda, d'una revisió» y «dotar els fonaments»: sintaxis irregular mantenida.
+erc-0816: «(en substitució de la hidrocarburs)» → «de la de hidrocarburos».
+erc-0820: «situar el deute real de tarifa» → «situar la deuda real de tarifa», literal.
+erc-0824: «Mercat Intern» → «Mercado Interior».

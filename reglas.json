@@ -1,0 +1,175 @@
+{
+ "provisional": true,
+ "pendiente": "corpus y umbrales fijados el 22-12-2026; léxico y precedentes siguen provisionales",
+ "version": 1,
+ "descripcion": "Reglas del método de temas (pipeline/temas/METODO.md, §3 y §6): qué programas forman el corpus de cada elección, umbrales de admisión de subtemas y ejes, y topes. Las claves de primer nivel que coinciden con REGLAS de pipeline/validar_taxonomia.py sustituyen sus valores de serie con --reglas reglas.json. Versión provisional para el piloto de generales-2023-07.",
+ "corpus": {
+  "regla": "Todo programa de una candidatura que sacó escaño (Congreso, Senado o Parlamento Europeo). Si de una candidatura del corpus no hay programa, se dice «programa no disponible» y no se rellena el hueco.",
+  "elecciones": {
+   "generales-2023-07": {
+    "fuente": "generales-2023-07/programas-buscados.json (escaños: BOE-A-2023-18907)",
+    "programas": [
+     {
+      "programa": "pp",
+      "candidaturas": [
+       "pp"
+      ]
+     },
+     {
+      "programa": "psoe",
+      "candidaturas": [
+       "psoe",
+       "psc",
+       "pse-ee-psoe",
+       "psib-psoe",
+       "psdeg-psoe",
+       "psn-psoe"
+      ]
+     },
+     {
+      "programa": "vox",
+      "candidaturas": [
+       "vox"
+      ]
+     },
+     {
+      "programa": "sumar",
+      "candidaturas": [
+       "sumar",
+       "sumar-aragon"
+      ]
+     },
+     {
+      "programa": "erc",
+      "candidaturas": [
+       "erc",
+       "erc-esquerres-independencia"
+      ]
+     },
+     {
+      "programa": "junts",
+      "candidaturas": [
+       "junts",
+       "junts-barcelona"
+      ]
+     },
+     {
+      "programa": "bildu",
+      "candidaturas": [
+       "eh-bildu"
+      ]
+     },
+     {
+      "programa": "pnv",
+      "candidaturas": [
+       "eaj-pnv"
+      ]
+     },
+     {
+      "programa": "bng",
+      "candidaturas": [
+       "bng"
+      ]
+     },
+     {
+      "programa": "cc",
+      "candidaturas": [
+       "cca",
+       "ahi"
+      ]
+     },
+     {
+      "programa": "upn",
+      "candidaturas": [
+       "upn"
+      ]
+     },
+     {
+      "programa": "ecp",
+      "candidaturas": [
+       "sumar-ecp"
+      ]
+     },
+     {
+      "programa": "compromis",
+      "candidaturas": [
+       "compromis-sumar"
+      ]
+     },
+     {
+      "programa": "eif",
+      "candidaturas": [
+       "eivissa-formentera-senat"
+      ]
+     },
+     {
+      "programa": "mes",
+      "candidaturas": [
+       "sumar-mes"
+      ]
+     }
+    ],
+    "sin_programa": [
+     {
+      "candidatura": "eh-bildu-independentzia-ezkerretik",
+      "estado": "no-encontrado"
+     },
+     {
+      "candidatura": "asg",
+      "estado": "no-encontrado"
+     }
+    ],
+    "nota": "Los ids de «programa» son los de generales-2023-07/proceso/partidos.json y de extractos.json; los de «candidaturas», los de programas-buscados.json. 26 candidaturas con escaño: 24 con programa (15 programas distintos) y 2 sin programa. La de EH Bildu y ERC al Senado, sin programa común, lleva los de sus dos socios como tales (criterio de este repositorio, 24-12-2026)."
+   }
+  },
+  "decision": "22-12-2026: de momento, solo las candidaturas con escaño."
+ },
+ "subtema_min_programas": 1,
+ "subtema_min_por_programa": 1,
+ "subtema_solo_min_extractos": 1,
+ "subtema_solo_min_pct": 0,
+ "bloques_min": 1,
+ "bloques_max": 999,
+ "subtemas_por_bloque_min": 1,
+ "subtemas_por_bloque_max": 999,
+ "subtemas_total_aviso_min": 1,
+ "subtemas_total_aviso_max": 999,
+ "subtema_max_pct": 100,
+ "subtema_min_extractos": 1,
+ "ejes": {
+  "min_partidos": 1,
+  "min_posiciones_con_cita": 1,
+  "tope": {
+   "generales": 999,
+   "europeas": 999
+  },
+  "max_pct_por_bloque": 100,
+  "cupo_por_partido": 0,
+  "nota": "«Mantener» solo existe si algún programa defiende por escrito lo vigente; no tomar postura no es una posición."
+ },
+ "lectura": {
+  "palabras_por_lote": 70000
+ },
+ "piloto": {
+  "fraccion": 0.1,
+  "minimo_por_programa": 40,
+  "alarma_sin_encaje_pct": 3.0,
+  "alarma_sin_encaje_factor_media": 2.0,
+  "max_vueltas": 2
+ },
+ "cobertura": {
+  "grupo_sin_encaje_min_extractos": 5,
+  "grupo_sin_encaje_min_partidos": 2
+ },
+ "marcas": {
+  "doble_marca_pct": 20,
+  "acuerdo_min_pct": 85,
+  "recall_extractos_por_partido": 30
+ },
+ "neutralidad": {
+  "cobertura_agenda_dif_max_puntos": 15,
+  "sin_marca_max_fraccion_ejes": 0.5,
+  "subtemas_principales_por_partido": 3
+ },
+ "decision_umbrales": "22-12-2026: seguir el mismo sistema que en programas29N. Allí, según la sesión que lo hizo, no hubo umbrales de extractos, de partidos ni de número de subtemas: Claude propuso la taxonomía leyendo los programas, la ajustó una sola vez tras la primera clasificación y quedó fija; lo que no encajaba fue al subtema más cercano. En «Dónde chocan», cada posición exige que el programa la tome de forma explícita y una cita literal; no hubo mínimo de partidos ni de posturas enfrentadas. Por eso los valores siguientes no limitan nada. Referencia de tamaño, no regla: 2026 tuvo 17 bloques y 111 subtemas para 10.264 extractos (mediana 76, mínimo 5)."
+}

@@ -4,10 +4,13 @@ Uso: python scripts/descargar.py [--eleccion generales-2026-11] [--solo boe.xml 
 
 Con --destino baja a otra carpeta y no toca fuentes.json (sirve para comparar con lo que ya hay).
 Para una elección nueva, se escribe antes su fuentes.json con el archivo, la url y la descripción de cada fuente.
+Si una fuente lleva «sha256_pdf», su url es un PDF y se guarda solo su texto (los resultados de la Junta Electoral Central:
+el XML del BOE da parte de ellos como imagen). Para eso hace falta PyMuPDF; para lo demás, solo Python.
 """
 import argparse
 import datetime
 import gzip
+import hashlib
 import pathlib
 import sys
 import time
@@ -29,6 +32,20 @@ def bajar(url):
     return datos
 
 
+def texto_pdf(datos):
+    """El texto de un PDF del BOE, página a página, ordenado por su posición y sin el margen derecho (texto en vertical)."""
+    try:
+        import pymupdf
+    except ImportError:
+        sys.exit('para leer un PDF hace falta PyMuPDF (pip install pymupdf)')
+    paginas = []
+    for p in pymupdf.open(stream=datos, filetype='pdf'):
+        r = p.rect
+        t = p.get_text(sort=True, clip=pymupdf.Rect(r.x0, r.y0, r.x1 - 33, r.y1))
+        paginas.append(''.join(linea.rstrip() + '\n' for linea in t.split('\n') if linea.strip()))
+    return '\f'.join(paginas).encode('utf-8')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--eleccion', default='generales-2026-11')
@@ -46,6 +63,13 @@ def main():
         if i:
             time.sleep(3)
         datos = bajar(fu[n]['url'])
+        if 'sha256_pdf' in fu[n]:
+            sha = hashlib.sha256(datos).hexdigest()
+            if fu[n]['sha256_pdf'] not in (None, sha):
+                print(f'AVISO {n}: el PDF ha cambiado (sha256 {sha})')
+            if not a.destino:
+                fu[n]['sha256_pdf'] = sha
+            datos = texto_pdf(datos)
         (destino / n).write_bytes(datos)
         print(f'{n}: {len(datos)} bytes')
         if not a.destino:

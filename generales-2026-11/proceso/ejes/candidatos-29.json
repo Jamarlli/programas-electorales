@@ -1,0 +1,2202 @@
+[
+ {
+  "eje": "eje-territorial",
+  "pregunta": "¿Hacia qué modelo territorial?",
+  "posiciones": [
+   {
+    "id": "recentralizar",
+    "nombre": "Frenar la descentralización o blindar competencias del Estado"
+   },
+   {
+    "id": "autonomico",
+    "nombre": "Mantener y mejorar el Estado autonómico"
+   },
+   {
+    "id": "federal",
+    "nombre": "Estado federal, confederal o plurinacional"
+   },
+   {
+    "id": "autodeterminacion",
+    "nombre": "Derecho a decidir, autodeterminación o independencia"
+   }
+  ],
+  "n": 32,
+  "palabras": 1842,
+  "candidatos": [
+   {
+    "id": "cca-0002",
+    "partido": "cca",
+    "titular": "Desarrollar el Estatuto y el REF y exigir las obligaciones pendientes con Canarias",
+    "marca_actual": [],
+    "texto": "Las reformas de 2018 del Estatuto y del Régimen Económico y Fiscal ampliaron las herramientas con las que contamos. Su desarrollo debe permitir que Canarias decida sobre más asuntos y disponga de los medios para hacerlo. El reconocimiento de nuestra singularidad debe traducirse en mejores condiciones de vida, mejores servicios y más oportunidades en cada isla.\n\nGobiernos de distinto signo han dejado obligaciones pendientes con Canarias. La defensa del REF, la financiación del transporte o los compromisos con la población afectada por erupción volcánica de La Palma recuerdan por qué hace falta una representación que mantenga sus exigencias gobierne quien gobierne. En estas elecciones pedimos más fuerza para que las necesidades de las islas tengan peso desde el comienzo de la legislatura."
+   },
+   {
+    "id": "cca-0006",
+    "partido": "cca",
+    "titular": "Canarias como nación archipelágica con máximo autogobierno en un Estado plurinacional",
+    "marca_actual": [
+     "federal"
+    ],
+    "texto": "Defendemos a Canarias como nación archipelágica, con identidad propia y derecho a decidir su rumbo dentro del Estado español y del marco europeo. Aspiramos al máximo autogobierno en un Estado que reconozca y articule de común acuerdo su realidad plurinacional. Nuestra historia, marcada también por la emigración, nos ha enseñado el valor de pertenecer a una tierra y el respeto a quien llega. La canariedad se comparte con quienes nacieron aquí y con quienes han hecho de las islas su hogar. Este proyecto se compromete con una sociedad democrática, con igualdad de derechos entre mujeres y hombres y respeto a las diferencias.\n\nNuestra manera de hablar, la memoria de nuestros pueblos, el patrimonio y la creación cultural merecen un lugar propio en la educación y en la vida pública. Las nuevas generaciones deben poder conocer esa herencia, hacerla suya y enriquecerla. La cultura canaria necesita apoyo para circular entre las islas y para relacionarse con el mundo. Nuestra posición en el Atlántico abre, además, posibilidades de cooperación e intercambio de conocimientos con Europa, África y América que queremos convertir en oportunidades para nuestra sociedad."
+   },
+   {
+    "id": "cca-0010",
+    "partido": "cca",
+    "titular": "Más capacidad de decisión para Canarias, sin recentralización, y aprobar el Decreto Canarias",
+    "marca_actual": [],
+    "texto": "El Estatuto de Autonomía, el Régimen Económico y Fiscal y nuestra condición de región ultraperiférica de la Unión Europea son instrumentos para hacer posible la igualdad. La lejanía, el territorio dividido en islas y la dependencia del transporte generan costes que las políticas públicas deben reconocer. Defenderemos más capacidad para decidir desde Canarias, con los medios necesarios para ejercerla, y nos opondremos a la recentralización. Los derechos reconocidos deben traducirse en recursos, inversiones y oportunidades.\n\nLa propuesta de Decreto Canarias trasladada por el Gobierno canario al Estado reúne medidas para hacer efectivos los derechos de Canarias, ejecutar inversiones y responder a las necesidades de las islas. Defenderemos la continuidad de los avances alcanzados, la ejecución de lo acordado y la aprobación de lo que siga pendiente. Esa defensa será una responsabilidad común de esta alianza, con libertad para negociar y decidir ante cada Gobierno."
+   },
+   {
+    "id": "cca-0017",
+    "partido": "cca",
+    "titular": "Que el Estado tenga en cuenta la realidad canaria y cumpla sus obligaciones",
+    "marca_actual": [],
+    "texto": "**El autogobierno y nuestros derechos deben traducirse en capacidad para resolver problemas. Queremos que la realidad canaria se tenga en cuenta desde el inicio del diseño de las políticas del Estado y que las obligaciones con las islas se cumplan.**"
+   },
+   {
+    "id": "cca-0018",
+    "partido": "cca",
+    "titular": "Calendario verificable para completar los traspasos pendientes del Estatuto de Autonomía",
+    "marca_actual": [],
+    "texto": "1. **Cumplir el Estatuto.** Exigiremos un calendario verificable para completar los traspasos y desarrollos pendientes del Estatuto de Autonomía, con medios económicos, personal y recursos materiales suficientes. Incluiremos la gestión del transporte aéreo interinsular y las autorizaciones de trabajo para personas extranjeras previstas en el Estatuto. Nos opondremos a la recentralización y a cualquier retroceso en la capacidad de Canarias para decidir sobre sus asuntos."
+   },
+   {
+    "id": "cca-0019",
+    "partido": "cca",
+    "titular": "Participación canaria en decisiones, infraestructuras científicas y nombramientos estatales en las islas",
+    "marca_actual": [],
+    "texto": "2. **Participar en las decisiones que nos afectan.** Reforzaremos la relación bilateral entre Canarias y el Estado. Las decisiones con un impacto singular en las islas deberán contar con la participación efectiva de nuestras instituciones. Reclamaremos mecanismos de acuerdo sobre las infraestructuras científicas estratégicas y sobre los nombramientos en los organismos estatales radicados en Canarias, con criterios de competencia profesional e idoneidad."
+   },
+   {
+    "id": "cca-0020",
+    "partido": "cca",
+    "titular": "Recoger la lejanía, insularidad y ultraperiferia en una eventual reforma constitucional",
+    "marca_actual": [],
+    "texto": "3. **Reconocer de forma permanente la singularidad canaria.** Defenderemos que una eventual reforma constitucional recoja las singularidades derivadas de la lejanía, la insularidad y la ultraperiferia. Las garantías que necesita Canarias deben mantenerse con independencia de los cambios de Gobierno."
+   },
+   {
+    "id": "cca-0021",
+    "partido": "cca",
+    "titular": "Defender y actualizar el REF y rechazar reformas unilaterales del Estado",
+    "marca_actual": [],
+    "texto": "4. **Proteger y actualizar el REF.** Defenderemos la integridad del Régimen Económico y Fiscal, nuestro fuero histórico y un instrumento esencial para compensar desventajas permanentes. Su actualización deberá responder a las necesidades de la sociedad canaria y hacer que sus beneficios lleguen al conjunto de las islas. Reclamaremos más capacidad canaria para decidir sobre sus instrumentos y rechazaremos reformas unilaterales del Estado que prescindan de la participación del Gobierno y del Parlamento de Canarias."
+   },
+   {
+    "id": "cca-0025",
+    "partido": "cca",
+    "titular": "Participación de Canarias y los cabildos en la gestión de puertos y aeropuertos",
+    "marca_actual": [],
+    "texto": "8. **Decisión canaria en puertos y aeropuertos.** Desarrollaremos las previsiones del Estatuto para que el Gobierno de Canarias y los cabildos tengan un papel efectivo en la planificación, las inversiones, la estrategia y la gestión de los puertos y aeropuertos. Exigiremos la aplicación efectiva del régimen específico de los aeropuertos canarios y la actualización de las inversiones para corregir las carencias de los aeropuertos no capitalinos. Impulsaremos también la mejora del Registro Especial de Buques de Canarias y la negociación de su gestión por la comunidad autónoma."
+   },
+   {
+    "id": "cca-0034",
+    "partido": "cca",
+    "titular": "Que Canarias tramite el ingreso mínimo vital y lo coordine con sus prestaciones",
+    "marca_actual": [],
+    "texto": "16. **Coordinar las ayudas para que protejan mejor.** Reclamaremos al Estado un sistema de cooperación que permita a Canarias tramitar las solicitudes y el reconocimiento del ingreso mínimo vital, con participación de cabildos y ayuntamientos. Mejoraremos su coordinación con las prestaciones autonómicas. El objetivo es evitar que haya personas sin cobertura y que aceptar un empleo provoque una pérdida brusca de protección que empeore la situación del hogar."
+   },
+   {
+    "id": "cca-0036",
+    "partido": "cca",
+    "titular": "Financiación estatal de 1.400 plazas de la Policía Canaria",
+    "marca_actual": [],
+    "texto": "18. **Financiar el despliegue de la Policía Canaria.** Reclamaremos al Estado la financiación de las 1.400 plazas del Cuerpo General de la Policía Canaria previstas en la propuesta de Decreto Canarias. La Comisión Bilateral deberá acordar el coste efectivo de este despliegue y su desarrollo progresivo en las islas, en coordinación y complementariedad con las fuerzas y cuerpos de seguridad del Estado."
+   },
+   {
+    "id": "cca-0074",
+    "partido": "cca",
+    "titular": "Ampliar los traspasos a Canarias para la gestión del litoral",
+    "marca_actual": [],
+    "texto": "52. **Completar la capacidad de Canarias para gestionar sus costas.** Reclamaremos al Estado el desarrollo y la ampliación de los traspasos de competencias ejecutivas y de gestión sobre el litoral previstos en el Estatuto y en la propuesta de Decreto Canarias, con medios suficientes. La gestión deberá atender a las singularidades de las islas, proteger el dominio público y coordinarse con los cabildos y ayuntamientos."
+   },
+   {
+    "id": "cca-0109",
+    "partido": "cca",
+    "titular": "Cooperar con países de origen y tránsito y participación canaria en política migratoria",
+    "marca_actual": [],
+    "texto": "85. **Cooperación y voz canaria en las decisiones migratorias.** Reforzaremos la cooperación estable con Mauritania, Senegal, Marruecos, Cabo Verde y otros países de origen y tránsito en materia de desarrollo, seguridad, formación y movilidad ordenada. La respuesta incluirá la lucha contra las redes que se lucran a costa de las personas. Canarias deberá participar en el diseño y la aplicación de las políticas migratorias españolas y europeas que la afectan."
+   },
+   {
+    "id": "cca-0120",
+    "partido": "cca",
+    "titular": "Participación canaria en la política exterior y derecho del pueblo saharaui a decidir",
+    "marca_actual": [],
+    "texto": "95. **Participar en la política exterior que afecta a las islas.** Reclamaremos la participación de las instituciones canarias en los asuntos exteriores con impacto directo sobre el archipiélago. En las relaciones con Marruecos, Canarias deberá estar presente en la formación de la posición española y en las negociaciones sobre delimitación de espacios marítimos, recursos naturales y migración. Defenderemos ante el Estado y la UE una solución al conflicto del Sáhara Occidental conforme a las resoluciones de Naciones Unidas. Asimismo, defenderemos el derecho del pueblo saharaui a decidir su futuro y la protección de sus derechos humanos y de sus recursos naturales."
+   },
+   {
+    "id": "cca-0125",
+    "partido": "cca",
+    "titular": "Cumplir íntegramente la Agenda Canaria y las medidas del Decreto Canarias",
+    "marca_actual": [],
+    "texto": "99. **Defender y hacer cumplir la Agenda Canaria y el Decreto Canarias.** Defenderemos en las Cortes Generales el cumplimiento íntegro de la Agenda Canaria y las medidas de la propuesta de Decreto Canarias trasladada por el Gobierno de Canarias al Estado. Reclamaremos la aprobación de lo que siga pendiente y la ejecución de lo ya acordado, con financiación suficiente y continuidad en los próximos presupuestos. Los compromisos con Canarias deben cumplirse aunque cambie el Gobierno del Estado. Cada compromiso deberá contar con financiación, plazos y responsables. Su cumplimiento y los nuevos acuerdos con el Estado y Europa orientarán nuestra posición ante las decisiones de las Cortes Generales."
+   },
+   {
+    "id": "arames-0009",
+    "partido": "arames",
+    "titular": "Transferir la inspección laboral y reforzarla en Baleares",
+    "marca_actual": [],
+    "texto": "8. Impulsarem la transferència de les competències d’inspecció laboral i en reforçarem la presència a les Illes Balears, per tal de garantir que s’acabin els fraus en els contractes."
+   },
+   {
+    "id": "arames-0041",
+    "partido": "arames",
+    "titular": "Aprobar la ley de cogestión aeroportuaria del Parlamento balear",
+    "marca_actual": [],
+    "texto": "40. Aprovarem la Llei de cogestió aeroportuària del Parlament de les Illes Balears, per garantir que els aeroports són infraestructures per la connectivitat i no per la massificació turística."
+   },
+   {
+    "id": "arames-0046",
+    "partido": "arames",
+    "titular": "Instrumentos jurídicos insulares para limitar la entrada y circulación de vehículos",
+    "marca_actual": [],
+    "texto": "45. Garantirem que les institucions insulars disposin dels instruments jurídics necessaris per regular i limitar l'entrada i la circulació de vehicles, d'acord amb la capacitat de càrrega de cada illa, i impulsarem la coŀlaboració de l'Estat amb les autoritats portuàries per fer efectives aquestes limitacions."
+   },
+   {
+    "id": "arames-0085",
+    "partido": "arames",
+    "titular": "Transferir la UNED, los centros del CSIC y las becas a Baleares",
+    "marca_actual": [],
+    "texto": "84. Impulsarem la construcció d’un sistema universitari i de recerca balear a través de la transferència de les competències, les infraestructures i els recursos de la UNED i de les entitats dependents del CSIC, així com de la gestió, convocatòria i resolució de beques d’ajut a l’estudi, tant les universitàries com les no universitàries."
+   },
+   {
+    "id": "arames-0093",
+    "partido": "arames",
+    "titular": "Traspasar el IMV a las comunidades y adaptarlo al coste de la vida",
+    "marca_actual": [],
+    "texto": "92. Impulsarem el traspàs de l'Ingrés Mínim Vital a les comunitats autònomes, amb capacitat per adaptar-ne la quantia al cost de la vida de cada territori, especialment en territoris insulars i tensionats com les Illes Balears."
+   },
+   {
+    "id": "arames-0115",
+    "partido": "arames",
+    "titular": "Transferir a Baleares los terrenos de Defensa con interés ambiental",
+    "marca_actual": [],
+    "texto": "114. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "arames-0116",
+    "partido": "arames",
+    "titular": "Pacto por el Mar entre el Estado y Baleares, con financiación",
+    "marca_actual": [],
+    "texto": "115. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot el que es recapti a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   },
+   {
+    "id": "arames-0120",
+    "partido": "arames",
+    "titular": "Reclamar las competencias de justicia, gestión penitenciaria e inmigración",
+    "marca_actual": [],
+    "texto": "119. Reclamarem la transferència de les competències de justícia, execució i gestió penitenciària i d’immigració, avançant en l’autogovern, amb la gestió del repartiment competencial des d’una perspectiva insular i amb vocació d’assumir el màxim sostre competencial."
+   },
+   {
+    "id": "arames-0121",
+    "partido": "arames",
+    "titular": "Plurinacionalidad confederal, derecho a la autodeterminación y república feminista",
+    "marca_actual": [
+     "federal",
+     "autodeterminacion"
+    ],
+    "texto": "120. Treballarem per al reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern."
+   },
+   {
+    "id": "arames-0122",
+    "partido": "arames",
+    "titular": "Transferir inmuebles de Defensa y de la Seguridad Social para uso social",
+    "marca_actual": [],
+    "texto": "121. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti. Així mateix, impulsarem la transferència dels clubs esportius militars d’es Fortí i Torre d’en Pau a l’Institut Municipal d’Esports de Palma i de la Casa del Mar del Port de Sóller a l’Ajuntament de Sóller per part de la Tresoreria de la Seguretat Social."
+   },
+   {
+    "id": "arames-0141",
+    "partido": "arames",
+    "titular": "Transferir a Baleares espacios de memoria democrática como el fortín de Illetes",
+    "marca_actual": [],
+    "texto": "140. Transferirem al Govern de les Illes Balears espais emblemàtics per a la memòria democràtica, com el fortí d’Illetes."
+   },
+   {
+    "id": "upn-pp-0005",
+    "partido": "upn-pp",
+    "titular": "Navarra seguirá siendo una Comunidad Foral",
+    "marca_actual": [],
+    "texto": "- Navarra es y va a seguir siendo una Comunidad Foral."
+   },
+   {
+    "id": "upn-pp-0006",
+    "partido": "upn-pp",
+    "titular": "Defender el Fuero y el Convenio Económico",
+    "marca_actual": [],
+    "texto": "- Defensa del Fuero y del Convenio Económico."
+   },
+   {
+    "id": "upn-pp-0007",
+    "partido": "upn-pp",
+    "titular": "Suprimir la Transitoria Cuarta de la Constitución",
+    "marca_actual": [],
+    "texto": "- Supresión de la Transitoria Cuarta, que abre la puerta a anexionar Navarra con el País Vasco."
+   },
+   {
+    "id": "ahi-0002",
+    "partido": "ahi",
+    "titular": "Compensar los sobrecostes de la doble insularidad de El Hierro",
+    "marca_actual": [],
+    "texto": "1. **Nuestra doble insularidad** Vivir en El Hierro no puede significar tener menos oportunidades. Defenderemos medidas que compensen los sobrecostes y garanticen la igualdad de derechos."
+   },
+   {
+    "id": "ahi-0003",
+    "partido": "ahi",
+    "titular": "Decidir el futuro de la isla con los herreños y proteger su territorio",
+    "marca_actual": [],
+    "texto": "2. **Nuestro modelo de desarrollo sostenible** Queremos que las decisiones sobre el futuro de la isla se tomen contando con los herreños, protegiendo nuestro territorio frente a proyectos impuestos desde fuera."
+   },
+   {
+    "id": "ahi-0010",
+    "partido": "ahi",
+    "titular": "Deducción del 60 % en el IRPF para residentes en las islas verdes",
+    "marca_actual": [],
+    "texto": "1. **Una deducción del 60% en el IRPF** Impulsaremos una fiscalidad diferenciada en las islas verdes que alivie la carga fiscal de sus residentes y compense las dificultades de vivir en territorios alejados."
+   }
+  ]
+ },
+ {
+  "eje": "eje-financiacion-autonomica",
+  "pregunta": "¿Condonar parte de la deuda autonómica?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, condonarla"
+   },
+   {
+    "id": "no",
+    "nombre": "No, rechazar la condonación"
+   }
+  ],
+  "n": 9,
+  "palabras": 714,
+  "candidatos": [
+   {
+    "id": "cca-0014",
+    "partido": "cca",
+    "titular": "Vincular autogobierno y REF al bienestar, con recursos separados de la financiación ordinaria",
+    "marca_actual": [],
+    "texto": "Por eso, el autogobierno, el REF y la condición de región ultraperiférica están vinculados al bienestar de la población. Una competencia necesita medios para poder ejercerla. Un servicio público requiere financiación estable para planificar las plantillas y los centros. Una compensación por la insularidad debe reducir las desventajas de vivir o producir aquí. El programa conecta esos derechos con resultados que importan en la vida cotidiana y defiende que los recursos del REF se mantengan separados de la financiación ordinaria de los servicios públicos.\n\nLas propuestas se relacionan entre sí. Facilitar la emancipación requiere vivienda asequible, formación y empleo. Reforzar el sector primario exige suelo, agua y apoyo a la producción. Mejorar la movilidad ayuda a acceder a los servicios y a desarrollar actividad económica en cada isla. Esta relación obliga a trabajar con una visión de conjunto y a valorar el progreso por las oportunidades que abre a la gente, especialmente a quienes encuentran más dificultades."
+   },
+   {
+    "id": "cca-0022",
+    "partido": "cca",
+    "titular": "Impedir que los recursos del REF computen como financiación de servicios públicos",
+    "marca_actual": [],
+    "texto": "5. **Separar el REF de la financiación de los servicios públicos.** Impediremos que los recursos del REF se computen como financiación ordinaria de la sanidad, la educación, la dependencia o los servicios sociales. La compensación por la lejanía y la insularidad no puede restarse de lo que corresponde a Canarias para atender a su población."
+   },
+   {
+    "id": "cca-0023",
+    "partido": "cca",
+    "titular": "Financiación autonómica que reconozca el coste real de los servicios en un archipiélago",
+    "marca_actual": [],
+    "texto": "6. Una financiación que entienda las ocho islas. Exigiremos un sistema de financiación autonómica suficiente y estable que reconozca el coste real de prestar servicios en un archipiélago alejado. Deberá tener en cuenta la población efectiva y su evolución, la fragmentación territorial, la pobreza y el envejecimiento, para planificar de forma estable los centros, las plantillas y las prestaciones."
+   },
+   {
+    "id": "cca-0122",
+    "partido": "cca",
+    "titular": "Recursos y competencias claras para municipios y cabildos, con participación estable en tributos",
+    "marca_actual": [],
+    "texto": "96. **Dar peso a los municipios y los cabildos.** Incorporaremos sus propuestas a la acción común en las Cortes Generales. Defenderemos recursos suficientes y competencias claras para que puedan responder a las necesidades de su población. Reclamaremos estabilidad en su participación en los tributos del Estado y en los recursos del Fondo de Compensación Interterritorial que correspondan a Canarias. La experiencia de los pueblos, los barrios y cada isla debe contar al fijar nuestras prioridades."
+   },
+   {
+    "id": "arames-0068",
+    "partido": "arames",
+    "titular": "Nuevo modelo de financiación con ordinalidad y condonación de deuda por infrafinanciación",
+    "marca_actual": [
+     "si"
+    ],
+    "texto": "67. Sense renunciar a un sistema de finançament singular per a les Illes Balears basat en la plena capacitat fiscal i tributària i una relació amb l'Estat assimilable al concert econòmic, impulsarem un nou model de finançament autonòmic que garanteixi el manteniment i la millora de l’estat de benestar, i que tengui en compte el creixement de la població, la insularitat i la pluriinsularitat, el diferencial del cost de la vida i la població flotant, i que n’asseguri el compliment del principi d’ordinalitat. Així mateix, aprovarem una condonació del deute injustament contret amb l’Estat, basat en un estudi objectiu de la seva relació amb l’infrafinançament històric que han patit les Illes Balears."
+   },
+   {
+    "id": "arames-0069",
+    "partido": "arames",
+    "titular": "Cumplir y mejorar el Régimen Especial balear, con carácter indefinido",
+    "marca_actual": [],
+    "texto": "68. Vetlarem pel compliment de tots els aspectes del Règim Econòmic i Fiscal i en negociarem una millora efectiva com a veritable eina de compensació permanent de la insularitat i la pluriinsularitat i no de simple igualació amb les comunitats peninsulars o de desviació d’altres inversions territorialitzades, de manera que s’estableixi una compensació adequada de tots els costos que genera la insularitat i la pluriinsularitat; un suport suficient al transport, tant de mercaderies com de persones; es prevegin els incentius i projectes enfocats cap a la transició energètica, la diversificació econòmica i la sostenibilitat a l'arxipèlag, i contengui les necessàries mesures fiscals compensatòries tant per a la ciutadania com per a les empreses illenques. Aquest Règim Especial tendrà caràcter indefinit."
+   },
+   {
+    "id": "arames-0070",
+    "partido": "arames",
+    "titular": "Financiación e inversiones que compensen la doble y triple insularidad",
+    "marca_actual": [],
+    "texto": "69. Garantirem que el sistema de finançament autonòmic i el Règim Especial de les Illes Balears tenguin en compte les necessitats específiques de cada illa, i compensin els sobrecosts de la doble i triple insularitat, el cost de la vida i la pressió de la població flotant. Impulsarem mecanismes que assegurin una distribució justa dels recursos i de les inversions estatals entre les diferents illes, amb atenció especial als sobrecosts de la doble i triple insularitat, per garantir uns serveis públics de qualitat i les mateixes oportunitats a tota la ciutadania, independentment de l'illa on visqui."
+   },
+   {
+    "id": "upn-pp-0006",
+    "partido": "upn-pp",
+    "titular": "Defender el Fuero y el Convenio Económico",
+    "marca_actual": [],
+    "texto": "- Defensa del Fuero y del Convenio Económico."
+   },
+   {
+    "id": "ahi-0024",
+    "partido": "ahi",
+    "titular": "Exigir las inversiones del REF, el POSEI y los compromisos del Estado",
+    "marca_actual": [],
+    "texto": "7. **Exigir las inversiones comprometidas con Canarias** El cumplimiento del REF, el POSEI y los compromisos estatales debe traducirse en recursos y actuaciones que respondan a las necesidades reales de El Hierro."
+   }
+  ]
+ },
+ {
+  "eje": "eje-lengua",
+  "pregunta": "¿Qué lengua en la escuela?",
+  "posiciones": [
+   {
+    "id": "espanol",
+    "nombre": "Garantizar el español como lengua vehicular"
+   },
+   {
+    "id": "cooficiales",
+    "nombre": "Proteger las lenguas cooficiales y la inmersión"
+   }
+  ],
+  "n": 10,
+  "palabras": 551,
+  "candidatos": [
+   {
+    "id": "arames-0123",
+    "partido": "arames",
+    "titular": "Promover la oficialidad del catalán en la Unión Europea",
+    "marca_actual": [],
+    "texto": "122. Promourem l’oficialitat del català a la Unió Europea a través de les iniciatives diplomàtiques, polítiques i institucionals que siguin necessàries. El reconeixement del caràcter plurilingüe de l’Estat també ha de tenir el seu reflex en l’àmbit europeu."
+   },
+   {
+    "id": "arames-0124",
+    "partido": "arames",
+    "titular": "Ley de lenguas para relacionarse en catalán con la Administración del Estado",
+    "marca_actual": [],
+    "texto": "123. Aprovarem una llei de llengües que reconegui com a llengües oficials totes les llengües de l’Estat espanyol, admetent així la realitat plurilingüe de l’Estat. Aquesta llei permetrà adreçar-se i relacionar-se en català a l'Administració General de l'Estat i ser atès en aquesta llengua, tant presencialment com per via telefònica i telemàtica, i procurarà que tots els treballadors de l’Administració General de l’Estat destinats a les Balears acreditin el coneixement de la llengua catalana, amb un pla específic de capacitació i garantia dels drets lingüístics específicament als àmbits de la Justícia i de les forces i dels cossos de seguretat de l’Estat. Aquesta Llei ha de preveure que els contractes, les concessions, les subvencions i els serveis públics de titularitat o competència estatal incorporin, quan es prestin en territoris amb llengua oficial pròpia, les garanties lingüístiques necessàries per assegurar l'atenció i la informació en català, impedint tota discriminació per l’ús del català en la relació amb l’Estat."
+   },
+   {
+    "id": "arames-0125",
+    "partido": "arames",
+    "titular": "Derecho a recibir en catalán contratos, facturas y atención al cliente",
+    "marca_actual": [],
+    "texto": "124. Reformarem la normativa estatal de protecció dels consumidors per assegurar que els ciutadans puguin rebre en català la informació, els contractes, les factures, les instruccions, els serveis d’atenció al client i els procediments de reclamació dels serveis subjectes a regulació estatal."
+   },
+   {
+    "id": "arames-0126",
+    "partido": "arames",
+    "titular": "Ampliar el uso del catalán en el Senado y los órganos constitucionales",
+    "marca_actual": [],
+    "texto": "125. Ampliarem la possibilitat d’emprar el català, tal com s’ha fet al Congrés, al Senat. A més, farem possible un funcionament plurilingüe dels òrgans constitucionals i de control, com el Tribunal Constitucional, el Consell d'Estat, el Tribunal de Comptes i el Defensor del Poble, entre d'altres."
+   },
+   {
+    "id": "arames-0127",
+    "partido": "arames",
+    "titular": "Programa para aprender catalán en la empresa privada en horario laboral",
+    "marca_actual": [],
+    "texto": "126. Impulsarem un programa d’aprenentatge del català (i les altres llengües oficials) a l’empresa privada, i incentivarem que durant sis mesos els treballadors puguin dedicar una hora al dia de la seva jornada laboral a aprendre la llengua."
+   },
+   {
+    "id": "arames-0128",
+    "partido": "arames",
+    "titular": "Inversión en lengua catalana proporcional a la destinada a la castellana",
+    "marca_actual": [],
+    "texto": "127. Blindarem una inversió pressupostària relacionada amb la llengua catalana que, sobre la base del nombre de parlants de cada llengua dins les fronteres de l’Estat, sigui proporcional a la destinada a la llengua castellana i les seves institucions, tot garantint el suport a la producció cultural en llengua catalana."
+   },
+   {
+    "id": "arames-0129",
+    "partido": "arames",
+    "titular": "Ampliar las emisiones de RTVE en catalán y llevar 2Cat a Baleares",
+    "marca_actual": [],
+    "texto": "128. Farem que Radiotelevisió Espanyola, com a entitat pública i juntament amb agències de propietat estatal com EFE, enforteixin el seu compromís amb la normalització lingüística mitjançant l’ampliació d’hores d’emissió en català en desconnexió a les Illes Balears i amb actituds lingüísticament responsables. A més, farem que el nou canal 2Cat i qualsevol altre canal públic en llengua catalana que depengui de RTVE arribi amb normalitat a les Illes Balears i estigui dissenyat en continguts per abastar tot l'àmbit lingüístic catalanoparlant."
+   },
+   {
+    "id": "arames-0130",
+    "partido": "arames",
+    "titular": "Facilitar la recepción recíproca de los medios públicos de habla catalana",
+    "marca_actual": [],
+    "texto": "129. Eliminarem els obstacles administratius, tècnics o regulatoris que dificultin la recepció recíproca dels mitjans de comunicació audiovisuals públics dels territoris de parla catalana."
+   },
+   {
+    "id": "arames-0131",
+    "partido": "arames",
+    "titular": "Asegurar la presencia del catalán en televisiones, radios y plataformas audiovisuales",
+    "marca_actual": [],
+    "texto": "130. Promourem mesures perquè les televisions, les ràdios i les plataformes audiovisuals que operen a l’Estat assegurin una presència suficient i efectiva del català. Aquestes mesures han d’incloure especialment els continguts infantils i juvenils, el cinema, les sèries, els documentals i els nous serveis digitals i de streaming."
+   },
+   {
+    "id": "arames-0135",
+    "partido": "arames",
+    "titular": "Incorporar la insularidad a las políticas culturales y apoyar el catalán",
+    "marca_actual": [],
+    "texto": "134. Incorporarem el fet insular a totes les polítiques culturals estatals, amb suport específic al català i a la cultura pròpia de les Balears davant la turistificació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-clima-ritmo",
+  "pregunta": "¿Qué ritmo para la transición climática?",
+  "posiciones": [
+   {
+    "id": "acelerar",
+    "nombre": "Mantener o acelerar los objetivos"
+   },
+   {
+    "id": "frenar",
+    "nombre": "Frenarla o revertir el Pacto Verde y la Agenda 2030"
+   }
+  ],
+  "n": 11,
+  "palabras": 534,
+  "candidatos": [
+   {
+    "id": "cca-0048",
+    "partido": "cca",
+    "titular": "Ayudas estatales para adaptar al calor las viviendas de hogares vulnerables",
+    "marca_actual": [],
+    "texto": "29. **Proteger del calor a los hogares vulnerables.** Reclamaremos ayudas estatales para protección solar, aislamiento, ventilación, toldos, cerramientos y climatización eficiente en las viviendas de los hogares con menos recursos. Adaptar la casa al calor debe estar al alcance de quienes más lo necesitan."
+   },
+   {
+    "id": "cca-0083",
+    "partido": "cca",
+    "titular": "Corredores marítimos verdes y conexión eléctrica de los barcos en puerto",
+    "marca_actual": [],
+    "texto": "61. **Puertos con energía limpia y menos emisiones.** Incorporaremos los puertos canarios a corredores marítimos verdes entre Europa, África y América. Impulsaremos financiación estatal y europea y un marco normativo que permita a los barcos conectarse a la electricidad en puerto y apagar sus motores auxiliares. Favoreceremos las energías renovables, el almacenamiento y las redes inteligentes en los recintos portuarios y las actividades logísticas."
+   },
+   {
+    "id": "cca-0085",
+    "partido": "cca",
+    "titular": "Adaptar las políticas climáticas europeas de aviación y navegación a la dependencia canaria",
+    "marca_actual": [],
+    "texto": "63. **Reducir emisiones sin perder conectividad.** Exigiremos que España defienda ante la Unión Europea las adaptaciones necesarias de las políticas climáticas de aviación y navegación para reconocer nuestra dependencia del avión y del barco. Canarias carece de alternativas terrestres para conectarse con el continente. La aplicación de estas normas deberá evitar perjuicios desproporcionados a la conectividad y acompañarse de apoyo a la transición energética del transporte."
+   },
+   {
+    "id": "cca-0090",
+    "partido": "cca",
+    "titular": "Fondo estatal para arbolado, sombra, refugios climáticos y drenaje urbano sostenible",
+    "marca_actual": [],
+    "texto": "68. **Pueblos y ciudades mejor preparados para el calor.** Impulsaremos un fondo estatal para arbolado, corredores verdes, sombra, refugios climáticos, pavimentos permeables y sistemas de drenaje urbano sostenible que ayuden a absorber la lluvia."
+   },
+   {
+    "id": "cca-0091",
+    "partido": "cca",
+    "titular": "Adaptar al calor centros educativos, sanitarios, residencias y centros de día",
+    "marca_actual": [],
+    "texto": "69. **Equipamientos públicos seguros ante el calor.** Reclamaremos financiación estatal para dotar a los centros educativos de sombra, patios verdes, aislamiento, ventilación y climatización eficiente. La adaptación de hospitales y centros de salud deberá proteger la continuidad asistencial y mantener la eficiencia energética. Priorizaremos también residencias y centros de día que atienden a personas mayores, personas en situación de dependencia y personas con discapacidad."
+   },
+   {
+    "id": "cca-0092",
+    "partido": "cca",
+    "titular": "Financiar diagnósticos de vulnerabilidad al calor y diseñar infraestructuras con escenarios climáticos futuros",
+    "marca_actual": [],
+    "texto": "70. **Invertir según el riesgo y el clima futuro.** Reclamaremos al Estado financiación para diagnósticos de vulnerabilidad al calor que permitan identificar los equipamientos públicos más expuestos y ordenar las inversiones. Las nuevas infraestructuras con financiación estatal significativa deberán diseñarse considerando escenarios climáticos futuros, además de los datos históricos."
+   },
+   {
+    "id": "cca-0094",
+    "partido": "cca",
+    "titular": "Restaurar dunas, playas, humedales y barrancos frente a la erosión e inundaciones",
+    "marca_actual": [],
+    "texto": "72. **Proteger las costas frente a la erosión y las inundaciones.** Reclamaremos financiación estatal y europea para restaurar dunas, playas, humedales, barrancos y desembocaduras. Priorizaremos las soluciones basadas en la naturaleza para reducir los efectos de la erosión y de las inundaciones y preparar el litoral ante el cambio climático."
+   },
+   {
+    "id": "arames-0057",
+    "partido": "arames",
+    "titular": "Apoyar al campo y la pesca en la adaptación al cambio climático",
+    "marca_actual": [],
+    "texto": "56. Assegurarem el suport de la pagesia, la ramaderia i la pesca a l’adaptació als impactes del canvi climàtic. En particular treballarem perquè les asseguradores agràries i ramaderes tenguin en compte la realitat insular."
+   },
+   {
+    "id": "arames-0063",
+    "partido": "arames",
+    "titular": "Reducir progresivamente los combustibles fósiles en las centrales térmicas de Baleares",
+    "marca_actual": [],
+    "texto": "62. Programarem la reducció progressiva de la crema de combustibles fòssils a les centrals tèrmiques de les Illes Balears, particularment les dels nuclis urbans, com les de Maó i Eivissa, i en fomentarem la hibridació amb emmagatzematge o sistemes d’energies renovables."
+   },
+   {
+    "id": "arames-0112",
+    "partido": "arames",
+    "titular": "Financiación suficiente para el medio ambiente y los espacios protegidos de Baleares",
+    "marca_actual": [],
+    "texto": "111. Garantirem finançament real i suficient per preservar el medi ambient i els recursos naturals a les Illes Balears, amb una atenció específica a l’adaptació al canvi climàtic, la suficiència hídrica i el cicle de l’aigua i la protecció dels espais naturals protegits."
+   },
+   {
+    "id": "arames-0118",
+    "partido": "arames",
+    "titular": "Programa estatal de adaptación de la costa al cambio climático",
+    "marca_actual": [],
+    "texto": "117. Impulsarem un programa d’adaptació de la costa i del litoral al canvi climàtic, que en garanteixi la preservació a llarg termini, i en garantirem el finançament estatal. La gestió del litoral s’encaminarà a la preservació i a evitar agressions al medi terrestre i marítim."
+   }
+  ]
+ },
+ {
+  "eje": "eje-irpf",
+  "pregunta": "¿Qué hacer con el IRPF?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Bajarlo o ampliar deducciones"
+   },
+   {
+    "id": "subir-altas",
+    "nombre": "Subirlo a las rentas altas"
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlo como está"
+   }
+  ],
+  "n": 11,
+  "palabras": 506,
+  "candidatos": [
+   {
+    "id": "cca-0021",
+    "partido": "cca",
+    "titular": "Defender y actualizar el REF y rechazar reformas unilaterales del Estado",
+    "marca_actual": [],
+    "texto": "4. **Proteger y actualizar el REF.** Defenderemos la integridad del Régimen Económico y Fiscal, nuestro fuero histórico y un instrumento esencial para compensar desventajas permanentes. Su actualización deberá responder a las necesidades de la sociedad canaria y hacer que sus beneficios lleguen al conjunto de las islas. Reclamaremos más capacidad canaria para decidir sobre sus instrumentos y rechazaremos reformas unilaterales del Estado que prescindan de la participación del Gobierno y del Parlamento de Canarias."
+   },
+   {
+    "id": "cca-0055",
+    "partido": "cca",
+    "titular": "Orientar el REF a la inversión productiva y mantener el diferencial fiscal audiovisual",
+    "marca_actual": [],
+    "texto": "35. **Orientar el REF hacia la actividad productiva.** Evaluaremos y actualizaremos sus instrumentos para atraer inversión productiva e innovadora que genere empleo estable en Canarias, especialmente en la industria y en actividades tecnológicas y creativas. Mantendremos el diferencial fiscal canario para la producción audiovisual. El resultado deberá medirse por la actividad y las oportunidades que se crean en las islas, evitando que el objetivo se reduzca a la mera localización fiscal."
+   },
+   {
+    "id": "cca-0058",
+    "partido": "cca",
+    "titular": "Deducción del 60 % en el IRPF para las tres islas verdes",
+    "marca_actual": [
+     "bajar"
+    ],
+    "texto": "38. **Una fiscalidad que ayude a permanecer en las islas verdes.** Defenderemos las medidas de la propuesta de Decreto Canarias para mantener la deducción del 60 % en el IRPF aplicable en La Palma y extenderla a La Gomera y El Hierro. Reclamaremos también la bonificación del 50 % de las cuotas empresariales de la Seguridad Social en las tres islas para los contratos previstos en esa propuesta. Su finalidad será sostener el empleo, la actividad económica y la población."
+   },
+   {
+    "id": "cca-0124",
+    "partido": "cca",
+    "titular": "Acceso del Instituto Canario de Estadística a datos tributarios para evaluar el REF",
+    "marca_actual": [],
+    "texto": "98. **Disponer de datos para evaluar el REF.** Impulsaremos los cambios estatales necesarios para que el Instituto Canario de Estadística pueda acceder a la información tributaria que permita evaluar el REF y las políticas de ultraperiferia. Se respetarán las garantías de confidencialidad y protección de datos. La evaluación debe ayudar a conocer qué medidas generan actividad, y empleo y favorecen una mejor distribución de sus beneficios."
+   },
+   {
+    "id": "arames-0030",
+    "partido": "arames",
+    "titular": "Extinguir licencias turísticas en zonas tensionadas en tres años y gravarlas más",
+    "marca_actual": [],
+    "texto": "29. Extingirem progressivament totes les llicències d’habitatge d’ús turístic i lloguers de temporada fraudulents en zones tensionades en un termini màxim de tres anys. Mentrestant, els pisos turístics passaran a tributar al 21 % i s’eliminaran les deduccions a l’impost de societats i l’IRPF. Així mateix, tendran un recàrrec a l’IBI de fins al 150 %."
+   },
+   {
+    "id": "arames-0033",
+    "partido": "arames",
+    "titular": "Más tramos en la imputación de rentas del IRPF y penalizar viviendas vacías",
+    "marca_actual": [],
+    "texto": "32. Modificarem la imputació de rendes immobiliàries en l'IRPF per incrementar els trams en la seva escala progressiva i penalitzar fiscalment l'acumulació d'habitatges buits."
+   },
+   {
+    "id": "arames-0108",
+    "partido": "arames",
+    "titular": "Deducir hasta 1.000 € del IRPF a menores de 35 años en alquiler",
+    "marca_actual": [
+     "bajar"
+    ],
+    "texto": "107. Impulsarem la deducció de fins a 1.000 euros de l’IRPF per als menors de 35 anys que visquin de lloguer."
+   },
+   {
+    "id": "arames-0146",
+    "partido": "arames",
+    "titular": "Suprimir la «ley Beckham»",
+    "marca_actual": [],
+    "texto": "145. Suprimirem la llei Beckham, que permet a les persones que arribin a l’Estat des de l’estranger tributar com a no residents durant 6 anys, fins a la meitat en concepte d’IRPF i sense tributar pels rendiments patrimonials a l’estranger."
+   },
+   {
+    "id": "upn-pp-0020",
+    "partido": "upn-pp",
+    "titular": "Un alivio fiscal para las personas y las empresas",
+    "marca_actual": [],
+    "texto": "- Un alivio fiscal que genere más actividad, que ayude a las personas a tener más poder adquisitivo y a las empresas a ser más competitivas."
+   },
+   {
+    "id": "upn-pp-0021",
+    "partido": "upn-pp",
+    "titular": "Que la inflación no suba los impuestos y pensiones que mantengan su poder adquisitivo",
+    "marca_actual": [],
+    "texto": "- Que la inflación no te suba los impuestos. Pensiones que mantengan tu poder adquisitivo."
+   },
+   {
+    "id": "ahi-0010",
+    "partido": "ahi",
+    "titular": "Deducción del 60 % en el IRPF para residentes en las islas verdes",
+    "marca_actual": [
+     "bajar"
+    ],
+    "texto": "1. **Una deducción del 60% en el IRPF** Impulsaremos una fiscalidad diferenciada en las islas verdes que alivie la carga fiscal de sus residentes y compense las dificultades de vivir en territorios alejados."
+   }
+  ]
+ },
+ {
+  "eje": "eje-patrimonio",
+  "pregunta": "¿Qué hacer con los impuestos al patrimonio y las grandes fortunas?",
+  "posiciones": [
+   {
+    "id": "suprimir-bajar",
+    "nombre": "Suprimirlos o bajarlos"
+   },
+   {
+    "id": "reforzar",
+    "nombre": "Reforzarlos o subirlos"
+   }
+  ],
+  "n": 7,
+  "palabras": 474,
+  "candidatos": [
+   {
+    "id": "cca-0008",
+    "partido": "cca",
+    "titular": "Vivienda asequible, mejores salarios y oportunidades para que los jóvenes se queden",
+    "marca_actual": [],
+    "texto": "Defender Canarias tiene que notarse en la vida diaria. Poder pagar una vivienda es una condición básica para construir una vida aquí. Queremos que la juventud pueda emanciparse, que las familias trabajadoras encuentren un hogar y que las personas mayores puedan seguir viviendo en su casa. Hace falta más vivienda asequible y capacidad propia para ordenar el crecimiento y responder a la presión sobre el territorio. El coste de la vida tampoco puede seguir restando oportunidades a quienes quieren quedarse.\n\nLa riqueza que se genera en Canarias debe llegar a más hogares. Ese es el sentido de defender mejores salarios, empleo estable y apoyo a los autónomos, las pequeñas empresas, las cooperativas y los productores. El turismo tiene que respetar los límites de las islas y contribuir más al bienestar de su población. La formación, la investigación y las nuevas actividades económicas deben permitir que nuestros jóvenes encuentren oportunidades aquí y que quienes salen a formarse puedan volver."
+   },
+   {
+    "id": "cca-0021",
+    "partido": "cca",
+    "titular": "Defender y actualizar el REF y rechazar reformas unilaterales del Estado",
+    "marca_actual": [],
+    "texto": "4. **Proteger y actualizar el REF.** Defenderemos la integridad del Régimen Económico y Fiscal, nuestro fuero histórico y un instrumento esencial para compensar desventajas permanentes. Su actualización deberá responder a las necesidades de la sociedad canaria y hacer que sus beneficios lleguen al conjunto de las islas. Reclamaremos más capacidad canaria para decidir sobre sus instrumentos y rechazaremos reformas unilaterales del Estado que prescindan de la participación del Gobierno y del Parlamento de Canarias."
+   },
+   {
+    "id": "cca-0050",
+    "partido": "cca",
+    "titular": "Empleo estable, mejores salarios y más oportunidades para autónomos y pequeñas empresas",
+    "marca_actual": [],
+    "texto": "**El trabajo y la actividad económica deben mejorar la vida de la gente. Queremos empleo estable, mejores salarios y una economía con más oportunidades para autónomos, pequeñas empresas, cooperativas y productores. La riqueza también debe contribuir de forma justa al sostenimiento de los servicios públicos.**"
+   },
+   {
+    "id": "cca-0055",
+    "partido": "cca",
+    "titular": "Orientar el REF a la inversión productiva y mantener el diferencial fiscal audiovisual",
+    "marca_actual": [],
+    "texto": "35. **Orientar el REF hacia la actividad productiva.** Evaluaremos y actualizaremos sus instrumentos para atraer inversión productiva e innovadora que genere empleo estable en Canarias, especialmente en la industria y en actividades tecnológicas y creativas. Mantendremos el diferencial fiscal canario para la producción audiovisual. El resultado deberá medirse por la actividad y las oportunidades que se crean en las islas, evitando que el objetivo se reduzca a la mera localización fiscal."
+   },
+   {
+    "id": "cca-0124",
+    "partido": "cca",
+    "titular": "Acceso del Instituto Canario de Estadística a datos tributarios para evaluar el REF",
+    "marca_actual": [],
+    "texto": "98. **Disponer de datos para evaluar el REF.** Impulsaremos los cambios estatales necesarios para que el Instituto Canario de Estadística pueda acceder a la información tributaria que permita evaluar el REF y las políticas de ultraperiferia. Se respetarán las garantías de confidencialidad y protección de datos. La evaluación debe ayudar a conocer qué medidas generan actividad, y empleo y favorecen una mejor distribución de sus beneficios."
+   },
+   {
+    "id": "upn-pp-0020",
+    "partido": "upn-pp",
+    "titular": "Un alivio fiscal para las personas y las empresas",
+    "marca_actual": [],
+    "texto": "- Un alivio fiscal que genere más actividad, que ayude a las personas a tener más poder adquisitivo y a las empresas a ser más competitivas."
+   },
+   {
+    "id": "ahi-0004",
+    "partido": "ahi",
+    "titular": "Dar a El Hierro participación en la gestión del Mar de las Calmas",
+    "marca_actual": [],
+    "texto": "3. **El Mar de las Calmas** Su protección debe ir acompañada de una participación efectiva de El Hierro en la gestión, para conservar su riqueza natural y las actividades tradicionales que dependen de ella."
+   }
+  ]
+ },
+ {
+  "eje": "eje-renta-basica",
+  "pregunta": "¿Implantar una renta básica universal?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, una renta básica universal"
+   },
+   {
+    "id": "no",
+    "nombre": "No, solo ayudas condicionadas"
+   }
+  ],
+  "n": 6,
+  "palabras": 370,
+  "candidatos": [
+   {
+    "id": "cca-0034",
+    "partido": "cca",
+    "titular": "Que Canarias tramite el ingreso mínimo vital y lo coordine con sus prestaciones",
+    "marca_actual": [],
+    "texto": "16. **Coordinar las ayudas para que protejan mejor.** Reclamaremos al Estado un sistema de cooperación que permita a Canarias tramitar las solicitudes y el reconocimiento del ingreso mínimo vital, con participación de cabildos y ayuntamientos. Mejoraremos su coordinación con las prestaciones autonómicas. El objetivo es evitar que haya personas sin cobertura y que aceptar un empleo provoque una pérdida brusca de protección que empeore la situación del hogar."
+   },
+   {
+    "id": "arames-0093",
+    "partido": "arames",
+    "titular": "Traspasar el IMV a las comunidades y adaptarlo al coste de la vida",
+    "marca_actual": [],
+    "texto": "92. Impulsarem el traspàs de l'Ingrés Mínim Vital a les comunitats autònomes, amb capacitat per adaptar-ne la quantia al cost de la vida de cada territori, especialment en territoris insulars i tensionats com les Illes Balears."
+   },
+   {
+    "id": "arames-0094",
+    "partido": "arames",
+    "titular": "Conceder el IMV de oficio y ampliarlo a jóvenes de 18 a 30",
+    "marca_actual": [],
+    "texto": "93. Transformarem l’ingrés mínim vital per tal que sigui concedit d'ofici mitjançant interconnexió automatitzada de dades fiscals i de la Seguretat Social (i eliminar el laberint burocràtic). Així mateix, s’ampliarà als joves de 18 a 30 anys sense exigir requisits desproporcionats d'emancipació prèvia, per garantir una base de renda equivalent al 40% de la mitjana d'ingressos estatals, unit a itineraris d'inclusió."
+   },
+   {
+    "id": "arames-0095",
+    "partido": "arames",
+    "titular": "Reformar el IMV como complemento salarial para erradicar la pobreza severa",
+    "marca_actual": [],
+    "texto": "94. Treballarem per a l’eradicació de la pobresa severa i reformarem l'IMV com a complement salarial. Incrementarem de forma gradual la renda garantida de l'IMV per assegurar que cap llar visqui per sota del 40% de la renda mitjana, i reformarem la prestació com a complement salarial progressiu, per evitar la pèrdua abrupta de l'ajut en trobar feina."
+   },
+   {
+    "id": "arames-0151",
+    "partido": "arames",
+    "titular": "Apoyar la autodeterminación del Sáhara Occidental y retirar el apoyo al plan marroquí",
+    "marca_actual": [],
+    "texto": "150. Donarem suport explícit a l’autodeterminació del Sàhara occidental i a un referèndum organitzat per l’ONU. Retirarem formalment el suport governamental al pla d’autonomia marroquí per reprendre la posició fixada pel dret internacional. Defensarem el dret incondicional a l’autodeterminació del poble sahrauí mitjançant un referèndum lliure supervisat per les Nacions Unides. Així mateix, donarem compliment estricte de les sentències del TJUE sobre el Sàhara Occidental, en particular la prohibició d’aplicar acords comercials, pesquers o de qualsevol índole entre la UE i Marroc al territori del Sàhara Occidental sense el consentiment exprés del seu poble. Votarem en contra d’acords comercials en el Consell de la UE que incloguin el territori sahrauí; l’Estat espanyol aplicarà en les duanes i contractacions la diferenciació territorial entre Marroc i el Sàhara Occidental i defensarà un acord de pesca limitat de forma exclusiva a aigües estrictament marroquines."
+   },
+   {
+    "id": "upn-pp-0015",
+    "partido": "upn-pp",
+    "titular": "Ayudas sin duplicidades ni abusos",
+    "marca_actual": [],
+    "texto": "- Ayudas sin duplicidades ni abusos."
+   }
+  ]
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "pregunta": "¿Qué hacer con las leyes de violencia de género?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarlas o sustituirlas"
+   },
+   {
+    "id": "mantener-reforzar",
+    "nombre": "Mantenerlas o reforzarlas"
+   }
+  ],
+  "n": 8,
+  "palabras": 364,
+  "candidatos": [
+   {
+    "id": "cca-0035",
+    "partido": "cca",
+    "titular": "Financiar el Pacto de Estado contra la violencia de género en todas las islas",
+    "marca_actual": [
+     "mantener-reforzar"
+    ],
+    "texto": "17. **Igualdad y protección frente a la violencia de género.** Reclamaremos financiación estatal suficiente para aplicar el Pacto de Estado contra la violencia de género en todas las islas, reforzar la prevención y proteger a las víctimas y a sus hijos e hijas. Los recursos deberán tener en cuenta la dispersión territorial y facilitar el acceso a los servicios desde cualquier municipio."
+   },
+   {
+    "id": "arames-0037",
+    "partido": "arames",
+    "titular": "Acceso prioritario a vivienda pública para víctimas de violencia machista",
+    "marca_actual": [],
+    "texto": "36. Garantirem l'accés prioritari a l’habitatge públic i protegit per a dones víctimes de violència masclista."
+   },
+   {
+    "id": "arames-0096",
+    "partido": "arames",
+    "titular": "Destinar a igualdad el 5 % del presupuesto y blindar el Pacto de Estado",
+    "marca_actual": [
+     "mantener-reforzar"
+    ],
+    "texto": "95. Augmentarem el pressupost a polítiques d’igualtat, destinant-hi, almanco un 5% del pressupost no financer de l’Estat (superant el 4,4 % actual). En particular, s’incrementarà un 10 % la dotació contra les violències masclistes i blindarem les partides estructurals del Pacte d’Estat contra la Violència de Gènere per assegurar-ne l’estabilitat. Així, el finançament per a l’abordatge de les violències masclistes a les Illes Balears es veurà augmentat."
+   },
+   {
+    "id": "arames-0097",
+    "partido": "arames",
+    "titular": "Más Juzgados de Violencia sobre la Mujer y dos nuevos centros de crisis",
+    "marca_actual": [],
+    "texto": "96. Crearem més Jutjats de Violència sobre la Dona i dotarem les Illes Balears amb els recursos adequats de personal i per crear dos centres de crisi suplementaris, un a Menorca i l’altre a Eivissa i Formentera)."
+   },
+   {
+    "id": "arames-0098",
+    "partido": "arames",
+    "titular": "Ampliar la definición de violencia vicaria y reforzar VioGén",
+    "marca_actual": [
+     "mantener-reforzar"
+    ],
+    "texto": "97. Ampliarem legalment la definició de violència vicària i reforçarem el sistema VioGen incorporant una avaluació del risc específica per a filles i fills de les víctimes."
+   },
+   {
+    "id": "arames-0099",
+    "partido": "arames",
+    "titular": "Reformar la ley del «solo sí es sí» con el consentimiento como eje",
+    "marca_actual": [
+     "mantener-reforzar"
+    ],
+    "texto": "98. Reformarem la Llei de Llibertat Sexual (Només Sí és Sí), per tal de posar de nou el consentiment lliure i explícit en el centre de la llei com a únic delimitador de l’agressió sexual (i eliminar la distinció anterior amb l’abús) i anuŀlar la contrarreforma aprovada pel PSOE i el PP. Així, la violència i la intimidació es consideraran agreujants de la conducta i no requisits del tipus bàsic."
+   },
+   {
+    "id": "arames-0101",
+    "partido": "arames",
+    "titular": "Residencia para víctimas de trata sin depender de su colaboración policial",
+    "marca_actual": [],
+    "texto": "100. Lluitarem contra la trata i l’explotació sexual amb la reforma de la Llei d’estrangeria per tal de garantir que el permís de residència, l’atenció i la protecció a les víctimes de trata en situació irregular no depenguin de la seva coŀlaboració amb les autoritats policials."
+   },
+   {
+    "id": "arames-0102",
+    "partido": "arames",
+    "titular": "Reformar el Código Penal contra la violencia digital machista y por IA",
+    "marca_actual": [],
+    "texto": "101. Combatrem la violència digital i per inteŀligència artificial: reforma integral del Codi penal, Dret civil i lleis de protecció per sancionar i prevenir les noves formes de violència digital masclista generades per les TIC i la inteŀligència artificial."
+   }
+  ]
+ },
+ {
+  "eje": "eje-agua",
+  "pregunta": "¿Trasvases e interconexión de cuencas?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, un plan hidrológico con interconexión de cuencas"
+   },
+   {
+    "id": "no",
+    "nombre": "No: gestión de la demanda, agua como bien público"
+   }
+  ],
+  "n": 7,
+  "palabras": 337,
+  "candidatos": [
+   {
+    "id": "cca-0073",
+    "partido": "cca",
+    "titular": "Agua suficiente, energía segura y un territorio preparado para el cambio climático",
+    "marca_actual": [],
+    "texto": "**Canarias necesita agua suficiente, energía segura y un territorio cuidado. La transformación de los sistemas de agua y energía debe reducir la dependencia exterior y asegurar precios razonables para familias y empresas. También tenemos que preparar las islas para los efectos del cambio climático.**"
+   },
+   {
+    "id": "cca-0086",
+    "partido": "cca",
+    "titular": "Programa estatal plurianual de saneamiento y depuración para eliminar vertidos",
+    "marca_actual": [],
+    "texto": "64. **Saneamiento y depuración con financiación suficiente.** Reclamaremos un programa estatal plurianual que permita acelerar las obras prioritarias y corregir los déficits históricos. La prioridad será eliminar vertidos sin tratamiento suficiente y adecuar los emisarios y las instalaciones de depuración."
+   },
+   {
+    "id": "cca-0087",
+    "partido": "cca",
+    "titular": "Financiar la regeneración de agua depurada para agricultura y zonas verdes",
+    "marca_actual": [],
+    "texto": "65. **Aprovechar mejor el agua depurada.** Reclamaremos que los convenios estatales de obras hidráulicas financien la regeneración del agua en las nuevas depuradoras y en sus grandes reformas cuando exista demanda potencial. Impulsaremos inversiones para emplearla en la agricultura y en zonas verdes, siempre que esos usos sean compatibles, reservando los recursos hídricos de mayor valor para los usos que los requieran."
+   },
+   {
+    "id": "cca-0088",
+    "partido": "cca",
+    "titular": "Compensar el sobrecoste del agua desalada y regenerada e incorporar renovables",
+    "marca_actual": [],
+    "texto": "66. **Asegurar el agua y reducir su coste energético.** Defenderemos inversiones y normas estatales adaptadas a las islas para garantizar el abastecimiento a los hogares y al sector agrícola. Reclamaremos compensaciones actualizadas por el sobrecoste del agua desalada, regenerada y reutilizada, además de financiación para mejorar la eficiencia e incorporar renovables y almacenamiento en desaladoras, depuradoras, bombeos y redes."
+   },
+   {
+    "id": "arames-0071",
+    "partido": "arames",
+    "titular": "Plan estatal de inversiones para la disponibilidad y calidad del agua balear",
+    "marca_actual": [],
+    "texto": "70. Impulsarem un pla específic d'inversions de l'Estat per garantir la disponibilitat i la qualitat de l'aigua a les Illes Balears. En prioritzarem la reducció de fuites, la modernització de les xarxes de distribució, la reutilització d'aigües depurades i la protecció dels aqüífers. Aquest pla també haurà de promoure l'estalvi d'aigua i reduir-ne els consums excessius, especialment en les activitats de major demanda hídrica."
+   },
+   {
+    "id": "arames-0112",
+    "partido": "arames",
+    "titular": "Financiación suficiente para el medio ambiente y los espacios protegidos de Baleares",
+    "marca_actual": [],
+    "texto": "111. Garantirem finançament real i suficient per preservar el medi ambient i els recursos naturals a les Illes Balears, amb una atenció específica a l’adaptació al canvi climàtic, la suficiència hídrica i el cicle de l’aigua i la protecció dels espais naturals protegits."
+   },
+   {
+    "id": "upn-pp-0022",
+    "partido": "upn-pp",
+    "titular": "Calendario y financiación para Canal de Navarra, Yesa, alta velocidad y A-15",
+    "marca_actual": [],
+    "texto": "- Calendario y financiación para la segunda fase del Canal de Navarra, el recrecimiento de Yesa, el tren de alta velocidad y la autovía A-15."
+   }
+  ]
+ },
+ {
+  "eje": "eje-alquiler",
+  "pregunta": "¿Limitar el precio del alquiler?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, regular o bajar precios"
+   },
+   {
+    "id": "no",
+    "nombre": "No, más oferta y seguridad jurídica"
+   }
+  ],
+  "n": 7,
+  "palabras": 281,
+  "candidatos": [
+   {
+    "id": "cca-0043",
+    "partido": "cca",
+    "titular": "Incentivos fiscales y garantías a pequeños propietarios que ofrezcan alquiler asequible",
+    "marca_actual": [],
+    "texto": "24. **Alquiler estable y vivienda vacía en uso.** Mejoraremos los incentivos fiscales estatales para pequeños propietarios que incorporen voluntariamente viviendas a programas de alquiler asequible, con garantías públicas de cobro y conservación. La financiación de la rehabilitación de viviendas vacías se vinculará a su incorporación a esos programas durante un periodo suficiente. Defenderemos una regulación estatal estable que proteja a inquilinos y propietarios y facilite el alquiler de larga duración."
+   },
+   {
+    "id": "cca-0044",
+    "partido": "cca",
+    "titular": "Línea estatal reforzada de vivienda joven, alquiler asequible y cooperativas",
+    "marca_actual": [],
+    "texto": "25. **Vivienda para la emancipación.** Defenderemos una línea estatal reforzada de vivienda joven, alquiler asequible y cooperativas. Incluirá fórmulas residenciales para estudiantes, alumnado de formación profesional, jóvenes investigadores y trabajadores, de manera que formarse o empezar a trabajar permita construir un proyecto de vida en Canarias."
+   },
+   {
+    "id": "arames-0025",
+    "partido": "arames",
+    "titular": "Declaración obligatoria y automática de las zonas tensionadas",
+    "marca_actual": [],
+    "texto": "24. La declaració de Zona de Mercat Residencial Tensionat serà obligatòria i automàtica una vegada un territori compleixi els paràmetres objectius establerts legalment."
+   },
+   {
+    "id": "arames-0026",
+    "partido": "arames",
+    "titular": "Limitar el alquiler al 25 % de la renta y contratos indefinidos",
+    "marca_actual": [
+     "si"
+    ],
+    "texto": "25. Es limitarà, per llei, el preu del lloguer a zones tensionades en el 25 % de la renda neta de les llars de la secció censal, a tot estirar. A Palma i als municipis amb massificació turística severa, la reducció serà un 30 % major. Els contractes de lloguer seran indefinits per defecte."
+   },
+   {
+    "id": "arames-0035",
+    "partido": "arames",
+    "titular": "Perseguir cláusulas abusivas y racismo inmobiliario y prohibir empresas de desocupación",
+    "marca_actual": [],
+    "texto": "34. Es perseguiran les clàusules abusives en contractes de lloguer, la discriminació en l’accés, amb particular atenció al racisme immobiliari. Així mateix, es prohibirà l’assetjament immobiliari i les empreses de desocupació extrajudicial."
+   },
+   {
+    "id": "arames-0108",
+    "partido": "arames",
+    "titular": "Deducir hasta 1.000 € del IRPF a menores de 35 años en alquiler",
+    "marca_actual": [],
+    "texto": "107. Impulsarem la deducció de fins a 1.000 euros de l’IRPF per als menors de 35 anys que visquin de lloguer."
+   },
+   {
+    "id": "ahi-0018",
+    "partido": "ahi",
+    "titular": "Rehabilitar las viviendas vacías de los pueblos para alquiler residencial",
+    "marca_actual": [],
+    "texto": "1. **Recuperar las viviendas vacías de nuestros pueblos** Promoveremos un inventario insular y buscaremos financiación para su rehabilitación, facilitando que puedan destinarse al alquiler residencial y que nuestros jóvenes encuentren una vivienda en El Hierro."
+   },
+   {
+    "id": "arames-0048",
+    "partido": "arames",
+    "titular": "Proteger el pequeño comercio y controlar los precios del alquiler comercial",
+    "marca_actual": [],
+    "texto": "47. Protegirem el petit comerç mitjançant la regulació i el control dels preus dels lloguers comercials. Així mateix, en garantirem la pervivència amb un suport específic que garanteixi que els centres urbans tenguin comerç tradicional i de proximitat."
+   }
+  ]
+ },
+ {
+  "eje": "eje-regularizacion",
+  "pregunta": "¿Regularizar a inmigrantes en situación irregular?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, regularizaciones o vías estables"
+   },
+   {
+    "id": "no",
+    "nombre": "No, prohibirlas y expulsar"
+   }
+  ],
+  "n": 6,
+  "palabras": 276,
+  "candidatos": [
+   {
+    "id": "cca-0018",
+    "partido": "cca",
+    "titular": "Calendario verificable para completar los traspasos pendientes del Estatuto de Autonomía",
+    "marca_actual": [],
+    "texto": "1. **Cumplir el Estatuto.** Exigiremos un calendario verificable para completar los traspasos y desarrollos pendientes del Estatuto de Autonomía, con medios económicos, personal y recursos materiales suficientes. Incluiremos la gestión del transporte aéreo interinsular y las autorizaciones de trabajo para personas extranjeras previstas en el Estatuto. Nos opondremos a la recentralización y a cualquier retroceso en la capacidad de Canarias para decidir sobre sus asuntos."
+   },
+   {
+    "id": "arames-0101",
+    "partido": "arames",
+    "titular": "Residencia para víctimas de trata sin depender de su colaboración policial",
+    "marca_actual": [],
+    "texto": "100. Lluitarem contra la trata i l’explotació sexual amb la reforma de la Llei d’estrangeria per tal de garantir que el permís de residència, l’atenció i la protecció a les víctimes de trata en situació irregular no depenguin de la seva coŀlaboració amb les autoritats policials."
+   },
+   {
+    "id": "arames-0142",
+    "partido": "arames",
+    "titular": "Ley integral contra el racismo y más medios para la oficina de extranjería",
+    "marca_actual": [],
+    "texto": "141. Aprovarem una Llei integral contra el racisme i un Pacte social i polític contra els discursos d’odi cap a les persones migrants o refugiades. Dotarem de finançament les Illes Balears per impulsar un pacte per unes illes antiracistes i inclusives. Fins a la correctament dotada transferència a les Illes Balears en compliment de l'Estatut d'Autonomia, s’incrementaran els recursos econòmics i humans de l’oficina d’estrangeria i s’acabarà amb els sistemes opacs d’atorgament de cites, i establirem un sistema garantista i eficient de gestió dels tràmits."
+   },
+   {
+    "id": "arames-0145",
+    "partido": "arames",
+    "titular": "Aplicar con garantías el Pacto Europeo de Migración y proteger al menor",
+    "marca_actual": [],
+    "texto": "144. Aplicarem el Pacte Europeu de Migració i Asil amb el vessant més garantista. En el cas de la infància, l’interès superior del menor tendrà primacia absoluta. L’edat es determinarà segons estàndards internacionals i se n’avaluarà de forma contínua la vulnerabilitat i assignació de representació legal a la infància no acompanyada des del primer moment. Assegurarem el dret a la reagrupació familiar."
+   },
+   {
+    "id": "upn-pp-0032",
+    "partido": "upn-pp",
+    "titular": "Contratación en origen y títulos homologados en 6 meses",
+    "marca_actual": [],
+    "texto": "- Contratación en origen y títulos homologados en 6 meses."
+   },
+   {
+    "id": "upn-pp-0034",
+    "partido": "upn-pp",
+    "titular": "Inmigración legal, ordenada, con derechos y obligaciones",
+    "marca_actual": [],
+    "texto": "- Inmigración legal, ordenada, con derechos y obligaciones."
+   }
+  ]
+ },
+ {
+  "eje": "eje-gestion-sanitaria",
+  "pregunta": "¿Gestión sanitaria pública o colaboración privada?",
+  "posiciones": [
+   {
+    "id": "publica",
+    "nombre": "Priorizar la gestión pública directa"
+   },
+   {
+    "id": "colaboracion",
+    "nombre": "Contar con la gestión o colaboración privada"
+   }
+  ],
+  "n": 6,
+  "palabras": 261,
+  "candidatos": [
+   {
+    "id": "cca-0027",
+    "partido": "cca",
+    "titular": "Atención igual en todas las islas, con financiación, gestión ágil y evaluación",
+    "marca_actual": [],
+    "texto": "**La isla en la que se vive o la situación económica de una familia no pueden determinar la atención que recibe. La financiación debe ir acompañada de una gestión que responda a tiempo y de una evaluación de sus resultados.**"
+   },
+   {
+    "id": "cca-0028",
+    "partido": "cca",
+    "titular": "Compensación estatal por los sobrecostes sanitarios de la insularidad y la lejanía",
+    "marca_actual": [],
+    "texto": "10. **Atención sanitaria en todas las islas.** Defenderemos una financiación sanitaria que reconozca el coste de atender a la población de ocho islas y permita planificar las plantillas y los centros. Exigiremos al Estado una compensación específica y actualizada por los sobrecostes sanitarios de la insularidad y la lejanía. Reclamaremos que la formación sanitaria especializada responda a las necesidades estructurales de Canarias y contribuya a disponer de los especialistas que hacen falta."
+   },
+   {
+    "id": "cca-0091",
+    "partido": "cca",
+    "titular": "Adaptar al calor centros educativos, sanitarios, residencias y centros de día",
+    "marca_actual": [],
+    "texto": "69. **Equipamientos públicos seguros ante el calor.** Reclamaremos financiación estatal para dotar a los centros educativos de sombra, patios verdes, aislamiento, ventilación y climatización eficiente. La adaptación de hospitales y centros de salud deberá proteger la continuidad asistencial y mantener la eficiencia energética. Priorizaremos también residencias y centros de día que atienden a personas mayores, personas en situación de dependencia y personas con discapacidad."
+   },
+   {
+    "id": "arames-0086",
+    "partido": "arames",
+    "titular": "Más financiación sanitaria, complementos por insularidad y fidelización del personal",
+    "marca_actual": [],
+    "texto": "85. Incrementarem el finançament de la sanitat, amb una atenció especial als increments dels complements salarials per insularitat, així com mesures per fidelitzar el personal sanitari a les Illes Balears."
+   },
+   {
+    "id": "arames-0087",
+    "partido": "arames",
+    "titular": "Incluir la población flotante en el Fondo de Cohesión y la financiación sanitaria",
+    "marca_actual": [],
+    "texto": "86. Recalcularem el Fons de Cohesió Sanitària i el finançament sanitari perquè tenguin en compte la població flotant, amb una compensació específica per als territoris amb molta pressió turística; l'assistència sanitària a turistes internacionals s'haurà de liquidar a les comunitats autònomes de manera ràpida i completa."
+   },
+   {
+    "id": "upn-pp-0010",
+    "partido": "upn-pp",
+    "titular": "Una sanidad pública que vuelva a ser referente",
+    "marca_actual": [],
+    "texto": "- Una sanidad pública que vuelva a ser referente."
+   }
+  ]
+ },
+ {
+  "eje": "eje-smi",
+  "pregunta": "¿Seguir subiendo el salario mínimo?",
+  "posiciones": [
+   {
+    "id": "subir",
+    "nombre": "Subirlo o reforzarlo por ley"
+   },
+   {
+    "id": "contener",
+    "nombre": "No, contenerlo o fijarlo por acuerdo"
+   }
+  ],
+  "n": 6,
+  "palabras": 255,
+  "candidatos": [
+   {
+    "id": "cca-0056",
+    "partido": "cca",
+    "titular": "Incentivos fiscales y bonificaciones de cotizaciones ligados a mejoras salariales en Canarias",
+    "marca_actual": [],
+    "texto": "36. **Mejorar los salarios con medidas específicas para Canarias.** Reclamaremos al Estado incentivos fiscales y bonificaciones en las cotizaciones ligados a mejoras salariales pactadas y a la productividad de las empresas canarias. Defenderemos también las medidas dirigidas a las retribuciones públicas más bajas. Su diseño se acordará con el Gobierno de Canarias y los agentes sociales, y se evaluará por su efecto sobre la renta de quienes trabajan."
+   },
+   {
+    "id": "arames-0002",
+    "partido": "arames",
+    "titular": "SMI propio para Baleares y SMI estatal del 60 % del salario medio",
+    "marca_actual": [
+     "subir"
+    ],
+    "texto": "1. Implantarem un Salari Mínim Interprofessional Illenc que permeti compensar les diferències que hi ha entre el cost de vida a les Illes Balears i el de la resta de comunitats autònomes. Així mateix, blindarem per llei l’obligació d’incrementar el SMI estatal fins arribar o superar, com a mínim, el 60 % del salari mitjà brut. A més, limitarem legalment els mecanismes de compensació i absorció salarial per evitar que les empreses neutralitzin els increments de l’SMI mitjançant la reducció o supressió de plusos i complements salarials, especialment els vinculats a l'antiguitat, les condicions específiques del lloc de feina, la nocturnitat, la perillositat o la productivitat."
+   },
+   {
+    "id": "arames-0012",
+    "partido": "arames",
+    "titular": "Mejorar los salarios en Baleares según el coste real de la vida",
+    "marca_actual": [],
+    "texto": "11. Impulsarem mesures per millorar els salaris i el poder adquisitiu de les persones treballadores de les Illes Balears, tenint en compte el cost real de la vida i els sobrecostos de la insularitat."
+   },
+   {
+    "id": "arames-0013",
+    "partido": "arames",
+    "titular": "Reforzar la negociación colectiva y promover complementos salariales territoriales",
+    "marca_actual": [],
+    "texto": "12. Reforçarem la negociació coŀlectiva i promourem complements salarials territorials que permetin avançar cap a unes condicions laborals dignes."
+   },
+   {
+    "id": "arames-0015",
+    "partido": "arames",
+    "titular": "Transparencia salarial desde la oferta de trabajo contra la brecha salarial",
+    "marca_actual": [],
+    "texto": "14. Implantarem la transparència salarial real des de l’oferta de treball per tal de lluitar contra la bretxa salarial."
+   },
+   {
+    "id": "upn-pp-0031",
+    "partido": "upn-pp",
+    "titular": "Salarios dignos y respeto a la concertación social",
+    "marca_actual": [],
+    "texto": "- Salarios dignos y respeto a la concertación social."
+   }
+  ]
+ },
+ {
+  "eje": "eje-iva",
+  "pregunta": "¿Qué hacer con el IVA?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Bajarlo, en general o en algunos productos"
+   },
+   {
+    "id": "subir-lujo",
+    "nombre": "Subirlo a bienes de lujo o reordenar tipos al alza"
+   }
+  ],
+  "n": 7,
+  "palabras": 254,
+  "candidatos": [
+   {
+    "id": "cca-0057",
+    "partido": "cca",
+    "titular": "Eliminar barreras y costes abusivos del comercio electrónico con Canarias",
+    "marca_actual": [],
+    "texto": "37. **Comprar y vender por internet desde Canarias en igualdad de condiciones.** Impulsaremos un acuerdo con el Estado y la UE que elimine barreras y costes de intermediación abusivos en el comercio electrónico. Debe facilitar a la población y a las empresas canarias el acceso a la oferta europea y las ventas desde las islas. Exigiremos que las operaciones respeten nuestra fiscalidad y que se corrijan los cobros indebidos de IVA cuando corresponda aplicar el IGIC."
+   },
+   {
+    "id": "arames-0006",
+    "partido": "arames",
+    "titular": "IVA propio reducido para Baleares y eliminarlo en el transporte de mercancías",
+    "marca_actual": [
+     "bajar"
+    ],
+    "texto": "5. Implantarem un IVA propi reduït, que ens iguali a la resta de territoris extrapeninsulars de l’Estat. Proposarem l’eliminació de l’IVA en el transport de mercaderies."
+   },
+   {
+    "id": "arames-0030",
+    "partido": "arames",
+    "titular": "Extinguir licencias turísticas en zonas tensionadas en tres años y gravarlas más",
+    "marca_actual": [
+     "subir-lujo"
+    ],
+    "texto": "29. Extingirem progressivament totes les llicències d’habitatge d’ús turístic i lloguers de temporada fraudulents en zones tensionades en un termini màxim de tres anys. Mentrestant, els pisos turístics passaran a tributar al 21 % i s’eliminaran les deduccions a l’impost de societats i l’IRPF. Així mateix, tendran un recàrrec a l’IBI de fins al 150 %."
+   },
+   {
+    "id": "arames-0043",
+    "partido": "arames",
+    "titular": "IVA del 21 % a establecimientos turísticos y más impuestos a yates",
+    "marca_actual": [
+     "subir-lujo"
+    ],
+    "texto": "42. Farem que els establiments turístics tributin el tipus general d'IVA del 21%, s’eliminarà la bonificació existent d’allotjaments hotelers, allotjaments turístics amb serveis hotelers, serveis de creuers turístics, paquets de vacances marítimes i serveis recreatius de luxe. Així mateix, incrementarem notablement els impostos de matriculació de les embarcacions i iots de luxe."
+   },
+   {
+    "id": "arames-0059",
+    "partido": "arames",
+    "titular": "Equiparar el gasóleo agrícola y pesquero al de otros territorios no peninsulares",
+    "marca_actual": [],
+    "texto": "58. Garantirem que el gasoil agrícola i pesquer de les Illes Balears gaudeix del mateix tractament que als altres territoris no peninsulars."
+   },
+   {
+    "id": "arames-0160",
+    "partido": "arames",
+    "titular": "Reducir el IVA veterinario",
+    "marca_actual": [
+     "bajar"
+    ],
+    "texto": "159. Reduirem l’IVA veterinari."
+   },
+   {
+    "id": "upn-pp-0033",
+    "partido": "upn-pp",
+    "titular": "Cuota cero dos años y sin IVA hasta 85.000 euros para autónomos",
+    "marca_actual": [],
+    "texto": "- Autónomos: cuota cero los dos primeros años, sin IVA hasta 85.000€ de facturación y mayor cobertura social."
+   }
+  ]
+ },
+ {
+  "eje": "eje-otan",
+  "pregunta": "¿Seguir en la OTAN?",
+  "posiciones": [
+   {
+    "id": "seguir",
+    "nombre": "Seguir en la OTAN"
+   },
+   {
+    "id": "salir",
+    "nombre": "Salir de la OTAN o cerrar las bases"
+   }
+  ],
+  "n": 2,
+  "palabras": 231,
+  "candidatos": [
+   {
+    "id": "arames-0149",
+    "partido": "arames",
+    "titular": "Reducir el gasto militar, rechazar el 5 % y salir de la OTAN",
+    "marca_actual": [
+     "salir"
+    ],
+    "texto": "148. Reduirem la despesa militar i rebutjarem l’objectiu de destinar el 5 % del PIB a despesa militar, i impulsarem una reducció efectiva de les partides destinades a defensa, amb la reorientació d’aquests fons a la consecució de la pau. En aquest sentit, donarem suport i promourem la sortida de l'Estat espanyol de l'OTAN i apostarem per una política autònoma de defensa, coordinada a escala europea i mediterrània. En tot cas, reclamarem que ni els ports i ni el territori de les Illes Balears no estiguin al servei de les operacions de l’Aliança."
+   },
+   {
+    "id": "arames-0150",
+    "partido": "arames",
+    "titular": "Embargo integral de armas a Israel y suspender el Acuerdo de Asociación",
+    "marca_actual": [],
+    "texto": "149. Defensarem fermament la fi del genocidi palestí. Així, aprovarem una llei específica d’embargament integral d’armes a Israel, sense cap excepció, i fixarem l’embargament mentre segueixi l’ocupació iŀlegal o el risc de genocidi. Es tancaran vies de trànsit militar per aeroports, ports, espai aeri i bases militars i es prohibirà la contractació pública o la cooperació militar/tecnològica amb la indústria de defensa israeliana (incloses les transferències indirectes a través de països tercers). En paraŀlel, donarem suport a la justícia internacional i a l’acció multilateral per Palestina, donarem suport políticament i financerament a la Cort Penal Internacional i a la Cort Internacional de Justícia en la persecució dels crims de genocidi i lesa humanitat. Impulsarem en l’àmbit europeu la suspensió de l’Acord d’Associació UE - Israel i treballarem perquè la totalitat dels Estats membres reconeguin formalment l’Estat de Palestina."
+   }
+  ]
+ },
+ {
+  "eje": "eje-herencias",
+  "pregunta": "¿Qué hacer con el impuesto de sucesiones y donaciones?",
+  "posiciones": [
+   {
+    "id": "suprimir-bajar",
+    "nombre": "Suprimirlo o bajarlo"
+   },
+   {
+    "id": "reforzar",
+    "nombre": "Reforzarlo o armonizarlo al alza"
+   }
+  ],
+  "n": 1,
+  "palabras": 184,
+  "candidatos": [
+   {
+    "id": "cca-0006",
+    "partido": "cca",
+    "titular": "Canarias como nación archipelágica con máximo autogobierno en un Estado plurinacional",
+    "marca_actual": [],
+    "texto": "Defendemos a Canarias como nación archipelágica, con identidad propia y derecho a decidir su rumbo dentro del Estado español y del marco europeo. Aspiramos al máximo autogobierno en un Estado que reconozca y articule de común acuerdo su realidad plurinacional. Nuestra historia, marcada también por la emigración, nos ha enseñado el valor de pertenecer a una tierra y el respeto a quien llega. La canariedad se comparte con quienes nacieron aquí y con quienes han hecho de las islas su hogar. Este proyecto se compromete con una sociedad democrática, con igualdad de derechos entre mujeres y hombres y respeto a las diferencias.\n\nNuestra manera de hablar, la memoria de nuestros pueblos, el patrimonio y la creación cultural merecen un lugar propio en la educación y en la vida pública. Las nuevas generaciones deben poder conocer esa herencia, hacerla suya y enriquecerla. La cultura canaria necesita apoyo para circular entre las islas y para relacionarse con el mundo. Nuestra posición en el Atlántico abre, además, posibilidades de cooperación e intercambio de conocimientos con Europa, África y América que queremos convertir en oportunidades para nuestra sociedad."
+   }
+  ]
+ },
+ {
+  "eje": "eje-defensa",
+  "pregunta": "¿Más gasto en defensa?",
+  "posiciones": [
+   {
+    "id": "aumentar",
+    "nombre": "Aumentarlo"
+   },
+   {
+    "id": "contener",
+    "nombre": "Contenerlo o priorizar la seguridad humana"
+   }
+  ],
+  "n": 2,
+  "palabras": 182,
+  "candidatos": [
+   {
+    "id": "cca-0026",
+    "partido": "cca",
+    "titular": "Recuperar para uso civil terrenos militares, como el campo de tiro de Pájara",
+    "marca_actual": [],
+    "texto": "9. **Recuperar espacios militares para la sociedad canaria.** Impulsaremos la recuperación para uso civil de terrenos e instalaciones militares en Canarias, entre ellos el campo de tiro de Pájara, en Fuerteventura. Negociaremos con el Estado el cese de la actividad militar en esos espacios, su cesión a las administraciones canarias y las actuaciones necesarias para su uso civil seguro y su recuperación ambiental. Su destino se acordará con los cabildos y ayuntamientos, con participación ciudadana y atendiendo a las necesidades de la población y a la protección del territorio."
+   },
+   {
+    "id": "arames-0149",
+    "partido": "arames",
+    "titular": "Reducir el gasto militar, rechazar el 5 % y salir de la OTAN",
+    "marca_actual": [
+     "contener"
+    ],
+    "texto": "148. Reduirem la despesa militar i rebutjarem l’objectiu de destinar el 5 % del PIB a despesa militar, i impulsarem una reducció efectiva de les partides destinades a defensa, amb la reorientació d’aquests fons a la consecució de la pau. En aquest sentit, donarem suport i promourem la sortida de l'Estat espanyol de l'OTAN i apostarem per una política autònoma de defensa, coordinada a escala europea i mediterrània. En tot cas, reclamarem que ni els ports i ni el territori de les Illes Balears no estiguin al servei de les operacions de l’Aliança."
+   }
+  ]
+ },
+ {
+  "eje": "eje-reforma-laboral",
+  "pregunta": "¿Qué hacer con la reforma laboral y el despido?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla"
+   },
+   {
+    "id": "mantener-profundizar",
+    "nombre": "Ampliar la protección frente al despido y la precariedad"
+   }
+  ],
+  "n": 3,
+  "palabras": 150,
+  "candidatos": [
+   {
+    "id": "arames-0009",
+    "partido": "arames",
+    "titular": "Transferir la inspección laboral y reforzarla en Baleares",
+    "marca_actual": [],
+    "texto": "8. Impulsarem la transferència de les competències d’inspecció laboral i en reforçarem la presència a les Illes Balears, per tal de garantir que s’acabin els fraus en els contractes."
+   },
+   {
+    "id": "arames-0014",
+    "partido": "arames",
+    "titular": "Empleo estable todo el año y 12 meses de sueldo para fijos discontinuos",
+    "marca_actual": [],
+    "texto": "13. Impulsarem polítiques laborals i incentius per afavorir l'ocupació estable durant tot l'any, reduir la dependència de la temporada turística i facilitar la incorporació de persones treballadores a nous sectors productius vinculats a la indústria, la innovació, les energies renovables, la cultura i el sector primari. Pel que fa als fixos discontinus del sector turístic, impulsarem mesures per garantir 12 mesos de sou i de cotització."
+   },
+   {
+    "id": "arames-0016",
+    "partido": "arames",
+    "titular": "Plan de choque contra la precariedad en limpieza, cuidados, comercio y hostelería",
+    "marca_actual": [],
+    "texto": "15. Elaborarem un pla de xoc contra la precarietat en els sectors de la neteja, les cures, el comerç, les educadores 0-3, les TCAI i l'hoteleria, amb un increment de la inspecció de treball. Per tal d’eliminar la precarietat laboral, millorararem les condicions de treball i garantirem el reconeixement social i econòmic de les cures."
+   }
+  ]
+ },
+ {
+  "eje": "eje-prioridad-nacional",
+  "pregunta": "¿Prioridad para los españoles en ayudas y servicios?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí: prioridad nacional o más requisitos para acceder"
+   },
+   {
+    "id": "no",
+    "nombre": "No: igualdad de acceso"
+   }
+  ],
+  "n": 4,
+  "palabras": 90,
+  "candidatos": [
+   {
+    "id": "cca-0110",
+    "partido": "cca",
+    "titular": "Financiar programas de integración y convivencia y combatir los discursos racistas",
+    "marca_actual": [],
+    "texto": "86. **Inclusión y convivencia.** Defenderemos financiación estatal y europea para programas de integración, convivencia intercultural y prevención de conflictos en los territorios de primera acogida. Combatiremos los discursos racistas y el uso del miedo para dividir a la sociedad canaria."
+   },
+   {
+    "id": "arames-0144",
+    "partido": "arames",
+    "titular": "Empadronamiento flexible, cuentas bancarias garantizadas y homologación ágil de títulos",
+    "marca_actual": [],
+    "texto": "143. Eliminarem les traves administratives per a l'accés efectiu a drets mitjançant un empadronament flexible, garantia de comptes bancaris i agilització de l'homologació de títols."
+   },
+   {
+    "id": "arames-0147",
+    "partido": "arames",
+    "titular": "Sufragio activo y pasivo de las personas migrantes en las municipales",
+    "marca_actual": [],
+    "texto": "146. Defensarem el dret de sufragi actiu i passiu de les persones migrants en les eleccions municipals."
+   },
+   {
+    "id": "upn-pp-0034",
+    "partido": "upn-pp",
+    "titular": "Inmigración legal, ordenada, con derechos y obligaciones",
+    "marca_actual": [],
+    "texto": "- Inmigración legal, ordenada, con derechos y obligaciones."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mandatos",
+  "pregunta": "¿Limitar los mandatos de los cargos públicos?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, limitarlos"
+   },
+   {
+    "id": "no",
+    "nombre": "No limitarlos"
+   }
+  ],
+  "n": 1,
+  "palabras": 75,
+  "candidatos": [
+   {
+    "id": "cca-0041",
+    "partido": "cca",
+    "titular": "Fondo estatal de ocho años para vivienda pública y asequible",
+    "marca_actual": [],
+    "texto": "22. **Un acuerdo de vivienda con financiación plurianual.** Impulsaremos un fondo estatal de ocho años para cofinanciar vivienda pública y asequible, con una asignación para Canarias ajustada a sus necesidades. Permitirá construir, adquirir y rehabilitar viviendas, además de comprar suelo, edificios y promociones disponibles. Promoveremos un inventario de los suelos y edificios del Estado y de sus entidades en Canarias que puedan destinarse a vivienda asequible y reclamaremos su cesión a las administraciones canarias competentes."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ley-electoral",
+  "pregunta": "¿Cambiar la ley electoral?",
+  "posiciones": [
+   {
+    "id": "proporcional",
+    "nombre": "Hacerla más proporcional"
+   },
+   {
+    "id": "lista-mas-votada",
+    "nombre": "Que gobierne la lista más votada"
+   }
+  ],
+  "n": 2,
+  "palabras": 72,
+  "candidatos": [
+   {
+    "id": "arames-0104",
+    "partido": "arames",
+    "titular": "Derecho a votar y a ser elegido desde los 16 años",
+    "marca_actual": [],
+    "texto": "103. Impulsarem una reforma de la Llei electoral que garanteixi el dret al sufragi actiu i passiu a partir dels 16 anys."
+   },
+   {
+    "id": "arames-0128",
+    "partido": "arames",
+    "titular": "Inversión en lengua catalana proporcional a la destinada a la castellana",
+    "marca_actual": [],
+    "texto": "127. Blindarem una inversió pressupostària relacionada amb la llengua catalana que, sobre la base del nombre de parlants de cada llengua dins les fronteres de l’Estat, sigui proporcional a la destinada a la llengua castellana i les seves institucions, tot garantint el suport a la producció cultural en llengua catalana."
+   }
+  ]
+ },
+ {
+  "eje": "eje-aborto",
+  "pregunta": "¿Qué hacer con el derecho al aborto?",
+  "posiciones": [
+   {
+    "id": "blindar",
+    "nombre": "Blindarlo o ampliarlo"
+   },
+   {
+    "id": "restringir",
+    "nombre": "Restringirlo o promover alternativas"
+   }
+  ],
+  "n": 2,
+  "palabras": 71,
+  "candidatos": [
+   {
+    "id": "arames-0078",
+    "partido": "arames",
+    "titular": "Ampliar la protección por duelo perinatal e inscribir la pérdida gestacional",
+    "marca_actual": [],
+    "texto": "77. Ampliarem la protecció per dol perinatal i seqüeles: inscripció al Registre Civil de la pèrdua gestacional des de la setmana 8 de gestació, permís per a l'altre progenitor després d'una mort fetal des dels 180 dies i ampliació del permís de maternitat per complicacions físiques després del part, mèdicament acreditades."
+   },
+   {
+    "id": "arames-0100",
+    "partido": "arames",
+    "titular": "Blindar en la Constitución la ley de salud sexual y el aborto",
+    "marca_actual": [
+     "blindar"
+    ],
+    "texto": "99. Promourem el blindatge constitucional de la Llei de salut sexual i reproductiva i de la interrupció voluntària de l’embaràs."
+   }
+  ]
+ },
+ {
+  "eje": "eje-sociedades",
+  "pregunta": "¿Qué hacer con el Impuesto de Sociedades?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Bajarlo"
+   },
+   {
+    "id": "subir",
+    "nombre": "Subirlo o fijar un mínimo efectivo más alto"
+   }
+  ],
+  "n": 1,
+  "palabras": 68,
+  "candidatos": [
+   {
+    "id": "cca-0056",
+    "partido": "cca",
+    "titular": "Incentivos fiscales y bonificaciones de cotizaciones ligados a mejoras salariales en Canarias",
+    "marca_actual": [],
+    "texto": "36. **Mejorar los salarios con medidas específicas para Canarias.** Reclamaremos al Estado incentivos fiscales y bonificaciones en las cotizaciones ligados a mejoras salariales pactadas y a la productividad de las empresas canarias. Defenderemos también las medidas dirigidas a las retribuciones públicas más bajas. Su diseño se acordará con el Gobierno de Canarias y los agentes sociales, y se evaluará por su efecto sobre la renta de quienes trabajan."
+   },
+   {
+    "id": "arames-0032",
+    "partido": "arames",
+    "titular": "IBI progresivo, impuesto a la especulación y fin de ventajas a las SOCIMI",
+    "marca_actual": [],
+    "texto": "31. Farem de l’IBI un impost progressiu, i permetrem als ajuntaments establir recàrrecs segons el nombre d’immobles en propietat i als habitatges buits i no principals, i així combatre l’acumulació especulativa. Així mateix, es crearà un impost que desincentivi l’especulació, de forma que s’apliqui únicament sobre els propietaris de 3 o més habitatges que no facin lloguer estable i assequible. S’eliminaran els avantatges fiscals de les SOCIMIS."
+   }
+  ]
+ },
+ {
+  "eje": "eje-capital",
+  "pregunta": "¿Cómo deben tributar las rentas del capital?",
+  "posiciones": [
+   {
+    "id": "igualar-subir",
+    "nombre": "Subirlas o igualarlas a las del trabajo"
+   },
+   {
+    "id": "bajar",
+    "nombre": "Bajarlas o dar ventajas fiscales al ahorro"
+   }
+  ],
+  "n": 1,
+  "palabras": 66,
+  "candidatos": [
+   {
+    "id": "cca-0123",
+    "partido": "cca",
+    "titular": "Permitir usar los remanentes de tesorería en vivienda, sanidad, educación y bienestar social",
+    "marca_actual": [],
+    "texto": "97. **Utilizar el ahorro público para atender las necesidades de Canarias.** Defenderemos las reformas y los acuerdos estatales que permitan al Gobierno de Canarias, a los cabildos y a los ayuntamientos emplear sus remanentes de tesorería en vivienda, sanidad, educación y bienestar social. Reclamaremos la flexibilidad fiscal necesaria para las instituciones implicadas en la reconstrucción de La Palma, con transparencia, control y garantías de sostenibilidad financiera."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ley-vivienda",
+  "pregunta": "¿Qué hacer con la Ley de Vivienda de 2023?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla"
+   },
+   {
+    "id": "mantener-ampliar",
+    "nombre": "Mantenerla, aplicarla o ampliarla"
+   }
+  ],
+  "n": 2,
+  "palabras": 66,
+  "candidatos": [
+   {
+    "id": "cca-0040",
+    "partido": "cca",
+    "titular": "Más vivienda asequible, ordenar el crecimiento y frenar la especulación",
+    "marca_actual": [],
+    "texto": "**El acceso a un hogar y el coste de la vida están condicionando la posibilidad de quedarse. Canarias necesita más vivienda asequible, capacidad para ordenar su crecimiento y medidas que frenen la especulación y protejan la función residencial de nuestros pueblos y ciudades.**"
+   },
+   {
+    "id": "arames-0025",
+    "partido": "arames",
+    "titular": "Declaración obligatoria y automática de las zonas tensionadas",
+    "marca_actual": [
+     "mantener-ampliar"
+    ],
+    "texto": "24. La declaració de Zona de Mercat Residencial Tensionat serà obligatòria i automàtica una vegada un territori compleixi els paràmetres objectius establerts legalment."
+   }
+  ]
+ },
+ {
+  "eje": "eje-memoria",
+  "pregunta": "¿Qué hacer con la Ley de Memoria Democrática?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla"
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Mantenerla o ampliarla"
+   }
+  ],
+  "n": 3,
+  "palabras": 65,
+  "candidatos": [
+   {
+    "id": "arames-0139",
+    "partido": "arames",
+    "titular": "Acabar con los vestigios de la dictadura franquista en Maó y Palma",
+    "marca_actual": [],
+    "texto": "138. Acabarem amb tots els vestigis d’enaltiment de la dictadura franquista, com el monòlit feixista de s’Esplanada de Maó o el de la Feixina a Palma."
+   },
+   {
+    "id": "arames-0140",
+    "partido": "arames",
+    "titular": "Devolver a los herederos los bienes requisados durante la guerra civil",
+    "marca_actual": [],
+    "texto": "139. Retornarem els béns requisats per l’Estat durant la guerra civil als hereus, com la casa d’Emili Darder a Palma."
+   },
+   {
+    "id": "arames-0141",
+    "partido": "arames",
+    "titular": "Transferir a Baleares espacios de memoria democrática como el fortín de Illetes",
+    "marca_actual": [],
+    "texto": "140. Transferirem al Govern de les Illes Balears espais emblemàtics per a la memòria democràtica, com el fortí d’Illetes."
+   }
+  ]
+ },
+ {
+  "eje": "eje-okupacion",
+  "pregunta": "¿Cómo tratar la okupación y los desahucios?",
+  "posiciones": [
+   {
+    "id": "desalojo-rapido",
+    "nombre": "Desalojo rápido y más penas"
+   },
+   {
+    "id": "proteger-vulnerables",
+    "nombre": "Frenar desahucios de personas vulnerables"
+   }
+  ],
+  "n": 4,
+  "palabras": 62,
+  "candidatos": [
+   {
+    "id": "arames-0035",
+    "partido": "arames",
+    "titular": "Perseguir cláusulas abusivas y racismo inmobiliario y prohibir empresas de desocupación",
+    "marca_actual": [
+     "proteger-vulnerables"
+    ],
+    "texto": "34. Es perseguiran les clàusules abusives en contractes de lloguer, la discriminació en l’accés, amb particular atenció al racisme immobiliari. Així mateix, es prohibirà l’assetjament immobiliari i les empreses de desocupació extrajudicial."
+   },
+   {
+    "id": "arames-0036",
+    "partido": "arames",
+    "titular": "Vivienda digna, protección de víctimas y freno a los desahucios",
+    "marca_actual": [],
+    "texto": "35. Habitatge digne, protecció de víctimes i aturada de desnonaments."
+   },
+   {
+    "id": "arames-0038",
+    "partido": "arames",
+    "titular": "Prohibir desahucios de familias con menores sin alternativa habitacional",
+    "marca_actual": [
+     "proteger-vulnerables"
+    ],
+    "texto": "37. Prohibirem els desnonaments a famílies amb infants o adolescents sense alternativa habitacional adequada."
+   },
+   {
+    "id": "upn-pp-0029",
+    "partido": "upn-pp",
+    "titular": "Desalojar a los okupas en 48 horas",
+    "marca_actual": [
+     "desalojo-rapido"
+    ],
+    "texto": "- Okupas fuera en 48 horas."
+   }
+  ]
+ },
+ {
+  "eje": "eje-trans",
+  "pregunta": "¿Qué hacer con la Ley Trans?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla o reformarla"
+   },
+   {
+    "id": "desplegar",
+    "nombre": "Desplegarla o ampliarla"
+   }
+  ],
+  "n": 1,
+  "palabras": 61,
+  "candidatos": [
+   {
+    "id": "arames-0103",
+    "partido": "arames",
+    "titular": "Desplegar la Ley Trans y reconocer a las personas no binarias",
+    "marca_actual": [
+     "desplegar"
+    ],
+    "texto": "102. Impulsarem el desplegament efectiu de la Llei Trans, el reconeixement de les persones no binàries i la protecció enfront de la violència intragènere. Així mateix, dotarem de finançament les comunitats autònomes que tenen llei autonòmica de garantia de les persones transexuals, com les Illes Balears, per tal de facilitar el desplegament de la norma i l’aplicació de les polítiques corresponents."
+   }
+  ]
+ },
+ {
+  "eje": "eje-concertada",
+  "pregunta": "¿Qué hacer con la escuela concertada?",
+  "posiciones": [
+   {
+    "id": "apoyar",
+    "nombre": "Apoyarla o garantizar la libertad de elección de centro"
+   },
+   {
+    "id": "reducir",
+    "nombre": "Reducir su financiación y priorizar la pública"
+   }
+  ],
+  "n": 1,
+  "palabras": 60,
+  "candidatos": [
+   {
+    "id": "arames-0082",
+    "partido": "arames",
+    "titular": "Eliminar progresivamente los conciertos educativos y prohibir las cuotas obligatorias",
+    "marca_actual": [
+     "reducir"
+    ],
+    "texto": "81. Impulsarem un procés progressiu d’eliminació del sistema de concerts educatius, amb la integració d'aquests centres privats a la xarxa pública, amb línies de finançament específiques per a les Comunitats Autònomes per convertir-los en centres públics. Durant el període de transició, es prohibiran de forma immediata les quotes obligatòries als centres sostinguts amb fons públics, amb sancions en cas d'incompliment."
+   }
+  ]
+ },
+ {
+  "eje": "eje-jornada",
+  "pregunta": "¿Reducir la jornada laboral por ley?",
+  "posiciones": [
+   {
+    "id": "reducir",
+    "nombre": "Sí, reducirla sin bajar el sueldo"
+   },
+   {
+    "id": "no",
+    "nombre": "No por ley"
+   }
+  ],
+  "n": 2,
+  "palabras": 56,
+  "candidatos": [
+   {
+    "id": "arames-0011",
+    "partido": "arames",
+    "titular": "Reducir la jornada a 32 horas semanales sin reducción salarial",
+    "marca_actual": [
+     "reducir"
+    ],
+    "texto": "10. Reduirem la jornada laboral a un màxim de 32 hores setmanals de feina efectiva sense reducció salarial."
+   },
+   {
+    "id": "arames-0127",
+    "partido": "arames",
+    "titular": "Programa para aprender catalán en la empresa privada en horario laboral",
+    "marca_actual": [],
+    "texto": "126. Impulsarem un programa d’aprenentatge del català (i les altres llengües oficials) a l’empresa privada, i incentivarem que durant sis mesos els treballadors puguin dedicar una hora al dia de la seva jornada laboral a aprendre la llengua."
+   }
+  ]
+ },
+ {
+  "eje": "eje-tauromaquia",
+  "pregunta": "¿Proteger la tauromaquia?",
+  "posiciones": [
+   {
+    "id": "proteger",
+    "nombre": "Sí, protegerla como patrimonio"
+   },
+   {
+    "id": "retirar",
+    "nombre": "No, retirarle la protección o la financiación"
+   }
+  ],
+  "n": 1,
+  "palabras": 40,
+  "candidatos": [
+   {
+    "id": "arames-0157",
+    "partido": "arames",
+    "titular": "Erradicar la tauromaquia, derogar la Ley 18/2013 y eliminar sus subvenciones",
+    "marca_actual": [
+     "retirar"
+    ],
+    "texto": "156. Lluitarem per l’eradicació de la tauromàquia. Derogarem la Llei 18/2013, que va declarar la tauromàquia patrimoni cultural. Prohibirem l’entrada de menors a les corregudes de bous. S’eliminaran qualsevol tipus de subvencions a la tauromàquia. S’acabaran la resta d’esdeveniments taurins."
+   }
+  ]
+ },
+ {
+  "eje": "eje-jefatura",
+  "pregunta": "¿Monarquía o república?",
+  "posiciones": [
+   {
+    "id": "monarquia",
+    "nombre": "Defender la monarquía o la Corona"
+   },
+   {
+    "id": "republica",
+    "nombre": "Avanzar hacia una república"
+   }
+  ],
+  "n": 1,
+  "palabras": 30,
+  "candidatos": [
+   {
+    "id": "arames-0121",
+    "partido": "arames",
+    "titular": "Plurinacionalidad confederal, derecho a la autodeterminación y república feminista",
+    "marca_actual": [
+     "republica"
+    ],
+    "texto": "120. Treballarem per al reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern."
+   }
+  ]
+ },
+ {
+  "eje": "eje-santa-sede",
+  "pregunta": "¿Qué hacer con los acuerdos con la Santa Sede?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Denunciarlos o derogarlos"
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlos"
+   }
+  ],
+  "n": 1,
+  "palabras": 29,
+  "candidatos": [
+   {
+    "id": "arames-0138",
+    "partido": "arames",
+    "titular": "Revisar los Acuerdos de 1979 con la Santa Sede y otras confesiones",
+    "marca_actual": [],
+    "texto": "137. Revisarem els Acords de 1979 amb la Santa Seu, i també amb els de les altres confessions religioses, amb inclusió de la legislació de privilegi que se’n deriva."
+   }
+  ]
+ },
+ {
+  "eje": "eje-voto16",
+  "pregunta": "¿Votar a los 16 años?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí"
+   },
+   {
+    "id": "no",
+    "nombre": "No"
+   }
+  ],
+  "n": 1,
+  "palabras": 22,
+  "candidatos": [
+   {
+    "id": "arames-0104",
+    "partido": "arames",
+    "titular": "Derecho a votar y a ser elegido desde los 16 años",
+    "marca_actual": [
+     "si"
+    ],
+    "texto": "103. Impulsarem una reforma de la Llei electoral que garanteixi el dret al sufragi actiu i passiu a partir dels 16 anys."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mordaza",
+  "pregunta": "¿Qué hacer con la Ley de Seguridad Ciudadana («ley mordaza»)?",
+  "posiciones": [
+   {
+    "id": "derogar-sustituir",
+    "nombre": "Derogarla o sustituirla"
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla o reforzarla"
+   }
+  ],
+  "n": 1,
+  "palabras": 21,
+  "candidatos": [
+   {
+    "id": "arames-0136",
+    "partido": "arames",
+    "titular": "Derogar la ley mordaza y democratizar los cuerpos policiales y la justicia",
+    "marca_actual": [
+     "derogar-sustituir"
+    ],
+    "texto": "135. Derogarem la Llei mordassa i impulsarem mesures per la democratització real de les estructures de l’Estat: cossos policials i justícia."
+   }
+  ]
+ },
+ {
+  "eje": "eje-eutanasia",
+  "pregunta": "¿Eutanasia o cuidados paliativos?",
+  "posiciones": [
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla o garantizarla"
+   },
+   {
+    "id": "derogar",
+    "nombre": "Poner el acento en los cuidados paliativos"
+   }
+  ],
+  "n": 1,
+  "palabras": 20,
+  "candidatos": [
+   {
+    "id": "arames-0100",
+    "partido": "arames",
+    "titular": "Blindar en la Constitución la ley de salud sexual y el aborto",
+    "marca_actual": [],
+    "texto": "99. Promourem el blindatge constitucional de la Llei de salut sexual i reproductiva i de la interrupció voluntària de l’embaràs."
+   }
+  ]
+ },
+ {
+  "eje": "eje-jubilacion",
+  "pregunta": "¿Qué hacer con la edad de jubilación?",
+  "posiciones": [
+   {
+    "id": "adelantar",
+    "nombre": "Adelantarla o flexibilizarla a la baja"
+   },
+   {
+    "id": "mantener-retrasar",
+    "nombre": "Mantenerla o incentivar retrasarla"
+   }
+  ],
+  "n": 1,
+  "palabras": 14,
+  "candidatos": [
+   {
+    "id": "arames-0017",
+    "partido": "arames",
+    "titular": "Jubilación anticipada sin penalización para las camareras de piso (kellys)",
+    "marca_actual": [
+     "adelantar"
+    ],
+    "texto": "16. Aprovarem la jubilació anticipada per a les cambreres de pis (kellys) sense penalització."
+   }
+  ]
+ },
+ {
+  "eje": "eje-listas",
+  "pregunta": "¿Listas electorales abiertas?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, listas abiertas o desbloqueadas"
+   },
+   {
+    "id": "no",
+    "nombre": "Mantener las listas cerradas"
+   }
+  ],
+  "n": 1,
+  "palabras": 13,
+  "candidatos": [
+   {
+    "id": "upn-pp-0028",
+    "partido": "upn-pp",
+    "titular": "Menos trámites para desbloquear 20.000 viviendas protegidas en Navarra",
+    "marca_actual": [],
+    "texto": "- Menos trámites para desbloquear las 20.000 viviendas protegidas que esperan en Navarra."
+   }
+  ]
+ },
+ {
+  "eje": "eje-nuclear",
+  "pregunta": "¿Qué hacer con las centrales nucleares?",
+  "posiciones": [
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlas o alargar su vida"
+   },
+   {
+    "id": "cerrar",
+    "nombre": "Cerrarlas según el calendario"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-cgpj",
+  "pregunta": "¿Quién elige a los vocales judiciales del CGPJ?",
+  "posiciones": [
+   {
+    "id": "jueces",
+    "nombre": "Que los jueces elijan a los vocales judiciales"
+   },
+   {
+    "id": "parlamento",
+    "nombre": "Mantener la elección parlamentaria"
+   },
+   {
+    "id": "ciudadania",
+    "nombre": "Que los elija la ciudadanía por votación"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-amnistia",
+  "pregunta": "¿Qué hacer con la Ley de Amnistía?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla o anularla"
+   },
+   {
+    "id": "defender",
+    "nombre": "Defenderla"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-sedicion",
+  "pregunta": "¿Recuperar el delito de sedición?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, recuperarlo o endurecer esos delitos"
+   },
+   {
+    "id": "no",
+    "nombre": "No, o despenalizar delitos de opinión"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-burka",
+  "pregunta": "¿Prohibir el burka y el niqab en espacios públicos?",
+  "posiciones": [
+   {
+    "id": "si",
+    "nombre": "Sí, prohibirlos"
+   },
+   {
+    "id": "no",
+    "nombre": "No"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-prostitucion",
+  "pregunta": "¿Qué hacer con la prostitución?",
+  "posiciones": [
+   {
+    "id": "abolir",
+    "nombre": "Abolirla"
+   },
+   {
+    "id": "derechos",
+    "nombre": "Reconocer derechos a quienes la ejercen"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-lomloe",
+  "pregunta": "¿Qué hacer con la ley educativa vigente (LOMLOE)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla o sustituirla"
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla o desarrollarla"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-mercosur",
+  "pregunta": "¿Qué hacer con el acuerdo UE-Mercosur?",
+  "posiciones": [
+   {
+    "id": "rechazar",
+    "nombre": "Rechazarlo o exigir cláusulas espejo"
+   },
+   {
+    "id": "apoyar",
+    "nombre": "Apoyarlo"
+   },
+   {
+    "id": "salvaguardas",
+    "nombre": "Aplicarlo con salvaguardas y control"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ppr",
+  "pregunta": "¿Qué hacer con la prisión permanente revisable?",
+  "posiciones": [
+   {
+    "id": "mantener-ampliar",
+    "nombre": "Mantenerla o ampliarla"
+   },
+   {
+    "id": "derogar",
+    "nombre": "Derogarla"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-gestacion",
+  "pregunta": "¿Qué hacer con la gestación subrogada?",
+  "posiciones": [
+   {
+    "id": "prohibir",
+    "nombre": "Prohibirla y perseguirla"
+   },
+   {
+    "id": "regular",
+    "nombre": "Regularla"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-cie",
+  "pregunta": "¿Qué hacer con los CIE (centros de internamiento de extranjeros)?",
+  "posiciones": [
+   {
+    "id": "cerrar",
+    "nombre": "Cerrarlos"
+   },
+   {
+    "id": "mantener-ampliar",
+    "nombre": "Mantenerlos o ampliarlos"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-cannabis",
+  "pregunta": "¿Regular el cannabis?",
+  "posiciones": [
+   {
+    "id": "uso-adulto",
+    "nombre": "Legalizar o regular el uso adulto"
+   },
+   {
+    "id": "medicinal",
+    "nombre": "Regular el uso medicinal"
+   },
+   {
+    "id": "prohibir",
+    "nombre": "Mantener la prohibición"
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ }
+]

@@ -1,0 +1,2097 @@
+@@@ titulo:erc
+@s
+Defensa Catalunya!
+@@@ ruta:erc:1
+@s
+Presentació
+@@@ ruta:erc:2
+@s
+I. Compromís en defensa de Catalunya
+@@@ ruta:erc:3
+@s
+1. Monarquia o república
+@@@ ruta:erc:4
+@s
+República Catalana i democràcia
+@@@ ruta:erc:5
+@s
+a) El règim monàrquic del 78
+@@@ ruta:erc:6
+@s
+b) La República Catalana per a tothom
+@@@ ruta:erc:7
+@s
+Una oportunitat de canvi
+@@@ ruta:erc:8
+@s
+c) Mentrestant, en defensa de Catalunya al Congrés i Senat
+@@@ ruta:erc:9
+@s
+L’Europa i el món dels pobles i els drets
+@@@ ruta:erc:10
+@s
+a) La Unió Europea, un projecte en construcció
+@@@ ruta:erc:11
+@s
+b) Una República europea implicada en la governança global
+@@@ ruta:erc:12
+@s
+2. Repressió o llibertat
+@@@ ruta:erc:13
+@s
+Drets
+@@@ ruta:erc:14
+@s
+a) Un estat repressor i amb deficiències democràtiques
+@@@ ruta:erc:15
+@s
+b) Una República Catalana basada en els valors de la igualtat i la llibertat
+@@@ ruta:erc:16
+@s
+c) Mentrestant, en defensa de Catalunya al Congrés i al Senat:
+@@@ ruta:erc:17
+@s
+Antifeixisme
+@@@ ruta:erc:18
+@s
+a) L’amenaça de l’extrema dreta i el retrocés de drets i llibertats
+@@@ ruta:erc:19
+@s
+b) Una República oberta, inclusiva i diversa, lliure de feixisme i populisme
+@@@ ruta:erc:20
+@s
+c) Mentrestant, en defensa de Catalunya al Congrés i Senat:
+@@@ ruta:erc:21
+@s
+Justícia
+@@@ ruta:erc:22
+@s
+a) Una justícia de part subordinada als poders fàctics
+@@@ ruta:erc:23
+@s
+Un Poder Judicial polititzat, tendenciós i caducat
+@@@ ruta:erc:24
+@s
+Discrecionalitat i desproporcionalitat judicial
+@@@ ruta:erc:25
+@s
+b) Una justícia independent garantia dels drets i llibertats de tothom
+@@@ ruta:erc:26
+@s
+Administracions públiques
+@@@ ruta:erc:27
+@s
+a) Una administració sobredimensionada i burocratitzada
+@@@ ruta:erc:28
+@s
+Corrupció estructural i institucionalitzada
+@@@ ruta:erc:29
+@s
+b) Una administració pública republicana: propera, eficient i transparent
+@@@ ruta:erc:30
+@s
+Seguretat ciutadana
+@@@ ruta:erc:31
+@s
+a) Una policia concebuda com a cos de repressió
+@@@ ruta:erc:32
+@s
+Les clavegueres de l’Estat
+@@@ ruta:erc:33
+@s
+b) Un model de seguretat integral al servei de la ciutadania
+@@@ ruta:erc:34
+@s
+Cooperació
+@@@ ruta:erc:35
+@s
+a) Despesa militar i exportació d’armes
+@@@ ruta:erc:36
+@s
+Indústria armamentística
+@@@ ruta:erc:37
+@s
+b) Una República solidària compromesa amb la pau i els drets humans
+@@@ ruta:erc:38
+@s
+Laïcitat
+@@@ ruta:erc:39
+@s
+a) Un Estat confessional hereu del nacionalcatolicisme
+@@@ ruta:erc:40
+@s
+b) Una República laica amb llibertat de consciència
+@@@ ruta:erc:41
+@s
+Memòria
+@@@ ruta:erc:42
+@s
+a) El model espanyol d’impunitat i la tímida recuperació de la memòria
+@@@ ruta:erc:43
+@s
+b) Una República amb memòria democràtica
+@@@ ruta:erc:44
+@s
+c) Mentrestant, en defesa de Catalunya al Congrés i Senat
+@@@ ruta:erc:45
+@s
+3. Discriminació o igualtat
+@@@ ruta:erc:46
+@s
+Ciutadania
+@@@ ruta:erc:47
+@s
+a) Les persones estrangeres tractades com a mercaderia
+@@@ ruta:erc:48
+@s
+b) Una República cohesionadora que vetlli pels drets humans
+@@@ ruta:erc:49
+@s
+Política migratòria i fronteres
+@@@ ruta:erc:50
+@s
+Infants i adolescents migrants sense referents familiars
+@@@ ruta:erc:51
+@s
+Perspectiva de gènere i Drets de les dones migrants
+@@@ ruta:erc:52
+@s
+Dret d’asil
+@@@ ruta:erc:53
+@s
+Drets humans
+@@@ ruta:erc:54
+@s
+Identificacions policials per perfil racial
+@@@ ruta:erc:55
+@s
+Regularització de treball i residència
+@@@ ruta:erc:56
+@s
+Empadronament:
+@@@ ruta:erc:57
+@s
+Dret al vot i participació política
+@@@ ruta:erc:58
+@s
+Igualtat de tracte i no discriminació
+@@@ ruta:erc:59
+@s
+Accés a la justícia. Denúncia segura
+@@@ ruta:erc:60
+@s
+Treball
+@@@ ruta:erc:61
+@s
+Habitatge
+@@@ ruta:erc:62
+@s
+Salut
+@@@ ruta:erc:63
+@s
+Feminismes
+@@@ ruta:erc:64
+@s
+a) Un Estat amb una visió de gènere obsoleta i de masclisme blanquejat
+@@@ ruta:erc:65
+@s
+b) Una República feminista amb justícia de gènere
+@@@ ruta:erc:66
+@s
+Famílies i infància
+@@@ ruta:erc:67
+@s
+LGTBI
+@@@ ruta:erc:68
+@s
+a) Un Estat “progre” que deixa gent enrere
+@@@ ruta:erc:69
+@s
+b) Una República que garanteixi la diversitat afectiva i sexual i la identitat i expressió de gènere
+@@@ ruta:erc:70
+@s
+Joventut
+@@@ ruta:erc:71
+@s
+a) Un Estat que ignora el jovent
+@@@ ruta:erc:72
+@s
+b) El jovent ferm que avança cap a la República
+@@@ ruta:erc:73
+@s
+c) Mentrestant, en defensa de Catalunya al Congrés i al Senat
+@@@ ruta:erc:74
+@s
+4. Desigualtat o justícia social
+@@@ ruta:erc:75
+@s
+Drets socials
+@@@ ruta:erc:76
+@s
+a) Un Estat que accentua les desigualtats
+@@@ ruta:erc:77
+@s
+Una fiscalitat per a les elits
+@@@ ruta:erc:78
+@s
+Infrafinançament en dependència
+@@@ ruta:erc:79
+@s
+Despesa militar vers despesa social
+@@@ ruta:erc:80
+@s
+Boicot a les mesures socials
+@@@ ruta:erc:81
+@s
+b) Una República de benestar que redistribueixi la riquesa, garanteixi els drets socials i valori les cures
+@@@ ruta:erc:82
+@s
+Infància i adolescència
+@@@ ruta:erc:83
+@s
+a) L’infrafinançament del sistema públic de salut
+@@@ ruta:erc:84
+@s
+b) Un sistema públic de salut i social per al país sencer
+@@@ ruta:erc:85
+@s
+Esports
+@@@ ruta:erc:86
+@s
+a) La mala utilització de l’esport per a la projecció espanyola
+@@@ ruta:erc:87
+@s
+b) L’esport per a una societat saludable, cívica i cohesionada
+@@@ ruta:erc:88
+@s
+Seleccions esportives
+@@@ ruta:erc:89
+@s
+Llengua catalana
+@@@ ruta:erc:90
+@s
+Àmbit competencial
+@@@ ruta:erc:91
+@s
+Tracte fiscal a l’activitat física i esportiva
+@@@ ruta:erc:92
+@s
+Finançament
+@@@ ruta:erc:93
+@s
+5. Dèficit o prosperitat
+@@@ ruta:erc:94
+@s
+Economia
+@@@ ruta:erc:95
+@s
+a) La perpetuació del dèficit fiscal als Països Catalans
+@@@ ruta:erc:96
+@s
+b) Una República emprenedora de prosperitat compartida
+@@@ ruta:erc:97
+@s
+Una economia per a fer front a la dreta i l’extrema dreta
+@@@ ruta:erc:98
+@s
+1) Una consolidació pressupostària diferent a la d’una dècada enrere
+@@@ ruta:erc:99
+@s
+2) Una dècada clau per a la transició energètica
+@@@ ruta:erc:100
+@s
+3) Mantenir la despesa necessària per a la cohesió social
+@@@ ruta:erc:101
+@s
+4) Una nova distribució del marge de dèficit
+@@@ ruta:erc:102
+@s
+5) Garantir els ingressos necessaris per a l’estat del benestar i la cohesió social
+@@@ ruta:erc:103
+@s
+a) Una reforma fiscal integra que garanteixi una distribució justa de la riquesa
+@@@ ruta:erc:104
+@s
+b) Acabar amb la discriminació de les rendes dels treball vers les rendes del capital
+@@@ ruta:erc:105
+@s
+c) Consolidar de forma permanent les figures temporals d’impostos sobre els beneficis extraordinaris de la banca i les energètiques
+@@@ ruta:erc:106
+@s
+d) Millorar el funcionament de l’impost a les grans fortunes
+@@@ ruta:erc:107
+@s
+e) Lluitar contra el frau i elusió fiscal de les grans empreses i fortunes.
+@@@ ruta:erc:108
+@s
+6) Garantir una distribució justa del poder econòmic
+@@@ ruta:erc:109
+@s
+Agricultura, ramaderia, silvicultura i pesca
+@@@ ruta:erc:110
+@s
+a) El despoblament rural i el desequilibri de preus
+@@@ ruta:erc:111
+@s
+b) Un sector agrari i pesquer sostenible per a una alimentació de proximitat, de qualitat i saludable
+@@@ ruta:erc:112
+@s
+Empresa
+@@@ ruta:erc:113
+@s
+a) Privilegis de l’IBEX 35 davant les pimes
+@@@ ruta:erc:114
+@s
+Indústria, emergència climàtica i futur
+@@@ ruta:erc:115
+@s
+b) L’empresa, motor d’una economia productiva, innovadora, circular i socialment responsable
+@@@ ruta:erc:116
+@s
+Consum
+@@@ ruta:erc:117
+@s
+a) Blindatge de competències en polítiques de consum
+@@@ ruta:erc:118
+@s
+b) Un mercat més democràtic i conscient
+@@@ ruta:erc:119
+@s
+Comerç
+@@@ ruta:erc:120
+@s
+a) La invasió competencial en matèria de comerç
+@@@ ruta:erc:121
+@s
+b) Un model comercial equilibrat i connectat
+@@@ ruta:erc:122
+@s
+Turisme
+@@@ ruta:erc:123
+@s
+a) El monocultiu del turisme
+@@@ ruta:erc:124
+@s
+b) Un turisme sostenible i equilibrat
+@@@ ruta:erc:125
+@s
+Recerca
+@@@ ruta:erc:126
+@s
+a) R+D+I civil vers R+D+I militar
+@@@ ruta:erc:127
+@s
+b) La recerca i la transferència de coneixement com a oportunitat generadora de futur
+@@@ ruta:erc:128
+@s
+Societat digital
+@@@ ruta:erc:129
+@s
+a) Un Estat que espia amb Pegasus
+@@@ ruta:erc:130
+@s
+b) La innovació tecnològica al servei de la ciutadania
+@@@ ruta:erc:131
+@s
+6. Precarietat o treball digne
+@@@ ruta:erc:132
+@s
+Treball i autònoms
+@@@ ruta:erc:133
+@s
+a) Un sistema precaritzador que no compleix els compromisos
+@@@ ruta:erc:134
+@s
+La no reforma laboral
+@@@ ruta:erc:135
+@s
+b) Una República amb treball i salari dignes
+@@@ ruta:erc:136
+@s
+Treball digne
+@@@ ruta:erc:137
+@s
+Salari digne
+@@@ ruta:erc:138
+@s
+Treball autònom
+@@@ ruta:erc:139
+@s
+Sindical
+@@@ ruta:erc:140
+@s
+Economia social i solidària
+@@@ ruta:erc:141
+@s
+a) La superposició de crisis
+@@@ ruta:erc:142
+@s
+b) Economia democràtica, plural i justa
+@@@ ruta:erc:143
+@s
+Pensions
+@@@ ruta:erc:144
+@s
+a) Un Estat que saqueja la caixa de la Seguretat Social
+@@@ ruta:erc:145
+@s
+b) Un sistema de pensions sostenibles i equiparades amb el nivell de vida
+@@@ ruta:erc:146
+@s
+6. Especulació o sostenibilitat
+@@@ ruta:erc:147
+@s
+Medi ambient
+@@@ ruta:erc:148
+@s
+a) La desprotecció del medi ambient
+@@@ ruta:erc:149
+@s
+Destrucció de la costa dels Països Catalans
+@@@ ruta:erc:150
+@s
+b) Una República sostenible que afronti l’emergència climàtica
+@@@ ruta:erc:151
+@s
+Emergència climàtica
+@@@ ruta:erc:152
+@s
+Mobilitat sostenible
+@@@ ruta:erc:153
+@s
+Residu zero
+@@@ ruta:erc:154
+@s
+Protecció dels ecosistemes
+@@@ ruta:erc:155
+@s
+Gestió de l’aigua i lluita contra la sequera
+@@@ ruta:erc:156
+@s
+Energia
+@@@ ruta:erc:157
+@s
+a) L’oligarquia de les elèctriques
+@@@ ruta:erc:158
+@s
+b) Una energia 100% renovable, democràtica i de proximitat
+@@@ ruta:erc:159
+@s
+Drets animals
+@@@ ruta:erc:160
+@s
+a) Un Estat que no defensa el animals
+@@@ ruta:erc:161
+@s
+b) Una República per a tots els animals
+@@@ ruta:erc:162
+@s
+Territori
+@@@ ruta:erc:163
+@s
+a) Unes infrastructures ineficients i subsidiàries
+@@@ ruta:erc:164
+@s
+Una xarxa ferroviària ineficient
+@@@ ruta:erc:165
+@s
+El model subsidiari dels aeroports
+@@@ ruta:erc:166
+@s
+El control estatal dels ports
+@@@ ruta:erc:167
+@s
+La xarxa viària radial
+@@@ ruta:erc:168
+@s
+b) Un territori equilibrat i ben connectat
+@@@ ruta:erc:169
+@s
+Transport públic
+@@@ ruta:erc:170
+@s
+Ports i aeroports
+@@@ ruta:erc:171
+@s
+Xarxa viària
+@@@ ruta:erc:172
+@s
+Rodalies
+@@@ ruta:erc:173
+@s
+Xarxa ferroviària
+@@@ ruta:erc:174
+@s
+a) L’especulació del preu de l’habitatge
+@@@ ruta:erc:175
+@s
+b) Una República que garanteixi el dret d’accés a un habitatge digne
+@@@ ruta:erc:176
+@s
+7. Uniformitat o diversitat
+@@@ ruta:erc:177
+@s
+Cultura
+@@@ ruta:erc:178
+@s
+a) Negació de la realitat plurinacional i pluricultural de l’Estat
+@@@ ruta:erc:179
+@s
+b) Una República creativa que inverteixi en cultura
+@@@ ruta:erc:180
+@s
+Política lingüística
+@@@ ruta:erc:181
+@s
+a) Supremacia del castellà i al·lèrgia a la diversitat lingüística
+@@@ ruta:erc:182
+@s
+b) El català, llengua cohesionadora d’una societat plurilingüe
+@@@ ruta:erc:183
+@s
+Comunicació audiovisual
+@@@ ruta:erc:184
+@s
+a) Atac a l’espai català de mitjans de comunicació
+@@@ ruta:erc:185
+@s
+b) Un espai de comunicació per a una ciutadania lliure i informada
+@@@ ruta:erc:186
+@s
+Educació
+@@@ ruta:erc:187
+@s
+a) Els continus atacs al model d’escola catalana
+@@@ ruta:erc:188
+@s
+b) Una República educadora amb equitat i valors compartits
+@@@ ruta:erc:189
+@s
+Universitats
+@@@ ruta:erc:190
+@s
+a) L’ofec centralista que immobilitza la universitat
+@@@ ruta:erc:191
+@s
+b) Una universitat capdavantera per a una República avançada
+@@@ titulo:junts
+@s
+Programa electoral. Per Catalunya.
+@@@ ruta:junts:1
+@s
+Per Catalunya.
+@@@ ruta:junts:2
+@s
+A què respon el nostre programa electoral? Què està en joc en aquestes eleccions?
+@@@ ruta:junts:3
+@s
+Ja n’hi ha prou
+@@@ ruta:junts:4
+@s
+La coalició
+@@@ ruta:junts:5
+@s
+La candidatura
+@@@ ruta:junts:6
+@s
+1. Per recuperar els nostres drets polítics i llibertats
+@@@ ruta:junts:7
+@s
+a. Perquè ja n’hi ha prou.
+@@@ ruta:junts:8
+@s
+i. Vulneració de drets fonamentals dels catalans.
+@@@ ruta:junts:9
+@s
+Antecedents
+@@@ ruta:junts:10
+@s
+Estratègia general
+@@@ ruta:junts:11
+@s
+Estratègia a les Corts Generals
+@@@ ruta:junts:12
+@s
+ii. Diferents governs, els mateixos greuges.
+@@@ ruta:junts:13
+@s
+Memorial actualitzat de greuges en diferents àmbits i sectors
+@@@ ruta:junts:14
+@s
+1. Infraestructures
+@@@ ruta:junts:15
+@s
+2. Economia productiva
+@@@ ruta:junts:16
+@s
+3. Polítiques socials i d’ocupació
+@@@ ruta:junts:17
+@s
+4. Ensenyament
+@@@ ruta:junts:18
+@s
+5. Salut
+@@@ ruta:junts:19
+@s
+6. Justícia i seguretat
+@@@ ruta:junts:20
+@s
+7. Cultura, llengua i esport
+@@@ ruta:junts:21
+@s
+8. Acció exterior
+@@@ ruta:junts:22
+@s
+iii. Pèrdua d’autogovern i vulneracions competencials
+@@@ ruta:junts:23
+@s
+Alguns projectes de llei aprovats amb afectació competencial aquesta passada legislatura
+@@@ ruta:junts:24
+@s
+b. Perquè cal fer front a la repressió politicojudicial i impulsar una regeneració democràtica
+@@@ ruta:junts:25
+@s
+Acció política i denúncia
+@@@ ruta:junts:26
+@s
+Prendre la iniciativa
+@@@ ruta:junts:27
+@s
+c. Perquè cal perseverar en l’acció exterior
+@@@ ruta:junts:28
+@s
+Catalunya i la Unió Europea
+@@@ ruta:junts:29
+@s
+Catalunya i l’acció exterior
+@@@ ruta:junts:30
+@s
+2. Per fer respectar els nostres drets econòmics i fiscals
+@@@ ruta:junts:31
+@s
+a. Dèficit fiscal i de finançament estructurals
+@@@ ruta:junts:32
+@s
+i. Dèficit fiscal
+@@@ ruta:junts:33
+@s
+ii. Infrafinançament injust de Catalunya
+@@@ ruta:junts:34
+@s
+iii. La trampa del FLA
+@@@ ruta:junts:35
+@s
+b. Dèficit estructural d’inversions
+@@@ ruta:junts:36
+@s
+i. Incompliment d’execució d’inversions
+@@@ ruta:junts:37
+@s
+ii. Baix pes de la inversió de l’Estat a Catalunya
+@@@ ruta:junts:38
+@s
+Augmentar la inversió efectiva de l’Estat a Catalunya
+@@@ ruta:junts:39
+@s
+iii. Impagament disposició addicional tercera de l’EAC
+@@@ ruta:junts:40
+@s
+c. Dèficit d’infraestructures
+@@@ ruta:junts:41
+@s
+i. Aeroports
+@@@ ruta:junts:42
+@s
+ii. Ferrocarrils
+@@@ ruta:junts:43
+@s
+iii. Ports
+@@@ ruta:junts:44
+@s
+iv. Transport
+@@@ ruta:junts:45
+@s
+v. Infraestructures hidràuliques i d’abastament d’aigua
+@@@ ruta:junts:46
+@s
+vi. Xarxa viària
+@@@ ruta:junts:47
+@s
+vii. Tecnologies de la informació i de la comunicació
+@@@ ruta:junts:48
+@s
+Infraestructures TIC
+@@@ ruta:junts:49
+@s
+Serveis de telecomunicacions
+@@@ ruta:junts:50
+@s
+Serveis de plataformes digitals
+@@@ ruta:junts:51
+@s
+Indústria TIC
+@@@ ruta:junts:52
+@s
+Regulació de la intel·ligència artificial
+@@@ ruta:junts:53
+@s
+Ciberseguretat
+@@@ ruta:junts:54
+@s
+Societat digital
+@@@ ruta:junts:55
+@s
+Administració digital
+@@@ ruta:junts:56
+@s
+d. Posar l’economia i l’ocupació al servei de Catalunya
+@@@ ruta:junts:57
+@s
+I. Política econòmica
+@@@ ruta:junts:58
+@s
+ii. Política fiscal. Estimular l’economia, reduir les desigualtats
+@@@ ruta:junts:59
+@s
+iii. Política financera. Al costat de l’economia productiva
+@@@ ruta:junts:60
+@s
+iv. Polítiques d’ocupació i treball autònom
+@@@ ruta:junts:61
+@s
+Polítiques per mantenir i crear llocs de treball, i per millorar-ne la qualitat.
+@@@ ruta:junts:62
+@s
+Impuls al creixement competitiu i sostenible com a base de la creació d’ocupació
+@@@ ruta:junts:63
+@s
+Millorar salaris per dignificar l’ocupació i per ser més competitius
+@@@ ruta:junts:64
+@s
+Augmentar la seguretat i ocupabilitat dels treballadors: formació i acompanyament
+@@@ ruta:junts:65
+@s
+Més recursos per a les polítiques actives d’ocupació
+@@@ ruta:junts:66
+@s
+Millor formació per a l’ocupació
+@@@ ruta:junts:67
+@s
+Reforçar la protecció dels qui perden la feina
+@@@ ruta:junts:68
+@s
+Implementar polítiques actives específiques per a l’ocupació de diversos col·lectius
+@@@ ruta:junts:69
+@s
+Més ocupacions per als joves
+@@@ ruta:junts:70
+@s
+Atenció als treballadors més grans
+@@@ ruta:junts:71
+@s
+Suport a l’emprenedoria i al treball autònom
+@@@ ruta:junts:72
+@s
+Revisió de l’Estatut del treball autònom i de les cotitzacions socials
+@@@ ruta:junts:73
+@s
+Apropar la càrrega administrativa i fiscal a la realitat dels treballadors per compte propi
+@@@ ruta:junts:74
+@s
+Actualitzar la normativa que regula els TRADEs
+@@@ ruta:junts:75
+@s
+Suport a l’emprenedoria, a la solvència i a les segones oportunitats dels autònoms
+@@@ ruta:junts:76
+@s
+Salut en el treball. Prevenció de riscos laborals
+@@@ ruta:junts:77
+@s
+Mutualitats laborals
+@@@ ruta:junts:78
+@s
+Un mercat de treball més inclusiu i socialment responsable
+@@@ ruta:junts:79
+@s
+v. Polítiques sectorials
+@@@ ruta:junts:80
+@s
+1. Agricultura
+@@@ ruta:junts:81
+@s
+2. Comerç
+@@@ ruta:junts:82
+@s
+3. Indústria
+@@@ ruta:junts:83
+@s
+4. Turisme
+@@@ ruta:junts:84
+@s
+5. Competitivitat empresarial
+@@@ ruta:junts:85
+@s
+6. Defensa de la micro, petita i mitjana empresa i dels emprenedors
+@@@ ruta:junts:86
+@s
+7. Model energètic
+@@@ ruta:junts:87
+@s
+Polítiques d’estalvi, eficiència energètica i baixes emissions
+@@@ ruta:junts:88
+@s
+Augmentar l’ús de les fonts d’energia renovables, fonamentalment les autòctones
+@@@ ruta:junts:89
+@s
+Potenciar una mobilitat sostenible i el vehicle elèctric
+@@@ ruta:junts:90
+@s
+Democratització de l’energia, participació social en el nou model energètic i lluita contra la pobresa energètica
+@@@ ruta:junts:91
+@s
+Decisió sobre política energètica
+@@@ ruta:junts:92
+@s
+Mix elèctric i al tancament de les nuclears
+@@@ ruta:junts:93
+@s
+Subhasta elèctrica
+@@@ ruta:junts:94
+@s
+3. Per fer créixer els nostres drets socials, culturals i mediambientals
+@@@ ruta:junts:95
+@s
+A. Drets i polítiques socials
+@@@ ruta:junts:96
+@s
+i. Pobresa, inclusió social i treball digne
+@@@ ruta:junts:97
+@s
+ii. Suport a les famílies amb nens
+@@@ ruta:junts:98
+@s
+iii. Polítiques d’habitatge social
+@@@ ruta:junts:99
+@s
+iv. Polítiques per als joves
+@@@ ruta:junts:100
+@s
+Formació
+@@@ ruta:junts:101
+@s
+Accés a l’habitatge i polítiques d’emancipació
+@@@ ruta:junts:102
+@s
+Accés a l’ocupació
+@@@ ruta:junts:103
+@s
+Salut
+@@@ ruta:junts:104
+@s
+Drets
+@@@ ruta:junts:105
+@s
+v. Pensions
+@@@ ruta:junts:106
+@s
+vi. Gent gran i persones en situació de dependència
+@@@ ruta:junts:107
+@s
+vii. Persones amb discapacitat
+@@@ ruta:junts:108
+@s
+viii. Cooperació amb la iniciativa social del tercer sector i el voluntariat
+@@@ ruta:junts:109
+@s
+ix. Cooperació al desenvolupament
+@@@ ruta:junts:110
+@s
+x. Fluxos migratoris i acollida de refugiats
+@@@ ruta:junts:111
+@s
+xi. Salut
+@@@ ruta:junts:112
+@s
+xii. Igualtat
+@@@ ruta:junts:113
+@s
+Igualtat de gènere i lluita contra la violència masclista
+@@@ ruta:junts:114
+@s
+Igualtat amb el col·lectiu LGTBI i altres col·lectius discriminats
+@@@ ruta:junts:115
+@s
+xiii. Ensenyament
+@@@ ruta:junts:116
+@s
+Defensem el model educatiu propi de Catalunya
+@@@ ruta:junts:117
+@s
+Els reptes del sistema universitari i de recerca de Catalunya
+@@@ ruta:junts:118
+@s
+xiv. Una administració pública al servei del ciutadà
+@@@ ruta:junts:119
+@s
+Administracions locals
+@@@ ruta:junts:120
+@s
+Govern obert
+@@@ ruta:junts:121
+@s
+xv. Una Administració de justícia al servei del ciutadà.
+@@@ ruta:junts:122
+@s
+1. El finançament de la justícia
+@@@ ruta:junts:123
+@s
+2. El català a la justícia
+@@@ ruta:junts:124
+@s
+3. La defensa de les competències de la Generalitat de Catalunya en matèria de justícia, compliment de l’Estatut
+@@@ ruta:junts:125
+@s
+4. Justícia eficient i àgil al servei de la ciutadania i respectuosa amb els drets dels professionals
+@@@ ruta:junts:126
+@s
+5. Propostes de millora en els àmbits processal i penal
+@@@ ruta:junts:127
+@s
+6. Àmbit del dret, les entitats jurídiques i la mediació
+@@@ ruta:junts:128
+@s
+7. Memòria democràtica
+@@@ ruta:junts:129
+@s
+8. Altres
+@@@ ruta:junts:130
+@s
+Secretaris i interventors
+@@@ ruta:junts:131
+@s
+xvi. Seguretat i defensa
+@@@ ruta:junts:132
+@s
+Àrea de Policia i Seguretat Ciutadana
+@@@ ruta:junts:133
+@s
+Actuacions
+@@@ ruta:junts:134
+@s
+Trànsit i seguretat viària
+@@@ ruta:junts:135
+@s
+Emergències, protecció civil i resiliència
+@@@ ruta:junts:136
+@s
+Defensa
+@@@ ruta:junts:137
+@s
+Addicionalment promourem
+@@@ ruta:junts:138
+@s
+xvii. Esport
+@@@ ruta:junts:139
+@s
+B. Drets i polítiques culturals i lingüístiques
+@@@ ruta:junts:140
+@s
+i. Cultura i llengua.
+@@@ ruta:junts:141
+@s
+Llengua.
+@@@ ruta:junts:142
+@s
+El català a Europa
+@@@ ruta:junts:143
+@s
+La disponibilitat lingüística dels serveis i empleats públics estatals
+@@@ ruta:junts:144
+@s
+La llengua als mitjans audiovisuals
+@@@ ruta:junts:145
+@s
+La defensa de la llengua també en les normes i estructures estatals
+@@@ ruta:junts:146
+@s
+Patrimoni
+@@@ ruta:junts:147
+@s
+Equipaments
+@@@ ruta:junts:148
+@s
+Legislació
+@@@ ruta:junts:149
+@s
+Creadors
+@@@ ruta:junts:150
+@s
+ii. Mitjans de comunicació
+@@@ ruta:junts:151
+@s
+C. Drets i polítiques mediambientals i animals
+@@@ ruta:junts:152
+@s
+i. Natura, medi ambient i canvi climàtic
+@@@ ruta:junts:153
+@s
+II. Benestar animal
+@@@ titulo:bng
+@s
+Programa electoral. Eleccións xerais 2023
+@@@ ruta:bng:1
+@s
+0. Introdución
+@@@ ruta:bng:2
+@s
+É o momento!
+@@@ ruta:bng:3
+@s
+A voz da Galiza no Congreso
+@@@ ruta:bng:4
+@s
+Os incumprimentos do Goberno español
+@@@ ruta:bng:5
+@s
+Os dereitos das galegas e galegos, a forza que nos move
+@@@ ruta:bng:6
+@s
+Un contexto político complexo
+@@@ ruta:bng:7
+@s
+Galiza, con máis forza!
+@@@ ruta:bng:8
+@s
+1. Soberanía política para garantir maior benestar social
+@@@ ruta:bng:9
+@s
+2. Máis dereitos para unha maior xustiza social
+@@@ ruta:bng:10
+@s
+Combater a pobreza e promover a inclusión social
+@@@ ruta:bng:11
+@s
+Polo dereito a unha vivenda digna
+@@@ ruta:bng:12
+@s
+Máis dereitos para a clase traballadora
+@@@ ruta:bng:13
+@s
+Na defensa do sistema público de pensións
+@@@ ruta:bng:14
+@s
+Garantir os dereitos das persoas maiores e dependentes
+@@@ ruta:bng:15
+@s
+Ningunha persoa é ilegal
+@@@ ruta:bng:16
+@s
+3. Políticas feministas para avanzar nos dereitos das mulleres
+@@@ ruta:bng:17
+@s
+Vidas libres de violencia machista:
+@@@ ruta:bng:18
+@s
+Promover a igualdade real
+@@@ ruta:bng:19
+@s
+4. A defensa dos dereitos das persoas LGBT
+@@@ ruta:bng:20
+@s
+5. Na defensa da democracia e das liberdades públicas
+@@@ ruta:bng:21
+@s
+6. Por uns servizos públicos de calidade
+@@@ ruta:bng:22
+@s
+Educación
+@@@ ruta:bng:23
+@s
+Sanidade
+@@@ ruta:bng:24
+@s
+7. A economía ao servizo das maiorías sociais
+@@@ ruta:bng:25
+@s
+Por unha nova fiscalidade
+@@@ ruta:bng:26
+@s
+Sector industrial
+@@@ ruta:bng:27
+@s
+Sector Agrogandeiro
+@@@ ruta:bng:28
+@s
+Sector pesqueiro
+@@@ ruta:bng:29
+@s
+Ciencia e investigación
+@@@ ruta:bng:30
+@s
+Xestión directa dos Fondos Europeos de Recuperación e Resiliencia
+@@@ ruta:bng:31
+@s
+8. Por unha transición enerxética xusta
+@@@ ruta:bng:32
+@s
+9. Infraestruturas públicas e ordenación territorial
+@@@ ruta:bng:33
+@s
+Infraestruturas ferroviarias
+@@@ ruta:bng:34
+@s
+Infraestruturas viarias
+@@@ ruta:bng:35
+@s
+Portos e aeroportos
+@@@ ruta:bng:36
+@s
+10. Pola protección do medio e pola biodiversidade
+@@@ ruta:bng:37
+@s
+11. Lingua e cultura
+@@@ ruta:bng:38
+@s
+12. Políticas para a mocidade
+@@@ ruta:bng:39
+@s
+13. Galiza, na vangarda deportiva
+@@@ ruta:bng:40
+@s
+14. Pola paz mundial e pola convivencia dos pobos e das nacións
+@@@ titulo:ecp
+@s
+A favor teu
+@@@ ruta:ecp:1
+@s
+01. Un nou model econòmic a favor de la vida
+@@@ ruta:ecp:2
+@s
+1.1. Introducció
+@@@ ruta:ecp:3
+@s
+1.2. Model econòmic social i sostenible
+@@@ ruta:ecp:4
+@s
+1.2.1 Un model econòmic ambientalment sostenible i socialment just
+@@@ ruta:ecp:5
+@s
+1.2.2. Regular i impulsar un nou model financer que prioritzi l’interès social
+@@@ ruta:ecp:6
+@s
+1.2.3. Crear una banca pública
+@@@ ruta:ecp:7
+@s
+1.2.4. Garantir la sostenibilitat de les polítiques socials i de salut
+@@@ ruta:ecp:8
+@s
+1.3. Teixit econòmic i industrial
+@@@ ruta:ecp:9
+@s
+1.3.1. Impuls a la indústria i la reindustrialització en sectors estratègics i emergents
+@@@ ruta:ecp:10
+@s
+1.3.2. Democratització dels sectors estratègics
+@@@ ruta:ecp:11
+@s
+1.3.3. Preservar i millorar el model comercial propi de Catalunya
+@@@ ruta:ecp:12
+@s
+1.4. Fiscalitat
+@@@ ruta:ecp:13
+@s
+1.4.1. Lluitar contra el frau fiscal i l’economia submergida
+@@@ ruta:ecp:14
+@s
+1.4.2. Una fiscalitat més justa i solidària
+@@@ ruta:ecp:15
+@s
+1.4.3. Impulsar una fiscalitat ambientalment avançada pel canvi de model productiu i de consum
+@@@ ruta:ecp:16
+@s
+1.5. Economia social, solidària i col·laborativa
+@@@ ruta:ecp:17
+@s
+1.5.1. Enfortir l’economia social i solidària per democratitzar l’economia
+@@@ ruta:ecp:18
+@s
+1.5.2. Promoure la innovació i consolidar Catalunya com a referent mundial de l’economia col·laborativa
+@@@ ruta:ecp:19
+@s
+1.5.3. Foment de l’economia digital i col·laborativa
+@@@ ruta:ecp:20
+@s
+1.5.4. Dret d’accés, ús i còpia privada als coneixements i les cultures
+@@@ ruta:ecp:21
+@s
+1.5.5. Ús social i cooperatiu del programari lliure de codi obert i de la gestió de dades obertes
+@@@ ruta:ecp:22
+@s
+1.5.6. Accés universal i la neutralitat de la xarxa
+@@@ ruta:ecp:23
+@s
+1.5.7. Promoure una política tecnològica lliure i descentralitzada
+@@@ ruta:ecp:24
+@s
+1.6. Drets laborals, ocupació i prestacions
+@@@ ruta:ecp:25
+@s
+1.6.1. Impulsar un pla de creació d’ocupació i igualtat d’oportunitats
+@@@ ruta:ecp:26
+@s
+1.6.2. Impulsar un Estatut del Treball del segle XXI per garantir el dret a un treball digne
+@@@ ruta:ecp:27
+@s
+1.6.3. Recuperar el caràcter públic dels serveis d’ocupació i garantir igualtat en l’accés als mateixos
+@@@ ruta:ecp:28
+@s
+1.6.4. Garantir unes relacions laborals en igualtat i lliures de discriminació
+@@@ ruta:ecp:29
+@s
+1.6.5. Garantir els drets laborals de la joventut: per un treball en igualtat d’oportunitats
+@@@ ruta:ecp:30
+@s
+1.6.6. Treballar en condicions d’igualtat i sense discriminació per raó de gènere
+@@@ ruta:ecp:31
+@s
+1.6.7. Protegir les treballadores autònomes avençant en drets
+@@@ ruta:ecp:32
+@s
+1.6.8. Implantar un nou sistema de relacions laborals més democràtiques: participar en l’organització del treball
+@@@ ruta:ecp:33
+@s
+1.6.9. Recuperar la capacitat adquisitiva dels salaris per a reactivar l’economia
+@@@ ruta:ecp:34
+@s
+1.6.10 Millorar el sistema de formació professional per a garantir la igualtat d’oportunitats
+@@@ ruta:ecp:35
+@s
+1.6.11. Aprofundir les reformes al sistema de contractació laboral: ocupació estable i amb més drets
+@@@ ruta:ecp:36
+@s
+1.6.12. Desenvolupar una nova regulació de l’acomiadament més segura i garantista
+@@@ ruta:ecp:37
+@s
+1.6.13. Introduir un sistema de compra pública que potenciï les conductes socialment responsables en l’ocupació
+@@@ ruta:ecp:38
+@s
+1.6.14. Implantar una adequada política de prevenció de riscos laborals, per una ocupació segura i amb drets
+@@@ ruta:ecp:39
+@s
+1.6.15. Reformar la llei de mútues col·laboradores de la seguretat social
+@@@ ruta:ecp:40
+@s
+1.6.16. Potenciar la reindustrialització i la internacionalització: un nou model productiu per una ocupació estable i de qualitat
+@@@ ruta:ecp:41
+@s
+1.6.17. Garantir pensions dignes per tothom
+@@@ ruta:ecp:42
+@s
+1.7. Polítiques del temps i racionalització horària
+@@@ ruta:ecp:43
+@s
+2. Àmbit laboral
+@@@ ruta:ecp:44
+@s
+3. Mesures a nivell transversal
+@@@ ruta:ecp:45
+@s
+02. Un país a favor de la planificació ecològica
+@@@ ruta:ecp:46
+@s
+2.1 Liderar la lluita contra l’emergència climàtica. Per una transició verda i justa
+@@@ ruta:ecp:47
+@s
+2.2. Energia
+@@@ ruta:ecp:48
+@s
+2.2.1. Accelerar la transició energètica cap a un món 100% renovable
+@@@ ruta:ecp:49
+@s
+2.2.2. Apoderar els municipis en el sector de l’energia
+@@@ ruta:ecp:50
+@s
+2.2.3. Impulsar l’estalvi i l’eficiència energètica
+@@@ ruta:ecp:51
+@s
+2.3. Aire
+@@@ ruta:ecp:52
+@s
+2.3.1. Garantir un aire net i sa
+@@@ ruta:ecp:53
+@s
+2.3.2. Lluitar contra la contaminació acústica
+@@@ ruta:ecp:54
+@s
+2.4. Aigua
+@@@ ruta:ecp:55
+@s
+2.4.1. Per una gestió pública, democràtica i no lucrativa de l’aigua
+@@@ ruta:ecp:56
+@s
+2.4.2. Reconèixer l’aigua com un dret humà per impulsarne una política pública forta
+@@@ ruta:ecp:57
+@s
+2.4.3. Lluitar contra la sequera
+@@@ ruta:ecp:58
+@s
+2.4.4. Revisar les mesures de l’Ebre, i la inclusió de mesures similars a altres zones i/o conques en regressió
+@@@ ruta:ecp:59
+@s
+2.5. Residus
+@@@ ruta:ecp:60
+@s
+2.5.1. Impulsar la maximització de la recollida selectiva de la matèria orgànica
+@@@ ruta:ecp:61
+@s
+2.5.2. Promoure la prevenció de residus
+@@@ ruta:ecp:62
+@s
+2.5.3. Comprometre’s amb els objectius de recollida selectiva que marca la UE
+@@@ ruta:ecp:63
+@s
+2.5.4. Medi rural, agricultura i pesca
+@@@ ruta:ecp:64
+@s
+2.5.5. Assegurar la sostenibilitat de les activitats i la qualitat de la vida en el medi rural
+@@@ ruta:ecp:65
+@s
+2.5.6. Afavorir la sobirania alimentària i l’agricultura familiar
+@@@ ruta:ecp:66
+@s
+2.5.7. Promoure la producció agropecuària ecològica i competitiva
+@@@ ruta:ecp:67
+@s
+2.5.8. Potenciar la pesca sostenible i l’activitat del sector pesquer
+@@@ ruta:ecp:68
+@s
+2.5.9. Mobilitat i infraestructures del transport
+@@@ ruta:ecp:69
+@s
+2.5.10. Garantir l’accés universal al transport públic
+@@@ ruta:ecp:70
+@s
+2.6. Ciutats i territoris propers, accessibles i amb serveis públics
+@@@ ruta:ecp:71
+@s
+Territoris dels 30 minuts
+@@@ ruta:ecp:72
+@s
+Ciutats dels 15 minuts
+@@@ ruta:ecp:73
+@s
+2.7. Prioritzar el transport ferroviari
+@@@ ruta:ecp:74
+@s
+2.8. Aplicar una fiscalitat ecològica del transport
+@@@ ruta:ecp:75
+@s
+2.9. La gestió els ports i aeroports
+@@@ ruta:ecp:76
+@s
+2.10. Accelerar l’execució del Corredor Ferroviari Mediterrani
+@@@ ruta:ecp:77
+@s
+2.11. Repensar infraestructures insostenibles
+@@@ ruta:ecp:78
+@s
+2.12. Territori i urbanisme
+@@@ ruta:ecp:79
+@s
+2.13. Posar fi a les agressions al territori
+@@@ ruta:ecp:80
+@s
+2.14 Convertir les plusvàlues generades per l’acció pública en un bé comú
+@@@ ruta:ecp:81
+@s
+2.15 Rehabilitació residencial i renovació urbana
+@@@ ruta:ecp:82
+@s
+2.16. Reforma de la llei de costes
+@@@ ruta:ecp:83
+@s
+2.17. Biodiversitat
+@@@ ruta:ecp:84
+@s
+2.17.1. Ampliar la xarxa d’espais naturals del conjunt de l’Estat
+@@@ ruta:ecp:85
+@s
+2.18. Defensa dels animals
+@@@ ruta:ecp:86
+@s
+2.18.1 L’Agenda d’un Govern que vetlla pels drets dels animals
+@@@ ruta:ecp:87
+@s
+2.18.2. Per una convivència ecològicament ètica i per la tinença responsable
+@@@ ruta:ecp:88
+@s
+03. A favor d’ampliar drets
+@@@ ruta:ecp:89
+@s
+3.1. Drets i serveis socials
+@@@ ruta:ecp:90
+@s
+3.1.1. Ingressos suficients per a viure
+@@@ ruta:ecp:91
+@s
+3.1.2. Acabar amb els talls de subministraments bàsics i eliminar la pobresa energètica
+@@@ ruta:ecp:92
+@s
+3.1.3. Garantir el dret a l’accés a uns serveis socials públics i de qualitat
+@@@ ruta:ecp:93
+@s
+3.1.4. Del rescat ciutadà a les persones en situació de dependència a la formulació d’una nova Llei de les Cures
+@@@ ruta:ecp:94
+@s
+3.1.5. Garantir el dret a ser infant, erradicar la pobresa infantil
+@@@ ruta:ecp:95
+@s
+3.1.6. Garantir un habitatge estable a les persones sense llar
+@@@ ruta:ecp:96
+@s
+3.1.7. Tercer Sector: defensar l’associacionisme d’acció social i de proximitat
+@@@ ruta:ecp:97
+@s
+3.2. Salut
+@@@ ruta:ecp:98
+@s
+3.2.1. Considerar la salut com un dret fonamental. Un Sistema Nacional de Salut (SNS) integral i amb serveis de titularitat pública i respectant les competències autonòmiques
+@@@ ruta:ecp:99
+@s
+3.2.2. Assegurar uns serveis de salut orientats a la salut de la comunitat: prevenció, promoció i assistència sanitària
+@@@ ruta:ecp:100
+@s
+3.2.3. Millorar la qualitat, l’eficiència, l’equitat i l’avaluació del SNS
+@@@ ruta:ecp:101
+@s
+3.2.4. Garantir la independència del sistema sanitari amb relació a la indústria farmacèutica i biotecnològica. Política pública de medicaments i recerca. Atenció especial a determinants de salut
+@@@ ruta:ecp:102
+@s
+3.2.5. Drets i llibertats individuals en l’àmbit sanitari amb perspectiva de comunitat saludable
+@@@ ruta:ecp:103
+@s
+3.2.6. Garantir els drets i donar resposta a les necessitats i variabilitat en salut de la ciutadania amb la seva participació i codecisió
+@@@ ruta:ecp:104
+@s
+3.3. Habitatge
+@@@ ruta:ecp:105
+@s
+3.3.1. Aturar tots els desnonaments per motius econòmics que puguin conduir a la manca d’habitatge
+@@@ ruta:ecp:106
+@s
+3.3.2. Crear un fons d’habitatge social
+@@@ ruta:ecp:107
+@s
+3.3.3. Declarar el dret a l’habitatge com a dret subjectiu exigible davant l’Administració
+@@@ ruta:ecp:108
+@s
+3.3.4. Prioritzar el lloguer en les promocions públiques d’habitatge
+@@@ ruta:ecp:109
+@s
+3.3.5. Regular i limitar els preus de l’habitatge i del sòl
+@@@ ruta:ecp:110
+@s
+3.3.6 Establir un procediment de segona oportunitat que permeti liquidar el deute hipotecari i, si cal, fer la reducció ordenada de tots els deutes que afecten les persones i famílies
+@@@ ruta:ecp:111
+@s
+3.3.7 Contrarestar les condicions avantatjoses dels fons d’inversió respecte a les persones afectades en la compra de préstecs hipotecaris
+@@@ ruta:ecp:112
+@s
+3.3.8 Aprovar una nova llei d’arrendaments urbans i mesures fiscals que protegeixin les persones arrendatàries i fomenti l’estabilitat en l’habitatge de lloguer
+@@@ ruta:ecp:113
+@s
+3.4. Educació
+@@@ ruta:ecp:114
+@s
+3.4.1. Enfortir un sistema d’educació pública i de qualitat per a tots i totes
+@@@ ruta:ecp:115
+@s
+3.4.2. Fomentar una educació pública inspirada en valors d’interculturalitat, laïcitat, inclusió, diversitat, respecte, civisme, cooperació, solidaritat i feminisme
+@@@ ruta:ecp:116
+@s
+3.4.3. Garantir l’exercici efectiu del dret a l’educació mitjançant la introducció de mesures de compensació econòmica que eliminin la desigualtat de partença
+@@@ ruta:ecp:117
+@s
+3.4.4. Garantir el dret fonamental d’accés a l’educació i de participació en una educació de qualitat per a totes les persones a través de diverses accions
+@@@ ruta:ecp:118
+@s
+3.4.5. Recuperar els criteris pedagògics per dur a terme aquesta planificació, la qual no ha d’estar sustentada per criteris econòmics
+@@@ ruta:ecp:119
+@s
+3.4.6. Fomentar la formació al llarg de la vida, tot millorant els nivells educatius obligatoris, postobligatoris i infantils, així com impulsant la creació de centres per a persones adultes
+@@@ ruta:ecp:120
+@s
+3.4.7. Promoure un sistema educatiu que eduqui en la ciutadania i la construcció d’una societat democràtica i participativa
+@@@ ruta:ecp:121
+@s
+3.4.8. Dignificar i promoure la formació professional com una opció educativa postobligatòria de qualitat i al servei de les necessitats de la ciutadania
+@@@ ruta:ecp:122
+@s
+3.4.9. Un sistema educatiu en millora permanent
+@@@ ruta:ecp:123
+@s
+3.4.10. Impulsar les metodologies actives i participatives
+@@@ ruta:ecp:124
+@s
+3.5. Universitat
+@@@ ruta:ecp:125
+@s
+3.5.1. Incrementar la inversió pública en educació superior, complint amb el fixat a la llei de destinar l’1% del PIB i augmentar progressivament fins al 2% del PIB per equipararnos amb la mitjana europea en un període de 10 anys.
+@@@ ruta:ecp:126
+@s
+3.5.2. Garantir l’accés universal a l’educació universitària amb independència de la situació socioeconòmica i altres vulnerabilitats
+@@@ ruta:ecp:127
+@s
+3.5.3. Universitats públiques per a tothom
+@@@ ruta:ecp:128
+@s
+3.5.4. Eliminar la precarització de l’estudiantat i de les universitats i centres de recerca, millorant les trajectòries personals, des de la docència fins a la investigació o la transferència
+@@@ ruta:ecp:129
+@s
+3.5.5. Avançar en la seva internacionalització i en els intercanvis amb els seus territoris, minimitzant l’impacte de la desigualtat
+@@@ ruta:ecp:130
+@s
+3.5.6. Reformular els criteris d’avaluació de la carrera investigadora
+@@@ ruta:ecp:131
+@s
+3.5.7. Consolidar un pla de mobilitat al llarg de la carrera investigadora
+@@@ ruta:ecp:132
+@s
+3.5.8. Desenvolupar un “Pla estratègic de suport i foment a la investigació i la transferència de coneixement”
+@@@ ruta:ecp:133
+@s
+3.5.9. Dissenyar polítiques científiques més transparents i socialment compromeses
+@@@ ruta:ecp:134
+@s
+3.5.10. Augmentar la inversió pública en R+D+i en ciència i innovació
+@@@ ruta:ecp:135
+@s
+3.6. L’esport com a dret de la ciutadania que participa del benestar, la qualitat de la vida i la salut
+@@@ ruta:ecp:136
+@s
+3.7. Cultura
+@@@ ruta:ecp:137
+@s
+3.7.1. Pacte per la Cultura
+@@@ ruta:ecp:138
+@s
+3.7.1.1. Impuls de reformes legislatives i programes
+@@@ ruta:ecp:139
+@s
+3.7.2. Cultura i Tecnologia
+@@@ ruta:ecp:140
+@s
+3.7.3. Impulsar un nou model de governança de la cultura
+@@@ ruta:ecp:141
+@s
+3.7.4. Impulsar la igualtat de gènere en l’àmbit cultural
+@@@ ruta:ecp:142
+@s
+3.7.5. Educació, cultura i sostenibilitat
+@@@ ruta:ecp:143
+@s
+3.7.5.1. Educació i Cultura
+@@@ ruta:ecp:144
+@s
+3.7.5.2. Cultura i sostenibilitat
+@@@ ruta:ecp:145
+@s
+3.7.6. Cultura i Mitjans de Comunicació
+@@@ ruta:ecp:146
+@s
+3.7.7. Pluriculturalitat de l’Estat espanyol i competències
+@@@ ruta:ecp:147
+@s
+3.8. Llengua catalana i plurilingüisme de l’Estat
+@@@ ruta:ecp:148
+@s
+04. Un país a favor de la igualtat
+@@@ ruta:ecp:149
+@s
+4.1. Un feminisme per a tothom
+@@@ ruta:ecp:150
+@s
+4.2. Governança amb perspectiva de gènere
+@@@ ruta:ecp:151
+@s
+4.2.1. Promoure els drets econòmics de les dones i combatre la feminització de la pobresa
+@@@ ruta:ecp:152
+@s
+4.2.2. Reorganitzar els temps de cures i de treball assalariat per assolir la justícia de gènere i situar la sostenibilitat de la vida al centre
+@@@ ruta:ecp:153
+@s
+4.2.3. Garantir el dret al propi cos, a la salut sexual i reproductiva, i el dret a la salut integral de les persones trans i de les persones que viuen amb VIH/SIDA
+@@@ ruta:ecp:154
+@s
+4.2.4. Lluita contra les violències vers les dones
+@@@ ruta:ecp:155
+@s
+4.2.5. Promoure la diversitat afectiva, sexual i de gènere
+@@@ ruta:ecp:156
+@s
+4.2.6. Lluitar contra la tracta d’éssers humans amb finalitat de prostitució forçada
+@@@ ruta:ecp:157
+@s
+4.3. Joventut
+@@@ ruta:ecp:158
+@s
+4.3.1. Fer front al problema de l’exili econòmic i garantir la mobilitat europea dels i les joves
+@@@ ruta:ecp:159
+@s
+4.3.2. Combatre l’atur i la precarietat juvenil
+@@@ ruta:ecp:160
+@s
+4.3.3. Emancipació juvenil i projectes de vida per als joves
+@@@ ruta:ecp:161
+@s
+4.3.3.1. Habitatge
+@@@ ruta:ecp:162
+@s
+4.3.3.2. Educació
+@@@ ruta:ecp:163
+@s
+4.3.3.3. Salut
+@@@ ruta:ecp:164
+@s
+4.3.3.4. Cultura
+@@@ ruta:ecp:165
+@s
+4.3.3.5. Igualtat
+@@@ ruta:ecp:166
+@s
+4.3.3.6. LGTBI+
+@@@ ruta:ecp:167
+@s
+4.3.4. Fomentar la participació social i política de la joventut
+@@@ ruta:ecp:168
+@s
+4.3.4.1. Participació i democràcia
+@@@ ruta:ecp:169
+@s
+4.4. Gent gran
+@@@ ruta:ecp:170
+@s
+4.4.1. Garantir un envelliment actiu, amb suficiència econòmica i de ple dret
+@@@ ruta:ecp:171
+@s
+4.4.1.1. Potenciar l’envelliment actiu
+@@@ ruta:ecp:172
+@s
+4.5. Migracions i ciutadania
+@@@ ruta:ecp:173
+@s
+4.5.1. Garantir el dret d’accés a la sanitat universal
+@@@ ruta:ecp:174
+@s
+4.5.2. Garantir el dret a vot de les persones residents a l’estranger
+@@@ ruta:ecp:175
+@s
+4.5.3. Garantir el dret a vot de la població immigrant
+@@@ ruta:ecp:176
+@s
+4.5.4. Lluitar contra la tracta de persones
+@@@ ruta:ecp:177
+@s
+4.5.5. Derogar la llei d’estrangeria i facilitar el procés d’obtenció de la nacionalitat
+@@@ ruta:ecp:178
+@s
+4.5.6. Persones refugiades i dret d’asil: garantir els drets de les persones en els corredors humanitaris
+@@@ ruta:ecp:179
+@s
+4.5.7. Impulsar una Llei Integral contra el racisme i la xenofòbia
+@@@ ruta:ecp:180
+@s
+4.6. Diversitat funcional
+@@@ ruta:ecp:181
+@s
+4.6.1. Facilitar la participació política de les persones amb diversitat funcional
+@@@ ruta:ecp:182
+@s
+4.6.2. Llei d’inclusió laboral de persones amb diversitat funcional
+@@@ ruta:ecp:183
+@s
+4.6.3. Accés a la jubilació
+@@@ ruta:ecp:184
+@s
+4.6.4. Lluitar contra l’exclusió i l’estigmatització de les persones amb diversitat funcional
+@@@ ruta:ecp:185
+@s
+4.6.5. Vida independent i accés a l’habitatge
+@@@ ruta:ecp:186
+@s
+4.6.6. Universalització d’atencions a la diversitat funcional
+@@@ ruta:ecp:187
+@s
+05. A favor d’un país plural i democràtic
+@@@ ruta:ecp:188
+@s
+5.1. 23J: Una proposta a favor de Catalunya
+@@@ ruta:ecp:189
+@s
+5.1.1. Un nou pacte territorial entre Catalunya i Espanya assolit a través del diàleg, la negociació i l’acord
+@@@ ruta:ecp:190
+@s
+5.1.2. Cal donar continuïtat a la desjudicialització de la política que han obert els indults i la derogació del delicte de sedició
+@@@ ruta:ecp:191
+@s
+5.1.3. El Reconeixement de l’Espanya Plurinacional
+@@@ ruta:ecp:192
+@s
+5.1.4. La millora de l’autogovern, el blindatge i el creixement del marc competencial
+@@@ ruta:ecp:193
+@s
+5.1.5. Un nou sistema de finançament, just i solidari, amb l’Agència Tributària de Catalunya com a motor d’una veritable hisenda catalana
+@@@ ruta:ecp:194
+@s
+5.1.6. Cal que l’acord sorgit de la negociació entre Catalunya i l’Estat sigui votat per la ciutadania de Catalunya
+@@@ ruta:ecp:195
+@s
+5.2. Radicalitat democràtica
+@@@ ruta:ecp:196
+@s
+5.2.1. Transparència i lluita contra la corrupció
+@@@ ruta:ecp:197
+@s
+5.2.2. Aprovar un codi ètic dels diputats, diputades, senadors i senadores
+@@@ ruta:ecp:198
+@s
+5.2.3. Participació i democràcia directa
+@@@ ruta:ecp:199
+@s
+5.2.3.1. Fomentar la participació ciutadana i el govern obert
+@@@ ruta:ecp:200
+@s
+5.2.3.2. Impulsar els pressupostos participatius
+@@@ ruta:ecp:201
+@s
+5.2.3.3. Promoure la coproducció de polítiques públiques
+@@@ ruta:ecp:202
+@s
+5.2.3.4. Reformar els requisits legals per facilitar l’impuls de la Iniciativa Legislativa Popular (ILP) i habilitar altres mecanismes similars
+@@@ ruta:ecp:203
+@s
+5.2.4. Innovació institucional
+@@@ ruta:ecp:204
+@s
+5.2.4.1. Reformar la llei electoral estatal per millorar la proporcionalitat, la representativitat i la participació
+@@@ ruta:ecp:205
+@s
+5.2.4.2. Ampliar el dret de vot a totes les persones majors de 16 anys i que viuen a Espanya des de fa més de 3 anys
+@@@ ruta:ecp:206
+@s
+5.2.4.3. Implementar el vot electrònic per a eleccions, referèndums i processos participatius
+@@@ ruta:ecp:207
+@s
+5.2.4.4. Democratitzar el Congrés i el Senat amb mesures innovadores
+@@@ ruta:ecp:208
+@s
+5.2.4.5. Promoure mesures d’innovació i transversalitat a les administracions públiques
+@@@ ruta:ecp:209
+@s
+5.2.4.6. Promoure mesures per unes institucions amb equitat de gènere
+@@@ ruta:ecp:210
+@s
+5.2.5. Apoderament
+@@@ ruta:ecp:211
+@s
+5.2.5.1. Posar en valor i donar suport les experiències transformadores d’innovació Social
+@@@ ruta:ecp:212
+@s
+5.2.5.2. Escoltar les reivindicacions dels moviments socials respectant-ne l’autonomia
+@@@ ruta:ecp:213
+@s
+5.2.5.3. Promoure l’associacionisme
+@@@ ruta:ecp:214
+@s
+5.2.5.4. Promoure el desenvolupament de les competències per a la participació en la ciutadania
+@@@ ruta:ecp:215
+@s
+5.2.6. Compromisos extra-institucionals
+@@@ ruta:ecp:216
+@s
+5.2.6.1. Promoure el diàleg constant amb la societat civil i garantir un comportament ètic dels i les nostres representants
+@@@ ruta:ecp:217
+@s
+5.2.6.2. Lluitar per la democràcia a nivell global
+@@@ ruta:ecp:218
+@s
+5.3. Seguretat
+@@@ ruta:ecp:219
+@s
+5.3.1. Derogar els aspectes més lesius de la “llei mordassa”
+@@@ ruta:ecp:220
+@s
+5.3.2. Avançar en la democratització dels cossos policials
+@@@ ruta:ecp:221
+@s
+5.3.3. Crear cossos especials de prevenció, mediació i resolució de conflictes
+@@@ ruta:ecp:222
+@s
+5.3.4. Definir un nou model policial
+@@@ ruta:ecp:223
+@s
+5.3.5. Lluitar contra els delictes d’odi i discriminació
+@@@ ruta:ecp:224
+@s
+5.3.6. Millorar i dotar de recursos els serveis d’emergències i de protecció civil
+@@@ ruta:ecp:225
+@s
+5.3.7. Desenvolupar el Reglament de Seguretat Privada
+@@@ ruta:ecp:226
+@s
+5.4. Justícia
+@@@ ruta:ecp:227
+@s
+5.4.1. Millorar l’organització i el funcionament de l’Administració de Justícia
+@@@ ruta:ecp:228
+@s
+5.4.2. Modificar el Codi Penal i instaurar una política criminal progressista
+@@@ ruta:ecp:229
+@s
+5.4.3. Exigir la immediata implantació del protocol de les Nacions Unides per a la prevenció de la tortura i els maltractaments
+@@@ ruta:ecp:230
+@s
+5.4.4. Impedir la detenció en règim d’aïllament
+@@@ ruta:ecp:231
+@s
+5.4.5. Restablir la jurisdicció universal i afavorir la justícia penal internacional sense limitacions
+@@@ ruta:ecp:232
+@s
+5.4.6. Impulsar la justícia de proximitat
+@@@ ruta:ecp:233
+@s
+5.4.7. Regular íntegrament el cànnabis i el model d’associacions cannàbiques basades en l’autoconsum i sense ànim de lucre
+@@@ ruta:ecp:234
+@s
+5.4.8. Despolititzar la justícia
+@@@ ruta:ecp:235
+@s
+5.4.9. Garantir el bon funcionament del torn d’ofici i la justícia gratuïta
+@@@ ruta:ecp:236
+@s
+5.4.10. Eliminar els Tribunals de Justícia Militar
+@@@ ruta:ecp:237
+@s
+5.4.11. Supressió de l’Audiència Nacional
+@@@ ruta:ecp:238
+@s
+5.4.12. Llei sobre bebès robats
+@@@ ruta:ecp:239
+@s
+5.4.13. Llei sobre el dret a la defensa
+@@@ ruta:ecp:240
+@s
+5.4.14. Revisió i elaboració d’una nova llei d’indult
+@@@ ruta:ecp:241
+@s
+5.5. Dret a la informació
+@@@ ruta:ecp:242
+@s
+5.5.1. Garantir el dret a una informació plural i de qualitat
+@@@ ruta:ecp:243
+@s
+5.5.2. Desgovernamentar RTVE i fer que sigui un servei públic efectiu
+@@@ ruta:ecp:244
+@s
+5.5.3 Impulsar una llei que reguli els drets laborals dels i les professionals de la informació
+@@@ ruta:ecp:245
+@s
+5.5.4. Fomentar i protegir el tercer sector de la comunicació
+@@@ ruta:ecp:246
+@s
+5.5.5. Fer accessible la informació pública als col·lectius minoritaris o amb dificultats de comprensió
+@@@ ruta:ecp:247
+@s
+5.6. Laïcitat
+@@@ ruta:ecp:248
+@s
+5.6.1. Garantir i fer visible la laïcitat de l’Estat
+@@@ ruta:ecp:249
+@s
+5.6.2. Eliminar els beneficis fiscals de les confessions religioses
+@@@ ruta:ecp:250
+@s
+5.6.3. Establir la laïcitat en l’educació
+@@@ ruta:ecp:251
+@s
+5.6.4. Prevenir la intolerància religiosa
+@@@ ruta:ecp:252
+@s
+5.7. Memòria democràtica
+@@@ ruta:ecp:253
+@s
+5.8 Governs locals i organització territorial
+@@@ ruta:ecp:254
+@s
+5.8.1. Defensa del municipalisme i l’autonomia local. Nova llei de governs locals i finançament local
+@@@ ruta:ecp:255
+@s
+5.8.2. Un nou finançament pel món local
+@@@ ruta:ecp:256
+@s
+5.8.3. Desenvolupar una organització territorial pròpia per a Catalunya: les vegueries
+@@@ ruta:ecp:257
+@s
+5.9. Construir una Unió Europea garant dels drets socials, d’una transició ecològica justa i que tingui un rol propi en el món
+@@@ ruta:ecp:258
+@s
+5.10 Una política exterior per un món més just, descarbonitzat, solidari i respectuós dels drets humans
+@@@ titulo:compromis
+@s
+Programa electoral 23J: 12 propostes ×12 ministeris
+@@@ ruta:compromis:1
+@s
+01. Ministeri d’Educació Pública, Formació de Qualitat, Innovació i Ciència
+@@@ ruta:compromis:2
+@s
+02. Ministeri d’Habitatge Digne i Mobilitat Sostenible
+@@@ ruta:compromis:3
+@s
+03. Ministeri d’Indústria Cultural i Societat de la Informació
+@@@ ruta:compromis:4
+@s
+04. Ministeri d'Administracions Properes i Transparents i de Descentralització de l'Estat
+@@@ ruta:compromis:5
+@s
+05. Ministeri de Polítiques Inclusives i Pacte Intergeneracional
+@@@ ruta:compromis:6
+@s
+06. Ministeri d’Economia per a les Persones, Ocupació de Qualitat i Seguretat Social
+@@@ ruta:compromis:7
+@s
+07. Ministeri de Sanitat Universal, Salut i Espors
+@@@ ruta:compromis:8
+@s
+08. Ministeri de Transició Ecològica Justa i Model Energètic
+@@@ ruta:compromis:9
+@s
+09. Ministeri de Justícia Fiscal, Hisenda i Finançament Just
+@@@ ruta:compromis:10
+@s
+10. Ministeri de Justícia, Valors Democràtics i Protecció Ciutadana
+@@@ ruta:compromis:11
+@s
+11. Ministeri d’Igualtat i Drets LGTBI
+@@@ ruta:compromis:12
+@s
+12. Ministeri d’Unió Europea, Relacions Exteriors i Dret a Migrar
+@@@ titulo:eif
+@s
+Programa electoral
+@@@ ruta:eif:1
+@s
+Primera part: desenvolupar la igualtat d’oportunitats
+@@@ ruta:eif:2
+@s
+1- Una feina de qualitat
+@@@ ruta:eif:3
+@s
+2. Educació i sanitat.
+@@@ ruta:eif:4
+@s
+3. Garantir els drets socials
+@@@ ruta:eif:5
+@s
+4. Habitatge.
+@@@ ruta:eif:6
+@s
+5. Cultura.
+@@@ ruta:eif:7
+@s
+6. Joventut
+@@@ ruta:eif:8
+@s
+7. Persones grans
+@@@ ruta:eif:9
+@s
+8. Lluita contra la violència masclista
+@@@ ruta:eif:10
+@s
+9. Política migratòria
+@@@ ruta:eif:11
+@s
+10. Tecnologies de la informació i mitjans de comunicació.
+@@@ ruta:eif:12
+@s
+Segona part: per un model econòmic progressista
+@@@ ruta:eif:13
+@s
+11. Un turisme de qualitat
+@@@ ruta:eif:14
+@s
+12. Defensa del medi ambient
+@@@ ruta:eif:15
+@s
+13. Agricultura i economia
+@@@ ruta:eif:16
+@s
+Tercera part: mesures de seguretat ciutadana i justícia
+@@@ ruta:eif:17
+@s
+14. Justícia
+@@@ ruta:eif:18
+@s
+15. Seguretat ciutadana
+@@@ ruta:eif:19
+@s
+16. Serveis de l’Estat
+@@@ ruta:eif:20
+@s
+Quarta part: mesures d’autogovern i reformes institucionals
+@@@ ruta:eif:21
+@s
+17. Compensacions de la insularitat
+@@@ ruta:eif:22
+@s
+18. Autogovern
+@@@ ruta:eif:23
+@s
+19. Reconeixement de la realitat plurilingüe de l’Estat
+@@@ ruta:eif:24
+@s
+20. Reformes institucionals
+@@@ ruta:eif:25
+@s
+Cinquena part: aprofundiment democràtic
+@@@ ruta:eif:26
+@s
+21. L’activitat política.
+@@@ ruta:eif:27
+@s
+22. Europa i el món
+@@@ titulo:mes
+@s
+Un programa per viure millor
+@@@ ruta:mes:1
+@s
+Illes sostenibles
+@@@ ruta:mes:2
+@s
+1. Finançament i inversions
+@@@ ruta:mes:3
+@s
+2. Diversificació econòmica
+@@@ ruta:mes:4
+@s
+3. Medi ambient i territori
+@@@ ruta:mes:5
+@s
+4. Agricultura, ramaderia i pesca
+@@@ ruta:mes:6
+@s
+5. Energia
+@@@ ruta:mes:7
+@s
+6. Mobilitat
+@@@ ruta:mes:8
+@s
+Illes socials
+@@@ ruta:mes:9
+@s
+Illes democràtiques i sobiranes
+@@@ ruta:mes:10
+@s
+1. Autogovern i llengua
+@@@ ruta:mes:11
+@s
+2. Memòria democràtica

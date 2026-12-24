@@ -1,0 +1,58 @@
+general: mismos criterios que es-001 a es-006: «Generalitat de Catalunya» y «Rodalies» en catalán; «Govern de Catalunya» → «Gobierno de Cataluña»; «haver de» → «tener que»; «cal» → «hay que / es necesario»; «donar suport» → «dar apoyo»; «gent gran» y «persones grans» → «personas mayores»; «infants» → «niños»; «estat» en minúscula o mayúscula según el original.
+general: quitados los espacios sobrantes antes del punto (junts-0390, 0572) y algunas comas entre sujeto y verbo (0483, 0496, 0545, 0572); sin punto final donde el original no lo lleva (0406, 0407, 0420, 0458, 0488).
+junts-0371, 0387: «pagès genuí» → «agricultor genuino» (término de la PAC); «pagesos» → «agricultores» (en ERC, «pagesia» → «campesinado»). «Unió de Pagesos» sin traducir.
+junts-0371: «treball per a altri del mateix sector» → «trabajo por cuenta ajena del mismo sector».
+junts-0373: «garantir més i millor l'entrada» → literal, aunque el contexto apunta a controlarla.
+junts-0384: «Pla multi anual (MAP)» → «Plan plurianual (MAP)»; «Pla de gestió d'encerclament de les poblacions de peixos» → «Plan de gestión de cerco de las poblaciones de peces», pasaje oscuro.
+junts-0386: «tanques controlades» → «cierres controlados» (del riego en el Segre).
+junts-0388: «Quadern Integrat d'Explotació (QIE)» → traducido y con la sigla copiada; «carregarlo» → «cargarlo» (guion perdido).
+junts-0389: «dificultar-los» → «dificultarles», sin antecedente en el extracto, como en el original.
+junts-0401: «formació d'escoles d'oficis» → «formación de escuelas de oficios», literal.
+junts-0404: «arrosseguen» → «arrastren» (tiempo verbal).
+junts-0405: «recursos recaptats per la fiscalitat verda… que s'han estat implantant» → plural mantenido.
+junts-0407: «en la seva de missió» → «en su misión» (errata).
+junts-0409: «el fons Next Generation» → «el fondo», singular; igual en 0451.
+junts-0414: «cal una harmonització… i que… s'ha d'establir» → «y que se establezca» (construcción corregida).
+junts-0416: «collar la indústria» → «atar».
+junts-0427: «propietat intel·lectual» → literal, aunque hable de patentes.
+junts-0428: «facilitarne» → «facilitar su» (guion perdido).
+junts-0433: «Llei 28/2002» copiada (la ley de empresas emergentes es la 28/2022).
+junts-0436: «fallida» → «quiebra»; «Small Business Act» y «Comunidad Europea» como en el original.
+junts-0440: «els tipus efectius… és molt superior al que paguen» → «son muy superiores a los que pagan» (concordancia).
+junts-0441: «legislatius» → literal.
+junts-0449: «la lluita pel canvi climàtic» → «la lucha por el cambio climático», literal (parece «contra»).
+junts-0459: «per facilitat el retorn» → «para facilitar» (errata).
+junts-0464: «sense deixar-se transposar res de la directiva» → «sin dejar nada de la directiva por transponer».
+junts-0465: «PV» se copia (fotovoltaica); añadida la coma que cierra el inciso «si no fuera… posible».
+junts-0467: «fent que s'entenguin» → «haciendo que se entiendan», literal (podría ser «s'estenguin», que se extiendan); «per compte d'ells» → «por cuenta de ellos», sin antecedente claro.
+junts-0469: «competències… per recentralitzar competències» → repetición mantenida.
+junts-0471: «xarxes tancades que estigui» → «estén» (concordancia).
+junts-0474: «tots els fonts» → «todas las fuentes» (concordancia).
+junts-0480: «senti com a propis aquestes necessitats i aquests anhels» → «sienta como propias».
+junts-0483: «podria enviar competències» → «podría enviar competencias», literal; seguramente es errata de «envair» (invadir).
+junts-0490: «FEAD 20142020» copiado (falta el guion de 2014-2020).
+junts-0495: orden de la frase final («a Catalunya, ajustar-lo») mantenido.
+junts-0498: «fills o menors acollits a càrrec» → «hijos o menores acogidos a cargo».
+junts-0500: «situació dependència» → «situación de dependencia» (errata).
+junts-0507: «les persones… han quedat endeutats» → «endeudadas» (concordancia).
+junts-0508: «habitatge de lloguer — públics o privats—» → «vivienda de alquiler —públicos o privados—», discordancia mantenida; quitado el espacio tras el guion.
+junts-0516: «perquè hagin de retornar» → «para que tengan que devolver»; relación poco clara, literal.
+junts-0519: «Limitar les reduccions… quan els lloguers es trobin per sota de l'índex» → literal.
+junts-0522: «Sensellarisme» → «Sinhogarismo» (nombre descriptivo de la estrategia, traducido).
+junts-0523: «Reial decret llei» → «Real Decreto-ley»; «arrendats» → «arrendatarios»; «transferència en les competències» literal.
+junts-0528: «transferirne» → «transferir su» (guion perdido).
+junts-0529: «Gobierno» entre comillas ya está en castellano en el original: se pierde el contraste.
+junts-0531: «aquesta formació com a model d'èxit oblidada» literal.
+junts-0532: «Online Lingüístic Support» copiado con su errata.
+junts-0534: «Bono Joven» en castellano en el original.
+junts-0543, 0575: «el Govern» → «el Gobierno», ambigüedad en 0543 (parece el de la Generalitat).
+junts-0547: «Vam contribuir» → «Contribuimos» (pasado; en castellano coincide con el presente).
+junts-0555: «aquests instruments… siguin capil·lars… i no es quedi» → singular mantenido, también en la cita; «capilares a los trabajadores» literal.
+junts-0565: «sense que s'hagi desenvolupat reglamentàriament» literal.
+junts-0570: «volen exercir amb un envelliment actiu» literal (verbo sin complemento).
+junts-0571: «l'Estat actual» → «el Estado actual», literal.
+junts-0581: «a destinarho» → «para destinarlo» (guion perdido), singular mantenido.
+junts-0587: «centres especials de treball» → «centros especiales de empleo» (nombre legal); en junts-0034 (es-006) se puso «de trabajo» para conservar la sigla CET, que aquí no sale.
+junts-0601: «cooperació amb el desenvolupament» → «con el desarrollo», literal.
+junts-0611: «tràfic de persones» → «trata de personas» (glosario).
+junts-0616: «hi destinen» → «destinan a ella»: el castellano obliga a explicitar el pronombre (la salud, la sanidad).

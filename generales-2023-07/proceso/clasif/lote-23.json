@@ -1,0 +1,1755 @@
+[
+ {
+  "id": "erc-1003",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Defender la TDT, el servicio público audiovisual y las industrias culturales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1004",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Fomentar el doblaje y subtitulado en lenguas oficiales en las plataformas audiovisuales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1005",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Reservar espacio radioeléctrico para la reciprocidad de Cataluña, País Valenciano e Islas Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1006",
+  "subtema": "cul-medios",
+  "otros": [
+   "cul-lenguas-oficiales"
+  ],
+  "titular": "Limitar la concentración empresarial y fijar cuotas lingüísticas en las licencias de TDT",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1007",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Garantizar las emisiones de la TDT más allá de 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1008",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Incluir los canales públicos en la oferta básica de cable y plataformas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1009",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Dotar de fondos públicos el proyecto Catalunya Media City",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1010",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Modificar la definición de productor independiente para proteger a las pequeñas productoras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1011",
+  "subtema": "cul-medios",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Turnar a los consejos audiovisuales autonómicos en la representación ante el Comité Europeo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1012",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Luchar contra la desinformación y adaptar la ley a la Media Freedom Act",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1013",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [],
+  "titular": "Defensa del modelo de escuela catalana frente a los ataques del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1014",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [],
+  "titular": "Rechazo a separar al alumnado por lengua y defensa del modelo integrador",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1015",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [],
+  "titular": "Trayectoria de la escuela catalana y del modelo de inmersión lingüística",
+  "ejes": [
+   {
+    "eje": "eje-lengua-escuela",
+    "posicion": "inmersion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1016",
+  "subtema": "edu-general",
+  "otros": [],
+  "titular": "Una educación gratuita, pública, laica, universal y en catalán en la República",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1017",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Un servicio público educativo con igualdad de oportunidades e inclusión",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1018",
+  "subtema": "edu-sistema",
+  "otros": [],
+  "titular": "Aprendizaje por competencias, autonomía de centros y dotación suficiente de docentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1019",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Una formación profesional que integre la formación inicial, ocupacional y continua",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1020",
+  "subtema": "edu-general",
+  "otros": [],
+  "titular": "La educación como responsabilidad de toda la ciudadanía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1021",
+  "subtema": "edu-sistema",
+  "otros": [],
+  "titular": "Pedir competencias exclusivas sobre currículos para Cataluña, País Valenciano e Islas Baleares",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1022",
+  "subtema": "edu-sistema",
+  "otros": [],
+  "titular": "Denunciar la invasión competencial de los nuevos currículos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1023",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [],
+  "titular": "Defender la inmersión lingüística en el conjunto de los Países Catalanes",
+  "ejes": [
+   {
+    "eje": "eje-lengua-escuela",
+    "posicion": "inmersion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1024",
+  "subtema": "edu-centros",
+  "otros": [],
+  "titular": "Acabar con la infrafinanciación educativa y crear un Fondo de Compensación Educativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1025",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Transferir a la Generalitat las competencias en gestión de becas",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1026",
+  "subtema": "edu-centros",
+  "otros": [],
+  "titular": "Garantizar transferencias para universalizar la educación infantil de 0 a 3 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1027",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Destinar al catalán el 30 % de los recursos de promoción del castellano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1028",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Reconocer y dotar de presupuesto la acogida del alumnado recién llegado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1029",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Financiar la lucha contra las desigualdades y la segregación educativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1030",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Regular las enseñanzas artísticas superiores y equipararlas a las universitarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1031",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Transferir los recursos para proteger y promover la lengua de signos catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1032",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Balance: derogación del reglamento franquista y más autonomía universitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1033",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Obstáculos del Gobierno en becas, lengua catalana e inversión universitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1034",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Un sistema universitario catalán con financiación adecuada y sin precariedad laboral",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1035",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Un sistema universitario público orientado a la excelencia y al pensamiento crítico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1036",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Avanzar hacia la gratuidad universitaria con becas ambiciosas y sin discriminaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1037",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Universidades participativas e inclusivas con un mapa de titulaciones acordado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1038",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Una financiación universitaria homologable a la de los países más desarrollados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1039",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Mecanismos de transparencia y fiscalización en docencia, investigación y casos de abusos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1040",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Revertir los recortes y exigir el 2 % del PIB para universidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1041",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Exigir las transferencias pendientes de las becas avaladas por sentencias judiciales",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1042",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Crear una comisión de investigación sobre la concesión irregular de títulos universitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1043",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Aumentar la autonomía de las universidades y del gobierno catalán",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "erc-1044",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Acabar con la precariedad universitaria y elaborar el Estatuto del Personal Docente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1045",
+  "subtema": "der-igualdad-laboral",
+  "otros": [],
+  "titular": "Potenciar la perspectiva de género y las vocaciones científicas entre las mujeres",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1046",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Promover la participación y garantizar la movilización y organización estudiantil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1047",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [],
+  "titular": "Promover el catalán en la docencia, la investigación y la movilidad universitarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1048",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Agilizar los procesos de homologación de títulos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1049",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Desarrollar un Estatuto del Becario con prácticas universitarias remuneradas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "erc-1050",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Consolidar la AQU como referente único de evaluación universitaria en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0001",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "La elección es entre Cataluña y España, no entre derechas e izquierdas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0002",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Propósito de ganar y oportunidad de un nuevo inicio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0003",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Ser decisivos en Madrid para cambiarlo todo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0004",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Luchar en Madrid por los derechos y los recursos de los catalanes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0005",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación del compromiso programático por Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0006",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "«Ya basta»: decidir desde Cataluña y acabar con el expolio fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0007",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Llamada a la indignación por la pérdida de competencias y la persecución",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0008",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Llamada al voto: ni un voto a cambio de nada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0009",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación de la coalición: el país por delante de los partidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0010",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Cabezas de lista al Congreso y al Senado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0011",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Antecedentes: vulneración de derechos del movimiento independentista desde 2017",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0012",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Acabar con la vulneración de derechos fundamentales en relación con el independentismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0013",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "El conflicto con el Estado es político y exige diálogo y urnas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0014",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Plantar cara a la represión y buscar el reconocimiento internacional del conflicto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0015",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Enfrentamiento pacífico y democrático con el Estado para hacer efectiva la independencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0016",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "El exilio como base de la internacionalización del caso catalán",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0017",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Usar las Cortes Generales para internacionalizar el caso catalán",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0018",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "terr-proces-penal"
+  ],
+  "titular": "Confrontar al Estado con los estándares europeos y buscar el reconocimiento internacional",
+  "ejes": [
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0019",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "El deseo de autodeterminación nace también del abuso fiscal y económico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0020",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "El Estado incumple cada año las inversiones en infraestructuras en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0021",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Retraso y falta de calendario del Corredor Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0022",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Solo se ha ejecutado el 14 % del Plan de Rodalies 2008-2015",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0023",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Crítica al modelo centralizado de AENA, que perjudica a Barcelona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0024",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Más de una década de retraso en los accesos al puerto de Barcelona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0025",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "La lanzadera al aeropuerto del Prat sigue sin entrar en servicio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0026",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "El modelo estatal perjudica a las pymes y favorece al IBEX 35",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0027",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Crítica al decreto que facilitó trasladar sedes sociales fuera de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0028",
+  "subtema": "ener-renovables",
+  "otros": [],
+  "titular": "La reforma eléctrica recortó 189 millones en primas a instalaciones de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0029",
+  "subtema": "ener-mercado",
+  "otros": [],
+  "titular": "Exigir que consumidores y contribuyentes no asuman las indemnizaciones a las eléctricas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0030",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Cataluña recibe menos del 20 % del plan nacional de I+D+I",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0031",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "El Estado aporta solo el 15,2 % de la financiación de la dependencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0032",
+  "subtema": "viv-compra",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "El TC ha suspendido medidas catalanas contra los desahucios y la pobreza energética",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0033",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Recorte estatal de los fondos para políticas activas de empleo en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0034",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "La subvención estatal a los centros especiales de trabajo es insuficiente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0035",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "El Estado no transfiere los recursos para la acogida de personas refugiadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0036",
+  "subtema": "soc-servicios",
+  "otros": [],
+  "titular": "El Estado incumple el traspaso del 0,7 % del IRPF para fines sociales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0037",
+  "subtema": "edu-sistema",
+  "otros": [],
+  "titular": "La LOMCE ataca el modelo de escuela catalana y sus competencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0038",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "El Gobierno incumple las sentencias que obligan a transferir las becas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0039",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Déficit estructural de financiación de la sanidad pública en Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0040",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Atención a pacientes de otras comunidades sin compensar: 18,5 millones anuales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0041",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "El Estado no abona a la Generalitat las tasas judiciales recaudadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0042",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Los Mossos no tienen equiparadas las competencias en persecuciones transfronterizas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0043",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "El Estado no facilita a los Mossos el acceso a bases de datos policiales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0044",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Menosprecio del catalán en las Cortes, la UE y los medios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0045",
+  "subtema": "cul-general",
+  "otros": [],
+  "titular": "El Estado ha reducido sus aportaciones a la cultura y los equipamientos catalanes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0046",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Incumplimiento reiterado del retorno de los Papeles de Salamanca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0047",
+  "subtema": "cul-selecciones",
+  "otros": [],
+  "titular": "Impedimentos al reconocimiento internacional de las selecciones deportivas catalanas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0048",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "El Gobierno español obstaculiza la acción exterior de la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0049",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "El Estado y el Tribunal Constitucional recentralizan competencias y reducen el autogobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0050",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Lista de leyes de la legislatura que afectan a las competencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0051",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Ámbitos en que Cataluña ha visto afectada su soberanía esta legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0052",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Continuar e intensificar la iniciativa por derechos y libertades en las Cortes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0053",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Denunciar la represión judicial y el uso ilegal de los instrumentos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0054",
+  "subtema": "terr-proces-penal",
+  "otros": [
+   "jus-cgpj"
+  ],
+  "titular": "Denunciar la parcialidad y la politización de la justicia y la fiscalía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0055",
+  "subtema": "terr-proces-penal",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Denunciar que España incumple resoluciones internacionales sobre presos políticos y Pegasus",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0056",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Denunciar el doble estándar europeo con España frente a Polonia y Hungría",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0057",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Presentar reformas para evidenciar que el Estado rechaza los estándares internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0058",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Presentar iniciativas legislativas para mostrar un trato discriminatorio del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0059",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Reformar malversación y desórdenes públicos según los estándares europeos",
+  "ejes": [
+   {
+    "eje": "eje-sedicion-2023",
+    "posicion": "ajustar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0060",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Evidenciar que la ley de memoria mantiene la impunidad del franquismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0061",
+  "subtema": "der-libertades",
+  "otros": [],
+  "titular": "Exigir una nueva ley de secretos oficiales que dé transparencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0062",
+  "subtema": "der-libertades",
+  "otros": [
+   "mig-fronteras"
+  ],
+  "titular": "Mantener las líneas rojas en la reforma de la ley mordaza",
+  "ejes": [
+   {
+    "eje": "eje-ley-seguridad-ciudadana",
+    "posicion": "reformar"
+   },
+   {
+    "eje": "eje-devoluciones-frontera",
+    "posicion": "eliminar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0063",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Conseguir la amnistía para todos los represaliados y represaliadas",
+  "ejes": [
+   {
+    "eje": "eje-amnistia-proces",
+    "posicion": "amnistia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0064",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Forzar la renovación del CGPJ y destituir a sus miembros al acabar el mandato",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0065",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Eliminar las funciones judiciales del Tribunal de Cuentas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0066",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Garantizar los juicios en catalán y exigir competencia lingüística a los jueces",
+  "ejes": [
+   {
+    "eje": "eje-requisito-linguistico",
+    "posicion": "exigir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0067",
+  "subtema": "terr-proces-penal",
+  "otros": [
+   "jus-penal"
+  ],
+  "titular": "Derogar el artículo 384 bis que suspende a cargos electos sin sentencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0068",
+  "subtema": "terr-proces-penal",
+  "otros": [
+   "inst-electoral"
+  ],
+  "titular": "Derogar la inelegibilidad sobrevenida de cargos electos sin sentencia firme",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0069",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Revertir la reforma de 2015 de la Ley del Tribunal Constitucional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0070",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Reformar el Reglamento del Congreso para limitar el veto de la Mesa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0071",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Una acción exterior de Cataluña con sentido de Estado y europeísta",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0072",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Garantizar la presencia de Cataluña en el mundo y en Europa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0073",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Defender que Europa apoye el derecho a la autodeterminación de los pueblos",
+  "ejes": [
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0074",
+  "subtema": "terr-competencias",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Una presencia internacional de Cataluña basada en los derechos humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0075",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Reconocimiento internacional del derecho de Cataluña a la autodeterminación",
+  "ejes": [
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0076",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Una Europa de los pueblos y los ciudadanos que avance hacia el federalismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0077",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Hacer del catalán lengua oficial en la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0078",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Una UE más democrática y transparente que refuerce las cuatro libertades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0079",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Defender el espacio Schengen e impedir el cierre de pasos fronterizos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0080",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Denunciar los impedimentos de paso con la Cataluña del Norte",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0081",
+  "subtema": "der-libertades",
+  "otros": [
+   "dig-industria"
+  ],
+  "titular": "Defender el cifrado de extremo a extremo e investigar el CatalanGate",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0082",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Apoyar la autodeterminación de Escocia, la reunificación irlandesa y la voluntad de Gibraltar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0083",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Reforzar la Unión por el Mediterráneo y la vecindad sur de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0084",
+  "subtema": "ext-ue",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Reforzar la política exterior común europea y reformar el Consejo de Seguridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0085",
+  "subtema": "hac-presupuesto",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Reforzar la gobernanza económica de la UE y flexibilizar el déficit",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0086",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Reclamar que el Estado cumpla el derecho europeo e internacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0087",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Apoyar la autodeterminación como forma de resolver conflictos territoriales",
+  "ejes": [
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0088",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Exigir que se cumplan las resoluciones de la ONU sobre el Sáhara",
+  "ejes": [
+   {
+    "eje": "eje-sahara",
+    "posicion": "libre-determinacion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0089",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Regular la aplicación interna de resoluciones de comités de derechos humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0090",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Denunciar los intentos de anular la presencia exterior de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0091",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Racionalizar y dar transparencia a la política exterior española",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0092",
+  "subtema": "terr-proces-penal",
+  "otros": [],
+  "titular": "Exigir que no se usen recursos para justificar el encarcelamiento y el exilio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0093",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Reducir a la mitad el gasto diplomático en inmuebles y uso privado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0094",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Priorizar en la política exterior los intereses de ciudadanos, empresas y Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0095",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Facilitar el voto de los residentes en el exterior con medios tecnológicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0096",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Defender la ley catalana de acción exterior y rechazar la española",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0097",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Reconocer los genocidios armenio, uigur, rohinyá y el Holodomor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0098",
+  "subtema": "ext-ddhh",
+  "otros": [
+   "ext-defensa"
+  ],
+  "titular": "Apoyar a Ucrania y cumplir los compromisos con la OTAN",
+  "ejes": [
+   {
+    "eje": "eje-otan-2023",
+    "posicion": "seguir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0099",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Reconocer a Kosovo como Estado y apoyar su candidatura a la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0100",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Incluir la lengua amazig y las originarias americanas en acuerdos internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0101",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Colaborar con las instituciones catalanas si Cataluña es un Estado independiente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0102",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Adhesión de una Cataluña independiente a Naciones Unidas y otras organizaciones internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0103",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Adhesión o sucesión de una Cataluña independiente en los tratados internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0104",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Adhesión de una Cataluña independiente a las instituciones económicas y financieras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0105",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Negociar el reparto de activos y pasivos del Estado en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0106",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Entradilla: propuestas exteriores mientras se paguen impuestos al Estado español",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0107",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Intensificar las relaciones con América, Asia y África",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0108",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Permitir que consejeros catalanes participen en el Consejo de Ministros de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0109",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Gestionar de forma descentralizada los fondos europeos, incluidos los NGEU",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0110",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Defender la delegación de la Generalitat ante la UE y las demás",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0111",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Limitar al 15 % la aportación estatal a centros consorciados y fundaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0112",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "El déficit fiscal de Cataluña alcanzó unos 20.200 millones en 2020",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0113",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Diagnóstico: ofensiva de ahogo financiero contra la Generalitat y Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0114",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "El modelo de financiación es injusto para Cataluña y caducó en 2014",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0115",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "La Generalitat debe disponer de más recursos y más competencias",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0116",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Reformar la financiación con ordinalidad, compensación desde 2014 y coste de la vida",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0117",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "El FLA como control financiero del Estado sobre la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0118",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Condonar la deuda de Cataluña con el FLA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0119",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Las promesas de inversión estatal en Cataluña no se cumplen nunca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0120",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Cataluña recibió el 9 % de la inversión territorializada en 2021",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0121",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Solo se ejecutó el 15,7 % de la inversión a mitad de 2022",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0122",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "trans-carreteras"
+  ],
+  "titular": "Crítica al pacto de 914 millones para la ronda Norte",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0123",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "La inversión estatal en Cataluña está por debajo de su población y PIB",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0124",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "La inversión estatal en Cataluña ha sido escasa y de ejecución lenta",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0125",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "El Estado ejecutó en Cataluña el 66 % de lo presupuestado en 2015-2018",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0126",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Invertir en Cataluña según su peso en el PIB, alrededor del 19 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0127",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Compensar a Cataluña por las inversiones presupuestadas y no ejecutadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0128",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Quedan 3.710 millones pendientes de la disposición adicional tercera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0129",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Pagar de inmediato los 759 millones pendientes de la disposición adicional tercera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0130",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Pagar la deuda de 3.052 millones del periodo 2009-2013",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0131",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Negociar el cambio de titularidad de las principales infraestructuras estatales en Cataluña",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0132",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Un sistema logístico catalán en red vertebrado por el Corredor Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0133",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Traspasar los aeropuertos de Barcelona, Girona, Reus y Sabadell",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0134",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Traspasar los puertos de Barcelona y Tarragona",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0135",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Traspasar el Consorcio de la Zona Franca y crear una autoridad única",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0136",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Cumplir las inversiones en el Corredor Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0137",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Cumplir las inversiones pendientes de Rodalies y traspasar el servicio",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0138",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Traspasar las carreteras e implantar el pago por uso en alta capacidad",
+  "ejes": [
+   {
+    "eje": "eje-peajes",
+    "posicion": "pago-por-uso"
+   },
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "junts-0139",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Pagar los importes pendientes de inversiones según la disposición adicional tercera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0140",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Priorizar la inversión pública con criterios de productividad y eficiencia social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0141",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Acabar con las inversiones improductivas en líneas de alta velocidad insostenibles",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0142",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Priorizar la inversión en I+D+I para aumentar la productividad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0143",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Exigir un informe de coste-beneficio para toda nueva infraestructura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0144",
+  "subtema": "trans-general",
+  "otros": [],
+  "titular": "Cambiar la ley para impedir grandes inversiones fallidas como el Castor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0145",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Situar la inversión estatal en Cataluña entre el 16 % y el 19 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0146",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "El monopolio de AENA favorece a Madrid en detrimento de Barcelona",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0147",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "El Prat aporta el 55 % de los beneficios y recibe el 7 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0148",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Implantar un modelo de gestión aeroportuaria propio de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0149",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Establecer políticas tarifarias propias en los aeropuertos catalanes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "junts-0150",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Gestión individualizada de los cuatro aeropuertos catalanes con titularidad de la Generalitat",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ }
+]

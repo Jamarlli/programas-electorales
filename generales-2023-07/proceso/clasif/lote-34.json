@@ -1,0 +1,3461 @@
+[
+ {
+  "id": "ecp-1281",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Diagnóstico: la extrema derecha y el feminismo como amenazas para el proyecto europeo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1282",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Extender la protección de las víctimas de discriminación a los delitos de odio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1283",
+  "subtema": "der-racismo",
+  "otros": [
+   "jus-policia"
+  ],
+  "titular": "Investigar la financiación y las redes de los grupos de extrema derecha violentos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1284",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Crear un observatorio estatal de las nuevas formas de fascismo y extrema derecha",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1285",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Perseguir penalmente a las organizaciones que incurran en el artículo 515.5 del Código Penal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1286",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Ilegalizar los grupos fascistas, nazis, xenófobos u homófobos que propugnen la violencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1287",
+  "subtema": "der-racismo",
+  "otros": [
+   "cul-deporte"
+  ],
+  "titular": "Exigir a la comisión contra la violencia en el deporte que ejerza su control",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1288",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Dotar de recursos a los servicios de emergencias y protección civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1289",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Promocionar la prevención contra incendios y la autoprotección",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1290",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Regular el voluntariado en emergencias con funciones diferenciadas del personal laboral y funcionario",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1291",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Facilitar la integración de los servicios de bomberos en cuerpos autonómicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1292",
+  "subtema": "jus-policia",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Finalizar los contratos de gestión privada de los servicios de bomberos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1293",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Actualizar el reglamento de seguridad privada, vigente desde 1994",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1294",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Regular la uniformidad única en la seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1295",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Erradicar la explotación laboral en el sector de la seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1296",
+  "subtema": "jus-policia",
+  "otros": [
+   "trab-jornada"
+  ],
+  "titular": "Reducir las horas mensuales y regular los permisos en la seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1297",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Impulsar una justicia despolitizada, accesible, ágil y de proximidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1298",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Dotar de más recursos y tramitación electrónica a la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1299",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Suprimir la prisión permanente revisable y endurecer penas por delitos contra intereses colectivos",
+  "ejes": [
+   {
+    "eje": "eje-prision-permanente",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1300",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Aplicar en todas las comunidades el Protocolo de la ONU contra la tortura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1301",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Impedir la detención en régimen de incomunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1302",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Restablecer la jurisdicción universal previa a la reforma de 2009",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la jurisdicción universal? → restablecer la situación anterior a 2009"
+ },
+ {
+  "id": "ecp-1303",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Crear juzgados de proximidad e impulsar la conciliación y la mediación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1304",
+  "subtema": "jus-administracion",
+  "otros": [
+   "jus-cgpj"
+  ],
+  "titular": "Crear consejos autonómicos de justicia que asuman funciones de las salas de gobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1305",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Garantizar el derecho a elegir la lengua oficial en juzgados y tribunales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1306",
+  "subtema": "san-salud-publica",
+  "otros": [
+   "jus-penal"
+  ],
+  "titular": "Regular íntegramente el cannabis y despenalizar el autoconsumo sin ánimo de lucro",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con el cannabis? → regularlo íntegramente y despenalizar la producción y el consumo propios"
+ },
+ {
+  "id": "ecp-1307",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Revisar la elección y renovación de los órganos judiciales para despolitizar la justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1308",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Reformar el acceso a la judicatura y la fiscalía superando los criterios memorísticos",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Cómo debe ser el acceso a la carrera judicial y fiscal? → superar la oposición memorística"
+ },
+ {
+  "id": "ecp-1309",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Designar en el Parlamento a la persona titular de la Fiscalía General",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe designar al fiscal general del Estado? → el Parlamento"
+ },
+ {
+  "id": "ecp-1310",
+  "subtema": "jus-cgpj",
+  "otros": [
+   "inst-corrupcion"
+  ],
+  "titular": "Desarrollar las incompatibilidades y prevenir las puertas giratorias en el Poder Judicial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1311",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Mejorar la información y los recursos de la asistencia jurídica gratuita",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1312",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Garantizar una retribución justa a los profesionales del turno de oficio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1313",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Derogar las tasas judiciales para las pequeñas y medianas empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1314",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Eliminar los tribunales militares y someter a los militares a la justicia ordinaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1315",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Suprimir la Audiencia Nacional",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la Audiencia Nacional? → suprimirla"
+ },
+ {
+  "id": "ecp-1316",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Aprobar una ley sobre bebés robados con búsqueda, identificación y reparación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1317",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Aprobar una ley orgánica sobre el derecho a la defensa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1318",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Elaborar una nueva ley del indulto que sustituya a la de 1870",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1319",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Diagnóstico: el derecho a una información plural y de calidad está amenazado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1320",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Asegurar la independencia de los medios respecto a los poderes políticos y económicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1321",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Desarrollar una ley del derecho a la información y la comunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1322",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Reservar espectro radioeléctrico y regular las licencias de los medios comunitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1323",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Garantizar por ley la financiación y el acceso a los medios audiovisuales públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1324",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Constituir un Consejo Estatal de Servicios Audiovisuales independiente que conceda licencias y sancione",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1325",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear un consejo de la información que regule la dirección de los medios públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1326",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Abrir a la ciudadanía los archivos audiovisuales de RTVE y Efe",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1327",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Adjudicar con transparencia la publicidad institucional, las ayudas públicas y las licencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1328",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Reducir las ayudas a medios privados mientras falten recursos para los públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1329",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Limitar al 30 % la audiencia media de un mismo grupo audiovisual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1330",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Obligar a los prestadores audiovisuales a publicar su identidad y su accionariado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1331",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Conceder las licencias audiovisuales por concurso público y retirarlas si se incumplen",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1332",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Impedir que se modifiquen las condiciones de las licencias audiovisuales concedidas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1333",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear por ley un organismo público independiente de verificación de informaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1334",
+  "subtema": "edu-sistema",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Enseñar en la educación obligatoria el funcionamiento de los medios de comunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1335",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Promover redes de comunicación públicas con canales de educación y formación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1336",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Derogar el decreto ley 15/2012, auditar RTVE y reformar la ley audiovisual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1337",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Garantizar la independencia de RTVE y financiarla mediante contrato programa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1338",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear en RTVE un consejo social con competencias reales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1339",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Reservar espacios en los medios públicos para las organizaciones sociales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1340",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Fomentar en RTVE la diversidad lingüística, el espíritu crítico y la no discriminación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1341",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear un consejo del audiovisual independiente integrado en la plataforma europea EPRA",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1342",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Aprobar una ley de derechos laborales de los profesionales de la información",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1343",
+  "subtema": "cul-medios",
+  "otros": [
+   "trab-legislacion"
+  ],
+  "titular": "Dotar de garantías laborales a los profesionales de la información desprotegidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1344",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Incorporar un Estatuto del Periodista profesional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1345",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Impulsar y proteger los medios sociales y comunitarios sin ánimo de lucro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1346",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Repartir el espectro radioeléctrico entre medios públicos, comerciales y del tercer sector",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1347",
+  "subtema": "cul-medios",
+  "otros": [
+   "eco-economia-social"
+  ],
+  "titular": "Asesorar y apoyar la creación de medios cooperativos y sin ánimo de lucro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1348",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Impulsar convenios de colaboración entre medios públicos y del tercer sector",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1349",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear dos canales en abierto gestionados con los medios del tercer sector",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1350",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Garantizar la presencia de los medios comunitarios en las plataformas de contenidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1351",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Hacer accesible la información pública a los colectivos minoritarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1352",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Ofrecer los contenidos de las televisiones públicas estatales en otra lengua oficial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1353",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "cul-lenguas-oficiales"
+  ],
+  "titular": "Hacer accesible toda la información a la comunidad sorda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1354",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Facilitar los informativos públicos en lectura fácil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1355",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Defensa de un Estado laico que trate por igual a todas las religiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1356",
+  "subtema": "inst-laicidad",
+  "otros": [
+   "der-racismo"
+  ],
+  "titular": "Defensa de poderes públicos laicos que sancionen las conductas antisemitas o islamófobas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1357",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Garantizar y hacer visible la laicidad del Estado en la vida cotidiana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1358",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Denunciar los acuerdos con la Santa Sede de 1976 y 1979",
+  "ejes": [
+   {
+    "eje": "eje-acuerdos-santa-sede",
+    "posicion": "denunciar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1359",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Suprimir la mención a la Iglesia católica del artículo 16.3 de la Constitución",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1360",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Aprobar una ley de libertad ideológica, religiosa y de culto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1361",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Suprimir la simbología y las celebraciones religiosas en las instituciones públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1362",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Acabar con los privilegios fiscales de las confesiones religiosas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1363",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Suprimir la financiación pública y los privilegios fiscales de las confesiones religiosas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la financiación pública y los beneficios fiscales de las confesiones religiosas? → suprimirlos"
+ },
+ {
+  "id": "ecp-1364",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Suprimir la casilla de la Iglesia católica de la declaración de la renta",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la financiación pública y los beneficios fiscales de las confesiones religiosas? → suprimirlos"
+ },
+ {
+  "id": "ecp-1365",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Revisar y, en su caso, anular las inmatriculaciones de la Iglesia católica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1366",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Establecer una educación laica en los centros públicos y sostenidos con fondos públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1367",
+  "subtema": "edu-centros",
+  "otros": [
+   "edu-sistema"
+  ],
+  "titular": "Aplicar los mismos criterios de admisión a todos los centros financiados con fondos públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1368",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Eliminar la religión del currículo escolar",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la asignatura de religión? → eliminarla del currículo"
+ },
+ {
+  "id": "ecp-1369",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Promover la convivencia y prevenir la intolerancia religiosa, el antisemitismo y la islamofobia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1370",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Desplegar la ley de memoria democrática y financiar la apertura de fosas",
+  "ejes": [
+   {
+    "eje": "eje-memoria-2023",
+    "posicion": "desarrollar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1371",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Defensa de los gobiernos locales como respuesta de proximidad a problemas globales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1372",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Dotar a los municipios de competencias y financiación en una segunda descentralización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1373",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Superar la ley de racionalización local de 2013 y reforzar la autonomía municipal",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la ley de racionalización de la Administración local de 2013 (LRSAL)? → derogarla"
+ },
+ {
+  "id": "ecp-1374",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Derogar la ley de racionalización de la Administración local",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la ley de racionalización de la Administración local de 2013 (LRSAL)? → derogarla"
+ },
+ {
+  "id": "ecp-1375",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Sustituir la LRSAL por una ley de gobiernos locales con financiación estable",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la ley de racionalización de la Administración local de 2013 (LRSAL)? → derogarla"
+ },
+ {
+  "id": "ecp-1376",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Institucionalizar prácticas de gobierno abierto y democracia participativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1377",
+  "subtema": "inst-administracion",
+  "otros": [
+   "terr-local"
+  ],
+  "titular": "Aplicar la gestión pública y directa de los servicios públicos locales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1378",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Aprobar un plan de acción para los pequeños municipios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1379",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Reformar la financiación local según los principios de suficiencia y autonomía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1380",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Impulsar una nueva ley de finanzas locales coordinada con la financiación autonómica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1381",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Establecer una participación municipal transparente y estable en los tributos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1382",
+  "subtema": "terr-local",
+  "otros": [
+   "hac-presupuesto"
+  ],
+  "titular": "Ampliar el espacio tributario local y flexibilizar la regla de gasto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1383",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Integrar a la Administración local en el Consejo de Política Fiscal y Financiera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1384",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Coordinar con Estado y Generalitat la lucha contra el fraude y el dumping fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1385",
+  "subtema": "terr-local",
+  "otros": [
+   "hac-presupuesto"
+  ],
+  "titular": "Eximir de la regla de gasto a los ayuntamientos con cuentas saneadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1386",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Aprobar medidas urgentes de financiación local hasta que haya nueva ley",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1387",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Compensar a los entes locales por los beneficios fiscales obligatorios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1388",
+  "subtema": "terr-local",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Unificar la ponencia de valores catastrales y traspasar el catastro a las comunidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1389",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Crear un fondo que compense el IVA soportado por la Administración local",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1390",
+  "subtema": "terr-local",
+  "otros": [
+   "hac-presupuesto"
+  ],
+  "titular": "Derogar las restricciones al endeudamiento de las entidades locales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1391",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Eliminar las diputaciones provinciales y transferir sus competencias a las veguerías",
+  "ejes": [
+   {
+    "eje": "eje-diputaciones-2023",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1392",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Retos de la UE: derechos sociales, transición ecológica y voz propia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1393",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Reformar los tratados de la UE para profundizar en su democracia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1394",
+  "subtema": "ext-ue",
+  "otros": [
+   "hac-sociedades"
+  ],
+  "titular": "Pasar de la unanimidad a mayorías cualificadas en política exterior y fiscalidad",
+  "ejes": [
+   {
+    "eje": "eje-unanimidad-ue",
+    "posicion": "mayoria"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1395",
+  "subtema": "amb-clima",
+  "otros": [],
+  "titular": "Blindar los objetivos del Pacto Verde Europeo y aumentar la inversión en descarbonización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1396",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Incluir un protocolo de progreso social en los tratados de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1397",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Garantizar la misma protección social a toda la ciudadanía europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1398",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Reforzar la sanción a los Estados de la UE que ataquen los derechos civiles",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1399",
+  "subtema": "hac-sociedades",
+  "otros": [
+   "hac-presupuesto"
+  ],
+  "titular": "Coordinar los sistemas fiscales de la UE y perseguir los paraísos fiscales internos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1400",
+  "subtema": "hac-presupuesto",
+  "otros": [],
+  "titular": "Reformar el Pacto de Estabilidad para darle flexibilidad y capacidad contracíclica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1401",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Incorporar requisitos ambientales y sociales a los acuerdos comerciales de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1402",
+  "subtema": "mig-fronteras",
+  "otros": [
+   "mig-asilo"
+  ],
+  "titular": "Reformar Frontex en profundidad y garantizar vías seguras de migración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1403",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Asegurar la autonomía estratégica y una política exterior europea propia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1404",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Reforzar la defensa europea para depender menos de la OTAN y Estados Unidos",
+  "ejes": [
+   {
+    "eje": "eje-otan-2023",
+    "posicion": "reducir-dependencia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1405",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Desarrollar una política exterior centrada en los derechos humanos y la descarbonización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1406",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Explorar una actualización de la gobernanza de las Naciones Unidas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1407",
+  "subtema": "amb-clima",
+  "otros": [
+   "ener-mix"
+  ],
+  "titular": "Crear un fondo mundial y un tribunal internacional de justicia climática",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1408",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Destinar el 0,7 % del PNB a la ayuda oficial al desarrollo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1409",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Potenciar un sistema de acción humanitaria con recursos y capacidad operativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1410",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Incorporar un plan de protección de las personas defensoras de derechos humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1411",
+  "subtema": "ext-ddhh",
+  "otros": [
+   "der-igualdad-genero"
+  ],
+  "titular": "Crear una alianza global por la igualdad y una política exterior feminista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1412",
+  "subtema": "mig-general",
+  "otros": [
+   "mig-fronteras",
+   "mig-asilo"
+  ],
+  "titular": "Abandonar las devoluciones sumarias y asegurar vías seguras de migración y asilo",
+  "ejes": [
+   {
+    "eje": "eje-devoluciones-frontera",
+    "posicion": "eliminar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1413",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Defender la autodeterminación del Sáhara y una solución basada en un referéndum",
+  "ejes": [
+   {
+    "eje": "eje-sahara",
+    "posicion": "libre-determinacion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1414",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Promover derechos humanos y cooperación con los países del sur del Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1415",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Continuar la solidaridad integral con Ucrania y acompañar una vía diplomática",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1416",
+  "subtema": "ext-ddhh",
+  "otros": [
+   "eco-comercio-exterior"
+  ],
+  "titular": "Reconocer el Estado de Palestina y revisar los acuerdos comerciales con Israel",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con el reconocimiento del Estado de Palestina? → reconocerlo"
+ },
+ {
+  "id": "ecp-1417",
+  "subtema": "ext-latam",
+  "otros": [
+   "eco-comercio-exterior"
+  ],
+  "titular": "Reforzar el diálogo entre iguales y la cooperación con los países latinoamericanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0001",
+  "subtema": "edu-centros",
+  "otros": [],
+  "titular": "Aumentar la inversión educativa hasta el 7 % del PIB en la legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0002",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Defender la coeducación y fomentar la educación sexual en todas las etapas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0003",
+  "subtema": "cul-lengua-ensenanza",
+  "otros": [
+   "cul-lenguas-oficiales"
+  ],
+  "titular": "Impulsar una ley estatal de lenguas oficiales que proteja la inmersión lingüística",
+  "ejes": [
+   {
+    "eje": "eje-lengua-escuela",
+    "posicion": "inmersion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0004",
+  "subtema": "edu-centros",
+  "otros": [],
+  "titular": "Hacer la red concertada subsidiaria de la pública y no cederle suelo público",
+  "ejes": [
+   {
+    "eje": "eje-concertada-2023",
+    "posicion": "subsidiaria"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0005",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Impulsar una nueva ley de formación profesional adaptada al modelo productivo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0006",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Mejorar las enseñanzas artísticas e integrar los estudios superiores de música en la universidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0007",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Actualizar la ley de formación y educación de las personas adultas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0008",
+  "subtema": "edu-convivencia",
+  "otros": [],
+  "titular": "Impulsar la participación de docentes, alumnado, familias y entorno en la enseñanza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0009",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Mejorar las becas y tasas universitarias y abonar las becas al empezar el curso",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0010",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Evaluar periódicamente el rendimiento de los recursos públicos en las universidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0011",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Diseñar una carrera investigadora integral con contratación estable",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0012",
+  "subtema": "edu-idi",
+  "otros": [],
+  "titular": "Aumentar el presupuesto de becas, ayudas e infraestructuras de I+D+i",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0013",
+  "subtema": "viv-publica",
+  "otros": [],
+  "titular": "Reservar el 30 % de la nueva construcción para vivienda protegida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0014",
+  "subtema": "viv-publica",
+  "otros": [],
+  "titular": "Traspasar las viviendas de la SAREB a comunidades y ayuntamientos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0015",
+  "subtema": "viv-general",
+  "otros": [],
+  "titular": "Perseguir el acoso inmobiliario y la discriminación en el acceso a la vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0016",
+  "subtema": "viv-suelo",
+  "otros": [
+   "ener-renovables"
+  ],
+  "titular": "Aprobar un plan estatal de rehabilitación de viviendas con eficiencia energética y autoconsumo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0017",
+  "subtema": "viv-publica",
+  "otros": [
+   "soc-servicios"
+  ],
+  "titular": "Crear una red pública de alojamientos tutelados para colectivos con necesidades específicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0018",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Traspasar las cercanías en territorio valenciano a la Generalitat Valenciana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0019",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Ampliar, modernizar y electrificar la red de cercanías valenciana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0020",
+  "subtema": "trans-ferrocarril",
+  "otros": [],
+  "titular": "Finalizar con urgencia el Corredor Mediterráneo y el Sagunto-Zaragoza-Bilbao",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0021",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Ampliar los accesos a la AP-7 para todos los municipios valencianos que atraviesa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0022",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Aprobar una ley de movilidad sostenible con financiación estable del transporte metropolitano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0023",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Paralizar definitivamente la ampliación del puerto de València",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la ampliación del puerto de València? → paralizarla definitivamente"
+ },
+ {
+  "id": "compromis-0024",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Elaborar una hoja de ruta para transferir los puertos a la Generalitat Valenciana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0025",
+  "subtema": "cul-general",
+  "otros": [
+   "cul-industrias"
+  ],
+  "titular": "Aprobar una ley de financiación de infraestructuras culturales estatales con criterios de equidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0026",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Desmilitarizar y traspasar a la Generalitat Valenciana el convento de Santo Domingo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0027",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Devolver de forma permanente la Dama de Elche a la ciudad de Elche",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0028",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-general"
+  ],
+  "titular": "Crear premios literarios en lenguas cooficiales homologables al Premio Cervantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0029",
+  "subtema": "cul-industrias",
+  "otros": [
+   "cul-general"
+  ],
+  "titular": "Rebajar el IVA cultural y extender el bono cultural de 16 a 30 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0030",
+  "subtema": "cul-general",
+  "otros": [],
+  "titular": "Poner en marcha una Mesa de la Cultura estatal con autonomías y sectores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0031",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Ampliar los límites a la propiedad intelectual para usos educativos y culturales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0032",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Emitir en todo el Estado las televisiones públicas autonómicas, con reciprocidad lingüística",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0033",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Avanzar hacia una programación completa en valenciano en RTVE del País Valenciano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0034",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Avanzar en la emisión multilingüe de todas las radiotelevisiones públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0035",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Elaborar un Estatuto de la Información que sancione a quien desinforme",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0036",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Descentralizar la promoción audiovisual y financiar la producción territorial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0037",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Preferir la gestión directa de los servicios públicos y reducir su externalización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0038",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Aprobar una ley de igualdad lingüística ante las administraciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0039",
+  "subtema": "der-libertades",
+  "otros": [],
+  "titular": "Derogar la Ley de Protección de la Seguridad Ciudadana («ley mordaza»)",
+  "ejes": [
+   {
+    "eje": "eje-ley-seguridad-ciudadana",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0040",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Suprimir las diputaciones y permitir que cada autonomía se organice territorialmente",
+  "ejes": [
+   {
+    "eje": "eje-diputaciones-2023",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0041",
+  "subtema": "terr-competencias",
+  "otros": [
+   "amb-costas",
+   "trans-aeropuertos"
+  ],
+  "titular": "Transferir a la Generalitat Valenciana costas, puertos, aeropuertos y policía",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0042",
+  "subtema": "hac-presupuesto",
+  "otros": [],
+  "titular": "Suprimir la prioridad absoluta del pago de la deuda y auditarla ciudadanamente",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la prioridad del pago de la deuda pública? → suprimirla"
+ },
+ {
+  "id": "compromis-0043",
+  "subtema": "inst-electoral",
+  "otros": [
+   "der-igualdad-genero"
+  ],
+  "titular": "Reformar la ley electoral: 400 diputados, listas cremallera y voto a los 16",
+  "ejes": [
+   {
+    "eje": "eje-paridad-2023",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": "EJE NUEVO: ¿Qué hacer con la edad mínima para votar? → bajarla a los 16 años"
+ },
+ {
+  "id": "compromis-0044",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Aprobar una ley de juventud que garantice la participación y la representación juvenil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0045",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Impulsar los referéndums y rebajar las firmas de la iniciativa legislativa popular",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0046",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Limitar el aforamiento parlamentario y exigir rendición de cuentas anual a los ministros",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los aforamientos? → limitarlos a la tarea parlamentaria"
+ },
+ {
+  "id": "compromis-0047",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Garantizar el anonimato y la protección de los denunciantes de corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0048",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Suprimir el Senado y crear un órgano de coordinación interterritorial",
+  "ejes": [
+   {
+    "eje": "eje-senado",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0049",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Aportar desde el Estado el 50 % de la financiación de la dependencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0050",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Priorizar los recursos para atender a las personas mayores en su domicilio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0051",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Garantizar que los niños y niñas sean escuchados en los procedimientos que les afecten",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0052",
+  "subtema": "mig-menores",
+  "otros": [],
+  "titular": "Aprobar un pacto de Estado para acoger a menores migrantes no acompañados",
+  "ejes": [
+   {
+    "eje": "eje-menores-migrantes",
+    "posicion": "integrar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0053",
+  "subtema": "soc-infancia",
+  "otros": [
+   "soc-pobreza"
+  ],
+  "titular": "Ampliar el Ingreso Mínimo Vital para combatir la pobreza infantil y juvenil",
+  "ejes": [
+   {
+    "eje": "eje-ingreso-minimo-2023",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0054",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Aprobar una ley de familias que equipare las monoparentales con las numerosas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0055",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Ampliar los permisos por nacimiento y adopción a 6 meses por progenitor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0056",
+  "subtema": "soc-familias",
+  "otros": [
+   "der-lgtbi"
+  ],
+  "titular": "Mejorar la adopción internacional y eliminar restricciones a las familias LGTBI",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0057",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Reconocer en la Constitución las lenguas de signos española, gallega, vasca y catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0058",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "der-racismo"
+  ],
+  "titular": "Reconocer y promover la lengua y la cultura romaníes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0059",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Reconocer la educación no formal y acreditar competencias del voluntariado juvenil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0060",
+  "subtema": "soc-juventud",
+  "otros": [],
+  "titular": "Impulsar el INJUVE como organismo de buenas prácticas en juventud",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0061",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Subir el salario mínimo hasta al menos el 60 % del salario medio",
+  "ejes": [
+   {
+    "eje": "eje-smi-2023",
+    "posicion": "salario-medio"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0062",
+  "subtema": "trab-legislacion",
+  "otros": [
+   "trab-jornada"
+  ],
+  "titular": "Aumentar la indemnización por despido y avanzar hacia las 32 horas semanales",
+  "ejes": [
+   {
+    "eje": "eje-despido-2023",
+    "posicion": "aumentar"
+   },
+   {
+    "eje": "eje-jornada-2023",
+    "posicion": "reducir-ley"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0063",
+  "subtema": "trab-activas",
+  "otros": [
+   "soc-juventud",
+   "soc-discapacidad"
+  ],
+  "titular": "Mejorar los programas de empleo para jóvenes, mujeres, mayores de 45 y discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0064",
+  "subtema": "trab-legislacion",
+  "otros": [],
+  "titular": "Reforzar la Inspección de Trabajo y traspasarla a las comunidades que lo pidan",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0065",
+  "subtema": "trab-pensiones",
+  "otros": [],
+  "titular": "Blindar las pensiones en la Constitución y subir las mínimas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la garantía constitucional de las pensiones? → blindarlas en la Constitución"
+ },
+ {
+  "id": "compromis-0066",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Asegurar que el 60 % del precio de los alimentos vaya al productor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0067",
+  "subtema": "agri-rural",
+  "otros": [],
+  "titular": "Promocionar actividades rurales que permitan vivir dignamente en el entorno rural",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0068",
+  "subtema": "eco-comercio-exterior",
+  "otros": [
+   "agri-pac"
+  ],
+  "titular": "Revisar los tratados comerciales y dejar fuera de ellos la agroalimentación",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los tratados comerciales de la UE (TTIP, TISA, CETA)? → revisarlos y, en su caso, revertirlos"
+ },
+ {
+  "id": "compromis-0069",
+  "subtema": "eco-economia-social",
+  "otros": [],
+  "titular": "Apoyar financieramente a las empresas de economía social y cooperativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0070",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Aprobar un plan estatal de desestacionalización y promoción del turismo rural",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0071",
+  "subtema": "eco-industria",
+  "otros": [],
+  "titular": "Impulsar infraestructuras y suelo industrial a precios favorables para la industria innovadora",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0072",
+  "subtema": "eco-comercio",
+  "otros": [],
+  "titular": "Apoyar al pequeño comercio y acabar con la apertura festiva de grandes superficies",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la apertura de comercios en festivos? → limitarla para las grandes superficies"
+ },
+ {
+  "id": "compromis-0073",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Blindar la gestión pública de la sanidad e impedir por ley su privatización",
+  "ejes": [
+   {
+    "eje": "eje-gestion-sanidad",
+    "posicion": "revertir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0074",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Garantizar el acceso universal a la sanidad pública en todo el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0075",
+  "subtema": "san-sns",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Pagar la deuda sanitaria con la Generalitat Valenciana por los desplazados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0076",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Destinar a la atención primaria el 25 % del presupuesto sanitario",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0077",
+  "subtema": "san-medicamentos",
+  "otros": [],
+  "titular": "Suprimir el copago farmacéutico de pensionistas y hacerlo progresivo para el resto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0078",
+  "subtema": "san-mental",
+  "otros": [
+   "san-profesionales"
+  ],
+  "titular": "Acordar un pacto de Estado por la salud mental con más psicólogos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0079",
+  "subtema": "san-ive",
+  "otros": [],
+  "titular": "Garantizar el aborto en hospitales públicos y la píndola gratuita del día después",
+  "ejes": [
+   {
+    "eje": "eje-aborto-2023",
+    "posicion": "garantizar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0080",
+  "subtema": "san-profesionales",
+  "otros": [
+   "edu-universidad"
+  ],
+  "titular": "Ampliar las plazas universitarias sanitarias y las MIR, EIR y PIR",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0081",
+  "subtema": "san-medicamentos",
+  "otros": [],
+  "titular": "Crear una industria farmacéutica pública que investigue, produzca y comercialice medicamentos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0082",
+  "subtema": "san-salud-publica",
+  "otros": [],
+  "titular": "Aumentar las plazas públicas de tratamiento de las drogodependencias y otras adicciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0083",
+  "subtema": "san-salud-publica",
+  "otros": [],
+  "titular": "Promover declaraciones de impacto en salud para proyectos y normativas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0084",
+  "subtema": "cul-deporte",
+  "otros": [
+   "san-salud-publica"
+  ],
+  "titular": "Apoyar a deportistas de élite en la universidad y financiar la receta deportiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0085",
+  "subtema": "ener-renovables",
+  "otros": [],
+  "titular": "Priorizar el autoconsumo y revocar macroplantas solares con informes en contra",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0086",
+  "subtema": "amb-residuos",
+  "otros": [
+   "trans-publico"
+  ],
+  "titular": "Implantar zonas de bajas emisiones en ciudades de más de 50.000 habitantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0087",
+  "subtema": "viv-suelo",
+  "otros": [
+   "ener-renovables",
+   "trans-publico"
+  ],
+  "titular": "Ayudar hasta el 100 % a rehabilitar viviendas e instalar autoconsumo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0088",
+  "subtema": "amb-agua-planificacion",
+  "otros": [],
+  "titular": "Garantizar los recursos del trasvase Tajo-Segura y avanzar en alternativas",
+  "ejes": [
+   {
+    "eje": "eje-trasvases",
+    "posicion": "mantener"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0089",
+  "subtema": "amb-agua-abastecimiento",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "Prohibir por ley los cortes de agua y luz",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0090",
+  "subtema": "amb-costas",
+  "otros": [],
+  "titular": "Invertir contra la regresión de las costas y revisar el impacto de infraestructuras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0091",
+  "subtema": "ener-mercado",
+  "otros": [
+   "amb-agua-abastecimiento"
+  ],
+  "titular": "Aprobar una ley de transparencia de los sectores de la energía y el agua",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0092",
+  "subtema": "ener-mix",
+  "otros": [],
+  "titular": "Prohibir las prospecciones marinas, el fracking y la importación de gas así obtenido",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0093",
+  "subtema": "amb-residuos",
+  "otros": [
+   "amb-agua-abastecimiento"
+  ],
+  "titular": "Ampliar la normativa sobre contaminación acústica y del aire e invertir en depuración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0094",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Eliminar los vuelos cortos con alternativa en tren de menos de 4 horas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los vuelos cortos con alternativa en tren? → eliminarlos"
+ },
+ {
+  "id": "compromis-0095",
+  "subtema": "amb-residuos",
+  "otros": [],
+  "titular": "Bonificar la devolución de envases y luchar contra la obsolescencia programada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0096",
+  "subtema": "amb-animales",
+  "otros": [],
+  "titular": "Suprimir jaulas en granjas y la financiación pública de espectáculos taurinos con muerte",
+  "ejes": [
+   {
+    "eje": "eje-tauromaquia-2023",
+    "posicion": "retirar-apoyo"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0097",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Reformar la financiación autonómica y condonar la deuda histórica valenciana",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0098",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Invertir según el peso poblacional y crear un fondo de nivelación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0099",
+  "subtema": "hac-general",
+  "otros": [],
+  "titular": "Bajar los impuestos a las personas corrientes con un plan de progresividad fiscal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0100",
+  "subtema": "hac-irpf",
+  "otros": [],
+  "titular": "Mantener la progresividad del IRPF con un número suficiente de tramos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0101",
+  "subtema": "viv-compra",
+  "otros": [],
+  "titular": "Hacer progresivo el impuesto de transmisiones patrimoniales, con un máximo del 11 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0102",
+  "subtema": "hac-riqueza",
+  "otros": [],
+  "titular": "Establecer un tipo mínimo estatal en el Impuesto de Sucesiones y Donaciones",
+  "ejes": [
+   {
+    "eje": "eje-patrimonio-sucesiones",
+    "posicion": "minimo"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0103",
+  "subtema": "hac-riqueza",
+  "otros": [],
+  "titular": "Hacer permanentes los impuestos a grandes fortunas, banca y energéticas",
+  "ejes": [
+   {
+    "eje": "eje-grandes-fortunas",
+    "posicion": "permanente"
+   },
+   {
+    "eje": "eje-gravamenes-banca-energeticas",
+    "posicion": "permanentes"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0104",
+  "subtema": "hac-sociedades",
+  "otros": [],
+  "titular": "Hacer efectiva la progresividad del Impuesto de Sociedades según los beneficios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0105",
+  "subtema": "hac-riqueza",
+  "otros": [],
+  "titular": "Gravar las transacciones financieras especulativas según el modelo de la Tasa Tobin",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0106",
+  "subtema": "amb-clima",
+  "otros": [
+   "ener-renovables"
+  ],
+  "titular": "Crear impuestos ambientales y destinarlos a un fondo de renovables y transición justa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0107",
+  "subtema": "hac-general",
+  "otros": [
+   "cul-deporte"
+  ],
+  "titular": "Exigir residencia fiscal en España a artistas y deportistas que representen al Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0108",
+  "subtema": "eco-pymes",
+  "otros": [],
+  "titular": "Crear una banca pública que dé crédito a pymes, familias y personas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Debe haber una banca pública? → crearla"
+ },
+ {
+  "id": "compromis-0109",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Sustituir la oposición memorística por exámenes prácticos para jueces y fiscales",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Cómo debe ser el acceso a la carrera judicial y fiscal? → superar la oposición memorística"
+ },
+ {
+  "id": "compromis-0110",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Aumentar el peso del tercer y cuarto turno en la judicatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0111",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Proteger los derechos lingüísticos y las lenguas cooficiales en la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0112",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Transferir a las autonomías la gestión de los letrados de la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0113",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Modificar la Constitución para que la Generalitat Valenciana legisle en derecho civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0114",
+  "subtema": "der-violencia-genero",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Recuperar los juzgados de violencia de género suprimidos y formar a los jueces",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0115",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Elegir el Consejo General del Poder Judicial con criterios de representación popular",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0116",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Elaborar un censo de víctimas y mapas para localizar a los desaparecidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0117",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Poner en marcha un banco de ADN estatal de familiares de desaparecidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0118",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Suprimir los privilegios de la Iglesia católica y el delito de ofensa religiosa",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la financiación pública y los beneficios fiscales de las confesiones religiosas? → suprimirlos"
+ },
+ {
+  "id": "compromis-0119",
+  "subtema": "ext-defensa",
+  "otros": [
+   "jus-policia"
+  ],
+  "titular": "Potenciar la labor social del ejército y reducir la inversión en armamento",
+  "ejes": [
+   {
+    "eje": "eje-gasto-defensa",
+    "posicion": "reducir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0120",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Crear una comisión parlamentaria para reabrir el debate sobre el modelo policial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0121",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Incorporar la perspectiva de género en todas las políticas y presupuestos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0122",
+  "subtema": "der-igualdad-genero",
+  "otros": [
+   "der-igualdad-laboral"
+  ],
+  "titular": "Garantizar la paridad en los órganos de decisión públicos y privados",
+  "ejes": [
+   {
+    "eje": "eje-paridad-2023",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0123",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Desarrollar la primera estrategia de políticas públicas de cuidados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0124",
+  "subtema": "der-igualdad-laboral",
+  "otros": [],
+  "titular": "Hacer públicos salarios, ingresos, activos e impuestos contra la brecha salarial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0125",
+  "subtema": "der-violencia-genero",
+  "otros": [],
+  "titular": "Equiparar las indemnizaciones por violencia machista a las de terrorismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0126",
+  "subtema": "der-trata",
+  "otros": [],
+  "titular": "Aprobar una ley integral contra la trata con fines de explotación sexual y reproductiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0127",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Regular la figura del agente de igualdad y extender las unidades de igualdad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0128",
+  "subtema": "der-lgtbi",
+  "otros": [],
+  "titular": "Blindar las leyes que garantizan los derechos LGTBI y acordar un pacto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0129",
+  "subtema": "der-lgtbi",
+  "otros": [],
+  "titular": "Conmemorar el Orgullo LGTBI y apoyar a las asociaciones del colectivo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0130",
+  "subtema": "der-lgtbi",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Promover los derechos LGTBI en todos los foros y organismos internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0131",
+  "subtema": "der-lgtbi",
+  "otros": [],
+  "titular": "Formar a la justicia y a las fuerzas de seguridad en realidad LGTBI",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0132",
+  "subtema": "der-lgtbi",
+  "otros": [],
+  "titular": "Adoptar medidas de inserción social y laboral para las personas trans",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0133",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Defender los derechos humanos y reforzar la democracia a nivel local",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0134",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Reformar la política de cooperación y adaptarla a la Agenda 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0135",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Impulsar la participación de la sociedad civil en las políticas de cooperación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0136",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Destinar el 0,7 % de la renta nacional a ayuda al desarrollo en 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0137",
+  "subtema": "mig-general",
+  "otros": [
+   "mig-asilo"
+  ],
+  "titular": "Incluir a los refugiados climáticos en las leyes de migración y asilo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0138",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Reconocer el derecho a la autodeterminación del pueblo saharaui",
+  "ejes": [
+   {
+    "eje": "eje-sahara",
+    "posicion": "libre-determinacion"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0139",
+  "subtema": "ext-cooperacion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Dar participación plena a las comunidades autónomas en crisis humanitarias internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0140",
+  "subtema": "jus-terrorismo",
+  "otros": [],
+  "titular": "Luchar contra el terrorismo internacional y cortar sus fuentes de financiación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0141",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Poner fin a las concertinas, las expulsiones inmediatas y los vuelos de deportación",
+  "ejes": [
+   {
+    "eje": "eje-devoluciones-frontera",
+    "posicion": "eliminar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0142",
+  "subtema": "mig-extranjeria",
+  "otros": [
+   "mig-fronteras"
+  ],
+  "titular": "Cerrar los CIE y sustituir la Ley de Extranjería por una de ciudadanía",
+  "ejes": [
+   {
+    "eje": "eje-cie-2023",
+    "posicion": "cerrar"
+   }
+  ],
+  "nota": "EJE NUEVO: ¿Qué hacer con la Ley de Extranjería? → derogarla y aprobar una ley de ciudadanía"
+ },
+ {
+  "id": "compromis-0143",
+  "subtema": "mig-asilo",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Proteger el derecho de asilo y garantizar asistencia legal en las fronteras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "compromis-0144",
+  "subtema": "mig-asilo",
+  "otros": [
+   "mig-extranjeria"
+  ],
+  "titular": "Dotar de recursos y formación a la Oficina de Asilo y Refugio y extranjería",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0001",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Diagnóstico: crisis globales y necesidad de una voz progresista unida en las Pitiusas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0002",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Defensa del modelo autonómico, la lengua y la cultura desde el Senado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0003",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación de la coalición progresista de Ibiza y Formentera al Senado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0004",
+  "subtema": "soc-pobreza",
+  "otros": [],
+  "titular": "Repartir de forma más justa los ingresos y las cargas de la economía insular",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0005",
+  "subtema": "der-general",
+  "otros": [],
+  "titular": "Defender los derechos políticos, cívicos y sociales y la identidad de las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0006",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Ampliar el autogobierno y el derecho de las naciones a decidir su futuro",
+  "ejes": [
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0007",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Introducción a los valores y compromisos de los candidatos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0008",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Trasladar al Senado las reivindicaciones de las organizaciones sociales insulares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0009",
+  "subtema": "soc-general",
+  "otros": [],
+  "titular": "Votar contra las leyes que comporten pérdidas de derechos sociales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0010",
+  "subtema": "inst-corrupcion",
+  "otros": [
+   "inst-organos"
+  ],
+  "titular": "Votar a favor de la lucha contra la corrupción y las comisiones de investigación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0011",
+  "subtema": "hac-presupuesto",
+  "otros": [],
+  "titular": "Votar a favor de los Presupuestos Generales de un Gobierno progresista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0012",
+  "subtema": "trab-general",
+  "otros": [],
+  "titular": "Fomentar el empleo y luchar contra la precariedad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0013",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Ofrecer formación continua en los meses de paro por la estacionalidad turística",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0014",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Mejorar la protección por desempleo de los trabajadores fijos discontinuos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0015",
+  "subtema": "trab-salarios",
+  "otros": [],
+  "titular": "Continuar el incremento progresivo del salario mínimo interprofesional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0016",
+  "subtema": "der-igualdad-laboral",
+  "otros": [],
+  "titular": "Fomentar políticas de trabajo con igualdad de oportunidades para la mujer",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0017",
+  "subtema": "der-igualdad-laboral",
+  "otros": [],
+  "titular": "Eliminar cualquier brecha laboral entre mujeres y hombres",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0018",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Mejorar el acceso al mundo laboral de las personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0019",
+  "subtema": "edu-centros",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Revisar la dotación económica de Educación según las necesidades de las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0020",
+  "subtema": "san-sns",
+  "otros": [],
+  "titular": "Aumentar la dotación económica de Sanidad según las necesidades de la población",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0021",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Impulsar la Ley de Dependencia y reducir las listas de espera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0022",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Aplicar con rigor las políticas de igualdad entre hombres y mujeres",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0023",
+  "subtema": "soc-familias",
+  "otros": [],
+  "titular": "Lograr que la conciliación laboral y familiar sea un derecho real",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0024",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Prestar mayor atención a la autonomía de las personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0025",
+  "subtema": "viv-alquiler",
+  "otros": [],
+  "titular": "Desarrollar desde el Estado la normativa de la ley de vivienda",
+  "ejes": [
+   {
+    "eje": "eje-ley-vivienda-2023",
+    "posicion": "desarrollar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0026",
+  "subtema": "viv-general",
+  "otros": [],
+  "titular": "Fomentar el acceso a la vivienda a precios razonables, en compra y alquiler",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0027",
+  "subtema": "viv-alquiler",
+  "otros": [
+   "eco-turismo"
+  ],
+  "titular": "Perseguir el alquiler turístico ilegal y devolver viviendas al mercado residencial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0028",
+  "subtema": "viv-publica",
+  "otros": [],
+  "titular": "Fomentar las viviendas sociales en alquiler para los sectores más desfavorecidos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0029",
+  "subtema": "viv-suelo",
+  "otros": [],
+  "titular": "Impulsar la reconversión de barrios y viviendas degradados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0030",
+  "subtema": "viv-compra",
+  "otros": [],
+  "titular": "Revisar el régimen hipotecario y estudiar la dación en pago",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0031",
+  "subtema": "viv-publica",
+  "otros": [
+   "ext-defensa"
+  ],
+  "titular": "Lograr la cesión de residencias militares para vivienda y usos sociales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0032",
+  "subtema": "viv-alquiler",
+  "otros": [],
+  "titular": "Regular el alquiler de temporada para que no eluda la ley de vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0033",
+  "subtema": "viv-general",
+  "otros": [],
+  "titular": "Eliminar el visado de residencia por compra de inmuebles («Golden Visa»)",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los visados de residencia por inversión inmobiliaria (Golden Visa)? → eliminarlos"
+ },
+ {
+  "id": "eif-0034",
+  "subtema": "cul-general",
+  "otros": [],
+  "titular": "Promover la diversidad cultural del Estado y la multiculturalidad en las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0035",
+  "subtema": "cul-general",
+  "otros": [],
+  "titular": "Financiar los institutos de promoción exterior de cada cultura del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0036",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Hacer gratuitos los museos estatales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0037",
+  "subtema": "cul-industrias",
+  "otros": [],
+  "titular": "Implicar al Estado en la recuperación y conservación del patrimonio de las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0038",
+  "subtema": "viv-compra",
+  "otros": [
+   "soc-juventud"
+  ],
+  "titular": "Facilitar el acceso de los jóvenes a la vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0039",
+  "subtema": "edu-fp",
+  "otros": [],
+  "titular": "Adaptar la formación profesional a las nuevas necesidades económicas y laborales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0040",
+  "subtema": "edu-becas",
+  "otros": [],
+  "titular": "Aumentar el número e importe de las becas hasta la media europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0041",
+  "subtema": "edu-universidad",
+  "otros": [],
+  "titular": "Crear nuevas carreras en la UIB y modernizar su extensión en Ibiza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0042",
+  "subtema": "trab-pensiones",
+  "otros": [],
+  "titular": "Mejorar las prestaciones, con especial atención a las pensiones mínimas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0043",
+  "subtema": "soc-dependencia",
+  "otros": [],
+  "titular": "Aplicar plenamente la Ley de Dependencia en las islas, sobre todo a domicilio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0044",
+  "subtema": "der-violencia-genero",
+  "otros": [],
+  "titular": "Mejorar los protocolos y la coordinación ante la violencia contra las mujeres",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0045",
+  "subtema": "der-violencia-genero",
+  "otros": [],
+  "titular": "Formar a los profesionales que atienden a víctimas de violencia machista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0046",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Desarrollar políticas de acogida con recursos suficientes y cohesión social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0047",
+  "subtema": "cul-general",
+  "otros": [],
+  "titular": "Impulsar bibliotecas electrónicas abiertas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0048",
+  "subtema": "dig-telecom",
+  "otros": [],
+  "titular": "Impulsar planes de formación en tecnologías de la información",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0049",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Asegurar todas las lenguas del Estado en los portales de su Administración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0050",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Garantizar que RTVE tenga una programación plural e independiente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0051",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Continuar los planes con el Estado para recuperar zonas turísticas maduras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0052",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Luchar contra la masificación eliminando la oferta turística ilegal y nuevas plazas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0053",
+  "subtema": "viv-alquiler",
+  "otros": [
+   "eco-turismo"
+  ],
+  "titular": "Blindar las competencias autonómicas, insulares y municipales para regular el alquiler turístico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0054",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Conseguir una gestión ambiental y de calidad de los destinos turísticos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0055",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Consensuar nuevos productos turísticos para romper la estacionalidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0056",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Incentivar las nuevas tecnologías en la gestión y comercialización turística",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0057",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Simplificar y unificar las normativas y trámites del sector turístico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0058",
+  "subtema": "eco-turismo",
+  "otros": [
+   "edu-fp"
+  ],
+  "titular": "Ofrecer formación continua a todos los profesionales del turismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0059",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Crear un nuevo marco de colaboración entre administraciones y empresas turísticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0060",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Revisar las tasas aeroportuarias para mejorar la conectividad en temporada baja",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0061",
+  "subtema": "amb-biodiversidad",
+  "otros": [],
+  "titular": "Apoyar un plan de gestión forestal para prevenir incendios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0062",
+  "subtema": "amb-general",
+  "otros": [],
+  "titular": "Compatibilizar las inversiones públicas con la defensa del medio ambiente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0063",
+  "subtema": "amb-biodiversidad",
+  "otros": [],
+  "titular": "Invertir desde el Estado en adquirir espacios para proteger el territorio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0064",
+  "subtema": "amb-agua-planificacion",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Aplicar una política hidráulica que respete la realidad insular balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0065",
+  "subtema": "amb-clima",
+  "otros": [],
+  "titular": "Aplicar la fiscalidad ecológica: quien menos contamina menos paga",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0066",
+  "subtema": "amb-clima",
+  "otros": [
+   "trans-aeropuertos"
+  ],
+  "titular": "Regular el tráfico de jets privados y gravar su uso y combustible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0067",
+  "subtema": "amb-general",
+  "otros": [],
+  "titular": "Asumir los Objetivos de Desarrollo Sostenible de la ONU para 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0068",
+  "subtema": "amb-biodiversidad",
+  "otros": [],
+  "titular": "Protección de la biodiversidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0069",
+  "subtema": "amb-costas",
+  "otros": [],
+  "titular": "Defender la Ley de Costas y delimitar el dominio público marítimo-terrestre",
+  "ejes": [
+   {
+    "eje": "eje-costas-2023",
+    "posicion": "mantener"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0070",
+  "subtema": "amb-residuos",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Subvencionar a Formentera el coste del transporte de residuos urbanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0071",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Fomentar una agricultura más ecológica basada en productos autóctonos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0072",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Contribuir desde el Estado a preservar y recuperar el paisaje agrícola",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0073",
+  "subtema": "agri-rural",
+  "otros": [],
+  "titular": "Impulsar el desarrollo rural con ayudas a los payeses",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0074",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Crear un juzgado de primera instancia e instrucción en Formentera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0075",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Dotar las plantillas de los cuerpos de seguridad para garantizar un nivel adecuado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0076",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Crear las infraestructuras necesarias para los cuerpos de seguridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0077",
+  "subtema": "inst-administracion",
+  "otros": [
+   "viv-general"
+  ],
+  "titular": "Resolver el problema de vivienda de los funcionarios del Estado en las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0078",
+  "subtema": "terr-insular",
+  "otros": [],
+  "titular": "Reconocer plenamente lo que comporta la insularidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0079",
+  "subtema": "terr-insular",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Aumentar el plus de insularidad de los funcionarios del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0080",
+  "subtema": "terr-insular",
+  "otros": [],
+  "titular": "Extender los descuentos de residente a los residentes extracomunitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0081",
+  "subtema": "terr-insular",
+  "otros": [
+   "hac-irpf"
+  ],
+  "titular": "Establecer un IVA balear reducido que compense la insularidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0082",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Revisar las dotaciones económicas de las transferencias ya asumidas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0083",
+  "subtema": "terr-insular",
+  "otros": [],
+  "titular": "Suprimir el límite europeo de minimis para las empresas insulares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0084",
+  "subtema": "terr-insular",
+  "otros": [
+   "inst-organos"
+  ],
+  "titular": "Crear una comisión del Senado sobre la insularidad de Baleares y Canarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0085",
+  "subtema": "terr-insular",
+  "otros": [],
+  "titular": "Profundizar en el Régimen Especial de Baleares para compensar la pluriinsularidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0086",
+  "subtema": "trans-aeropuertos",
+  "otros": [],
+  "titular": "Reclamar la cogestión de puertos y aeropuertos con comunidad, consejo y municipios",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Quién debe gestionar los puertos y aeropuertos? → cogestión con la comunidad, el consejo insular y los municipios"
+ },
+ {
+  "id": "eif-0087",
+  "subtema": "terr-competencias",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Acelerar el traspaso de competencias a Baleares con presupuesto adecuado",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0088",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Hacer oficiales las cuatro lenguas en las instituciones comunes del Estado",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con el uso de las lenguas cooficiales en las instituciones del Estado? → hacerlas oficiales en todas ellas"
+ },
+ {
+  "id": "eif-0089",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Permitir dirigirse a las instituciones estatales en cualquiera de las cuatro lenguas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0090",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Crear un espacio comunicacional catalán con un marco legal que lo favorezca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0091",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Equiparar las titulaciones de lengua valenciana y lengua catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0092",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Impulsar que las televisiones privadas emitan en la lengua propia del territorio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0093",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Promover la oficialidad del catalán en las instituciones de la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0094",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "terr-autodeterminacion"
+  ],
+  "titular": "Reconocer la plurinacionalidad y establecer un nuevo sistema de financiación autonómica",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0095",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Reformar el Senado como cámara de representación territorial",
+  "ejes": [
+   {
+    "eje": "eje-senado",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "eif-0096",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Modificar la ley electoral para aumentar la representatividad de todas las fuerzas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0097",
+  "subtema": "inst-electoral",
+  "otros": [
+   "inst-organos"
+  ],
+  "titular": "Reformar la Constitución para que Formentera elija un senador propio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0098",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Racionalizar la estructura territorial y reformar la actuación de las administraciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0099",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Crear un registro público de ingresos y patrimonio de los cargos públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0100",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Impulsar la participación y el debate ciudadano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0101",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Avanzar en la construcción política de una Europa respetuosa con su diversidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0102",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Compromiso con la resolución pacífica de los conflictos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0103",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Destinar el 0,7 % del PIB a ayuda y cooperación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0104",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Condonar la deuda a los países en vías de desarrollo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "eif-0105",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Lugar y fecha del programa: Ibiza, junio de 2023",
+  "ejes": [],
+  "nota": ""
+ }
+]

@@ -1,0 +1,4 @@
+# ecp-1143: «contracte o fons públics»: «fons» es plural («fondos») y el adjetivo también; «contrato o fondo público» cambiaba el número
+@@@ ecp-1143
+@t
+- Desplegar mecanismos que permitan que el incumplimiento de la cuota reciba una sanción, cuyo importe se destine a inserción sociolaboral del colectivo. El incumplimiento será también un factor limitante a la hora de acceder a cualquier clase de contrato o fondos públicos.

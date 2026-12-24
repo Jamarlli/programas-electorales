@@ -1,0 +1,63 @@
+{
+ "id": "generales-2023-07",
+ "nombre": "Elecciones generales del 23 de julio de 2023",
+ "tipo": "generales",
+ "fecha": "2023-07-23",
+ "legislatura": "XV",
+ "camaras": [
+  "congreso",
+  "senado"
+ ],
+ "resultados": "definitivo",
+ "fuente_resultados": "Junta Electoral Central",
+ "escrutado": {
+  "congreso": null,
+  "senado": null
+ },
+ "fecha_escrutinio": {
+  "congreso": null,
+  "senado": null
+ },
+ "fuentes": [
+  {
+   "archivo": "boe.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15066",
+   "descripcion": "BOE-A-2023-15066 (BOE núm. 152, 27-6-2023): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+   "descargado": "2026-12-23T15:42:35+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2023-15548.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15548",
+   "descripcion": "BOE-A-2023-15548 (BOE núm. 158, 4-7-2023): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-23T15:42:37+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2023-15828.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15828",
+   "descripcion": "BOE-A-2023-15828 (BOE núm. 161, 7-7-2023): corrección de errores de las candidaturas proclamadas; proclama las listas de PACMA en Teruel",
+   "descargado": "2026-12-23T15:42:39+01:00"
+  },
+  {
+   "archivo": "jec-cuadros.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-18907",
+   "descripcion": "BOE-A-2023-18907 (BOE núm. 209, 1-9-2023): resolución de la Presidencia de la Junta Electoral Central con el resumen de los resultados definitivos; votos y escaños al Congreso por circunscripción (cuadros II y III)",
+   "descargado": "2026-12-23T15:42:31+01:00"
+  },
+  {
+   "archivo": "jec-relaciones.txt",
+   "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
+   "descripcion": "El texto del PDF de la misma resolución (BOE-A-2023-18907): el cuadro I y las relaciones de diputados y senadores electos, que en el XML son imágenes",
+   "descargado": "2026-12-23T15:43:40+01:00"
+  },
+  {
+   "archivo": "jec-correccion-BOE-A-2023-19537.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-19537",
+   "descripcion": "BOE-A-2023-19537 (BOE núm. 222, 16-9-2023): corrección de la resolución de resultados; solo los votos de un candidato al Senado por Madrid que no salió elegido",
+   "descargado": "2026-12-23T15:42:33+01:00"
+  }
+ ],
+ "fecha_datos": "2026-12-23",
+ "fecha_programas": "2026-12-24",
+ "fuente": "Candidaturas: BOE-A-2023-15066 (candidaturas proclamadas, 27-6-2023) con sus correcciones BOE-A-2023-15548 y BOE-A-2023-15828, Agencia Estatal Boletín Oficial del Estado. Resultados: los definitivos de la Junta Electoral Central (BOE-A-2023-18907, 1-9-2023, con su corrección BOE-A-2023-19537). Programas: programas-electorales (github.com/Jamarlli/programas-electorales), a partir de los que publicó cada partido. El texto de los programas es de cada partido. La traducción al castellano de los que están en otra lengua es automática y no tiene licencia propia. Titulares, clasificación y posturas están hechos con IA, bajo CC BY 4.0.",
+ "web": null
+}

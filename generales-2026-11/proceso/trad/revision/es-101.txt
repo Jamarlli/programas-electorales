@@ -1,0 +1,8 @@
+# arames-0016: «hoteleria» no es «hostelería» (que incluye bares y restaurantes; en catalán, «hostaleria») → «hotelería»
+@@@ arames-0016
+@t
+15. Elaboraremos un plan de choque contra la precariedad en los sectores de la limpieza, los cuidados, el comercio, las educadoras 0-3, las TCAE y la hotelería, con un incremento de la inspección de trabajo. Con el fin de eliminar la precariedad laboral, mejoraremos las condiciones de trabajo y garantizaremos el reconocimiento social y económico de los cuidados.
+# arames-0042: palabra añadida («prohibición»); se corrige la concordancia sin añadir otro nombre de lo prohibido
+@@@ arames-0042
+@t
+41. Prohibiremos los vuelos privados en los aeropuertos de los territorios insulares, con fundamento en la necesaria reducción de emisiones y las externalidades ambientales que provoca el transporte aéreo.

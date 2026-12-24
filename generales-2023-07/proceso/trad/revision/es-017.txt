@@ -1,0 +1,6 @@
+# compromis-0055: «acolliment», en los permisos junto a nacimiento y adopción, es el término legal «acogimiento», no «acogida» (igual que en es-008 y es-010)
+@@@ compromis-0055
+@t
+7. Incremento de los permisos por nacimiento, acogimiento y adopción hasta los 6 meses para cada persona progenitora. En el caso de las familias monoparentales, se disfrutará de la suma de los dos permisos.
+@q
+Incremento de los permisos por nacimiento, acogimiento y adopción hasta los 6 meses para cada persona progenitora

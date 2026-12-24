@@ -1,0 +1,2000 @@
+{
+ "eleccion": "generales-2023-07",
+ "misma_candidatura": {
+  "regla": "Dos listas del BOE son la misma candidatura si sus siglas coinciden una vez quitadas tildes, mayúsculas, espacios y signos. Las siglas son el último paréntesis de la denominación (o lo que diga lectura_siglas). Si el BOE no da siglas, cuenta el nombre. Las excepciones, abajo.",
+  "total": 26,
+  "excepciones": [
+   {
+    "literal": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDÈNCIA",
+    "con_siglas": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+    "motivo": "Barcelona, Senado (BOE-A-2023-15066): el BOE no pone siglas; es el mismo nombre (solo cambia la tilde de INDEPENDÈNCIA) que las listas de Girona, Lleida y Tarragona, «ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA (ERC-ESQUERRES PER LA INDEPENDÈNCIA)»."
+   },
+   {
+    "literal": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+    "con_siglas": "PSE-EE (PSOE)",
+    "motivo": "Bizkaia y Gipuzkoa, Congreso y Senado: las siglas van sin paréntesis exterior (en Gipuzkoa ya en el BOE-A-2023-15066; en Bizkaia, tras la corrección BOE-A-2023-15548, que se lo quita). Leído al pie de la letra, el último paréntesis sería «PSOE» y juntaría estas listas con las del PSOE. Es el mismo nombre que las listas del PSE-EE (PSOE) de Álava, y en Bizkaia el BOE original ponía «(PSE-EE (PSOE))»."
+   },
+   {
+    "literal": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) [PSE-EE (PSOE)]",
+    "con_siglas": "PSE-EE (PSOE)",
+    "motivo": "Álava, Congreso y Senado: el BOE pone las siglas entre corchetes, no entre paréntesis; leído al pie de la letra el último paréntesis sería «PSOE». Es el mismo nombre que las de Bizkaia y Gipuzkoa."
+   }
+  ]
+ },
+ "cambios_22_12": [
+  "27 candidaturas con escaño pasan a 26, aplicando la regla de siglas a las listas del BOE-A-2023-15066 y sus correcciones (BOE-A-2023-15548 y 15828).",
+  "Se juntan en sumar (18/0) sumar, sumar-andalucia, sumar-galicia y sumar-canarias: todas con siglas SUMAR. Las tres regionales pasan a llevar el programa de Sumar.",
+  "izquierdas-independencia (nombre que no está en el BOE) se separa en erc-esquerres-independencia (null/3) y eh-bildu-independentzia-ezkerretik (null/4).",
+  "junts (7/1) se separa en junts (JxCAT-JUNTS, Girona, Lleida y Tarragona: 4/1) y junts-barcelona (JUNTS (JUNTS): 3/0).",
+  "pp sigue siendo una (137/120): sus tres denominaciones bilingües tienen siglas PP.",
+  "null donde no se presentaba: senado de erc, eh-bildu y sumar-mes; congreso de asg, ahi, eivissa-formentera-senat y de las dos listas del Senado de ERC y EH Bildu.",
+  "Nombres y siglas literales del BOE (la denominación más repetida) y campo denominaciones con todas las del BOE. Cambian siglas: compromis-sumar (SUMAR-COMPROMÍS), sumar-mes (MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR), ahi (A.H.I.), eivissa-formentera-senat (PSOE-SUMAR-EUIB-ARA EIVISSA), junts (JxCAT-JUNTS), sumar-aragon y otras solo de mayúsculas.",
+  "Programas: junts-barcelona y erc-esquerres-independencia llevan como 'declarado' el de Junts y el de ERC, porque el propio documento lo dice (citas en fuente_relacion). eh-bildu-independentzia-ezkerretik queda sin_programa 'pendiente-javier'."
+ ],
+ "fecha_busqueda": "2026-12-21",
+ "fuentes_representacion": [
+  "https://www.boe.es/boe/dias/2023/06/27/pdfs/BOE-A-2023-15066.pdf (candidaturas proclamadas al Congreso y al Senado, BOE núm. 152, 27-06-2023): universo de listas y denominaciones literales",
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15548 (corrección de errores, 04-07-2023): siglas de SUMAR MÉS al Congreso por Baleares y de PSE-EE (PSOE) en Bizkaia",
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15828 (corrección de errores, 07-07-2023): proclama PACMA en Teruel; no afecta a ninguna candidatura con escaño",
+  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-18907 (Resolución de 30-08-2023 de la Presidencia de la JEC, resumen de resultados y relación de diputados y senadores proclamados electos; PDF: https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf, 74 págs.; conteo hecho sobre la 'Relación de Diputados proclamados electos' y la 'Relación de Senadores proclamados electos')",
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-19537 (corrección de errores de 14-09-2023: solo corrige los votos de un candidato no electo al Senado por Madrid; no cambia escaños)",
+  "https://valenciaplaza.com/valenciaplaza/doce-coaliciones-se-presentan-elecciones-23j (prensa: las 12 coaliciones registradas en la JEC y sus integrantes)",
+  "https://www.infobae.com/espana/2023/06/08/erc-y-bildu-iran-juntos-el-23j-al-senado-con-el-nombre-de-izquierdas-por-la-independencia/ (coalición ERC-EH Bildu solo al Senado)",
+  "https://www.noudiari.es/local-ibiza/eivissa-i-formentera-al-senat-coalicio-de-les-forces-progressistes-per-guanyar-les-eleccions (coalición Eivissa i Formentera al Senat)",
+  "https://www.noudiari.es/local-ibiza/juanjo-ferrer-i-neus-massanet-candidats-de-la-coalicio-eivissa-i-formentera-al-senat",
+  "Nota: infoelectoral.interior.gob.es (ficheros 02202307_MESA.zip y 03202307_MESA.zip) devolvió HTTP 403 desde aquí; no se pudo cotejar con el Ministerio del Interior. Las cifras salen de la JEC (BOE). Cuadre: Congreso 350 = PP 137 + PSOE y federaciones 121 (PSOE 85, PSC 19, PSdeG 7, PSE-EE 5, PSIB 3, PSN 2) + VOX 33 + Sumar y sus marcas 31 (10+7+5+4+2+1+1+1) + ERC 7 + Junts 7 + EH Bildu 6 + EAJ-PNV 5 + BNG 1 + CCa 1 + UPN 1. Cuadro II de la JEC: PP 137, PSOE 102 (incluye PSdeG, PSE, PSIB y PSN), VOX 33, SUMAR 31, PSC 19, ERC 7, JUNTS 7, EH Bildu 6, EAJ-PNV 5, BNG 1, CCa 1, UPN 1. Senado: 208 elegidos en las urnas = PP 120 + PSOE y federaciones 72 (PSOE 48, PSC 12, PSE-EE 4, PSdeG 4, PSN 3, PSIB 1) + Izquierdas por la Independencia 7 (ERC 3, EH Bildu 4) + EAJ-PNV 4 + Junts 1 + UPN 1 + ASG 1 + AHI 1 + Eivissa i Formentera al Senat 1. En Teruel el BOE da como electo del PP a Carlos Boné Amela, que entró tras la renuncia anticipada de Manuel Blasco; en Madrid, a un diputado de VOX que entró tras la renuncia anticipada de Iván Espinosa de los Monteros. Ninguna de las dos cambia el reparto. Los senadores de designación autonómica no cuentan."
+ ],
+ "candidaturas": [
+  {
+   "id": "pp",
+   "nombre": "PARTIDO POPULAR",
+   "siglas": "PP",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Albacete (Congreso)",
+      "Albacete (Senado)",
+      "Alicante (Congreso)",
+      "Alicante (Senado)",
+      "Almería (Congreso)",
+      "Almería (Senado)",
+      "Álava (Congreso)",
+      "Álava (Senado)",
+      "Asturias (Congreso)",
+      "Asturias (Senado)",
+      "Ávila (Congreso)",
+      "Ávila (Senado)",
+      "Badajoz (Congreso)",
+      "Badajoz (Senado)",
+      "Baleares (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)",
+      "Bizkaia (Congreso)",
+      "Bizkaia (Senado)",
+      "Burgos (Congreso)",
+      "Burgos (Senado)",
+      "Cáceres (Congreso)",
+      "Cáceres (Senado)",
+      "Cádiz (Congreso)",
+      "Cádiz (Senado)",
+      "Cantabria (Congreso)",
+      "Cantabria (Senado)",
+      "Castellón (Congreso)",
+      "Castellón (Senado)",
+      "Ciudad Real (Congreso)",
+      "Ciudad Real (Senado)",
+      "Córdoba (Congreso)",
+      "Córdoba (Senado)",
+      "A Coruña (Congreso)",
+      "A Coruña (Senado)",
+      "Cuenca (Congreso)",
+      "Cuenca (Senado)",
+      "Gipuzkoa (Congreso)",
+      "Gipuzkoa (Senado)",
+      "Granada (Congreso)",
+      "Granada (Senado)",
+      "Guadalajara (Congreso)",
+      "Guadalajara (Senado)",
+      "Huelva (Congreso)",
+      "Huelva (Senado)",
+      "Huesca (Congreso)",
+      "Huesca (Senado)",
+      "Jaén (Congreso)",
+      "Jaén (Senado)",
+      "León (Congreso)",
+      "León (Senado)",
+      "Lugo (Congreso)",
+      "Lugo (Senado)",
+      "Madrid (Congreso)",
+      "Madrid (Senado)",
+      "Málaga (Congreso)",
+      "Málaga (Senado)",
+      "Murcia (Congreso)",
+      "Murcia (Senado)",
+      "Navarra (Congreso)",
+      "Navarra (Senado)",
+      "Ourense (Congreso)",
+      "Ourense (Senado)",
+      "Palencia (Congreso)",
+      "Palencia (Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso)",
+      "Pontevedra (Senado)",
+      "La Rioja (Congreso)",
+      "La Rioja (Senado)",
+      "Salamanca (Congreso)",
+      "Salamanca (Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso)",
+      "Segovia (Senado)",
+      "Sevilla (Congreso)",
+      "Sevilla (Senado)",
+      "Soria (Congreso)",
+      "Soria (Senado)",
+      "Teruel (Congreso)",
+      "Teruel (Senado)",
+      "Toledo (Congreso)",
+      "Toledo (Senado)",
+      "Valencia (Congreso)",
+      "Valencia (Senado)",
+      "Valladolid (Congreso)",
+      "Valladolid (Senado)",
+      "Zamora (Congreso)",
+      "Zamora (Senado)",
+      "Zaragoza (Congreso)",
+      "Zaragoza (Senado)",
+      "Ceuta (Congreso)",
+      "Ceuta (Senado)",
+      "Melilla (Congreso)",
+      "Melilla (Senado)"
+     ]
+    },
+    {
+     "nombre": "PARTIDO POPULAR/PARTIT POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Barcelona (Senado)",
+      "Lleida (Congreso)",
+      "Lleida (Senado)"
+     ]
+    },
+    {
+     "nombre": "PARTIT POPULAR/PARTIDO POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Girona (Congreso)",
+      "Girona (Senado)",
+      "Tarragona (Congreso)",
+      "Tarragona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 137,
+    "senado": 120,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/pp/programa_electoral_pp_23j_feijoo_2023.pdf",
+     "titulo": "Programa electoral. Un proyecto al servicio de un gran país. 365 medidas",
+     "url_origen": "https://www.pp.es/storage/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf",
+     "url_descarga": "https://www.pp.es/storage/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 6 (carta de Alberto Núñez Feijóo): «El 23 de julio los españoles tomaremos la palabra y expresaremos nuestra opinión»; p. 8: firma «Alberto Núñez Feijóo, Presidente del Partido Popular»; p. 12: «Nuestro compromiso, para la próxima legislatura…»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c93baafc88bdcb33adcd7e8be9dc309b09056362183ad7b7767f3d5134313108",
+     "paginas": 112,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Lo descargué hoy de pp.es (HTTP 200). En el mismo sitio está https://www.pp.es/storage/2023/07/23J-365-MEDIDAS.pdf, que es el mismo fichero byte a byte (mismo sha256). Solo he guardado una copia.",
+      "pp.es tiene además un resumen de 5 páginas: https://www.pp.es/storage/2023/07/23.07.04._resumen_programa_electoral.pdf (sha256 134cba662340ad555bfc0cc810e8c10bf0e62373185531c5b67f4ebdf79cdea7). Me quedo con el programa completo y el resumen no lo guardo.",
+      "Hay 8 páginas sin texto (portadas o separadores con imagen). El resto tiene capa de texto.",
+      "Sobre el PPC: no he encontrado un programa propio del PP de Cataluña para el 23J. Busqué en la web y revisé la CDX de pp.es/storage/2023/06 y 2023/07. Los 6 electos de Barcelona y Tarragona van con el nombre bilingüe del mismo partido, así que el programa es propio. No he revisado la web ppcatalunya.cat en Wayback.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: web.archive.org/cdx/search/cdx?url=www.pp.es/storage/2023/06/&matchType=prefix&filter=mimetype:application/pdf",
+    "CDX: web.archive.org/cdx/search/cdx?url=www.pp.es/storage/2023/07/&matchType=prefix&filter=mimetype:application/pdf",
+    "WebSearch: programa electoral PP elecciones generales 2023 pdf pp.es",
+    "WebSearch: PP Catalunya programa electoral propio 23J 2023"
+   ],
+   "nota": "Por la regla de siglas, una sola candidatura: «PARTIDO POPULAR (PP)», «PARTIDO POPULAR/PARTIT POPULAR (PP)» (Barcelona y Lleida) y «PARTIT POPULAR/PARTIDO POPULAR (PP)» (Girona y Tarragona) tienen las mismas siglas. Escaños: 131/120 + 5/0 (Barcelona) + 1/0 (Tarragona)."
+  },
+  {
+   "id": "psoe",
+   "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+     "siglas": "PSOE",
+     "circunscripciones": [
+      "Albacete (Congreso)",
+      "Albacete (Senado)",
+      "Alicante (Congreso)",
+      "Alicante (Senado)",
+      "Almería (Congreso)",
+      "Almería (Senado)",
+      "Asturias (Congreso)",
+      "Asturias (Senado)",
+      "Ávila (Congreso)",
+      "Ávila (Senado)",
+      "Badajoz (Congreso)",
+      "Badajoz (Senado)",
+      "Burgos (Congreso)",
+      "Burgos (Senado)",
+      "Cáceres (Congreso)",
+      "Cáceres (Senado)",
+      "Cádiz (Congreso)",
+      "Cádiz (Senado)",
+      "Cantabria (Congreso)",
+      "Cantabria (Senado)",
+      "Castellón (Congreso)",
+      "Castellón (Senado)",
+      "Ciudad Real (Congreso)",
+      "Ciudad Real (Senado)",
+      "Córdoba (Congreso)",
+      "Córdoba (Senado)",
+      "Cuenca (Congreso)",
+      "Cuenca (Senado)",
+      "Granada (Congreso)",
+      "Granada (Senado)",
+      "Guadalajara (Congreso)",
+      "Guadalajara (Senado)",
+      "Huelva (Congreso)",
+      "Huelva (Senado)",
+      "Huesca (Congreso)",
+      "Huesca (Senado)",
+      "Jaén (Congreso)",
+      "Jaén (Senado)",
+      "León (Congreso)",
+      "León (Senado)",
+      "Madrid (Congreso)",
+      "Madrid (Senado)",
+      "Málaga (Congreso)",
+      "Málaga (Senado)",
+      "Murcia (Congreso)",
+      "Murcia (Senado)",
+      "Palencia (Congreso)",
+      "Palencia (Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "La Rioja (Congreso)",
+      "La Rioja (Senado)",
+      "Salamanca (Congreso)",
+      "Salamanca (Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso)",
+      "Segovia (Senado)",
+      "Sevilla (Congreso)",
+      "Sevilla (Senado)",
+      "Soria (Congreso)",
+      "Soria (Senado)",
+      "Teruel (Congreso)",
+      "Teruel (Senado)",
+      "Toledo (Congreso)",
+      "Toledo (Senado)",
+      "Valencia (Congreso)",
+      "Valencia (Senado)",
+      "Valladolid (Congreso)",
+      "Valladolid (Senado)",
+      "Zamora (Congreso)",
+      "Zamora (Senado)",
+      "Zaragoza (Congreso)",
+      "Zaragoza (Senado)",
+      "Ceuta (Congreso)",
+      "Ceuta (Senado)",
+      "Melilla (Congreso)",
+      "Melilla (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 85,
+    "senado": 48,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1 (portada): «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»; p. 2 (al pie del índice): «MADRID 7 DE JULIO 2023»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
+      "Solo una página sin texto.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: web.archive.org/cdx/search/cdx?url=www.psoe.es/media-content/2023/07/&matchType=prefix&filter=mimetype:application/pdf (3 PDF; el programa es PROGRAMA_ELECTORAL-GENERALES-2023.pdf)",
+    "CDX: web.archive.org/cdx/search/cdx?url=www.psoe.es/media-content/2023/06/&matchType=prefix&filter=mimetype:application/pdf",
+    "Descarga directa de psoe.es: bloqueada por Incapsula",
+    "WebSearch: programa electoral PSOE elecciones generales 23 julio 2023 pdf psoe.es"
+   ]
+  },
+  {
+   "id": "psc",
+   "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+   "siglas": "PSC",
+   "denominaciones": [
+    {
+     "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+     "siglas": "PSC",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Barcelona (Senado)",
+      "Girona (Congreso)",
+      "Girona (Senado)",
+      "Lleida (Congreso)",
+      "Lleida (Senado)",
+      "Tarragona (Congreso)",
+      "Tarragona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 19,
+    "senado": 12,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023 (PSOE)",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "ElNacional.cat, «Programes electorals a Catalunya 2023: què proposa cada partit?», Malena Ramajo, 23-07-2023 (https://www.elnacional.cat/ca/eleccions/generals-2023/programes-electorals-catalunya-2023-eleccions-generals_1064277_102.html): «El PSC no ha fet un programa electoral propi per a aquests comicis, de manera que només és possible consultar el programa electoral del PSOE»",
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es el mismo fichero que el del PSOE; no lo he duplicado en una carpeta psc.",
+      "La fuente es prensa, no el PSC. Dice que el PSC no hizo programa propio y que solo se puede consultar el del PSOE. No he encontrado ningún texto del propio PSC que diga que asume el programa del PSOE.",
+      "En la CDX de socialistes.cat (wp-content/uploads/2023/06 y 2023/07, y las páginas de junio de 2023 a julio de 2024) no aparece ningún programa para las generales de 2023. Solo salen el Programa Marc de las municipales de 2023, el presupuesto de campaña y una carta a la militancia del 23J.",
+      "El PDF «programa-electoral-generals-2023-v2.pdf» alojado en elnacional.cat no es del PSC: su índice («El nostre compromís a Madrid», «El repte nacional: Catalunya») corresponde a otra formación catalanista.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: web.archive.org/cdx/search/cdx?url=www.socialistes.cat/wp-content/uploads/2023/06/&matchType=prefix&filter=mimetype:application/pdf",
+    "CDX: web.archive.org/cdx/search/cdx?url=www.socialistes.cat/wp-content/uploads/2023/07/&matchType=prefix&filter=mimetype:application/pdf",
+    "CDX: web.archive.org/cdx/search/cdx?url=www.socialistes.cat/&matchType=prefix&from=202306&to=202407 (4834 URL, filtradas por program|23j|generals|propost|compromis)",
+    "WebSearch: PSC socialistes.cat programa electoral eleccions generals 23 juliol 2023",
+    "WebSearch: PSC programa 23J Illa Batet (modo extendido): lleva al artículo de ElNacional.cat",
+    "Leído: es.ara.cat, «Sánchez ignora la mesa de diálogo…» (no habla de un programa del PSC)"
+   ]
+  },
+  {
+   "id": "psdeg-psoe",
+   "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+   "siglas": "PSdeG-PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "siglas": "PSdeG-PSOE",
+     "circunscripciones": [
+      "A Coruña (Congreso)",
+      "A Coruña (Senado)",
+      "Lugo (Congreso)",
+      "Lugo (Senado)",
+      "Ourense (Congreso)",
+      "Ourense (Senado)",
+      "Pontevedra (Congreso)",
+      "Pontevedra (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 7,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "estatal",
+     "fuente_relacion": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "prueba_eleccion": "p. 1 (portada): «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»; p. 2 (al pie del índice): «MADRID 7 DE JULIO 2023»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
+      "Solo una página sin texto.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+     ],
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: web.archive.org/cdx/search/cdx?url=www.psdeg-psoe.com/&matchType=prefix&from=202305&to=202312",
+    "CDX: psdeg.gal, www.psdeg.gal, psdegpsoe.gal, www.psdegpsoe.gal (sin capturas)",
+    "Wayback: www.psdeg-psoe.com/ del 20230701061454 y del 20230723223803",
+    "API: socialistas.gal/wp-json/wp/v2/posts (después del 2023-06-20 y antes del 2023-07-24: vacía; la entrada más antigua es de 2025-12)",
+    "WebSearch: PSdeG programa electoral eleccións xerais 23 xullo 2023",
+    "WebSearch: Besteiro PSdeG 23J programa compromisos",
+    "WebSearch: PSdeG presenta en Galicia el programa electoral del PSOE 23J Formoso",
+    "WebSearch: Formoso programa PSOE 23-X xerais",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "Wayback: CDX de psdeg-psoe.com del 15-06 al 30-09-2023 y noticias bajadas (98 URL pedidas, casi todas obtenidas), buscando «programa», «23X» y «lexislatura».",
+    "Buscador en gallego y castellano, prensa gallega admitida."
+   ]
+  },
+  {
+   "id": "pse-ee-psoe",
+   "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+     "siglas": "PSE-EE (PSOE)",
+     "circunscripciones": [
+      "Bizkaia (Congreso)",
+      "Bizkaia (Senado)",
+      "Gipuzkoa (Congreso)",
+      "Gipuzkoa (Senado)"
+     ]
+    },
+    {
+     "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+     "siglas": "[PSE-EE (PSOE)]",
+     "circunscripciones": [
+      "Álava (Congreso)",
+      "Álava (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 5,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023 (PSOE)",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Onda Vasca, «Eneko Andueza se lanza a por el voto de la juventud», 11-07-2023 (https://www.ondavasca.com/eneko-andueza-se-lanza-a-por-el-voto-de-la-juventud/): «El secretario general del PSE, Eneko Andueza, […] asegurando que numerosas medidas del programa electoral de su partido para el 23-J están destinadas a que la juventud “pueda emprender un proyecto de vida” […] Para ello, explicó que el PSOE propone, entre otras cuestiones, “habilitar 250.000 plazas en los estudios de Formación Profesional, garantizar la gratuidad en los estudios universitarios y de FP superior para aquellos estudiantes que aprueben a la primera u ofrecer transporte público gratuito para estudiantes hasta los 24 años”»",
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es el mismo fichero que el del PSOE; no lo he duplicado.",
+      "La declaración es indirecta. Andueza habla del «programa electoral de su partido para el 23-J» y, como medidas de ese programa, cita las del PSOE. No he encontrado un texto del PSE-EE que diga expresamente que asume el programa del PSOE. Si el criterio es estricto, esta candidatura debería quedar como «no-encontrado».",
+      "En la CDX de socialistasvascos.com (junio a diciembre de 2023) no hay programa para las generales. Solo aparecen la presentación del programa del 28M, las candidaturas del 23J y notas de prensa de campaña.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: la cita de Onda Vasca está en el artículo tal como se transcribe. Se mantiene «declarado»: Andueza presenta las medidas del PSOE como las del programa de su partido para el 23-J."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: web.archive.org/cdx/search/cdx?url=www.socialistasvascos.com/&matchType=prefix&from=202306&to=202312 (2245 URL; filtradas por pdf|program|generales|23j y documentos/eventos y documentos/noticias)",
+    "WebSearch: PSE-EE socialistas vascos programa elecciones generales 23J 2023",
+    "WebSearch: \"PSE\" \"programa electoral del PSOE\" Euskadi 23J Andueza",
+    "Leído: ondavasca.com/eneko-andueza-se-lanza-a-por-el-voto-de-la-juventud/"
+   ],
+   "nota": "Las siglas se imprimen de tres formas: «(PSE-EE (PSOE))» en Bizkaia en el BOE-A-2023-15066, que la corrección BOE-A-2023-15548 deja sin paréntesis exterior, «PSE-EE (PSOE)»; «PSE-EE (PSOE)» sin paréntesis exterior en Gipuzkoa ya en el BOE-A-2023-15066; y «[PSE-EE (PSOE)]» en Álava. Ver misma_candidatura.excepciones."
+  },
+  {
+   "id": "psib-psoe",
+   "nombre": "PARTIDO SOCIALISTA DE ISLAS BALEARES-PSOE",
+   "siglas": "PSIB-PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA DE ISLAS BALEARES-PSOE",
+     "siglas": "PSIB-PSOE",
+     "circunscripciones": [
+      "Baleares (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 3,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023 (PSOE)",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "psib-psoe.org (web oficial), entrada del 07-07-2023 «Armengol demana el vot per al PSOE perquè “som l’instrument útil per frenar l’extrema dreta…”» (https://www.psib-psoe.org/armengol-demana-el-vot-per-al-psoe-perque-som-linstrument-util-per-frenar-lextrema-dreta-pero-tambe-per-creixer-economicament-i-garantir-drets/): «La candidata del PSIB-PSOE al Congrés, Francina Armengol ha assistit a l’acte de presentació del programa electoral del PSOE per a les pròximes eleccions generals del 23 de juliol […] A la trobada, també han assistit els números 2, 3 i 6 de la candidatura balear al Congrés […]». Lo refuerza Periódico de Ibiza, 07-07-2023, con palabras de Milena Herrera (n.º 3 de la lista del PSIB-PSOE): «el programa del PSOE “se centra en mejorar la vida de las personas de estas islas y este país”»",
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es el mismo fichero que el del PSOE; no lo he duplicado.",
+      "La fuente es la propia web del PSIB-PSOE. Presenta el programa del PSOE como el de su candidatura, aunque no usa una fórmula expresa del tipo «hacemos nuestro». He revisado las 47 entradas de psib-psoe.org del 26-06 al 23-07-2023 (con la API de WordPress) y ninguna habla de un programa propio para el 23J.",
+      "El «Programa PSIB23» (psib-psoe.org/wp-content/uploads/Programa_PSIB23_digital_V3-1-2.pdf) es de las autonómicas, insulares y municipales del 28 de mayo de 2023. No vale para esta elección.",
+      "Solo vale para la candidatura PSIB-PSOE (Congreso y senador de Mallorca). Las coaliciones al Senado de Ibiza y Formentera van aparte y no heredan este programa.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "API: psib-psoe.org/wp-json/wp/v2/posts?after=2023-06-25&before=2023-07-24 (47 entradas; búsqueda de «programa» en el contenido)",
+    "WebSearch: PSIB-PSOE programa electoral eleccions generals 23J 2023 Illes Balears",
+    "Leído: periodicodeibiza.es/pitiusas/ibiza/2023/07/07/1971825/milena-herrera-dice-programa-del-psoe-para-23j-…"
+   ]
+  },
+  {
+   "id": "psn-psoe",
+   "nombre": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
+   "siglas": "PSN-PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
+     "siglas": "PSN-PSOE",
+     "circunscripciones": [
+      "Navarra (Congreso)",
+      "Navarra (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "titulo": "Programa electoral. Elecciones generales 23 julio 2023",
+     "url_origen": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230709064011id_/https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "estatal",
+     "fuente_relacion": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "prueba_eleccion": "p. 1 (portada): «PROGRAMA ELECTORAL ELECCIONES GENERALES 23 JULIO 2023»; p. 12: «El próximo 23 de julio, los españoles y las españolas estamos llamados a las urnas»; p. 2 (al pie del índice): «MADRID 7 DE JULIO 2023»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "02d4972a848250fec9b8b2cffc5aaa78733acb0ac010e79ce1787161f91a42f2",
+     "paginas": 272,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
+      "Solo una página sin texto.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+     ],
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://web.archive.org/cdx/search/cdx?url=psn-psoe.org/*&filter=mimetype:application/pdf&from=2023&to=2023",
+    "https://web.archive.org/cdx/search/cdx?url=psn-psoe.org/*&from=20230601&to=20230815",
+    "https://web.archive.org/web/20230720063054id_/https://www.psn-psoe.org// (portada en campaña; sin enlace a programa)",
+    "https://www.psn-psoe.org/wp-json/wp/v2/posts?after=2023-06-05T00:00:00&before=2023-07-25T00:00:00",
+    "WebSearch: PSN-PSOE elecciones generales 23 julio 2023 programa electoral Navarra",
+    "WebSearch: Santos Cerdán PSN 23J programa propuestas para Navarra",
+    "WebSearch: PSN-PSOE «programa electoral» PSOE Navarra 23J compromisos",
+    "Verificador: repetida la API de WordPress de psn-psoe.org (05-06 a 25-07-2023): una sola entrada («Construir Europa con los ayuntamientos», 23-06-2023), sin programa.",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "Wayback: archivos mensuales de psn-psoe.org de junio, julio y agosto de 2023 (todos los titulares) y 14 noticias de campaña a texto completo.",
+    "CDX de todos los PDF de psn-psoe.org: los de 2023 son forales y municipales del 28-M.",
+    "API de WordPress de psn-psoe.org: nada sobre un programa del 23J.",
+    "Buscador: PSN + 23J + programa; Noticias de Navarra, elDiario.es Navarra. Diario de Navarra no lo admite el buscador."
+   ]
+  },
+  {
+   "id": "vox",
+   "nombre": "VOX",
+   "siglas": "VOX",
+   "denominaciones": [
+    {
+     "nombre": "VOX",
+     "siglas": "VOX",
+     "circunscripciones": [
+      "Albacete (Congreso)",
+      "Albacete (Senado)",
+      "Alicante (Congreso)",
+      "Alicante (Senado)",
+      "Almería (Congreso)",
+      "Almería (Senado)",
+      "Álava (Congreso)",
+      "Álava (Senado)",
+      "Asturias (Congreso)",
+      "Asturias (Senado)",
+      "Ávila (Congreso)",
+      "Ávila (Senado)",
+      "Badajoz (Congreso)",
+      "Badajoz (Senado)",
+      "Baleares (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)",
+      "Barcelona (Congreso)",
+      "Barcelona (Senado)",
+      "Bizkaia (Congreso)",
+      "Bizkaia (Senado)",
+      "Burgos (Congreso)",
+      "Burgos (Senado)",
+      "Cáceres (Congreso)",
+      "Cáceres (Senado)",
+      "Cádiz (Congreso)",
+      "Cádiz (Senado)",
+      "Cantabria (Congreso)",
+      "Cantabria (Senado)",
+      "Castellón (Congreso)",
+      "Castellón (Senado)",
+      "Ciudad Real (Congreso)",
+      "Ciudad Real (Senado)",
+      "Córdoba (Congreso)",
+      "Córdoba (Senado)",
+      "A Coruña (Congreso)",
+      "A Coruña (Senado)",
+      "Cuenca (Congreso)",
+      "Cuenca (Senado)",
+      "Gipuzkoa (Congreso)",
+      "Gipuzkoa (Senado)",
+      "Girona (Congreso)",
+      "Girona (Senado)",
+      "Granada (Congreso)",
+      "Granada (Senado)",
+      "Guadalajara (Congreso)",
+      "Guadalajara (Senado)",
+      "Huelva (Congreso)",
+      "Huelva (Senado)",
+      "Huesca (Congreso)",
+      "Huesca (Senado)",
+      "Jaén (Congreso)",
+      "Jaén (Senado)",
+      "León (Congreso)",
+      "León (Senado)",
+      "Lleida (Congreso)",
+      "Lleida (Senado)",
+      "Lugo (Congreso)",
+      "Lugo (Senado)",
+      "Madrid (Congreso)",
+      "Madrid (Senado)",
+      "Málaga (Congreso)",
+      "Málaga (Senado)",
+      "Murcia (Congreso)",
+      "Murcia (Senado)",
+      "Navarra (Congreso)",
+      "Ourense (Congreso)",
+      "Ourense (Senado)",
+      "Palencia (Congreso)",
+      "Palencia (Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso)",
+      "Pontevedra (Senado)",
+      "La Rioja (Congreso)",
+      "La Rioja (Senado)",
+      "Salamanca (Congreso)",
+      "Salamanca (Senado)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso)",
+      "Segovia (Senado)",
+      "Sevilla (Congreso)",
+      "Sevilla (Senado)",
+      "Soria (Congreso)",
+      "Soria (Senado)",
+      "Tarragona (Congreso)",
+      "Tarragona (Senado)",
+      "Teruel (Congreso)",
+      "Teruel (Senado)",
+      "Toledo (Congreso)",
+      "Toledo (Senado)",
+      "Valencia (Congreso)",
+      "Valencia (Senado)",
+      "Valladolid (Congreso)",
+      "Valladolid (Senado)",
+      "Zamora (Congreso)",
+      "Zamora (Senado)",
+      "Zaragoza (Congreso)",
+      "Zaragoza (Senado)",
+      "Ceuta (Congreso)",
+      "Ceuta (Senado)",
+      "Melilla (Congreso)",
+      "Melilla (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 33,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/vox/Programa-VOX-2023-con-menos-peso.pdf",
+     "titulo": "Programa electoral para las Elecciones Generales del 23J de 2023",
+     "url_origen": "https://www.voxespana.es/wp-content/uploads/2023/07/Programa-VOX-2023-con-menos-peso.pdf",
+     "url_descarga": "https://web.archive.org/web/20231116091643id_/https://www.voxespana.es/wp-content/uploads/2023/07/Programa-VOX-2023-con-menos-peso.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «Programa electoral para las Elecciones Generales del 23J de 2023 – www.votaabascal.es»; p. 3: «PROGRAMA ELECTORAL PARA LAS ELECCIONES GENERALES 23 de julio de 2023»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "a63a7230318668bb141ade1b8957b86827e11c06ac57b2148e36011cfe8021db",
+     "paginas": 178,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La URL oficial ya no da el fichero: Cloudflare devuelve 403 hoy, y el Wayback la registra con 404 el 6-12-2026. La copia es la del Wayback más antigua, del 16-11-2023.",
+      "Que la web oficial lo enlazaba en campaña lo prueba el visor de voxespana.es capturado el 14-7-2023 (https://www.voxespana.es/?url=…Programa-VOX-2023-con-menos-peso.pdf&title=Programa-VOX-2023 con menos peso).",
+      "El nombre dice «con menos peso»: es una versión comprimida. En el CDX no aparece otra versión de 2023/07 más pesada.",
+      "Hay capturas posteriores con otro tamaño de registro (9-1-2025 y 13-3-2025). No las he comparado.",
+      "Metadatos: creado el 6-7-2023 y modificado el 13-7-2023 (iLovePDF).",
+      "Unas 29 páginas sin texto son portadillas o páginas en blanco. El resto tiene capa de texto.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://web.archive.org/cdx/search/cdx?url=voxespana.es/*&filter=mimetype:application/pdf&from=2023&to=2023 (sin resultados)",
+    "https://web.archive.org/cdx/search/cdx?url=www.voxespana.es/*&from=2023&to=2023&filter=original:.*programa.*",
+    "https://web.archive.org/cdx/search/cdx?url=voxespana.es/wp-content/uploads/2023/07/Programa*",
+    "https://web.archive.org/cdx/search/cdx?url=www.voxespana.es/wp-content/uploads/2023/07/*&collapse=urlkey (solo ese PDF de programa)",
+    "curl -I https://www.voxespana.es/wp-content/uploads/2023/07/Programa-VOX-2023-con-menos-peso.pdf → 403 de Cloudflare"
+   ],
+   "nota": "En Santa Cruz de Tenerife, Congreso, el BOE-A-2023-15066 da «7. VOX (VOX)» como «No proclamada» y ninguna corrección lo cambia; el cuadro II de la JEC (BOE-A-2023-18907) no le da votos allí. Por eso esa circunscripción no está en denominaciones (sí lo está Tenerife, Senado)."
+  },
+  {
+   "id": "sumar",
+   "nombre": "SUMAR",
+   "siglas": "SUMAR",
+   "denominaciones": [
+    {
+     "nombre": "SUMAR",
+     "siglas": "SUMAR",
+     "circunscripciones": [
+      "Albacete (Congreso)",
+      "Albacete (Senado)",
+      "Álava (Congreso)",
+      "Álava (Senado)",
+      "Asturias (Congreso)",
+      "Asturias (Senado)",
+      "Ávila (Congreso)",
+      "Ávila (Senado)",
+      "Badajoz (Congreso)",
+      "Badajoz (Senado)",
+      "Bizkaia (Congreso)",
+      "Bizkaia (Senado)",
+      "Burgos (Congreso)",
+      "Burgos (Senado)",
+      "Cáceres (Congreso)",
+      "Cáceres (Senado)",
+      "Cantabria (Congreso)",
+      "Cantabria (Senado)",
+      "Ciudad Real (Congreso)",
+      "Ciudad Real (Senado)",
+      "Cuenca (Congreso)",
+      "Cuenca (Senado)",
+      "Gipuzkoa (Congreso)",
+      "Gipuzkoa (Senado)",
+      "Granada (Congreso)",
+      "Granada (Senado)",
+      "Guadalajara (Congreso)",
+      "Guadalajara (Senado)",
+      "León (Congreso)",
+      "León (Senado)",
+      "Madrid (Congreso)",
+      "Madrid (Senado)",
+      "Murcia (Congreso)",
+      "Murcia (Senado)",
+      "Navarra (Congreso)",
+      "Navarra (Senado)",
+      "Palencia (Congreso)",
+      "Palencia (Senado)",
+      "La Rioja (Congreso)",
+      "La Rioja (Senado)",
+      "Salamanca (Congreso)",
+      "Salamanca (Senado)",
+      "Segovia (Congreso)",
+      "Segovia (Senado)",
+      "Soria (Congreso)",
+      "Soria (Senado)",
+      "Teruel (Congreso)",
+      "Teruel (Senado)",
+      "Toledo (Congreso)",
+      "Toledo (Senado)",
+      "Valladolid (Congreso)",
+      "Valladolid (Senado)",
+      "Zamora (Congreso)",
+      "Zamora (Senado)",
+      "Ceuta (Congreso)",
+      "Ceuta (Senado)",
+      "Melilla (Congreso)",
+      "Melilla (Senado)"
+     ]
+    },
+    {
+     "nombre": "SUMAR ANDALUCÍA",
+     "siglas": "SUMAR",
+     "circunscripciones": [
+      "Almería (Congreso)",
+      "Almería (Senado)",
+      "Cádiz (Congreso)",
+      "Cádiz (Senado)",
+      "Córdoba (Congreso)",
+      "Córdoba (Senado)",
+      "Huelva (Congreso)",
+      "Huelva (Senado)",
+      "Jaén (Congreso)",
+      "Jaén (Senado)",
+      "Málaga (Congreso)",
+      "Málaga (Senado)",
+      "Sevilla (Congreso)",
+      "Sevilla (Senado)"
+     ]
+    },
+    {
+     "nombre": "SUMAR GALICIA",
+     "siglas": "SUMAR",
+     "circunscripciones": [
+      "A Coruña (Congreso)",
+      "A Coruña (Senado)",
+      "Lugo (Congreso)",
+      "Lugo (Senado)",
+      "Ourense (Congreso)",
+      "Ourense (Senado)",
+      "Pontevedra (Congreso)",
+      "Pontevedra (Senado)"
+     ]
+    },
+    {
+     "nombre": "SUMAR CANARIAS",
+     "siglas": "SUMAR",
+     "circunscripciones": [
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 18,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Movimiento Sumar",
+    "Podemos",
+    "Izquierda Unida",
+    "Alianza Verde",
+    "Verdes Equo",
+    "Más País",
+    "Más Madrid",
+    "Catalunya en Comú",
+    "Compromís",
+    "Més per les Illes Balears",
+    "Chunta Aragonesista",
+    "Proyecto Drago",
+    "Batzarre",
+    "Movimiento por la Dignidad y la Ciudadanía",
+    "Iniciativa del Pueblo Andaluz"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/sumar/Un-Programa-para-ti.pdf",
+     "titulo": "Un programa para ti (programa electoral de Sumar, 23J)",
+     "url_origen": "https://movimientosumar.es/programa-electoral-23j/",
+     "url_descarga": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 37: «Con el fin de cumplir con estos objetivos, Sumar se presenta a las elecciones del próximo 23J con el firme compromiso de tomar medidas dirigidas a mitigar la crisis climática…». La página oficial «Programa Electoral 23J» de movimientosumar.es enlaza este PDF hoy y también en la copia del Wayback del 24-7-2023.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "d5ccdac0d20f1b93a5f703f180d086041bd988835072dd5cb5d1378bf0195820",
+     "paginas": 182,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es idéntico byte a byte a la copia del Wayback del 12-7-2023 (https://web.archive.org/web/20230712065723id_/https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf).",
+      "Metadatos: creado el 10-7-2023. El servidor da como fecha de modificación el 21-8-2025, pero el contenido es el mismo que en 2023.",
+      "La portada (p. 1) es una imagen sin texto.",
+      "La prensa (Infobae, El Debate) habla de unas 185 páginas, recogiendo propuestas de las 15 formaciones. El PDF tiene 182.",
+      "La misma copia está en movimientosumar.es/transparencia/wp-content/uploads/sites/6/2023/12/un-programa-para-ti.pdf.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://web.archive.org/cdx/search/cdx?url=movimientosumar.es/*&filter=mimetype:application/pdf&from=2023&to=2023",
+    "https://web.archive.org/cdx/search/cdx?url=sumar.info/*&filter=mimetype:application/pdf&from=2023&to=2023 (solo un PDF irrelevante)",
+    "https://movimientosumar.es/programa-electoral-23j/ (en línea) y https://web.archive.org/web/20230724225415/https://movimientosumar.es/programa-electoral-23j/",
+    "[Sumar Andalucía, antes candidatura aparte] WebSearch: «Sumar Andalucía» programa electoral 23J 2023",
+    "[Sumar Andalucía, antes candidatura aparte] WebSearch: Sumar Andalucía 23J «medidas para Andalucía» / «agenda andaluza» / «programa andaluz» Toni Valero",
+    "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=movimientosumar.es/*&from=20230601&to=20230731 (filtrado por andalu|programa|pdf: solo el programa común y los estatutos)",
+    "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=sumarandalucia.es/*&filter=mimetype:application/pdf&from=2023&to=2023 (vacío)",
+    "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=andalucia.podemos.info/*&filter=mimetype:application/pdf&from=20230601&to=20230831 (vacío)",
+    "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=iuandalucia.org/*&filter=mimetype:application/pdf&from=20230601&to=20230831 (el Wayback no respondió: sin comprobar)",
+    "[Sumar Andalucía, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "[Sumar Galicia, antes candidatura aparte] https://movimientosumar.es/ga/wp-json/wp/v2/media (junio y julio de 2023) y /ga/wp-json/wp/v2/pages?search=program",
+    "[Sumar Galicia, antes candidatura aparte] Wayback CDX movimientosumar.es (dominio, 202306-202308, PDF): solo estatutos y Un-Programa-para-ti.pdf",
+    "[Sumar Galicia, antes candidatura aparte] Wayback CDX sumarfuturo.info (dominio): ningún programa territorial",
+    "[Sumar Galicia, antes candidatura aparte] sumargalicia.gal y sumargalicia.org (no responden)",
+    "[Sumar Galicia, antes candidatura aparte] WebSearch: \"Sumar Galicia\" programa electoral 23 xullo 2023; Sumar Galicia 23X programa propostas para Galicia Martínez Barbero Lois xullo 2023; búsqueda ampliada en gallego",
+    "[Sumar Galicia, antes candidatura aparte] https://www.vigoe.es/vigo/local/sumar-galicia-promete-6-000-millones-para-dependencia-entre-2024-y-2027 (no habla del programa)",
+    "[Sumar Galicia, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "[Sumar Canarias, antes candidatura aparte] https://sumarcanarias.es/ y su wp-json (posts y media)",
+    "[Sumar Canarias, antes candidatura aparte] Wayback CDX proyectodrago.org y dragocanarias.org (dominio, 202306-202308)",
+    "[Sumar Canarias, antes candidatura aparte] proyectodrago.org en directo (no responde)",
+    "[Sumar Canarias, antes candidatura aparte] WebSearch: \"Sumar Canarias\" programa elecciones generales 2023 Drago; Noemí Santana Sumar programa propuestas para Canarias elecciones generales julio 2023",
+    "[Sumar Canarias, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+   ],
+   "nota": "Junta, por la regla de siglas, las listas «SUMAR (SUMAR)» con «SUMAR ANDALUCÍA (SUMAR)», «SUMAR GALICIA (SUMAR)» y «SUMAR CANARIAS (SUMAR)»: las cuatro llevan siglas SUMAR en el BOE-A-2023-15066. Antes eran cuatro candidaturas (sumar 10, sumar-andalucia 5, sumar-galicia 2, sumar-canarias 1). Las tres regionales no tenían programa atribuido (no-encontrado); al ser la misma candidatura, ahora llevan el de Sumar. Lo que se anotó entonces: Sumar Andalucía: No encontré ningún programa propio de «Sumar Andalucía» para el 23J ni ningún documento de medidas andaluzas. Tampoco ninguna fuente que diga expresamente que esta candidatura usa el programa común de Sumar («Un programa para ti»). Es lo más probable, porque es la denominación andaluza de la misma coalición, pero nadie lo dice. Europa Press (19-6-2023) solo cuenta que, según Iniciativa del Pueblo Andaluz, la papeleta en Andalucía llevaría el nombre «Sumar Andalucía». No dice nada del programa. El programa de Adelante Andalucía de 2023 que sale en las búsquedas es de otro partido, que fue fuera de Sumar. | Sumar Galicia: No hay programa propio de Sumar Galicia para el 23J, ni una fuente que diga que usaba el estatal de Sumar («Un programa para ti»), aunque sea lo probable. El subsitio gallego de Sumar no tiene versión en gallego del programa. La prensa solo recoge medidas sueltas de Verónica Martínez Barbero, como el plan de dependencia (Vigoé, 08-07-2023), sin decir de qué programa salen. El «Un proxecto de país» de Sumar Galicia es de las autonómicas de febrero de 2024, no de esta elección. Los socios no están comprobados. | Sumar Canarias: No hay programa propio de Sumar Canarias para el 23J, ni una fuente que diga que usaba el estatal de Sumar, aunque sea lo probable. La web sumarcanarias.es es posterior (desde 2025). La prensa solo da la candidatura de Noemí Santana por Las Palmas y el acuerdo con Proyecto Drago (elDiario.es), sin programa. Los socios no están comprobados."
+  },
+  {
+   "id": "sumar-ecp",
+   "nombre": "SUMAR-EN COMÚ PODEM",
+   "siglas": "SUMAR-ECP",
+   "denominaciones": [
+    {
+     "nombre": "SUMAR-EN COMÚ PODEM",
+     "siglas": "SUMAR-ECP",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Barcelona (Senado)",
+      "Girona (Congreso)",
+      "Girona (Senado)",
+      "Lleida (Congreso)",
+      "Lleida (Senado)",
+      "Tarragona (Congreso)",
+      "Tarragona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 7,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Catalunya en Comú",
+    "Podem Catalunya",
+    "Movimiento Sumar"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/sumar-ecp/Programa-SumarECP-2023.pdf",
+     "titulo": "A favor teu. Programa Electoral per a les Eleccions Generals del 23J 2023 (Sumar En Comú Podem)",
+     "url_origen": "https://encomupodem.cat/content/uploads/2023/07/Programa-SumarECP-2023.pdf",
+     "url_descarga": "https://web.archive.org/web/20230725054703id_/https://encomupodem.cat/content/uploads/2023/07/Programa-SumarECP-2023.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «A favor teu. Programa Electoral per a les Eleccions Generals del 23J 2023». La cabecera de cada página dice «Programa Electoral Eleccions Generals del 23J». p. 21: «Sumar En Comú Podem volem un mercat de treball amb igualtat d'oportunitats…».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "ed6f00ae95ad96a397593c930047bddad1824fa909b3974434a7acc5b104b4df",
+     "paginas": 163,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Es un programa propio de la candidatura catalana, distinto del común de Sumar. 3Cat (6-7-2023) dice que En Comú Podem aún no lo había hecho público y que mantenía el referéndum, que el de Sumar no recoge.",
+      "La URL oficial redirige hoy a https://comuns.cat/ y no da el PDF (tampoco está en comuns.cat). La copia sale del Wayback.",
+      "Hubo dos versiones. La primera, SumarECP-Programa-2023.pdf (creada el 10-7-2023, sha256 8ed5da009ebb5041fff06927c807f8a848664957351ca721a05c3f58a5d0528c), está en el Wayback del 16-7 y del 20-7-2023. La guardada es la posterior (creada el 17-7-2023, antes de la elección), que añade apartados al índice (Llengua catalana i plurilingüisme, Governs locals, UE, política exterior). La captura es del 25-7-2023, dos días después de la elección. No consta en qué fecha exacta la sustituyó la web.",
+      "Ni la portada ni la página de candidatura del 23J en el Wayback enlazan el PDF. Se ha visto en el CDX de encomupodem.cat/content/uploads/2023/07/.",
+      "No he comprobado los socios de la coalición en la JEC.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://web.archive.org/cdx/search/cdx?url=encomu.cat/*&filter=mimetype:application/pdf&from=2023&to=2023 (vacío)",
+    "https://web.archive.org/cdx/search/cdx?url=catalunyaencomu.cat/*&filter=mimetype:application/pdf&from=2023&to=2023 (vacío)",
+    "https://web.archive.org/cdx/search/cdx?url=encomupodem.cat/*&from=20230601&to=20230831",
+    "https://web.archive.org/cdx/search/cdx?url=encomupodem.cat/content/uploads/2023/07/*",
+    "https://www.3cat.cat/3catinfo/el-referendum-no-es-sobre-la-taula-sumar-aposta-per-votar-un-acord-de-la-taula-de-dialeg/noticia/3239340/ (6-7-2023)",
+    "WebSearch: Sumar En Comú Podem programa electoral 23J 2023"
+   ]
+  },
+  {
+   "id": "compromis-sumar",
+   "nombre": "COMPROMÍS-SUMAR: SUMEM PER GUANYAR",
+   "siglas": "SUMAR-COMPROMÍS",
+   "denominaciones": [
+    {
+     "nombre": "COMPROMÍS-SUMAR: SUMEM PER GUANYAR",
+     "siglas": "SUMAR-COMPROMÍS",
+     "circunscripciones": [
+      "Castellón (Congreso)",
+      "Castellón (Senado)",
+      "Valencia (Congreso)",
+      "Valencia (Senado)"
+     ]
+    },
+    {
+     "nombre": "COMPROMÍS - SUMAR: SUMEM PER GUANYAR",
+     "siglas": "SUMAR - COMPROMÍS",
+     "circunscripciones": [
+      "Alicante (Congreso)",
+      "Alicante (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 4,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Compromís",
+    "Movimiento Sumar"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/compromis-sumar/programa-cas.pdf",
+     "titulo": "Programa Electoral 23J. 12 ministerios, 12 propuestas (Compromís-Sumar, castellano)",
+     "url_origen": "https://sumar.compromis.net/",
+     "url_descarga": "https://web.archive.org/web/20240629190933id_/https://sumar.compromis.net/docs/programa-cas.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «×12 ministerios 12 propuestas Programa Electoral 23J». La web de campaña «Compromís-Sumar: La teua veu – 23J» (Wayback del 25-7-2023) lo enlaza en «Programa Electoral 23J … Descarga en castellano».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "4b35a640f1c70c966f707f0da38948ac8598ec9fe54dba6d4b09638a0fc3eeaf",
+     "paginas": 13,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La URL oficial da hoy HTTP 402 (el despliegue está suspendido). El Wayback registra el 402 desde el 5-12-2026. La copia más antigua del PDF en el Wayback es del 29-6-2024. Metadatos: creado el 11-7-2023.",
+      "Es un programa corto y propio: 12 ministerios con 12 propuestas, muy centrado en lo valenciano. No es el programa completo de Sumar. Ni la web ni el documento dicen que la candidatura use además el de Sumar, así que no se le atribuye.",
+      "Capa de texto anómala: en las páginas impares del PDF en castellano se extrae también texto en valenciano (capas superpuestas). Al extraer citas hay que filtrar por idioma.",
+      "No he comprobado los socios de la coalición en la JEC.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: el texto del PDF no nombra a Compromís ni a Sumar (el logo será imagen). Se atribuye a la candidatura porque lo alojaba y enlazaba su web de campaña sumar.compromis.net. Es un documento corto (12 propuestas); no hay constancia de un programa más largo propio de Compromís-Sumar. No se pudo revisar de nuevo la web de campaña en Wayback (fuera de servicio)."
+     ]
+    },
+    {
+     "archivo": "fuentes/programas/compromis-sumar/programa-val.pdf",
+     "titulo": "Programa Electoral 23J. 12 ministeris, 12 propostes (Compromís-Sumar, valencià)",
+     "url_origen": "https://sumar.compromis.net/",
+     "url_descarga": "https://web.archive.org/web/20240629190933id_/https://sumar.compromis.net/docs/programa-val.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «×12 ministeris 12 propostes Programa Electoral 23J». La web de campaña (Wayback del 25-7-2023) lo enlaza en «Programa Electoral 23J – Descarrega en valencià».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "096c7b59a336ee5495dc5e058d383f0d3fad627116fcb0fe447111be135dfedb",
+     "paginas": 13,
+     "idioma": "ca-valencia",
+     "capa_texto": "si",
+     "avisos": [
+      "Es la versión en valenciano del mismo documento. La URL oficial da hoy 402 y la copia del Wayback es del 29-6-2024. Metadatos: creado el 11-7-2023.",
+      "Como en el castellano, la capa de texto mezcla en algunas páginas el texto de la página anterior.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: Compromís-Sumar programa electoral generals 23J 2023 PDF",
+    "curl https://sumar.compromis.net/docs/programa-cas.pdf → HTTP 402",
+    "https://web.archive.org/cdx/search/cdx?url=sumar.compromis.net/*",
+    "https://web.archive.org/cdx/search/cdx?url=sumar.compromis.net/docs/programa-cas.pdf y programa-val.pdf",
+    "https://web.archive.org/web/20230725062304/https://sumar.compromis.net/ (web de campaña con los enlaces)",
+    "https://web.archive.org/cdx/search/cdx?url=compromis.net/*&filter=mimetype:application/pdf&from=2023&to=2023 (504 del Wayback, sin resultado)"
+   ],
+   "nota": "Siglas del BOE «SUMAR-COMPROMÍS» (antes «COMPROMÍS-SUMAR»); en Alicante «SUMAR - COMPROMÍS»."
+  },
+  {
+   "id": "sumar-mes",
+   "nombre": "SUMAR MÉS",
+   "siglas": "MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR",
+   "denominaciones": [
+    {
+     "nombre": "SUMAR MÉS",
+     "siglas": "MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR",
+     "circunscripciones": [
+      "Baleares (Congreso)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Més per Mallorca",
+    "Més per Menorca",
+    "Movimiento Sumar"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/sumar-mes/Programa-Sumar-MES_20231020080512.pdf",
+     "titulo": "Un programa per viure millor. Eleccions estatals, 23 de juliol de 2023. Programa electoral Illes Balears (Sumar Més)",
+     "url_origen": "https://media.timtul.com/media/web_mespermallorca/Programa%20Sumar%20MES_20231020080512.pdf",
+     "url_descarga": "https://media.timtul.com/media/web_mespermallorca/Programa%20Sumar%20MES_20231020080512.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «Un programa per viure millor. Eleccions estatals. 23 de juliol de 2023»; p. 2: «Programa electoral Illes Balears».",
+     "fecha_descarga": "2026-12-24",
+     "sha256": "2462bb7862a86ab17a034664e0068cd0cd73d96b7f62962456720aabc2df79d8",
+     "paginas": 8,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Está en el servidor de documentos de la web de Més per Mallorca, socio de la coalición. La portada lleva el logotipo «Sumar MÉS»; es imagen, así que no sale en la capa de texto.",
+      "El PDF se creó el 12-7-2023, antes de la elección; por su nombre, este archivo se subió el 20-10-2023.",
+      "La copia del Wayback (https://web.archive.org/web/20250604151406/https://media.timtul.com/media/web_mespermallorca/Programa%20Sumar%20MES_20231020080512.pdf) es idéntica."
+     ]
+    }
+   ],
+   "busquedas": [
+    "https://www.mespermallorca.cat/ (enlaces «Programes electorals»: solo /programes-electorals-palma/)",
+    "Wayback CDX mespermallorca.cat (dominio, 202306-202308): solo notas, ningún PDF de programa",
+    "Wayback CDX sumarmes.org (dominio, sin límite de fechas): 283 capturas, ninguna de /programa/ ni de PDF",
+    "https://web.archive.org/web/2023id_/https://www.sumarmes.org/programa/ (404)",
+    "sumarmes.org en directo (no responde); mespermenorca.org (no responde)",
+    "WebSearch: \"Sumar Més\" programa eleccions generals 2023 Més per Mallorca Vicenç Vidal; Sumar Més programa electoral presentació propostes Balears 23J juliol 2023",
+    "periodicodeibiza.es 08-07-2023 y 01-07-2023 (medidas sueltas; solo un pie de foto habla de «su programa»)",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+   ],
+   "nota": "Congreso por Baleares, con las siglas de la corrección BOE-A-2023-15548 («MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR»). Senado null: las listas «SUMAR MÉS» al Senado llevan otras siglas, «MÉS PER MALLORCA-SUMAR» (Mallorca) y «MÉS PER MENORCA-SUMAR» (Menorca), así que por la regla son otras candidaturas, y sin escaño."
+  },
+  {
+   "id": "sumar-aragon",
+   "nombre": "SUMAR ARAGÓN",
+   "siglas": "SUMAR ARAGÓN",
+   "denominaciones": [
+    {
+     "nombre": "SUMAR ARAGÓN",
+     "siglas": "SUMAR ARAGÓN",
+     "circunscripciones": [
+      "Huesca (Congreso)",
+      "Huesca (Senado)",
+      "Zaragoza (Congreso)",
+      "Zaragoza (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/sumar/Un-Programa-para-ti.pdf",
+     "titulo": "Un programa para ti (programa electoral de Sumar, 23J)",
+     "url_origen": "https://movimientosumar.es/programa-electoral-23j/",
+     "url_descarga": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Chunta Aragonesista, «Sumar Aragón apuesta por terminar con las hipotecas militares» (08-07-2023), https://www.chunta.org/sumar-aragon-apuesta-por-terminar-con-las-hipotecas-militares/: «Respecto a las propuestas que se recogen en el programa estatal de SUMAR, Laura Vergara [nº 2 por Zaragoza] ha explicado...». También en «Sumar es el voto que defiende a las personas trabajadoras» (20-07-2023), https://www.chunta.org/sumar-es-el-voto-que-defiende-a-las-personas-trabajadoras/: «Entre las propuestas más importantes del programa electoral de Sumar destacan...»",
+     "prueba_eleccion": "La página oficial que lo enlaza se titula «Programa Electoral 23J» (movimientosumar.es/programa-electoral-23j/). p. 23: «La clave de la próxima legislatura será culminar el Estatuto del Trabajo del siglo XXI». PDF creado el 10-07-2023.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "d5ccdac0d20f1b93a5f703f180d086041bd988835072dd5cb5d1378bf0195820",
+     "paginas": 182,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "El fichero ya estaba en la carpeta sumar/, descargado antes. Lo he vuelto a bajar de la URL oficial hoy y el sha256 coincide. No lo he duplicado.",
+      "CHA también habla de «Cuestiones recogidas en el programa SUMAR ARAGÓN», en «Jánovas es un símbolo de esperanza...» (09-07-2023, https://www.chunta.org/janovas-es-un-simbolo-de-esperanza-para-la-recuperacion-de-la-vida-en-nuestros-pueblos/), con medidas aragonesas que no están en el estatal. Ese complemento aragonés no aparece publicado ni en chunta.org (medios de mayo a agosto de 2023) ni en la prensa.",
+      "En la web de Sumar hay una versión anterior: programa-sumar-23J-2023.pdf, subida el 06-07-2023 (https://movimientosumar.es/wp-content/uploads/2023/07/programa-sumar-23J-2023.pdf). No se ha descargado ni comparado.",
+      "Los socios (CHA con Movimiento Sumar) salen de las notas de CHA. No están comprobados en el BOE.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "chunta.org wp-json/wp/v2/posts 01-06-2023 a 24-07-2023 (54 entradas, buscando «programa»)",
+    "chunta.org wp-json/wp/v2/media 15-05-2023 a 15-08-2023 (ningún PDF de programa)",
+    "movimientosumar.es/programa-electoral-23j/ y wp-json/wp/v2/media de junio y julio de 2023",
+    "WebSearch: \"programa\" \"Sumar Aragón\" 23J 2023 propuestas para Aragón; \"Sumar Aragón\" Chunta Aragonesista programa elecciones generales 2023 Jorge Pueyo"
+   ]
+  },
+  {
+   "id": "erc",
+   "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
+   "siglas": "ERC",
+   "denominaciones": [
+    {
+     "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
+     "siglas": "ERC",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Girona (Congreso)",
+      "Lleida (Congreso)",
+      "Tarragona (Congreso)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 7,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/erc/e2023-programa.pdf",
+     "titulo": "Defensa Catalunya! Eleccions espanyoles 2023. Programa electoral (Programa Eleccions Generals 2023)",
+     "url_origen": "https://www.esquerra.cat/transparencia/programes-electorals/",
+     "url_descarga": "https://static.esquerra.cat/uploads/20230905/e2023-programa.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 6: «...programa electoral d'Esquerra Republicana a les eleccions al Congrés i al Senat del 23 de juliol»; portada (p. 1): «Eleccions espanyoles 2023 Programa electoral»; cabecera de cada página: «Eleccions Generals 2023 programa electoral»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "760db25e48422b74a9b0c3172cab16cf39d010345849e50b921ff8bf61be2854",
+     "paginas": 132,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El servidor da Last-Modified 05-09-2023 y la ruta es uploads/20230905: esta copia se subió a la sección de transparencia después de la elección. Tiene 132 páginas, las mismas que Nació Digital dio para el programa publicado antes de la campaña, pero no he podido compararla byte a byte con una copia de julio de 2023: la CDX de Wayback para esquerra.cat no dio resultados (Internet Archive estuvo caído a ratos).",
+      "Cubre a ERC en el Congreso y, según su p. 6, también al Senado, adonde ERC fue con la lista «ERC-ESQUERRES PER LA INDEPENDÈNCIA» (erc-esquerres-independencia), que lleva este mismo programa como declarado.",
+      "Hay un PDF en elnacional.cat (programa-electoral-generals-2023-v2.pdf) que parece otra copia o versión. No se ha usado ni comprobado.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "https://www.esquerra.cat/transparencia/programes-electorals/ (listado oficial de programas: enlace e2023-programa.pdf)",
+    "WebSearch: ERC programa electoral eleccions generals 2023 pdf esquerra.cat",
+    "Wayback CDX esquerra.cat/* 2023 mimetype pdf (Internet Archive caído o sin resultados)",
+    "Nació Digital, «Negociar el referèndum i l'amnistia, i eliminar el Senat: les propostes d'ERC per al 23-J» (132 páginas)"
+   ],
+   "nota": "Solo se presentó al Congreso: senado null (antes 0)."
+  },
+  {
+   "id": "junts",
+   "nombre": "JUNTS PER CATALUNYA-JUNTS",
+   "siglas": "JxCAT-JUNTS",
+   "denominaciones": [
+    {
+     "nombre": "JUNTS PER CATALUNYA-JUNTS",
+     "siglas": "JxCAT-JUNTS",
+     "circunscripciones": [
+      "Lleida (Congreso)",
+      "Lleida (Senado)",
+      "Tarragona (Congreso)",
+      "Tarragona (Senado)"
+     ]
+    },
+    {
+     "nombre": "JUNTS PER CATALUNYA-JUNTS",
+     "siglas": "J x CAT-JUNTS",
+     "circunscripciones": [
+      "Girona (Congreso)",
+      "Girona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 4,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/junts/PROGRAMA-ELECTORAL-1.pdf",
+     "titulo": "Programa electoral per Catalunya (Junts per Catalunya, 23J); metadatos: «Programa Electoral Junts per Catalunya 23J»",
+     "url_origen": "https://junts.cat/transparencia-i-compliance/ (categoría «Eleccions Corts Espanyoles 23J 2023», documento «Programa electoral – 23J 2023»)",
+     "url_descarga": "https://junts.cat/wp-content/uploads/2026/10/PROGRAMA-ELECTORAL-1.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 5: «En aquestes eleccions del 23 de juliol, Junts, Demòcrates de Catalunya i Més Esquerres de Catalunya es presenten en coalició»; p. 64: «Durant la passada legislatura (2019-2023)...»; portada: «Janhihaprou.cat PROGRAMA ELECTORAL PER CATALUNYA»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "48e3eeddfbeebc8ea0f56327ecd83eb7c67803ed1aa4df8ed84f8b8e98b48119",
+     "paginas": 151,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Es la misma copia, byte a byte, que la del sitio de campaña de 2023 (el SHA-1 coincide con el digest de Wayback NG6FDL533T65E2LNEQPEKM6RFDCNHPI4): https://web.archive.org/web/20230805224113id_/https://janhihaprou.cat/app/uploads/2023/07/Programa-Electoral-Junts-per-Catalunya-23J.pdf. El PDF se creó el 19-07-2023, según sus metadatos. Junts volvió a subirlo a junts.cat en octubre de 2026.",
+      "En janhihaprou.cat hubo una versión anterior distinta, Programa-Electoral.pdf, capturada el 12-07-2023 (https://janhihaprou.cat/app/uploads/2023/07/Programa-Electoral.pdf, digest 2MW3PDU7S73JT74K3T7ZIA4DATLUZ3PD, 5,2 MB). No se ha descargado: se prefiere la versión final.",
+      "Socios: el documento oficial de la coalición (https://junts.cat/wp-content/uploads/2026/10/2023-coalicio-Junts.pdf, «Coalició: JUNTS (JxCAT – JUNTS)») da Junts per Catalunya, Moviment d'Esquerres de Catalunya y Demòcrates de Catalunya. No incluye al PDeCAT, así que lo que dice Valencia Plaza no cuadra. Ese documento lleva la fecha «30 de juliol de 2023», probablemente una errata por junio.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "junts.cat wp-json/wp/v2/media?search=programa|generals|2023 (PROGRAMA-ELECTORAL-1.pdf y 2023-coalicio-Junts.pdf, adjuntos a la sección 23J 2023)",
+    "https://junts.cat/transparencia-i-compliance/ («Programa electoral – 23J 2023»)",
+    "Wayback CDX janhihaprou.cat (dominio), 202305-202308, mimetype pdf",
+    "WebSearch: Junts programa electoral eleccions generals 23J 2023 pdf"
+   ],
+   "nota": "Solo las listas «JUNTS PER CATALUNYA-JUNTS (JxCAT-JUNTS)» de Girona, Lleida y Tarragona (en Girona el BOE imprime «J x CAT-JUNTS»). Las de Barcelona, «JUNTS (JUNTS)», tienen otras siglas y van aparte (junts-barcelona), aunque la JEC (BOE-A-2023-18907) pone a todos sus electos como «JUNTS PER CATALUNYA-JUNTS». Antes junts sumaba las dos: 7/1; ahora 4/1."
+  },
+  {
+   "id": "junts-barcelona",
+   "nombre": "JUNTS",
+   "siglas": "JUNTS",
+   "denominaciones": [
+    {
+     "nombre": "JUNTS",
+     "siglas": "JUNTS",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Barcelona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 3,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/junts/PROGRAMA-ELECTORAL-1.pdf",
+     "titulo": "Programa electoral per Catalunya (Junts per Catalunya, 23J); metadatos: «Programa Electoral Junts per Catalunya 23J»",
+     "url_origen": "https://junts.cat/transparencia-i-compliance/ (categoría «Eleccions Corts Espanyoles 23J 2023», documento «Programa electoral – 23J 2023»)",
+     "url_descarga": "https://junts.cat/wp-content/uploads/2026/10/PROGRAMA-ELECTORAL-1.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "El propio documento. p. 5: «En aquestes eleccions del 23 de juliol, Junts, Demòcrates de Catalunya i Més Esquerres de Catalunya es presenten en coalició»; p. 6: «Encapçalada per Miriam Nogueras, comptarà amb els caps de llista: Josep Maria Cruset, des de Tarragona; Marta Madrenas, des de Girona, i Isidre Gavín, des de Lleida»; p. 8: «Al Senat, la llista del Ja n’hi ha prou té els següents caps de llista: Toni Castellà (Barcelona), Josep Andreu (Tarragona), Joan Bagué (Girona) i Maite Rivero (Lleida)». En el BOE-A-2023-15066, Miriam Nogueras i Camero encabeza «10. JUNTS (JUNTS)» al Congreso por Barcelona (p. 90033) y Antoni Castellà i Clavé, «8. JUNTS (JUNTS)» al Senado por Barcelona (p. 90039).",
+     "prueba_eleccion": "p. 5: «En aquestes eleccions del 23 de juliol, Junts, Demòcrates de Catalunya i Més Esquerres de Catalunya es presenten en coalició»; p. 64: «Durant la passada legislatura (2019-2023)...»; portada: «Janhihaprou.cat PROGRAMA ELECTORAL PER CATALUNYA»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "48e3eeddfbeebc8ea0f56327ecd83eb7c67803ed1aa4df8ed84f8b8e98b48119",
+     "paginas": 151,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Es la misma copia, byte a byte, que la del sitio de campaña de 2023 (el SHA-1 coincide con el digest de Wayback NG6FDL533T65E2LNEQPEKM6RFDCNHPI4): https://web.archive.org/web/20230805224113id_/https://janhihaprou.cat/app/uploads/2023/07/Programa-Electoral-Junts-per-Catalunya-23J.pdf. El PDF se creó el 19-07-2023, según sus metadatos. Junts volvió a subirlo a junts.cat en octubre de 2026.",
+      "En janhihaprou.cat hubo una versión anterior distinta, Programa-Electoral.pdf, capturada el 12-07-2023 (https://janhihaprou.cat/app/uploads/2023/07/Programa-Electoral.pdf, digest 2MW3PDU7S73JT74K3T7ZIA4DATLUZ3PD, 5,2 MB). No se ha descargado: se prefiere la versión final.",
+      "Socios: el documento oficial de la coalición (https://junts.cat/wp-content/uploads/2026/10/2023-coalicio-Junts.pdf, «Coalició: JUNTS (JxCAT – JUNTS)») da Junts per Catalunya, Moviment d'Esquerres de Catalunya y Demòcrates de Catalunya. No incluye al PDeCAT, así que lo que dice Valencia Plaza no cuadra. Ese documento lleva la fecha «30 de juliol de 2023», probablemente una errata por junio.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Mismo fichero que el de junts (JxCAT-JUNTS); no se duplica. Vinculado el 22-12-2026 al separar Barcelona: el documento nombra como cabezas de lista a los de las listas «JUNTS (JUNTS)» de Barcelona."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "Sin búsqueda nueva. Lectura del programa de Junts ya guardado (p. 5, 6 y 8) y del BOE-A-2023-15066 (22-12-2026)."
+   ],
+   "nota": "Sale de junts al aplicar la regla de siglas: en Barcelona el BOE proclama «JUNTS (JUNTS)» (Congreso, p. 90033; Senado, p. 90039), con siglas distintas de «JxCAT-JUNTS». 3 diputados por Barcelona; al Senado no sacó."
+  },
+  {
+   "id": "eh-bildu",
+   "nombre": "EUSKAL HERRIA BILDU",
+   "siglas": "EH Bildu",
+   "denominaciones": [
+    {
+     "nombre": "EUSKAL HERRIA BILDU",
+     "siglas": "EH Bildu",
+     "circunscripciones": [
+      "Álava (Congreso)",
+      "Bizkaia (Congreso)",
+      "Gipuzkoa (Congreso)",
+      "Navarra (Congreso)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 6,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/eh-bildu/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf",
+     "titulo": "Compromiso de Euskal Herria Bildu. Garantía para más derechos, más bienestar, más libertades, más soberanía (23J)",
+     "url_origen": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf",
+     "url_descarga": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "El texto no da la fecha de la elección. Lo atan al 23J: el nombre del fichero en la web oficial («23J-COMPROMISO-…»); la p. 2, «Hace cuatro años nos presentamos ante la ciudadanía […] Todo esto y mucho más hemos conseguido durante estos últimos cuatro años» (las generales de 2019); la p. 4, sobre la prórroga de los alquileres, que «ha sido derogada por el Gobierno español en junio» (junio de 2023); y los metadatos del PDF (creado el 2023-07-06). La copia de Wayback del 2023-07-26 (20230726063554) tiene el mismo sha256.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "6634c0786c1e771c61c1a65e549dfde0d4581d09e19949466e931c96a9642465",
+     "paginas": 16,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es un documento corto (16 páginas, unas 3.500 palabras), pero es el único documento programático del 23J que hay en ehbildu.eus/dokumentuak, según la CDX de Wayback de junio a agosto de 2023. No encontré ningún programa más largo ni una versión en euskera.",
+      "El texto no cita expresamente las «elecciones generales de 2023»: la atribución a la convocatoria se apoya en el nombre del fichero, en el contexto interno y en la fecha de creación.",
+      "El artículo de democrata.es «EH Bildu sitúa como ejes…» es del 16-11-2026 y trata de la convocatoria del 29N, no del 23J: no sirve como prueba.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: EH Bildu programa electoral elecciones generales 2023 pdf",
+    "WebSearch: EH Bildu presenta programa 23J \"Compromiso de Euskal Herria Bildu\"",
+    "WebSearch: ehbildu.eus 23J hauteskunde programa",
+    "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/dokumentuak/*&filter=mimetype:application/pdf&from=202306&to=202308",
+    "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/*&from=202306&to=202308 (filtrado por 23j|hauteskund|programa|senad)",
+    "Descartados: archive.org/download/pnv-programa-pnv-2023/EH Bildu HerriPrograma2023_ES.pdf (es un «herri programa» de las municipales y forales) y los PDF de ehbildu.eus/herriak/* (municipales y forales del 28M)"
+   ],
+   "nota": "Solo se presentó al Congreso: senado null (antes 0). Al Senado fue la lista «EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK» (eh-bildu-independentzia-ezkerretik)."
+  },
+  {
+   "id": "eaj-pnv",
+   "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "EAJ-PNV",
+   "denominaciones": [
+    {
+     "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+     "siglas": "EAJ-PNV",
+     "circunscripciones": [
+      "Álava (Congreso)",
+      "Álava (Senado)",
+      "Bizkaia (Congreso)",
+      "Bizkaia (Senado)",
+      "Gipuzkoa (Congreso)",
+      "Gipuzkoa (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 5,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/eaj-pnv/20945_archivo.pdf",
+     "titulo": "Con voz propia. Programa electoral 23-J (EAJ-PNV, elecciones generales 2023)",
+     "url_origen": "https://eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j",
+     "url_descarga": "https://www.eaj-pnv.eus/adjuntos/pnvDocumentos/20945_archivo.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "P. 2 (índice) y p. 3: «01. ANÁLISIS DE LA XIV LEGISLATURA (2019-2023)». P. 4: «Ante el incierto panorama de la próxima legislatura, es necesario que tu voz esté presente de nuevo en Madrid». Lo titula «programa electoral 23-J» la propia web oficial. Metadatos: Last-Modified del servidor 07-07-2023; título interno «ProgramaElectoral_297x210_Castellano_.indd». Deia (07-07-2023) cuenta que Aitor Esteban presentó ese día en Gasteiz el programa para las generales.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "46fec3a017cdc5c4e506fa5e228b97690071d5a03dfd3d8128392aa20f57d132",
+     "paginas": 52,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La URL oficial redirige (301) a https://www.eaj-pnv.eus/adjuntos/pnvDocumentos/20945_archivo.pdf. El fichero se guarda con ese nombre, que es el que sirve el servidor; no manda Content-Disposition.",
+      "La portada (p. 1) y la contraportada (p. 52) son imagen sin texto. Las otras 50 páginas tienen capa de texto.",
+      "No busqué una versión en euskera.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: EAJ-PNV programa electoral elecciones generales 23 julio 2023 pdf",
+    "WebSearch: PNV \"Con voz propia\" programa electoral 23J Aitor Esteban presenta Gasteiz",
+    "Descartados: eaj-pnv.eus/es/adjuntos-documentos/20796 (programa 28M), 19344 (municipales) y eaj-pnv.eus/programa-electoral-2024 (Parlamento Vasco 2024)"
+   ]
+  },
+  {
+   "id": "bng",
+   "nombre": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "BNG",
+   "denominaciones": [
+    {
+     "nombre": "BLOQUE NACIONALISTA GALEGO",
+     "siglas": "BNG",
+     "circunscripciones": [
+      "A Coruña (Congreso)",
+      "A Coruña (Senado)",
+      "Ourense (Congreso)",
+      "Ourense (Senado)",
+      "Pontevedra (Congreso)",
+      "Pontevedra (Senado)"
+     ]
+    },
+    {
+     "nombre": "BLOQUE NACIONALISTA GALEGO",
+     "siglas": "B.N.G.",
+     "circunscripciones": [
+      "Lugo (Congreso)",
+      "Lugo (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/bng/23_bng_xerais_programa.pdf",
+     "titulo": "Programa Electoral Eleccións Xerais 2023. Que Galiza conte! Con máis forza!",
+     "url_origen": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf",
+     "url_descarga": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "P. 1 (portada): «Programa Electoral Eleccións Xerais 2023». P. 3: «Ese é o grande desafío que temos pola frente nestas Eleccións Xerais: un Grupo Galego forte en Madrid […] No ano 2019 apelabamos a recuperar a voz propia no Congreso». P. 17: «A reforma das pensións aprobada en 2023…».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "b8994deec0bbc45cdcbef5d7c5395cabf30b0509706303c3d8e76058c48eebfd",
+     "paginas": 68,
+     "idioma": "gl",
+     "capa_texto": "si",
+     "avisos": [
+      "Hay además un resumen en lectura fácil, «10 compromisos do BNG para defender os intereses de Galiza» (https://www.bng.gal/media/bnggaliza/files/2023/07/12/Programa%20BNG%20LF.pdf). Según el buscador, se presenta como «un resumo do programa electoral do BNG para as eleccións xerais» del 23-7-2023. No lo he descargado: vale el programa completo.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: BNG programa eleccións xerais 2023 pdf",
+    "Descartados: Programa-marco-municipais-2023.pdf, programa_xerais_2000.pdf, 24_bng_programa_europeas_2.pdf y el programa de 2011 alojado en steg.gal"
+   ],
+   "nota": "En Lugo las siglas son «B.N.G.»: misma candidatura por la regla."
+  },
+  {
+   "id": "cca",
+   "nombre": "COALICIÓN CANARIA",
+   "siglas": "CCa",
+   "denominaciones": [
+    {
+     "nombre": "COALICIÓN CANARIA",
+     "siglas": "CCa",
+     "circunscripciones": [
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cca/COALICION_POR_CANARIAS.pdf",
+     "titulo": "Manifiesto «Un objetivo común, la defensa de Canarias» (En Canarias, a 26 de junio de 2023)",
+     "url_origen": "https://coalicioncanaria.org/programas-electorales/",
+     "url_descarga": "https://coalicioncanaria.org/wp-content/uploads/2023/06/COALICION_POR_CANARIAS.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "P. 1: «En Canarias, a 26 de junio de 2023. Manifiesto. Un objetivo común, la defensa de Canarias […] participando del apoyo electoral a las candidaturas al Senado y Congreso del 23 de julio de 2023 […] que los resultados de las próximas elecciones del 23 de julio de 2023 a las Cortes Generales sirva para que […] formemos […] un GRUPO CANARIO». P. 14: lo firman Coalición Canaria, Unidos por Gran Canaria, Juntos por Mogán, Agrupación Herreña Independiente, Avesan, La Fortaleza de Santa Lucía, Plataforma Vecinal por Santa Brígida, Tejeda por el Cambio, Ahora Guía, Agrupación Socialista por Lanzarote y Coalición de Centro Democrático.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "ebcac3e6b17012c77d1a761041dc1615c2b28a527666a1467db66e4b82b49c33",
+     "paginas": 14,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "No es un programa solo de CC: es un manifiesto programático que CC firma junto a otras 10 fuerzas canarias. Es el único documento de 2023 para las generales en la página oficial coalicioncanaria.org/programas-electorales/, que lo enlaza como «00_COALICION POR CANARIAS» junto a los programas de generales de años anteriores. No encontré ningún otro programa de CC para el 23J.",
+      "En esa página oficial el enlace lleva a otra copia, https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/00_COALICION%20POR%20CANARIAS.pdf (sha256 cc33ca907f700b3201560b77d82793f844afcfa812709ef0f33c82379814e749, creada el 2023-07-20). Tiene el mismo texto y el mismo número de palabras por página, pero es otro binario. He guardado la subida original de junio de 2023 (creada el 2023-06-26). La otra copia solo está en el scratchpad.",
+      "Sin comprobar en el BOE la denominación exacta de la candidatura (si fue «Coalición Canaria» sola o con siglas compuestas). La prensa (RTVC, Diario de Avisos) habla de candidatura de Coalición Canaria con Cristina Valido por Santa Cruz de Tenerife.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: Coalición Canaria programa electoral elecciones generales 2023 pdf Cristina Valido",
+    "WebSearch (extended): Coalición Canaria programa electoral 23J elecciones generales 2023",
+    "https://coalicioncanaria.org/programas-electorales/ (lista de PDF)",
+    "https://coalicioncanaria.org/documentos/",
+    "https://coalicioncanaria.org/",
+    "CDX coalicioncanaria.org/* PDF 2023: no se pudo consultar porque Wayback estaba temporalmente fuera de servicio en ese momento",
+    "Descartados: 00 Programa Electoral Elecciones autonómicas y municipales 2023.pdf y los programas insulares de 2023"
+   ]
+  },
+  {
+   "id": "upn",
+   "nombre": "UNIÓN DEL PUEBLO NAVARRO",
+   "siglas": "UPN",
+   "denominaciones": [
+    {
+     "nombre": "UNIÓN DEL PUEBLO NAVARRO",
+     "siglas": "UPN",
+     "circunscripciones": [
+      "Navarra (Congreso)",
+      "Navarra (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/upn/Programa-Generales-23J_V2-1.pdf",
+     "titulo": "Programa Electoral Elecciones Generales 23 de julio 2023 (UPN)",
+     "url_origen": "https://www.upn.org/wp-content/uploads/2023/07/Programa-Generales-23J_V2-1.pdf",
+     "url_descarga": "https://www.upn.org/wp-content/uploads/2023/07/Programa-Generales-23J_V2-1.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "P. 1 (portada) y la cabecera de cada página: «Programa Electoral Elecciones Generales 23 de julio 2023». P. 2: «Los diputados y senadores de UPN llevarán a cabo en las Cortes Generales, desde una posición y voz propias que garantice la defensa de los intereses de Navarra…».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "6bbf12c4fe8acc17d8deb2ddc68a89cbee9e07ec70472ed7463655e8a59e15d6",
+     "paginas": 6,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es corto (6 páginas, unas 1.600 palabras), pero se titula programa electoral y no encontré ningún otro más largo. Su nombre («_V2-1») indica una segunda versión. No comprobé si la web de UPN enlazó otra versión.",
+      "Descartado: parlamentodenavarra.es/.../UPN.pdf, que es el programa de las forales y municipales del 28M de 2023.",
+      "El acuerdo UPN-PP de democrata.es es de la convocatoria del 29N de 2026, no del 23J.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: UPN programa electoral elecciones generales 2023 pdf"
+   ]
+  },
+  {
+   "id": "erc-esquerres-independencia",
+   "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA",
+   "siglas": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+   "denominaciones": [
+    {
+     "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA",
+     "siglas": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+     "circunscripciones": [
+      "Girona (Senado)",
+      "Lleida (Senado)",
+      "Tarragona (Senado)"
+     ]
+    },
+    {
+     "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDÈNCIA",
+     "siglas": null,
+     "circunscripciones": [
+      "Barcelona (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Esquerra Republicana de Catalunya",
+    "Euskal Herria Bildu"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/erc/e2023-programa.pdf",
+     "titulo": "Defensa Catalunya! Eleccions espanyoles 2023. Programa electoral (Programa Eleccions Generals 2023)",
+     "url_origen": "https://www.esquerra.cat/transparencia/programes-electorals/",
+     "url_descarga": "https://static.esquerra.cat/uploads/20230905/e2023-programa.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "El propio documento. p. 6: «Us presentem el programa electoral d’Esquerra Republicana a les eleccions al Congrés i al Senat del 23 de juliol» y «El programa Defensa Catalunya! és el compromís de les dones i els homes que formen part de les candidatures d’Esquerra Republicana al Congrés i al Senat»; p. 8: «Aquest 23-J, fem un pas més i ens presentem en coalició amb EH-Bildu al Senat»; p. 12: «configuració d’una coalició electoral al Senat d’Esquerres per la Independència».",
+     "prueba_eleccion": "p. 6: «...programa electoral d'Esquerra Republicana a les eleccions al Congrés i al Senat del 23 de juliol»; portada (p. 1): «Eleccions espanyoles 2023 Programa electoral»; cabecera de cada página: «Eleccions Generals 2023 programa electoral»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "760db25e48422b74a9b0c3172cab16cf39d010345849e50b921ff8bf61be2854",
+     "paginas": 132,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El servidor da Last-Modified 05-09-2023 y la ruta es uploads/20230905: esta copia se subió a la sección de transparencia después de la elección. Tiene 132 páginas, las mismas que Nació Digital dio para el programa publicado antes de la campaña, pero no he podido compararla byte a byte con una copia de julio de 2023: la CDX de Wayback para esquerra.cat no dio resultados (Internet Archive estuvo caído a ratos).",
+      "Hay un PDF en elnacional.cat (programa-electoral-generals-2023-v2.pdf) que parece otra copia o versión. No se ha usado ni comprobado.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
+      "Comprobado por el verificador: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023.",
+      "Mismo fichero que el de erc; no se duplica. Vinculado el 22-12-2026: el documento dice que es el programa de ERC al Congreso y al Senado, y al Senado ERC solo fue con esta lista."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: \"Esquerres per la Independència\" Senat 2023 ERC EH Bildu programa Senado",
+    "WebSearch: ERC Bildu Senado 2023 \"programa conjunto\" OR \"programa común\" OR \"programa compartit\"",
+    "WebFetch: naciodigital.cat/politica/erc-i-bildu-es-presentaran-conjuntament-al-senat-el-23j.html (sin mención de un programa común)",
+    "Wayback: ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (texto completo leído)",
+    "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/dokumentuak/*&filter=mimetype:application/pdf&from=202306&to=202308 y ehbildu.eus/* (filtrado por senad|programa|23j)",
+    "en.esquerra.cat/en/esquerra-republicana-and-basque-pro-independence-eh-bildu-to-stand-in-coalition-... (hoy da 404). No busqué en la CDX de esquerra.cat.",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "22-12-2026: sin búsqueda nueva; solo lectura de los programas de ERC y EH Bildu ya guardados."
+   ],
+   "nota": "Sale de izquierdas-independencia («Izquierdas por la Independencia», nombre que no está en el BOE). Solo Senado: Barcelona, Girona, Lleida y Tarragona; en Barcelona el BOE no pone siglas (ver misma_candidatura.excepciones). 3 senadores (Barcelona, Lleida, Tarragona)."
+  },
+  {
+   "id": "eh-bildu-independentzia-ezkerretik",
+   "nombre": "EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK",
+   "siglas": "EH BILDU-INDEPENDENTZIA EZKERRETIK",
+   "denominaciones": [
+    {
+     "nombre": "EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK",
+     "siglas": "EH BILDU-INDEPENDENTZIA EZKERRETIK",
+     "circunscripciones": [
+      "Álava (Senado)",
+      "Bizkaia (Senado)",
+      "Gipuzkoa (Senado)",
+      "Navarra (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Esquerra Republicana de Catalunya",
+    "Euskal Herria Bildu"
+   ],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "Sale de izquierdas-independencia. No hay programa común publicado (ver lo anotado entonces: La coalición se anunció solo para el Senado del 23 de julio, bajo el nombre «Izquierdas por la independencia». La nota de prensa conjunta habla de «alianza y proyecto común», pero no anuncia ni enlaza un programa común. NacióDigital solo menciona que en 2019 los dos partidos «van compartir punts al seu programa electoral». No encontré ningún programa conjunto para el Senado en las webs de ERC ni de EH Bildu, ni en Wayback (ehbildu.eus, de junio a agosto de 2023), ni en prensa. Como dice la regla, no hereda el programa de ERC ni el de EH Bildu.) El programa de EH Bildu del 23J (23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf) no nombra el Senado ni esta lista, así que no declara ser su programa; el de ERC habla de la coalición al Senado pero es el de ERC. Criterio de este repositorio (24-12-2026): la coalición lleva los programas de sus dos socios, como programas de los socios.",
+    "fuente": "Nota de prensa conjunta de ERC y EH Bildu del 8-6-2023, https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (hoy da 404; leída en Wayback: https://web.archive.org/web/20230726064811id_/https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf); NacióDigital, 08-06-2023, https://naciodigital.cat/politica/erc-i-bildu-es-presentaran-conjuntament-al-senat-el-23j.html; Infobae, 08-06-2023, https://www.infobae.com/espana/2023/06/08/erc-y-bildu-iran-juntos-el-23j-al-senado-con-el-nombre-de-izquierdas-por-la-independencia/"
+   },
+   "busquedas": [
+    "WebSearch: \"Esquerres per la Independència\" Senat 2023 ERC EH Bildu programa Senado",
+    "WebSearch: ERC Bildu Senado 2023 \"programa conjunto\" OR \"programa común\" OR \"programa compartit\"",
+    "WebFetch: naciodigital.cat/politica/erc-i-bildu-es-presentaran-conjuntament-al-senat-el-23j.html (sin mención de un programa común)",
+    "Wayback: ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (texto completo leído)",
+    "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/dokumentuak/*&filter=mimetype:application/pdf&from=202306&to=202308 y ehbildu.eus/* (filtrado por senad|programa|23j)",
+    "en.esquerra.cat/en/esquerra-republicana-and-basque-pro-independence-eh-bildu-to-stand-in-coalition-... (hoy da 404). No busqué en la CDX de esquerra.cat.",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "22-12-2026: sin búsqueda nueva; solo lectura de los programas de ERC y EH Bildu ya guardados."
+   ],
+   "nota": "Solo Senado: Álava, Bizkaia, Gipuzkoa y Navarra. 4 senadores (Álava 1, Gipuzkoa 3)."
+  },
+  {
+   "id": "asg",
+   "nombre": "AGRUPACIÓN SOCIALISTA GOMERA",
+   "siglas": "ASG",
+   "denominaciones": [
+    {
+     "nombre": "AGRUPACIÓN SOCIALISTA GOMERA",
+     "siglas": "ASG",
+     "circunscripciones": [
+      "La Gomera (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "fuente": "https://www.agrupacionsocialistagomera.es/curbelo-fabian-chinea-debe-llevar-nuevamente-la-voz-de-la-gomera-al-senado/ (20-07-2023) y https://www.agrupacionsocialistagomera.es/asg-aspira-a-revalidar-su-escano-en-el-senado-para-defender-los-intereses-de-la-gomera/ (07-07-2023). Buscado también, el 24-12-2026, en la Wayback Machine (web de ASG, 13.528 direcciones), en la prensa de La Gomera (gomeranoticias.com, gomeratoday.com, eltambor.es) y en sus redes, hasta donde se ven sin cuenta.",
+    "nota": "La web oficial de ASG (agrupacionsocialistagomera.es) habla de un programa para el 23J. Curbelo dijo: «tenemos un programa realista y un candidato extraordinario» (20-07-2023), y la nota del 07-07-2023 dice que «ASG acercará su programa a todos los municipios». No se ha publicado ningún documento. En la web solo hay notas de prensa con propuestas sueltas de Fabián Chinea: Reserva Marina, plan hidráulico para La Gomera, empleo joven, conectividad, aeropuertos, sequía y «Canarias vaciada». Puede que 'programa' se use ahí en sentido genérico. Si fuera así, el estado correcto sería 'no-encontrado'."
+   },
+   "busquedas": [
+    "WebSearch: Agrupación Socialista Gomera Senado 2023 programa electoral generales",
+    "WebSearch: Fabián Chinea senado 2023 ASG propuestas campaña 23J La Gomera",
+    "WebSearch: \"Agrupación Socialista Gomera\" web oficial asg",
+    "API REST de WordPress de la web oficial: https://www.agrupacionsocialistagomera.es/wp-json/wp/v2/posts?after=2023-06-01&before=2023-07-26 (29 entradas leídas, ninguna con PDF ni enlace a programa)",
+    "API REST de WordPress: https://www.agrupacionsocialistagomera.es/wp-json/wp/v2/media?mime_type=application/pdf&after=2023-06-01&before=2023-07-26 (vacío)",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=agrupacionsocialistagomera.es/*&collapse=urlkey (13.523 URLs, ninguna en PDF ni de programa del 23J)",
+    "CDX de asgomera.com, asgomera.es, agrupacionsocialistagomera.com y asg.es (Wayback respondió a veces 'Temporarily Offline'; asg.es no se ha comprobado que sea del partido)",
+    "Se descartó https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/00_Programa%20Electoral%20La%20Gomera.pdf: es de Coalición Canaria y para el Cabildo, no de ASG ni de las generales",
+    "Verificador: repetida la API de WordPress de agrupacionsocialistagomera.es (search=programa, 01-06 a 26-07-2023): 11 entradas, ninguna con documento de programa; confirmadas las dos citas.",
+    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+   ],
+   "nota": "Solo se presentó al Senado: congreso null (antes 0)."
+  },
+  {
+   "id": "ahi",
+   "nombre": "AGRUPACIÓN HERREÑA INDEPENDIENTE",
+   "siglas": "A.H.I.",
+   "denominaciones": [
+    {
+     "nombre": "AGRUPACIÓN HERREÑA INDEPENDIENTE",
+     "siglas": "A.H.I.",
+     "circunscripciones": [
+      "El Hierro (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cca/COALICION_POR_CANARIAS.pdf",
+     "titulo": "Manifiesto. Un objetivo común, la defensa de Canarias (26 de junio de 2023)",
+     "url_origen": "https://coalicioncanaria.org/cc-firma-con-otras-10-fuerzas-politicas-el-manifiesto-un-objetivo-comun-la-defensa-de-canarias/",
+     "url_descarga": "https://coalicioncanaria.org/wp-content/uploads/2023/06/COALICION_POR_CANARIAS.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «En Canarias, a 26 de junio de 2023 [...] Cada una en su espacio de actuación y en otras como coaligados o participando del apoyo electoral a las candidaturas al Senado y Congreso del 23 de julio de 2023, hemos decidido adquirir un compromiso ante la población de las islas»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "ebcac3e6b17012c77d1a761041dc1615c2b28a527666a1467db66e4b82b49c33",
+     "paginas": 14,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Corrección del verificador: la copia de fuentes/programas/ahi/ era un duplicado byte a byte (mismo sha256) de la de cca/ y se ha borrado; el archivo apunta ahora a la de cca/. Es el manifiesto conjunto que firman Coalición Canaria, AHI y otras 9 fuerzas: no es un programa exclusivo de AHI.",
+      "Origen: web oficial de Coalición Canaria, cofirmante del manifiesto (Wikipedia da coalicioncanaria.org/ahi como web de AHI; sin comprobar). Que AHI lo firma consta en la p. 14 del propio documento («Agrupación Herreña Independiente») y en la nota oficial de CC del 26-06-2023: «Coalición Canaria (CC), Unidos por Gran Canaria, Agrupación Herreña Independiente (AHI), [...] trabajarán en sus respectivos espacios de acción política».",
+      "Es un manifiesto-programa de 14 páginas y lo firman 11 fuerzas. No hay propuestas específicas de El Hierro ni del candidato de AHI al Senado (Javier Armas).",
+      "La relación es 'propio' porque AHI firma el documento. Si se prefiere un criterio más estricto, pásese a 'declarado' con la misma fuente.",
+      "No se encontró ningún programa exclusivo de AHI para el 23J.",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: Agrupación Herreña Independiente Senado 23J 2023 programa propuestas",
+    "WebSearch: AHI senador El Hierro elecciones generales 2023 candidato propuestas campaña",
+    "WebSearch: \"Agrupación Herreña Independiente\" web oficial AHI",
+    "API REST de WordPress de coalicioncanaria.org: media PDF del 01-06 al 26-07-2023 (6 PDF: el manifiesto COALICION_POR_CANARIAS.pdf y 5 acuerdos de gobernabilidad autonómica)",
+    "API REST de coalicioncanaria.org: entradas con 'Armas' y 'manifiesto' entre junio y julio de 2023",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=coalicioncanaria.org/wp-content/uploads/2023/* (solo apareció el acuerdo de gobernabilidad AHI-CC, que es autonómico)",
+    "CDX de ahielhierro.com, ahi-elhierro.com, ahielhierro.org, agrupacionherrenaindependiente.com y ahi.es (sin capturas útiles; Wayback respondió a veces 'Temporarily Offline')"
+   ],
+   "nota": "Solo se presentó al Senado: congreso null (antes 0)."
+  },
+  {
+   "id": "eivissa-formentera-senat",
+   "nombre": "EIVISSA I FORMENTERA AL SENAT",
+   "siglas": "PSOE-SUMAR-EUIB-ARA EIVISSA",
+   "denominaciones": [
+    {
+     "nombre": "EIVISSA I FORMENTERA AL SENAT",
+     "siglas": "PSOE-SUMAR-EUIB-ARA EIVISSA",
+     "circunscripciones": [
+      "Eivissa-Formentera (Senado)"
+     ]
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "PSIB-PSOE (PSOE)",
+    "Sumar",
+    "Esquerra Unida",
+    "Ara Eivissa"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/eivissa-formentera-senat/Programa electoral Eivissa i Formentera al Senat eleccions 2023.docx.pdf",
+     "titulo": "Programa electoral Eivissa i Formentera al Senat eleccions 2023",
+     "url_origen": "https://web.archive.org/web/20240302005115/https://www.eivissaiformenteraalsenat.net/compromisos-electorals",
+     "url_descarga": "https://drive.google.com/uc?id=1vZjSrYaHok2-yOuczgd8nwFO36W_SOM6&export=download",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 2: «La coalició que dona suport a Juanjo Ferrer i Neus Massanet com a candidats [...] A les pròximes eleccions generals espanyoles ens toca guanyar aquest escó del Senat.» p. 1: cita que VOX «ha arribat a la presidència del Parlament de les Illes Balears» (junio de 2023). El título interno del PDF es «Programa electoral Eivissa i Formentera al Senat eleccions 2023».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "85147565f49e624e101b6d10b47e27f4d91fb1d748d91961faae86512e9ff6d8",
+     "paginas": 11,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Origen: PDF en Google Drive enlazado desde la web oficial de la coalición (eivissaiformenteraalsenat.net, página «Compromisos electorals»). La web ya no está accesible; el enlace se encontró en su copia de Wayback del 02-03-2024 y el PDF se descargó directamente de Drive el 21-12-2026. Como el fichero no sale de Wayback, cuenta como «oficial».",
+      "La web oficial ya no está accesible: no respondió y Wayback registra 403 y 302 desde 2025. La página «Compromisos electorals» ya sale en el menú de la portada capturada el 22-07-2023, pero la primera captura de esa página con el enlace al PDF es del 02-03-2024.",
+      "El PDF está en Google Drive, en una cuenta que no se ha identificado. Se atribuye a la coalición porque lo enlaza su web oficial.",
+      "El comando 'file' dice 8 páginas, pero pymupdf cuenta 11, todas con texto (3.073 palabras). Se toma 11.",
+      "Es el programa completo (5 partes y 22 apartados). La prensa (noudiari.es, 05-07-2023) solo resumió sus «cinc grans blocs».",
+      "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: \"Eivissa i Formentera al Senat\" programa 2023",
+    "noudiari.es, 28-06-2023: anuncia el lanzamiento de la web http://www.eivissaiformenteraalsenat.net",
+    "noudiari.es, 05-07-2023: eixos de la candidatura de Juanjo Ferrer",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=eivissaiformenteraalsenat.net/*&collapse=urlkey",
+    "Wayback: https://web.archive.org/web/20240302005115id_/https://www.eivissaiformenteraalsenat.net/compromisos-electorals (contiene drive.google.com/file/d/1vZjSrYaHok2-yOuczgd8nwFO36W_SOM6)",
+    "Wayback: https://web.archive.org/web/20230722044827id_/https://www.eivissaiformenteraalsenat.net/ (portada de julio de 2023)"
+   ],
+   "nota": "Solo se presentó al Senado: congreso null (antes 0)."
+  }
+ ],
+ "avisos": [
+  "Candidaturas con escaño: 26 (regla de siglas sobre el BOE-A-2023-15066; antes 27). Congreso: 350 diputados; Senado: 208 senadores elegidos en las urnas. Cuadra con el BOE-A-2023-18907.",
+  "Con documento atribuido: 21 de 26 (15 propio y 6 declarado: psc, pse-ee-psoe, psib-psoe, sumar-aragon, junts-barcelona, erc-esquerres-independencia).",
+  "Sin programa: 5. psdeg-psoe (no-encontrado); psn-psoe (no-encontrado); sumar-mes (solo-web); eh-bildu-independentzia-ezkerretik (pendiente-javier); asg (existe-sin-copia).",
+  "Ficheros únicos guardados: 15 PDF, todos con capa de texto. Ninguno necesita OCR. El de VOX tiene 29 de 178 páginas sin texto, todas portadillas o páginas en blanco.",
+  "Ficheros compartidos: el PDF del PSOE vale para PSOE, PSC, PSE-EE y PSIB-PSOE; el de Sumar, para Sumar y Sumar Aragón; el de Junts, para junts y junts-barcelona; el de ERC, para erc y erc-esquerres-independencia; el manifiesto de CC, para CCa y AHI.",
+  "Verificación limitada: el 21-12-2026 Wayback estaba fuera de servicio y el cupo de búsquedas web agotado. Por eso no se repitió por otra vía la búsqueda de las 8 candidaturas sin programa, y no se cotejó el PDF de ERC con una captura de julio de 2023."
+ ],
+ "cambios_23_12": [
+  "Programas de las federaciones del PSOE y de IU, según el criterio de este repositorio del 23-12-2026, tras buscar si tenían uno propio; y programas estatales nuevos donde faltaban."
+ ]
+}

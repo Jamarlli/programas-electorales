@@ -1,0 +1,90 @@
+@@@ titulo:arames
+@s
+Programa electoral
+@@@ ruta:arames:1
+@s
+La vida més fàcil
+@@@ ruta:arames:2
+@s
+Arribar a final de mes
+@@@ ruta:arames:3
+@s
+Treball de qualitat
+@@@ ruta:arames:4
+@s
+Desplaçar-nos
+@@@ ruta:arames:5
+@s
+Habitatge
+@@@ ruta:arames:6
+@s
+Cases assequibles i per viure-hi
+@@@ ruta:arames:7
+@s
+Canvi de model econòmic
+@@@ ruta:arames:8
+@s
+Acabar amb la massificació turística
+@@@ ruta:arames:9
+@s
+Diversificació econòmica
+@@@ ruta:arames:10
+@s
+Agricultura, ramaderia i pesca
+@@@ ruta:arames:11
+@s
+Energia
+@@@ ruta:arames:12
+@s
+Finançament i inversions
+@@@ ruta:arames:13
+@s
+Igualtat, drets i serveis públics
+@@@ ruta:arames:14
+@s
+Serveis públics i nous drets
+@@@ ruta:arames:15
+@s
+Educació pública
+@@@ ruta:arames:16
+@s
+Sanitat
+@@@ ruta:arames:17
+@s
+Sistema de Dependència i Cures
+@@@ ruta:arames:18
+@s
+Eradicació de la pobresa
+@@@ ruta:arames:19
+@s
+Igualtat efectiva: vides lliures de masclisme i LGTBIfòbia
+@@@ ruta:arames:20
+@s
+Joventut
+@@@ ruta:arames:21
+@s
+Canvis socials i globals
+@@@ ruta:arames:22
+@s
+Medi ambient i territori
+@@@ ruta:arames:23
+@s
+Autogovern
+@@@ ruta:arames:24
+@s
+El català, llengua de ple dret
+@@@ ruta:arames:25
+@s
+Cultura
+@@@ ruta:arames:26
+@s
+En defensa de la democràcia
+@@@ ruta:arames:27
+@s
+Migracions i antiracisme
+@@@ ruta:arames:28
+@s
+Pau, solidaritat i Europa
+@@@ ruta:arames:29
+@s
+Drets dels animals

@@ -1,0 +1,2071 @@
+[
+ {
+  "eje": "eje-requisito-linguistico",
+  "pregunta": "¿Qué hacer con el requisito de la lengua cooficial en el empleo público?",
+  "posiciones": [
+   {
+    "id": "exigir",
+    "nombre": "Exigirla al personal del Estado en esos territorios",
+    "apoyos": [
+     {
+      "id": "erc-0151",
+      "cita": "Exigència del coneixement del català per a tot el personal al servei de l’Administració General de l’Estat en el territori de Catalunya"
+     },
+     {
+      "id": "junts-0757",
+      "cita": "establir el català com a requisit per treballar en la justícia"
+     }
+    ]
+   },
+   {
+    "id": "no-exigir",
+    "nombre": "Impedir que no saberla excluya del acceso a una plaza",
+    "apoyos": [
+     {
+      "id": "vox-0122",
+      "cita": "el desconocimiento de las lenguas regionales no sea en ningún caso un impedimento para el acceso por oposición a plazas de personal sanitario"
+     }
+    ]
+   }
+  ],
+  "n": 149,
+  "palabras": 8487,
+  "candidatos": [
+   {
+    "id": "pp-0239",
+    "partido": "pp",
+    "titular": "Actualizar la estrategia de autismo y crear otra de prevención de la ceguera",
+    "marca_actual": [],
+    "texto": "202. **ACTUALIZAREMOS LA ESTRATEGIA ESPAÑOLA EN TRASTORNOS DEL ESPECTRO AUTISTA.** Elaboraremos una Estrategia Nacional de Prevención de la Ceguera. Promoveremos todos los instrumentos legales, tanto internacionales como estatales, que propicien una adecuada protección a las lenguas de signos españolas. Implantaremos la tecnología adaptada a la comunicación y accesibilidad de personas con discapacidad auditiva, con especial atención al bucle magnético."
+   },
+   {
+    "id": "psoe-0720",
+    "partido": "psoe",
+    "titular": "Incrementar las ayudas a traducir libros escritos en cualquier lengua del Estado",
+    "marca_actual": [],
+    "texto": "- Incrementaremos las ayudas a la traducción de los libros escritos en cualquier lengua del Estado."
+   },
+   {
+    "id": "vox-0006",
+    "partido": "vox",
+    "titular": "Garantizar el uso del español en todo el territorio nacional",
+    "marca_actual": [],
+    "texto": "5. Garantizaremos el uso del español en todo el territorio nacional. Suprimiremos cualquier forma de discriminación entre los españoles por razón de la lengua y acabaremos con el apartheid lingüístico que crea españoles de primera y de segunda categoría. La rica diversidad de España, su pluralidad provincial y comarcal, están amenazadas por un estado autonómico que trata de crear falsas identidades que nos dividen y enfrentan tratando de homogeneizar territorios artificialmente. Uno de los mayores tesoros culturales de nuestra patria son las distintas lenguas que se hablan en sus regiones y provincias, y que han sido usadas torticeramente por el separatismo como elemento segregador para crear barreras entre españoles."
+   },
+   {
+    "id": "vox-0008",
+    "partido": "vox",
+    "titular": "Exigir atención presencial, sin cita previa y en español en las Administraciones",
+    "marca_actual": [],
+    "texto": "7. Exigiremos que todas las Administraciones Públicas, de cualquier nivel territorial, presten atención presencial, sin cita previa y, al menos, en español."
+   },
+   {
+    "id": "vox-0009",
+    "partido": "vox",
+    "titular": "Señalizar al menos en español todas las carreteras y vías urbanas",
+    "marca_actual": [],
+    "texto": "8. Señalizaremos, al menos en español, todas las carreteras y vías urbanas del territorio nacional."
+   },
+   {
+    "id": "vox-0019",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas: devolver competencias al Estado y reforzar la Guardia Civil",
+    "marca_actual": [
+     "no-exigir"
+    ],
+    "texto": "Proposición no de Ley para la recentralización de las Instituciones con el fin de reducir el despilfarro provocado por la ineficiencia del “Estado autonómico” a través de la devolución al Estado de las competencias en materia de educación, sanidad, seguridad y justicia, así como de todas aquellas competencias que estén siendo utilizadas para menoscabar la unidad de la Nación e igualdad entre todos los españoles (marzo 2023).\n\nProposición no de Ley por la que se insta a establecer que el conocimiento de la lengua cooficial de la Administración regional no sea un impedimento para el acceso a la función pública (junio 2021).\n\nPNL para el mantenimiento y refuerzo de la presencia y las competencias de la Guardia Civil en toda España con el fin de revertir el proceso de transferencia de competencias de competencias en materia de seguridad vial que han utilizado los gobiernos del Partido Popular y el Partido Socialista como moneda de cambio con los partidos separatistas durante las últimas décadas (marzo 2023).\n\nDurante toda la legislatura se han presentado enmiendas de totalidad y recursos de inconstitucionalidad contra las leyes liberticidas aprobadas por el Gobierno de Pedro Sánchez en materia de ideología de género, Ley del Aborto o como las leyes trans o la Ley del _Sólo sí es sí._"
+   },
+   {
+    "id": "vox-0040",
+    "partido": "vox",
+    "titular": "Derogar las imposiciones lingüísticas autonómicas que dificultan la movilidad de los trabajadores",
+    "marca_actual": [],
+    "texto": "35. Acabaremos con la brecha territorial que perjudica a los trabajadores españoles y dificulta su movilidad, derogando toda imposición lingüística y discriminatoria de las comunidades autónomas."
+   },
+   {
+    "id": "vox-0122",
+    "partido": "vox",
+    "titular": "Exigir solo el conocimiento del español para acceder a plazas sanitarias",
+    "marca_actual": [
+     "no-exigir"
+    ],
+    "texto": "106. Presionaremos para que el desconocimiento de las lenguas regionales no sea en ningún caso un impedimento para el acceso por oposición a plazas de personal sanitario, como está ocurriendo hoy en algunas regiones de España; garantizando que el único requisito en materia de lengua sea el conocimiento del español."
+   },
+   {
+    "id": "vox-0201",
+    "partido": "vox",
+    "titular": "Unificar la legislación sobre suelo, permisos, comercio, calidad y requisitos lingüísticos",
+    "marca_actual": [],
+    "texto": "180. Unificaremos la legislación que afecta al suelo, tramitación de permisos, comercio, exigencias de calidad, requisitos lingüísticos, estrategias de atracción de la inversión etc. Sólo así podremos trasladar a las empresas e inversores un plan claro y determinado como nación sin inseguridad jurídica."
+   },
+   {
+    "id": "sumar-0506",
+    "partido": "sumar",
+    "titular": "Reformar el artículo 49 de la Constitución y reconocer las lenguas de signos",
+    "marca_actual": [],
+    "texto": "1. **Derecho a la igualdad, la inclusión y la vida independiente.** Nuestro compromiso es retomar de inmediato el proceso de reforma del artículo 49 de la Constitución española, ya iniciado por el Gobierno de España y por el Congreso de los Diputados (con el apoyo mayoritario de los grupos políticos) en 2018, pero sucesivamente frustrado por dos disoluciones anticipadas de las Cortes Generales. Hay que garantizar la igualdad y la inclusión como derecho fundamental siguiendo el enfoque, los contenidos y la terminología de la Convención Internacional de Naciones Unidas de 2006. Trabajaremos por el reconocimiento de la lengua de signos española y de las lenguas de signos gallega, vasca y catalana (con sus variantes dialécticas) como lenguas a impulsar y a proteger por parte de las instituciones públicas."
+   },
+   {
+    "id": "sumar-0597",
+    "partido": "sumar",
+    "titular": "Asegurar el uso efectivo de las lenguas cooficiales en las instituciones del Estado",
+    "marca_actual": [],
+    "texto": "5. **Una España plurilingüe y pluricultural. Reconocimiento del plurilingüismo.** Las instituciones del Estado deben preservar la riqueza cultural y lingüística de España, de forma coherente con nuestra realidad plurinacional. Por eso, es necesario que desde las administraciones públicas se preserve viva esta riqueza, respetando y dignificando las lenguas y culturas de las diversas naciones y territorios, desde una posición de igualdad y reconocimiento mutuo de todas ellas. La pluralidad lingüística no se debe limitar a las comunidades autónomas con lengua propia, sino que su promoción y uso debe extenderse al conjunto de España y sus instituciones, así como al marco de la UE. El Gobierno debe velar por la garantía de los derechos de todos y todas las hablantes, asegurando el uso efectivo de las lenguas cooficiales, como se señala en los _Informes del Consejo de Europa sobre el cumplimiento en España de la Carta Europea de las Lenguas Regionales o Minoritarias_, con especial atención a su cumplimiento en la AGE y la Administración de justicia."
+   },
+   {
+    "id": "sumar-0613",
+    "partido": "sumar",
+    "titular": "Negociar mejoras laborales y profesionales para el personal de la justicia",
+    "marca_actual": [],
+    "texto": "13. **Negociaremos con los agentes sociales la situación laboral y profesional de quienes trabajan en la administración de justicia en orden a mejorar sus condiciones y ordenación.** Es necesaria una reformulación dialogada de la situación profesional del personal con aprovechamiento racional de conocimientos y clara distribución competencial sin rigideces, estableciendo las compensaciones procedentes, la especialización por materias, la adaptación a las formas de gestión derivadas de la aparición de múltiples desarrollos informáticos, repensando la actual estructura por categorías, la formación continuada y especializada sobre competencias y las habilidades relacionadas con su puesto de trabajo, la vinculación del plan de carrera profesional a los planes de formación y el diseño de una política retributiva objetivada que permita reconocer una mayor o mejor dedicación o un mejor perfil. En general, se trata de articular fórmulas para lograr la «motivación» como servidores públicos y para conseguir que el trabajo, cuidadoso en el trato ciudadano, de calidad y en tiempo adecuado, sea reconocido a efectos retributivos y de promoción.\n Se reducirán al máximo las suplencias e interinidades, con necesaria y previa formación y la valoración a efectos de consolidación y acceso definitivo. Para los letrados y las letradas de la Administración de Justicia se efectuará una atribución funcional concretada legalmente y acorde con sus conocimientos jurídicos especializados, dando prevalencia a su actuación como directores del proceso respecto, en su caso, a su posible función como gestores de la Oficina Judicial. En especial procuraremos, de forma dialogada, el reconocimiento profesional y retributivo de las funciones que efectivamente realicen todos los demás cuerpos funcionariales, destacando su profesionalidad y su papel determinante en el adecuado funcionamiento de la justicia. Insistiremos en su especialización, profundizaremos en su función como gestores de la oficina judicial y delimitaremos, en su caso, claramente sus funciones respecto de los letrados y las letradas de la Administración de Justicia."
+   },
+   {
+    "id": "sumar-0616",
+    "partido": "sumar",
+    "titular": "Indemnizar por error judicial y funcionamiento anormal de la justicia",
+    "marca_actual": [],
+    "texto": "16. **Reconoceremos la responsabilidad del Estado por funcionamiento anormal de la justicia y por error judicial y la exigencia indemnizatoria a cargo del Estado (art. 121 CE).** Del funcionamiento anormal de la justicia derivan vulneraciones de derechos fundamentales. La obligación del Estado de reparar las consecuencias del funcionamiento anormal de la justicia debe ser realmente exigible y debe dar lugar a la correspondiente responsabilidad indemnizatoria.\n Además, los daños causados por error judicial deben extenderse a supuestos más amplios que los contemplados por la jurisprudencia («error craso, patente, indubitado e incontestable») y establecerse mecanismos efectivos para su exigibilidad.\n Garantizar que las resoluciones de jueces y Tribunales estén adecuadamente motivadas (especialmente cuando afecten a derechos fundamentales y a libertades públicas) y redactadas en un lenguaje claro y accesible, garantizando el derecho de la ciudadanía a ser informada y asistida en una lengua que comprenda, así como a utilizar la lengua oficial que se decida en las comunidades autónomas con idioma propio y ser respondida en ella, con la misma igualdad de condiciones que en otros servicios públicos. Igualmente, hay que asegurar también la protección de los derechos lingüísticos y promover el uso de las lenguas cooficiales en la Administración de Justicia."
+   },
+   {
+    "id": "sumar-0806",
+    "partido": "sumar",
+    "titular": "Ley Estatal de uso y enseñanza de lenguas oficiales y minorizadas",
+    "marca_actual": [],
+    "texto": "12. **Enseñanza plurilingüe para garantizar la igualdad lingüística.** Proteger las lenguas oficiales del Estado es necesario para potenciar la igualdad lingüística; el sistema educativo es el lugar para garantizar que se conozcan y estudien. Para ello, se impulsará una Ley Estatal de uso y enseñanza de lenguas oficiales y minorizadas."
+   },
+   {
+    "id": "sumar-0869",
+    "partido": "sumar",
+    "titular": "Aprobar una Ley de Lenguas e impulsar la oficialidad de las lenguas históricas",
+    "marca_actual": [],
+    "texto": "20. **Pluralidad lingüística como patrimonio cultural común y política plurilingüística.** Nuestras lenguas son materia constitutiva de buena parte de la cultura y de la articulación de las comunidades culturales. Dando cumplimiento al reconocimiento constitucional de la pluralidad lingüística como «un patrimonio cultural que será objeto de especial respeto y protección», desde las instituciones culturales públicas alentaremos la libertad cultural para que todas las personas puedan desarrollarse en la lengua que deseen. Impulsaremos que todas las lenguas históricas alcancen su oficialidad y el entendernos como un espacio común que reconoce la pluralidad como una riqueza a compartir por el conjunto del Estado, evitando el desconocimiento mutuo y promoviendo, entre otras acciones, la producción y circulación de creaciones en su lengua original.\n En las instituciones, hay que poner en marcha una política plurilingüística con una dotación suficiente de fondos. Dicha política debe ser tenida en cuenta, asimismo, en lo que hace al papel del Instituto Cervantes y su proyección en el exterior. Se propone, asimismo, una Ley de Lenguas que reconozca la realidad plurilingüe de España y su presencia en todos los ámbitos, sin olvidar aquellas no reconocidas como lenguas oficiales. Se promoverán premios para reconocer la creación literaria en lenguas cooficiales del Estado homologables al Premio Cervantes."
+   },
+   {
+    "id": "sumar-0879",
+    "partido": "sumar",
+    "titular": "Programación completa multilingüe y en lenguas cooficiales en las radiotelevisiones públicas",
+    "marca_actual": [],
+    "texto": "30. **Avance hacia una programación completa multilingüe y en lenguas cooficiales en todas las radiotelevisiones públicas del Estado.** Deberá incluir las televisiones públicas que emiten en las diferentes comunidades autónomas en la totalidad del Estado, que contará con una programación completa en lengua propia, compartida e intercambiada con otras comunidades autónomas del mismo dominio lingüístico, e incluyendo la reciprocidad entre las televisiones públicas autonómicas que comparten un mismo sistema lingüístico."
+   },
+   {
+    "id": "erc-0011",
+    "partido": "erc",
+    "titular": "Proteger y fomentar el uso de la lengua catalana en todos los ámbitos",
+    "marca_actual": [],
+    "texto": "4. **Protegir i fomentar l’ús de la llengua catalana**, garantint que tota la ciutadania pugui desenvolupar plenament la seva vida en català arreu dels Països Catalans. Cal garantir els drets lingüístics en l’àmbit de l’administració de l’Estat i els serveis públics i promoure el seu ús als mitjans de comunicació, productes audiovisuals i en les relacions comercials."
+   },
+   {
+    "id": "erc-0055",
+    "partido": "erc",
+    "titular": "Designar el catalán y el occitano como lenguas oficiales de la UE",
+    "marca_actual": [],
+    "texto": "- Instar a la designació del català i l’occità com a llengües oficials de la UE i de treball al Parlament Europeu."
+   },
+   {
+    "id": "erc-0114",
+    "partido": "erc",
+    "titular": "Garantizar los derechos lingüísticos ante la administración de justicia",
+    "marca_actual": [],
+    "texto": "- Garantia del respecte i aplicació efectiva dels drets lingüístics de la ciutadania en el seu tracte, oral o escrit, amb l’administració de justícia."
+   },
+   {
+    "id": "erc-0115",
+    "partido": "erc",
+    "titular": "Exigir catalán/valenciano para las plazas de la Administración de Justicia",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Legislar per a que el català/valencià sigui un requisit en la provisió de places a l’Administració de Justícia de Catalunya, el País Valencià i les Illes Balears."
+   },
+   {
+    "id": "erc-0151",
+    "partido": "erc",
+    "titular": "Exigir catalán C1 al personal estatal en Cataluña en dos años",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Exigència del coneixement del català per a tot el personal al servei de l’Administració General de l’Estat en el territori de Catalunya, amb el requisit mínim del nivell C1 del CPNL o equivalent, en un termini màxim de dos anys"
+   },
+   {
+    "id": "erc-0490",
+    "partido": "erc",
+    "titular": "Uso prioritario de la lengua propia en los eventos deportivos de cada territorio",
+    "marca_actual": [],
+    "texto": "- Ús de la llengua pròpia de forma prioritària en els esdeveniments esportius estatals i internacionals que s’organitzin en els territoris que tinguin llengua pròpia."
+   },
+   {
+    "id": "erc-0491",
+    "partido": "erc",
+    "titular": "Promover las lenguas oficiales distintas del castellano en eventos deportivos internacionales",
+    "marca_actual": [],
+    "texto": "- Promoure l’ús de les llengües oficials diferents del castellà en tots els esdeveniments esportius internacionals."
+   },
+   {
+    "id": "erc-0619",
+    "partido": "erc",
+    "titular": "Asegurar la asistencia en catalán en los servicios de atención al cliente",
+    "marca_actual": [],
+    "texto": "- Assegurar l'assistència en català en qualsevol servei d'atenció a la clientela."
+   },
+   {
+    "id": "erc-0634",
+    "partido": "erc",
+    "titular": "Exigir la presencia del catalán en productos y establecimientos comerciales",
+    "marca_actual": [],
+    "texto": "- Exigir la presència de la llengua catalana en els productes i establiments comercials."
+   },
+   {
+    "id": "erc-0943",
+    "partido": "erc",
+    "titular": "Blindar por ley la aportación estatal al cine en catalán y occitano",
+    "marca_actual": [],
+    "texto": "- Augmentar i blindar per llei la quantitat mínima que l’Estat haurà d’aportar al fons d’ajuts i crèdits per a la cinematografia i l’audiovisual en llengua catalana i occitana."
+   },
+   {
+    "id": "erc-0945",
+    "partido": "erc",
+    "titular": "Blindar la cuota de pantalla para nuevas expresiones culturales y otras lenguas",
+    "marca_actual": [],
+    "texto": "- Blindar la quota de pantalla en el sector cinematogràfic i audiovisual a tot l’Estat per promoure noves expressions culturals i més democràtiques creades, per exemple, per dones o joves, i en altres llengües com la catalana i occitana."
+   },
+   {
+    "id": "erc-0946",
+    "partido": "erc",
+    "titular": "Obligar a las plataformas a publicar su cumplimiento de las cuotas lingüísticas",
+    "marca_actual": [],
+    "texto": "- Regular l’obligació de les plataformes de publicar les dades de compliment d’obligació de quotes lingüístiques, tal i com la Directiva Europea de serveis de comunicació audiovisual estableix. Garantint la transparència i el compliment de la mesura, així com l’avaluació de la mateixa."
+   },
+   {
+    "id": "erc-0957",
+    "partido": "erc",
+    "titular": "Crítica a la falta de neutralidad lingüística del Estado a favor del castellano",
+    "marca_actual": [],
+    "texto": "L’Estat espanyol no és neutral ni imparcial pel que fa a la cultura i a la identitat de la seva ciutadania. En el pla cultural i lingüístic, les elits i oligarquies que controlen l’aparell administratiu i el repartiment dels recursos estan plenament compromeses amb una identitat nacional de matriu castellana. Aquesta intenció es fa especialment explícita pel que fa a la llengua, fins al punt d’anomenar la llengua castellana, de forma premeditada i intencionada, com a “espanyol”, en detriment de les altres llengües diferents de la castellana.\n\nTot i que des del final de la dictadura i la instauració de la monarquia parlamentària s’han fet passos per garantir certs espais de llibertat lingüística i cultural en l’Estat de les autonomies, la realitat és que la naturalesa de l’Estat i la seva configuració legal continua sent molt adversa. L’exercici dels drets lingüístics no està garantit per les administracions, tot i que algunes llengües diferents del castellà, no pas totes, siguin oficials i estiguin reconegudes legalment als respectius territoris on són pròpies."
+   },
+   {
+    "id": "erc-0958",
+    "partido": "erc",
+    "titular": "Diagnóstico: vulneraciones de los derechos lingüísticos de los catalanohablantes por funcionarios",
+    "marca_actual": [],
+    "texto": "Aquesta situació porta a nombrosos casos de vulneracions dels drets lingüístics de la ciutadania de llengua catalana per part de funcionaris públics, també en aquells casos en què es tracta de drets reconeguts per alguna llei. El caràcter profundament ideològic de bona part de les institucions i administracions de l’Estat fa que aquestes vulneracions siguin tolerades, fet que genera un clima d’impunitat que afavoreix l’autocensura en l’ús de les llengües pròpies en els parlants del català i altres llengües oficials de l’Estat, i encara més de les no oficials.\n\nLa Constitució espanyola afirma en l’article 3 que les llengües oficials de l’Estat seran objecte d’especial respecte i protecció. El no compliment d’aquest article, que forma part del redactat de la carta magna, és un dels exemples de com el nacionalisme espanyol, que s’autoproclama constitucionalista i defensor absolut del principi de legalitat, és capaç d’ignorar la legalitat quan aquesta no s’adequa als seus posicionaments."
+   },
+   {
+    "id": "erc-0959",
+    "partido": "erc",
+    "titular": "El catalán como requisito para trabajar en las administraciones estatales",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "Segons el text constitucional, el castellà no és d’ús obligatori. L’única obligació que emana de la Constitució és la d’entendre el castellà, no la d’utilitzar-lo. L’ús és un dret, però no una obligació. Tanmateix, a la pràctica, el supremacisme lingüístic i cultural comú a les institucions espanyoles en defensa l’ús inevitable amb expressions d’aparença inofensiva com “la lengua común”, “así nos entendemos todos”, “lengua de encuentro”, etc. Però no l’ús de les altres llengües oficials als respectius territoris, les quals, a la pràctica, queden relegades a un paper de subordinació.\n\nInsistentment, des de Catalunya s’ha reclamat establir el català com a requisit per treballar a les administracions estatals als territoris de parla catalana. Aquest canvi hipotètic, que mai s’ha acceptat i ha estat combatut amb vehemència i agressivitat, suposaria l’assumpció i la resolució per part de l’Estat d’un problema estructural com és la falta de preparació del seu personal als territoris de parla catalana, fet que pot generar situacions de discriminació greus. A més, l’adopció del català com a requisit permetria avançar cap al compliment de la Carta Europea de les Llengües Regionals o Minoritàries, compromís internacional adquirit per Espanya quan la va ratificar fa més de quinze anys."
+   },
+   {
+    "id": "erc-0960",
+    "partido": "erc",
+    "titular": "Diagnóstico: supresión de requisitos lingüísticos y discriminación de los hablantes de catalán",
+    "marca_actual": [],
+    "texto": "Contràriament, no tan sols no han acceptat mai aquest canvi, sinó que s’intenta sempre deixar sense efecte, aigualir o directament suprimir (segons el partit que governi en cada moment) el requisit lingüístic en els diferents àmbits on sí que existeix, especialment a les institucions autonòmiques i supramunicipals valencianes i balears. Els dos principals partits de l’Estat han impedit sistemàticament que els ciutadans inevitablement bilingüitzats d’Espanya (els parlants de català, occità, basc, gallec, aragonès, o asturià) puguin exercir els drets lingüístics en igualtat de condicions amb els ciutadans espanyols monolingües (parlants de castellà), que a la pràctica acaben ostentant una situació de privilegi lingüístic.\n\nLes dades presentades per l’ONG Plataforma per la Llengua indiquen que l’any 2021 les queixes relacionades amb el sector públic van marcar pic en arribar al 44,6% del total de discriminacions lingüístiques patides pels parlants de català. I, tot i que és possible que l’augment sigui a causa d’un increment de les denúncies per una major consciència dels catalanoparlants dels seus drets, és evident que l’Estat espanyol no és en cap cas un estat homologable a les democràcies avançades quant al respecte envers les minories nacionals i lingüístiques històriques."
+   },
+   {
+    "id": "erc-0961",
+    "partido": "erc",
+    "titular": "El catalán como lengua de cohesión de una República Catalana plurilingüe",
+    "marca_actual": [],
+    "texto": "La República Catalana ha de vetllar pel respecte dels drets individuals i col·lectius de tota la ciutadania, i la llengua n’és un exemple paradigmàtic. A Catalunya es parlen al voltant de 300 llengües, per tant, la societat catalana és plurilingüe. En aquest context, el català, l’occità i la llengua de signes catalana (LSC), com a llengües pròpies de Catalunya, han de ser les llengües de la nova República, que les ha de dotar de les eines adients perquè es preservin al territori que els és propi i garantir-ne el futur. El català ha de ser la llengua de cohesió del conjunt de la ciutadania: és el vehicle d’expressió d’una societat, és tret característic d’una cultura i és patrimoni també dels habitants no catalanoparlants del país. De la mateixa manera, cal vetllar pel manteniment i l’aprofitament de la diversitat lingüística de la República i garantir que cap persona no pugui ser discriminada per raó de llengua."
+   },
+   {
+    "id": "erc-0962",
+    "partido": "erc",
+    "titular": "Catalán, occitano y lengua de signos catalana, lenguas de la República Catalana",
+    "marca_actual": [],
+    "texto": "1. **Un marc jurídic garant dels drets lingüístics de tota la ciutadania** en què el català i l’occità, juntament amb la llengua de signes catalana, com a llengües pròpies, siguin les llengües de la República Catalana."
+   },
+   {
+    "id": "erc-0963",
+    "partido": "erc",
+    "titular": "Aspirar a la plena normalización del catalán en los Países Catalanes",
+    "marca_actual": [],
+    "texto": "2. **Els Països Catalans, l’espai natural de la llengua catalana** on cal aspirar a la plena normalització de l’ús de la llengua en tots els àmbits."
+   },
+   {
+    "id": "erc-0964",
+    "partido": "erc",
+    "titular": "La pluralidad lingüística como valor colectivo y oportunidad económica",
+    "marca_actual": [],
+    "texto": "3. **La pluralitat lingüística com un valor col·lectiu** i una oportunitat en l’economia del coneixement per tal que les llengües parlades i signades siguin promogudes en tots els àmbits."
+   },
+   {
+    "id": "erc-0966",
+    "partido": "erc",
+    "titular": "El catalán como lengua normal y preferente de las administraciones públicas",
+    "marca_actual": [],
+    "texto": "5. **Una administració eficaç, respectuosa i modèlica en l’atenció de la diversitat lingüística** mitjançant l’establiment regulat dels usos administratius de les llengües que es parlen. El català ha de ser la llengua d’ús normal i preferent de les administracions públiques, sense perjudici que la ciutadania pugui ser atesa en altres llengües si és necessari i sota el criteri de disponibilitat lingüística."
+   },
+   {
+    "id": "erc-0967",
+    "partido": "erc",
+    "titular": "Regular a los operadores del espacio catalán de comunicación para promover la diversidad lingüística",
+    "marca_actual": [],
+    "texto": "6. **Un espai català de comunicació** en el qual caldrà regular els operadors de serveis perquè promoguin els valors de la diversitat lingüística i les polítiques lingüístiques de la República Catalana."
+   },
+   {
+    "id": "erc-0968",
+    "partido": "erc",
+    "titular": "Un estado catalán que vele por el catalán en los organismos internacionales",
+    "marca_actual": [],
+    "texto": "7. **El català, una llengua amb presència al món** amb un estat català que vetllarà pel seu ús i reconeixement en tots els organismes internacionals."
+   },
+   {
+    "id": "erc-0969",
+    "partido": "erc",
+    "titular": "El catalán está en inferioridad objetiva y necesita defensa y fomento",
+    "marca_actual": [],
+    "texto": "Per abordar la situació sociolingüística actual als Països Catalans, sobretot pensant en el binomi castellà-català, cal partir d’una anàlisi realista de la realitat. I aquesta anàlisi no porta a cap altra conclusió que, entre aquestes dues, la llengua que està en inferioritat objectiva de condicions és el català, i és aquesta la llengua que necessita defensa i foment. Des d’aquest punt de vista, cal desterrar qualsevol forma de discriminació lingüística perquè pugui existir igualtat de condicions per al conjunt de la ciutadania; una igualtat real que abordi i garanteixi els drets lingüístics dels parlants que exerceixen com a ciutadans en unes situacions concretes i que han de poder viure-les amb total normalitat usant el català, l’occità o la llengua de signes catalana en el cas de la comunitat de signants. Per això, proposem:"
+   },
+   {
+    "id": "erc-0970",
+    "partido": "erc",
+    "titular": "Reformar el Reglamento del Congreso para usar catalán, vasco, gallego y otras lenguas",
+    "marca_actual": [],
+    "texto": "- Modificar el Reglament del Congrés dels Diputats per tal que el català, el basc, el gallec, l’aragonès, l’asturlleonès, l’occità i les llengües de signes siguin llengües d’ús i de treball de la seva activitat."
+   },
+   {
+    "id": "erc-0971",
+    "partido": "erc",
+    "titular": "Aprobar una Ley de lenguas que garantice los derechos lingüísticos ante el Estado",
+    "marca_actual": [],
+    "texto": "- Aprovar una Llei de llengües que garanteixi plenament els drets lingüístics de les persones parlants en llengües oficials diferents al castellà en l’àmbit de l’administració general de l’Estat, els serveis públics i promoure’n l’ús en els mitjans de comunicació i en les relacions comercials. S’ha d’admetre la realitat plurilingüe de l’Estat i garantir que les institucions estatals atenen oralment, per escrit i virtualment en la llengua oficial que tria el ciutadà."
+   },
+   {
+    "id": "erc-0972",
+    "partido": "erc",
+    "titular": "Exigir catalán u occitano al funcionariado del Estado destinado en esos territorios",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Establir com a requisit que tot el funcionariat de l’Estat espanyol destinat a Catalunya, al País Valencià i a les Illes Balears i Pitiüses entengui i parli el català i/o l’occità."
+   },
+   {
+    "id": "erc-0973",
+    "partido": "erc",
+    "titular": "Pedir la oficialidad del catalán, occitano y lengua de signos en la UE",
+    "marca_actual": [],
+    "texto": "- Instar l’Estat espanyol a fer la petició perquè el català, l’occità i la llengua de signes catalana siguin llengües oficials a la Unió Europea i al Parlament Europeu. La Unió Europea està constituïda com una unió d’estats, de manera que les llengües que s’hi reconeixen són les oficials de cada estat membre, fet que sovint deixa de banda les llengües i cultures que no tenen un estat propi que les defensi. Això queda ben palés en el cas de l’Estat espanyol que, lluny de reconèixer la plurinacionalitat i el plurilingüisme, s’expressa únicament en castellà, l’única llengua que és reconeguda com a oficial de la Unió Europea. Segons els Tractats de la Unió, això no hauria de ser un problema, ja que qualsevol estat pot demanar l’oficialitat d’una o més llengües que formen part del seu territori."
+   },
+   {
+    "id": "erc-0974",
+    "partido": "erc",
+    "titular": "Exigir el cumplimiento de la Carta de las Lenguas Regionales o Minoritarias",
+    "marca_actual": [],
+    "texto": "- Exigir a l’Estat espanyol a complir els preceptes de la Carta de les Llengües Regionals o Minoritàries en totes les legislacions. L’any 1992, el Consell d’Europa va aprovar la Carta de les Llengües Regionals o Minoritàries per a promoure les llengües pròpies d’Europa a les quals no se’ls reconeixia l’oficialitat, un tractat que ha estat ratificat per la majoria d’estats, també l’Estat espanyol. Però, en tot cas, la ratificació de la Carta no ha comportat que el català i l’occità siguin considerats en peu d’igualtat amb les llengües oficials de la Unió ni que se les hagi promocionat en l’àmbit europeu. Cal forçar l’Estat espanyol a complir amb el seu compromís amb la Carta de les Llengües Regionals o Minoritàries i que doni compliment a les recomanacions que apareguin en els diferents informes de seguiments del document."
+   },
+   {
+    "id": "erc-0975",
+    "partido": "erc",
+    "titular": "Dar carácter oficial a las traducciones del BOE a las lenguas oficiales",
+    "marca_actual": [],
+    "texto": "- Promoure les regulacions necessàries per tal que les traduccions del BOCG i del BOE en les llengües oficials diferents al castellà siguin oficials."
+   },
+   {
+    "id": "erc-0976",
+    "partido": "erc",
+    "titular": "Equiparar por ley las denominaciones catalán y valenciano como sinónimas",
+    "marca_actual": [],
+    "texto": "- Aprovar i blindar l'equiparació de les denominacions català i valencià com a sinònimes i intercanviables. És necessària una llei que reculli, juntament amb el nom de valencià, històric i que identifica de manera més immediata les persones catalanoparlants del País Valencià, l’equivalència amb el nom de català, denominació igualment històrica i, a més, acadèmica, internacional i general a la resta de l’àrea lingüística."
+   },
+   {
+    "id": "erc-0977",
+    "partido": "erc",
+    "titular": "Publicidad institucional de los ministerios prioritariamente en catalán y occitano",
+    "marca_actual": [],
+    "texto": "- Instar l’Estat espanyol que tota la publicitat institucional que facin els ministeris sigui prioritàriament en català i occità -i accessible als usuaris de la llengua de signes catalana quan vagi dirigida a la ciutadania de Catalunya, el País Valencià i les Illes Balears."
+   },
+   {
+    "id": "erc-0979",
+    "partido": "erc",
+    "titular": "Promover la reciprocidad entre TV3, À Punt e IB3",
+    "marca_actual": [],
+    "texto": "- Promoure la reciprocitat entre TV3, À Punt i IB3 a Catalunya, al País Valencià i a les Illes Balears."
+   },
+   {
+    "id": "erc-0980",
+    "partido": "erc",
+    "titular": "Crear un fondo de ayudas a la edición y lectura en catalán y occitano",
+    "marca_actual": [],
+    "texto": "- Establir un nou fons d’ajuts i crèdits per al foment de l’edició, publicació i lectura en català i occità, per a garantir que l’Estat espanyol realitza les aportacions equivalents a les que facin la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears pel mateix concepte."
+   },
+   {
+    "id": "erc-0981",
+    "partido": "erc",
+    "titular": "Blindar la aportación estatal al audiovisual en catalán y occitano, con accesibilidad",
+    "marca_actual": [],
+    "texto": "- Augmentar i blindar per llei la quantitat mínima que l’Estat espanyol haurà d’aportar al fons d’ajuts i crèdits per a la cinematografia i l’audiovisual en llengües catalana i occitana, i perquè els productes siguin igualment accessibles als usuaris de la llengua de signes catalana."
+   },
+   {
+    "id": "erc-0982",
+    "partido": "erc",
+    "titular": "Fomentar la cuota de pantalla en catalán, occitano y lengua de signos catalana",
+    "marca_actual": [],
+    "texto": "- Fomentar la quota de pantalla en el sector cinematogràfic i audiovisual per a promoure l’ús social de la llengües catalana i occitana i de la llengua de signes catalana."
+   },
+   {
+    "id": "erc-0983",
+    "partido": "erc",
+    "titular": "Obligar a las plataformas a publicar datos sobre las cuotas lingüísticas",
+    "marca_actual": [],
+    "texto": "- Regular l’obligació de les plataformes de publicar les dades de compliment d’obligació de quotes lingüístiques, tal com la Directiva Europea de serveis de comunicació audiovisual estableix. Garantir la transparència, el compliment i l’avaluació de la mesura."
+   },
+   {
+    "id": "erc-0984",
+    "partido": "erc",
+    "titular": "Establecer cuotas lingüísticas en las ayudas estatales al cine y al audiovisual",
+    "marca_actual": [],
+    "texto": "- Establir quotes lingüístiques en els ajuts a la cinematografia i l’audiovisual que desenvolupin l’ICAA o el Ministeri de Cultura, en la línia que el Parlament Europeu ha defensat en múltiples ocasions."
+   },
+   {
+    "id": "erc-0985",
+    "partido": "erc",
+    "titular": "Crear un fondo para subtitular plataformas en catalán, occitano y lengua de signos",
+    "marca_actual": [],
+    "texto": "- Crear un nou fons d’ajuts i mesures de foment de la subtitulació en llengües catalana i occitana i en la llengua de signes catalana de les creacions cinematogràfiques i audiovisuals presents a plataformes, tot obligant l’Estat espanyol a corresponsabilitzar-se econòmicament."
+   },
+   {
+    "id": "erc-0986",
+    "partido": "erc",
+    "titular": "Aumentar el presupuesto para fomentar e internacionalizar el catalán y el occitano",
+    "marca_actual": [],
+    "texto": "- Augmentar la dotació pressupostària per al foment i internacionalització del català i l’occità a través de l’Institut Ramon Llull i l’Institut d’Estudis Aranesi."
+   },
+   {
+    "id": "erc-0987",
+    "partido": "erc",
+    "titular": "Traspasar el 25 % del fondo del Instituto Cervantes a las comunidades",
+    "marca_actual": [],
+    "texto": "- Traspassar el 25% del fons de l’Instituto Cervantes als organismes corresponents de la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears."
+   },
+   {
+    "id": "erc-0988",
+    "partido": "erc",
+    "titular": "Destinar por ley iguales recursos al catalán y occitano que al español",
+    "marca_actual": [],
+    "texto": "- Establir per llei l’obligatorietat de l’Estat espanyol de destinar els mateixos recursos per al foment i internacionalització de la llengua catalana i occitana que per a l’espanyola, amb la intenció d’eliminar la discriminació actual de les llengües oficials diferents de la castellana."
+   },
+   {
+    "id": "erc-0989",
+    "partido": "erc",
+    "titular": "Cooperar con otros países con regiones de habla catalana u occitana",
+    "marca_actual": [],
+    "texto": "- Instar l’Estat espanyol a cooperar pel foment i la protecció de la llengua amb altres països on hi hagi regions en què es parli el català i/o l’occità."
+   },
+   {
+    "id": "erc-0990",
+    "partido": "erc",
+    "titular": "Acreditar cualquier lengua oficial, no solo el castellano, para obtener la nacionalidad",
+    "marca_actual": [],
+    "texto": "- Accedir a l’obtenció de la nacionalitat espanyola mitjançant l’acreditació del nivell de llengua exigit en qualsevol de les llengües oficials de l’Estat i no només del castellà."
+   },
+   {
+    "id": "erc-0991",
+    "partido": "erc",
+    "titular": "Defender y preservar los departamentos de Filología Catalana en las universidades",
+    "marca_actual": [],
+    "texto": "- Defensar i preservar els departaments de Filologia Catalana a les Universitats."
+   },
+   {
+    "id": "erc-0993",
+    "partido": "erc",
+    "titular": "Balance: cuotas y cofinanciación del doblaje en la ley audiovisual",
+    "marca_actual": [],
+    "texto": "El 2018, l’obligatorietat de transposar la directiva europea en matèria de prestació de serveis audiovisuals va fer necessària una nova llei espanyola, per desplegar la norma comunitària. Allò era l’oportunitat de girar la truita i d’implementar un nou model, que tingués en compte la diversitat cultural i sociolingüística de tots els territoris.\n\nEl començament de les emissions d’À Punt al País Valencià va afegir bones vibracions al moment. A més, la pandèmia de 2020 va tenir com a efecte secundari una injecció de legitimitat per al servei públic audiovisual, que es va veure reforçat. Simultàniament, l’Ós d’Or de Berlín premiava \"Alcarràs\" i la tenacitat i professionalitat de les generacions joves de l’audiovisual català.\n\nEn aquest escenari, Esquerra va negociar que la llei obligués els prestadors de serveis audiovisuals a respectar quotes en les llengües oficials en els catàlegs de productes oferts i a produir continguts en aquestes llengües, i es va aconseguir un cofinançament Estat-Generalitat per tal de subtitular i doblar tot el contingut. En la llei es va plasmar l'obligatorietat d’incloure tots els continguts doblats i subtitulats en les grans plataformes."
+   },
+   {
+    "id": "erc-0996",
+    "partido": "erc",
+    "titular": "Un espacio radioeléctrico nacional con acceso universal y gratuito al servicio público",
+    "marca_actual": [],
+    "texto": "1. **Un espai radioelèctric nacional** que, a partir del principi de neutralitat de la xarxa, garanteixi l’accés universal i gratuït de tota la ciutadania al servei públic audiovisual, a través d’uns mitjans de comunicació pròxims i plurals que assegurin l’ús social de la llengua catalana i l’occitana, i que condicioni l’atorgament de llicències al compliment de criteris de corresponsabilitat social."
+   },
+   {
+    "id": "erc-1002",
+    "partido": "erc",
+    "titular": "La comunicación audiovisual como ámbito vital para el catalán y el occitano",
+    "marca_actual": [],
+    "texto": "La comunicació audiovisual és l’àmbit de projecció, desenvolupament i enfortiment de les llengües i cultures per excel·lència i, per tant, totes les polítiques que tenen incidència en la comunicació audiovisual son vitals per als països de parla catalana i occitana: les polítiques de comunicació i cultura, les polítiques digitals, les polítiques de telecomunicacions.\n\nAquest àmbit no és important només des del punt de vista de les identitats i les cultures, sinó que també és fonamental per al bon funcionament de la democràcia, les llibertats i la cohesió social. Per això, Esquerra Republicana desplegarà polítiques i propostes en tots els fronts que ens permetin avançar com a societat plural, diversa i culta, des de la fermesa i la catalanitat.\n\nAixí, el programa electoral d’Esquerra proposa mesures realistes per a la promoció del català i l’occità en les plataformes audiovisuals, tot aprofitant al màxim les possibilitats de la recent llei general de la comunicació audiovisual, que son limitades, però també promovent noves iniciatives i reformes que permetin desplegar actuacions i polítiques més ambicioses i eficaces."
+   },
+   {
+    "id": "erc-1004",
+    "partido": "erc",
+    "titular": "Fomentar el doblaje y subtitulado en lenguas oficiales en las plataformas audiovisuales",
+    "marca_actual": [],
+    "texto": "- Fer efectiva la promoció de les llengües oficials de les comunitats autònomes prevista en la llei general de comunicació audiovisual. Per això, cal impulsar l’aprovació immediata de l’acord d'autoregulació per fomentar la incorporació als catàlegs de les plataformes audiovisuals de continguts doblats o subtitulats en les llengües oficials de les comunitats autònomes. L’aprovació d’aquest acord, imprescindible per la promoció del català i l’occità, porta mig any de retard."
+   },
+   {
+    "id": "erc-1005",
+    "partido": "erc",
+    "titular": "Reservar espacio radioeléctrico para la reciprocidad de Cataluña, País Valenciano e Islas Baleares",
+    "marca_actual": [],
+    "texto": "- Reservar l'espai radioelèctric per a la reciprocitat d’emissions, en alta definició, de les radiotelevisions públiques de Catalunya, el País Valencià i les Illes Balears, mitjançant la modificació del “Plan Técnico Nacional” de la TDT. Al mateix temps, cal adjudicar a totes les radiotelevisions públiques autonòmiques un màxim del 25% de l’espai disponible per al servei de televisió i un màxim del 35% de l’espai disponible per al servei radiofònic, per equiparar-les a RTVE."
+   },
+   {
+    "id": "erc-1006",
+    "partido": "erc",
+    "titular": "Limitar la concentración empresarial y fijar cuotas lingüísticas en las licencias de TDT",
+    "marca_actual": [],
+    "texto": "- Limitar la concentració empresarial i establir quotes de continguts en les llengües oficials de les comunitats autònomes, tant en les emissions d’àmbit estatal i desconnexions territorials com en els catàlegs a petició, com a condicions per a la renovació de llicències de TDT en obert d’àmbit estatal a partir de 2025, a través d’un concurs públic. Pel compliment de les quotes lingüístiques, es podran computar les versions doblades, subtitulades o en versió original dels continguts que s’incloguin en les emissions, amb sistema dual, i en els catàlegs a petició."
+   },
+   {
+    "id": "erc-1013",
+    "partido": "erc",
+    "titular": "Defensa del modelo de escuela catalana frente a los ataques del Estado",
+    "marca_actual": [],
+    "texto": "El model d’escola catalana és un model d’èxit pedagògic com han avalat diverses organitzacions internacionals. L’escola catalana és també un dels grans actius de l’autogovern, perquè ha permès cohesionar un poble divers com el català i garantir un assoliment de competències imprescindible per mantenir activat l’ascensor social i garantir la igualtat d’oportunitats.\n\nUn model que és possible gràcies a tots els professionals i docents que en formen part i que treballen per perpetuar-lo. Per això, som conscient que és imprescindible treballar mà a mà amb tot el gremi educatiu per consensuar propostes i millores que continuïn enfortint l’escola del nostre país.\n\nDes dels aparells de l’Estat i els agents més reaccionaris del règim fa temps que es perpetra una estratègia d’assetjament i difamació del model d’escola que té com a objectiu la imposició d’un model de segregació als centres catalans per instrumentalitzar la llengua i fer guerra identitària. El model català garanteix el coneixement tant del català com del castellà."
+   },
+   {
+    "id": "erc-1027",
+    "partido": "erc",
+    "titular": "Destinar al catalán el 30 % de los recursos de promoción del castellano",
+    "marca_actual": [],
+    "texto": "- Exigir que el 30% dels recursos dedicats pel govern i institucions publiques a la promoció, difusió i potenciació de la llengua castellana es destinin a la llengua catalana."
+   },
+   {
+    "id": "erc-1031",
+    "partido": "erc",
+    "titular": "Transferir los recursos para proteger y promover la lengua de signos catalana",
+    "marca_actual": [],
+    "texto": "- Donar compliment a la disposició final tercera de la Llei 27/2007, de 23 d'octubre, per la qual es reconeixen les llengües de signes espanyoles i es regulen els mitjans de suport a la comunicació oral de les persones sordes, amb discapacitat auditiva i sordcega, que estableix que l'Administració General de l'Estat transferirà a les administracions competents, de l'àmbit lingüístic català, els recursos necessaris per a la protecció i promoció de la Llengua de Signes Catalana."
+   },
+   {
+    "id": "junts-0044",
+    "partido": "junts",
+    "titular": "Menosprecio del catalán en las Cortes, la UE y los medios",
+    "marca_actual": [],
+    "texto": "- Menysteniment de la llengua catalana. Ja fa molts anys que l’Estat espanyol menysté la llengua catalana, i aquesta tendència no ha fet més que agreujar-se, independentment del color polític del Govern espanyol. No es permet l’ús del català al Congrés i al Senat i, tampoc, el seu reconeixement internacional, com per exemple a les institucions de la UE. La presència del català en els mitjans de comunicació d’abast estatal, públics i privats, és escassa o nul·la. El Govern espanyol va reduir l’espai de comunicació català i va restringir les emissions de TV3 i Catalunya Ràdio a l’àmbit de Catalunya, fentles fora de l’àmbit lingüístic de les terres de llengua i cultura catalanes."
+   },
+   {
+    "id": "junts-0066",
+    "partido": "junts",
+    "titular": "Garantizar los juicios en catalán y exigir competencia lingüística a los jueces",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Català a la justícia. Els drets lingüístics dels catalanoparlants han d’estar garantits en les seves relacions amb l’Administració de justícia. En aquest sentit, cal donar compliment a les repetides resolucions del Comitè de Ministres del Consell d’Europa pel que fa a l’aplicació, per part del Regne d’Espanya, de la Carta europea de les llengües regionals o minoritàries; i, d’acord amb el que, literalment, estableixen aquestes resolucions, modificar l’article 231 de la Llei orgànica del Poder Judicial perquè substitueixi la regulació actual per una altra que prevegi expressament que els procediments judicials hauran de passar a realitzar-se en la llengua oficial i pròpia de la comunitat autònoma quan així ho sol·liciti una de les parts. Aquesta modificació inclourà el deure dels jutges i del personal de l’Administració de justícia d’acreditar una competència lingüística suficient de les llengües oficials dels territoris on desenvolupin la seva activitat, i així es complirà el que estableix l’article 102 de l’EAC."
+   },
+   {
+    "id": "junts-0077",
+    "partido": "junts",
+    "titular": "Hacer del catalán lengua oficial en la Unión Europea",
+    "marca_actual": [],
+    "texto": "- La llengua catalana ha de tenir la consideració de llengua oficial a la UE, i l’Estat espanyol ha de complir amb les disposicions que l’obliguen a treballar-hi segons l’Estatut d’autonomia. Cal recordar, a més, que, per aconseguir-ho, l’estat membre interessat ho ha de demanar de manera explícita al Consell i sotmetre-ho a votació, com bé apunten l’article 290 del Tractat constitutiu de la Comunitat Europea i l’article 8 del Reglament 1/1958."
+   },
+   {
+    "id": "junts-0190",
+    "partido": "junts",
+    "titular": "Modificar las cuotas audiovisuales en catalán y ampliar las competencias del CAC",
+    "marca_actual": [],
+    "texto": "- Modificar la Llei general de comunicació audiovisual per modificar els percentatges de la quota europea en llengua catalana i el finançament de l’obra europea. També cal modificar aquesta Llei per ampliar les competències reguladores del Consell de l’Audiovisual de Catalunya."
+   },
+   {
+    "id": "junts-0532",
+    "partido": "junts",
+    "titular": "Incluir el catalán en la plataforma de apoyo lingüístico OLS",
+    "marca_actual": [],
+    "texto": "- Incloure la llengua catalana a la plataforma OLS (Online Lingüístic Support) per tal de garantir que els estudiants universitaris puguin dur a terme els seus projectes de mobilitat internacional en la llengua pròpia del país."
+   },
+   {
+    "id": "junts-0588",
+    "partido": "junts",
+    "titular": "Cumplir la financiación prevista para la lengua de signos catalana",
+    "marca_actual": [],
+    "texto": "- Complir amb el finançament que s’estableix per a la llengua de signes catalana a la Llei estatal 27/2007, de 23 d’octubre, per la qual es reconeixen les llengües de signes espanyoles i es regulen els mitjans de suport a la comunicació oral de les persones sordes, amb discapacitat auditiva i sordcegues."
+   },
+   {
+    "id": "junts-0647",
+    "partido": "junts",
+    "titular": "Compromiso de defender la inmersión lingüística como herramienta de cohesión social",
+    "marca_actual": [],
+    "texto": "Ens comprometem a defensar la immersió lingüística com a eina de cohesió social. L’escola catalana és plurilingüe i garanteix que els alumnes assoleixin el ple domini de la llengua catalana i castellana, un alt coneixement de la llengua anglesa, així com, en molts casos, d’una segona llengua estrangera. El nostre model lingüístic fa possible tot això sense dividir la societat en comunitats lingüístiques diferenciades.\n\nLa Llei d’educació de Catalunya, una llei de consens, és la que determina el model educatiu català. La falta d’un desplegament total és degut a l’infrafinançament de l’Estat a Catalunya, que impedeix arribar, el pressupost destinat a educació, als nivells europeus, que es fixen en un 6 % del PIB.\n\nEl servei d’educació de Catalunya està format per centres de titularitat pública i concertats amb finalitat social. Les dues xarxes necessiten els mateixos recursos humans i materials per poder garantir la qualitat de l’ensenyament que el país necessita. És el Parlament de Catalunya qui regula i acorda la naturalesa dels concerts."
+   },
+   {
+    "id": "junts-0660",
+    "partido": "junts",
+    "titular": "Garantizar el uso del catalán en el sistema universitario y de investigación",
+    "marca_actual": [],
+    "texto": "- Garantir l'ús de la llengua catalana al sistema universitari i de recerca de Catalunya."
+   },
+   {
+    "id": "junts-0681",
+    "partido": "junts",
+    "titular": "Obligar a jueces y fiscales a conocer el catalán",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Obligació dels jutges i fiscals de conèixer el català. Els drets lingüístics dels catalanoparlants han d’estar garantits en les seves relacions amb l’Administració de justícia. En aquest sentit, cal donar compliment a les repetides resolucions del Comitè de Ministres del Consell d’Europa sobre l’aplicació per part del Regne d’Espanya de la Carta europea de les llengües regionals o minoritàries i, d’acord amb el que literalment estableixen aquestes resolucions, modificar l’article 231 de la Llei orgànica del Poder Judicial de forma que se substitueixi la regulació actual per una altra que prevegi expressament que els procediments judicials hauran de passar a realitzar-se en la llengua oficial pròpia de la comunitat autònoma quan així una de les parts ho sol·liciti. Aquesta modificació inclourà el deure de jutges i personal de l’Administració de justícia d’acreditar una competència lingüística suficient en les llengües oficials dels territoris on desenvolupin la seva activitat. D’aquesta manera, es donarà compliment a allò que estableix l’article 102 de l’Estatut d’autonomia de Catalunya."
+   },
+   {
+    "id": "junts-0682",
+    "partido": "junts",
+    "titular": "Volver a publicar el BOE en catalán, euskera y gallego",
+    "marca_actual": [],
+    "texto": "- BOE en català. La publicació del Butlletí Oficial de l’Estat en les llengües oficials es decidí deixar de fer, unilateralment, el maig de l’any 2021. Cal que el Govern espanyol torni a publicar, amb cost íntegre a càrrec de l’Estat, el BOE en català, eusquera i gallec."
+   },
+   {
+    "id": "junts-0754",
+    "partido": "junts",
+    "titular": "Fin de la discriminación del catalán y prioridades legislativas en cultura",
+    "marca_actual": [],
+    "texto": "Des de la perspectiva de la llengua, cal posar fi a la discriminació del català, tant en l’àmbit de l’administració com en el de la justícia o l’educació, i reclamem l’oficialitat del català a la Unió Europa.\n\nEn l’àmbit legislatiu, per Junts, és urgent que es tramiti la llei d’ensenyaments artístics per racionalitzar-los i professionalitzar-los dins del sistema educatiu; també són prioritàries: la represa de la Llei del cinema i de la Llei del mecenatge, que van decaure per la convocatòria avançada d’eleccions generals; així com la modificació de la Llei de la propietat intel·lectual respecte dels drets digitals i tots els que es derivin de les aplicacions tecnològiques a les diferents plataformes.\n\nDes de Catalunya, considerem la cultura i la llengua com els fonaments de la nació, però també com a motor de transformació per construir una ciutadania més lliure, dotada d’esperit crític, oberta, creativa i solidària. És també un pilar fonamental del nostre estat del benestar, tal com queda palès en la declaració de la cultura com a bé essencial i en la Llei de drets culturals que vam impulsar des de la Conselleria de Cultura."
+   },
+   {
+    "id": "junts-0755",
+    "partido": "junts",
+    "titular": "Exigir al Gobierno español que reclame la oficialidad del catalán en la Unión Europea",
+    "marca_actual": [],
+    "texto": "- Exigir al Govern espanyol que reclami l’oficialitat del català a la Unió Europea, especialment ara que Espanya ocupa la Presidència del seu Consell."
+   },
+   {
+    "id": "junts-0756",
+    "partido": "junts",
+    "titular": "Garantizar el cumplimiento de la Carta Europea de las Lenguas Regionales o Minoritarias",
+    "marca_actual": [],
+    "texto": "- Garantir el compliment de la Carta europea de les llengües regionals o minoritàries (CELRoM), que té com a objectiu protegir les llengües històriques que no tenen caràcter oficial a Europa."
+   },
+   {
+    "id": "junts-0757",
+    "partido": "junts",
+    "titular": "Establecer el catalán como requisito para trabajar en la justicia en sus territorios",
+    "marca_actual": [
+     "exigir"
+    ],
+    "texto": "- Garantir la capacitació lingüística dels empleats públics estatals destinats a comunitats autònomes amb llengües pròpies. Especialment, modificant la Llei orgànica del poder judicial (LOPJ) per establir el català com a requisit per treballar en la justícia a Catalunya, el País Valencià i les Illes Balears, i garantir que la ciutadania pugui triar la llengua dels procediments judicials."
+   },
+   {
+    "id": "junts-0758",
+    "partido": "junts",
+    "titular": "Asegurar webs, boletines y publicaciones del Estado en catalán, sin diferenciarlo del valenciano",
+    "marca_actual": [],
+    "texto": "- Assegurar la disponibilitat lingüística dels webs, dels butlletins i de les publicacions de l’Estat (com el BOE) en català, sense establir diferències entre català i valencià, i eliminar qualsevol obstacle jurídic que pugui posar en dubte la unitat de la llengua."
+   },
+   {
+    "id": "junts-0759",
+    "partido": "junts",
+    "titular": "Hacer efectiva la reciprocidad total de los medios en lengua catalana",
+    "marca_actual": [],
+    "texto": "- Fer efectiva la reciprocitat total dels mitjans de comunicació en llengua catalana a tot el domini lingüístic, i facilitar l’accés a la ràdio i a la televisió en llengua catalana des de tots els territoris."
+   },
+   {
+    "id": "junts-0760",
+    "partido": "junts",
+    "titular": "Condicionar los apoyos al cumplimiento de las cuotas lingüísticas de la ley audiovisual",
+    "marca_actual": [],
+    "texto": "- Condicionar els suports al Govern espanyol perquè es compleixi el que preveu la Llei general de comunicació audiovisual en matèria lingüística, que estableix quotes d’emissió a les plataformes i a RTVE i inversió en producció en llengües oficials diferents del castellà."
+   },
+   {
+    "id": "junts-0761",
+    "partido": "junts",
+    "titular": "Revisar desde el punto de vista lingüístico todas las normativas del Estado",
+    "marca_actual": [],
+    "texto": "- Revisar, des del punt de vista lingüístic, totes les normatives aprovades per l’Estat."
+   },
+   {
+    "id": "junts-0762",
+    "partido": "junts",
+    "titular": "Permitir las lenguas oficiales distintas del castellano en plenos y comisiones del Congreso",
+    "marca_actual": [],
+    "texto": "- Modificar el reglament intern del Congrés per permetre l'ús de les llengües oficials diferents del castellà en les sessions plenàries i a les comissions."
+   },
+   {
+    "id": "junts-0772",
+    "partido": "junts",
+    "titular": "Retomar la Ley del Cine para defender el catalán y a los productores independientes",
+    "marca_actual": [],
+    "texto": "- Reprendre la Llei del cinema per defensar la presència del català i garantir mecanismes fiscals i subvencions perquè els productors independents puguin continuar apostant per fer obres en llengües cooficials."
+   },
+   {
+    "id": "junts-0777",
+    "partido": "junts",
+    "titular": "Promover «Televisión sin fronteras» para recibir radio y televisión en catalán",
+    "marca_actual": [],
+    "texto": "- Promoure la iniciativa «Televisió sense fronteres» per garantir la recepció directa de les emissions de ràdio i televisió en català en els territoris amb els quals compartim llengua; amb l’objectiu de promocionar i protegir els espais de comunicació del català."
+   },
+   {
+    "id": "junts-0778",
+    "partido": "junts",
+    "titular": "Potenciar la presencia del catalán en los medios de ámbito estatal",
+    "marca_actual": [],
+    "texto": "- A més, com s’ha expressat en l’apartat de llengua, cal potenciar la presència del català als mitjans de comunicació d’abast estatal."
+   },
+   {
+    "id": "bildu-0070",
+    "partido": "bildu",
+    "titular": "Exigir respeto al euskera y ampliar su presencia en todos los ámbitos",
+    "marca_actual": [],
+    "texto": "Exigiremos el respeto absoluto para nuestra lengua, el euskera, en todos los ámbitos y aspectos de la vida pública y social. Trabajaremos para ampliar su presencia y conocimiento impulsando su uso en todos los ámbitos, sin aceptar ningún tipo de retroceso ni intromisión en nuestros derechos lingüísticos:"
+   },
+   {
+    "id": "bildu-0071",
+    "partido": "bildu",
+    "titular": "Garantizar el uso del euskera en las administraciones dependientes del Estado",
+    "marca_actual": [],
+    "texto": "- Garantizar el uso del euskera en todas las administraciones públicas dependientes del Estado, impulsando el conocimiento de nuestra lengua por parte de todos los trabajadores y trabajadoras de la misma para asegurar así la atención en euskera a toda la ciudadanía."
+   },
+   {
+    "id": "bildu-0073",
+    "partido": "bildu",
+    "titular": "Ampliar el uso del euskera en el ámbito digital y audiovisual",
+    "marca_actual": [],
+    "texto": "- Extender y ampliar el uso del euskera en el ámbito digital y audiovisual, clave para promover su uso y conocimiento entre las generaciones más jóvenes."
+   },
+   {
+    "id": "bildu-0074",
+    "partido": "bildu",
+    "titular": "Exigir el mismo respeto para todas las lenguas propias del Estado",
+    "marca_actual": [],
+    "texto": "- Desde la solidaridad y cercanía, exigiremos el mismo respeto para todas las lenguas propias de los diferentes pueblos y naciones del Estado, como el catalá, el galego, al asturianu o el aragonés."
+   },
+   {
+    "id": "pnv-0022",
+    "partido": "pnv",
+    "titular": "Defender el uso pleno de las lenguas oficiales en la Administración del Estado",
+    "marca_actual": [],
+    "texto": "- **Respeto a las lenguas oficiales.** Defenderemos el derecho de las personas al uso de su lengua propia, la correcta aplicación de la cooficialidad y su pleno uso en todos los ámbitos dependientes de la Administración del Estado."
+   },
+   {
+    "id": "pnv-0023",
+    "partido": "pnv",
+    "titular": "Los poderes públicos deben garantizar y promover el uso del euskera",
+    "marca_actual": [],
+    "texto": "Por lo que hace al euskera, además de ser la más importante seña de identidad de nuestro pueblo, es su lengua propia y tiene carácter oficial en Euskadi y Navarra, lo que compromete a todas las instituciones y poderes públicos a velar por los derechos lingüísticos de las personas que viven en esos territorios donde es oficial, así como a garantizar y promover su uso.\n\nPor ello, y en lo que compete a la Administración General del Estado, desde EAJ-PNV nos comprometemos a:"
+   },
+   {
+    "id": "pnv-0024",
+    "partido": "pnv",
+    "titular": "Exigir la presencia del euskera en los espacios de la AGE en Euskadi",
+    "marca_actual": [],
+    "texto": "- Exigir que el euskera esté presente en todos aquellos espacios físicos y virtuales que dependan de la AGE en Euskadi, con el objetivo de respetar los derechos lingüísticos de la ciudadanía."
+   },
+   {
+    "id": "pnv-0025",
+    "partido": "pnv",
+    "titular": "Exigir la presencia del euskera en plataformas televisivas según la Ley Audiovisual",
+    "marca_actual": [],
+    "texto": "- Exigir el cumplimiento de las obligaciones establecidas en la Ley General Audiovisual en cuanto a presencia del euskera en las diferentes plataformas televisivas tanto públicas como privadas."
+   },
+   {
+    "id": "pnv-0026",
+    "partido": "pnv",
+    "titular": "Aumentar la dotación para cine en lenguas oficiales distintas al castellano",
+    "marca_actual": [],
+    "texto": "- Mantener y aumentar progresivamente la dotación presupuestaria establecida en la Ley de Cine para aquellas producciones cinematográficas en las demás lenguas oficiales distintas al castellano."
+   },
+   {
+    "id": "pnv-0027",
+    "partido": "pnv",
+    "titular": "Exigir que el PERTE de la lengua contribuya a digitalizar el euskera",
+    "marca_actual": [],
+    "texto": "- Exigir que las cantidades destinadas al PERTE de la lengua en los fondos NEXT tengan al euskera en la consideración debida y contribuyan efectivamente al impulso de la digitalización de la lengua vasca."
+   },
+   {
+    "id": "pnv-0193",
+    "partido": "pnv",
+    "titular": "Oficializar el euskera, el catalán y el gallego en las instituciones comunitarias",
+    "marca_actual": [],
+    "texto": "- **Impulsar la diversidad lingüística.** Además de reclamar la oficialización de las lenguas oficiales del Estado distintas al castellano, impulsaremos la presencia y utilización del euskera, catalán y gallego en las instituciones comunitarias. Asimismo, reclamaremos resolver, a la mayor brevedad, la discriminación ilegal que sufren los estudiantes de los sistemas educativos vasco, catalán, valenciano, balear o gallego, procediendo a la inmediata integración de estas lenguas en las plataformas comunitarias de intercambio, auxilio lingüístico, académicas (Europass) o relacionadas con el empleo y las competencias."
+   },
+   {
+    "id": "bng-0268",
+    "partido": "bng",
+    "titular": "Lograr la plena normalización del gallego frente a las trabas del Estado",
+    "marca_actual": [],
+    "texto": "A plena normalización da nosa lingua é un obxectivo prioritario e que debe ser asumido como tal por todas as administracións públicas e polo conxunto da nosa sociedade.\n\nPorén, a administración do Estado é unha fonte permanente de trabas e de obstáculos para o uso do galego con normalidade e para o respecto dos dereitos lingüísticos de galegas e dos galegos.\n\nNese sentido, en canto a Galiza non tiver a plena capacidade de decidir sobre a política lingüística necesaria para garantir a normalización, o BNG traballará por:"
+   },
+   {
+    "id": "bng-0269",
+    "partido": "bng",
+    "titular": "Garantizar la presencia del gallego en RTVE y recuperar Radio 4",
+    "marca_actual": [],
+    "texto": "- Garantir a presenza normalizada da lingua e das producións culturais galegas en RTVE, así como o incremento das horas de desconexión territorial en lingua galega e a recuperación de Radio 4, emisora exclusivamente en galego."
+   },
+   {
+    "id": "bng-0270",
+    "partido": "bng",
+    "titular": "Aumentar las ayudas del Ministerio de Cultura a producciones audiovisuales en gallego",
+    "marca_actual": [],
+    "texto": "- Garantir e incrementar a liña de axudas dirixida especificamente a longametraxes, curtametraxes e producións audiovisuais en galego por parte do Ministerio de Cultura."
+   },
+   {
+    "id": "bng-0272",
+    "partido": "bng",
+    "titular": "Reformar la Ley del Audiovisual para igualar todas las lenguas oficiales",
+    "marca_actual": [],
+    "texto": "- Reforma da Lei do Audiovisual para garantir a plena igualdade de todas as linguas oficiais do Estado. Exixir ás plataformas a dispoñibilidade das producións do seu catálogo con dobraxe e lexendaxe en galego, especialmente nos contidos dirixidos ao público infantil, ademais de mellorar a definición e regulación das produtoras independentes e a promoción e normalización das mulleres no mundo audiovisual."
+   },
+   {
+    "id": "bng-0274",
+    "partido": "bng",
+    "titular": "Aumentar la cofinanciación de las principales instituciones lingüísticas y culturales gallegas",
+    "marca_actual": [],
+    "texto": "- Exixir o aumento do cofinanciamento das principais institucións lingüísticas e culturais do noso país."
+   },
+   {
+    "id": "bng-0277",
+    "partido": "bng",
+    "titular": "Normalizar el uso del gallego en la Administración central y entre sus funcionarios",
+    "marca_actual": [],
+    "texto": "- Asegurar a plena normalización do uso da lingua galega por parte da administración central, encomezando polo coñecemento do galego entre o funcionariado para así garantir os dereitos lingüísticos na relación entre esta e as empresas que traballan para ela."
+   },
+   {
+    "id": "bng-0278",
+    "partido": "bng",
+    "titular": "Exigir a organismos estatales y aplicaciones de geolocalización respeto a la toponimia gallega",
+    "marca_actual": [],
+    "texto": "- Garantir o estrito respecto da nosa toponimia por parte de todos os organismos da administración do Estado, así como exixir o respecto pola legalidade por parte das apps de xeolocalización que seguen a utilizar nomenclatura deturpada."
+   },
+   {
+    "id": "bng-0279",
+    "partido": "bng",
+    "titular": "Convertir el gallego en lengua de uso preferente en la Administración de Justicia",
+    "marca_actual": [],
+    "texto": "- Acometer a normalización no ámbito da administración da Xustiza, tornando o galego lingua de uso preferente nas resolucións, así como nas comunicacións e notificacións de oficio dos órganos administrativos."
+   },
+   {
+    "id": "ecp-0875",
+    "partido": "ecp",
+    "titular": "Proteger la creación digital y la visibilidad de culturas y lenguas minoritarias",
+    "marca_actual": [],
+    "texto": "- Protegir la difusió i creació cultural en els entorns digitals vetllant perquè en ella si reflecteix la pluralitat cultural de l’Estat i protegint la visibilitat de les cultures i llengües minoritàries."
+   },
+   {
+    "id": "ecp-0876",
+    "partido": "ecp",
+    "titular": "Fomentar las lenguas oficiales en la red y los diccionarios digitales libres",
+    "marca_actual": [],
+    "texto": "- Fomentar la presència de les llengües oficials de l’Estat a la xarxa, així com la difusió d’aquestes i l’accés lliure a diccionaris digitals que en faciliten la comprensió i difusió."
+   },
+   {
+    "id": "ecp-0909",
+    "partido": "ecp",
+    "titular": "Reconvertir el Instituto Cervantes con una apuesta pluricultural y plurilingüística",
+    "marca_actual": [],
+    "texto": "- Reconversió de l’Institut Cervantes amb una aposta pluricultural i plurilingüística, i coordinació amb les altres institucions nacionals (en el cas català, amb l’Institut Ramon Llull i l’Institut d’Estudis Catalans)."
+   },
+   {
+    "id": "ecp-0913",
+    "partido": "ecp",
+    "titular": "El reconocimiento de la diversidad lingüística como garantía de derechos",
+    "marca_actual": [],
+    "texto": "En Comú Podem considera que el reconeixement de la diversitat lingüística a l’Estat espanyol, a banda de complir amb els compromisos signats pel govern de l’Estat en la Carta de les llengües Regionals i Minoritàries, garanteix un dret individual i col·lectiu, protegeix i defensa patrimoni de valor universal com són les llengües i reforça els valors democràtics\n\nEn aquest sentit, proposa l’assoliment dels objectius generals següents:"
+   },
+   {
+    "id": "ecp-0914",
+    "partido": "ecp",
+    "titular": "Recuperar la plena normalidad del uso del catalán y el aranés",
+    "marca_actual": [],
+    "texto": "- Recuperar la plena normalitat de l’ús del català com a llengua pròpia de Catalunya en tots els àmbits de la societat i l’aranès en el territori de la seva parla."
+   },
+   {
+    "id": "ecp-0915",
+    "partido": "ecp",
+    "titular": "Reconocer la unidad de la lengua catalana en todos sus territorios",
+    "marca_actual": [],
+    "texto": "- Reconeixement efectiu de la unitat de la llengua catalana en el conjunt dels territoris que n’és llengua pròpia."
+   },
+   {
+    "id": "ecp-0916",
+    "partido": "ecp",
+    "titular": "Lograr el reconocimiento y la promoción exterior de la lengua catalana",
+    "marca_actual": [],
+    "texto": "- Aconseguir el reconeixement i la promoció exterior de la llengua catalana, a tots els nivells."
+   },
+   {
+    "id": "ecp-0917",
+    "partido": "ecp",
+    "titular": "Hacer efectiva la realidad plurilingüe del Estado español",
+    "marca_actual": [],
+    "texto": "- Fer efectiva la realitat plurilingüe de l’Estat espanyol."
+   },
+   {
+    "id": "ecp-0918",
+    "partido": "ecp",
+    "titular": "Presentación de las propuestas sobre lengua catalana y plurilingüismo",
+    "marca_actual": [],
+    "texto": "D’acord amb aquests objectius generals, En Comú Podem proposa:"
+   },
+   {
+    "id": "ecp-0919",
+    "partido": "ecp",
+    "titular": "Oficialidad de las cuatro lenguas en Congreso, Senado, Justicia e instituciones estatales",
+    "marca_actual": [],
+    "texto": "- Oficialitat dins del mateix territori i cooficialitat als òrgans i les institucions que comparteixen les quatre llengües de l’Estat: oficialitat oral i escrita al Congrés, al Senat, a la resta d’institucions, òrgans i empreses que comparteixen; oficialitat oral i escrita a l’Administració de Justícia (els radicats en la CA, CGPJ, TS, TC)."
+   },
+   {
+    "id": "ecp-0920",
+    "partido": "ecp",
+    "titular": "Reconocer la igualdad de derechos de los hablantes de las cuatro lenguas",
+    "marca_actual": [],
+    "texto": "- Reconèixer efectivament la igualtat de drets per als i les parlants de les quatre llengües oficials a l’Estat espanyol. Adequació la legislació sectorial al principi de personalitat en l’àmbit espanyol."
+   },
+   {
+    "id": "ecp-0921",
+    "partido": "ecp",
+    "titular": "Adecuar a la realidad plurilingüe las normas que imponen el castellano",
+    "marca_actual": [],
+    "texto": "- Adequar les normatives que imposen l’ús de la llengua castellana en el món socioeconòmic a la realitat plurilingüe de l’Estat i als drets lingüístics dels parlants."
+   },
+   {
+    "id": "ecp-0922",
+    "partido": "ecp",
+    "titular": "Asegurar la presencia de lenguas distintas de la castellana en radios y televisiones",
+    "marca_actual": [],
+    "texto": "- Assegurar la presència de les llengües espanyoles diferents de la castellana a les ràdios i televisions públiques i privades en horaris no marginals. Garantir desconnexions. Donar cobertura estatal a les emissores que depenen dels governs autonòmics i que emeten en llengües diferents de la castellana."
+   },
+   {
+    "id": "ecp-0923",
+    "partido": "ecp",
+    "titular": "Reconocimiento efectivo por el Estado de la unidad de la lengua catalana",
+    "marca_actual": [],
+    "texto": "- Reconèixer efectivament (l’Estat) la unitat de la llengua catalana."
+   },
+   {
+    "id": "ecp-0924",
+    "partido": "ecp",
+    "titular": "Acuerdo entre gobiernos de lengua catalana para promover el patrimonio lingüístico común",
+    "marca_actual": [],
+    "texto": "- Establir un acord entre els governs dels diferents territoris per tal de promoure el desenvolupament del patrimoni lingüístic i cultural comú. Establiment de la cooperació dels organismes competents en matèria de política lingüística dels territoris de llengua catalana."
+   },
+   {
+    "id": "ecp-0925",
+    "partido": "ecp",
+    "titular": "Instar al reconocimiento del catalán en las instituciones europeas",
+    "marca_actual": [],
+    "texto": "- Instar al reconeixement de la llengua catalana a les institucions europees."
+   },
+   {
+    "id": "ecp-0926",
+    "partido": "ecp",
+    "titular": "Cumplir la Carta Europea de las Lenguas y regular el pluralismo lingüístico",
+    "marca_actual": [],
+    "texto": "- Complir la Carta Europea de les Llengües Regionals i Minoritàries. Fer la transició del model jurídic monolingüista castellà a una regulació jurídica del pluralisme lingüístic, interpretant el mandat constitucional dels articles 3.2 i 3.3 en els termes de la Carta Europea."
+   },
+   {
+    "id": "ecp-0927",
+    "partido": "ecp",
+    "titular": "Aprobar una Ley de Lenguas que reconozca la realidad plurilingüe",
+    "marca_actual": [],
+    "texto": "- Aprovar la Llei de Llengües que reconegui la realitat plurilingüe de l’Estat espanyol. Assolir un acord sobre plurilingüisme en els aspectes simbòlics, en l’educació i en la regulació de l’ús habitual de les llengües al Congrés i al Senat. Reconèixer també, en aquest marc, de les altres llengües no oficials."
+   },
+   {
+    "id": "ecp-1168",
+    "partido": "ecp",
+    "titular": "Reconocer a Cataluña como nación y blindar la inmersión con una ley de plurilingüismo",
+    "marca_actual": [],
+    "texto": "Catalunya és una nació perquè així ho vol i ho sent la seva ciutadania que ho ha reiterat en moltes ocasions. Per tant, cal caminar per l’assoliment d’aquest reconeixement polític i dotar-lo de més contingut. Això ha d’anar acompanyat, tant sí com no, d’una llei de plurilingüisme que blindi la immersió lingüística i la unitat de la llengua. Aquesta llei també ha de permetre l’ús del català i d’altres llengües de l’estat en institucions, estatals i europees, i ha de fomentar el seu ensenyament a tot l’Estat."
+   },
+   {
+    "id": "ecp-1305",
+    "partido": "ecp",
+    "titular": "Garantizar el derecho a elegir la lengua oficial en juzgados y tribunales",
+    "marca_actual": [],
+    "texto": "- Reconeixement i desenvolupament dels Drets Lingüístics de la ciutadania davant els tribunals: dret d’opció de la llengua oficial vehicular en jutjats i tribunals, fent efectiu els drets reconeguts a la Carta Europea de Llengües Regionals i Minoritàries."
+   },
+   {
+    "id": "ecp-1352",
+    "partido": "ecp",
+    "titular": "Ofrecer los contenidos de las televisiones públicas estatales en otra lengua oficial",
+    "marca_actual": [],
+    "texto": "- Aprofitar les possibilitats tècniques de la TDT i establir convenis de col·laboració amb les televisions públiques autonòmiques per garantir que tots aquells continguts (pel·lícules, sèries, documentals, etc.) que emeten els operadors públics d’àmbit estatal s’ofereixin, a més d’en castellà, com a mínim en una de les altres llengües oficials."
+   },
+   {
+    "id": "ecp-1353",
+    "partido": "ecp",
+    "titular": "Hacer accesible toda la información a la comunidad sorda",
+    "marca_actual": [],
+    "texto": "- Donar suport a la comunitat sorda, a partir de la creació d’iniciatives que li facin accessible tota la informació, d’acord amb el que ja estableix la Llei 27/2007, que actualment no es compleix per falta de recursos."
+   },
+   {
+    "id": "compromis-0003",
+    "partido": "compromis",
+    "titular": "Impulsar una ley estatal de lenguas oficiales que proteja la inmersión lingüística",
+    "marca_actual": [],
+    "texto": "3. Impuls d'una Llei Estatal d'ús i ensenyament de llengües oficials i minoritzades de Galícia, Euskadi, Navarra, Catalunya, Illes Balears i País Valencià basada en la protecció dels sistemes d'immersió lingüística"
+   },
+   {
+    "id": "compromis-0028",
+    "partido": "compromis",
+    "titular": "Crear premios literarios en lenguas cooficiales homologables al Premio Cervantes",
+    "marca_actual": [],
+    "texto": "4. Premis per reconéixer la creació literària en llengües cooficials de l'Estat homologables al Premi Cervantes."
+   },
+   {
+    "id": "compromis-0032",
+    "partido": "compromis",
+    "titular": "Emitir en todo el Estado las televisiones públicas autonómicas, con reciprocidad lingüística",
+    "marca_actual": [],
+    "texto": "8. Emissions de totes les televisions públiques que emeten en les diferents CCAA en la totalitat de l'Estat, especialment de la reciprocitat entre les televisions públiques autonòmiques que comparteixen un mateix sistema lingüístic."
+   },
+   {
+    "id": "compromis-0033",
+    "partido": "compromis",
+    "titular": "Avanzar hacia una programación completa en valenciano en RTVE del País Valenciano",
+    "marca_actual": [],
+    "texto": "9. Avançar cap a una programació completa en valencià al Centre Territorial de RTVE al País Valencià, compartida i intercanviada amb les altres comunitats autònomes del nostre domini lingüístic."
+   },
+   {
+    "id": "compromis-0034",
+    "partido": "compromis",
+    "titular": "Avanzar en la emisión multilingüe de todas las radiotelevisiones públicas",
+    "marca_actual": [],
+    "texto": "10. Avançar en l’emissió multilingüe de totes les radiotelevisions públiques de l’Estat."
+   },
+   {
+    "id": "compromis-0038",
+    "partido": "compromis",
+    "titular": "Aprobar una ley de igualdad lingüística ante las administraciones",
+    "marca_actual": [],
+    "texto": "2. Llei d'Igualtat Lingüística per a garantir a tota la ciutadania l'ús de les llengües oficials de l'Estat davant les seues administracions, en la seua vida pública i privada."
+   },
+   {
+    "id": "compromis-0057",
+    "partido": "compromis",
+    "titular": "Reconocer en la Constitución las lenguas de signos española, gallega, vasca y catalana",
+    "marca_actual": [],
+    "texto": "9. Modificació de la Constitució per al reconeixement de la llengua de signes espanyola i de les llengües de signes gallega, basca i catalana, amb les seues variants dialèctiques, com a llengües a impulsar i protegir per part de les institucions públiques."
+   },
+   {
+    "id": "compromis-0058",
+    "partido": "compromis",
+    "titular": "Reconocer y promover la lengua y la cultura romaníes",
+    "marca_actual": [],
+    "texto": "10. Reconeixement i promoció de la llengua i cultura romanís com a elements integrants de les cultures hispàniques."
+   },
+   {
+    "id": "compromis-0111",
+    "partido": "compromis",
+    "titular": "Proteger los derechos lingüísticos y las lenguas cooficiales en la Administración de Justicia",
+    "marca_actual": [],
+    "texto": "3. Protecció en l’Administració de Justícia els drets lingüístics, i promoció de l’ús de les llengües cooficials en l'administració de justícia."
+   },
+   {
+    "id": "eif-0049",
+    "partido": "eif",
+    "titular": "Asegurar todas las lenguas del Estado en los portales de su Administración",
+    "marca_actual": [],
+    "texto": "- Assegurem la presència de totes les llengües de l’estat en els portals i recursos d’Internet de l’Administració de l’Estat."
+   },
+   {
+    "id": "eif-0088",
+    "partido": "eif",
+    "titular": "Hacer oficiales las cuatro lenguas en las instituciones comunes del Estado",
+    "marca_actual": [],
+    "texto": "- Reconeixement de la realitat plurilingüe de l’estat que s’ha de traduir en l’oficialitat de les quatre llengües de l’estat a les institucions i organismes comuns i a la documentació i elements d’imatge lingüística de l’estat."
+   },
+   {
+    "id": "eif-0089",
+    "partido": "eif",
+    "titular": "Permitir dirigirse a las instituciones estatales en cualquiera de las cuatro lenguas",
+    "marca_actual": [],
+    "texto": "- Aconseguir un funcionament més integrat de l’estat, on tothom se senti partícip, amb la possibilitat que les institucions autonòmiques, i els ciutadans de tot l’estat, puguin adreçar-se a les institucions estatals en qualsevol de les quatre llengües."
+   },
+   {
+    "id": "eif-0090",
+    "partido": "eif",
+    "titular": "Crear un espacio comunicacional catalán con un marco legal que lo favorezca",
+    "marca_actual": [],
+    "texto": "- Defensa de la creació d’un espai comunicacional català i d’un marc legal que l'afavoreixi)."
+   },
+   {
+    "id": "eif-0091",
+    "partido": "eif",
+    "titular": "Equiparar las titulaciones de lengua valenciana y lengua catalana",
+    "marca_actual": [],
+    "texto": "- Equiparació de les titulacions de “llengua valenciana” i “llengua catalana”."
+   },
+   {
+    "id": "eif-0092",
+    "partido": "eif",
+    "titular": "Impulsar que las televisiones privadas emitan en la lengua propia del territorio",
+    "marca_actual": [],
+    "texto": "- Impulsar que les televisions privades emetin part de la programació en la llengua pròpia dels territoris per als quals emetin."
+   },
+   {
+    "id": "eif-0093",
+    "partido": "eif",
+    "titular": "Promover la oficialidad del catalán en las instituciones de la Unión Europea",
+    "marca_actual": [],
+    "texto": "- Promoció de l’oficialitat de la llengua catalana a les institucions de la Unió Europea."
+   }
+  ]
+ },
+ {
+  "eje": "eje-concertada-2023",
+  "pregunta": "¿Qué hacer con los conciertos educativos (enseñanza concertada)?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Sustituirlos progresivamente por plazas públicas",
+    "apoyos": [
+     {
+      "id": "ecp-0679",
+      "cita": "Les places públiques de proximitat creixeran de forma progressiva fins a substituir les places concertades"
+     },
+     {
+      "id": "bng-0133",
+      "cita": "No camiño da supresión dos concertos en todos os niveis educativos"
+     }
+    ]
+   },
+   {
+    "id": "subsidiaria",
+    "nombre": "Limitarlos para que sean subsidiarios de la red pública",
+    "apoyos": [
+     {
+      "id": "sumar-0797",
+      "cita": "revisar la normativa de conciertos educativos para que la red concertada sea realmente subsidiaria de la pública"
+     },
+     {
+      "id": "compromis-0004",
+      "cita": "Modificació de la normativa de concerts educatius perquè la xarxa concertada siga realment subsidiària de la pública"
+     }
+    ]
+   },
+   {
+    "id": "actualizar",
+    "nombre": "Mantenerlos y actualizar su financiación",
+    "apoyos": [
+     {
+      "id": "junts-0649",
+      "cita": "Actualització dels mòduls de l’ensenyament concertat, i adequarlos als costos reals"
+     },
+     {
+      "id": "psoe-0574",
+      "cita": "actualización de los módulos y de otros costes de funcionamiento de los centros concertados"
+     }
+    ]
+   },
+   {
+    "id": "libre-eleccion",
+    "nombre": "Garantizar la libre elección de centro, también concertado",
+    "apoyos": [
+     {
+      "id": "pp-0182",
+      "cita": "ya sean éstos centros públicos, privados o concertados, ordinarios o de educación especial"
+     },
+     {
+      "id": "vox-0060",
+      "cita": "Blindaremos la libre elección de centro educativo en todos los niveles a través de un cheque escolar"
+     },
+     {
+      "id": "upn-0027",
+      "cita": "Garantizar la libertad de los padres para elegir la educación que quieren para sus hijos, ya sea en centros públicos como concertados"
+     }
+    ]
+   }
+  ],
+  "n": 80,
+  "palabras": 6231,
+  "candidatos": [
+   {
+    "id": "pp-0035",
+    "partido": "pp",
+    "titular": "Reformar las políticas activas de empleo con más formación y libertad de elección",
+    "marca_actual": [],
+    "texto": "20. **APROBAREMOS UNA REFORMA INTEGRAL DE LAS POLÍTICAS ACTIVAS DE EMPLEO,** basada en la ampliación y mejora de la calidad de la oferta de formación, otorgando mayor libertad de elección al trabajador desempleado. Crearemos un entorno donde los oferentes de cursos compitan por ofrecer cursos de calidad, a través de una plataforma común basada una evaluación sistemática de su funcionamiento para valorar su eficacia. Promoveremos el acceso de los desempleados a orientación laboral individualizada a través del perfilado estadístico y herramientas de Big Data que identifiquen las mejores alternativas de formación a su disposición."
+   },
+   {
+    "id": "pp-0146",
+    "partido": "pp",
+    "titular": "Fomentar la natalidad, apoyar la conciliación y universalizar la educación de 0-3 años",
+    "marca_actual": [],
+    "texto": "La precariedad y la falta de oportunidades están retrasando la edad a la que somos padres y la capacidad de formar un hogar: la tasa de fertilidad en España es una de las más bajas del mundo. Tener hijos no puede ser un lujo: es preciso romper este círculo vicioso que amenaza el futuro de la sociedad española y del Estado de bienestar con un ambicioso programa que haga de España un buen lugar para nacer y el mejor país para vivir. Por ello, fomentaremos la natalidad, protegeremos la maternidad, apoyaremos la conciliación y universalizaremos la educación de 0-3 años. Además, hay que atender el problema enquistado de la pobreza infantil, tras la oportunidad perdida que ha supuesto la última legislatura."
+   },
+   {
+    "id": "pp-0179",
+    "partido": "pp",
+    "titular": "Hacer universal y gratuita la educación de 0 a 3 años",
+    "marca_actual": [],
+    "texto": "146. **LA EDUCACIÓN DE 0 A 3 AÑOS SERÁ UNIVERSAL Y GRATUITA** y estará cofinanciada por el Estado y las Comunidades Autónomas, como palanca para la lucha contra las desigualdades en el punto de partida, así como para facilitar la conciliación. Dotaremos de nuevas plazas financiadas con fondos públicos, priorizando aquellos lugares donde exista mayor vulnerabilidad. Definiremos como orientaciones curriculares en la educación infantil la adquisición del lenguaje, la comprensión lectora y las habilidades numéricas básicas."
+   },
+   {
+    "id": "pp-0182",
+    "partido": "pp",
+    "titular": "Defender la libertad de los padres para elegir centro y tipo de educación",
+    "marca_actual": [
+     "libre-eleccion"
+    ],
+    "texto": "149. **DEFENDEREMOS LA LIBERTAD DE LOS PADRES PARA ELEGIR EL CENTRO Y EL TIPO DE EDUCACIÓN** que quieren para sus hijos: ya sean éstos centros públicos, privados o concertados, ordinarios o de educación especial, dentro de las posibilidades existentes."
+   },
+   {
+    "id": "pp-0198",
+    "partido": "pp",
+    "titular": "Educación de 0-3 universal y gratuita, cofinanciada al 50 % con las comunidades",
+    "marca_actual": [],
+    "texto": "164. **LA EDUCACIÓN DE 0-3 SERÁ UNIVERSAL Y GRATUITA** y estará cofinanciada por el Estado y las Comunidades Autónomas al 50%, como palanca para la lucha contra las desigualdades en el punto de partida, así como para facilitar la conciliación. Promoveremos programas para el uso de centros educativos más allá del horario escolar con el fin de facilitar conciliación."
+   },
+   {
+    "id": "pp-0214",
+    "partido": "pp",
+    "titular": "Promover libertad de elección de recursos asistenciales para las personas mayores",
+    "marca_actual": [],
+    "texto": "178. **PROMOVEREMOS UNA OFERTA DE ATENCIÓN SOCIAL AMPLIA Y LIBERTAD DE ELECCIÓN PARA LAS PERSONAS MAYORES** con el fin de que puedan optar a los recursos asistenciales que más se adecúen a sus necesidades y preferencias."
+   },
+   {
+    "id": "pp-0230",
+    "partido": "pp",
+    "titular": "Defender la educación especial y la elección de modelo de centro",
+    "marca_actual": [],
+    "texto": "193. **DEFENDEREMOS LA EDUCACIÓN ESPECIAL,** posibilitando la inclusión académica y social total de los niños con discapacidad. Los padres tendrán derecho a elegir entre distintos modelos de centros educativos para sus hijos, con el fin de que reciban la mejor educación y que cuenten con los recursos humanos y materiales necesarios para lograr su plena integración social y educativa."
+   },
+   {
+    "id": "psoe-0091",
+    "partido": "psoe",
+    "titular": "Ampliar la escolaridad pública de 0 a 3 años y profesionalizar los cuidados",
+    "marca_actual": [],
+    "texto": "- Seguiremos ampliando el sistema público de escolaridad de 0 a 3 años y la nueva economía de los cuidados para impulsar la profesionalización de este sector y proporcionar un apoyo adecuado a las familias."
+   },
+   {
+    "id": "psoe-0540",
+    "partido": "psoe",
+    "titular": "Reforzar una escuela pública inclusiva y no segregada tras el récord de becas",
+    "marca_actual": [],
+    "texto": "La última legislatura ha supuesto un avance histórico en igualdad de oportunidades con el récord en recursos y beneficiarios para becas: 2.500 M€ para más de un millón de estudiantes, y se han creado programas de cooperación territorial para ampliar la educación infantil 0-3, mejorar resultados educativos, para ampliar la oferta de formación profesional, reforzar la inclusión o avanzar en bienestar emocional.\n\nLa escuela pública tiene un papel esencial para garantizar el derecho a la educación y ser ante todo una escuela de las oportunidades y de excelencia; una escuela justa, no segregada, comprometida con la compensación de las desigualdades socioeconómicas y de acceso al conocimiento, con los mejores recursos materiales y humanos para asegurar la máxima equidad y reducir al mínimo el abandono escolar; el objetivo es seguir avanzando hacia una educación inclusiva e integradora que proteja el bienestar emocional del alumnado, con atención a las necesidades individuales de cada uno. Por eso reforzaremos el servicio público de la educación, constituido por centros y escuelas públicas inclusivas, protegiéndolo frente a la tendencia segregadora, que impulsan otros partidos políticos."
+   },
+   {
+    "id": "psoe-0541",
+    "partido": "psoe",
+    "titular": "Universalizar gradualmente la escolarización de 0 a 18 años con plazas públicas gratuitas",
+    "marca_actual": [],
+    "texto": "- Ampliaremos el **derecho a la formación y el aprendizaje a lo largo de toda la vida, universalizando la escolarización de 0 a 18 años, no mediante la obligatoriedad sino promoviendo de forma gradual una oferta suficiente de plazas públicas gratuitas, tanto de escuelas infantiles para niños de 0 a 3 años, como de formación profesional**, junto a un esquema de garantía formativa 16-18 que ayude a reducir el abandono temprano y refuerce la igualdad de oportunidades en las zonas rurales y en los barrios urbanos más vulnerables."
+   },
+   {
+    "id": "psoe-0558",
+    "partido": "psoe",
+    "titular": "Mejorar los centros con climatización, patios renaturalizados y espacios adaptados",
+    "marca_actual": [],
+    "texto": "- Promoveremos **mejoras en las condiciones de los centros** (climatización, renaturalización de los patios, adaptación de los espacios a los nuevos métodos pedagógicos)."
+   },
+   {
+    "id": "psoe-0574",
+    "partido": "psoe",
+    "titular": "Actualizar los módulos de los centros concertados para combatir la segregación escolar",
+    "marca_actual": [
+     "actualizar"
+    ],
+    "texto": "- Combatiremos la segregación escolar mediante la **actualización de los módulos y de otros costes de funcionamiento de los centros concertados** sostenidos con fondos públicos para asegurar que su oferta es accesible a todas las familias sin peajes ocultos o sesgos de cualquier tipo en la admisión"
+   },
+   {
+    "id": "psoe-0794",
+    "partido": "psoe",
+    "titular": "Incorporar a las mujeres a los empleos de las transiciones digital y verde",
+    "marca_actual": [],
+    "texto": "Estamos viviendo una profunda transformación de nuestro sistema productivo con las transformaciones digital y verde. La segregación en los estudios y en las ocupaciones debe combatirse para que las mujeres puedan aprovecharse de la generación de empleos de calidad en estos sectores, y también estar presente en su diseño, para que como ha ocurrido en otros momentos de transformación, no queden excluidas. La situación de partida, teniendo en cuenta que son sectores masculinizados, supone una atención particular para articular estas políticas de transformación y reconversión. No se trata solo de una cuestión de justicia social, sino de invertir en el necesario talento de toda la población y garantizar oportunidades reales. **Una verdadera política palanca que además contribuirá a la dinamización y la sostenibilidad de los territorios**.\n\nEl partido socialista apuesta firmemente por la incorporación y la promoción de las mujeres en trabajos emergentes en el nuevo modelo productivo, en el marco de la economía digital y las tecnologías de la información y las comunicaciones, así como en el proceso transformador de la transición ecológica."
+   },
+   {
+    "id": "psoe-0815",
+    "partido": "psoe",
+    "titular": "Universalizar la educación de 0 a 3 años",
+    "marca_actual": [],
+    "texto": "- Universalizaremos la educación de 0 a 3 años."
+   },
+   {
+    "id": "psoe-0850",
+    "partido": "psoe",
+    "titular": "Diagnóstico: medio rural masculinizado y éxodo de las mujeres jóvenes",
+    "marca_actual": [],
+    "texto": "El mundo rural está envejecido y masculinizado. El éxodo rural tiene rostro de mujer joven. Y se acrecienta con cada proyecto de vida fuera del pueblo. La falta de oportunidades en el empleo y la dispersión de los servicios públicos es una de las causas de la denominada feminización del éxodo rural, como lo es una división sexual del trabajo más marcada que en las ciudades y que conlleva a un reparto muy desigual de los trabajos y los tiempos asociados a los cuidados y trabajo doméstico no remunerado. En los contextos rurales suele haber un mayor arraigo de los roles más tradicionales y menos posibilidades de anonimato a la hora de tomar decisiones o llevar a cabo actuaciones que puedan señalar a las mujeres.\n\nEn comparación con las ciudades, en el medio rural, las mujeres sufren más paro, empleos de peor calidad o subsidiarios, más segregación horizontal y vertical. Escasa representación en los puestos de decisión, sin apenas presencia en los consejos rectores de las cooperativas agropecuarias y pesqueras. Por cada cien hombres, apenas hay treinta mujeres jefas de explotaciones."
+   },
+   {
+    "id": "psoe-1037",
+    "partido": "psoe",
+    "titular": "Universalizar el primer ciclo de educación infantil, de 0 a 3 años",
+    "marca_actual": [],
+    "texto": "- **Universalizar un primer ciclo de educación infantil (0 a 3 años)** de calidad garantizando el acceso todos los niños y niñas."
+   },
+   {
+    "id": "psoe-1087",
+    "partido": "psoe",
+    "titular": "Plan para erradicar el chabolismo con participación de la población gitana",
+    "marca_actual": [],
+    "texto": "- Impulsar el diseño de un Plan de Acción por las Administraciones Públicas competentes, con dotación económica suficiente, para la erradicación del chabolismo y los asentamientos segregados, que incluya la participación de la población gitana en el diseño del mismo, tal y como se aprobó en el Congreso de los diputados en las resoluciones del Pacto de Estado contra el Antigitanismo y la Inclusión del Pueblo Gitano."
+   },
+   {
+    "id": "psoe-1287",
+    "partido": "psoe",
+    "titular": "Impulsar un plan para erradicar el chabolismo y los asentamientos segregados",
+    "marca_actual": [],
+    "texto": "- Impulsaremos el diseño de un Plan de Acción por las Administraciones Públicas competentes, con dotación económica suficiente, para la erradicación del chabolismo y de los asentamientos segregados, incluyendo la participación de la población gitana en el diseño del mismo."
+   },
+   {
+    "id": "psoe-1335",
+    "partido": "psoe",
+    "titular": "Inversión mínima del 7 % del PIB en sanidad y 5 % en educación",
+    "marca_actual": [],
+    "texto": "- En este marco, abriremos el debate para que el nuevo modelo de financiación autonómica impulse que la inversión del conjunto de Administraciones Públicas en Sanidad sea como mínimo del 7% del PIB, en Educación del 5% y en Servicios Sociales del 2%."
+   },
+   {
+    "id": "vox-0006",
+    "partido": "vox",
+    "titular": "Garantizar el uso del español en todo el territorio nacional",
+    "marca_actual": [],
+    "texto": "5. Garantizaremos el uso del español en todo el territorio nacional. Suprimiremos cualquier forma de discriminación entre los españoles por razón de la lengua y acabaremos con el apartheid lingüístico que crea españoles de primera y de segunda categoría. La rica diversidad de España, su pluralidad provincial y comarcal, están amenazadas por un estado autonómico que trata de crear falsas identidades que nos dividen y enfrentan tratando de homogeneizar territorios artificialmente. Uno de los mayores tesoros culturales de nuestra patria son las distintas lenguas que se hablan en sus regiones y provincias, y que han sido usadas torticeramente por el separatismo como elemento segregador para crear barreras entre españoles."
+   },
+   {
+    "id": "vox-0060",
+    "partido": "vox",
+    "titular": "Blindar la libre elección de centro educativo mediante un cheque escolar",
+    "marca_actual": [
+     "libre-eleccion"
+    ],
+    "texto": "52. Blindaremos la libre elección de centro educativo en todos los niveles a través de un cheque escolar para que las familias elijan libremente el modelo educativo que desean, sin que su situación económica o social sea un impedimento para ello."
+   },
+   {
+    "id": "vox-0066",
+    "partido": "vox",
+    "titular": "Defender los centros de educación diferenciada y potenciar los educadores especiales",
+    "marca_actual": [],
+    "texto": "58. Defenderemos los centros de educación diferenciada, garantizando su accesibilidad y potenciando la figura de los educadores especiales en todas las escuelas e institutos, así como la Formación Profesional adaptada a las necesidades de los alumnos."
+   },
+   {
+    "id": "vox-0120",
+    "partido": "vox",
+    "titular": "Asegurar la libre elección de médico y centro con evaluación de resultados",
+    "marca_actual": [],
+    "texto": "104. Implementaremos todas las medidas precisas para asegurar la libertad de elección de médico y centro; y a tal fin, se establecerán mecanismos para una evaluación nacional de resultados, a fin de que los pacientes puedan ejercer esa libertad de forma informada."
+   },
+   {
+    "id": "vox-0398",
+    "partido": "vox",
+    "titular": "Incentivos fiscales a la contratación de madres y la conciliación, y guarderías gratuitas",
+    "marca_actual": [],
+    "texto": "353. Los españoles no deben ser privados de un tiempo destinado a la familia. Incentivaremos fiscalmente a las empresas que contraten a nuevas madres y promuevan formas de conciliación de la vida personal, familiar y laboral. Apoyaremos a los ayuntamientos para garantizar guarderías gratuitas abiertas hasta el horario de comercios y oficinas. Atenderemos las necesidades de movilidad geográfica de los miembros de nuestras Fuerzas Armadas y FCSE, a fin de facilitar que las familias permanezcan unidas."
+   },
+   {
+    "id": "sumar-0016",
+    "partido": "sumar",
+    "titular": "Cerrar las brechas de género laborales con conciliación y escuelas infantiles gratuitas",
+    "marca_actual": [],
+    "texto": "2. **Cerraremos las brechas de género que cruzan de forma transversal el mercado laboral.** Para contrarrestar el carácter abrumadoramente femenino de la jornada parcial involuntaria, las mayores tasas de temporalidad en los contratos y las mayores dificultades del acceso al empleo, son necesarias políticas específicas. La desigualdad económica vinculada a la brecha de género está muy relacionada con el ámbito de los cuidados, especialmente en el caso de las familias monomarentales. Además de promover la corresponsabilidad en los cuidados, deben adoptarse también medidas para permitir su conciliación con la carrera profesional, como flexibilizar los horarios de trabajo, facilitar el teletrabajo, normalizar el trabajo a tiempo parcial en puestos estructurales cualificados y garantizar el acceso universal y gratuito a escuelas infantiles de cero a tres años."
+   },
+   {
+    "id": "sumar-0018",
+    "partido": "sumar",
+    "titular": "Invertir en dependencia y alcanzar una cobertura del 90 % en escuelas infantiles",
+    "marca_actual": [],
+    "texto": "4. **Inversión en infraestructura social.** Es necesario continuar incrementando la inversión en el Sistema de Atención a la Dependencia que posibilitan los fondos Next Generation, desarrollando simultáneamente un nuevo modelo de cuidados centrados en la persona. Se han destinado en torno a tres mil millones de euros al cambio de modelo residencial, y se prevé una inversión de alrededor de mil millones de euros para el impulso de escuelas infantiles de primer ciclo. Es necesario seguir avanzando en este sentido para consolidar el papel del Estado corresponsable en los cuidados. En este sentido, aceleraremos la creación de nuevas plazas públicas en escuelas infantiles de primer ciclo hasta alcanzar una cobertura del 90%. Igualmente, es necesario profesionalizar y modernizar, mediante la digitalización, el sector de los cuidados sanitarios y la dependencia. Esto se hará con la introducción de soluciones tecnológicas para fomentar el cuidado a domicilio recurriendo al diagnóstico remoto o los dispositivos de monitorización."
+   },
+   {
+    "id": "sumar-0378",
+    "partido": "sumar",
+    "titular": "Un urbanismo ecofeminista para ciudades y pueblos habitables",
+    "marca_actual": [],
+    "texto": "Necesitamos un urbanismo que genere ciudades y pueblos habitables, amables y sostenibles, que giren alrededor de las personas y de sus proyectos vitales. Por este motivo, proponemos un urbanismo ecofeminista que plantee un cambio profundo en la manera de gobernar, pensar y construir el territorio que habitamos.\n\nQueremos ciudades que permitan la proximidad y garanticen el derecho al acceso a los servicios públicos esenciales. Vivir bien sin estar obligado a grandes desplazamientos. Para ello, hace falta una distribución de servicios y equipamientos equilibrada en el territorio, que permita un acceso equitativo. Una apuesta por la proximidad y por los ciclos cortos para casi todo. Para la alimentación por supuesto, pero también para el comercio en general, así como para la salud urbana, la cultura, el ocio o el deporte.\n\nPara combatir la segregación urbana y la despoblación rural, necesitamos un territorio donde se garantice el acceso a los servicios públicos independientemente del lugar donde se viva, desde la Cañada Real hasta O Courel. Un territorio que sea habitable para las personas en los extremos vitales, la infancia y la vejez, y para personas con otras capacidades. Para ello se hace necesario impulsar políticas públicas destinadas a erradicar el chabolismo y la infravivienda en todo el Estado desde un enfoque que tenga en cuenta los derechos humanos."
+   },
+   {
+    "id": "sumar-0382",
+    "partido": "sumar",
+    "titular": "Garantizar la movilidad sostenible y la accesibilidad universal del espacio público",
+    "marca_actual": [],
+    "texto": "3. **Garantizar el derecho a la movilidad sostenible y a la accesibilidad universal del espacio público.** Entendemos la movilidad en todas las escalas, desde la accesibilidad a la propia vivienda (ascensores) hasta la existencia de una red peatonal cotidiana, segura y accesible; desde redes de bicicletas y carriles segregados seguros hasta un transporte público asequible y rápido. Se debe garantizar la movilidad de toda la población: infancia, mayores, personas con movilidad reducida y otros colectivos que necesiten ayuda en este sentido.\n Hay que apostar por una movilidad con perspectiva de género, que atienda no solo al uso productivo sino también al reproductivo (como el trabajo de cuidados no necesariamente profesionalizado). La movilidad con fines de ocio, culturales o deportivos también debe incorporarse a las políticas públicas para reducir la necesidad (o hacer que no sea la única opción) de usar el coche para estos trayectos."
+   },
+   {
+    "id": "sumar-0478",
+    "partido": "sumar",
+    "titular": "Asegurar plazas gratuitas y de calidad de educación infantil de 0 a 3 años",
+    "marca_actual": [],
+    "texto": "3. **Educación infantil de 0 a 3 años.** La oferta de los servicios públicos de educación infantil de 0 a 3 años es muy insuficiente para cubrir la demanda de las familias. Vamos a asegurar una oferta que pueda responder a la demanda, así como plazas gratuitas y de calidad. Asimismo, se garantizará la calidad de los servicios públicos, reduciendo las ratios de alumnado por aula y mejorando la formación y las condiciones de trabajo de los educadores y las educadoras. Además, proponemos flexibilizar los horarios de apertura y diversificar las estructuras de los servicios de educación infantil para ofrecer una solución a las familias monoparentales, con horarios de trabajo atípicos, o que estudian, o que buscan trabajo."
+   },
+   {
+    "id": "sumar-0484",
+    "partido": "sumar",
+    "titular": "Garantizar condiciones de confort térmico adecuadas en todos los centros educativos",
+    "marca_actual": [],
+    "texto": "9. **Seguridad climática para la infancia.** Pondremos en marcha una estrategia de bioclimatización que garantice que todos los centros educativos tengan unas condiciones ambientales y de confort térmico adecuadas. Se establecerá un plan de choque para mitigar el impacto de las altas temperaturas en los centros educativos y en otros espacios en los que se desarrolle habitualmente la vida de los niños y las niñas."
+   },
+   {
+    "id": "sumar-0498",
+    "partido": "sumar",
+    "titular": "Revisar la normativa de residencias: ratios, inspección y unidades de convivencia",
+    "marca_actual": [],
+    "texto": "5. **Un nuevo modelo de residencias.** Revisaremos urgentemente las normativas de residencias de mayores para que garanticen unas condiciones de vida dignas. Las residencias deberán acreditar una calidad asistencial adecuada, ratios suficientes de personal de atención, condiciones higiénicas y sanitarias óptimas y un proyecto sociosanitario sólido. Se establecerán nuevos mecanismos rápidos y eficaces de inspección y sanción que aseguren el cumplimiento riguroso de la normativa y en particular del Acuerdo sobre criterios comunes de acreditación y calidad de los centros y servicios del Sistema para la Autonomía y Atención a la Dependencia, aprobado hace un año.\n Se crearán consejos de residentes y familiares a través de los que se podrá controlar el cumplimiento del marco normativo y la calidad de la atención.\n Además, avanzaremos en un proceso de desinstitucionalización de las residencias, a partir de su organización en unidades de convivencia donde las personas disfruten de una vida digna y donde se les respete la libertad de elección y el control de las decisiones que afectan a sus vidas, garantizando la preservación de la identidad y la intimidad de la persona y de su entorno familiar. En ese sentido, desarrollaremos fórmulas alternativas de vivienda en la línea de las viviendas colaborativas, compartidas y viviendas con servicios."
+   },
+   {
+    "id": "sumar-0540",
+    "partido": "sumar",
+    "titular": "Ampliar los planes de igualdad y las inspecciones contra la brecha salarial",
+    "marca_actual": [],
+    "texto": "1. **Reducir la brecha salarial de género y combatir la violencia y el acoso en el ámbito laboral.** Las políticas públicas de igualdad son la prioridad para abordar las discriminaciones que se dan en el ámbito laboral entre hombres y mujeres: precariedad, parcialidad, temporalidad, segregación horizontal y vertical o brecha salarial.\n Se ampliarán y se fortalecerán los planes de igualdad, así como la formación en torno a estos, se promoverá la figura del responsable del plan de igualdad para monitorizar su cumplimiento y se incrementarán las inspecciones laborales para garantizar su aplicación. La interseccionalidad será un eje prioritario de trabajo en este ámbito y se fomentarán medidas en pro de una representación más equilibrada en sectores fuertemente feminizados y masculinizados, como el de las TIC y el de los cuidados. Además, se prestará especial atención a las medidas destinadas a prevenir y eliminar la violencia y el acoso en el trabajo, incluidos los protocolos contra el acoso, dando cumplimiento al Estatuto de los Trabajadores, a la Ley Orgánica 3/2007, del 22 de marzo, para la igualdad efectiva de mujeres y hombres y al convenio 190 de la OIT.\n También se ampliará el servicio de asesoramiento para la igualdad en el empleo, como herramienta para el impulso y seguimiento del desarrollo de lo contenido en los Reales Decretos 901/2020 y 902/2020."
+   },
+   {
+    "id": "sumar-0542",
+    "partido": "sumar",
+    "titular": "Plan de choque contra la precariedad en sectores extremadamente feminizados",
+    "marca_actual": [],
+    "texto": "3. **Plan de choque contra la precariedad en sectores extremadamente feminizados.** El sindicalismo de clase y la aparición de organizaciones feministas en los ámbitos de la limpieza, las camareras de piso, el servicio doméstico, la atención domiciliaria o las aparadoras han trasladado al debate social las condiciones de extrema precariedad de estos sectores, ocupados en más del 90% por mujeres que además son, en gran medida, de origen migrante. La dignificación laboral de estas ocupaciones es una parte imprescindible de la lucha contra la pobreza en la ocupación, la brecha salarial de género y la segregación laboral. Del mismo modo, promoveremos estudios que analicen el impacto de las condiciones laborales en la generación de riesgos para la seguridad y la salud de estas trabajadoras con la finalidad principal de desarrollar políticas de prevención con perspectiva de género e identificar riesgos específicos para la seguridad y la salud, así como actualizar en consecuencia el listado de enfermedades profesionales, entre otros objetivos."
+   },
+   {
+    "id": "sumar-0795",
+    "partido": "sumar",
+    "titular": "Universalizar la educación pública gratuita de cero a tres años",
+    "marca_actual": [],
+    "texto": "1. **Universalización de la cobertura pública gratuita de la etapa educativa de cero a tres años y su inclusión plena en el sistema educativo.** La investigación sobre la materia ha reiterado el impacto positivo de la incorporación temprana al sistema educativo en las futuras trayectorias, pues potencia la permanencia y el éxito escolares. Esta medida es también estratégica y absolutamente imprescindible para reforzar el mantenimiento de las mujeres en el mercado laboral, facilitar la conciliación de la vida personal, familiar y laboral, y apoyar el derecho al tiempo libre de las personas cuidadoras en general, incluyendo las de mayor edad."
+   },
+   {
+    "id": "sumar-0797",
+    "partido": "sumar",
+    "titular": "Reforzar la educación pública y hacer subsidiaria la red concertada",
+    "marca_actual": [
+     "subsidiaria"
+    ],
+    "texto": "3. **Apuesta decidida por reforzar la educación pública y la responsabilidad y regulación públicas del conjunto del sistema, incluyendo la red concertada.** La educación es un derecho fundamental y universal como reconocen la Declaración Universal de Derechos Humanos y la Constitución española. La educación pública desde el nacimiento es una prioridad nacional. Es imprescindible garantizar plazas escolares gratuitas y de proximidad para todos los niños y todas las niñas independientemente de la zona del país en la que vivan. Para ello, es necesario alcanzar de manera inmediata el 5% del PIB en gasto educativo, y avanzar progresivamente hacia el 7%. Esta inversión se debe garantizar mediante una Ley de Financiación del Sistema Público Educativo.\n Este objetivo necesita una red suficiente de centros de titularidad y gestión pública que permita cubrir todas las necesidades educativas (desde los 0 años) en sus diferentes etapas y modalidades, así como en los distintos distritos escolares y territorios, incluida la escuela rural. Esto debe acompañarse de una regulación y responsabilidad públicas del conjunto del sistema educativo, de modo que todos los centros ofrezcan una educación de calidad y permitan un aprendizaje activo, al tiempo que cumplan con los principios de accesibilidad, transparencia, inclusión e igualdad, fomentando la democratización y la cooperación de la enseñanza.\n Es fundamental, en esta dirección, evitar la segregación escolar en la red pública y, sobre todo, donde ha tenido más impacto, esto es, en una parte de la concertada, en lo que hace especialmente —aunque no solo— a colectivos de estudiantes en situación de vulnerabilidad por condiciones desfavorecidas, discapacidad, o dificultades académicas, garantizando la accesibilidad y educación en condiciones de igualdad, así como la inclusión de las distintas diversidades. Para ello, será necesario revisar la normativa de conciertos educativos para que la red concertada sea realmente subsidiaria de la pública y, asimismo, acabar con la cesión de suelo público para la construcción de centros educativos en manos privadas. Por ello, la oferta de plazas concertadas se financiará con recursos públicos solo en los casos en que sea estrictamente necesario, esto es, debido a una insuficiencia en la red pública. Y, con el objetivo de corregir la segregación escolar, se establecerá también por ley el incremento progresivo del porcentaje de los fondos públicos destinados a la red pública.\n Se suprimirán de forma inmediata los conciertos educativos con centros que discriminen por razón de sexo o utilicen mecanismos encubiertos para seleccionar a su alumnado por razones económicas, ideológicas u otras características culturales o personales. Con carácter inmediato, se controlará el estricto cumplimiento de la ley, fiscalizando, asimismo, que los centros privados sostenidos con fondos públicos no impongan tasas ilegales a las familias del alumnado mientras los conciertos estén en vigor."
+   },
+   {
+    "id": "sumar-0811",
+    "partido": "sumar",
+    "titular": "Gratuidad de todas las etapas educativas en los centros públicos",
+    "marca_actual": [],
+    "texto": "17. **Gratuidad de todas las etapas educativas en los centros públicos, obligatorias y no obligatorias**. Gratuidad, especialmente, como se ha señalado, en la Educación Infantil de cero a tres años, en Formación Profesional y también en los ecocomedores escolares de gestión directa en los centros públicos durante toda la etapa obligatoria."
+   },
+   {
+    "id": "sumar-0812",
+    "partido": "sumar",
+    "titular": "Mayor inversión educativa en personal, infraestructuras, equipamientos y becas",
+    "marca_actual": [],
+    "texto": "18. Mayor inversión en educación: en personal, infraestructuras y equipamientos. El mantenimiento y mejora de los centros públicos requiere una mayor inversión en sus infraestructuras y equipamientos, con dotación de espacios de uso múltiple, talleres, bibliotecas, aulas de música, gimnasios, comedores escolares, etcétera. También es fundamental la bioclimatización de los centros públicos, para convertirlos en entornos escolares seguros, saludables, verdes y sostenibles. Es imprescindible contar con una inversión adecuada para la dotación de profesorado suficiente y de otros profesionales de la educación; para el aumento de las becas y ayudas al estudio y el reforzamiento de la acción tutorial y la orientación; para programas de acogida temprana y de educación afectivo-sexual y en planes integrales de refuerzo y apoyo contra el fracaso escolar y el abandono educativo prematuro que compensen los recortes y la financiación insuficiente del último decenio."
+   },
+   {
+    "id": "sumar-0813",
+    "partido": "sumar",
+    "titular": "Plan contra el calor en los centros educativos, convertidos en refugios climáticos",
+    "marca_actual": [],
+    "texto": "19. **Plan contra el calor: «Centros educativos contra la crisis climática».** Luchar contra el calor en los centros educativos no solo supone proteger la salud de niños y niñas sino que también es una herramienta para garantizar la igualdad de oportunidades y la calidad educativa. Por todo ello, hay que poner en marcha un plan para rehabilitar los centros educativos, instalar toldos y sombras y renaturalizar los patios con vegetación, sombra y agua para bajar las temperaturas y convertirlos, además, en refugios climáticos abiertos a los vecinos y vecinas."
+   },
+   {
+    "id": "sumar-0816",
+    "partido": "sumar",
+    "titular": "Diagnóstico: la falta de recursos universitarios agrava las desigualdades",
+    "marca_actual": [],
+    "texto": "Estas últimas y la falta de recursos dificultan su importante contribución a la cohesión social y al bien común, así como a la producción de formación, conocimiento y cultura, necesarias para una transición social, ecológica y digital justa. También incrementan el riesgo de consolidación de las desigualdades, limitando el acceso o el resultado académico del estudiantado según su clase social, lugar de procedencia, discapacidad, edad u otras diversidades, y refuerzan la segregación de género en determinados estudios o entre el personal laboral."
+   },
+   {
+    "id": "erc-0340",
+    "partido": "erc",
+    "titular": "Repaso de los avances feministas republicanos y su derogación bajo el franquismo",
+    "marca_actual": [],
+    "texto": "Ja en època republicana, als anys 30, es van fer grans avenços en drets feministes: les dones van arribar als parlaments, van accedir a càrrecs públics (com les notaries), van conquerir el dret a vot, es van prohibir els acomiadaments per embaràs, es va aprovar l’assegurança obligatòria de maternitat. De manera especialment destacada, el 25 de desembre de 1936, el Parlament de Catalunya va aprovar l’avortament lliure durant les primeres 12 setmanes de l’embaràs. Tanmateix, amb la victòria del bàndol feixista, liderat per Francisco Franco, i durant els quaranta dos anys que va durar la repressió del regim franquista, es van derogar totes aquestes conquestes i les dones van desaparèixer de la vida política i social per quedar sotmeses a la vida domèstica sota l’autoritat masculina. Es va prohibir el divorci, l’anticoncepció, l’avortament i es va recuperar l’educació segregada per sexes, on les dones eres preparades per exercir el rol de cures de la llar."
+   },
+   {
+    "id": "erc-1013",
+    "partido": "erc",
+    "titular": "Defensa del modelo de escuela catalana frente a los ataques del Estado",
+    "marca_actual": [],
+    "texto": "El model d’escola catalana és un model d’èxit pedagògic com han avalat diverses organitzacions internacionals. L’escola catalana és també un dels grans actius de l’autogovern, perquè ha permès cohesionar un poble divers com el català i garantir un assoliment de competències imprescindible per mantenir activat l’ascensor social i garantir la igualtat d’oportunitats.\n\nUn model que és possible gràcies a tots els professionals i docents que en formen part i que treballen per perpetuar-lo. Per això, som conscient que és imprescindible treballar mà a mà amb tot el gremi educatiu per consensuar propostes i millores que continuïn enfortint l’escola del nostre país.\n\nDes dels aparells de l’Estat i els agents més reaccionaris del règim fa temps que es perpetra una estratègia d’assetjament i difamació del model d’escola que té com a objectiu la imposició d’un model de segregació als centres catalans per instrumentalitzar la llengua i fer guerra identitària. El model català garanteix el coneixement tant del català com del castellà."
+   },
+   {
+    "id": "erc-1024",
+    "partido": "erc",
+    "titular": "Acabar con la infrafinanciación educativa y crear un Fondo de Compensación Educativa",
+    "marca_actual": [],
+    "texto": "- Acabar amb l’infrafinançament crònic en educació per part de l’estat producte d’un model de finançament injust i extractiu amb el conjunt dels Països Catalans. Crear un Fons de Compensació Educativa per a cofinançar les polítiques actives en matèria d'educació encaminades a la millora de la qualitat del sistema."
+   },
+   {
+    "id": "erc-1026",
+    "partido": "erc",
+    "titular": "Garantizar transferencias para universalizar la educación infantil de 0 a 3 años",
+    "marca_actual": [],
+    "texto": "- Garantir les transferències financeres necessàries a la Generalitat de Catalunya, la Generalitat Valenciana, al Govern de les Illes Balears i la resta d’administracions competents amb l'objectiu d'universalitzar el primer cicle d'educació infantil 0-3 anys."
+   },
+   {
+    "id": "erc-1029",
+    "partido": "erc",
+    "titular": "Financiar la lucha contra las desigualdades y la segregación educativa",
+    "marca_actual": [],
+    "texto": "- Aportar el finançament necessari per lluitar contra les desigualtats i la segregació educativa generada per raons socials i econòmiques."
+   },
+   {
+    "id": "junts-0647",
+    "partido": "junts",
+    "titular": "Compromiso de defender la inmersión lingüística como herramienta de cohesión social",
+    "marca_actual": [],
+    "texto": "Ens comprometem a defensar la immersió lingüística com a eina de cohesió social. L’escola catalana és plurilingüe i garanteix que els alumnes assoleixin el ple domini de la llengua catalana i castellana, un alt coneixement de la llengua anglesa, així com, en molts casos, d’una segona llengua estrangera. El nostre model lingüístic fa possible tot això sense dividir la societat en comunitats lingüístiques diferenciades.\n\nLa Llei d’educació de Catalunya, una llei de consens, és la que determina el model educatiu català. La falta d’un desplegament total és degut a l’infrafinançament de l’Estat a Catalunya, que impedeix arribar, el pressupost destinat a educació, als nivells europeus, que es fixen en un 6 % del PIB.\n\nEl servei d’educació de Catalunya està format per centres de titularitat pública i concertats amb finalitat social. Les dues xarxes necessiten els mateixos recursos humans i materials per poder garantir la qualitat de l’ensenyament que el país necessita. És el Parlament de Catalunya qui regula i acorda la naturalesa dels concerts."
+   },
+   {
+    "id": "junts-0648",
+    "partido": "junts",
+    "titular": "Crítica a que la red concertada siga regulada por la LODE",
+    "marca_actual": [],
+    "texto": "Sorprèn que la xarxa concertada continuï avui dia regulada per una llei del 1980 (la LODE, de la qual han estat derogats tots els preceptes referents als centres públics, però no els referents als concerts educatius), que cap govern de l’Estat s’ha atrevit a derogar-la completament per adaptar el sistema educatiu dels centres concertats a les necessitats del segle XXI."
+   },
+   {
+    "id": "junts-0649",
+    "partido": "junts",
+    "titular": "Aumentar el presupuesto para escuela pública, concertada, de 0-3 años y postobligatoria gratuita",
+    "marca_actual": [
+     "actualizar"
+    ],
+    "texto": "- L’educació està sotmesa a una austeritat pressupostària que no concorda amb els objectius de millora de la formació que ens proposem com a societat. Cal incrementar els pressupostos públics destinats a educació amb una quàdruple finalitat:\n - Més recursos humans i materials per a l’escola pública.\n - Actualització dels mòduls de l’ensenyament concertat, i adequarlos als costos reals.\n - L’educació dels infants de zero a tres anys ha de tenir finançament públic estatal.\n - Cal universalitzar la gratuïtat de l’ensenyament postobligatori (1618 anys) a tot el servei d’educació de Catalunya."
+   },
+   {
+    "id": "bng-0089",
+    "partido": "bng",
+    "titular": "Apoyar la conciliación compensando reducciones de jornada y excedencias",
+    "marca_actual": [],
+    "texto": "- Impulso de políticas de **apoio á conciliación** persoal e de coidados incluíndo a compensación económica das reducións de xornada, a garantía de ingresos en períodos de excedencia e a achega económica da Administración Xeral do Estado no financiamento da gratuidade das escolas infantís galegas."
+   },
+   {
+    "id": "bng-0129",
+    "partido": "bng",
+    "titular": "Red única de enseñanza pública, gratuita de 0 a 18 años y laica",
+    "marca_actual": [],
+    "texto": "- **Promover un modelo educativo fundamentado no dereito universal á educación** de todos e todas as galegas de 0 a 18 anos e obrigatoria de 3 a 18 anos, sustentado nunha única rede de ensino, a pública, con servizos complementarios, con libros de texto, material escolar e actividades extraescolares gratuítas. Un ensino público, galego, laico, coeducativo, gratuíto e democrático."
+   },
+   {
+    "id": "bng-0133",
+    "partido": "bng",
+    "titular": "Avanzar hacia la supresión de los conciertos en todos los niveles educativos",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "- **Defender inequivocamente o ensino público.** Regular a admisión do alumnado nos centros educativos para estabelecer, mentres non se suprimiren, os concertos educativos. Por conseguinte, sermos especialmente vixilantes co cumprimento efectivo da eliminación dos concertos educativos dos centros que segregan alumnado por razón de xénero, controlando que o modelo de segregación desapareza dos centros que reciben fondos públicos e aplicando medidas sancionadoras no caso do incumprimento da lei. No camiño da supresión dos concertos en todos os niveis educativos, eliminación destes no ensino non-obrigatorio e control do financiamento alleo aos concertos nos centros sostidos con fondos públicos."
+   },
+   {
+    "id": "bng-0135",
+    "partido": "bng",
+    "titular": "Dedicar a la educación como mínimo el 7 % del PIB",
+    "marca_actual": [],
+    "texto": "- Dotar o sistema educativo de maiores niveis de calidade, apostando polo crecemento dos **orzamentos** destinados á educación até lle dedicar, como mínimo, **7 % do PIB.**"
+   },
+   {
+    "id": "cc-0024",
+    "partido": "cc",
+    "titular": "Continuar el plan de infraestructura educativa canaria con 42 millones anuales",
+    "marca_actual": [],
+    "texto": "19. Exigiremos la continuidad del convenio plurianual para el Plan Especial de Infraestructura Educativa, dotado con al menos 42 millones de euros anuales, que permita seguir desarrollando el sistema educativo canario, hasta recuperar su histórica desventaja con las condiciones de otras Comunidades Autónomas."
+   },
+   {
+    "id": "cc-0025",
+    "partido": "cc",
+    "titular": "Reconocer por ley la gratuidad de 0 a 3 años con plazas públicas suficientes",
+    "marca_actual": [],
+    "texto": "20. En la primera etapa de la Educación Infantil, sin embargo, el marco legal dista mucho aún de ser claro. Propondremos una reforma legislativa que reconozca la gratuidad del primer ciclo de la Educación Infantil (0-3 años) y que disponga el deber de las administraciones educativas de garantizar una oferta suficiente de plazas en centros públicos. Y que se realicen las modificaciones legislativas pertinentes, desarrollando de esta forma un real decreto por el que se establezcan las enseñanzas mínimas de esa etapa educativa."
+   },
+   {
+    "id": "cc-0034",
+    "partido": "cc",
+    "titular": "Mejorar la conciliación con escolarización de 0 a 3 años y mejores permisos",
+    "marca_actual": [],
+    "texto": "29. Propondremos más medidas para mejorar la corresponsabilidad del Estado, de las empresas y de toda la sociedad en las políticas de conciliación: en especial extender la escolarización de 0 a 3 años, la mejora de los permisos de paternidad y maternidad y atención a la dependencia. Especiales esfuerzos deberán hacerse en materia de legislación, políticas y recursos para la igualdad en educación, sanidad, vivienda, deportes, cultura y migraciones como motores del cambio de mentalidades y de prevención de las desigualdades futuras."
+   },
+   {
+    "id": "upn-0012",
+    "partido": "upn",
+    "titular": "Amparar la libertad educativa de los padres y no imponer el euskera",
+    "marca_actual": [],
+    "texto": "5. Amparar el derecho y libertad de los padres a elegir la educación que quieran para sus hijos y la no imposición del euskera."
+   },
+   {
+    "id": "upn-0027",
+    "partido": "upn",
+    "titular": "Garantizar la elección de centro público o concertado y derogar la LOMLOE",
+    "marca_actual": [
+     "libre-eleccion"
+    ],
+    "texto": "- Garantizar la libertad de los padres para elegir la educación que quieren para sus hijos, ya sea en centros públicos como concertados. Eliminación de la limitación de concertar con centros educativos en función de su modelo educativo. Derogación de la LOMLOE."
+   },
+   {
+    "id": "ecp-0675",
+    "partido": "ecp",
+    "titular": "Diagnóstico: retroceso de la red pública en beneficio de la escuela concertada",
+    "marca_actual": [],
+    "texto": "Amb l’arribada del nou segle, la UNESCO estableix que l’educació ha de ser per a tots i totes, per tal que esdevingui un motor de desenvolupament individual i social, i sigui capaç d’atendre la diversitat de necessitats i objectius de les societats que hi participen.\n\nPer garantir la consecució d’aquesta finalitat, cal que l’educació s’entengui com un servei públic sota criteris de gestió democràtica i equitat, i també de no discriminació. Des del 2004, a l’estat espanyol la xarxa pública va començar la seva davallada en benefici de l’escola concertada. A primària el 28% de l’alumnat estudia en centres privats sostinguts per fons públics, quan la mitjana de l’OCDE és del 8%. A l’estat espanyol, les escoles privades sostingudes per fons públics són un 30%, mentre que la mitjana europea és d’un 10%.\n\nL’existència de dues xarxes segons titularitat i el benefici que els darrers governs conservadors han concedit a la titularitat privada trenquen el consens al voltant del dret a l’educació i introdueixen una desigualtat creixent al sistema que impedeix que s’assoleixi l’objectiu de l’educació per a tots i totes."
+   },
+   {
+    "id": "ecp-0677",
+    "partido": "ecp",
+    "titular": "Aumentar la inversión en educación hasta el 7 % del PIB",
+    "marca_actual": [],
+    "texto": "- Augmentar progressivament la inversió en educació fins a aconseguir que en els pròxims anys representi el 7% del PIB amb el fi d’assegurar un sistema públic d’educació que garanteixi el dret universal d’accés a l’educació en condicions d’igualtat i democràcia."
+   },
+   {
+    "id": "ecp-0678",
+    "partido": "ecp",
+    "titular": "Desarrollar una ley de financiación de la educación",
+    "marca_actual": [],
+    "texto": "- Desenvolupar una llei de finançament de l’educació que garanteixi el finançament adequat i suficient del sistema educatiu i de les actuacions de les comunitats autònomes en matèria d’inclusió, equitat i igualtat d’oportunitats."
+   },
+   {
+    "id": "ecp-0679",
+    "partido": "ecp",
+    "titular": "Aumentar las plazas públicas hasta sustituir a las concertadas",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "- Augmentar progressivament i significativa l’oferta de places públiques. Les places públiques de proximitat creixeran de forma progressiva fins a substituir les places concertades."
+   },
+   {
+    "id": "ecp-0680",
+    "partido": "ecp",
+    "titular": "Financiar la conversión voluntaria de centros privados en públicos",
+    "marca_actual": [],
+    "texto": "- Obrir una línia específica de finançament pressupostari consolidat perquè els centres de titularitat privada que ho vulguin puguin transformar-se en centres de titularitat pública."
+   },
+   {
+    "id": "ecp-0681",
+    "partido": "ecp",
+    "titular": "Auditar de forma permanente la educación concertada y sancionar irregularidades",
+    "marca_actual": [],
+    "texto": "- Establir un mecanisme d’auditoria general i permanent de l’educació concertada, i un sistema de penalitzacions i revocació de convenis per tal de fer front a possibles irregularitats que s’hi detectin."
+   },
+   {
+    "id": "ecp-0682",
+    "partido": "ecp",
+    "titular": "Revocar los conciertos a centros que segregan por género, religión o élite",
+    "marca_actual": [],
+    "texto": "- Revocar de forma automàtica els concerts dels centres escolars privats que segreguen per raons de gènere, religió i elit econòmica"
+   },
+   {
+    "id": "ecp-0692",
+    "partido": "ecp",
+    "titular": "Educación de 0 a 3 años universal y gratuita, con plazas suficientes",
+    "marca_actual": [],
+    "texto": "- Parar especial atenció a l’etapa educativa de 0 a 3 anys, tot atorgant-li caràcter universal i gratuït, a escoles bressol, espais familiars, ja tenim un fill etc.... i fomentar la creació de places suficients per a aquesta etapa i un currículum bàsic per garantir-ne el caràcter plenament educatiu."
+   },
+   {
+    "id": "ecp-0696",
+    "partido": "ecp",
+    "titular": "Crear un fondo de cohesión educativa que corrija desigualdades territoriales",
+    "marca_actual": [],
+    "texto": "- Constituir un fons de cohesió educativa que corregeixi els desequilibris i les desigualtats territorials en el marc local, en tot el conjunt de l’Estat."
+   },
+   {
+    "id": "ecp-0705",
+    "partido": "ecp",
+    "titular": "Recuperar y repensar las condiciones básicas de los centros educativos",
+    "marca_actual": [],
+    "texto": "- Recuperar i repensar les condicions bàsiques dels centres educatius."
+   },
+   {
+    "id": "ecp-0706",
+    "partido": "ecp",
+    "titular": "Planificar el mapa escolar, la admisión de alumnado y las instalaciones",
+    "marca_actual": [],
+    "texto": "- L’Estat, com a garant de l’educació de tota la ciutadania, té l’obligació de realitzar un rigorós treball de planificació educativa. Aquest procés ha d’involucrar les administracions públiques per tal que en resulti un bon mapa escolar, una bona política d’admissió d’alumnat i la dotació d’unes bones instal·lacions que responguin a les necessitats educatives de cada comunitat."
+   },
+   {
+    "id": "ecp-0710",
+    "partido": "ecp",
+    "titular": "Mantener los centros e invertir en adaptación climática y eficiencia energética",
+    "marca_actual": [],
+    "texto": "- Mantenir les infraestructures de forma correcta i adient. Inversions en els centres per adaptació climàtica i energia verda i eficiència energètica."
+   },
+   {
+    "id": "ecp-0711",
+    "partido": "ecp",
+    "titular": "Aprovechar las obras en los centros como motor de innovación educativa",
+    "marca_actual": [],
+    "texto": "- Establir diàlegs amb la comunitat educativa de cada centre i aprofitar les obres de manteniment i/o de millora com a motors d’innovació educativa."
+   },
+   {
+    "id": "ecp-0716",
+    "partido": "ecp",
+    "titular": "Atención de 0 a 6 años pública, gratuita y de acceso universal",
+    "marca_actual": [],
+    "texto": "- Establirem que la titularitat, el finançament i la gestió d’equipaments i programes per atendre la franja de 0 a 6 anys siguin públics, gratuïts i d’accés universal, com a garantia de qualitat, equitat i accés lliure i gratuït, per a totes les famílies que ho demanin."
+   },
+   {
+    "id": "ecp-0738",
+    "partido": "ecp",
+    "titular": "Mejorar las condiciones del personal de apoyo, cocina y limpieza e integrarlo",
+    "marca_actual": [],
+    "texto": "- Dignificar i millorar les condicions laborals del suport educatiu, el personal de la cuina I neteja. Integració del mateix per deixar de dependre d’empreses privades amb afany de lucre"
+   },
+   {
+    "id": "ecp-0745",
+    "partido": "ecp",
+    "titular": "Plan contra el abandono y el fracaso escolar que elimine los recortes",
+    "marca_actual": [],
+    "texto": "- Crear un pla de lluita contra l’abandonament escolar prematur i un pla de xoc urgent contra el fracàs escolar i l’exclusió social, que ha de passar per l’eliminació immediata de totes les retallades aplicades a l’educació pública pels diferents governs centrals i autonòmics, per la dotació de personal especialitzat i de recursos necessaris per al suport a l’alumnat i per a la prevenció i atenció a la diversitat en tots els centres."
+   },
+   {
+    "id": "ecp-0846",
+    "partido": "ecp",
+    "titular": "Diversificar los equipamientos deportivos de los centros educativos",
+    "marca_actual": [],
+    "texto": "- Diversificar la tipologia d’equipaments esportius en els centres educatius."
+   },
+   {
+    "id": "ecp-0935",
+    "partido": "ecp",
+    "titular": "Planes de igualdad obligatorios en empresas de más de 50 personas y paridad",
+    "marca_actual": [],
+    "texto": "- Avançar en l’ampliació i millora de la Igualtat efectiva de Dones i Homes en els següents aspectes: obligatorietat dels plans d’igualtat en l’administració i en empreses amb plantilles de més de 50 persones, mesures per abordar el sostre de vidre i la paritat, creació de la figura professional d’agents d’igualtat, supressió dels concerts amb centres que segreguin per sexe i establir la paritat en els òrgans de representació escolar, entre d’altres."
+   },
+   {
+    "id": "ecp-0938",
+    "partido": "ecp",
+    "titular": "Plan de choque contra la precariedad laboral femenina",
+    "marca_actual": [],
+    "texto": "- Impulsar un pla de xoc contra la precarietat laboral femenina que inclogui la creació d’ocupació de qualitat i també l’eliminació de la discriminació laboral de les dones (bretxa salarial, segregació horitzontal i vertical, etc.)."
+   },
+   {
+    "id": "ecp-1025",
+    "partido": "ecp",
+    "titular": "Dignificar la figura de los becarios de FP y universidad y supervisar convenios",
+    "marca_actual": [],
+    "texto": "- Dignificar la figura dels treballadors becaris tant a FP com a universitat. Regularitzar l’activitat a través de la supervisió de convenis bilaterals i les tasques que es desenvolupen per evitar la segregació laboral i les dinàmiques fraudulentes."
+   },
+   {
+    "id": "ecp-1367",
+    "partido": "ecp",
+    "titular": "Aplicar los mismos criterios de admisión a todos los centros financiados con fondos públicos",
+    "marca_actual": [],
+    "texto": "- Reformar la Llei Orgànica d’Educació. Els centres educatius finançats amb fons públics s’han de regir pels mateixos criteris d’admissió per a tothom, sense discriminació i sota els principis de llibertat, igualtat, cientifisme i pluralitat."
+   },
+   {
+    "id": "compromis-0001",
+    "partido": "compromis",
+    "titular": "Aumentar la inversión educativa hasta el 7 % del PIB en la legislatura",
+    "marca_actual": [],
+    "texto": "1. Augment de la inversió educativa i transferències a les comunitats autònomes per al sistema educatiu amb l'objectiu d'arribar al 7% del PIB estatal en finalitzar la legislatura."
+   },
+   {
+    "id": "compromis-0004",
+    "partido": "compromis",
+    "titular": "Hacer la red concertada subsidiaria de la pública y no cederle suelo público",
+    "marca_actual": [
+     "subsidiaria"
+    ],
+    "texto": "4. Modificació de la normativa de concerts educatius perquè la xarxa concertada siga realment subsidiària de la pública. Prohibició de la cessió de sòl públic per a la construcció de centres educatius en mans privades."
+   },
+   {
+    "id": "eif-0019",
+    "partido": "eif",
+    "titular": "Revisar la dotación económica de Educación según las necesidades de las islas",
+    "marca_actual": [],
+    "texto": "- Revisió de les dotacions econòmiques de les competències d’Educació per tal de fer front a les noves infraestructures, a l’increment de població com a les característiques sociològiques específiques de les illes d’Eivissa i Formentera."
+   }
+  ]
+ },
+ {
+  "eje": "eje-sedicion-2023",
+  "pregunta": "¿Qué hacer con la reforma penal de 2022 sobre sedición y malversación?",
+  "posiciones": [
+   {
+    "id": "revertir",
+    "nombre": "Revertirla y recuperar el delito de sedición",
+    "apoyos": [
+     {
+      "id": "pp-0265",
+      "cita": "Recuperaremos el delito de sedición en el Código Penal, mejorando y actualizando su tipificación"
+     },
+     {
+      "id": "vox-0021",
+      "cita": "Reintroduciremos los delitos de referéndum ilegal, sedición, traición y malversación de caudales públicos"
+     }
+    ]
+   },
+   {
+    "id": "ajustar",
+    "nombre": "Reformar de nuevo malversación y desórdenes según la norma europea",
+    "apoyos": [
+     {
+      "id": "junts-0059",
+      "cita": "Cal proposar una reforma d’aquests delictes d’acord amb els estàndards europeus en matèria de corrupció"
+     }
+    ]
+   }
+  ],
+  "n": 40,
+  "palabras": 4267,
+  "candidatos": [
+   {
+    "id": "pp-0254",
+    "partido": "pp",
+    "titular": "Compromiso con una justicia independiente, moderna y sin injerencia de los partidos",
+    "marca_actual": [],
+    "texto": "El actual Gobierno ha atentado sistemáticamente contra la Justicia. Mientras el presidente trataba de asegurarse el control, sus socios han emprendido una campaña constante de desprestigio contra el poder judicial, según el manual populista de asalto a las instituciones.\n\nFrente al uso partidista de los instrumentos del Estado evidenciado por este Gobierno (indultos a los líderes del procés, eliminación del delito de sedición y reducción de las penas por malversación), desde el Partido Popular reiteramos nuestro compromiso firme con el respeto al principio de legalidad y de igualdad de los españoles ante ley.\n\nAsimismo trabajaremos para que los españoles dispongan de una justicia moderna que sea capaz de amparar sus derechos en un tiempo razonable. Una justicia libre todo tipo de injerencia de los partidos políticos y que solo responda a criterios de legalidad en sus decisiones."
+   },
+   {
+    "id": "pp-0265",
+    "partido": "pp",
+    "titular": "Recuperar el delito de sedición y regular la convocatoria de referendos no autorizados",
+    "marca_actual": [
+     "revertir"
+    ],
+    "texto": "219. **HOMOLOGAREMOS LA PROTECCIÓN DE LA CONSTITUCIÓN Y LA INTEGRIDAD TERRITORIAL DEL ESTADO A LOS PAÍSES DE NUESTRO ENTORNO.** Recuperaremos el delito de sedición en el Código Penal, mejorando y actualizando su tipificación, para castigar las formas más graves de deslealtad constitucional. Regularemos también otras conductas de deslealtad de las instituciones dirigidas a poner en peligro la paz y el orden constitucional, ya sea mediante la convocatoria de referendos o consultas no autorizadas o maquinaciones dirigidas a socavar el crédito de España en la comunidad internacional."
+   },
+   {
+    "id": "pp-0266",
+    "partido": "pp",
+    "titular": "Recuperar el delito de malversación anterior a la reforma de 2022",
+    "marca_actual": [
+     "revertir"
+    ],
+    "texto": "220. **RECUPERAREMOS LA MALVERSACIÓN** en su formulación anterior a la reforma de 2022, adecuando su definición y penas a los estándares europeos."
+   },
+   {
+    "id": "vox-0021",
+    "partido": "vox",
+    "titular": "Reintroducir los delitos de referéndum ilegal, sedición, traición y malversación",
+    "marca_actual": [
+     "revertir"
+    ],
+    "texto": "18. Reintroduciremos los delitos de referéndum ilegal, sedición, traición y malversación de caudales públicos, aumentando las penas conforme al principio de proporcionalidad al ser graves delitos contra España, su unidad y soberanía y el patrimonio de todos los españoles."
+   },
+   {
+    "id": "vox-0023",
+    "partido": "vox",
+    "titular": "Suspender la autonomía de las comunidades que atenten contra la unidad nacional",
+    "marca_actual": [],
+    "texto": "20. Suspenderemos inmediatamente la autonomía de aquellas comunidades cuyos gobiernos utilicen recursos e instrumentos del autogobierno regional para atentar contra la unidad de España."
+   },
+   {
+    "id": "vox-0033",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas: penas por ataques a la unidad nacional e ilegalizar partidos separatistas",
+    "marca_actual": [],
+    "texto": "Proposición de Ley Orgánica para exigir una respuesta penal contundente frente a los ataques contra la unidad nacional solicitando la modificación del Código Penal añadiendo la pena de pérdida de la nacionalidad española; incorporando los delitos contra la unidad de la Nación e incrementando las penas por los delitos de ultrajes a España (diciembre 2022).\n\nProposición de Ley Orgánica para ilegalizar a los partidos políticos separatistas y terroristas (enero 2020).\n\nPNL en Pleno para la tipificación del delito de convocatoria de referéndum ilegal (diciembre 2022).\n\nPNL en Comisión de Interior para la aplicación en Cataluña del artículo 155 de la Constitución por la dejación de la Generalidad (octubre 2022).\n\nVeto en el senado a la PL de sedición y malversación en oposición frontal a la reforma del Código Penal cuyo único objetivo es facilitar la perpetración en el futuro de nuevos Golpes de Estado, favorecer a los socios separatistas del PSOE y facilitar la corrupción de los socialistas y sus aliados (diciembre de 2022)."
+   },
+   {
+    "id": "vox-0221",
+    "partido": "vox",
+    "titular": "Elevar las penas por crímenes violentos en el Código Penal y del Menor",
+    "marca_actual": [],
+    "texto": "197. Fin de la impunidad y los machetazos en las calles: las fuerzas de seguridad y jueces contarán con los medios legales necesarios para detener y procesar a mayores y menores de edad violentos por la adquisición, tenencia o uso de armas blancas o de fuego prohibidas. Un nuevo Código Penal y Ley Penal del Menor elevarán las penas para los crímenes violentos perpetrados por bandas e individuos armados, así como para los delitos más graves (asesinatos, violaciones, pederastia, narcotráfico, sedición, terrorismo de carácter separatista e islamista)."
+   },
+   {
+    "id": "vox-0226",
+    "partido": "vox",
+    "titular": "Diagnóstico: rechazo del multiculturalismo y defensa de una inmigración legal y controlada",
+    "marca_actual": [],
+    "texto": "Pedro Sánchez y su gobierno han sido aliados y promotores de todas las políticas globalistas y del multiculturalismo que apuestan por la llegada desordenada de millones de inmigrantes ilegales. Las consecuencias no las han sufrido quienes han impuesto estas políticas desde sus despachos y mansiones con seguridad privada, sino las familias españolas que sufren la inseguridad y la degradación en sus barrios.\n\nAquellos inmigrantes que han llegado legalmente a España con la intención de trabajar, integrarse y contribuir al desarrollo de la nación que les acoge son también víctimas de esos políticos, asociaciones y organizaciones internacionales que están colaborando activamente con las mafias de tráfico de seres humanos, y que se lucran gracias al buenismo devastador de las élites.\n\nEspaña debe tomar inmediatamente las medidas necesarias para que nuestras ciudades no sigan el modelo de sociedades multiculturales que se ha demostrado fracasado en en países como Bélgica, Francia o Reino Unido, y que ya están sufriendo demasiadas ciudades y pueblos españoles. La inmigración debe ser legal, controlada, adaptada a las necesidades de España y con capacidad y voluntad de adaptación."
+   },
+   {
+    "id": "vox-0301",
+    "partido": "vox",
+    "titular": "Recuperar el delito de sedición y agravar el de malversación",
+    "marca_actual": [
+     "revertir"
+    ],
+    "texto": "268. Reformaremos el Código Penal para recuperar el delito de sedición y para agravar el tipo delictivo de la malversación de caudales públicos, que ha sido abaratado en la última reforma del Gobierno de Sánchez para favorecer a sus socios separatistas."
+   },
+   {
+    "id": "vox-0302",
+    "partido": "vox",
+    "titular": "Prohibir los indultos por corrupción política o delitos contra la integridad territorial",
+    "marca_actual": [],
+    "texto": "269. Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial para así evitar que presidentes como Sánchez puedan beneficiar a separatistas por interés propio, conformando alianzas que amenazan la unidad y la soberanía de España."
+   },
+   {
+    "id": "vox-0317",
+    "partido": "vox",
+    "titular": "Recurso de inconstitucionalidad contra la derogación del delito de sedición",
+    "marca_actual": [
+     "revertir"
+    ],
+    "texto": "Recurso de inconstitucionalidad de VOX contra la Ley Orgánica 14/2022, de 22 de diciembre, por la que se procedió a la derogación del delito de sedición y al abaratamiento del delito de malversación de caudales públicos (marzo 2023)."
+   },
+   {
+    "id": "vox-0321",
+    "partido": "vox",
+    "titular": "Reformar la euroorden y asegurar el respeto a las sentencias españolas",
+    "marca_actual": [],
+    "texto": "285. Impulsaremos la recuperación de la soberanía nacional en la aplicación de las sentencias de nuestros tribunales. Aseguraremos el respeto a las decisiones de los jueces españoles e impulsaremos la reforma de la euroorden para eliminar la posibilidad de que individuos con causas penales pendientes en España se beneficien del amparo de organismos europeos, como ha sucedido hasta ahora."
+   },
+   {
+    "id": "erc-0004",
+    "partido": "erc",
+    "titular": "Llamamiento a defender Cataluña y plantar cara a la extrema derecha",
+    "marca_actual": [],
+    "texto": "Ens trobem en un moment crucial de la nostra història: l’extrema dreta ocupa posicions de poder a les institucions dels Països Catalans, com al País Valencià i les Illes Balears, i posa en risc tot allò que som. Hi hem de plantar cara. En aquestes eleccions ens ho juguem tot: la convivència, l’autogovern i les llibertats més bàsiques. Primer aniran contra tot allò que Esquerra Republicana ha ajudat a conquerir: la sortida dels presos i les preses de la presó, la reforma del codi penal per suprimir la sedició o la llei d’habitatge. Però després aniran a suprimir el model de societat catalana: la llengua, la cultura, l’escola o els drets de les dones.\n\nCal defensar Catalunya i els homes i les dones d’Esquerra Republicana són els qui millor sabem fer-ho. Portem 92 anys i seguirem fent-ho. Esquerra Republicana defensem Catalunya sempre i a tot arreu. Defensem la llibertat nacional dels Països Catalans, treballem per la independència de Catalunya i a la vegada per ampliar drets, per garantir unes condicions de vida dignes a la ciutadania del nostre país. Defensar Catalunya és el que hem fet aquests 4 anys al Congrés i al Senat, gràcies a la fortalesa que la ciutadania de Catalunya ens ha donat i que ens ha fet decisius per complir els nostres compromisos."
+   },
+   {
+    "id": "erc-0005",
+    "partido": "erc",
+    "titular": "Balance: libertad de los presos, supresión de la sedición y diálogo con el Estado",
+    "marca_actual": [],
+    "texto": "Ens vam comprometre a treballar per la llibertat dels presos polítics i ells i elles estan ara en llibertat. Ens vam conjurar a treballar per l’amnistia, i hem aconseguit eliminar el delicte de sedició del codi penal, 200 anys després de la seva creació, per afavorir a totes les persones represaliades i als moviments socials, i per generar millor condicions per quan ho tornem a fer. Tenim com a objectiu l’autodeterminació i la independència i hem aconseguit que l’Estat espanyol assumeixi, per primer cop, que existeix un conflicte polític entre Catalunya i l’Estat. Ens deien que era impossible, però hem aconseguit fer seure el govern de l’Estat per parlar sobre l’autodeterminació de Catalunya."
+   },
+   {
+    "id": "erc-0009",
+    "partido": "erc",
+    "titular": "Amnistía para combatir la estrategia represiva del Estado y garantizar los derechos civiles",
+    "marca_actual": [],
+    "texto": "2. **Amnistia per combatre l’estratègia repressiva de l’Estat** i defensar i garantir **tots els drets civils i polítics.** Cal posar fi definitivament a un seguit de pràctiques repressives i de criminalització mediàtica que afecten principalment els i les independentistes, però que toquen igualment sectors ben diversos de la societat –rapers, tuitaires, periodistes, líders d’entitats civils, etc-."
+   },
+   {
+    "id": "erc-0023",
+    "partido": "erc",
+    "titular": "Balance de la legislatura: indultos y fin de la sedición, pasos insuficientes",
+    "marca_actual": [],
+    "texto": "Aquesta última legislatura s’han fet passos importants en aquest camí, en el reconeixement per part de l’estat de l’existència del conflicte polític, en l’articulació d’una via democràtica i negociadora per canalitzar una solució que ha fet avançar especialment en matèria antirepressiva a través dels indults i la reforma del codi penal i l’eliminació del delicte de sedició. Però no son suficients. Volem anar molt més enllà."
+   },
+   {
+    "id": "erc-0073",
+    "partido": "erc",
+    "titular": "Denuncia de la represión y persecución política tras el referéndum del 1-O",
+    "marca_actual": [],
+    "texto": "La resposta de l’Estat al referèndum de l’1O va ser a través de la repressió política: aplicació de l’article 155 de la Constitució per limitar les institucions pròpies catalanes, la persecució política en forma de presó, exili i una corrua de causes judicials obertes contra persones del moviment independentista, i fins i tot persecució econòmica. Aquí cal afegir-hi vulneració sistemàtica de drets fonamentals en tots els processos amb la voluntat d’utilitzar la repressió com una eina per atemorir i fer desistir del projecte d’independència.\n\nUna persecució política que s’ha perpetuat (encara avui hi ha causes judicials pendents) i que s’ha ampliat amb situacions d’espionatge il·legal a través del CatalanGate o el cas Pegasus. Un _modus operandi_ , que necessita de la col·laboració dels diferents estaments de l’Estat, des de l’àmbit polític, policial, judicial i mediàtic.\n\nNo és una actuació només dirigida contra l’independentisme. La història de l’Estat espanyol és també la història de persecució contra la dissidència, de limitació i vulneració de la llibertat d’expressió, a partir de la qual n’han estat damnificats artistes, periodistes, cantants i rapers, que han vist com se’ls aplicava una persecució impròpia d’estat amb uns estàndards de baixa qualitat democràtica."
+   },
+   {
+    "id": "erc-0074",
+    "partido": "erc",
+    "titular": "Pronunciamientos internacionales sobre los líderes independentistas y el caso Pegasus",
+    "marca_actual": [],
+    "texto": "Justament això és el que han anat denunciant i identificant diversos organismes a nivell europeu i internacional que s’han pronunciat amb preocupació sobre el comportament de l’Estat espanyol. És el cas de l’Assemblea de Parlamentaris del Consell d’Europa que a través de l’Informe Cilevics admetia que els líders independentistes eren presos polítics, i convidava l’Estat a reformar el Codi Penal. El cas també de la secretària general del Consell d’Europa que va determinar que la defensa pacífica de la independència no pot ser perseguida penalment, perquè està emparada pel dret a la llibertat d'expressió.\n\nTambé és el cas de la resolució que tres relators de Nacions Unides van emetre en la qual reconeixien les vulneracions de drets fonamentals en l’espionatge de Pegasus a l’independentisme català. O el fet que l’Alt Comissionat de Drets Humans de Nacions Unides també urgeixi l’Estat espanyol a investigar el Catalangate i a aturar la vulneració de drets fonamentals contra l’independentisme."
+   },
+   {
+    "id": "erc-0075",
+    "partido": "erc",
+    "titular": "Balance de la desjudicialización: indultos y eliminación del delito de sedición",
+    "marca_actual": [],
+    "texto": "És cert que, aquesta pressió internacional i sobretot la força i influència d’Esquerra Republicana per fer seure el Govern de l’Estat espanyol, han permès començar a recórrer el camí de la desjudicialització i la fi de la repressió. Hem aconseguit els indults dels presos i les preses polítiques i l’eliminació del delicte de sedició per combatre la repressió política i defensar la democràcia i el dret a decidir lliurement el futur."
+   },
+   {
+    "id": "erc-0077",
+    "partido": "erc",
+    "titular": "Impulsar una ley de amnistía para acabar con la represión contra el independentismo",
+    "marca_actual": [],
+    "texto": "- Impuls d’una llei d’Amnistia, per acabar amb tota la repressió política contra l’independentisme"
+   },
+   {
+    "id": "erc-0121",
+    "partido": "erc",
+    "titular": "Volver a impulsar una comisión de investigación sobre las cloacas del Estado",
+    "marca_actual": [],
+    "texto": "- Tornar a impulsar una Comissió d'Investigació sobre les clavegueres de l'Estat per tal de demostrar l'actuació antidemocràtica de l'Estat, usant tots els seus poders i eines al seu abast per tal d'intentar enfonsar els adversaris polítics, en especial, l'independentisme, per tal que se'n derivin les responsabilitats individuals, institucionals i col·lectives corresponents i proposant les mesures per erradicar-les."
+   },
+   {
+    "id": "erc-0157",
+    "partido": "erc",
+    "titular": "Balance de la comisión de investigación sobre la Operación Cataluña",
+    "marca_actual": [],
+    "texto": "Més recentment, es va constituir una altra comissió d’investigació a fi i a efecte d’esclarir la implicació de diversos comandaments policials i responsables polítics en la denominada “Operació Catalunya”, en especial per la derivada que es feu pública un temps ençà que vinculava aquestes irregularitats destinades a calumniar i perseguir líders independentistes catalans amb una intromissió a la sobirania del Principat d’Andorra i que, presumptament, va acabar causant el tancament d’una de les principals entitats bancàries del país. Aquest afer està judicialitzat fins al punt que, des d’Andorra, s’ha imputat a l’expresident del govern espanyol Mariano Rajoy. La dissolució prematura de les Corts espanyoles no ha permès finalitzar els treballs d’aquesta comissió."
+   },
+   {
+    "id": "junts-0011",
+    "partido": "junts",
+    "titular": "Antecedentes: vulneración de derechos del movimiento independentista desde 2017",
+    "marca_actual": [],
+    "texto": "La vulneració dels drets fonamentals dels qui formem part del moviment independentista i, especialment, dels seus representants, ha estat una constant, sobretot des del setembre del 2017 i l’1 d’octubre, quan la Policia Nacional i la Guàrdia Civil van reprimir, amb una violència desproporcionada, la decisió de més de dos milions de catalans d’anar a les urnes.\n\nPosteriorment, s’han vulnerat drets fonamentals amb l’aplicació de l’art. 155; la detenció i condemna de líders civils independentistes; la detenció i exili del Govern de la Generalitat; la presó preventiva durant dos anys; el judici del procés amb denegació de nombroses proves i testimonis durant la vista judicial; la comprovada i reconeguda guerra bruta de les clavegueres de l’Estat, conduïda des del CNI i des del mateix Ministeri de l’Interior; la suspensió dels diputats i senadors electes, amb la consegüent vulneració del dret a ser representats, aplicada a tots els que els vàrem votar; les detencions i l’enjudiciament d’independentistes, a als quals s’acusa de terrorisme, i, més recentment, l’espionatge massiu amb sistemes com Pegasus en el Catalan Gate. I, tot això, en uns anys en què l’independentisme ha demostrat, reiteradament, que és un moviment pacífic i democràtic."
+   },
+   {
+    "id": "junts-0012",
+    "partido": "junts",
+    "titular": "Acabar con la vulneración de derechos fundamentales en relación con el independentismo",
+    "marca_actual": [],
+    "texto": "No es pot admetre que l’Estat i els seus aparells normalitzin la vulneració de drets fonamentals quan es tracta de combatre l’independentisme. Això és absolutament incompatible amb la realitat d’una democràcia sòlida i consolidada.\n\nPerò, al mateix temps, aquesta actuació de l’Estat ofereix la possibilitat d’enfortir el cas dels catalans davant la comunitat internacional, i posar en evidència les mancances democràtiques, en matèria de drets i llibertats, davant la comunitat internacional.\n\nÉs per això que el primer dels compromisos a assumir en la legislatura vinent ha de ser acabar amb la vulneració de drets fonamentals a l’Estat espanyol i, molt concretament, amb relació a l’independentisme, i, en el cas que això no s’assoleixi, deixar constància de la nul·la voluntat de l’Estat espanyol de respectar el seu propi dret i el dret internacional i de la Unió Europea en matèria de drets i llibertats."
+   },
+   {
+    "id": "junts-0013",
+    "partido": "junts",
+    "titular": "El conflicto con el Estado es político y exige diálogo y urnas",
+    "marca_actual": [],
+    "texto": "És un fet que, a Catalunya, no hi ha hagut ni rebel·lions ni sedicions ni terrorisme, el que hi ha, a Catalunya, és un conflicte polític amb l’Estat espanyol i un profund debat sobre el seu futur. L’1 d’octubre, una part molt important dels catalans es va pronunciar massivament per l’autogovern i l’aparell de l’Estat va respondre amb repressió i vulneració de drets fonamentals. En democràcia, aquest no és el camí; el respecte dels drets fonamentals, el debat, el diàleg i les urnes són els únics que ens poden donar resposta al conflicte entre Catalunya i Espanya, en benefici de Catalunya i d’Espanya."
+   },
+   {
+    "id": "junts-0014",
+    "partido": "junts",
+    "titular": "Plantar cara a la represión y buscar el reconocimiento internacional del conflicto",
+    "marca_actual": [],
+    "texto": "L’Estat espanyol ha conculcat els drets i les llibertats fonamentals dels catalans i ho ha fet de forma sistemàtica i estratègica. La seva debilitat estructural l’ha abocat a haver de desmantellar el seu propi estat de dret per combatre unes idees legítimes, defensades pacíficament. L’empresonament i exili del Govern de Catalunya i dels dirigents de les entitats amb qui es va fer possible l’1-O; l’espionatge; les retallades a la llibertat d’expressió, al dret de manifestació o al dret de representació política; les causes judicials obertes contra la dissidència política i el lawfare; les detencions irregulars, etc., formen part, malauradament, d’una quotidianitat absolutament incompatible amb els paràmetres propis de democràcies europees consolidades. I això no solament interpel·la els independentistes, ha d’interpel·lar tots els demòcrates i ha de generar una estratègia per plantar cara a aquesta repressió i, si és el cas, treure’n un resultat positiu, que enforteixi el cas dels catalans i faciliti el reconeixement internacional del conflicte a l’escenari internacional i, molt concretament, a Europa."
+   },
+   {
+    "id": "junts-0016",
+    "partido": "junts",
+    "titular": "El exilio como base de la internacionalización del caso catalán",
+    "marca_actual": [],
+    "texto": "Per altra banda, l’exili encapçalat pel president Puigdemont ha demostrat, dia rere dia, que el problema dels catalans amb l’Estat espanyol no és amb un jutge o amb una jerarquia judicial, sinó amb tot un entramat polític, judicial, mediàtic, judicial i policial, que té com a únic objectiu la venjança contra l’independentisme català i que està disposat a avantposar la unitat d’Espanya a qualsevol dret. Les sentències judicials a Bèlgica, Alemanya, Escòcia, Itàlia o Luxemburg, fins i tot la sentència més recent, del 5 de juliol de 2023, que desestima la demanda del Molt Honorable President Puigdemont i dels consellers Comín i Ponsatí sobre la seva immunitat com a europarlamentaris, posen de manifest l’autoritarisme de l’Estat espanyol i l’atac als drets i a les llibertats fonamentals dels darrers anys, i són una de les bases sobre la qual cal continuar construint la internacionalització del cas català. La lluita i la persistència de l’exili són, doncs, part nuclear d’allò que és Junts per Catalunya."
+   },
+   {
+    "id": "junts-0018",
+    "partido": "junts",
+    "titular": "Confrontar al Estado con los estándares europeos y buscar el reconocimiento internacional",
+    "marca_actual": [],
+    "texto": "Per això, cada vegada, no només denunciem els incompliments de l’Estat espanyol, sinó que també el posem davant la disjuntiva d’adequar-se, amb propostes de reforma, als estàndards de l’estat de dret europeu; i es nega a ferho. Estem actuant de forma coordinada en la lluita pels drets i llibertats del nostre poble del president Puigdemont i de l’exili. Les Corts Generals espanyoles són claus per a l’acumulació d’evidències que constitueixin un grup objectivament identificable; un pas necessari en el camí del reconeixement polític i jurídic internacional de la nació catalana com a subjecte polític amb dret a exercir l’autodeterminació.\n\nLa confrontació amb l’Estat espanyol no es guanya negociant-hi, a la baixa, pressupostos i lleis que, després, a sobre, no compleixen. Aquesta estratègia no fa sinó alimentar el fals relat de la desjudicialització i el retrobament; amagar el conflicte polític nacional, i dificultar la lluita contra la persecució mediàtica, policial i judicial de l’independentisme, que tots els governs espanyols, siguin del color que siguin, duen a terme.\n\nLa confrontació amb l’Estat espanyol, amb la seva injustícia, corrupció i dictadura de les togues, es guanya posant-lo davant del mirall dels estàndards de dret internacionals i, molt particularment, davant dels estàndards de l’estat de dret europeu."
+   },
+   {
+    "id": "junts-0052",
+    "partido": "junts",
+    "titular": "Continuar e intensificar la iniciativa por derechos y libertades en las Cortes",
+    "marca_actual": [],
+    "texto": "En matèria de drets i llibertats, cal prendre la iniciativa. Aquesta línia d’actuació complementària de la lluita pels drets i llibertats del president Puigdemont i de l’exili, ja es va executar durant la passada legislatura a les Corts Generals en els àmbits materials de justícia, constitucional, interior, exterior i Unió Europea. En la legislatura vinent cal continuar-la i intensificar-la. Per això cal:"
+   },
+   {
+    "id": "junts-0053",
+    "partido": "junts",
+    "titular": "Denunciar la represión judicial y el uso ilegal de los instrumentos del Estado",
+    "marca_actual": [],
+    "texto": "- Denunciar la repressió judicial atiada des de la cúpula judicial amb la col·laboració de tots els ressorts de l’Estat i que es manifesta en l’ús il·legal de tots els instruments de què disposa: euroordres, inhabilitacions, tribunals ordinaris, Tribunal Constitucional, Tribunal de Comptes, Junta Electoral Central, etc."
+   },
+   {
+    "id": "junts-0054",
+    "partido": "junts",
+    "titular": "Denunciar la parcialidad y la politización de la justicia y la fiscalía",
+    "marca_actual": [],
+    "texto": "- Denunciar la parcialitat i la politització de la justícia i la fiscalia espanyoles, que resten ancorades en una dreta franquista que redueix la Constitució a la unitat d’Espanya; i no se n’amaguen, sinó que intervenen constantment en política modificant el contingut de les lleis (com hem vist en la reforma de la malversació i dels desordres públics) o, directament, suspenent i inhabilitant, mitjançant estratègies de lawfare, representants polítics dissidents (independentistes i no independentistes), i fins i tot incidint en el mateix funcionament dels parlaments (tant a Catalunya com, més recentment, a les mateixes Corts espanyoles)."
+   },
+   {
+    "id": "junts-0055",
+    "partido": "junts",
+    "titular": "Denunciar que España incumple resoluciones internacionales sobre presos políticos y Pegasus",
+    "marca_actual": [],
+    "texto": "- Continuar denunciant sistemàticament amb preguntes orals i escrites, en les compareixences dels mandataris europeus i dels ministres i autoritats espanyoles, l’incompliment per part de l’Estat espanyol de les resolucions dels diferents organismes internacionals i de la Unió Europea, entre d’altres:\n - Les recomanacions de l’Assemblea Parlamentària del Consell d’Europa (informe Cilevic) per acabar amb la persecució de polítics per la seva ideologia.\n - Les resolucions de l’ONU sobre la detenció il·legal dels presos polítics i la suspensió de representants polítics. La resolució del juliol passat amb relació als diputats i senadors convertits en presos polítics (Junqueras, Rull, Turull, Sánchez, Romeva) i la resolució del mes d’abril passat amb relació al president a l’exili Carles Puigdemont.\n - Els informes i resolucions del Parlament Europeu i del Consell d’Europa sobre l’escàndol d’espionatge massiu contra l’independentisme dut a terme per raons polítiques i ideològiques amb el sistema Pegasus.\n - L’incompliment sistemàtic (61 %) de les sentències del Tribunal Europeu dels Drets Humans."
+   },
+   {
+    "id": "junts-0057",
+    "partido": "junts",
+    "titular": "Presentar reformas para evidenciar que el Estado rechaza los estándares internacionales",
+    "marca_actual": [],
+    "texto": "No podem quedar-nos en la denúncia, cal passar també a l’ofensiva per posar l’Estat a la defensiva.\n\nL’objectiu és aconseguir que el mateix Estat certifiqui la manca de voluntat, governi qui governi, d’adequar-se als estàndards jurídics internacionals i d’estat de dret europeu.\n\nI en això, tant és el partit que governi. No hi ha ni dretes ni esquerres. El Partit Popular, concretament l’any 2015, va aprovar una sèrie de lleis molt restrictives pel que fa a drets i llibertats (la Llei mordassa, la reforma penal, la llei del Tribunal Constitucional, etc.); i el PSOE, durant els cinc anys que ha estat governant, ni ha revertit aquestes lleis ni ha impulsat cap reforma institucional que defensi els drets i llibertats, simplement les ha legitimat i, en alguns casos, ha ampliat, fins i tot, el perímetre repressiu.\n\nPer això no podem limitar-nos a reaccionar davant l’actuació de l’Estat, cal passar a l’ofensiva i presentar iniciatives de reforma del dret i de les institucions bàsiques del Regne d’Espanya per adequar-les al dret internacional i de la Unió Europea. És necessari dur a terme aquesta actuació propositiva, no tant per aconseguir la reforma d’aquestes institucions, que s’ha demostrat objectivament que és impossible, sinó per certificar, davant la comunitat internacional, la negativa de l’Estat als estàndards de dret internacionals i europeus."
+   },
+   {
+    "id": "junts-0058",
+    "partido": "junts",
+    "titular": "Presentar iniciativas legislativas para mostrar un trato discriminatorio del Estado",
+    "marca_actual": [],
+    "texto": "Aquesta acció es concretarà en propostes, per via d’iniciatives legislatives i no legislatives, davant les quals les formacions polítiques de tot l’Estat s’hauran de posicionar. El resultat final d’aquests posicionaments, previsiblement contrari als estàndards de dret internacionals i europeus, podrà ser utilitzat per justificar l’existència d’un grup objectivament identificable que rep un tracte discriminatori de l’Estat. Alguns exemples d’aquesta acció serien:"
+   },
+   {
+    "id": "junts-0059",
+    "partido": "junts",
+    "titular": "Reformar malversación y desórdenes públicos según los estándares europeos",
+    "marca_actual": [
+     "ajustar"
+    ],
+    "texto": "- Reforma de la reforma dels delictes de malversació i sedició. El Govern espanyol i ERC van acordar la derogació del delicte de sedició a canvi d’una reformulació dels delictes de malversació i desordres públics, allunyada dels paràmetres europeus i internacionals. Al marge de les valoracions polítiques de l’acord (el malbaratament de la legitimitat de l’1-O a canvi d’unes solucions penals individuals que ni tan sols s’han assolit), gràcies a la mala tècnica legislativa de la reforma, la judicatura espanyola, pel que fa a l’aplicació dels delictes de malversació i de desordres públics, continua perseguint la dissidència política, acusantla de malversació i de reprimir el dret de protesta per la via dels desordres públics. Cal proposar una reforma d’aquests delictes d’acord amb els estàndards europeus en matèria de corrupció (delicte de malversació) i d’ordre públic (delicte de desordres públics)."
+   },
+   {
+    "id": "junts-0063",
+    "partido": "junts",
+    "titular": "Conseguir la amnistía para todos los represaliados y represaliadas",
+    "marca_actual": [],
+    "texto": "- Llei d’amnistia. D’acord amb el mandat del Parlament de Catalunya, la resolució del conflicte amb Espanya implica aconseguir l’amnistia per a tots els represaliats i represaliades. No obstant això, el Govern espanyol s’ha escudat en la suposada inconstitucionalitat de l’amnistia, declarada per la Mesa del Congrés dels Diputats, per impedir fins i tot el debat d’aquesta demanda massiva de la societat catalana."
+   },
+   {
+    "id": "junts-0067",
+    "partido": "junts",
+    "titular": "Derogar el artículo 384 bis que suspende a cargos electos sin sentencia",
+    "marca_actual": [],
+    "texto": "- Article 384bis LECRIM. En la passada legislatura es va presentar una proposició de llei per derogar l’article que permet suspendre els representants polítics mitjançant la simple acusació (sense sentència) de terrorisme o rebel·lió. L’ONU, de forma reiterada (amb relació als presos polítics i, més recentment, al president Puigdemont), ha resolt que vulnera el dret de participació política. Cal tornar a plantejar la derogació d’aquest article i, davant la previsible negativa, portar la posició de l’Estat espanyol davant dels organismes internacionals i europeus."
+   },
+   {
+    "id": "junts-0068",
+    "partido": "junts",
+    "titular": "Derogar la inelegibilidad sobrevenida de cargos electos sin sentencia firme",
+    "marca_actual": [],
+    "texto": "- Derogació de la inelegibilitat sobrevinguda . De conformitat amb el dictamen de la Comissió de Drets Humans de l’ONU, de 30 d’agost de 2022, cal derogar els articles que permeten la inelegibilitat sobrevinguda de representants electes sense sentència ferma (article 6.2 apartat b i 6.4 de la Llei reguladora del règim electoral). Aquests articles que, fins al 2017, només havien tingut aplicació en el context de la lluita contra el terrorisme, preveuen la inelegibilitat dels condemnats per sentència (encara que no sigui ferma) per delictes de rebel·lió o terrorisme, però també de l’Administració pública o de les institucions de l’Estat. La JEC, amb el concurs de la judicatura espanyola, els ha utilitzat sistemàticament com a mecanisme de repressió política, aplicant una inexistent «inelegibilitat sobrevinguda» a càrrecs electes, amb una clara vulneració dels drets polítics dels electors dels electes, del principi de sobirania parlamentària i del principi de presumpció d’innocència. Cal, per tant, derogar aquest article que permet deixar sense efecte el resultat de les urnes amb una condemna penal no ferma."
+   },
+   {
+    "id": "junts-0092",
+    "partido": "junts",
+    "titular": "Exigir que no se usen recursos para justificar el encarcelamiento y el exilio",
+    "marca_actual": [],
+    "texto": "- Continuarem exigint al Govern espanyol que aturi l’ús de recursos per justificar l’empresonament i l’exili de líders polítics, socials i independentistes, i per desprestigiar les institucions internacionals que han aprovat dictàmens i sentències favorables als drets civils i polítics del nostre poble."
+   },
+   {
+    "id": "ecp-1162",
+    "partido": "ecp",
+    "titular": "Balance: indultos y fin del delito de sedición en la legislatura pasada",
+    "marca_actual": [],
+    "texto": "És ben cert que la passada legislatura i especialment després de l’entrada d’En Comú Podem i Unides Podem al govern de coalició s’han assentat les bases per continuar avançant en la resolució d’aquest conflicte. El 2019 En Comú Podem ens vàrem presentar a les eleccions generals amb el triple objectiu de fer possibles propostes per avançar en la Llibertat, el Diàleg i les Solucions.\n\nGràcies a la tasca dels Comuns liderats per Jaume Asens, van arribar els indults dels dirigents independentistes i temps després la reforma del Codi Penal per acabar amb el delicte de sedició. Cal recordar que, tant des del Partit Socialista com des de les forces independentistes, reiteradament es van negar tant els indults com la reforma del Codi Penal, propostes reivindicades i plantejades durant els darrers quatre anys per En Comú Podem i que fins i tot van ser ridiculitzades en diverses ocasions. És evident que queda camí per recórrer per tancar l’etapa de la judicialització, però també és evident que lluny de lectures interessades hem avançat en la bona direcció."
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+# ecp-0171: «aturar la caiguda» es detenerla; «frenar» puede leerse como solo moderarla
+@@@ ecp-0171
+@t
+La reactivación de la economía necesitaba detener la caída de los salarios y que estos recuperasen su capacidad adquisitiva, de manera que la participación de la masa salarial en la renta se estabilizase, primero, y recuperase lo perdido en los años de crisis. El gasto de la población asalariada es uno de los factores (junto con la mejora de las prestaciones de paro y el gasto en servicios públicos) que ha permitido aumentar la demanda interna y contribuir no poco a generar empleo estable y de calidad, demostrando así que otra política era posible y ofrecía mejores resultados que los recortes salariales de los años precedentes.
+
+A pesar de las subidas anuales del SMI, hasta situarlo en los 1080€ actuales, en cumplimiento de la Carta Social Europea, las ganancias empresariales no han dejado de crecer, de la mano del incremento en la inflación, menor que en el resto de la UE, pero, aun así, insostenible para los trabajadores y trabajadoras, a quienes se les están traspasando los costes del escenario bélico, y haciendo necesaria una reversión de este proceso por motivos de justicia social.
+
+Para revertir la situación nos comprometemos a:

@@ -1,0 +1,2360 @@
+[
+ {
+  "id": "psoe-1623",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque VII: La España europea abierta al mundo",
+   "Defensa",
+   "Nuestro Ejército: la columna vertebral de nuestras Fuerzas Armadas."
+  ],
+  "texto": "La columna vertebral de nuestras Fuerzas Armadas son nuestras y nuestros: oficiales, suboficiales, tropa y marinería. Son ellos y ellas, con su profesionalidad, esfuerzo y devoción de servicio los que hacen posible que tengamos unas Fuerzas Armadas profesionales y ejemplares, no sólo para nuestros compatriotas, sino también para nuestros socios. Hemos de sentirnos orgullos de los hombres y mujeres que componen y trabajan en nuestras Fuerzas Armadas.\n\nEs por eso por lo que las y los socialistas hemos trabajado en el desarrollo de una política de personal que atienda la moral, calidad de vida, formación y adiestramiento de los miembros de los Ejércitos y de la Armada. Los hombres y mujeres que integran las Fuerzas Armadas constituyen el núcleo de esta institución esencial para garantizar la seguridad y con ella los derechos, libertades y bienestar que nuestra sociedad disfruta."
+ },
+ {
+  "id": "psoe-1624",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque VII: La España europea abierta al mundo",
+   "Defensa",
+   "Nuestro Ejército: la columna vertebral de nuestras Fuerzas Armadas."
+  ],
+  "texto": "- Continuaremos con la ejecución de las medidas aprobadas por la Subcomisión para el estudio del régimen profesional de los militares de tropa y marinería de las Fuerzas Armadas, facilitando salidas profesionales a los militares profesionales de tropa y marinería, al tiempo que revisamos la eficacia de las medidas tomadas."
+ },
+ {
+  "id": "psoe-1625",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque VII: La España europea abierta al mundo",
+   "Defensa",
+   "Nuestro Ejército: la columna vertebral de nuestras Fuerzas Armadas."
+  ],
+  "texto": "- Continuaremos profundizando en la implementación de medidas de conciliación familiar en las Fuerzas Armadas."
+ },
+ {
+  "id": "psoe-1626",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque VII: La España europea abierta al mundo",
+   "Defensa",
+   "Nuestro Ejército: la columna vertebral de nuestras Fuerzas Armadas."
+  ],
+  "texto": "- Proseguiremos con el programa de mejora de las condiciones de vida en instalaciones de las Fuerzas Armadas."
+ },
+ {
+  "id": "vox-0001",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles"
+  ],
+  "texto": "Pedro Sánchez será recordado como el presidente que fue duro e implacable con los españoles honrados y blando con los delincuentes, los enemigos de España y las élites extranjeras. Sus concesiones al separatismo y su apuesta por la España multinivel sólo ha beneficiado a las élites autonómicas y han permitido la consolidación de un modelo injusto que lastra la prosperidad y el bienestar de los españoles.\n\nLejos de acercar las administraciones a los ciudadanos, el estado autonómico sólo ha servido para imponer nuevos centralismos que pretenden una homogeneización artificial y que atentan contra rica diversidad de España y su pluralidad provincial, levantar barreras artificiales entre españoles e imponer un caos administrativo contrario a la solidaridad entre personas y territorios.\n\nSus ansias de poder y la complicidad del consenso partitocrático han permitido la entrada de agendas importadas que promueven ideologías disolventes que atentan contra el sentido común y que sólo pretenden deteriorar los vínculos entre españoles dividiéndonos y enfrentándonos."
+ },
+ {
+  "id": "vox-0002",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "1. Promoveremos un estado unitario administrativamente descentralizado que sea capaz de promover la igualdad y la solidaridad entre todos los españoles independientemente del lugar de España en el que residan. La descentralización política desarrollada por el estado autonómico, lejos de acercar las administraciones a los ciudadanos, ha creado nuevos centralismos que han usado su capacidad para legislar siempre en beneficio de las élites autonómicas y en perjuicio de los españoles."
+ },
+ {
+  "id": "vox-0003",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "2. Mientras logramos ese objetivo, proponemos la devolución inmediata al Estado de las competencias en Educación, Sanidad, Seguridad y Justicia. Limitaremos en todo lo posible la capacidad legislativa autonómica para terminar con 17 sistemas normativos distintos y pondremos en marcha todas las medidas necesarias para garantizar la igualdad y los derechos de todos los españoles."
+ },
+ {
+  "id": "vox-0004",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "3. Trabajaremos en todos los ámbitos para acabar con las fronteras artificiales creadas por las comunidades autónomas que además de atentar contra los derechos de los españoles, impiden el desarrollo social y económico de nuestra nación. Acometeremos la unificación de procesos y la interoperabilidad de procedimientos con el fin de garantizar un óptimo funcionamiento de los servicios públicos con leyes de ordenación y coordinación e impulsando la Alta Inspección del Estado."
+ },
+ {
+  "id": "vox-0005",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "4. Suprimiremos todos los privilegios legales y fiscales amparados en supuestos “derechos históricos” que provocan la desigualdad entre territorios. VOX respeta y defiende los Fueros de carácter civil en su vertiente privada (familia, matrimonio, sucesiones), que han sido desnaturalizados y degenerados en un sistema injusto de privilegios y ventajas fiscales, de carácter público financiero y tributario."
+ },
+ {
+  "id": "vox-0006",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "5. Garantizaremos el uso del español en todo el territorio nacional. Suprimiremos cualquier forma de discriminación entre los españoles por razón de la lengua y acabaremos con el apartheid lingüístico que crea españoles de primera y de segunda categoría. La rica diversidad de España, su pluralidad provincial y comarcal, están amenazadas por un estado autonómico que trata de crear falsas identidades que nos dividen y enfrentan tratando de homogeneizar territorios artificialmente. Uno de los mayores tesoros culturales de nuestra patria son las distintas lenguas que se hablan en sus regiones y provincias, y que han sido usadas torticeramente por el separatismo como elemento segregador para crear barreras entre españoles."
+ },
+ {
+  "id": "vox-0007",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "6. Recuperaremos la vitalidad y autonomía de los municipios. Para ello, se les debe liberar de la ineficiente estructura autonómica y del ejercicio de competencias innecesarias para que se concentre toda su fuerza en promover lugares seguros de convivencia entre vecinos, creación de empleo e iniciativas vecinales."
+ },
+ {
+  "id": "vox-0008",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "7. Exigiremos que todas las Administraciones Públicas, de cualquier nivel territorial, presten atención presencial, sin cita previa y, al menos, en español."
+ },
+ {
+  "id": "vox-0009",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "8. Señalizaremos, al menos en español, todas las carreteras y vías urbanas del territorio nacional."
+ },
+ {
+  "id": "vox-0010",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "9. Supresión progresiva – mediante reducción de competencias y efectivos – de las policías autonómicas e incorporación de sus miembros a los cuerpos nacionales. Hasta que se haga efectiva, se garantizará la equiparación salarial real entre el Cuerpo Nacional de Policía, Guardia Civil y policías autonómicas."
+ },
+ {
+  "id": "vox-0011",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "10. Promoveremos una Ley que proteja a todas las posibles víctimas de violencia en el ámbito doméstico, aumentaremos las penas a violadores y agresores sexuales, y reforzaremos las medidas contra la pedofilia y la pornografía infantil. Los españoles han visto cómo se iban cercenando sus derechos en diversos ámbitos mientras el consenso partitocrático con sus agendas importadas imponía leyes que atentan contra el sentido común haciéndonos más desiguales y desprotegiendo cada vez más a hombres y mujeres. Derogaremos la Ley Integral de Violencia de Género, que consagra la asimetría penal y la desigualdad entre hombres y mujeres y atenta contra los pilares básicos del Estado de derecho."
+ },
+ {
+  "id": "vox-0012",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "11. Eliminación de toda legislación de género y que establezca diferencias laborales entre españoles atendiendo a su sexo, raza u orientación o identidad sexual, tales como cuotas, preferencia en la contratación o prevalencia en caso de empate en una oposición. En lugar de las “cuotas de género”, planes de igualdad u obligaciones de contratación, impulsaremos políticas que permitan la estabilidad familiar y que combatan la brecha maternal."
+ },
+ {
+  "id": "vox-0013",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "12. Como paso previo a la derogación de estas leyes destructivas, aplicaremos o exigiremos aplicar el artículo 92 de la Constitución para consultar al pueblo español sobre una decisión política de especial relevancia como es poner fin a este atropello de la igualdad, los derechos, las libertades y la presunción de inocencia de todos los españoles."
+ },
+ {
+  "id": "vox-0014",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "13. En el acceso a la función pública, con especial atención a los puestos donde se priman las condiciones físicas, así como en los deportes, se vigilará que no se discrimine a ninguna mujer ante hombres que se autoperciban mujeres y pretendan ocupar espacios reservados para ellas."
+ },
+ {
+  "id": "vox-0015",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "14. Derogación de las leyes ideológicas que no protegen a las personas, sino que colectivizan al individuo y los someten a las exigencias de grupos de interés, ya sea LGTBIQ+ o Ley trans. Garantizaremos la imposibilidad de los tratamientos hormonales y la cirugía de «cambio de sexo» en los menores de edad."
+ },
+ {
+  "id": "vox-0016",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "15. Suprimiremos el Ministerio de Igualdad, que es innecesario en sus funciones, injusto e ideológico en los medios políticos que acomete al servicio de aquellas y oneroso en su estructura, así como dedicaremos ese gasto a la mejora de servicios públicos esenciales como la sanidad, la justicia, la seguridad o el sistema educativo."
+ },
+ {
+  "id": "vox-0017",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "16. El estado de las autonomías ha traído consigo una consolidación del estado de bienestar de los políticos y de todos los entes y organismos que lo han sustentado durante las últimas décadas. Así, al mismo tiempo que los servicios públicos iban deteriorándose y los españoles se hacían más desiguales entre sí, los partidos políticos, sindicatos, patronal y demás entes políticos recibían toda suerte de privilegios acompañados de una financiación totalmente desproporcionada pagada por todos los españoles con el único fin de consolidar su estatus privilegiado.\n - Suprimiremos todos los organismos ideológicos y subvenciones a partidos, sindicatos, patronales y otros entes políticos. No habrá igualdad real entre españoles mientras una casta privilegiada viva del esfuerzo del español de a pie."
+ },
+ {
+  "id": "vox-0018",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "17. Acabaremos con la forma actual de reparto de los fondos europeos, de espaldas a los verdaderos intereses de los españoles y condicionada a las imposiciones ideológicas globalistas."
+ },
+ {
+  "id": "vox-0019",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "1. Igualdad entre españoles",
+   "Algunas de las acciones más destacadas de VOX sobre igualdad entre españoles"
+  ],
+  "texto": "Proposición no de Ley para la recentralización de las Instituciones con el fin de reducir el despilfarro provocado por la ineficiencia del “Estado autonómico” a través de la devolución al Estado de las competencias en materia de educación, sanidad, seguridad y justicia, así como de todas aquellas competencias que estén siendo utilizadas para menoscabar la unidad de la Nación e igualdad entre todos los españoles (marzo 2023).\n\nProposición no de Ley por la que se insta a establecer que el conocimiento de la lengua cooficial de la Administración regional no sea un impedimento para el acceso a la función pública (junio 2021).\n\nPNL para el mantenimiento y refuerzo de la presencia y las competencias de la Guardia Civil en toda España con el fin de revertir el proceso de transferencia de competencias de competencias en materia de seguridad vial que han utilizado los gobiernos del Partido Popular y el Partido Socialista como moneda de cambio con los partidos separatistas durante las últimas décadas (marzo 2023).\n\nDurante toda la legislatura se han presentado enmiendas de totalidad y recursos de inconstitucionalidad contra las leyes liberticidas aprobadas por el Gobierno de Pedro Sánchez en materia de ideología de género, Ley del Aborto o como las leyes trans o la Ley del _Sólo sí es sí._"
+ },
+ {
+  "id": "vox-0020",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España"
+  ],
+  "texto": "España es una realidad que trasciende a los españoles de una determinada época y lugar; es una herencia recibida de nuestros antepasados que debemos cuidar y mejorar para legarla a las próximas generaciones. Nuestra patria es la garantía de los derechos y la igualdad, especialmente de los más vulnerables.\n\nDesde el inicio de su mandato, Pedro Sánchez ha entregado la dirección política de su gobierno a los protagonistas del golpe de Estado separatista y a los herederos de ETA; en definitiva, a los enemigos de España. Esta traición, que comenzó mintiendo a sus propios votantes, a los que aseguró que no pactaría con Bildu, se ha manifestado constantemente en acciones como el fin de la dispersión de presos terroristas, el indulto a los golpistas de Cataluña o la cesión de nuevas competencias a gobiernos separatistas a cambio de permanecer en la Moncloa. Del mismo modo, Sánchez no ha tenido escrúpulos para someter el interés nacional a la voluntad de organizaciones y fuerzas extranjeras, ajenas a las necesidades de los españoles.\n\nEs urgente recuperar para el proyecto común de España a esos miles de compatriotas que se han desvinculado sentimentalmente de la Nación, azuzados por el adoctrinamiento ideológico del separatismo y del globalismo."
+ },
+ {
+  "id": "vox-0021",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "18. Reintroduciremos los delitos de referéndum ilegal, sedición, traición y malversación de caudales públicos, aumentando las penas conforme al principio de proporcionalidad al ser graves delitos contra España, su unidad y soberanía y el patrimonio de todos los españoles."
+ },
+ {
+  "id": "vox-0022",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "19. Aseguraremos y visibilizaremos la presencia de la Administración civil y militar del Estado al servicio de los españoles en todos los territorios de la nación, especialmente en aquellos donde los gobiernos separatistas han tratado de borrar a España, ante la inacción de los gobiernos nacionales anteriores."
+ },
+ {
+  "id": "vox-0023",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "20. Suspenderemos inmediatamente la autonomía de aquellas comunidades cuyos gobiernos utilicen recursos e instrumentos del autogobierno regional para atentar contra la unidad de España."
+ },
+ {
+  "id": "vox-0024",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "21. Fin de las subvenciones públicas e ilegalización de los partidos, asociaciones u ONGs que persigan la destrucción de la unidad territorial de la nación y de su soberanía. Como paso previo, en línea con la propuesta política de España Decide, se consultará al pueblo español mediante la aplicación del artículo 92 de la Constitución Española, relativo a consultas sobre decisiones políticas de especial trascendencia, su voluntad sobre la ilegalización de partidos separatistas."
+ },
+ {
+  "id": "vox-0025",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "22. Dotaremos de la máxima protección jurídica a los símbolos de la nación, especialmente la Bandera, el Himno y la Corona. Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse para que ninguna afrenta a ellos quede impune."
+ },
+ {
+  "id": "vox-0026",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "23. Difundiremos y protegeremos la identidad nacional y la aportación de España a la civilización y a la historia universal, con especial atención a las gestas y hazañas de nuestros héroes nacionales dentro y fuera de nuestras fronteras."
+ },
+ {
+  "id": "vox-0027",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "24. Potenciaremos la lengua española en el extranjero a través del Instituto Cervantes, defensa del carácter, la cultura y los símbolos españoles en todo el mundo; especialmente en Iberoamérica."
+ },
+ {
+  "id": "vox-0028",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "25. Promocionaremos y apoyaremos nuestras fiestas locales y tradiciones populares como señas de identidad y lazos de unión comunitaria entre generaciones que mantienen viva nuestra historia milenaria."
+ },
+ {
+  "id": "vox-0029",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "26. Derogaremos todas las leyes que el gobierno de Sánchez ha aprobado o mantenido y alientan el enfrentamiento y la división entre españoles, como la Ley de Memoria Democrática o la Ley LGTBI."
+ },
+ {
+  "id": "vox-0030",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "27. Desmantelaremos las redes de piratería, narcotráfico, contrabando y blanqueo de capitales que se extienden desde Gibraltar y aplicaremos toda la presión internacional necesaria para recuperar ese territorio ocupado."
+ },
+ {
+  "id": "vox-0031",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "28. Garantizaremos la protección de Ceuta y Melilla, parte indivisible de España, cada vez más acosadas por Marruecos con la complicidad del gobierno de Sánchez. Aumentaremos el número de miembros y dotaremos a las FCSE de todos los elementos necesarios para garantizar su seguridad y el adecuado ejercicio de sus funciones, especialmente para frenar las oleadas de inmigración masiva alentadas por el gobierno marroquí."
+ },
+ {
+  "id": "vox-0032",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Nuestras medidas"
+  ],
+  "texto": "29. Defenderemos nuestra soberanía ante injerencias extranjeras y recuperaremos una posición internacional que priorice la defensa de los intereses reales de los españoles y de la unidad nacional. Uno de los legados más siniestros de Sánchez es la sumisión constante del interés nacional a los planes de organizaciones y potencias extranjeras, ajenas a la realidad y necesidades de nuestros compatriotas."
+ },
+ {
+  "id": "vox-0033",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "2. Unidad de España",
+   "Algunas acciones destacadas de VOX sobre unidad de España"
+  ],
+  "texto": "Proposición de Ley Orgánica para exigir una respuesta penal contundente frente a los ataques contra la unidad nacional solicitando la modificación del Código Penal añadiendo la pena de pérdida de la nacionalidad española; incorporando los delitos contra la unidad de la Nación e incrementando las penas por los delitos de ultrajes a España (diciembre 2022).\n\nProposición de Ley Orgánica para ilegalizar a los partidos políticos separatistas y terroristas (enero 2020).\n\nPNL en Pleno para la tipificación del delito de convocatoria de referéndum ilegal (diciembre 2022).\n\nPNL en Comisión de Interior para la aplicación en Cataluña del artículo 155 de la Constitución por la dejación de la Generalidad (octubre 2022).\n\nVeto en el senado a la PL de sedición y malversación en oposición frontal a la reforma del Código Penal cuyo único objetivo es facilitar la perpetración en el futuro de nuevos Golpes de Estado, favorecer a los socios separatistas del PSOE y facilitar la corrupción de los socialistas y sus aliados (diciembre de 2022)."
+ },
+ {
+  "id": "vox-0034",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos"
+  ],
+  "texto": "El empleo de los españoles es la base de su bienestar y libertad. Las familias de trabajadores y autónomos llevan años sufriendo las políticas de asfixia fiscal, la deslocalización de empresas y la bajada generalizada de salarios.\n\nEl gobierno de Sánchez ha agravado con sus políticas socialistas y globalistas el acceso y calidad de los empleos en España: destrucción de nuestra industria, ataque al campo, competencia desleal extranjera, inmigración descontrolada, cuotas de género y un ultimátum entre un sueldo digno o poder dedicar tiempo a una familia. Frente a esto, los sindicatos ultra subvencionados, en lugar de defender a los trabajadores, les han traicionado para conservar sus privilegios, convirtiéndose en lacayos del gobierno y blanqueando la precariedad que hoy padecen los españoles.\n\nEn VOX lo tenemos claro: todos los trabajos son esenciales porque detrás de cada trabajador hay un español con sus alegrías, angustias y preocupaciones. Por eso, protegeremos a los trabajadores españoles para brindarles oportunidades reales y condiciones materiales suficientes: estabilidad económica, sueldos dignos, horarios que faciliten la conciliación, trabajos no impersonales y la posibilidad de formar un hogar en su propia tierra."
+ },
+ {
+  "id": "vox-0035",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "30. Mientras el gobierno decía subir el SMI para ayudar a los españoles, subía aún más los impuestos y se disparaban los precios, cercenando el poder adquisitivo de los españoles y bajando su salario real. Impulsaremos la subida de todos los salarios, especialmente los más bajos. Para que ello no conlleve una destrucción de empleo, reduciremos drásticamente las cargas sobre las empresas y la regulación abusiva que perjudican la generación de empleo. En España hay unos salarios de miseria y un paro inaceptable porque el trabajo de todos sostiene el estado de bienestar de los políticos y sus activistas a sueldo."
+ },
+ {
+  "id": "vox-0036",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "31. Promoveremos el empleo estable, duradero y de calidad mediante la reducción de las cotizaciones a las empresas que contraten a trabajadores españoles de manera indefinida, bonificando al 100% los nuevos empleos creados durante el primer año para cualquier edad, y al 50% en el segundo año. Garantizaremos efectivamente el derecho al trabajo prohibiendo las acciones coactivas en las huelgas políticas.\n - Aumentaremos los incentivos a la contratación estable de jóvenes, mayores de 45 años, mujeres embarazadas y padres y madres de hijos con discapacidad."
+ },
+ {
+  "id": "vox-0037",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "32. Rechazaremos las imposiciones globalistas que callan ante los verdaderos responsables de la contaminación en el mundo mientras provocan el cierre de nuestras industrias y la destrucción de miles de empleos en España. Cuidaremos el Medio Ambiente desde el sentido común, la responsabilidad y la protección de nuestra economía, compatibles con el desarrollo económico y el bienestar de los españoles."
+ },
+ {
+  "id": "vox-0038",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "33. Garantizaremos una inmigración legal, ordenada y adaptada a las necesidades y posibilidades de nuestro mercado laboral para asegurar el empleo de los españoles y de los inmigrantes que, llegando legalmente, aportan su esfuerzo y respetan nuestro modo de vida."
+ },
+ {
+  "id": "vox-0039",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "34. Sancionaremos con dureza, incluyendo retiradas de licencias, concesiones y autorizaciones, a quienes empleen a inmigrantes sin permiso de residencia en condiciones de explotación, perjudicando a los propios inmigrantes y al equilibrio del mercado nacional y aumentando así la pobreza, el desempleo y la precariedad entre los españoles, especialmente los más desfavorecidos."
+ },
+ {
+  "id": "vox-0040",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "35. Acabaremos con la brecha territorial que perjudica a los trabajadores españoles y dificulta su movilidad, derogando toda imposición lingüística y discriminatoria de las comunidades autónomas."
+ },
+ {
+  "id": "vox-0041",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "36. Apoyaremos decididamente a los trabajadores autónomos mediante la exoneración de la cuota a aquellos cuyos ingresos netos no lleguen al Salario Mínimo Interprofesional y la bonificación total a los autónomos que estén de baja. A su vez, tomaremos las medidas necesarias para acabar con la figura del falso autónomo que afecta a todos los ámbitos laborales."
+ },
+ {
+  "id": "vox-0042",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "37. Combatiremos la brecha maternal garantizando la igualdad de oportunidades, bonificando el coste para el empresario durante el embarazo y durante cualquier baja relacionada con la maternidad, implementando deducciones por la contratación de madres, ofertando cursos de actualización profesional para facilitar su reinserción laboral y rechazando cualquier política de cuotas que perjudica a aquellas mujeres que han alcanzado sus logros por mérito y capacidad."
+ },
+ {
+  "id": "vox-0043",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "38. Nuestros jóvenes son víctimas de un círculo vicioso donde solo se les ofrece paro o precariedad. Una situación insostenible que la reforma laboral del gobierno ha empeorado aún más. Derogaremos la reforma laboral de Yolanda Díaz que ha maquillado las cifras de temporalidad sin adoptar medidas reales contra la precariedad, y que beneficia a los sindicatos mayoritarios que han traicionado a los trabajadores. A su vez, impulsaremos una reforma laboral que escuche a los verdaderos agentes sociales."
+ },
+ {
+  "id": "vox-0044",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "39. Avanzaremos hacia un marco jurídico y laboral adaptado a las cada vez más comunes circunstancias de teletrabajo, que puede servir para mejorar la conciliación siempre y cuando se aseguren unas condiciones laborales adecuadas. Esta nueva modalidad de empleo puede servir también para que muchas familias tengan la libertad de salir de los grandes núcleos urbanos y volver a sus pueblos y ciudades."
+ },
+ {
+  "id": "vox-0045",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "40. Conectaremos estrechamente el sistema de enseñanza superior y universitaria y las empresas, y combinaremos el apoyo económico de las prestaciones por desempleo con medidas eficaces de formación y actualización profesional."
+ },
+ {
+  "id": "vox-0046",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "41. Mejoraremos la calidad de la formación profesional y ampliaremos la FP Dual para la mejor inserción laboral adaptándose a las necesidades de industrias, comercios y empresas. Además, promocionaremos el emprendimiento local e impulsaremos políticas de retención del talento, tanto joven como de segunda oportunidad para las personas de más edad que han perdido su empleo a causa de los procesos generalizados de desindustrialización y reducción de costes.\n - 41.1 Promoveremos la creación de Centros Formativos Especiales para dar respuesta a las necesidades del mundo rural, adaptados al sector primario de todas las regiones de España.\n - 41.2 Relanzaremos con las garantías adecuadas los contratos de aprendizaje y en prácticas; poniendo en marcha de forma efectiva e inmediata la reforma de los institutos de Formación Profesional y de las escuelas profesionales.\n - 41.3 Dotaremos a los trabajadores becarios de una protección y respeto a su trabajo equiparable a cualquier otro trabajador, incluyendo una supervisión adecuada, una compensación de gastos o salario suficientes y el respeto de su horario y descansos."
+ },
+ {
+  "id": "vox-0047",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "42. A nuestros mayores se les ha chantajeado con sus pensiones, y se sigue haciendo, con fines partidistas mientras sentencian el futuro de nuestros hijos. La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico que asola nuestra nación.\n - Aseguraremos la sostenibilidad del sistema de pensiones desmontando el sistema autonómico, poniendo fin a las duplicidades administrativas, reduciendo el número de ministerios, consejerías, diputados y parlamentos y terminando con el despilfarro político."
+ },
+ {
+  "id": "vox-0048",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "43. Los sindicatos que deberían defender a los trabajadores los han traicionado, convirtiéndose en lacayos del poder político de turno. Acabaremos con todas las subvenciones públicas para sindicatos y patronales, impidiendo que se pueda cobrar de la negociación de los ERE y ERTE.\n - Exigiremos la fiscalización, control y reducción de los liberados sindicales; y estableceremos la incorporación obligatoria a sus puestos habituales en situaciones de extrema necesidad. Estableceremos los controles necesarios para suprimir los delegados sindicales fantasma en empresas ya extinguidas."
+ },
+ {
+  "id": "vox-0049",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Nuestras medidas"
+  ],
+  "texto": "44. Fomentaremos y protegeremos el artesanado y los oficios tradicionales y con arraigo, herencia vigorosa de nuestros abuelos, mediante medidas fiscales y crediticias, así como reconocemos la tradición secular del cooperativismo y la economía social en nuestra nación, promoviendo la participación de los trabajadores en las empresas."
+ },
+ {
+  "id": "vox-0050",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Algunas de las acciones más destacadas de VOX sobre empleo"
+  ],
+  "texto": "Proposición no de Ley para la protección de los trabajadores autónomos, revisando su marco fiscal, en particular de las retenciones por IRPF, así como potenciar la simplificación administrativa (febrero 2023).\n\nProposición de Ley Orgánica para la protección de los derechos constitucionales de los trabajadores y reforzando las penas contempladas en el Código Penal para los hechos delictivos cometidos contra los trabajadores. Se incluía también la eliminación de los planes de igualdad en las empresas, el castigo de los piquetes de huelga, la reforma de los convenios colectivos de empresa o la protección del uso del español como lengua vehicular en todo el territorio nacional en el ámbito laboral (abril 2023).\n\nProposición no de Ley para la ampliación de los permisos por maternidad y las modificaciones de las coberturas de la Seguridad Social y para promover la posibilidad del abono de todas las horas retribuidas en un pago único, a fin de simplificar la gestión administrativa a estos efectos (diciembre 2022).\n\nProposición no de Ley para la compensación total, por parte de los autónomos, de la base imponible general negativa con la base imponible del ahorro positiva del Impuesto de la Renta de las Personas Físicas, con motivo de la crisis económica derivada de la COVID-19 (mayo 2021)."
+ },
+ {
+  "id": "vox-0051",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "3. Empleo y salarios dignos",
+   "Algunas de las acciones más destacadas de VOX sobre empleo"
+  ],
+  "texto": "En el Gobierno de Castilla y León, VOX cumplió su compromiso electoral reduciendo en 20,5 millones de euros el dinero público que la Junta daba cada año a CCOO, UGT y CEOE. Esta medida ha supuesto un recorte de más del 50% de la asignación que recibían desde la Consejería de Industria, Comercio y Empleo (junio 2022)."
+ },
+ {
+  "id": "vox-0052",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad"
+  ],
+  "texto": "El Gobierno de Pedro Sánchez ha dado la puntilla a la degradación que lleva sufriendo la enseñanza en España en las últimas décadas a causa del estado autonómico, el adoctrinamiento ideológico en colegios y universidades, y las sucesivas leyes educativas, que han dejado de impulsar la excelencia y la calidad. La llamada ley Celaá ha profundizado en la desigualdad entre territorios, disgregando los contenidos que reciben los alumnos según su lugar de residencia, y ha supuesto un ataque directo a la libertad constitucional de los padres para educar a sus hijos según sus convicciones morales, hasta el punto de afirmar abiertamente que “los hijos no pertenecen a los padres”.\n\nAdemás, Sánchez ha amparado que los gobiernos separatistas utilicen la educación para adoctrinar y excluir el español de las aulas, contraviniendo la voluntad de las familias y las decisiones de los tribunales. Es urgente devolver a los españoles una educación gratuita, exigente y de calidad, que sea un verdadero ascensor social para los jóvenes y un elemento de cohesión nacional."
+ },
+ {
+  "id": "vox-0053",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "45. Ningún español sin acceso a una educación escolar y profesional gratuita, exigente y de calidad. Es deber del Estado asegurar a todos los españoles el acceso a un sistema de educación pública excelente, garantía de la igualdad de oportunidades y de progreso para todos los jóvenes."
+ },
+ {
+  "id": "vox-0054",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "46. Aprobaremos una Ley Nacional de Educación duradera que establezca unos contenidos comunes y cuya máxima sea la de hacer de la educación un motor de desarrollo personal de nuestra juventud y elemento de cohesión nacional, lejos del sectarismo y la imposición ideológica radical que han permitido y promovido los partidos del consenso progre."
+ },
+ {
+  "id": "vox-0055",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "47. Iniciaremos el proceso de devolución al Estado de las competencias en Educación. Es urgente acabar con diecisiete modelos educativos diferentes, en algunos casos excluyentes entre sí, que han dinamitado la igualdad de oportunidades en todo el territorio nacional y han permitido el adoctrinamiento separatista en algunas regiones. Como paso previo, de acuerdo con la propuesta política de España Decide, se consultará al pueblo español mediante la aplicación del artículo 92 de la Constitución Española, relativo a consultas sobre decisiones políticas de especial trascendencia, su voluntad sobre el regreso de las competencias educativas al Estado."
+ },
+ {
+  "id": "vox-0056",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "48. Implantación de una prueba única de acceso a la Universidad en todo el territorio nacional. Implantaremos también exámenes de evaluación de ámbito nacional en distintas etapas educativas que aseguren la asimilación de contenidos básicos en el conjunto de España."
+ },
+ {
+  "id": "vox-0057",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "49. Aseguraremos de forma clara e inmediata el derecho a ser educado en español en todo el territorio nacional."
+ },
+ {
+  "id": "vox-0058",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "50. Perseguiremos a las autoridades educativas que impidan el derecho de los alumnos a formarse en español o que promuevan medidas de adoctrinamiento de los niños, implantando un sistema estatal de inspección educativa efectivo y con poderes suficientes, incluyendo un duro régimen sancionador."
+ },
+ {
+  "id": "vox-0059",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "51. Los hijos no son del Estado ni de los organismos supranacionales. Son de sus padres. Por ello, recuperaremos la legítima autoridad de los padres y su protagonismo en la educación de sus hijos, empezando por garantizar el conocimiento previo y aceptación de los padres de cualquier contenido afectivo-sexual o ideológico que puedan recibir sus hijos en el aula.Derogaremos la Ley Herodes y todas las leyes que vulneran los derechos de los padres a educar a sus hijos en libertad. Empezaremos por revertir una de sus más graves consecuencias: la presencia en el aula de activistas y asociaciones que pretendan adoctrinar ideológicamente a los niños pasando por encima de la autoridad de sus padres."
+ },
+ {
+  "id": "vox-0060",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "52. Blindaremos la libre elección de centro educativo en todos los niveles a través de un cheque escolar para que las familias elijan libremente el modelo educativo que desean, sin que su situación económica o social sea un impedimento para ello."
+ },
+ {
+  "id": "vox-0061",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "53. Garantizaremos por ley la protección de los menores en edad escolar, sancionando con extrema dureza las actividades de adoctrinamiento y corrupción que atenten contra su inocencia."
+ },
+ {
+  "id": "vox-0062",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "54. Impulsaremos la recuperación del prestigio y la autoridad del profesorado, reflejada tanto en sus condiciones laborales como en el respeto dentro del aula. Para ello, el sistema de acceso a la función pública docente tendrá carácter nacional y asegurará la igualdad y excelencia del personal docente mediante procesos de selección según el mérito y la capacidad."
+ },
+ {
+  "id": "vox-0063",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "55. Ningún español debe quedarse sin poder estudiar por falta de recursos económicos. Se mejorará el sistema de becas en las etapas universitaria y preuniversitaria para que la educación sea un verdadero ascensor social en el que la situación económica no sea un obstáculo para el esfuerzo, el mérito y la capacidad."
+ },
+ {
+  "id": "vox-0064",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "56. Impediremos que los alumnos puedan pasar de curso y conseguir titulaciones con asignaturas suspensas."
+ },
+ {
+  "id": "vox-0065",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "57. Ampliaremos el sistema de apoyo a las familias para la educación de sus hijos con medidas fiscales en función del número de hijos para el comedor y transporte escolar, materiales, uniforme o actividades extraescolares. Fomentaremos igualmente medidas de conciliación familiar y laboral."
+ },
+ {
+  "id": "vox-0066",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "58. Defenderemos los centros de educación diferenciada, garantizando su accesibilidad y potenciando la figura de los educadores especiales en todas las escuelas e institutos, así como la Formación Profesional adaptada a las necesidades de los alumnos."
+ },
+ {
+  "id": "vox-0067",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "59. La Universidad debe ser rescatada de todas las imposiciones ideológicas totalitarias y su cultura de la cancelación, recuperando su vocación como espacio de libertad y búsqueda de la verdad y la belleza. Garantizaremos la libertad de cátedra de los profesores en las aulas frente a las imposiciones de la corrección política."
+ },
+ {
+  "id": "vox-0068",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "60. Dignificaremos los oficios y las artes mediante el impulso a la formación profesional dual. La Formación Profesional debe ser una opción atractiva para que nuestros jóvenes adquieran las herramientas que les permitan acceder a un empleo o emprender una iniciativa empresarial propia."
+ },
+ {
+  "id": "vox-0069",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "61. Recuperación y promoción de las Humanidades como elemento imprescindible y transversal de la enseñanza a todos los niveles para favorecer el desarrollo de nuestros jóvenes."
+ },
+ {
+  "id": "vox-0070",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "62. Actualizaremos los currículos educativos, garantizando el acompañamiento y la exigencia en la adquisición de contenidos sobre las materias fundamentales, con base en evidencias científicas. La educación será un instrumento esencial para la formación integral de los alumnos y el fortalecimiento de los lazos nacionales. Los currículos serán comunes a todas las regiones y tendrán en cuenta la realidad cultural, lingüística, histórica o geográfica de cada región."
+ },
+ {
+  "id": "vox-0071",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Nuestras medidas"
+  ],
+  "texto": "63. Incluiremos en los currículos contenidos sobre la historia de España, la identidad nacional y la aportación de España a la civilización y a la historia universal, con especial atención a las gestas y hazañas de nuestros héroes nacionales, así como a los símbolos de la Nación, especialmente la Bandera, el Himno y la Corona. Se promoverá también el conocimiento de las manifestaciones culturales propias de nuestra Nación y de la Hispanidad."
+ },
+ {
+  "id": "vox-0072",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "4. Educación en libertad",
+   "Algunas de las acciones más destacadas de VOX sobre educación en libertad"
+  ],
+  "texto": "PNL relativa a la adopción de medidas para la defensa del derecho a la educación en español en la que se pide la aplicación del artículo 155 de la Constitución para intervenir la Generalidad de Cataluña con el fin de detener la persecución del español en las aulas de los centros educativos (mayo 2022).\n\nPNL relativa al impulso de las Humanidades con el fin de transmitir la tradición cultural de España y el resto de Occidente, fortalecer los principios de esfuerzo, estudio, disciplina y excelencia, y suscitar el amor por la búsqueda del bien, la verdad y la belleza (mayo 2022).\n\nPNL relativa al fomento y protección de los Centros de Educación Especial en la que se pide garantizar el derecho de los padres de hijos con discapacidad a escoger la escolarización de sus hijos en centros de educación ordinaria o especial (mayo 2021).\n\nPNL relativa a garantizar el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones, instando al Gobierno a asegurar la efectiva observancia y cumplimiento del principio de neutralidad ideológica en la enseñanza (marzo 2022)."
+ },
+ {
+  "id": "vox-0073",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda"
+  ],
+  "texto": "El hogar es el principal espacio de intimidad y desarrollo personal de las familias, por lo que garantizar un acceso asequible, unas condiciones decentes y la seguridad de todos los españoles en su vivienda debe ser una prioridad fundamental de cualquier gobierno. Sin embargo, las nefastas políticas de vivienda de las últimas décadas han truncado la aspiración de la mayoría de españoles a que su vivienda sea un lugar de tranquilidad, no una fuente de preocupaciones. La insuficiente oferta de vivienda social, la escasez artificial de suelo edificable, una excesiva burocracia en la tramitación de licencias, precios prohibitivos, la especulación y corrupción, o la impunidad ante la ocupación ilegal son problemas con los que conviven los españoles en su día a día. Lejos de remediar esta situación, Pedro Sánchez ha aprobado una nefasta Ley de vivienda que ignora los problemas reales en este ámbito y sus causas."
+ },
+ {
+  "id": "vox-0074",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda"
+  ],
+  "texto": "Una de las grandes urgencias de los españoles es tener un gobierno que afronte con valentía el problema de la vivienda. La posibilidad de acceder a una vivienda no puede convertirse en un lujo que solo unos pocos pueden permitirse. Resulta fundamental garantizar el acceso a vivienda asequible, especialmente para los españoles que más lo necesitan, proteger el derecho a la propiedad y velar por que las viviendas tengan un espacio y unas condiciones de salubridad y suministros dignas."
+ },
+ {
+  "id": "vox-0075",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "64. Tolerancia cero con la ocupación ilegal. Reformaremos tanto del Código Penal como de las Leyes de Enjuiciamiento Criminal y Civil para proteger real y efectivamente a los propietarios que sufren la acción de las mafias de ocupación o la entrada ilegal de un okupa en su vivienda. Todo español debe tener la capacidad de defenderse a sí mismo y a los suyos ante una agresión en su propio hogar. Crearemos un registro de datos históricos de zonas afectadas por la ocupación e impulsaremos el seguimiento pormenorizado de todos los casos que se produzcan, así como la asistencia integral a las víctimas de ocupación. Eximiremos a los propietarios de inmuebles okupados ilegalmente del pago del IBI durante el periodo de ocupación ilegal del inmueble."
+ },
+ {
+  "id": "vox-0076",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "65. Liberaremos todo el suelo que no esté o deba estar especialmente protegido por motivos de interés ambiental, paisajístico, productivo o para la Defensa Nacional. Impulsaremos una nueva Ley del Suelo que prevea la liberación del suelo secuestrado por ayuntamientos y comunidades autónomas para el beneficio de los partidos y de políticos corruptos, y que asegure un correcto, ágil y armónico desarrollo urbanístico en toda España."
+ },
+ {
+  "id": "vox-0077",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "66. Modificaremos la Ley del Impuesto sobre el Valor Añadido con el fin de eliminar el IVA en la adquisición de la primera vivienda habitual."
+ },
+ {
+  "id": "vox-0078",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "67. Recuperaremos la deducción por vivienda habitual en la declaración de la Renta. A su vez, incentivaremos la adquisición de la primera vivienda habitual, así como la puesta a disposición por los propietarios de sus viviendas en alquiler."
+ },
+ {
+  "id": "vox-0079",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "68. Revisaremos y rebajaremos los tributos y cargas en el proceso edificatorio. Todo el proceso constructivo desde la adquisición de una parcela hasta la venta o alquiler de la vivienda se ha convertido en un modo de obtención de ingresos fiscales para el Estado, regiones y municipios, que produce un incremento de precios artificial."
+ },
+ {
+  "id": "vox-0080",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "69. Impulsaremos la construcción viviendas sociales públicas en régimen de propiedad o arrendamiento con opción a compra para garantizar que los jóvenes y familias puedan adquirir un hogar, especialmente aquellos con menos recursos."
+ },
+ {
+  "id": "vox-0081",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "70. Fomentaremos la colaboración entre la Administración Pública y las entidades privadas a efectos de aumentar el parque de viviendas de protección oficial. Movilizaremos el suelo público perteneciente a la Administración General del Estado y los organismos de ella dependientes para la promoción de vivienda en alquiler social. Habilitaremos una plataforma auditada de peticiones para que, manteniendo la SAREB la titularidad de los activos, sean los Ayuntamientos los que soliciten a la SAREB, en función de la demanda y las necesidades habitacionales, la cesión temporal de los activos y el suelo urbanizable para alquiler social."
+ },
+ {
+  "id": "vox-0082",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "71. Modificaremos la Ley Reguladora de las Bases del Régimen Local y elaboraremos una nueva resolución por la que se dicten las instrucciones técnicas a los Ayuntamientos sobre la gestión del Padrón municipal al objeto de impedir que un okupa pueda empadronarse en la vivienda ocupada ilegalmente."
+ },
+ {
+  "id": "vox-0083",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "72. Acabaremos con la expropiación temporal de inmuebles y con el control de rentas en el contrato de arrendamiento puestos en marcha en los últimos años por distintas regiones."
+ },
+ {
+  "id": "vox-0084",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "73. Impulsaremos la homogeneización de la normativa turística en materia de viviendas con fines turísticos para toda España. Esta homogeneización normativa garantizará la competencia en igualdad de condiciones con el resto de alojamientos turísticos, como hoteles o campings; velará por la preservación de los derechos de los vecinos residentes y la vida de los barrios; y pondrá límite al encarecimiento que la proliferación masiva de pisos turísticos causa en el precio de la vivienda."
+ },
+ {
+  "id": "vox-0085",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "74. La saturación y masificación de los cascos históricos de pisos turísticos ha dinamitado la armonía entre residentes y turistas. Preservaremos los derechos de los vecinos residentes y pondremos fin a un modelo turístico poco respetuoso que está contribuyendo a la degradación de nuestros barrios y a la expulsión de los vecinos de sus hogares. Nuestros barrios no pueden convertirse en parques temáticos."
+ },
+ {
+  "id": "vox-0086",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "75. Promoveremos el incremento de los medios técnicos y personales de los Ayuntamientos encargados de la redacción de los informes técnicos pertinentes para la concesión de licencias, así como la agilización burocrática. Promoveremos entre las regiones y las Entidades Locales la implantación de sistemas por los que se digitalice el proceso de tramitación de licencias."
+ },
+ {
+  "id": "vox-0087",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "76. Fomentaremos que los propietarios pongan sus viviendas vacías en alquiler a través del incremento de los beneficios fiscales a las rentas de alquiler para los arrendadores."
+ },
+ {
+  "id": "vox-0088",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "77. Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez, la cual no contribuirá a conseguir vivienda más asequible, hundirá el mercado del alquiler, altera el contenido esencial del derecho de propiedad consagrado en el artículo 33 de la Constitución y ampara la ocupación ilegal."
+ },
+ {
+  "id": "vox-0089",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Nuestras medidas"
+  ],
+  "texto": "78. Promoveremos un urbanismo amable para las familias, arraigado y armonioso con el entorno, fomentando la rehabilitación de los estilos regionales y la protección de las fachadas tradicionales, incluyéndolos en los catálogos de bienes de interés cultural.\n - Rechazamos por ello proyectos globalistas como la llamada Nueva Bauhaus europea que impulsan los burócratas de Bruselas, que, con la coartada del fanatismo climático y la eficiencia energética de los edificios pretende uniformizar la realidad de nuestras ciudades."
+ },
+ {
+  "id": "vox-0090",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Algunas de las acciones más destacadas de VOX relacionadas con la vivienda"
+  ],
+  "texto": "Proposición no de Ley relativa a combatir el fenómeno de la ocupación y de la “inquiocupación” a través de medidas como la reducción de los plazos en el procedimiento de desahucio, la creación de un registro de datos históricos de zonas afectadas por la ocupación y el incremento de las penas por el delito de usurpación (noviembre 2021).\n\nPropuesta de veto en el Senado al Proyecto de Ley por el Derecho a la vivienda por sus nefastas consecuencias para el mercado de la vivienda, fruto de medidas como intervenir el mercado del alquiler, alterar el contenido esencial del derecho de propiedad consagrado en el artículo 33 de la Constitución y proteger la ocupación ilegal (mayo 2023).\n\nProposición de Ley instando a la modificación de la Ley del Impuesto sobre el Valor Añadido con el fin de aplicar un tipo superreducido del 4% a la adquisición de aquel inmueble destinado a ser la primera vivienda habitual (octubre 2022).\n\nProposición no de Ley relativa a la mejora del mercado inmobiliario español a través de medidas como la lucha contra la ocupación, la agilización de los trámites de licencia y obra, la liberación del suelo, incentivos al alquiler, rechazar el control de precios del alquiler y el incremento de vivienda pública (abril 2021)."
+ },
+ {
+  "id": "vox-0091",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "5. Acceso a la vivienda",
+   "Algunas de las acciones más destacadas de VOX relacionadas con la vivienda"
+  ],
+  "texto": "Proposición de Ley de modificación de la Ley de Bases del Régimen Local al objeto de evitar que tanto okupas como inmigrantes ilegales puedan inscribirse en el padrón municipal como residentes del inmueble usurpado y evitar así que accedan a los derechos que lleva aparejado el empadronamiento (octubre 2022)."
+ },
+ {
+  "id": "vox-0092",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España"
+  ],
+  "texto": "Las élites globalistas están promoviendo tanto en Bruselas como en España y sus regiones unas normas y una burocracia ecologista implacables que asfixian a nuestros agricultores, ganaderos, pescadores e industrias. La consecuencia es la desaparición de determinados sectores productivos que llevaban sosteniendo a miles de familias españolas durante siglos, incluso en sectores en los que España destacaba a nivel internacional.\n\nEl gobierno de Sánchez ha sido un enemigo directo, como ningún otro gobierno antes, del producto español. Ministros del gobierno han hecho declaraciones en medios extranjeros contra la carne española, se han aceptado con resignación campañas internacionales contra productos nacionales como la fresa, e incluso se han transferido millones de euros al desarrollo de sectores que compiten deslealmente contra nuestro producto, como el regadío marroquí, que no está sujeto a las normas y prohibiciones que asfixian a nuestros agricultores, permitiendo que inunden el mercado español con precios irrisorios.\n\nVOX va a defender y a cuidar a nuestros productores, industria y sus productos. Lo haremos como ya lo estamos cumpliendo en Castilla y León, defendiendo al sector ganadero tanto en Bruselas como frente a un gobierno nacional y unos sindicatos que han pretendido atacar directamente a nuestro campo."
+ },
+ {
+  "id": "vox-0093",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "79. Refuerzo inmediato de los controles fronterizos para todos los productos de terceros países que lleguen a nuestro mercado. Debe vigilarse de manera rigurosa el etiquetado para prevenir el fraude y así proteger tanto a nuestras empresas y trabajadores como a nuestros consumidores, habituales víctimas de información errónea y del uso de pesticidas o productos fitosanitarios que llevan años prohibidos en Europa."
+ },
+ {
+  "id": "vox-0094",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "80. Protegeremos a nuestros productores de la normativa que amenaza la supervivencia del empleo a consecuencia de las pérdidas que está causando. Como ya hace VOX en Castilla y León, exigiremos en Bruselas la revisión de la legislación para asegurar un equilibrio entre la viabilidad de los sectores productivos y las garantías medioambientales y sanitarias, lejos de imposiciones ideológicas arbitrarias en nombre de la religión climática."
+ },
+ {
+  "id": "vox-0095",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "81. Crearemos la Oficina Nacional de lucha contra el fraude en el etiquetado que se encargará de controlar que el etiquetado sobre la procedencia de los productos extranjeros se ajusta a la realidad; comprobar que cumplen con los requisitos de producción exigidos en la Unión Europea tanto laborales como de utilización de fitosanitarios y con las cuotas establecidas en los distintos tratados y acuerdos."
+ },
+ {
+  "id": "vox-0096",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "82. Aplicación estricta del principio de preferencia comunitaria y revisión de los acuerdos de libre comercio suscritos con terceros países. Es imprescindible asegurar que los productos extranjeros estén sometidos a las mismas regulaciones y normativas que han de cumplir las empresas y productos españoles, cumpliendo estrictamente las cuotas de importación."
+ },
+ {
+  "id": "vox-0097",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "83. Revisaremos las relaciones comerciales con aquellos países que sistemáticamente practican la competencia desleal respecto de nuestros productos."
+ },
+ {
+  "id": "vox-0098",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "84. Exigiremos la imposición de aranceles a los productos agrícolas provenientes de Marruecos con el fin de que no copen el mercado nacional y europeo en detrimento de los productos españoles."
+ },
+ {
+  "id": "vox-0099",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "85. Refuerzo de la acción diplomática para promocionar y proteger nuestros productos en el exterior, así como garantizar siempre el efectivo ejercicio de sus derechos. El Gobierno de España no puede tolerar las humillaciones y criminalización de sectores nacionales como el vino, la carne o la fresa, como Sánchez sí ha permitido."
+ },
+ {
+  "id": "vox-0100",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "86. Defenderemos el comercio local y el producto nacional frente a las grandes multinacionales y franquicias que eluden sus obligaciones fiscales, comercian con los datos digitales cosechados en España, e impiden a nuestros pequeños comerciantes acceder al mercado en condiciones de igualdad."
+ },
+ {
+  "id": "vox-0101",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "87. Estableceremos un programa de incentivos y de reducción del entramado burocrático para facilitar el retorno a España de todas aquellas empresas que deslocalizaron su producción, ayudar a nuestros agricultores y ganaderos y favorecer el emprendimiento joven en el sector primario."
+ },
+ {
+  "id": "vox-0102",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "88. Fomentaremos la continuidad empresarial mediante incentivos y desgravaciones fiscales favoreciendo el relevo generacional en todas las empresas familiares."
+ },
+ {
+  "id": "vox-0103",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "89. Dejaremos sin acceso a cualquier tipo de ayuda y subvención pública a aquellas asociaciones y organizaciones ecologistas radicales que ataquen a nuestro sector primario, sus productos y el modo de vida tradicional."
+ },
+ {
+  "id": "vox-0104",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "90. Impulso al turismo en España. Tomaremos medidas fiscales y de promoción interior y exterior de esta industria para crear empleo y riqueza, y para vertebrar esa España abandonada por los sucesivos gobiernos. Fomentaremos el turismo rural, de montaña o interior, y apoyaremos la conservación y difusión de nuestro patrimonio natural y artístico."
+ },
+ {
+  "id": "vox-0105",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "91. Elaboraremos un Plan Nacional de Turismo que restablezca la posición de España como primera potencia turística mundial."
+ },
+ {
+  "id": "vox-0106",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "92. Revitalización de la industria del automóvil y de partes y componentes, a fin de asegurar la posición dominante de España en el sector, garantizando la convivencia natural de todos los vehículos, de combustión, eléctricos e híbridos, impulsando en Europa la suspensión inmediata de la prohibición del motor de combustión para 2035, asegurando el mantenimiento y creación de empleo."
+ },
+ {
+  "id": "vox-0107",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "93. Elaboraremos y ejecutaremos una Estrategia Industrial para España; fomentando cadenas de suministro seguras sobre todo en sectores estratégicos y con acuerdos bilaterales con naciones aliadas y fiables, para el beneficio recíproco de sus economías."
+ },
+ {
+  "id": "vox-0108",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "94. Corregiremos los desequilibrios comerciales de la cadena alimentaria que se encuentra tensionada por la presión que ejercen los eslabones superiores de la cadena sobre el más débil, generalmente el productor, para mantener sus márgenes. Es necesario limitar la subida de precios al consumidor final, empezando por eliminar los impuestos y normas verdes que estrechan aún más los márgenes de nuestros productores."
+ },
+ {
+  "id": "vox-0109",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "95. Garantizaremos que la distribución de nuestros productos por los distintos puntos de España y del extranjero se haga de manera eficaz y segura para nuestros trabajadores. Acometeremos las inversiones para la mejora de la logística y del transporte y en las comunicaciones de la actividad industrial."
+ },
+ {
+  "id": "vox-0110",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "96. Incentivaremos fiscalmente a las empresas que compren productos agrícolas nacionales. Del mismo modo, apoyaremos los métodos tradicionales y artesanales de producción, cultivo, cría y pesca para mejorar su competitividad en el mercado, generar empleo y asentar la población del territorio."
+ },
+ {
+  "id": "vox-0111",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "97. Conservaremos un stock mínimo permanente de bienes estratégicos, esto es, aquellos en los que el riesgo de ruptura sea inaceptable (en particular, medicamentos, equipos médicos, productos agroalimentarios, componentes electrónicos, baterías), que permita a España disponer rápidamente de los mismos en situaciones de particular emergencia."
+ },
+ {
+  "id": "vox-0112",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "98. El modelo de producción cooperativista es un modelo de éxito que está en constante crecimiento y desarrollo. Lo defenderemos a través de ayudas fiscales, reducción de la burocracia y un marco legislativo adaptado a su realidad."
+ },
+ {
+  "id": "vox-0113",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "99. Siempre que este gobierno ha tenido que tomar decisiones tanto en el interior como en el exterior ha acabado aliado con los enemigos de España produciendo un daño irreparable a las clases medias, al campo y las industrias. No vamos a permitir injerencias de países y lobbies verdes extranjeros que ataquen el producto español y a los españoles que trabajan duro para conseguirlo."
+ },
+ {
+  "id": "vox-0114",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Nuestras medidas"
+  ],
+  "texto": "100. Garantizaremos la seguridad jurídica y la homogeneización del caos normativo entre regiones para que España y sus productos sean más competitivos y desplieguen su potencial de exportación a Europa y a todo el mundo."
+ },
+ {
+  "id": "vox-0115",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "6. Producido en España",
+   "Algunas acciones destacadas de VOX sobre producto nacional"
+  ],
+  "texto": "PNL relativa a la defensa de la producción agraria española, protegiendo la producción agroalimentaria y hortofrutícola española frente a la competencia desleal y el uso de productos prohibidos en Europa por parte de terceros países (noviembre 2020).\n\nPNL contra las falsificaciones y fraudes en el marcado “CE”. Para la protección del consumidor y usuario, se debe impulsar el control en frontera para la prevención y sanción de las importaciones de falsificaciones y fraudes en el marcado CE (abril 2023).\n\nPNL relativa a impulsar la imagen turística de España incrementando las medidas de promoción turística de España tanto fuera como dentro de la nación (junio 2021).\n\nPNL relativa a detener la implantación en España del sistema de etiquetado nutricional frontal Nutri-Score y defender al sector agroalimentario español (marzo 2021).\n\nPNL relativa a la relocalización de la industria manufacturera en territorio español, creando un marco normativo incentivador en los ámbitos tributario, administrativo, ambiental y laboral que genere la vuelta a España de plantas productivas nacionales (febrero 2021)."
+ },
+ {
+  "id": "vox-0116",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "7. Salud"
+  ],
+  "texto": "La existencia de diecisiete sistemas sanitarios ha provocado la desprotección de nuestros compatriotas, una pérdida de la calidad y accesibilidad, unas peores condiciones laborales para el personal y ha dificultado la atención sanitaria en momentos críticos como la pandemia de la COVID.\n\nEl gobierno de Pedro Sánchez ha acentuado estos problemas estructurales de la Sanidad con una gestión de la crisis sanitaria del COVID-19 más centrada en la propia imagen y agenda ideológica del gobierno que en proteger a los españoles.\n\nLa crisis derivada del coronavirus ha mostrado, de la manera más trágica posible, la imperiosa necesidad de que también en Sanidad, España precisa recuperar su soberanía en tecnología y en medicamentos.\n\nLa vida y la salud física son bienes preciosos y deben ser cuidados racionalmente teniendo en cuenta las necesidades de nuestros compatriotas, la deontología profesional y el bien común. Priorizaremos la inversión y reordenación de los servicios de sanidad y salud pública con la misión de curar y cuidar, situando a las personas en el centro y atendiendo su dimensión física, psicológica, espiritual, familiar y social."
+ },
+ {
+  "id": "vox-0117",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "101. Implementaremos un verdadero Sistema Nacional de Salud mediante la recuperación de las competencias en materia sanitaria transferidas a las regiones, con el fin de establecer un sistema único, igual y de calidad en toda España y para todos los españoles."
+ },
+ {
+  "id": "vox-0118",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "102. Mientras se logra la recuperación de las competencias sanitarias, elaboraremos un Plan Nacional de Sanidad que subsane progresivamente el caos de gestión sanitaria. Este plan incluirá un refuerzo del Ministerio de Sanidad, una tarjeta sanitaria única; unificación de la historia clínica y farmacéutica digital, accesible al menos en español a los sanitarios de todo el país; y una cartera de servicios común."
+ },
+ {
+  "id": "vox-0119",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "103. Invertiremos más en Sanidad, gastando mejor. Cambiaremos la gestión, suprimiendo el gasto innecesario, y cumpliendo los presupuestos. Constituiremos un sistema de compras centralizado y transparente, para toda España que acabe con las ineficiencias regionales."
+ },
+ {
+  "id": "vox-0120",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "104. Implementaremos todas las medidas precisas para asegurar la libertad de elección de médico y centro; y a tal fin, se establecerán mecanismos para una evaluación nacional de resultados, a fin de que los pacientes puedan ejercer esa libertad de forma informada."
+ },
+ {
+  "id": "vox-0121",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "105. Mantendremos y potenciaremos un único sistema nacional de Formación Sanitaria Especializada para médicos internos residentes, y sus equivalentes para enfermeros, farmacéuticos, psicólogos, biólogos, físicos y químicos"
+ },
+ {
+  "id": "vox-0122",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "106. Presionaremos para que el desconocimiento de las lenguas regionales no sea en ningún caso un impedimento para el acceso por oposición a plazas de personal sanitario, como está ocurriendo hoy en algunas regiones de España; garantizando que el único requisito en materia de lengua sea el conocimiento del español."
+ },
+ {
+  "id": "vox-0123",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "107. Incremento de la inversión en Atención Primaria, con potenciación de la atención rural, de las zonas más saturadas. Se debe potenciar la atención presencial y la domiciliaria. La digitalización debe aplicarse para disminuir la burocracia."
+ },
+ {
+  "id": "vox-0124",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "108. Dotaremos, en colaboración con el resto de Administraciones, de los medios humanos y materiales necesarios para la puesta en funcionamiento o reapertura de los centros de Atención Primaria tanto a nivel ambulatorio como domiciliario en toda España, con especial atención a la España rural y a los barrios más saturados."
+ },
+ {
+  "id": "vox-0125",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "109. Reduciremos el volumen y tiempo de las listas de espera en todos los ámbitos, incentivando a los centros públicos para su reducción, y reforzando los conciertos con la sanidad privada."
+ },
+ {
+  "id": "vox-0126",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "110. Reforzaremos la Estrategia Nacional del Cáncer, fomentando la investigación, el diagnóstico precoz, la incorporación rápida de los tratamientos innovadores y la terapia de precisión, para reducir los tiempos de espera. Crearemos una red de Centros Nacionales de Oncología."
+ },
+ {
+  "id": "vox-0127",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "111. Promoveremos la investigación médica, con independencia de la rentabilidad comercial, de personas con enfermedades raras, enfermedades crónicas, y especialmente en las neurodegenerativas (ELA, EM, Alzheimer, etc. )."
+ },
+ {
+  "id": "vox-0128",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "112. Reforzaremos la Estrategia Nacional de Salud Mental, reforzando la prevención. Serán áreas prioritarias la prevención del suicidio y conductas autolíticas, los trastornos alimentarios y de autismo, así como las adicciones."
+ },
+ {
+  "id": "vox-0129",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "113. Aprobaremos una legislación sanitaria respetuosa con el derecho a la vida y a la integridad física y moral. Esto incluirá una Ley de Cuidados Paliativos que asegure el cuidado de las personas en las fases críticas y terminales de la vida, leyes de apoyo a la natalidad y la familia, así como la derogación de las leyes de eutanasia y del aborto."
+ },
+ {
+  "id": "vox-0130",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "114. Incluiremos en la cartera de servicios las prestaciones relacionadas con la salud bucodental y oftalmológica. Del mismo modo, suprimiremos de la Sanidad Pública aquellas intervenciones quirúrgicas y hormonales ajenas a la salud (cambio de sexo, aborto, eutanasia, etc.), protegiendo especialmente a los menores de estas prácticas."
+ },
+ {
+  "id": "vox-0131",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "115. Haremos efectivos los principios de igualdad, mérito y capacidad en la selección, acceso y promoción del personal sanitario en España."
+ },
+ {
+  "id": "vox-0132",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "116. Impulsaremos las reformas legislativas necesarias para garantizar las condiciones laborales óptimas para los profesionales sanitarios, acabar con su precariedad laboral y facilitar la retención de talento en el ámbito de la Sanidad pública. Pondremos especial atención en garantizar la conciliación familiar y laboral, especialmente de los profesionales con menores, o personas mayores o con discapacidad a su cargo, sin que tengan que renunciar a un sueldo digno para ello."
+ },
+ {
+  "id": "vox-0133",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "117. Garantizaremos la libertad de conciencia de todo el personal sanitario, para que no sea forzado a actuar contra su conciencia ante las imposiciones de la cultura de la muerte (aborto o eutanasia) o de la ideología trans, tanto en intervenciones médicas como quirúrgicas como en la dispensación de medicamentos que atenten contra la vida."
+ },
+ {
+  "id": "vox-0134",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "118. Defenderemos nuestra soberanía sanitaria y fortaleceremos la industria nacional de tecnología sanitaria y medicamentos para mejorar la respuesta sanitaria. Reforzaremos la AEMPS , acabando con el infierno burocrático y el caos normativo autonómico, que expulsan a nuestras industrias y disuaden la inversión industrial en España."
+ },
+ {
+  "id": "vox-0135",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "119. Impulsaremos la reforma en profundidad de la OMS para que sea realmente un mecanismo de coordinación y apoyo científico a los Estados miembros y deje de actuar según las órdenes de la dictadura China, como ha ocurrido en la investigación del origen de la COVID-19."
+ },
+ {
+  "id": "vox-0136",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "120. Nos opondremos a la reintroducción del llamado pasaporte verde y a las pretensiones de aprobación de un tratado de pandemias que ponga en manos de organizaciones supranacionales el control de nuestros sistemas sanitarios y la toma de decisiones críticas sobre la libertad, movilidad y acceso a la sanidad de los españoles."
+ },
+ {
+  "id": "vox-0137",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Nuestras medidas"
+  ],
+  "texto": "121. La Sanidad española debe dar preferencia sanitaria a todo español y residente legal y a los trabajadores españoles que regresen del extranjero, aunque sea temporalmente. En el caso de los inmigrantes en situación de ilegalidad, la atención abarcará las situaciones de urgencia vital y enfermedades infecto-contagiosas."
+ },
+ {
+  "id": "vox-0138",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "7. Salud",
+   "Algunas de las acciones más destacadas de VOX sobre salud"
+  ],
+  "texto": "Proposición no de Ley relativa a promover un modelo común de Atención Temprana en toda España (abril 2021).\n\nProposición no de Ley relativa al reconocimiento del grado de discapacidad mínimo del 33% a los pacientes de enfermedades crónicas, autoinmunes y neurodegenerativas con independencia del estadio de la enfermedad (junio 2020).\n\nProposición no de Ley relativa a prevenir los trastornos de la conducta alimentaria en adolescentes (diciembre 2021).\n\nProposición no de Ley relativa a la promoción de los biomarcadores en el cáncer de mama en el Sistema Nacional de Salud (noviembre 2022).\n\nProposición de Ley Orgánica de cuidados paliativos en el proceso final de la vida (octubre 2022)."
+ },
+ {
+  "id": "vox-0139",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles"
+  ],
+  "texto": "Tanto el gobierno de Sánchez como las agendas globalistas que suscribe, como la Agenda 2030, están persistiendo en las mismas recetas fallidas para combatir la desigualdad social, provocando que la brecha entre los más necesitados y las élites se haga más profunda. Fomento de la inmigración ilegal, priorizar la promoción de ideologías sectarias sobre las necesidades materiales de los trabajadores, aumento de la presión fiscal y normativa vinculada al ecologismo radical son algunas de las políticas globalistas que Sánchez ha aplicado en esta legislatura.\n\nEn consecuencia, la brecha de la desigualdad social ha seguido ensanchándose sin control, dejando las víctimas de siempre: las familias españolas más humildes. En VOX rechazamos que los derechos y libertades sean sólo para las élites y sus colectivos privilegiados. Es necesario facilitar el acceso a los medios sociales y económicos para ejercerlos, empezando por la Sanidad, Educación, Dependencia, Pensiones e Infraestructuras para todos los españoles."
+ },
+ {
+  "id": "vox-0140",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "122. Cuidaremos a nuestros mayores y a nuestros dependientes. Frente a la cultura de la muerte y del descarte, garantizaremos para nuestros mayores y dependientes el cuidado, la dedicación y las atenciones que merecen, reforzando las partidas a la dependencia, las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo, aumentando las plazas en residencias y los programas de atención a la soledad no deseada."
+ },
+ {
+  "id": "vox-0141",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "123. Incrementaremos el gasto público en Sanidad, Educación, Dependencia e Infraestructuras. Para poder lograrlo es necesario desmontar el sistema autonómico, poner fin a las duplicidades administrativas, reducir el número de ministerios, consejerías, diputados y parlamentos y terminar con el despilfarro político. Los impuestos han de ir destinados a mejorar las condiciones materiales de vida de los españoles."
+ },
+ {
+  "id": "vox-0142",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "124. Aumentaremos la inversión del Estado en las familias y fomentaremos las condiciones para el fortalecimiento de estas, promoviendo la natalidad y la conciliación. Desarrollaremos una legislación que proteja a las familias en ámbitos como el fiscal, apoyo a la natalidad, conciliación o acceso a servicios públicos."
+ },
+ {
+  "id": "vox-0143",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "125. Estableceremos la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda."
+ },
+ {
+  "id": "vox-0144",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "126. Asistiremos a todos los españoles en situación de necesidad. Acabaremos con la arbitrariedad con que las élites han utilizado las herramientas del Estado Social. Ellos han antepuesto ideologías sectarias como el género o la religión climática sobre la situación material de los españoles que más dificultades tienen para salir adelante."
+ },
+ {
+  "id": "vox-0145",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "127. Fomentaremos inversiones públicas en los barrios, provincias y regiones abandonadas por los poderes públicos. Se proveerán los equipamientos, infraestructuras de transporte y servicios de salud o cultura necesarios para paliar las desigualdades territoriales y acabar con la triste división entre ciudadanos de primera y ciudadanos de segunda."
+ },
+ {
+  "id": "vox-0146",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "128. La vivienda familiar debe ser un bien inatacable. El hogar familiar no podrá ser embargado como consecuencia del mero incumplimiento de obligaciones personales."
+ },
+ {
+  "id": "vox-0147",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "129. Impulsaremos la creación de una red nacional de albergues y comedores sociales, con unas condiciones suficientes de higiene y seguridad para los usuarios, para asistir a los más necesitados proporcionándoles un techo y sustento dignos."
+ },
+ {
+  "id": "vox-0148",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "130. Tras los gravísimos hechos ocurridos en centros tutelares de varias regiones como Baleares o la Comunidad Valenciana, los distintos gobiernos han mirado para otro lado. Nosotros impulsaremos una auditoría y reforma completa del sistema tutelar español, que debe proteger a los niños en situaciones excepcionales de vulnerabilidad o de desamparo y proporcionarles urgentemente un hogar. Los menores extranjeros deben ser repatriados con sus padres a sus países de origen, revisaremos la legislación, protocolos y acuerdos con otros países para hacer efectivas estas repatriaciones."
+ },
+ {
+  "id": "vox-0149",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "131. Programa de desgravaciones fiscales para los perceptores de rentas de jubilación y mayores de 65 años que incurran en cargas a favor de familiares menores de 35 años en concepto de gastos sanitarios, educación escolar y universitaria, práctica deportiva y adquisición de su primera vivienda."
+ },
+ {
+  "id": "vox-0150",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "132. La pandemia de coronavirus se cebó especialmente con nuestros mayores en las residencias. Mientras que VOX exigía una mejora de las residencias y sus protocolos sanitarios, otros bloqueaban cualquier intento de mejora o utilizaban la tragedia con espurios fines políticos. Seguiremos exigiendo una revisión del sistema residencial, especialmente de titularidad pública, para mejorar los protocolos, servicios y equipamientos."
+ },
+ {
+  "id": "vox-0151",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "133. Reforzaremos la terapia ocupacional, así como promoveremos un modelo común de Atención Temprana en todo el territorio nacional, evitando así las diferencias en función de la región de residencia. Asimismo, ampliaremos el servicio de AT para niños mayores de seis años para aquellos casos en los que el facultativo, especialista o pediatra lo estimen oportuno; garantizaremos una accesibilidad en condiciones de proximidad para los menores españoles que residen en el medio rural; y medidas fiscales para bonificar a las familias que tengan un miembro beneficiario de los servicios de AT."
+ },
+ {
+  "id": "vox-0152",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "134. Incluiremos en los preceptivos informes de impacto de familia un nuevo epígrafe de impacto en las personas con discapacidad. Dicho informe, con el nuevo añadido, será de carácter obligatorio y exigible para cumplir con la calidad normativa. Todas las leyes deberán adjuntar el informe de impacto de familia -incluyendo el nuevo epígrafe- para su tramitación y aprobación."
+ },
+ {
+  "id": "vox-0153",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "135. Impulsaremos, junto con los ayuntamientos, la supresión de las barreras arquitectónicas para garantizar la plena movilidad de los españoles con discapacidad; así como fomentaremos las actividades deportivas para personas con discapacidad."
+ },
+ {
+  "id": "vox-0154",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "136. Introduciremos la deducibilidad del trabajo doméstico de las enfermeras educadoras para la autonomía y la comunicación."
+ },
+ {
+  "id": "vox-0155",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "137. Pondremos límite a la desproporcionada proliferación de las casas de apuestas, regulando la concesión de licencias e impidiendo que estos establecimientos estén cerca de los centros de enseñanza, así como la implantación de otros límites claros que protejan a la sociedad de las graves consecuencias que el juego provoca, impulsando planes de prevención de la ludopatía. Nuestros barrios y pueblos no son casinos."
+ },
+ {
+  "id": "vox-0156",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "138. Garantizaremos la accesibilidad universal de la Administración Electrónica para que todas las personas puedan relacionarse sin exclusiones con la Administración por vías o medios digitales, sin perjuicio de proporcionar siempre una alternativa presencial."
+ },
+ {
+  "id": "vox-0157",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "139. Acabaremos con los trámites dispersos frente a muchos niveles de la Administración, impulsando una carpeta personal de cada español a través de la cual pudiese gestionar sus relaciones con las distintas Administraciones Públicas, al tiempo que se presta una atención prioritaria a aquellos sectores de la sociedad que tienen mayores dificultades con las nuevas tecnologías."
+ },
+ {
+  "id": "vox-0158",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "140. La digitalización se ha generalizado tras la pandemia. Apostaremos por programas específicos de prevención y atención sobre el uso, abuso y adicción a nuevas tecnologías, a los videojuegos y a redes sociales en niños y jóvenes; así como medidas especiales de apoyo a las personas que muestren dificultades con el uso de las nuevas tecnologías, como nuestros mayores, garantizando siempre una alternativa presencial en todas las gestiones ordinarias."
+ },
+ {
+  "id": "vox-0159",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "141. Terminaremos con las medidas injustas que impiden a los españoles desplazarse en el medio de transporte que libremente elijan por no contar con los recursos económicos suficientes para adquirir un vehículo propulsado por las fuentes de energía que más interesan y que imponen las agendas globalistas."
+ },
+ {
+  "id": "vox-0160",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "142. Perseguiremos los pisos patera impidiendo que los okupas y los inmigrantes ilegales puedan inscribirse en el padrón municipal. Acabaremos también, en colaboración con las Entidades Locales, con las cocinas fantasma en zonas residenciales que no cumplen con la normativa y que provocan ruidos, humos, suciedad y malos olores. La expansión desmedida de los pisos patera y de cocinas fantasma está dinamitando la convivencia vecinal en muchas ciudades españolas."
+ },
+ {
+  "id": "vox-0161",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Nuestras medidas"
+  ],
+  "texto": "143. Promoveremos un estilo de vida saludable, que proporcione a los miembros de las familias las herramientas necesarias para ser libres y no caer en adicciones, cuyas consecuencias para la persona y su familia pueden ser devastadoras."
+ },
+ {
+  "id": "vox-0162",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Algunas de las acciones más destacadas de VOX sobre políticas sociales"
+  ],
+  "texto": "Proposición no de Ley en el Congreso de los Diputados para la mejora del Sistema de autonomía personal y atención a las personas en situación de dependencia frente a las deficiencias del actual sistema SAAD (marzo 2021).\n\nMoción en el Congreso de los Diputados para aprobar, de manera inmediata, un Plan integral de prevención y control frente a la COVID-19 en residencias de mayores y otros servicios sociales de carácter residencial frente a la crisis sociosanitaria desatada por la COVID-19 y la nefasta gestión pública de las residencias (marzo 2021).\n\nProposición no de Ley en el Congreso de los Diputados para poner en marcha la Estrategia Nacional contra la soledad no deseada de las personas mayores y crear un sólido sistema de apoyo a la familia que agrupe medidas institucionales, tributarias, sociales, laborales, bioéticas y de concienciación social frente al modo de vida actual que dinamita las relaciones sociales y familiares (marzo 2022).\n\nProposición no de Ley en el Congreso de los Diputados para la promoción de la Terapia Ocupacional y para crear nuevos centros ocupacionales en España (noviembre 2020)."
+ },
+ {
+  "id": "vox-0163",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "8. Protección social de los españoles",
+   "Algunas de las acciones más destacadas de VOX sobre políticas sociales"
+  ],
+  "texto": "Proposición no de Ley para garantizar la protección y el cuidado de los menores tutelados en los centros de protección de menores de todo el territorio español frente a los abusos y la explotación sexual que puedan haber ocurrido en centros de protección de menores en España y para asegurar el retorno de los MENA a sus países de origen (febrero 2022)."
+ },
+ {
+  "id": "vox-0164",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad"
+  ],
+  "texto": "En un momento de crisis económica y carestía nacional, el Gobierno de Sánchez bate récords en recaudación mientras los españoles baten récords en miseria. Nunca antes el abismo entre el estado de bienestar de las élites y la cruda realidad de los españoles ha sido mayor. Es indecente que los privilegios de los de siempre sean sostenidos a costa del esfuerzo de las clases medias y trabajadoras. Además, la asfixia y desigualdades fiscales provocadas por el estado autonómico están lastrando el desarrollo de nuestras empresas, el crecimiento de nuestra economía y la prosperidad de nuestros hogares.\n\nEn VOX pondremos fin al infierno fiscal y burocrático que sufren los españoles bajando radicalmente todos los impuestos y recortando drásticamente el gasto político innecesario para impulsar nuestra competitividad y reforzar nuestras infraestructuras y servicios públicos."
+ },
+ {
+  "id": "vox-0165",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "144. Pondremos en marcha la mayor y más profunda reforma fiscal de la historia reciente, que incluirá en todo caso la simplificación de normativas, trámites y procedimientos; ampliando de forma decidida los supuestos de silencio administrativo positivo para el administrado."
+ },
+ {
+  "id": "vox-0166",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "145. Eliminaremos todo tipo de coste público (tasas e impuestos) y minimizaremos los trámites para la constitución y puesta en marcha de una empresa sea cual sea la forma jurídica que adopte."
+ },
+ {
+  "id": "vox-0167",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "146. En materia presupuestaria, elaboraremos presupuestos de base 0, marcando como objetivo la eliminación progresiva del déficit y de la deuda pública que condena a la ruina a las futuras generaciones, optimizando las cuentas públicas."
+ },
+ {
+  "id": "vox-0168",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "147. Llevaremos a cabo una reforma total del sistema fiscal en España para proteger a los españoles del infierno fiscal y burocrático al que han sido sometidos en las últimas décadas bajo gobiernos nacionales y autonómicos de cualquier signo. Ello permitirá a los españoles cumplir mejor sus obligaciones y reducirá los costes de recaudación vinculados a la AEAT. La cita previa será potestativa del ciudadano y el trabajo remoto se establecerá en unidades administrativas que acrediten, objetivamente, un alto grado de satisfacción ciudadana."
+ },
+ {
+  "id": "vox-0169",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "148. IRPF: para implementar la perspectiva de familia, fortaleceremos la economía de las familias y protegeremos su capacidad de ahorro e inversión procediendo a la simplificación progresiva y continuada del IRPF a un tipo único reducido del 15% a aplicar sobre bases imponibles inferiores a 70.000 euros y un tipo ordinario del 25% a aplicar a bases imponibles superiores a dicha cantidad, aplicando la exención de 22.000€ anuales de rentas del trabajo con independencia de tener uno o dos pagadores.\n - 148.1 Los tipos únicos del IRPF del 15% y del 25% se reducirán cuatro puntos por cada hijo, de modo que una familia con cuatro hijos no tributará en el IRPF si las rentas son inferiores a 70.000 euros y pagará solo un 9% si sus rentas son superiores a 70.000 euros.\n Hasta la consecución del tipo único al 15%:\n - 148.2 Recuperaremos la deducción por inversión en vivienda habitual en el IRPF para que los españoles con préstamo hipotecario vigente para su vivienda habitual puedan deducirse los intereses que abonan y compensar directamente en sus bolsillos la subida de tipos de interés, favoreciendo la adquisición en propiedad.\n - 148.3 Extenderemos a toda la Nación la deducción por costes de alquiler en el IRPF para que todos los españoles con contratos de alquiler puedan deducirse parte de su coste y compensar directamente en sus bolsillos la subida del IPC.\n - 148.4 El ahorro dejará de tributar por su falso incremento provocado por la inflación incluyendo tablas de actualización automática; y las pensiones contributivas estarán exentas de IRPF por justicia con quienes han tributado durante toda su vida laboral.\n - 148.5 El resto de las deducciones, reducciones y bonificaciones –muchas de ellas de contenido ideológico– se reducirán progresiva y continuadamente acompasando su eliminación a la reducción efectiva del tipo aplicable, para facilitar su gestión, reduciendo costes y dificultades a los españoles.\n - 148.6 Los costes laborales derivados de la contratación de asistencia en el hogar y personal sanitario de ayuda a las familias, igualmente, los gastos escolares reducirán la base imponible del IRPF.\n - 148.7 Aprobaremos una nueva deducción por nacimiento o adopción en el IRPF, por un importe de 1.200 euros para el primer hijo, 1.600 euros por el segundo, 2.500 por el tercero y 2.750 por el cuarto hijo en adelante, con la posibilidad de cobro de manera anticipada a través de la Agencia Tributaria."
+ },
+ {
+  "id": "vox-0170",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "149. IVA: bajaremos radicalmente el IVA en los productos de primera necesidad y esenciales, tales como productos y fármacos infantiles, pañales o productos geriátricos); eliminaremos el IVA para la adquisición de primera vivienda habitual; y eliminaremos la doble imposición actual que se produce en aquellos artículos ya gravados con impuestos especiales.\n - Revertiremos la subida de IVA realizada en 2012, la mayor subida del IVA del mundo que fue perpetrada por el PP, pasando de nuevo el tipo reducido al 8% y el tipo general al 18%. A su vez, revertiremos las subidas de más de 17 puntos en el material escolar, así como en cine y peluquerías, entre otros productos y servicios."
+ },
+ {
+  "id": "vox-0171",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "150. Impuesto de Sociedades: reducción del tipo progresiva y continuada en la legislatura hasta alcanzar el 15% y simplificación del Impuesto sobre Sociedades para favorecer el crecimiento de nuestras empresas y la creación de empleo en España, así como para atraer los beneficios generados por empresas españolas en el exterior. El tipo aplicable se reducirá efectivamente en función de la relocalización de beneficios en España y de la creación efectiva de empleo en España, con incentivos fiscales a la inversión y a la reinversión de beneficios y plusvalías en bienes y activos tangibles e intangibles; eliminando toda discriminación de la inversión por tamaño."
+ },
+ {
+  "id": "vox-0172",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "151. Suprimiremos el Impuesto sobre el Patrimonio, el Impuesto sobre Sucesiones y Donaciones y Plusvalías municipales en todo el territorio nacional, impuestos que suponen confiscaciones injustas, duplicadas o desproporcionadas del patrimonio de los españoles."
+ },
+ {
+  "id": "vox-0173",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "152. Modificaremos la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias para asegurar la igualdad esencial entre españoles en los impuestos cedidos, especialmente, Impuesto de Actos Jurídicos Documentados (AJD) y el Impuesto de Transmisiones Patrimoniales (ITP).\n - 152.1 Una vez recuperados, reduciremos el tipo general del 1,5% al 0,5% del AJD para fomentar la transmisión de bienes inmuebles y favorecer de esta manera la actividad inmobiliaria, ayudando a reducir así los precios finales de la compra de viviendas y reactivando la actividad económica de un sector que consideramos locomotora económica; y bonificaremos el ITP en cuota del 100% para compra de vivienda habitual, cuyo precio sea inferior o igual a 300.000 euros, reduciéndolo en otro caso al 6% y al 3% para familias numerosas.\n - 152.2 Igualmente, la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT, poniendo fin a la proliferación de Agencias tributarias regionales, que incrementan el gasto y la desigualdad entre españoles."
+ },
+ {
+  "id": "vox-0174",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "153. Modificaremos la Ley Reguladora de Haciendas Locales para aumentar los supuestos de bonificación del Impuesto sobre Bienes Inmuebles (IBI), como en el caso de las familias en las que uno de los cónyuges decida dedicarse al cuidado de sus hijos."
+ },
+ {
+  "id": "vox-0175",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "154. A su vez, aplicaremos una reducción progresiva de impuestos y gravámenes que pesan sobre los suministros del hogar familiar y, especialmente, sobre las familias numerosas (electricidad, agua, gas…)."
+ },
+ {
+  "id": "vox-0176",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "155. La Agencia Tributaria no puede ser un inmenso aparato al servicio de la voracidad recaudatoria del gobierno de turno. Revisaremos y ampliaremos todas las medidas de protección del contribuyente y mecanismos de segunda oportunidad, para que los españoles que se encuentren en dificultad no se vean perjudicados por una actuaciones abusivas de la Administración. Restableceremos el Estatuto y Consejo de Defensa del Contribuyente integrado por expertos independientes."
+ },
+ {
+  "id": "vox-0177",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "156. Una enmienda de PSOE y Podemos introducida a última hora a la Ley 13/2023, de 24 de mayo, sobre la “autoliquidación rectificativa”, ha dejado en una posición de riesgo de sanción a gran cantidad de familias españolas, acabando con la seguridad del sistema anterior. Exigiremos que en los reglamentos afectados se especifique que la Administración no podrá iniciar un expediente sancionador por las cantidades a devolver que procedan de la presentación de estas autoliquidaciones rectificativas, con el objetivo de proteger a las familias frente a los continuos ataques de la izquierda."
+ },
+ {
+  "id": "vox-0178",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "157. Promoveremos la educación financiera y fiscal con el objetivo de dotar de protección a los españoles frente a los abusos contra su patrimonio, que tanto esfuerzo les ha costado cosechar."
+ },
+ {
+  "id": "vox-0179",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "158. Usaremos como indicador principal el “esfuerzo fiscal”, en lugar de la presión fiscal, con el fin de calcular lo que les cuesta a las familias y empresas españolas el pago de sus obligaciones tributarias."
+ },
+ {
+  "id": "vox-0180",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "159. Promocionaremos el sector primario y la actividad económica propia de las zonas rurales mediante la rebaja acelerada de impuestos para las nuevas explotaciones agrarias y las heredadas."
+ },
+ {
+  "id": "vox-0181",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "160. Implementaremos un programa de deducciones para incentivar las inversiones en actividades económicas a todos los españoles bajo el principio de igualdad, y a los extranjeros que inviertan España, promoviendo especialmente el regreso de empresas y empleo deslocalizado en el extranjero, y las inversiones en economía real con creación efectiva de empleo."
+ },
+ {
+  "id": "vox-0182",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "161. Mejoraremos los incentivos fiscales para las PYMEs que inviertan en I+D, así como favoreceremos un entorno económico proclive a la innovación."
+ },
+ {
+  "id": "vox-0183",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "162. Estableceremos una fórmula para que los gigantes tecnológicos, además de pagar correctamente sus impuestos, coticen también por los datos digitales que cosechan en España. Hay que defender la soberanía nacional y personal de esos datos. Como primer paso, de acuerdo con la propuesta política de España Decide, se consultará al pueblo español mediante la aplicación del Artículo 92 de la Constitución Española, relativo a consultas sobre decisiones políticas de especial trascendencia, su voluntad sobre control del tratamiento y almacenaje de sus datos personales, especialmente por parte de empresas extranjeras."
+ },
+ {
+  "id": "vox-0184",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "163. Cada vez que comemos, compramos, trabajamos, descansamos o hacemos deporte estamos generando datos, y difícilmente somos conscientes de la cantidad de información que compartimos sin saberlo. Las plataformas digitales, con sedes radicadas en el extranjero, venden hasta un 80% de los datos que recogen de nosotros. Esto significa que, sin saberlo, nos están expropiando digitalmente y haciendo dinero, habitualmente en forma de publicidad. Es necesario pagar a los dueños de esos datos por cederlos a terceros. Según estudios recientes a nivel internacional, una familia de cuatro miembros podría ingresar 18.000 euros si se le paga una cantidad por los datos que ya cede de manera forzada, ya que no tiene otra forma de acceder a ciertos servicios digitales imprescindibles en la actualidad sin aceptar estos términos. Es necesario regular esta situación, empezando por las siguientes medidas:\n - 163.1 Crearemos una pasarela de datos de obligado peaje para las grandes tecnológicas extranjeras que quieran sacar a sedes extranjeras datos obtenidos en territorio nacional. Este mecanismo implicará el pago de un porcentaje al particular del que se obtengan los datos, además de la correspondiente tributación.\n - 163.2 Protegeremos la soberanía de los datos de los españoles garantizando la máxima información y transparencia en la cesión de los datos personales en internet; siempre y cuando no suponga una amenaza para la seguridad nacional.\n - 163.3 Reforzaremos los mecanismos de persecución de la evasión fiscal para que toda la economía sumergida digital se incorpore a la economía real, y aporte al Producto Interior Bruto nacional (PIB).\n - 163.4 Impulsaremos la mejora de las directivas europeas en materia de protección de datos para fomentar que todos los datos obtenidos en un Estado Miembro sean almacenados en servidores en esas mismas naciones, o se tribute y pague a los particulares por su exportación."
+ },
+ {
+  "id": "vox-0185",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "164. Promoveremos iniciativas regulatorias y de impulso de la transparencia para aquellas empresas que ostentan una posición de dominio de mercado; en especial, si se trata de un sector estratégico (como el energético o de telefonía)."
+ },
+ {
+  "id": "vox-0186",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "165. Impulsaremos un plan de ayudas a la conservación de empresas familiares y centenarias mediante incentivos para mantener la actividad y el empleo, facilitando el relevo generacional. Aumentaremos las bonificaciones y deducciones fiscales a las empresas que compren producto nacional, priorizando los proveedores nacionales y ayudando a pequeños comerciantes y productores españoles; e impulsaremos líneas de ayudas al comercio local y pequeños negocios a través de bonos descuento para el consumo de proximidad."
+ },
+ {
+  "id": "vox-0187",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "166. Dotaremos de incentivos (fiscales, laborales, etc.) a las empresas radicadas en zonas especialmente poco pobladas de la geografía nacional o con especial vulnerabilidad, como el Campo de Gibraltar."
+ },
+ {
+  "id": "vox-0188",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "167. Para poder llevar a cabo la rebaja radical de impuestos que alivie a las familias españolas, las Administraciones Públicas deben acometer un plan de reducción del gasto político que se fije en la eliminación de las partidas de carácter improductivo, duplicado o meramente ideológico, que en nada benefician al bienestar socioeconómico de las familias españolas."
+ },
+ {
+  "id": "vox-0189",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "168. Acometeremos una revisión sistemática y minuciosa de las Administraciones Públicas, dirigida a racionalizar su estructura y funciones, así como la de los diferentes organismos y entidades pertenecientes al sector público español, enumerando y suprimiendo todos aquellos organismos innecesarios o meramente ideológicos. A su vez, auditaremos y eliminaremos todo el gasto público relacionado con los Objetivos de Desarrollo Sostenible (ODS) y la Agenda 2030."
+ },
+ {
+  "id": "vox-0190",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "169. Suprimiremos todas las oficinas de implantación de la Agenda 2030 y crearemos una Oficina Estratégica para el Interés Nacional que vele por los intereses de los españoles en el ámbito económico, defendiendo los intereses de las empresas españolas en el exterior y atrayendo inversiones productivas."
+ },
+ {
+  "id": "vox-0191",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "170. Procederemos a la reestructuración de la Administración, impulsada tanto desde las Cortes Generales como desde los parlamentos regionales, integrando los servicios públicos esenciales en la estructura central del Estado (Sanidad, Educación, Justicia…). A su vez, cerraremos aquellos ministerios, secretarías de estado y direcciones generales que hayan demostrado su inutilidad y sean simples herramientas de propaganda ideológica del Gobierno, como el Ministerio de Igualdad."
+ },
+ {
+  "id": "vox-0192",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "171. Acabaremos con las subvenciones a los sindicatos, partidos políticos y patronal. Estas organizaciones, que en muchas ocasiones han renunciado a defender los intereses de sus asociados, deben sostenerse con la financiación de sus integrantes. Como paso previo, consultaremos al pueblo español sobre su voluntad de eliminar las subvenciones a partidos, sindicatos y patronales en aplicación del artículo 92 de la Constitución, sobre consultas políticas de especial relevancia."
+ },
+ {
+  "id": "vox-0193",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "172. Cerraremos todos los chiringuitos públicos ideológicos regados con dinero público como los chiringuitos LGTB, de memoria histórica, ecologistas radicales o separatistas o vinculados a la implementación de la Agenda 2030 y pondremos fin a las subvenciones y ayudas cuando se trate de entidades privadas."
+ },
+ {
+  "id": "vox-0194",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "173. Exigiremos, como ya hemos hecho a nivel regional, la eliminación de todos los organismos autonómicos y locales de acción exterior y ayuda a la cooperación internacional. Sólo el Estado puede realizar ambas según sus atribuciones constitucionales."
+ },
+ {
+  "id": "vox-0195",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "174. Cerraremos todos los organismos destinados a crear estructuras paralelas del estado (consejos de juventud, defensores del pueblo, consejos consultivos, agencias meteorológicas, cartográficas…), que suponen un gasto político ineficaz pagado por todos y que se han convertido en voceros del gobierno autonómico de turno."
+ },
+ {
+  "id": "vox-0196",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "175. Pondremos a las delegaciones territoriales de RTVE al servicio de todos los españoles, fomentando que sean medios que reflejen la realidad cultural y la actualidad de las distintas provincias. Con ello se dará el primer paso para el cierre de las televisiones autonómicas, que sirven como altavoces del odio a España con el dinero de todos, fuentes de despilfarro e instrumentos al servicio del gobierno regional de turno."
+ },
+ {
+  "id": "vox-0197",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "176. El dinero público sí es de alguien, es de quienes pagan sus impuestos. Los vecinos merecen saber el destino de sus impuestos con total transparencia. Procederemos a la fiscalización de los caudales públicos, la persecución de la corrupción, la devolución efectiva de todos los fondos públicos obtenidos ilegalmente y la protección integral de los denunciantes."
+ },
+ {
+  "id": "vox-0198",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "177. Crearemos una Oficina Nacional de lucha contra el Fraude y la Corrupción, que garantice la independencia en la función y la igualdad de los españoles, poniendo fin a la dispersión autonómica. Mejoraremos los mecanismos y portales de transparencia, denuncia y rendición de cuentas para prevenir la corrupción en la Administración con el dinero de los españoles. A su vez, lucharemos contra la evasión y la elusión fiscal, especialmente de multinacionales y gigantes de internet. Es necesaria una respuesta contundente al fenómeno del traslado de ganancias de España a paraísos fiscales."
+ },
+ {
+  "id": "vox-0199",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "178. Defenderemos el derecho de los españoles a utilizar la moneda en curso legal, en billetes y monedas, oponiéndonos a la eliminación del dinero en efectivo. Además, no obligaremos a las pequeñas empresas a aceptar pagos electrónicos."
+ },
+ {
+  "id": "vox-0200",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "179. El Estado de las Autonomías es uno de los grandes frenos al crecimiento económico e industrial y la atracción de la inversión a España. Recuperaremos la unidad de mercado interior, así como las competencias económicas para el Estado. Reduciremos el exceso de legislación de las actividades económicas que actúan como barreras de entrada para los nuevos empresarios y autónomos."
+ },
+ {
+  "id": "vox-0201",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "180. Unificaremos la legislación que afecta al suelo, tramitación de permisos, comercio, exigencias de calidad, requisitos lingüísticos, estrategias de atracción de la inversión etc. Sólo así podremos trasladar a las empresas e inversores un plan claro y determinado como nación sin inseguridad jurídica."
+ },
+ {
+  "id": "vox-0202",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "181. Despolitizaremos los órganos del Estado que Sánchez ha tratado de patrimonializar con fines partidistas como el Tribunal de Cuentas, el Banco de España o la Comisión Nacional de los Mercados y la Competencia (CNMC)."
+ },
+ {
+  "id": "vox-0203",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Nuestras medidas"
+  ],
+  "texto": "182. Vigilaremos, como no se ha hecho jamás, el impacto económico y social para la economía española y para las familias, de cualquier Reglamento, Directiva o Decisión comunitaria, antes de su aprobación, para exigir en Bruselas su no aprobación o modificación antes de aprobarse, así como antes de la ratificación de cualquier Tratado Internacional."
+ },
+ {
+  "id": "vox-0204",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Algunas de las acciones más destacadas de VOX sobre fiscalidad"
+  ],
+  "texto": "Proposición de Ley y Proposición No de Ley para suprimir el Impuesto sobre Sucesiones y Donaciones (noviembre 2020).\n\nProposición no de Ley para la protección de las familias y mejorar la capacidad adquisitiva de las familias a través de reducciones en el IRPF, cotizaciones sociales, reducción de impuestos asociados a la adquisición de vivienda y la supresión del Impuesto sobre Sucesiones y Donaciones; frente al actual expolio fiscal (marzo 2023).\n\nProposición no de Ley para establecer medidas que protejan las empresas españolas e incentiven la inversión en España como reformas para reducir el esfuerzo fiscal, promoviendo un marco fiscal y laboral de simplificación normativa y de rebaja de impuestos que incentive la contratación, acompañado de una reducción del gasto político improductivo que reduzca el déficit público (marzo 2023).\n\nProposición no de Ley para asegurar la coherencia de los Presupuestos Generales del Estado con las necesidades reales de los españoles y el alivio de la carga fiscal de las clases medias y populares mejorando la eficiencia del gasto público, estableciendo la metodología de base cero en la elaboración de los presupuestos y sometiendo a consulta pública las políticas llevadas a cabo con impacto presupuestario que han sido tomadas a espaldas de los españoles (noviembre 2022)."
+ },
+ {
+  "id": "vox-0205",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "9. Fiscalidad para la prosperidad",
+   "Algunas de las acciones más destacadas de VOX sobre fiscalidad"
+  ],
+  "texto": "Proposición no de Ley exigiendo la auditoría y racionalización del gasto de las entidades pertenecientes al sector público institucional de la Administración General del Estado para identificar duplicidades y eliminarlas (mayo 2022)."
+ },
+ {
+  "id": "vox-0206",
+  "partido": "vox",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa"
+  ],
+  "texto": "El gobierno de Sánchez y las entidades supranacionales están imponiendo un modelo de puertas abiertas que ha importado inseguridad y ha provocado ruina, dinamitando el vínculo social y privando a las nuevas generaciones de una infancia como la que tuvieron sus padres. Además, Sánchez y su gobierno han abandonado a nuestros policías y guardias civiles a su suerte, no proporcionándoles los suficientes medios humanos y materiales, ni el amparo legal necesario para defender España y los derechos y libertades de los españoles.\n\nEn VOX queremos Instituciones de Seguridad y Defensa al servicio de los españoles y sus familias, con unas Fuerzas Armadas profesionales y unas Fuerzas y Cuerpos de Seguridad del Estado bien dimensionadas con todos los recursos necesarios para defender nuestra soberanía y garantizar nuestra seguridad y libertad."
+ },
+ {
+  "id": "vox-0207",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa",
+   "Nuestras medidas"
+  ],
+  "texto": "183. La garantía de la soberanía de España exige que no sólo el Estado retenga la competencia en materia de Defensa y que las administraciones autonómicas no se inmiscuyan en ellas, sino que le sean inmediatamente devueltas aquellas competencias en materia de Seguridad, Interior, Tráfico, Protección Civil y Vigilancia Marítima, así como aquellas en el ámbito de Justicia e Instituciones Penitenciarias."
+ },
+ {
+  "id": "vox-0208",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa",
+   "Nuestras medidas"
+  ],
+  "texto": "184. Los funcionarios de Prisiones serán agentes de autoridad y junto a los miembros de las FFAA y FCSE recibirán la adecuada instrucción y adiestramiento y dispondrán de los medios humanos, recursos materiales, seguridad jurídica y amparo legal necesarios para no padecer un calvario judicial o administrativo derivado de actuaciones practicadas en el ejercicio de sus funciones, impulsando su sectorización."
+ },
+ {
+  "id": "vox-0209",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa",
+   "Nuestras medidas"
+  ],
+  "texto": "185. Una nueva Estrategia de Seguridad Nacional integrará Defensa, Interior e Inteligencia y permitirá prevenir y evitar eficazmente cualquier peligro, amenaza o agresión contra la independencia o la integridad territorial de España, los intereses nacionales, las infraestructuras críticas, ciberseguridad y soberanía de datos, soberanía industrial y energética, recursos naturales, así como la estabilidad del Estado de Derecho y sus instituciones."
+ },
+ {
+  "id": "vox-0210",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa",
+   "Nuestras medidas"
+  ],
+  "texto": "186. La recuperación de competencias exige que las FFAA y todas las policías dependan en última instancia del Estado a través del Ministerio correspondiente. Hasta que sea efectivo, alcanzaremos la equiparación real en salario y la justa jubilación para las Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad del Estado (Guardia Civil, Cuerpo Nacional de Policía), Servicio de Vigilancia Aduanera y policías autonómicas y locales. Dignificación del trabajo policial y aumento de las sanciones a la resistencia a la autoridad o a sus agentes en el ejercicio de sus funciones."
+ },
+ {
+  "id": "vox-0211",
+  "partido": "vox",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "10. Seguridad y defensa",
+   "Nuestras medidas"
+  ],
+  "texto": "187. Un Mando Integrado de Gestión de las Fronteras salvaguardará la inviolabilidad del territorio nacional mediante la vigilancia, control e inspección de personas y mercancías extranjeras en el acceso a España por vía terrestre, marítima y aérea. Despliegue militar en las fronteras de Ceuta, Melilla y Canarias para garantizar la protección de esos territorios ante invasiones promocionadas desde estados vecinos u organizaciones internacionales."
+ }
+]

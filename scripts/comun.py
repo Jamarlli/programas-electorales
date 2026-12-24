@@ -31,7 +31,8 @@ def escribir_jsonl(ruta, filas):
 
 
 def texto(p):
-    return ' '.join(''.join(p.itertext()).split())
+    # el BOE mete a veces espacios de ancho cero (U+200B) dentro de una palabra
+    return ' '.join(''.join(p.itertext()).replace('\u200b', '').split())
 
 
 def parrafos(ruta_xml):
@@ -119,19 +120,28 @@ def leer_boe(F, M):
     Devuelve (proclamadas, todas). Cada lista lleva además literal, nombre, siglas, circunscripcion y clave.
     """
     listas = listas_boe(F / 'boe.xml')
-    # correcciones de errores publicadas después, con el texto exacto de «donde dice» y «debe decir»
+    # Correcciones de errores publicadas después, con el texto exacto de «donde dice» y «debe decir». Si además lleva
+    # «proclamada», la corrección cambia si la lista está proclamada (el BOE lo dice con «No proclamada.» tras la cabecera).
     textos = {}
     for c in M['correcciones_boe']:
         if c['boe'] not in textos:
             textos[c['boe']] = correcciones_texto(F / f"boe-correccion-{c['boe']}.xml")
         t = textos[c['boe']]
         for frase in (c['donde_dice'], c['debe_decir']):
-            if f'«{frase}' not in t:
+            if f'«{frase}' not in t and f'«Candidatura núm.: {frase}' not in t:
                 fallo(f"la corrección {c['boe']} no contiene «{frase}»")
         hits = [l for l in listas if l['junta'] == c['junta'] and l['camara'] == c['camara']
-                and l['cabecera'] == c['donde_dice']]
+                and c.get('isla') in (None, l['isla']) and l['cabecera'] == c['donde_dice']]
         if len(hits) != 1:
             fallo(f"corrección {c}: {len(hits)} listas con esa cabecera")
+        if 'proclamada' in c:
+            si, no = (re.escape(c[k]) + r'\.? ' for k in (('debe_decir', 'donde_dice') if c['proclamada']
+                                                          else ('donde_dice', 'debe_decir')))
+            if not (re.search(no + r'No proclamada', t) and re.search(si + r'(?!No proclamada)', t)):
+                fallo(f"la corrección {c['boe']} no cambia la proclamación de «{c['donde_dice']}»")
+            if hits[0]['proclamada'] == c['proclamada']:
+                fallo(f"corrección {c}: la lista ya estaba así en el BOE")
+            hits[0]['proclamada'] = c['proclamada']
         hits[0]['cabecera'] = c['debe_decir']
         hits[0]['correccion'] = c['boe']
     lectura = {x['literal']: x for x in M['lectura_siglas']}
@@ -154,6 +164,20 @@ def leer_boe(F, M):
     if (set(lectura) | set(excep)) - usadas:
         fallo(f'lectura_siglas o excepciones sin uso: {(set(lectura) | set(excep)) - usadas}')
     return [l for l in listas if l['proclamada']], listas
+
+
+def fuente_resultados(F, M):
+    """De quién son los resultados: «interior» (provisionales) o «jec» (definitivos, de la Junta Electoral Central)."""
+    f = M['eleccion'].get('fuente_resultados')
+    if f is None:
+        hay = [x for x, fichero in (('interior', 'interior-congreso.json'), ('jec', 'jec-cuadros.xml'))
+               if (F / fichero).is_file()]
+        if len(hay) != 1:
+            fallo(f'fuentes/ tiene resultados de {hay or "nadie"}: di cuáles se usan en eleccion.fuente_resultados')
+        f = hay[0]
+    if f not in ('interior', 'jec'):
+        fallo(f'eleccion.fuente_resultados desconocida: {f}')
+    return f
 
 
 def catalogo(C, eleccion, M):

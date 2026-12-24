@@ -1,0 +1,49 @@
+{
+ "amb-general": [
+  "ecp-0350"
+ ],
+ "amb-clima": [
+  "psoe-0764",
+  "sumar-0653"
+ ],
+ "edu-convivencia": [
+  "psoe-0725",
+  "psoe-0770"
+ ],
+ "soc-juventud": [
+  "psoe-0680"
+ ],
+ "amb-residuos": [
+  "junts-0240"
+ ],
+ "cul-deporte": [
+  "pp-0437",
+  "psoe-0759",
+  "bng-0303"
+ ],
+ "ener-mercado": [
+  "pp-0143",
+  "pnv-0127"
+ ],
+ "ener-renovables": [
+  "junts-0784",
+  "junts-0795"
+ ],
+ "edu-centros": [
+  "sumar-0484",
+  "sumar-0813"
+ ],
+ "san-salud-publica": [
+  "ecp-0256"
+ ],
+ "edu-universidad": [
+  "pp-0021",
+  "erc-0070"
+ ],
+ "soc-servicios": [
+  "sumar-0580"
+ ],
+ "dig-industria": [
+  "sumar-0022"
+ ]
+}

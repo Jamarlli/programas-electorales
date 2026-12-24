@@ -1,0 +1,24 @@
+# ruta:erc:103: «integra» es errata de «integral»: el texto del apartado habla de «una reforma integral»; «íntegra» dice otra cosa
+@@@ ruta:erc:103
+@s
+a) Una reforma fiscal integral que garantice una distribución justa de la riqueza
+# ruta:ecp:15: «pel canvi» es finalidad (el apartado: «que promoguin els canvis…»); «por el cambio» se leía como causa
+@@@ ruta:ecp:15
+@s
+1.4.3. Impulsar una fiscalidad ambientalmente avanzada para el cambio de modelo productivo y de consumo
+# ruta:ecp:40: calco de «per» final: «modelo productivo por un empleo» → «para un empleo»
+@@@ ruta:ecp:40
+@s
+1.6.16. Potenciar la reindustrialización y la internacionalización: un nuevo modelo productivo para un empleo estable y de calidad
+# ruta:ecp:112: concordancia errónea del original (regla 11): «protejan… y fomente» → «fomenten»
+@@@ ruta:ecp:112
+@s
+3.3.8 Aprobar una nueva ley de arrendamientos urbanos y medidas fiscales que protejan a las personas arrendatarias y fomenten la estabilidad en la vivienda de alquiler
+# ruta:ecp:118: modalidad: «no ha d’estar» es prohibición; «no tiene que estar» puede leerse como «no hace falta que esté»
+@@@ ruta:ecp:118
+@s
+3.4.5. Recuperar los criterios pedagógicos para llevar a cabo esta planificación, la cual no debe estar sustentada por criterios económicos
+# ruta:ecp:209: calco de «per» final: «medidas por unas instituciones» → «para unas instituciones»
+@@@ ruta:ecp:209
+@s
+5.2.4.6. Promover medidas para unas instituciones con equidad de género

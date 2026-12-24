@@ -1,0 +1,14 @@
+# ecp-1299: desdoblamiento en el orden del original («treballadors i treballadores»)
+@@@ ecp-1299
+@t
+Proponemos derogar todos los aspectos regresivos del Código Penal, por ejemplo, suprimir la prisión permanente revisable, que de facto supone una cadena perpetua revisable, ya que entendemos que la legislación penal tiene que tener, como principio general, el objetivo de la reinserción de las personas condenadas. Al mismo tiempo, hay que endurecer las penas de los delitos que atentan contra intereses colectivos: delitos contra los derechos de los trabajadores y las trabajadoras, delitos contra la Hacienda Pública y contra la Seguridad Social o delitos contra el medio ambiente, entre otros. También hay que desarrollar medidas alternativas de protección a la víctima y de reparación del mal causado. Explorar los modelos de Justicia Restaurativa, especialmente a través de la mediación penal en el conflicto entre víctima y la persona denunciada.
+@q
+suprimir la prisión permanente revisable, que de facto supone una cadena perpetua revisable
+# ecp-1329: «no s’ha de permetre» es prohibición; «no se tiene que permitir» se puede leer como falta de obligación
+@@@ ecp-1329
+@t
+- Para garantizar el pluralismo de los medios audiovisuales, no se debe permitir que un mismo grupo supere una audiencia media del 30 % en el conjunto de sus canales de ámbito estatal, en los 12 primeros meses desde la adquisición. Cuando eso se produzca, tendrá un plazo de un año para realizar las desinversiones necesarias para bajar de nivel.
+# ecp-1356: «s’hi oposin» no concreta a qué (tolerancia, carácter laico…); «a ella» elegía una lectura
+@@@ ecp-1356
+@t
+Defendemos que los hombres y las mujeres podamos convivir en un espacio público común sin más limitaciones que aquellas que, en el ejercicio de la democracia, nos damos. Y, finalmente, defendemos unos poderes públicos que respeten el carácter laico del Estado, que sean activos en la promoción de la tolerancia y que tomen las decisiones necesarias para evitar y sancionar, si hace falta, las conductas, individuales o de grupos, que se opongan a ello y/o fomenten actitudes antisemitas o islamofóbicas.

@@ -1,0 +1,326 @@
+[
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0002",
+  "posicion": "autonomico",
+  "cita": "Su desarrollo debe permitir que Canarias decida sobre más asuntos y disponga de los medios para hacerlo."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0006",
+  "posicion": "federal",
+  "cita": "Aspiramos al máximo autogobierno en un Estado que reconozca y articule de común acuerdo su realidad plurinacional."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0010",
+  "posicion": "autonomico",
+  "cita": "Defenderemos más capacidad para decidir desde Canarias, con los medios necesarios para ejercerla, y nos opondremos a la recentralización."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0018",
+  "posicion": "autonomico",
+  "cita": "Exigiremos un calendario verificable para completar los traspasos y desarrollos pendientes del Estatuto de Autonomía, con medios económicos, personal y recursos materiales suficientes."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0019",
+  "posicion": "autonomico",
+  "cita": "Reforzaremos la relación bilateral entre Canarias y el Estado. Las decisiones con un impacto singular en las islas deberán contar con la participación efectiva de nuestras instituciones."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0021",
+  "posicion": "autonomico",
+  "cita": "Reclamaremos más capacidad canaria para decidir sobre sus instrumentos y rechazaremos reformas unilaterales del Estado que prescindan de la participación del Gobierno y del Parlamento de Canarias."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0025",
+  "posicion": "autonomico",
+  "cita": "Desarrollaremos las previsiones del Estatuto para que el Gobierno de Canarias y los cabildos tengan un papel efectivo en la planificación, las inversiones, la estrategia y la gestión de los puertos y aeropuertos."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0034",
+  "posicion": "autonomico",
+  "cita": "Reclamaremos al Estado un sistema de cooperación que permita a Canarias tramitar las solicitudes y el reconocimiento del ingreso mínimo vital, con participación de cabildos y ayuntamientos."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "cca-0074",
+  "posicion": "autonomico",
+  "cita": "Reclamaremos al Estado el desarrollo y la ampliación de los traspasos de competencias ejecutivas y de gestión sobre el litoral previstos en el Estatuto"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0009",
+  "posicion": "autonomico",
+  "cita": "Impulsarem la transferència de les competències d’inspecció laboral i en reforçarem la presència a les Illes Balears"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0041",
+  "posicion": "autonomico",
+  "cita": "Aprovarem la Llei de cogestió aeroportuària del Parlament de les Illes Balears"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0085",
+  "posicion": "autonomico",
+  "cita": "a través de la transferència de les competències, les infraestructures i els recursos de la UNED i de les entitats dependents del CSIC"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0093",
+  "posicion": "autonomico",
+  "cita": "Impulsarem el traspàs de l'Ingrés Mínim Vital a les comunitats autònomes, amb capacitat per adaptar-ne la quantia al cost de la vida de cada territori"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0120",
+  "posicion": "autonomico",
+  "cita": "Reclamarem la transferència de les competències de justícia, execució i gestió penitenciària i d’immigració, avançant en l’autogovern"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0121",
+  "posicion": "federal",
+  "cita": "Treballarem per al reconeixement de la plurinacionalitat confederal de l’Estat espanyol"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "arames-0121",
+  "posicion": "autodeterminacion",
+  "cita": "Treballarem per al reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles"
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "upn-pp-0005",
+  "posicion": "autonomico",
+  "cita": "Navarra es y va a seguir siendo una Comunidad Foral."
+ },
+ {
+  "eje": "eje-territorial",
+  "id": "upn-pp-0006",
+  "posicion": "autonomico",
+  "cita": "Defensa del Fuero y del Convenio Económico."
+ },
+ {
+  "eje": "eje-financiacion-autonomica",
+  "id": "arames-0068",
+  "posicion": "si",
+  "cita": "aprovarem una condonació del deute injustament contret amb l’Estat, basat en un estudi objectiu de la seva relació amb l’infrafinançament històric que han patit les Illes Balears."
+ },
+ {
+  "eje": "eje-clima-ritmo",
+  "id": "arames-0063",
+  "posicion": "acelerar",
+  "cita": "Programarem la reducció progressiva de la crema de combustibles fòssils a les centrals tèrmiques de les Illes Balears"
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "cca-0058",
+  "posicion": "bajar",
+  "cita": "mantener la deducción del 60 % en el IRPF aplicable en La Palma y extenderla a La Gomera y El Hierro."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "arames-0108",
+  "posicion": "bajar",
+  "cita": "Impulsarem la deducció de fins a 1.000 euros de l’IRPF per als menors de 35 anys que visquin de lloguer."
+ },
+ {
+  "eje": "eje-irpf",
+  "id": "ahi-0010",
+  "posicion": "bajar",
+  "cita": "Una deducción del 60% en el IRPF Impulsaremos una fiscalidad diferenciada en las islas verdes que alivie la carga fiscal de sus residentes"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "cca-0035",
+  "posicion": "mantener-reforzar",
+  "cita": "Reclamaremos financiación estatal suficiente para aplicar el Pacto de Estado contra la violencia de género en todas las islas, reforzar la prevención y proteger a las víctimas y a sus hijos e hijas."
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "arames-0096",
+  "posicion": "mantener-reforzar",
+  "cita": "s’incrementarà un 10 % la dotació contra les violències masclistes i blindarem les partides estructurals del Pacte d’Estat contra la Violència de Gènere"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "arames-0097",
+  "posicion": "mantener-reforzar",
+  "cita": "Crearem més Jutjats de Violència sobre la Dona i dotarem les Illes Balears amb els recursos adequats de personal"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "arames-0098",
+  "posicion": "mantener-reforzar",
+  "cita": "Ampliarem legalment la definició de violència vicària i reforçarem el sistema VioGen"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "arames-0099",
+  "posicion": "mantener-reforzar",
+  "cita": "Reformarem la Llei de Llibertat Sexual (Només Sí és Sí), per tal de posar de nou el consentiment lliure i explícit en el centre de la llei"
+ },
+ {
+  "eje": "eje-violencia-genero",
+  "id": "arames-0102",
+  "posicion": "mantener-reforzar",
+  "cita": "reforma integral del Codi penal, Dret civil i lleis de protecció per sancionar i prevenir les noves formes de violència digital masclista"
+ },
+ {
+  "eje": "eje-agua",
+  "id": "arames-0071",
+  "posicion": "no",
+  "cita": "Aquest pla també haurà de promoure l'estalvi d'aigua i reduir-ne els consums excessius, especialment en les activitats de major demanda hídrica."
+ },
+ {
+  "eje": "eje-alquiler",
+  "id": "arames-0026",
+  "posicion": "si",
+  "cita": "Es limitarà, per llei, el preu del lloguer a zones tensionades en el 25 % de la renda neta de les llars de la secció censal"
+ },
+ {
+  "eje": "eje-smi",
+  "id": "arames-0002",
+  "posicion": "subir",
+  "cita": "blindarem per llei l’obligació d’incrementar el SMI estatal fins arribar o superar, com a mínim, el 60 % del salari mitjà brut."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "arames-0006",
+  "posicion": "bajar",
+  "cita": "Implantarem un IVA propi reduït, que ens iguali a la resta de territoris extrapeninsulars de l’Estat. Proposarem l’eliminació de l’IVA en el transport de mercaderies."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "arames-0043",
+  "posicion": "subir-lujo",
+  "cita": "Farem que els establiments turístics tributin el tipus general d'IVA del 21%"
+ },
+ {
+  "eje": "eje-iva",
+  "id": "arames-0160",
+  "posicion": "bajar",
+  "cita": "Reduirem l’IVA veterinari."
+ },
+ {
+  "eje": "eje-iva",
+  "id": "upn-pp-0033",
+  "posicion": "bajar",
+  "cita": "Autónomos: cuota cero los dos primeros años, sin IVA hasta 85.000€ de facturación"
+ },
+ {
+  "eje": "eje-otan",
+  "id": "arames-0149",
+  "posicion": "salir",
+  "cita": "donarem suport i promourem la sortida de l'Estat espanyol de l'OTAN"
+ },
+ {
+  "eje": "eje-defensa",
+  "id": "arames-0149",
+  "posicion": "contener",
+  "cita": "Reduirem la despesa militar i rebutjarem l’objectiu de destinar el 5 % del PIB a despesa militar"
+ },
+ {
+  "eje": "eje-aborto",
+  "id": "arames-0100",
+  "posicion": "blindar",
+  "cita": "Promourem el blindatge constitucional de la Llei de salut sexual i reproductiva i de la interrupció voluntària de l’embaràs."
+ },
+ {
+  "eje": "eje-ley-vivienda",
+  "id": "arames-0025",
+  "posicion": "mantener-ampliar",
+  "cita": "La declaració de Zona de Mercat Residencial Tensionat serà obligatòria i automàtica una vegada un territori compleixi els paràmetres objectius establerts legalment."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "arames-0035",
+  "posicion": "proteger-vulnerables",
+  "cita": "es prohibirà l’assetjament immobiliari i les empreses de desocupació extrajudicial."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "arames-0036",
+  "posicion": "proteger-vulnerables",
+  "cita": "Habitatge digne, protecció de víctimes i aturada de desnonaments."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "arames-0038",
+  "posicion": "proteger-vulnerables",
+  "cita": "Prohibirem els desnonaments a famílies amb infants o adolescents sense alternativa habitacional adequada."
+ },
+ {
+  "eje": "eje-okupacion",
+  "id": "upn-pp-0029",
+  "posicion": "desalojo-rapido",
+  "cita": "Okupas fuera en 48 horas."
+ },
+ {
+  "eje": "eje-trans",
+  "id": "arames-0103",
+  "posicion": "desplegar",
+  "cita": "Impulsarem el desplegament efectiu de la Llei Trans, el reconeixement de les persones no binàries"
+ },
+ {
+  "eje": "eje-concertada",
+  "id": "arames-0082",
+  "posicion": "reducir",
+  "cita": "Impulsarem un procés progressiu d’eliminació del sistema de concerts educatius, amb la integració d'aquests centres privats a la xarxa pública"
+ },
+ {
+  "eje": "eje-jornada",
+  "id": "arames-0011",
+  "posicion": "reducir",
+  "cita": "Reduirem la jornada laboral a un màxim de 32 hores setmanals de feina efectiva sense reducció salarial."
+ },
+ {
+  "eje": "eje-tauromaquia",
+  "id": "arames-0157",
+  "posicion": "retirar",
+  "cita": "Derogarem la Llei 18/2013, que va declarar la tauromàquia patrimoni cultural."
+ },
+ {
+  "eje": "eje-jefatura",
+  "id": "arames-0121",
+  "posicion": "republica",
+  "cita": "la defensa de la república feminista com a forma de govern."
+ },
+ {
+  "eje": "eje-voto16",
+  "id": "arames-0104",
+  "posicion": "si",
+  "cita": "Impulsarem una reforma de la Llei electoral que garanteixi el dret al sufragi actiu i passiu a partir dels 16 anys."
+ },
+ {
+  "eje": "eje-mordaza",
+  "id": "arames-0136",
+  "posicion": "derogar-sustituir",
+  "cita": "Derogarem la Llei mordassa i impulsarem mesures per la democratització real de les estructures de l’Estat"
+ },
+ {
+  "eje": "eje-jubilacion",
+  "id": "arames-0017",
+  "posicion": "adelantar",
+  "cita": "Aprovarem la jubilació anticipada per a les cambreres de pis (kellys) sense penalització."
+ },
+ {
+  "eje": "eje-sociedades",
+  "id": "arames-0032",
+  "posicion": "subir",
+  "cita": "S’eliminaran els avantatges fiscals de les SOCIMIS"
+ },
+ {
+  "eje": "eje-alquiler",
+  "id": "arames-0048",
+  "posicion": "si",
+  "cita": "Protegirem el petit comerç mitjançant la regulació i el control dels preus dels lloguers comercials"
+ }
+]

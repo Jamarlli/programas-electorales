@@ -1,0 +1,49 @@
+ecp-0391: frase oscura («a la persona de adulteraciones… y a la consumidora como protagonista») dejada literal.
+ecp-0399: «compleció» → «compleción» (literal).
+ecp-0407: «tarifació/tarificació» → «tarificación» en los dos casos. «Terres de l’Ebre» se deja en catalán (territorio con nombre propio), aquí y en 0423, 0425 y 0449.
+ecp-0417: «vinyeta» → «viñeta» (sistema de peaje).
+ecp-0418: el original solo tiene la comilla de cierre («l'AVE per a tots i totes”»); se ha puesto la de apertura. Corregida la concordancia «postergades» → «postergados».
+ecp-0419: «infraestructuras… de la operadora RENFE de los medios materiales» sin conjunción, dejado literal.
+ecp-0421: errata «totCatalunya» → «toda Cataluña».
+ecp-0423, 0425: «trens-tram» → «trenes-tram»; «trens tramvies» → «trenes tranvías»; «tren-tramvia» → «tren-tranvía».
+ecp-0424: errata «per a l'execució d'Executar les obres» → «para la ejecución de las obras».
+ecp-0427: errata «que es genera la nostra societat» → «que genera nuestra sociedad».
+ecp-0430: errata «la qual es té en compte» → «la cual tiene en cuenta»; «mucho mayor» en singular, sin referente claro, como el original.
+ecp-0432: «Eliminarem… i taxar» → «Eliminaremos… y gravaremos» (verbo sin conjugar).
+ecp-0433: «no tenir presents» dejado literal; el verbo en plural («invitan») sigue al original.
+ecp-0438: «para que las gestionen» (femenino sin antecedente claro) como en el original.
+ecp-0440: «Prat» sin artículo en la lista de poblaciones, como el original.
+ecp-0443: «tot grans operacions» → «todo grandes operaciones» (literal); errata «ambiental És» → «ambientales. Es».
+ecp-0444: «a casa nostra» → «en nuestro país» (modismo).
+ecp-0447: «Cancel·larem… i considerar» → «Cancelaremos… y consideraremos» (verbo sin conjugar).
+ecp-0453: añadida la coma que falta en «equipaments serveis».
+ecp-0458: «sostre d'habitatge» → «techo de vivienda» (término urbanístico: superficie edificable).
+ecp-0466: añadido el punto que falta entre «Parlament» e «Impulsarem».
+ecp-0470: errata «qualsevol increment del qual ja s'ha edificat» → «de lo que ya se ha edificado».
+ecp-0473: «métodos arqueológicos» (probablemente «agroecológicos») copiado tal cual.
+ecp-0476: «detener e invertir» sin nexo, literal.
+ecp-0482: errata «Aprovar d'un Pla» → «Aprobar un Plan».
+ecp-0486: «la transición ecológica, de un nuevo modelo», literal.
+ecp-0489: el original tiene la negrita mal cortada («els animal **s. Protegirem… braus** ,»); la negrita empieza ahora en «Protegeremos» y se quita el espacio ante la coma. Mismo número de **.
+ecp-0492, 0539, 0540, 0547, 0548: «infants» → «niños» (genérico, sin añadir desdoblamiento); «nens i nenes» (0531) → «niños y niñas».
+ecp-0499: errata «Seguretat Socials» → «Seguridad Social».
+ecp-0503: «totes les menors de 18 anys» → «todas las menores de 18 años», femenino como el original.
+ecp-0504: «la IMV» → «el IMV» (concordancia).
+ecp-0509: «Responsabilitzant» en minúscula.
+ecp-0514: «sòl mínim comú» → «suelo mínimo común»; errata «cal en continuar» → «hay que continuar».
+ecp-0522: concordancia «necessària» → «necesarios». ecp-0524: añadida la «de» que falta en «casos privatització».
+ecp-0527: errata «fer font» → «hacer frente».
+ecp-0530: «que reclamaven» (probablemente «reclamàvem») dejado en tercera persona: «reclamaban».
+ecp-0534: errata «passat d'un» → «pasando de un».
+ecp-0548: errata «a la infància a l'adolescència» → «a la infancia y la adolescencia»; «respecte a la violència» → «frente a la violencia» (título de la LO 8/2021).
+ecp-0549 y ss.: «sensellarisme» → «sinhogarismo»; «sense llar» → «sin hogar»; «sense sostre» → «sin techo».
+ecp-0550: errata «que incloses a» → «incluidas en».
+ecp-0555: «Primer la llar» → «Primero el hogar».
+ecp-0557: «y que está formado» sin nexo claro, literal.
+ecp-0568: concordancia «es rep» → «se reciben»; errata «salut I que avui dia encara en patim els efectes» → «salud y cuyos efectos aún hoy en día sufrimos».
+ecp-0572: «iniquitats» → «inequidades» (sentido sanitario; «iniquidades» sería maldades).
+ecp-0594: «malalties minoritàries» → «enfermedades minoritarias» (literal; también se dice «raras»).
+ecp-0602, 0603: frases oscuras dejadas literales («eutanasia asistida como garante»).
+ecp-0608: concordancia «no pot estar» → «no pueden estar».
+ecp-0617: «ferlo complir» → «hacerlo cumplir», en masculino como el original (el referente, ley o derecho, queda abierto).
+ecp-0619: errata «de més 2 milions» → «de más de 2 millones».

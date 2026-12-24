@@ -1,0 +1,3253 @@
+[
+ {
+  "id": "psoe-0414",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Aeropuertos"
+  ],
+  "texto": "Con el fin de ganar competitividad, realizaremos las inversiones necesarias en los aeropuertos para poder atender la demanda esperada, con los más altos niveles de seguridad, favoreciendo la conectividad de largo radio, así como su adaptación sostenible para poder hacer frente al reto de la descarbonización de la aviación."
+ },
+ {
+  "id": "psoe-0415",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Aeropuertos"
+  ],
+  "texto": "- Inversiones para desarrollar el _hub_ del aeropuerto Adolfo Suárez Madrid-Barajas y mejorar la experiencia de sus pasajeros."
+ },
+ {
+  "id": "psoe-0416",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Aeropuertos"
+  ],
+  "texto": "- Inversiones para desarrollar la conectividad intercontinental del aeropuerto Josep Tarradellas Barcelona-El Prat."
+ },
+ {
+  "id": "psoe-0417",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Aeropuertos"
+  ],
+  "texto": "- Inversiones para garantizar la capacidad necesaria para atender la demanda de los aeropuertos de la isla de Tenerife."
+ },
+ {
+  "id": "psoe-0418",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "Uno de los factores que puede mejorar la transición ecológica ligada a la calidad de vida de las personas es conseguir un sistema que garantice una movilidad sostenible de cercanía y baja en emisiones."
+ },
+ {
+  "id": "psoe-0419",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Impulsaremos la movilidad activa e implantaremos progresivamente todas las actuaciones establecidas en la Estrategia Estatal de la Bicicleta"
+ },
+ {
+  "id": "psoe-0420",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Seguiremos financiando el fomento de la bicicleta en todas las poblaciones del país para integrar su uso en nuestra movilidad diaria."
+ },
+ {
+  "id": "psoe-0421",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Mejoraremos la movilidad de tracción humana: investigación y concienciación para potenciar la salud mediante los cambios hacia una movilidad sostenible."
+ },
+ {
+  "id": "psoe-0422",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Impulsaremos la electrificación del transporte, con especial hincapié en el transporte público y colectivo."
+ },
+ {
+  "id": "psoe-0423",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Consolidaremos y aceleraremos el despliegue de infraestructura de recarga de alta potencia en nuestro país en los próximos 4 años."
+ },
+ {
+  "id": "psoe-0424",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Promocionaremos los planes de movilidad sostenible para ir al trabajo."
+ },
+ {
+  "id": "psoe-0425",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Daremos prioridad a la movilidad no motorizada frente a la motorizada en la planificación del espacio urbano."
+ },
+ {
+  "id": "psoe-0426",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Introduciremos medidas concretas de transición justa e **incorporaremos el concepto de “pobreza en el transporte”.** Un concepto definido por el Parlamento Europeo, el Consejo y la Comisión como la incapacidad o dificultad de las personas y de los hogares para hacer frente a los costes asociados a los sistemas de transporte privado o público y su falta de acceso o su acceso limitado para desplazarse en su vida cotidiana a los servicios y actividades."
+ },
+ {
+  "id": "psoe-0427",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Recogeremos medidas específicas para la movilidad sostenible en el medio rural, debidamente adaptadas a la propia idiosincrasia de estos territorios."
+ },
+ {
+  "id": "psoe-0428",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Movilidad sostenible y activa"
+  ],
+  "texto": "- Optaremos por un sistema multimodal de transporte adecuado en términos de eficiencia, que tenga como columna vertebral el transporte público y los tres modos más sostenibles (peatonal, ciclista y ferroviario)."
+ },
+ {
+  "id": "psoe-0429",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Digitalización de la movilidad"
+  ],
+  "texto": "- Daremos importancia a la innovación y digitalización de la movilidad para dar un mejor servicio a las personas."
+ },
+ {
+  "id": "psoe-0430",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Digitalización de la movilidad"
+  ],
+  "texto": "- Crearemos un espacio de datos integrado de movilidad, que permita a las administraciones un diseño de políticas públicas basadas en datos, con una mayor calidad en la prestación de los servicios de transporte y mejor información y fiabilidad para los usuarios y usuarias, especialmente, en la planificación de los viajes de varias etapas."
+ },
+ {
+  "id": "psoe-0431",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Digitalización de la movilidad"
+  ],
+  "texto": "- Promocionaremos el establecimiento de sistemas de pago integrados en el ámbito del transporte, especialmente, en los sistemas de movilidad cotidiana, y contribuiremos a financiar su implantación."
+ },
+ {
+  "id": "psoe-0432",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Digitalización de la movilidad"
+  ],
+  "texto": "- Crearemos un “sandbox”, un espacio controlado para probar nuevos modelos de negocio que permitan mejores servicios a las personas, de manera que la regulación no sea un freno para la innovación, sino que la administración pueda ser motor de la misma."
+ },
+ {
+  "id": "psoe-0433",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Mejores oportunidades, calidad de vida y equilibrio de ecosistemas en el medio rural y el medio urbano",
+   "Infraestructuras, transporte y movilidad",
+   "Digitalización de la movilidad"
+  ],
+  "texto": "- Reforzaremos los instrumentos de capacitación de los profesionales del transporte para adaptarse a los nuevos requerimientos de digitalización y descarbonización, impulsando de manera específica la presencia de la mujer como profesional en este ámbito de actividad."
+ },
+ {
+  "id": "psoe-0434",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "La economía circular como oportunidad de un nuevo sector económico y de empleo verde. Residuos y reducción de plásticos de envases"
+  ],
+  "texto": "En línea con la Unión Europea, hemos aprobado e impulsado un paquete normativo en materia de economía circular y residuos que, por un lado, puede atraer nuevos mercados en el entorno rural y, por otro, solucionar los problemas ambientales que genera el entorno urbano."
+ },
+ {
+  "id": "psoe-0435",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "La economía circular como oportunidad de un nuevo sector económico y de empleo verde. Residuos y reducción de plásticos de envases",
+   "Ecodiseño, reutilización, reparación y reciclaje para una nueva economía circular."
+  ],
+  "texto": "- Fomentaremos la economía circular en nuevos sectores como **la química, el textil o la recuperación de materiales electrónicos,** generando nuevos nichos de mercados."
+ },
+ {
+  "id": "psoe-0436",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "La economía circular como oportunidad de un nuevo sector económico y de empleo verde. Residuos y reducción de plásticos de envases",
+   "Ecodiseño, reutilización, reparación y reciclaje para una nueva economía circular."
+  ],
+  "texto": "- Consolidaremos la apuesta por el ecodiseño y la promoción de la **reparación, la reutilización y el reciclaje**."
+ },
+ {
+  "id": "psoe-0437",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Mejora de la gestión de residuos en el espacio urbano."
+  ],
+  "texto": "Seguiremos acompañando a las comunidades autónomas para el mejor tratamiento de los residuos y el fomento del compostaje en el entorno urbano (ejecución PERTE Economía Circular)."
+ },
+ {
+  "id": "psoe-0438",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Mejora de la gestión de residuos en el espacio urbano."
+  ],
+  "texto": "- Culminaremos el desarrollo de la Ley de Residuos y suelos contaminados para una economía circular, así como del nuevo reglamento de residuos y envases que nos permitirá alcanzar los ambiciosos objetivos de reducción de envases para 2025 y 2030."
+ },
+ {
+  "id": "psoe-0439",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Contaminación por plásticos en la costa y el mar y otros espacios naturales"
+  ],
+  "texto": "La contaminación por plásticos es uno de los grandes desafíos del s XXI. Por eso, es necesaria una correcta gestión que evite la afectación al paisaje, al suelo, a la vegetación y a los ecosistemas acuáticos."
+ },
+ {
+  "id": "psoe-0440",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Contaminación por plásticos en la costa y el mar y otros espacios naturales"
+  ],
+  "texto": "- Impulsaremos las negociaciones para alcanzar un acuerdo **internacional contra la contaminación por plásticos y adoptaremos las medidas para su implementación efectiva en nuestro país.**"
+ },
+ {
+  "id": "psoe-0441",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Contaminación por plásticos en la costa y el mar y otros espacios naturales"
+  ],
+  "texto": "- **Fomentaremos la economía circular en áreas rurales e industriales a través de la ejecución del PERTE de economía circular**."
+ },
+ {
+  "id": "psoe-0442",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Contaminación por plásticos en la costa y el mar y otros espacios naturales"
+  ],
+  "texto": "- Fomentaremos el compostaje de materia orgánica en el ámbito rural."
+ },
+ {
+  "id": "psoe-0443",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Lucha contra la contaminación y eficiencia en el uso de los recursos. Hacia una economía circular e innovadora.",
+   "Contaminación por plásticos en la costa y el mar y otros espacios naturales"
+  ],
+  "texto": "- Potenciaremos la recuperación de materias primas secundarias en la industria."
+ },
+ {
+  "id": "psoe-0444",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Derecho a un medio ambiente saludable y a la seguridad climática"
+  ],
+  "texto": "- Reconoceremos el derecho a un medio ambiente saludable y a la seguridad climática; bases para el bienestar humano, la equidad y la salud, así como garantías de prosperidad."
+ },
+ {
+  "id": "psoe-0445",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Derecho a un medio ambiente saludable y a la seguridad climática"
+  ],
+  "texto": "- Garantizaremos el acceso al agua para los consumidores vulnerables."
+ },
+ {
+  "id": "psoe-0446",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Derecho a un medio ambiente saludable y a la seguridad climática"
+  ],
+  "texto": "- Reforzaremos la legislación en materia de acceso a la información, participación y justicia ambiental."
+ },
+ {
+  "id": "psoe-0447",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Impulsaremos mayor ambición climática en el ámbito internacional y la búsqueda de acuerdos para la preservación de océanos, la biodiversidad y la reducción de plásticos"
+  ],
+  "texto": "Gracias a la acción de Gobierno, España ha consolidado una posición de liderazgo en la diplomacia climática, tanto a escala europea como internacional, liderando los debates europeos y globales sobre el clima como en la Cumbre Climática Chile-MadridTiempo de Actuar celebrada en 2019."
+ },
+ {
+  "id": "psoe-0448",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Impulsaremos mayor ambición climática en el ámbito internacional y la búsqueda de acuerdos para la preservación de océanos, la biodiversidad y la reducción de plásticos"
+  ],
+  "texto": "- El PSOE se compromete a una acción de Gobierno alineada con las recomendaciones de la ciencia y la reivindicación ciudadana para cumplir con los compromisos climáticos asumidos por España, que impulsen y aceleren la ambición climática de todos los países."
+ },
+ {
+  "id": "psoe-0449",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Impulsaremos mayor ambición climática en el ámbito internacional y la búsqueda de acuerdos para la preservación de océanos, la biodiversidad y la reducción de plásticos"
+  ],
+  "texto": "- Seguiremos siendo un actor decisivo para el impulso de la ambición climática, tanto en el contexto de las cumbres climáticas y otros foros internacionales de toma de decisión, como en el seno de la Unión Europea, y en la búsqueda de acuerdos sobre la preservación de la biodiversidad, de los océanos y la reducción de plásticos."
+ },
+ {
+  "id": "psoe-0450",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Impulsaremos mayor ambición climática en el ámbito internacional y la búsqueda de acuerdos para la preservación de océanos, la biodiversidad y la reducción de plásticos"
+  ],
+  "texto": "- Durante la Presidencia española de Consejo de la Unión Europea se reforzará la agenda climática generadora de oportunidades para la economía, la industria, el empleo y el bienestar social."
+ },
+ {
+  "id": "psoe-0451",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Revisión al alza de los compromisos climáticos de España"
+  ],
+  "texto": "Europa ha comprometido su neutralidad climática de aquí a 2050, en coherencia con los compromisos asumidos en el Acuerdo de París. Para ello, los países de la Unión Europea han fijado un objetivo vinculante intermedio de reducción de emisiones de gases de efecto invernadero de, al menos, el 55 % en 2030 (con respecto a niveles de 1990)."
+ },
+ {
+  "id": "psoe-0452",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Revisión al alza de los compromisos climáticos de España"
+  ],
+  "texto": "- Para contribuir a este objetivo, en la medida que corresponde a España, nos comprometemos **a revisar periódicamente, siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética, en el Plan Nacional Integrado de Energía y Clima**, así como en la revisión de este plan remitida a Bruselas en el pasado mes de junio."
+ },
+ {
+  "id": "psoe-0453",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Las personas en el centro de la toma de decisiones de la acción climática"
+  ],
+  "texto": "La ciudadanía es consciente de los retos que el cambio climático supone para su bienestar y para la economía del país. Por ello, exigen respuestas efectivas por parte de los responsables públicos y de las empresas, pero también es necesario que participen activamente en el diseño de políticas climáticas que reduzcan la huella de carbono. Este compromiso social quedó patente en las recomendaciones surgidas de la Asamblea Ciudadana por el Clima, promovida por el Gobierno y que fueron entregadas al Congreso de los Diputados."
+ },
+ {
+  "id": "psoe-0454",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Las personas en el centro de la toma de decisiones de la acción climática"
+  ],
+  "texto": "- Seguiremos incentivando la participación social, en especial de los más jóvenes, en espacios de diálogo e influencia política y foros de negociación (como pueden ser las cumbres climáticas) donde se determina la ambición climática asumida por los gobiernos."
+ },
+ {
+  "id": "psoe-0455",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "El derecho al medio ambiente y la participación ciudadana. Un país que aborda con valentía la emergencia climática desde la justicia social y la equidad",
+   "Las personas en el centro de la toma de decisiones de la acción climática"
+  ],
+  "texto": "- Introduciremos las recomendaciones de la asamblea ciudadana para el clima en la acción de Gobierno."
+ },
+ {
+  "id": "psoe-0456",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Un país más resiliente y adaptado al cambio climático"
+  ],
+  "texto": "Los escenarios climáticos previstos para España indican una mayor frecuencia e intensidad de los fenómenos extremos, como las sequías e inundaciones. En coherencia con la Declaración de Emergencia Climática que adoptamos en 2020, seguiremos integrando la variable climática en todas las políticas públicas, muy especialmente, en aquellas que afectan a la seguridad de las personas, los equipamientos y los bienes."
+ },
+ {
+  "id": "psoe-0457",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Un país más resiliente y adaptado al cambio climático",
+   "Planes de protección de la costa y el mar para garantizar la seguridad de las ciudades litorales y un futuro sostenible de las actividades socioeconómicas relacionadas con la franja costera y el mar."
+  ],
+  "texto": "- Activaremos los **Planes de protección de la costa** frente al cambio climático en coordinación con las comunidades locales y apoyándonos en el mejor conocimiento científico."
+ },
+ {
+  "id": "psoe-0458",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Un país más resiliente y adaptado al cambio climático",
+   "Planes de protección de la costa y el mar para garantizar la seguridad de las ciudades litorales y un futuro sostenible de las actividades socioeconómicas relacionadas con la franja costera y el mar."
+  ],
+  "texto": "- **Protegeremos la economía y el empleo del sector mar,** ya que el borde litoral es muy vulnerable a los impactos del cambio climático, afectando especialmente a las actividades que se desarrollan sobre el mismo."
+ },
+ {
+  "id": "psoe-0459",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Un país más resiliente y adaptado al cambio climático",
+   "Planes de protección de la costa y el mar para garantizar la seguridad de las ciudades litorales y un futuro sostenible de las actividades socioeconómicas relacionadas con la franja costera y el mar."
+  ],
+  "texto": "- Avanzaremos la implementación de los planes de ordenación del espacio marino en un marco de participación y de búsqueda de consenso que permitan compatibilizar las actividades económicas que propician el desarrollo local con la preservación de los ecosistemas que alimentan ese desarrollo. Avanzaremos en su implementación en un marco de participación y de búsqueda de consenso."
+ },
+ {
+  "id": "psoe-0460",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Anticipación frente a las sequías, inundaciones y la desertización"
+  ],
+  "texto": "- **Activaremos los nuevos planes de sequía,** que priorizan estrategias de reducción de la vulnerabilidad mediante el impulso de medidas preventivas y de adaptación."
+ },
+ {
+  "id": "psoe-0461",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Anticipación frente a las sequías, inundaciones y la desertización"
+  ],
+  "texto": "- **Seguiremos colaborando con las entidades locales** para la definición y aplicación de los planes de sequía."
+ },
+ {
+  "id": "psoe-0462",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Anticipación frente a las sequías, inundaciones y la desertización"
+  ],
+  "texto": "- Mediante los **Planes de Gestión del Riesgo de Inundación** reduciremos la exposición de las zonas inundables mejorando la ordenación del territorio, y propiciando una mayor coordinación administrativa que involucre a todos los actores que gestionan el riesgo; complementándolos con una mejora de la capacidad predictiva de los sistemas de información hidrológica."
+ },
+ {
+  "id": "psoe-0463",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Anticipación frente a las sequías, inundaciones y la desertización"
+  ],
+  "texto": "- Revisaremos los criterios de diseño de las infraestructuras hidráulicas, singularmente, de las presas, incorporando a los habituales estudios \"costebeneficio” los de \"adaptación al cambio climático-coste\"."
+ },
+ {
+  "id": "psoe-0464",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "Es necesario continuar desarrollando e integrando en las políticas ambientales medidas de protección y **adaptación frente a los riesgos derivados del cambio climático**, paliando sus consecuencias y aumentando nuestra prevención y preparación ante fenómenos extremos, como sequías, inundaciones o incendios."
+ },
+ {
+  "id": "psoe-0465",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Aprobaremos las leyes **básicas de bomberos forestales y de agentes forestales.**"
+ },
+ {
+  "id": "psoe-0466",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Reforzaremos los **planes anuales anticipados para la prevención, extinción y restauración de incendios** y la coordinación con las comunidades autónomas."
+ },
+ {
+  "id": "psoe-0467",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Fortaleceremos el **conocimiento técnico y científico sobre los incendios** de última generación y la formación del personal de respuesta, promoviendo asimismo en el marco de la Estrategia y el Plan Forestal programas de mejora de la resiliencia de los bosques y espacios protegidos frente a los riesgos de incendios y deforestación."
+ },
+ {
+  "id": "psoe-0468",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Seguiremos **renovando la flota aérea** de extinción de incendios forestales."
+ },
+ {
+  "id": "psoe-0469",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Desarrollaremos medidas para el **fomento de la bioeconomía y la gestión forestal sostenible,** contribuyendo al impulso de la viabilidad económica de la gestión forestal y su aportación al desarrollo de los territorios rurales."
+ },
+ {
+  "id": "psoe-0470",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Prevención de incendios, gestión forestal y protección del medio rural"
+  ],
+  "texto": "- Con la intención de promover el buen estado de los montes de pequeños propietarios y los servicios ecosistémicos que prestan, impulsaremos **una ley de montes de socios.**"
+ },
+ {
+  "id": "psoe-0471",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación de la biodiversidad y los ecosistemas. Acuerdo 30x30"
+  ],
+  "texto": "España atesora un valioso patrimonio natural, siendo el país líder de la Unión Europea en espacios protegidos, con más de un 30% de su territorio integrado en la Red Natura 2000. Para conseguir el objetivo de Acuerdo 30x30, y mantener ese liderazgo, tenemos que acelerar la protección de nuestros espacios marinos, ya que la protección del océano y la conservación de los ecosistemas marinos es imprescindible para aportar **medios de vida sostenibles, estabilidad climática, bienestar humano y salud global.**"
+ },
+ {
+  "id": "psoe-0472",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación de la biodiversidad y los ecosistemas. Acuerdo 30x30"
+  ],
+  "texto": "- Protegeremos el 30% de los espacios terrestres y el 30% de los marinos para el año 2030."
+ },
+ {
+  "id": "psoe-0473",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación de la biodiversidad y los ecosistemas. Acuerdo 30x30"
+  ],
+  "texto": "- Volcaremos un especial esfuerzo en la protección de la biodiversidad del espacio marino, a través de la implantación de medidas previstas en el Segundo ciclo de las Estrategias Marinas (2018-2024)."
+ },
+ {
+  "id": "psoe-0474",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación del patrimonio natural de los humedales."
+  ],
+  "texto": "- Culminaremos la ejecución de los marcos prioritarios de actuaciones de **Doñana, el Mar Menor, la recuperación** de la **Albufera de Valencia y el Delta del Ebro** y aprobaremos un nuevo plan específico de actuaciones prioritarias para las **Tablas de Daimiel**."
+ },
+ {
+  "id": "psoe-0475",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación del patrimonio natural de los humedales."
+  ],
+  "texto": "- Fomentaremos la preservación del patrimonio natural en espacios con especial interés ambiental\n - Mediante el despliegue de la Estrategia Nacional de Infraestructura Verde y de la Conectividad y Restauración Ecológicas y teniendo presente el estado y la recuperación de aquellos incluidos en Inventario Español del Patrimonio Natural y la Biodiversidad."
+ },
+ {
+  "id": "psoe-0476",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación del patrimonio natural de los humedales."
+  ],
+  "texto": "- Mediante soluciones basadas en la naturaleza (SBN)"
+ },
+ {
+  "id": "psoe-0477",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Preservación del patrimonio natural de los humedales."
+  ],
+  "texto": "- Desplegando la Estrategia Nacional de Lucha contra la Desertificación, ya aprobada."
+ },
+ {
+  "id": "psoe-0478",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "En política de agua anticiparemos respuestas al impacto del cambio climático. Los Planes Hidrológicos de tercer ciclo, recién aprobados, incluyen medidas para hacer frente a escenarios más extremos. Se trata de unos planes que fortalecen la previsibilidad, incorporan recursos no convencionales, promueven una gestión eficiente y se dotan de la adecuada flexibilidad.\n\nEs imprescindible incorporar al conjunto de la sociedad al cambio cultural que ese esfuerzo de adaptación supone. Hablamos de un derecho, el del acceso al agua, que no admite exclusión alguna y que requiere del concierto de todas las administraciones, sectores productivos, colectivos ciudadanos y del mundo de la ciencia para lograr un pacto social. Ese pacto ha de sustentarse sobre tres pilares: ahorro, eficiencia y reutilización, porque no podemos malgastar hoy el agua que nuestros hijos necesitarán mañana."
+ },
+ {
+  "id": "psoe-0479",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- **Reformaremos la Ley de Aguas**, para blindar el derecho ciudadano de acceso al agua."
+ },
+ {
+  "id": "psoe-0480",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Nos hemos comprometido a **duplicar en 2027 la capacidad de las desaladoras**, dotándolas de fuentes de energía renovable para reforzar la garantía de abastecimiento, reducir sus emisiones y equilibrar el precio del agua desalada. También nos comprometemos a **duplicar la reutilización,** mejorando los sistemas de saneamiento y depuración y su normativa reguladora."
+ },
+ {
+  "id": "psoe-0481",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Reformaremos el marco tarifario para la implantación de precios que integren de forma eficiente todas las fuentes que alimenten en los distintos territorios los sistemas de gestión, aumentando la flexibilidad de los sistemas de explotación mediante conexiones de las distintas fuentes de suministro entre sí y de éstas con los puntos de demanda."
+ },
+ {
+  "id": "psoe-0482",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Mejoraremos la gobernanza del agua, potenciando **la participación ciudadana, el acceso a la información y la transparencia** de los datos."
+ },
+ {
+  "id": "psoe-0483",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Seguiremos colaborando con los municipios para incrementar el **ahorro y la eficiencia en el ciclo del agua**, priorizando las inversiones en sistemas de abastecimiento en núcleos rurales."
+ },
+ {
+  "id": "psoe-0484",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- **Impulsaremos la digitalización en la gestión del agua** para mejorar la recopilación y análisis de la información, favoreciendo una mayor eficiencia en la explotación de las redes, lo que facilitará un control preventivo de las redes que permitirá reducir las pérdidas a porcentajes inferiores al 10%."
+ },
+ {
+  "id": "psoe-0485",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Se impulsará la digitalización de los sistemas de información en las confederaciones hidrográficas, tanto para mejorar la gestión del agua y el acceso a los datos, como para facilitar los trámites que deben realizar la ciudadanía, mediante la **implantación de “ventanillas únicas” y de registros electrónicos de derechos de agua.**"
+ },
+ {
+  "id": "psoe-0486",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Continuaremos el esfuerzo inversor y la mejora de la cooperación institucional para un riguroso **control de la contaminación difusa en las masas de agua**, e incentivaremos la mejora tecnológica de las instalaciones de depuración para la eliminación de sustancias potencialmente peligrosas para la salud en los vertidos de aguas residuales."
+ },
+ {
+  "id": "psoe-0487",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Fomentaremos la incorporación del conocimiento y el desarrollo de la innovación y la investigación en el ámbito del agua, impulsando **una estructura consolidada de I+D+i del agua**, que pueda convertirse en un referente nacional e internacional, favoreciendo la cooperación científica, técnica y empresarial."
+ },
+ {
+  "id": "psoe-0488",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Conservación y restauración de la naturaleza. El medio ambiente como principal garante de la salud",
+   "Garantizar el agua para las generaciones futuras"
+  ],
+  "texto": "- Se promoverá la utilización de la teledetección y, en particular, de los sistemas de obtención de información del agua mediante satélites para que toda **la cartografía del agua sea accesible** a través de servicios interoperables conformes a la normativa europea."
+ },
+ {
+  "id": "psoe-0489",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Una agenda urbana centrada en el bienestar de las personas",
+   "Salud y medio ambiente"
+  ],
+  "texto": "Las ciudades deben recuperar el espacio público para los vecinos, naturalizando el urbanismo, mejorando la calidad del aire para garantizar la salud pública, integrando peatonalización y movilidad sostenible y adaptando su fisonomía y sus equipamientos al cambio climático. Debemos garantizar el derecho a vivir en ciudades saludables, libres de la contaminación del aire, de la contaminación lumínica y del ruido; donde medio ambiente y salud sean sinónimos.\n\nEl Gobierno debe estar centrado en promover entornos saludables para la población, con un enfoque global basado en la ciencia y perdurable en el tiempo. **Un medio ambiente sano constituye la base insustituible de nuestra salud y nuestra calidad de vida.**\n\nEs necesaria, además, la reducción sistemática de toda forma de contaminación, para evitar los riesgos hacia ecosistemas, la salud y la calidad de vida (contaminación química, contaminación acústica y lumínica).\n\nOtro de los factores decisivos para la transición ecológica ligada a la calidad de vida de las personas es conseguir un sistema que garantice una movilidad sostenible de cercanía y baja en emisiones."
+ },
+ {
+  "id": "psoe-0490",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Una agenda urbana centrada en el bienestar de las personas",
+   "Salud y medio ambiente"
+  ],
+  "texto": "- Acompañamos a las ciudades en sus planes de salud y medio ambiente, prestando particular atención a la calidad del aire que respiramos y a la reducción de otros tipos de contaminación (química, acústica y lumínica) para proteger la salud pública y mejorar la calidad de vida.\n - Ciudades y pueblos adaptados al cambio climático\n - Favoreceremos la extensión de las zonas de bajas emisiones.\n - Recuperaremos el espacio disponible para los vecinos a través de la peatonalización y la naturalización de cascos urbanos.\n - Fomentaremos los refugios climáticos (toldos, arbolado, fuentes…) en las ciudades.\n - Estableceremos corredores verdes entre ciudades y pueblos, así como en el entramado urbano.\n - Cooperaremos para extender los proyectos de renaturalización de ríos y zonas húmedas en los tramos urbanos.\n - Promoveremos la **eficiencia energética de barrios y ciudades** desde la equidad y justicia social.\n - Impulsando la rehabilitación energética de los barrios para mejorar la habitabilidad y el confort de las viviendas y reducir el consumo energético de los hogares y la mejora de la calidad edificatoria y la eficiencia energética compatible con una mayor disponibilidad de vivienda asequible y accesible desplegando la Ley de Vivienda.\n - Fomentaremos un modelo de movilidad sostenible para una vida más agradable y sana\n - Promoveremos un sistema multimodal de transporte que tenga como columna vertebral el transporte público y los tres modos más sostenibles (peatonal, ciclista y ferroviario).\n - Impulsaremos la electrificación del transporte, con especial hincapié en el **transporte público y colectivo.**\n - Introduciremos medidas concretas de transición justa e incorporaremos el concepto de “pobreza en el transporte” y medidas para combatirla.\n - Consolidaremos el despliegue de las infraestructuras de recarga en nuestro país."
+ },
+ {
+  "id": "psoe-0491",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Una agenda urbana centrada en el bienestar de las personas",
+   "Salud y medio ambiente"
+  ],
+  "texto": "- Promocionaremos los planes de movilidad sostenible en el trabajo y la escuela."
+ },
+ {
+  "id": "psoe-0492",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Una agenda urbana centrada en el bienestar de las personas",
+   "Salud y medio ambiente"
+  ],
+  "texto": "- Situaremos España al nivel de la UE en el porcentaje de mercancías transportadas por ferrocarril."
+ },
+ {
+  "id": "psoe-0493",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Una agenda urbana centrada en el bienestar de las personas",
+   "Salud y medio ambiente"
+  ],
+  "texto": "- Desplegaremos medidas específicas para la movilidad sostenible en el medio rural, adaptadas a las propias características de estas áreas."
+ },
+ {
+  "id": "psoe-0494",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana"
+  ],
+  "texto": "España está creciendo demográficamente. En 2023, hemos superado por vez primera los 48 millones de habitantes, ha aumentado la esperanza de vida y la llegada de población dinamiza la pirámide demográfica. Este crecimiento está llegando también al medio rural. Desde 2019, el número de personas que han decidido residir en pueblos supera las 220.000. Y, entre ellas, una parte importante son mujeres (más de 100.000) y jóvenes (aproximadamente, 100.000 menores de 35 años). En la actualidad, el problema de pérdida de población se concentra en las ciudades intermedias (incluso algunas capitales de provincia en el interior peninsular) para las que es necesario establecer una estrategia y prioridades de ayuda desde el punto de vista de la población.\n\nEliminar la brecha urbano-rural es garantizar la calidad de vida para las personas que viven en el medio rural y los que quieren residir en nuestros pueblos. Servicios próximos y de calidad, vivienda, internet y empleo son las bases sobre la que se sostiene la política para nuestros pueblos."
+ },
+ {
+  "id": "psoe-0495",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Servicios básicos de calidad, accesibles y a 30 minutos máximo en el mundo rural"
+  ],
+  "texto": "- Aprobaremos la cartera de servicios básicos de calidad a menos de 30 minutos del lugar de residencia."
+ },
+ {
+  "id": "psoe-0496",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Servicios básicos de calidad, accesibles y a 30 minutos máximo en el mundo rural"
+  ],
+  "texto": "- Impulsaremos planes de movilidad rural sostenible y a la demanda, con diversidad de horarios y rutas, especialmente, dirigidos a personas con dificultades de movilidad."
+ },
+ {
+  "id": "psoe-0497",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Más innovación y mejores oportunidades en el mundo rural"
+  ],
+  "texto": "- Reforzaremos la capacitación digital en áreas de reto demográfico, aprovechando la universalización de la cobertura de banda ancha y 4G/5G."
+ },
+ {
+  "id": "psoe-0498",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Más innovación y mejores oportunidades en el mundo rural"
+  ],
+  "texto": "- Pondremos en marcha líneas de ayudas para impulsar proyectos innovadores y sostenibles de bioeconomía en el mundo rural."
+ },
+ {
+  "id": "psoe-0499",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Más innovación y mejores oportunidades en el mundo rural"
+  ],
+  "texto": "- Incrementaremos los programas de ayudas a ayuntamientos y entidades locales para la transformación territorial (transición energética, proyectos innovadores, capacitación digital, agendas urbanas, turismo o arraigo)."
+ },
+ {
+  "id": "psoe-0500",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Más innovación y mejores oportunidades en el mundo rural"
+  ],
+  "texto": "- Impulsaremos fórmulas laborales de teletrabajo o mixtas presencial-virtual."
+ },
+ {
+  "id": "psoe-0501",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Más innovación y mejores oportunidades en el mundo rural"
+  ],
+  "texto": "- Extenderemos la Red de Centros de Innovación Territorial (CIT)."
+ },
+ {
+  "id": "psoe-0502",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Vivienda asequible y eficiente para nuestros pueblos"
+  ],
+  "texto": "- Aprobaremos un plan estratégico para el impulso de la vivienda rural en zonas de reto demográfico."
+ },
+ {
+  "id": "psoe-0503",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Vivienda asequible y eficiente para nuestros pueblos"
+  ],
+  "texto": "- Fomentaremos los **programas para la rehabilitación y la mejora de la eficiencia energética en pequeños municipios**."
+ },
+ {
+  "id": "psoe-0504",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Vivienda asequible y eficiente para nuestros pueblos"
+  ],
+  "texto": "- Desarrollaremos parques públicos de vivienda asequible y que fomenten el alquiler social."
+ },
+ {
+  "id": "psoe-0505",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- **Mejoraremos la atención y cuidado de los mayores en el medio rural**: atención primaria, accesibilidad, atención a la dependencia, adaptación de viviendas."
+ },
+ {
+  "id": "psoe-0506",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Extenderemos los **programas de arraigo** para el asentamiento de nuevas familias en pequeños municipios."
+ },
+ {
+  "id": "psoe-0507",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Incrementaremos el **Programa “Campus Rural** ”, para la reconexión de la juventud y el medio rural."
+ },
+ {
+  "id": "psoe-0508",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Impulsaremos **programas de retorno del talento de las mujeres, proyectos de mujeres para el emprendimiento verde y rural** y de mejora de la igualdad."
+ },
+ {
+  "id": "psoe-0509",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Activaremos **programas de integración de población inmigrante y refugiada** en el medio rural."
+ },
+ {
+  "id": "psoe-0510",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Promoveremos programas específicos de difusión, programación y divulgación cultural en las zonas rurales, especialmente, reforzaremos el fomento de la lectura y la programación de artes escénicas mediante proyectos y producciones de sitios pequeños para que puedan girar por sus zonas colindantes e incluso por todo el territorio."
+ },
+ {
+  "id": "psoe-0511",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Mejor atención a las personas: refuerzo de la calidad de vida en el mundo rural"
+  ],
+  "texto": "- Todos los programas de creación, producción y programación de giras del Ministerio de Cultura, abordarán su dimensión y opciones para desarrollarse en el ámbito rural y ciudades más pequeñas que, a menudo, disponen de espacios escénicos y de representación."
+ },
+ {
+  "id": "psoe-0512",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Pueblos seguros. Seguridad ciudadana y de los negocios del medio rural"
+  ],
+  "texto": "- Continuaremos con las actuaciones para la rehabilitación energética de los cuarteles de la Guardia Civil. Queremos llegar a rehabilitar al menos 160 cuarteles ubicados en los municipios rurales."
+ },
+ {
+  "id": "psoe-0513",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Pueblos seguros. Seguridad ciudadana y de los negocios del medio rural"
+  ],
+  "texto": "- Continuaremos mejorando el número de efectivos de la Guardia Civil, en línea con el aumento que el Gobierno ha llevado a cabo desde 2018. Se ha incrementado el número de efectivos de la Guardia Civil en el territorio en más de 3.120 Guardias Civiles, revirtiendo la reducción de más de 4.000 efectivos de la plantilla de la Guardia Civil del Gobierno del PP desde 2012 hasta 2018."
+ },
+ {
+  "id": "psoe-0514",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Equilibrio entre el medio urbano y el rural: desconcentración de la Administración y las instituciones"
+  ],
+  "texto": "- Pondremos en marcha **nuevas sedes y servicios en el territorio**, como ya se ha hecho en Soria, Teruel, Cuenca, Segovia, Cáceres, Burgos, Jaén, León, Córdoba, Sevilla…"
+ },
+ {
+  "id": "psoe-0515",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Equilibrio entre el medio urbano y el rural: desconcentración de la Administración y las instituciones"
+  ],
+  "texto": "- **Vamos a seguir reforzando las capacidades de la AGE en el territorio**."
+ },
+ {
+  "id": "psoe-0516",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Equilibrio entre el medio urbano y el rural: desconcentración de la Administración y las instituciones"
+  ],
+  "texto": "- Continuaremos **acercando la administración a las personas** en el medio rural: con nuevas oficinas municipales de justicia, desde los CIT..."
+ },
+ {
+  "id": "psoe-0517",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Equilibrio entre el medio urbano y el rural: desconcentración de la Administración y las instituciones"
+  ],
+  "texto": "- Apoyaremos a la farmacia rural como establecimiento básico en el medio rural de nuestro país. E Impulsaremos su sostenimiento económico, con especial atención a aquellas que prestan sus servicios en municipios de menos de 1.000 habitantes."
+ },
+ {
+  "id": "psoe-0518",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Atención al mundo rural en la acción de gobierno y la legislación."
+  ],
+  "texto": "- **Desarrollaremos el rural** **_proofing_**, una “mirada rural” obligatoria en todas las leyes, los presupuestos y planes."
+ },
+ {
+  "id": "psoe-0519",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Atención al mundo rural en la acción de gobierno y la legislación."
+  ],
+  "texto": "- Actualizaremos la **Estrategia Nacional frente al Reto Demográfico**, para incluir los cambios que se han producido e impulsar la cohesión social en el territorio."
+ },
+ {
+  "id": "psoe-0520",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Atención al mundo rural en la acción de gobierno y la legislación."
+  ],
+  "texto": "- Impulsaremos la **normativa específica y el régimen local de los pequeños municipios**, en el marco del mecanismo rural de garantía."
+ },
+ {
+  "id": "psoe-0521",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Las mujeres como motor del desarrollo económico del medio rural"
+  ],
+  "texto": "- Desarrollaremos de forma completa la titularidad compartida de las explotaciones agrarias que permita visibilizar y reforzar el papel de las mujeres en la gestión y el trabajo de las explotaciones agrarias."
+ },
+ {
+  "id": "psoe-0522",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Las mujeres como motor del desarrollo económico del medio rural"
+  ],
+  "texto": "- Fomentaremos las iniciativas de emprendimiento lideradas por mujeres de impacto social en el territorio a través del apoyo de un fondo de impacto social y dotar con 400 millones de euros de la adenda al Plan de Recuperación."
+ },
+ {
+  "id": "psoe-0523",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Las mujeres como motor del desarrollo económico del medio rural"
+  ],
+  "texto": "- Impulsaremos **programas de retorno del talento de mujeres, proyectos de mujeres para el emprendimiento verde y rural y de mejora de la igualdad**."
+ },
+ {
+  "id": "psoe-0524",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Las mujeres como motor del desarrollo económico del medio rural"
+  ],
+  "texto": "- Fomentaremos la participación de mujeres en puestos directivos de las cooperativas y otras entidades representativas con un fuerte arraigo en el medio rural."
+ },
+ {
+  "id": "psoe-0525",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "Las mujeres como motor del desarrollo económico del medio rural"
+  ],
+  "texto": "- Potenciaremos la red de aulas Mentor que ha crecido en los últimos años un 79%, con el objetivo de que los habitantes del medio rural, especialmente, las mujeres, puedan acceder a una formación que les permita desarrollarse personal y laboralmente, mejorando su cualificación profesional y sus oportunidades de empleo en el marco de la doble transición climática y digital."
+ },
+ {
+  "id": "psoe-0526",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "La juventud para un medio rural y un sector agroalimentario vivo y con futuro"
+  ],
+  "texto": "- Fomentaremos el relevo generacional en las explotaciones agrarias con el apoyo de más de 210 millones de euros al año para este objetivo."
+ },
+ {
+  "id": "psoe-0527",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "La juventud para un medio rural y un sector agroalimentario vivo y con futuro"
+  ],
+  "texto": "- Fomentaremos los laboratorios de innovación rural para promover la participación de jóvenes del sector agroalimentario y el medio rural en iniciativas innovadoras."
+ },
+ {
+  "id": "psoe-0528",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque II: Una agenda verde para garantizar el bienestar de hoy y el del mañana",
+   "Reduciendo la desigualdad eliminamos la brecha rural-urbana",
+   "La juventud para un medio rural y un sector agroalimentario vivo y con futuro"
+  ],
+  "texto": "- Reforzaremos la iniciativa del Erasmus Rural para favorecer el intercambio de experiencias y de conocimiento entre jóvenes en todo el territorio. Y apoyaremos ampliar esta experiencia a otros países de nuestro entorno."
+ },
+ {
+  "id": "psoe-0529",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "El conocimiento es un factor clave en el desarrollo y crecimiento económico en una sociedad, y qué duda cabe que es un factor de mayor relevancia no solo para explicar sus causas, sino también sus efectos. Así pues, los procesos e instituciones por los que se producen, se crean, se adquieren y se desarrollan las competencias y capacidades para la ciudadanía, determinan las posibilidades y niveles de desarrollo social y económico, pero también las condiciones en las que las personas pueden disfrutar de dichos beneficios de dichos desarrollos y crecimiento. Además, la ciencia, la innovación y la creatividad son sectores y actores que pueden contribuir más desde una concertación de instituciones públicas y privadas y donde estas primeras pueden generar condiciones para un especial desarrollo y ejercer un papel emprendedor para la creación de valor."
+ },
+ {
+  "id": "psoe-0530",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Las dos pasadas legislaturas han inaugurado una nueva etapa de atención a los derechos de la juventud. Las personas jóvenes presentaban enormes vulnerabilidades en sus procesos de transición a la vida adulta, vinculadas a su precariedad laboral, su incapacidad de emanciparse o formar una familia. Para darles solución, el Gobierno socialista ha abordado un ambicioso programa de mejora de las condiciones de vida de los jóvenes en cuestiones cruciales para su bienestar material. Hemos actuado en las cuestiones más directas y de transformación inmediata, aprobado subidas sin precedentes del SMI, aumentándolo en casi un 50%, o una reforma laboral que ha hecho que pasemos de que solo 1 de cada 3 personas jóvenes tuvieran un contrato estable a que ahora sean 3 de cada 4. En materia de vivienda, el bono de alquiler joven, la ley de vivienda y el compromiso de alcanzar el 20% de vivienda pública son y serán claves para garantizar la emancipación de la población joven. Por otro lado, no podemos olvidar la inversión récord en becas (2.520M€), el bono cultural, la apuesta por un transporte público asequible, colocar la salud mental como una prioridad política o poner en marcha las primeras becas para jóvenes opositores."
+ },
+ {
+  "id": "psoe-0531",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "El PSOE tiene un objetivo claro: asegurar por la vía de los hechos que las personas jóvenes no van a vivir peor que sus padres y que la sociedad española les ofrece un catálogo de medidas en favor de sus oportunidades y derechos acorde a su progresiva asunción de responsabilidades. Sin embargo, en España continuamos padeciendo una situación anómala: los jóvenes hasta los 30 años tienen una tasa de paro anormalmente alta y su edad de emancipación del hogar familiar es también anormalmente avanzada. Ambos aspectos son síntomas claros de una realidad: la juventud española necesita mayores oportunidades de empleo y mayores oportunidades de emancipación. Dar a la juventud española las oportunidades que se merece es uno de los grandes proyectos del PSOE en la nueva legislatura.\n\nAsí pues, **derecho de acceso al conocimiento y la buena formación** son la base del bienestar equilibrado de la sociedad y su auténtica perspectiva de futuro sostenible para el conjunto de la sociedad y de desarrollo individual generalizado y justo en la participación de sus beneficios. La educación, la cultura, la ciencia y la investigación son la única garantía de un desarrollo sostenible y justo. En ellas se basa la efectiva innovación, que tiene, a su vez, una profunda dimensión social."
+ },
+ {
+  "id": "psoe-0532",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Un programa de acción de gobierno que afronte semejante desafío ha de ser consciente de las causas y atender con realismo y eficacia las raíces con las que nutrir todo el sistema para que resulte efectivamente transformador. Se trata de una tarea colectiva que requiere participación y procedimientos claros y compartidos y seguir apostando por procesos de acuerdo. **Se requiere estabilidad**, legislativa y normativa, de objetivos y de recursos a largo plazo. Así lo ha hecho en esta legislatura el Gobierno socialista en materia de ciencia e innovación y en lo destinado en la educación y la FP."
+ },
+ {
+  "id": "psoe-0533",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "La posibilidad de acceso al derecho a la educación mediante un sistema público y el desarrollo cultural son la base de una sociedad equitativa, con igualdad de oportunidades y con posibilidades para lograr una verdadera calidad, que no se reduzca a determinados resultados en la adquisición de conocimientos, por otra parte, imprescindibles. La educación, como señalaba Jaques Delors, “encierra un tesoro y este es que constituye el derecho que hace posible el resto de los derechos”. Y este proceso es más significativo en el mundo del siglo XXI donde el conocimiento es el punto de apoyo de su propio desarrollo y evolución. La empleabilidad y la preparación para el ejercicio profesional precisan de una formación consistente y versátil, pero no es un mero aprendizaje técnico. Se trata de derechos decisivos para el pleno ejercicio de la ciudadanía que han de garantizarse desde la primera infancia. Esto implica, a su vez, tener al alcance recursos y las mismas oportunidades de aprendizaje con independencia de sus condiciones socioeconómicas y culturales de partida."
+ },
+ {
+  "id": "psoe-0534",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Todos los análisis internacionales nos muestran que hay una correlación entre la inversión en conocimiento y el desarrollo social y económico de los países **. España ha iniciado el giro** hacia una sociedad del conocimiento, hacia la innovación, hacia el incremento de la productividad y hacia la generación de valor añadido, que solo se puede sostener sobre la base de una participación activa del recurso más importante con el que cuenta una sociedad: un capital humano formado, con iniciativa, productivo y capaz de contribuir activamente al proceso de transformación económica y social que necesita España.\n\nLos centros de investigación, y muy singularmente las universidades, constituyen una referencia decisiva y son el verdadero horizonte del progreso social y económico a través de la generación y la transferencia del conocimiento, y es preciso articular estrategias que definan la singularidad en sus entornos geográficos y sociales y lograr en torno a ellos polos de mejora en todos los sentidos."
+ },
+ {
+  "id": "psoe-0535",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Los socialistas concebimos la educación, la ciencia y la cultura como vértebras constitutivas de una sociedad equilibrada, con posibilidades y justa, y aportamos compromisos específicos para lograrlo. No cabe hablar de una nueva economía que no sea una economía del conocimiento y que no tenga en su núcleo la formación, la innovación y la creatividad. Ofrecemos, por ello, los cauces y las medidas para lograrlo y lo hacemos con una perspectiva acorde con los retos europeos establecidos para las próximas décadas ante retos de tanta trascendencia como es la digitalización, la lucha contra el cambio climático y el incremento de la longevidad.\n\nEl acceso educación de calidad para todos es parte indispensable del Estado del Bienestar, es un derecho esencial en un sistema democrático y ha demostrado ser uno de los mecanismos más eficaces para promover la igualdad. Estas son razones consolidadas que hacen de la educación un asunto central de los programas socialistas.\n\nLa educación constituye un elemento indispensable para construir un modelo social de cohesión, desarrollo sostenible y contribuir al derecho de cada individuo a lograr su proyecto de vida personal. Es, por tanto, una de las piezas indispensables para asegurar el actual Estado de Bienestar actual y también el futuro."
+ },
+ {
+  "id": "psoe-0536",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Para que sea en efecto así es preciso que el conocimiento se sitúe en la escala de valores como un factor decisivo que ha de ampararse asimismo con los compromisos y los recursos necesarios. Y más aún, de una autentica participación social en la ciencia, su divulgación y su papel determinante para la toma de decisiones políticas. La ciencia debe ser un pilar esencial de la toma de decisiones políticas y no debemos renunciar a que forme parte de un bien social, la ciencia pública.\n\nEn la cultura residen dos dimensiones complementarias entre sí, como ocurre con las dos caras de una moneda, sin la una no hay la otra. La cultura es un servicio público y también es una industria. Esta sencilla pero potente premisa permite utilizar su enorme potencial para contribuir al bienestar, la libertad y la convivencia. En definitiva, un virtuoso desarrollo de ambas dimensiones de la cultura serán garantía de progreso."
+ },
+ {
+  "id": "psoe-0537",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "Los socialistas tenemos en nuestro ADN la conciencia de la importancia y trascendencia emancipadora que el **derecho de acceso a la cultura** tiene para los hombres y mujeres. En cada momento que el socialismo ha tenido oportunidad, y desde su acción de Gobierno, ha dado pasos trascendentales para el avance de la cultura. Conscientes de su enorme efecto y su importancia, supuso un elemento central de la construcción de la sociedad democrática desarrollada en los años ochenta, cuando estaba todo por hacer, desterrando la idea de que la cultura era producto de unas élites para sí mismas y que era un fruto solo para iniciados por mor del privilegio y la selección social. Somos testigos de que aquellos avances fueron muy importantes y hoy defendemos con claridad que el derecho de acceso a la cultura es parte del catálogo de derechos de Estado de Bienestar de las personas, idea que gracias a la Declaración de Florencia ha calado ya en el conjunto de las instituciones y que el confinamiento por la COVID-19, ha puesta con más fuerza de manifiesto."
+ },
+ {
+  "id": "psoe-0538",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes"
+  ],
+  "texto": "El siglo XXI ha traído avances y nuevas perspectivas para la política cultural y su papel en el desarrollo de la sociedad. Los socialistas hemos puesto también el acento en la oportunidad que constituye esta segunda dimensión de la cultura como recurso, como sector económico de enorme trascendencia y que puede ser determinante para la creación de empleo y contribuir decisivamente a la consolidación de un modelo sostenible de alto valor añadido para nuestro proyecto de desarrollo económico.\n\nEl conocimiento y la efectiva oferta de oportunidades es la clave que puede hacer posible para nuestra juventud un futuro próspero y de avance en el bienestar en sus vidas. La apuesta por hacer de ello un elemento central en el desarrollo de España, y garantizar participar de este desarrollo, es lo que permitirá garantizar su derecho a desarrollar su proyecto de vida con plenitud."
+ },
+ {
+  "id": "psoe-0539",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida"
+  ],
+  "texto": "La herramienta más importante para avanzar en igualdad y en la construcción de una ciudadanía responsable y exigente es la educación pública. Además de la función de “ascensor social” y de instrumento para lograr el empoderamiento individual, una educación inclusiva y de calidad es imprescindible para garantizar un progreso económico basado en el conocimiento, y consolidar una democracia basada en los principios de convivencia, cooperación, solidaridad o participación.\n\nLa educación es el pilar fundamental para una sociedad culta, libre y crítica, que tenga confianza en sí misma y en su futuro. Además, es un factor decisivo para la cohesión social y para el desarrollo personal, para que todos y todas nos enriquezcamos. Nuestro sistema educativo debe afrontar nuevos desafíos para universalizar una educación de excelencia que eleve, sin que nadie se quede atrás, el nivel cultural y de cualificación y garantice la empleabilidad a lo largo de la vida.\n\nEl Gobierno socialista ha logrado transformar y modernizar la educación española, pasando de la política del recorte y la involución a la política educativa de la inversión, la innovación, la excelencia y la equidad. **El último presupuesto de Mariano Rajoy se situó en 2.525 M€, el presupuesto de educación ha alcanzado en el 2023 los 6.408 M€, un 254% más.**"
+ },
+ {
+  "id": "psoe-0540",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida"
+  ],
+  "texto": "La última legislatura ha supuesto un avance histórico en igualdad de oportunidades con el récord en recursos y beneficiarios para becas: 2.500 M€ para más de un millón de estudiantes, y se han creado programas de cooperación territorial para ampliar la educación infantil 0-3, mejorar resultados educativos, para ampliar la oferta de formación profesional, reforzar la inclusión o avanzar en bienestar emocional.\n\nLa escuela pública tiene un papel esencial para garantizar el derecho a la educación y ser ante todo una escuela de las oportunidades y de excelencia; una escuela justa, no segregada, comprometida con la compensación de las desigualdades socioeconómicas y de acceso al conocimiento, con los mejores recursos materiales y humanos para asegurar la máxima equidad y reducir al mínimo el abandono escolar; el objetivo es seguir avanzando hacia una educación inclusiva e integradora que proteja el bienestar emocional del alumnado, con atención a las necesidades individuales de cada uno. Por eso reforzaremos el servicio público de la educación, constituido por centros y escuelas públicas inclusivas, protegiéndolo frente a la tendencia segregadora, que impulsan otros partidos políticos."
+ },
+ {
+  "id": "psoe-0541",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Ampliaremos el **derecho a la formación y el aprendizaje a lo largo de toda la vida, universalizando la escolarización de 0 a 18 años, no mediante la obligatoriedad sino promoviendo de forma gradual una oferta suficiente de plazas públicas gratuitas, tanto de escuelas infantiles para niños de 0 a 3 años, como de formación profesional**, junto a un esquema de garantía formativa 16-18 que ayude a reducir el abandono temprano y refuerce la igualdad de oportunidades en las zonas rurales y en los barrios urbanos más vulnerables."
+ },
+ {
+  "id": "psoe-0542",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Prestaremos una atención especial a la **protección y apoyo a la escuela rural,** flexibilizando los criterios generales del sistema educativo, para priorizar su continuidad en los pueblos más pequeños y facilitar el mejor desempeño de la actividad docente en las circunstancias específicas de los entornos menos poblados."
+ },
+ {
+  "id": "psoe-0543",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Reforzamos la equidad y **la mejora de resultados educativos con Programas de refuerzo y apoyo educativo en horario extraescolar y unidades de acompañamiento para acabar con el riesgo de absentismo, fracaso escolar, repetición, y abandono temprano** de la educación. Más recursos y formación específicos para afrontar con éxito la respuesta educativa. Además, destinaremos más recursos a los departamentos de orientación de los centros de complejidad social. Reforzaremos los Departamentos de orientación con profesorado de Servicios a la Comunidad en centros de complejidad social."
+ },
+ {
+  "id": "psoe-0544",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Mejoramos la **formación en lengua extranjera**. Crearemos una línea de becas y ayudas destinadas a un nuevo **Programa de intercambio internacional** para el alumnado de Bachillerato y FP de Grado Medio. Fomentaremos la participación **en proyectos de movilidad y la internacionalización del alumnado y profesorado**."
+ },
+ {
+  "id": "psoe-0545",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- **De la alfabetización digital a la programación y pensamiento computacional.** Reforzaremos el **programa Código Escuela 4.0** para la formación de alumnos y profesores en robótica y programación, con atención a los desarrollos de la **inteligencia artificial**, al tiempo que se refuerzan los programas del Instituto Nacional de Tecnologías Educativas y Formación del Profesorado."
+ },
+ {
+  "id": "psoe-0546",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Fomentaremos en colaboración con los ayuntamientos, **la pacificación de los entornos escolares**, **ciudades seguras para la infancia y rutas escolares saludables,** que prioricen la movilidad peatonal y ciclista en el viario del entorno escolar como forma de potenciar la autonomía del alumnado, la lucha contra el sedentarismo y contribuyan a reducir el C02."
+ },
+ {
+  "id": "psoe-0547",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- Nuestro compromiso electoral es dar un salto cualitativo, afianzar un rol de corresponsabilidad y lograr que los **municipios** se conviertan en **territorios educadores trabajando en red con todos los agentes** implicados en lograr un modelo educativo participativo, democrático y más innovador."
+ },
+ {
+  "id": "psoe-0548",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- **El momento de las enseñanzas artísticas**. Nos comprometemos con una Ley Específica de Ordenación de las Enseñanzas Artísticas, que regule la especificidad de estas enseñanzas, los criterios de acceso, sus fines académicos, la autonomía de los centros, el régimen del profesorado, la investigación en las artes y la titulación."
+ },
+ {
+  "id": "psoe-0549",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Más y mejores oportunidades educativas"
+  ],
+  "texto": "- **Siempre hay tiempo para volver a estudiar. Reforzaremos la educación de adultos,** asegurando el acceso a esta formación y la educación a lo largo de la vida. Nuestro objetivo es acabar con la brecha digital y lograr que la educación de adultos sea una formación intergeneracional y relevante, flexible, diversa, de calidad, con aplicabilidad y que tenga un acompañamiento continuado."
+ },
+ {
+  "id": "psoe-0550",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Una escuela que protege el bienestar emocional de sus alumnos."
+  ],
+  "texto": "- **Tolerancia 0 ante el acoso.** La escuela debe ser un lugar para la convivencia, la tolerancia y la prevención de la discriminación. Por ello, reforzaremos los contenidos educativos orientados a la mejora de la convivencia, respeto a la diversidad y resolución pacífica de conflictos. Abordaremos con especial atención todos aquellos aspectos que, en colaboración con la comunidad escolar, especialmente las familias, organizaciones y municipios, permitan **prevenir, detectar, abordar** la homofobia, la transfobia, el machismo y la violencia de género, la xenofobia y la discriminación y **atender a sus víctimas**."
+ },
+ {
+  "id": "psoe-0551",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Una escuela que protege el bienestar emocional de sus alumnos."
+  ],
+  "texto": "- Reforzaremos el **Observatorio Estatal para la Convivencia** con protocolos y medidas destinadas a **prevenir y solventar los problemas de acoso escolar en cualquiera de sus manifestaciones**, con las garantías para el alumno afectado y seguir impulsando estudios generales del estado de la convivencia en centros de educación primaria y secundaria, para realizar propuestas de mejora basadas en la evidencia científica."
+ },
+ {
+  "id": "psoe-0552",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Una escuela que protege el bienestar emocional de sus alumnos."
+  ],
+  "texto": "- Impulsaremos estructuras organizativas especializadas en convivencia desde modelos de **gestión restaurativa de los conflictos** incorporando los Programas de Alumnos Ayudantes y de Mediación escolar en los centros educativos."
+ },
+ {
+  "id": "psoe-0553",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Una escuela que protege el bienestar emocional de sus alumnos."
+  ],
+  "texto": "- Incorporaremos al Observatorio de Convivencia el cuidado **del bienestar de la Comunidad Educativa**, con actuaciones encaminadas a la recogida de información y análisis de la situación del bienestar emocional y de elaboración de propuestas **para prevenir problemas de salud mental y para la mejora del bienestar**, con representantes de todos los sectores (educación, sanidad, servicios sociales, ayuntamientos…) impulsando la figura del coordinador de bienestar y seguridad en todos los centros educativos."
+ },
+ {
+  "id": "psoe-0554",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Una escuela que protege el bienestar emocional de sus alumnos."
+  ],
+  "texto": "- Refuerzo de la presencia de especialistas en salud mental y coordinación con el sistema sanitario."
+ },
+ {
+  "id": "psoe-0555",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Impulsaremos una **bajada de ratio en aquellos centros que presenten un proyecto de mejora**. El objetivo es que los alumnos aprendan más y en mejores condiciones, escalonando la bajada de ratios con criterios de equidad y de innovación transformadora del propio centro. Con el objetivo de: facilitar las transiciones entre etapas y elevar el éxito escolar, y promover desdobles de refuerzo en Primaria y ESO hacia la excelencia y el alto rendimiento educativo."
+ },
+ {
+  "id": "psoe-0556",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Avanzaremos hacia una **educación inclusiva** en la que los centros ordinarios cuenten con recursos y medios para atender a los alumnos con necesidades especiales por razones de discapacidad, respetando siempre la decisión familiar cuando consideren que es mejor la opción de un centro de educación especial."
+ },
+ {
+  "id": "psoe-0557",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Promoveremos **sistemas de información compartida** para analizar los factores que a fectan a la educación de manera más comprehensiva y fortalecer las oportunidades para integrar y procesar datos de múltiples fuentes, incluyendo en un mismo marco analítico los resultados de aprendizaje, las características de las escuelas, el territorio, y las características socioeconómicas de los hogares."
+ },
+ {
+  "id": "psoe-0558",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Promoveremos **mejoras en las condiciones de los centros** (climatización, renaturalización de los patios, adaptación de los espacios a los nuevos métodos pedagógicos)."
+ },
+ {
+  "id": "psoe-0559",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Fomentaremos desde las etapas más tempranas la **creatividad, el gusto por aprender y de emprender, las vocaciones científicas y tecnológicas** (en las que nuestro país tiene déficit actualmente), y lo haremos especialmente entre niñas y mujeres para superar prejuicios y barreras invisibles que están limitando su acceso a estos estudios y profesiones; así como el **uso crítico de Internet y de las redes sociales**, fomentando siempre unas pautas de actuación basadas en la ética y los valores compartidos de convivencia y solidaridad."
+ },
+ {
+  "id": "psoe-0560",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Impulsaremos programas de **fomento y estímulo de la lectura** para mejorar la competencia y comprensión lectora del alumnado, capacitar para la búsqueda, análisis y **procesamiento crítico de la información** recibida en diferentes tipos de soportes, elaborar sus propios mensajes y desenvolverse con éxito en la sociedad de la información, la comunicación y el conocimiento."
+ },
+ {
+  "id": "psoe-0561",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- **Reforzaremos la educación matemática**, con proyectos y ejemplificaciones para el aula destinadas a mejorar los resultados académicos y cambiar las prácticas de aula, incorporando el aprendizaje competencial de las matemáticas con diversos recursos pedagógicos y a través de actividades de formación del profesorado."
+ },
+ {
+  "id": "psoe-0562",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Apoyaremos Proyectos de centro que promuevan la música, el deporte y la sostenibilidad ambiental."
+ },
+ {
+  "id": "psoe-0563",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Colaboraremos con las CCAA en el **impulso de la Educación ambiental y para la sostenibilidad (EAS)** a través de la formación inicial y permanente del profesorado, promoviendo la concienciación medioambiental."
+ },
+ {
+  "id": "psoe-0564",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Crearemos **premios nacionales de Educación ambiental y para la sostenibilidad (EAS)**, fomentando la participación del alumnado y el profesorado en proyectos medioambientales, de lucha contra el cambio climático y que aborden situaciones de aprendizaje ecosocial."
+ },
+ {
+  "id": "psoe-0565",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- **Digitalización con paso decidido y seguro**. Impulsaremos el uso de plataformas de gestión y comunicación con toda la comunidad educativa, la mejora de los procesos de colaboración entre el profesorado a través de la red y las **oportunidades de participación del alumnado para una transformación digital más democrática, abierta y centrada en el aprendizaje**, el bienestar y los cuidados de toda la comunidad educativa."
+ },
+ {
+  "id": "psoe-0566",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Promoveremos la creación de materiales para extender una digitalización asentada en sólidas bases de conocimiento y competencia mediante **Planes de desarrollo interdisciplinar STEAM** (Ciencias, Tecnologías, Ingeniería, Artes y Matemáticas)."
+ },
+ {
+  "id": "psoe-0567",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- A fin de incorporar el pensamiento computacional y **la inteligencia artificial en la práctica docente**, impulsaremos la colaboración con las Comunidades Autónomas para crear y ofrecer recursos educativos abiertos, formación, acompañamiento y evidencias de impacto en las prácticas educativas y en el aprendizaje del alumnado, a través de actividades de programación y robótica."
+ },
+ {
+  "id": "psoe-0568",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Impulsaremos la **Cooperación Internacional virtual** a través de plataformas, hermanamiento electrónico, desarrollo de redes presenciales para enriquecer las experiencias de aprendizaje en los centros escolares y desarrollar las competencias plurilingües de profesores y alumnos."
+ },
+ {
+  "id": "psoe-0569",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Innovamos en la ESO y Bachillerato introduciendo **proyectos motivadores y de innovación en los centros que incorporen elementos profesionales** en la ESO y el bachillerato desde la capilaridad de la Formación Profesional."
+ },
+ {
+  "id": "psoe-0570",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- **Educación para la salud en todas sus dimensiones;** hábitos de higiene y alimentación, programas contra el sedentarismo y la obesidad, y por el cuidado de la salud mental son clave para el bienestar del alumnado."
+ },
+ {
+  "id": "psoe-0571",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- **Educación afectivo-sexual como barrera ante el acceso a contenidos pornográficos** que fomentan la violencia de género y atentan contra la dignidad de las personas, o el uso irresponsable de redes sociales que ponen en riesgo la integridad física y emocional."
+ },
+ {
+  "id": "psoe-0572",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Promoveremos la **educación emocional en el currículum y la extensión de Planes de bienestar emocional en todas las etapas educativas y en todos los centros** para formar parte de la Programación General Anual, para prevenir problemas de salud mental y mejorar el bienestar emocional entre niños, niñas y jóvenes."
+ },
+ {
+  "id": "psoe-0573",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Crearemos un **Instituto de Desarrollo Curricular** con el fin de estudiar la **modernización y la actualización permanente del currículo básico**, de modo que garantice una formación integral, para adquirir las competencias necesarias ante los cambios sociales, ambientales y tecnológicos, desde una posición profesional e independiente, y con participación de la comunidad educativa."
+ },
+ {
+  "id": "psoe-0574",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "El centro educativo. Un espacio exigente y excelente de aprendizaje ante los retos de nuestra sociedad"
+  ],
+  "texto": "- Combatiremos la segregación escolar mediante la **actualización de los módulos y de otros costes de funcionamiento de los centros concertados** sostenidos con fondos públicos para asegurar que su oferta es accesible a todas las familias sin peajes ocultos o sesgos de cualquier tipo en la admisión"
+ },
+ {
+  "id": "psoe-0575",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- La profesión docente es cada vez más compleja y los entornos en los que trabaja el profesorado plantean cada vez más retos y desafíos, que implican nuevas competencias profesionales y más carga administrativa. Por ello, diseñaremos e implementaremos, en coordinación con las CCAA, la nueva carrera docente y aprobaremos **el Estatuto del Docente**."
+ },
+ {
+  "id": "psoe-0576",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- **Menos burocracia para los y las docentes.** Promoveremos la generalización de los medios tecnológicos adecuados para agilizar la tramitación de la documentación pedagógica y administrativa, simplificar los documentos de carácter pedagógico e institucional de los centros, evitando duplicidades o documentación innecesaria, optimizar los procedimientos y eliminar procesos innecesarios."
+ },
+ {
+  "id": "psoe-0577",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Ningún sistema educativo es mejor que su profesorado; el mejor sistema educativo necesita a los mejores profesores. Aspiramos a que nuestro sistema educativo cuente con mejores resultados y para ello necesitamos seguir impulsando un **cuerpo docente de gran calidad. Equipararemos progresivamente los niveles profesionales entre los distintos cuerpos docentes**."
+ },
+ {
+  "id": "psoe-0578",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- **Reformaremos la formación inicial** - basada en el aprendizaje en la práctica-, el Prácticum en el Máster Universitario en Formación del Profesorado, la formación permanente y el desarrollo profesional docente."
+ },
+ {
+  "id": "psoe-0579",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- **Más formación del profesorado en los nuevos currículos y su carácter competencial**, en la educación inclusiva, la Agenda 2030 y en sostenibilidad, en materia de acoso y malos tratos y de prevención, detección y actuación frente a la violencia contra la infancia y en igualdad."
+ },
+ {
+  "id": "psoe-0580",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Impulsaremos la **codocencia** como innovación educativa en los colegios e institutos que tengan una escolarización diversificada y plural por encima de la media."
+ },
+ {
+  "id": "psoe-0581",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- **Promoveremos la enseñanza y evaluación en entornos virtuales, la formación en competencias digitales** y las metodologías activas y colaborativas, con el objetivo de favorecer un enfoque interdisciplinar y globalizado y facilitar la docencia por ámbitos desde una perspectiva competencial."
+ },
+ {
+  "id": "psoe-0582",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Daremos formación al profesorado en **igualdad y educación afectivo sexual para** que se introduzca en todas las etapas educativas y para todo el alumnado."
+ },
+ {
+  "id": "psoe-0583",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Diseñaremos un **Plan de formación inicial y continua del profesorado en lengua extranjera y didáctica** específica de las asignaturas impartidas en lengua extranjera."
+ },
+ {
+  "id": "psoe-0584",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Hemos reducido significativamente el número de interinos en la educación pública y ahora es el momento de **promover una modificación de los sistemas de acceso y procesos de selección** para identificar los docentes más idóneos que acceden a la función pública."
+ },
+ {
+  "id": "psoe-0585",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- **Reconoceremos el buen desarrollo profesional docente** con el respaldo y compromiso de la administración a través de mayores posibilidades de acceso a los distintos puestos de trabajo propios de la función docente; y con la mejora de las condiciones de trabajo, con especial énfasis en las nuevas formas de organizar y ejercer la enseñanza: adecuación de horarios **.**"
+ },
+ {
+  "id": "psoe-0586",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Docentes motivados, formados y ampliamente reconocidos para alcanzar la excelencia educativa"
+  ],
+  "texto": "- Reforzaremos **la inversión en la investigación educativa**, haciendo que el I+D educativo llegue al profesorado a través de la formación inicial y continua, y mejore los aprendizajes del alumnado."
+ },
+ {
+  "id": "psoe-0587",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- Para facilitar la conciliación familiar, para evitar que la educación en la sombra genere desigualdad, para impulsar la escuela pública y cumplir con la función social de la educación, crearemos un **Programa de conciliación en el ámbito escolar.** Un programa de cooperación territorial que facilite una **oferta gratuita de actividades extraescolares y refuerzo educativo en los centros públicos** (refuerzos, talleres de lectura, manualidades, actividades deportivas, culturales, etcétera), con la implicación y colaboración mediante convenios con las distintas administraciones."
+ },
+ {
+  "id": "psoe-0588",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- **Ayudas para comedor**, ampliación del horario de apertura de los centros, actividades educativas extraescolares, acceso a dispositivos informáticos, entre otras acciones, servirán para una jornada escolar extendida beneficiosa para los alumnos, las familias y los docentes. Y para la que se reforzará la implicación y colaboración de los ayuntamientos."
+ },
+ {
+  "id": "psoe-0589",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- Apoyaremos **programas intergeneracionales** centrados en la convivencia y valores cívicos, en colaboración con los ayuntamientos."
+ },
+ {
+  "id": "psoe-0590",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- Impulsaremos el Programa de **gratuidad de libros de texto** y ayudas para material escolar para apoyar la inversión de las familias, en colaboración con las CCAA."
+ },
+ {
+  "id": "psoe-0591",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- Seguiremos reforzando el **sistema de becas** para que ningún alumno o alumna se vea forzado a renunciar por falta de medios económicos. Aumentaremos la dotación de las becas en algunos conceptos e incorporaremos nuevas becas para colectivos con necesidades específicas, alumnado de centros de 2ª oportunidad, alumnado que realice las pruebas de acceso a la universidad (exención de las tasas), y regulación de las cuantías de los distintos componentes de la beca (eliminación de la cuantía variable)."
+ },
+ {
+  "id": "psoe-0592",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo con nuevos servicios, más justo, participativo, que no se desentiende de la desigualdad social"
+  ],
+  "texto": "- Crearemos el **Observatorio de la Equidad Educativa** con el objetivo de dotar al sistema educativo de un instrumento de análisis, seguimiento y evaluación de la equidad educativa a fin de medir y conocer el estado de la equidad en cada una de las enseñanzas, así como el impacto que para conseguir dicho objetivo tienen las becas y ayudas al estudio y los programas de las administraciones educativas que favorecen la equidad y la escolarización equilibrada."
+ },
+ {
+  "id": "psoe-0593",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "La educación en valores constituye la base fundamental para el ejercicio crítico y responsable de la ciudadanía y para la educación integral de las personas. En el primer caso, proporciona las herramientas para que el alumnado adopte un compromiso activo y autónomo con los valores, principios y normas que articulan la convivencia democrática. En el segundo, contribuye a la formación intelectual, moral y emocional necesaria para que niños y niñas emprendan una reflexión personal en torno a los grandes retos y problemas que constituyen nuestro presente. La LOMLOE ha supuesto un avance en el ámbito de la formación cívica y en el papel que desempeña el sistema educativo en una formación integral del alumno en los principios constitucionales, los valores que inspiran y marcan la Unión Europea y su importancia para su pleno desarrollo como ciudadanos."
+ },
+ {
+  "id": "psoe-0594",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "El PSOE está comprometido con la idea de que el sistema educativo puede contribuir decisivamente a la participación activa y razonada, a la interacción respetuosa y cooperativa, a la libre expresión de ideas, al pensamiento crítico y autónomo, a la consideración de las normas y valores comunes, a la mediación y resolución pacífica de los conflictos, al desarrollo de estilos de vida saludables y sostenibles, a la gestión asertiva de las emociones y las relaciones afectivas con los demás y con el medio, de forma que, a través de todo ello, se promueva el desarrollo de una ciudadanía global y comprometida con los retos del siglo XXI.\n\nExiste un sólido consenso político entre las instituciones de la Unión Europea sobre la necesidad de reforzar la educación cívica. Consideramos que este es un camino que gana cada vez más relevancia, haciendo una necesidad el promover acciones en favor de la convivencia, los valores de pluralidad y de lucha contra el populismo y la manipulación en el debate público. Preparar a nuestra juventud para ser personas competentes y preparadas para la ciudadanía del siglo XXI."
+ },
+ {
+  "id": "psoe-0595",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- Apoyaremos **programas intergeneracionales** centrados en la convivencia y valores cívicos, en colaboración con los ayuntamientos."
+ },
+ {
+  "id": "psoe-0596",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- La **participación es democracia**. Impulsaremos el funcionamiento de los distintos órganos de participación de la comunidad educativa, incluyendo su actualización y reforma, y reforzando el papel activo de los ayuntamientos en la relación con sus centros educativos."
+ },
+ {
+  "id": "psoe-0597",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- Reforzaremos la **participación del alumnado en la Educación para la ciudadanía democrática**. Desarrollaremos canales de escucha a la infancia y fomentaremos pedagogías activas en el marco de la educación para la participación."
+ },
+ {
+  "id": "psoe-0598",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- El criterio para la veracidad en el juego político es una de nuestras prioridades. Los socialistas nos comprometemos con su refuerzo para garantizar futuros ciudadanos y ciudadanas responsables e implicados en el buen funcionamiento de la democracia y en la defensa de los derechos humanos."
+ },
+ {
+  "id": "psoe-0599",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- En el marco de la Presidencia de turno de la Presidencia del Consejo de la UE, España impulsará, de manera especial, el fortalecimiento de los valores europeos y la ciudadanía democrática. A esta línea de impulso se suma el apoyo a las mejores políticas, el acceso y la calidad en la educación digital y, en especial, la promoción de las vocaciones STEM entre las niñas."
+ },
+ {
+  "id": "psoe-0600",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Por una educación excelente y equitativa a lo largo de la vida",
+   "Un sistema educativo democrático y con más servicios"
+  ],
+  "texto": "- Reforzaremos de manera activa la formación cívica en el marco del desarrollo escolar y en promover actividades extracurriculares vinculadas a estos objetivos mediante las escuelas de ciudadanía."
+ },
+ {
+  "id": "psoe-0601",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo."
+  ],
+  "texto": "Para garantizar el bienestar individual y colectivo hemos de disponer como país de personas muy bien formadas que puedan aprovechar las oportunidades de crecimiento y generación de empleos.\n\nEl reto ante la economía del siglo XXI, determinante para el futuro económico, el crecimiento y la generación de empleo, es poner a disposición de todas las personas, juventud, mujeres y hombres trabajadores y empresas, una formación profesional que les permita optar, en cualquier momento y con la máxima facilidad, a una formación y actualización permanente a lo largo de toda la vida profesional.\n\nHemos conseguido la confianza y el prestigio social del nuevo sistema de formación profesional, como una opción de éxito para la juventud, una necesidad para todos los trabajadores y trabajadoras, y el reconocimiento de las empresas."
+ },
+ {
+  "id": "psoe-0602",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo."
+  ],
+  "texto": "Es uno de los proyectos más prometedores como país, garantizar el futuro de los jóvenes y su incorporación al mercado laboral. Una juventud con oportunidades de formación y de empleo, de desarrollo personal y profesional, de talento y con proyecto vital. Apenas existe desempleo entre los jóvenes con titulaciones de formación profesional. Por eso, la formación profesional ya no puede ser un itinerario secundario, sino un camino normalizado de éxito. Un itinerario lleno de “paradas”, que permite a cada cual detenerse en su formación allá donde considere y retomarla en cualquier momento de su vida laboral.\n\nMás allá de esto, el sistema educativo deberá progresivamente ir avanzando hacia una perspectiva moderna, en que los itinerarios académicos y profesionales sean permeables, y donde los itinerarios académicos de bachillerato incorporen retos y elementos profesionalizadores.\n\nLa concepción de la formación del pasado siglo ha quedado desfasada. Ya no hablamos de formación asociada solo al periodo de la juventud. La formación y cualificación profesional ha dejado de ser una elección para convertirse en parte de la cultura de los trabajadores y trabajadoras, imprescindible para actualizar sus conocimientos y adquirir nuevas competencias. Debemos garantizar que cualquier persona, en cualquier momento de su vida, encuentre la formación que necesita para encontrar un empleo, mantenerlo o mejorar su posición."
+ },
+ {
+  "id": "psoe-0603",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo."
+  ],
+  "texto": "Contamos con un modelo de formación profesional nuevo y ambicioso, que ha reunido el apoyo de estudiantes y trabajadores, organizaciones empresariales y sindicales, empresas, centros y profesorado. Un modelo al servicio de múltiples objetivos: de una juventud con talento, oportunidades y futuro; del mantenimiento del empleo por parte de los trabajadores; de la transformación de los sectores productivos en plena transición digital y verde que nos sitúe en un lugar privilegiado en el nuevo ecosistema económico; del ascenso de los niveles formativos, reduciendo el abandono educativo temprano; y, por último, al servicio de un modelo poblacional más equilibrado, con oportunidades formativas y de empleo también en zonas con menor población, promoviendo las oportunidades que la deslocalización internacional están abriendo."
+ },
+ {
+  "id": "psoe-0604",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Con nuevas titulaciones asociadas a los nuevos perfiles profesionales emergentes que reclama la economía, la sostenibilidad medioambiental y la digitalización, en colaboración constante con las empresas, y con empleabilidad del 100% en el mercado laboral."
+ },
+ {
+  "id": "psoe-0605",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Asegurando la formación en sectores tradicionales, poniendo en valor la importancia de estas profesiones y su alto valor para nuestra sociedad."
+ },
+ {
+  "id": "psoe-0606",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Desarrollando formaciones intermedias y cortas (microformaciones) que hagan accesible la formación a cualquier persona, pudiéndola compaginar con otras actividades."
+ },
+ {
+  "id": "psoe-0607",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Con programas actualizados que incluyan periodos de formación en empresas de calidad y al servicio del estudiante."
+ },
+ {
+  "id": "psoe-0608",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Fomentando la internacionalización de los estudios de Formación Profesional a través de la movilidad del alumnado y profesorado en programas europeos."
+ },
+ {
+  "id": "psoe-0609",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Con ofertas “a la carta” para las empresas, según sus necesidades de actualización de sus plantillas."
+ },
+ {
+  "id": "psoe-0610",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Ayudas para las empresas que colaboren en formación profesional dual, especialmente cuando se trate de fomentar la participación de las pequeñas y medianas empresas, así como las microempresas."
+ },
+ {
+  "id": "psoe-0611",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- **Ayudas de transporte para estudiantes de FP cursando ciclos formativos o cursos de especialización** con centro alejado en más de 20 kms de su domicilio, cuando no exista una oferta más próxima."
+ },
+ {
+  "id": "psoe-0612",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- **Alianza por la Formación Profesional Dual,** que garantice la apertura y la participación de las empresas con la formación profesional de la juventud y de sus trabajadores y trabajadoras, también las pymes y en las zonas en riesgo de despoblación.\n - Con Unidades dinamizadoras de FP Dual en los entornos empresariales, que faciliten la relación entre centros y empresas.\n - Creación de _hubs_ de colaboración público-privada, entre la administración y las empresas de los sectores que mayor empleo generan, para facilitar la cualificación y las habilidades digitales y verdes en todos los sectores y permitir el crecimiento económico y la creación de empleo de calidad."
+ },
+ {
+  "id": "psoe-0613",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- **Formación para 3 millones de personas en formación profesional cada año,** de los cuales 1.400.000 serán jóvenes matriculados en formación profesional del sistema educativo, y 1.600.000 trabajadoras y trabajadores ocupados o desempleados.\n - Aumento de plazas públicas para estudiantes de Formación Profesional, garantizando la diversificación de la oferta pública y el ajuste con las demandas del mercado laboral.\n - Refuerzo de los planes de Formación Profesional de trabajadoras y trabajadores, ocupados y desempleados, ofreciendo itinerarios que faciliten el mantenimiento del empleo, la mejora en el mismo, o el tránsito entre sectores productivos.\n - Formación gratuita y permanente en digitalización a todos los niveles y para todas las personas.\n - Refuerzo de la oferta de formación profesional en entornos rurales e insulares, implantando ciclos formativos y certificados profesionales, certificados de competencia y acreditaciones parciales.\n - Creación de programas específicos de formación profesional para dar respuesta a personas con necesidades educativas especiales o con dificultades de inserción laboral por cualquier razón.\n - Planes contra la brecha de género y los estereotipos asociados a los sectores industriales, tecnológicos y digitales, para incrementar el talento femenino en estos ámbitos."
+ },
+ {
+  "id": "psoe-0614",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- **Acreditación a todos los trabajadores y trabajadoras de las competencias profesionales** que cada persona haya adquirido en el desempeño de su puesto de trabajo."
+ },
+ {
+  "id": "psoe-0615",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Despliegue masivo con un mecanismo sencillo, público, gratuito y permanente, con presencia y colaboración de los interlocutores sociales, los agentes económicos y los gobiernos municipales."
+ },
+ {
+  "id": "psoe-0616",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Un **nuevo derecho de la ciudadanía: la orientación profesional** de jóvenes y trabajadores y trabajadoras, para diseñar sus itinerarios formativos y profesionales."
+ },
+ {
+  "id": "psoe-0617",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Orientación hacia la empleabilidad y movilidad intersectorial de los trabajadores y trabajadoras provenientes de **empleos en transformación** de cualquier sector, en particular desde los sectores en transición a la economía sostenible, incluyendo su formación y recualificación."
+ },
+ {
+  "id": "psoe-0618",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- Unidades de orientación profesional dependientes de ayuntamientos, que aproximen el servicio de orientación profesional a toda la ciudadanía."
+ },
+ {
+  "id": "psoe-0619",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Formación profesional como proyecto de éxito, con una oferta formativa adaptada a las necesidades del mercado laboral, y a las de cada persona y cada empresa."
+  ],
+  "texto": "- **Conversión de los centros de formación profesional en centros del siglo XXI, en línea con la creación de la red de centros de excelencia en Formación Profesiona** l.\n - Compaginando la formación con el desarrollo de proyectos de innovación e investigación aplicada y conjunta entre centros de formación profesional, empresas, organismos y entidades, a través de proyectos que promuevan la trasferencia de conocimiento entre centros y la movilidad nacional e internacional.\n - Equipándolos de recursos tecnológicos que revolucionen la formación como la realidad virtual, gemelos digitales y simuladores.\n - Apoyando la implantación de metodologías activas próximas a la realidad profesional.\n - Integrando la formación a jóvenes y las ofertas para personas trabajadoras, ocupadas o desempleadas.\n - Dando estabilidad a los centros autorizados para impartir formación profesional.\n - Impulsando el emprendimiento y la creación de viveros de empresas, fomentando entornos generadores de tejido empresarial alrededor de los centros de formación profesional y apoyando el desarrollo de nuevos modelos de negocio."
+ },
+ {
+  "id": "psoe-0620",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Compromiso con los docentes de formación profesional."
+  ],
+  "texto": "- Dedicación horaria del profesorado para proyectos de innovación e investigación aplicada, y el diseño y participación en proyectos con empresas."
+ },
+ {
+  "id": "psoe-0621",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Compromiso con los docentes de formación profesional."
+  ],
+  "texto": "- Generalizando las estancias en empresas y la formación de alta especialización en cada sector productivo para el profesorado, así como la participación en proyectos de innovación como parte de su horario."
+ },
+ {
+  "id": "psoe-0622",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Compromiso con los docentes de formación profesional."
+  ],
+  "texto": "- Actualización y **formación permanente del profesorado de formación profesional** en digitalización, sostenibilidad y tecnologías emergentes aplicadas a cada sector productivo."
+ },
+ {
+  "id": "psoe-0623",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Formación profesional, un proyecto intergeneracional para un futuro inclusivo.",
+   "Compromiso con los docentes de formación profesional."
+  ],
+  "texto": "- Favoreciendo la estabilidad de los formadores que imparten ofertas de formación profesional para personas trabajadoras en centros y entidades autorizadas."
+ },
+ {
+  "id": "psoe-0624",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "Las universidades juegan un papel fundamental como ascensor social y para la vertebración del territorio. Son agentes transformadores de la sociedad y base fundamental del progreso en una sociedad basada en el conocimiento. El modelo que defiende el PSOE es el de una universidad pública sustentada en los valores de igualdad, inclusión y sostenibilidad. Para que eso se cumpla, el Partido Socialista está firmemente comprometido con el aumento progresivo de la financiación estable de sus universidades, con la estabilización de sus plantillas, con el acceso a la educación superior del estudiantado en igualdad de condiciones, con la búsqueda de la internacionalización de las universidades y con la atracción y captación de talento. Las políticas de los gobiernos del PP (2011-2018) redujeron notablemente el número de becas y endurecieron sus requisitos de obtención, generando bolsas de precariedad por la imposibilidad de convocar plazas de profesorado, aumentaron las tasas universitarias y ahogaron a las Universidades públicas por falta de financiación pública."
+ },
+ {
+  "id": "psoe-0625",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "Desde que el PSOE llegó al Gobierno en 2018, ha desplegado una política universitaria de recuperación de derechos que tiene su mejor ejemplo en la política de becas. Las partidas destinadas a becas universitarias han alcanzado los mayores niveles de nuestra historia reciente, siendo 2023 el año con mayor inversión pública en ayudas al estudio. Se consolida **la beca como un derecho** subjetivo, vinculada a la situación socioeconómica del estudiante buscando la equidad del sistema. Por otro lado, la política en materia de tasas universitarias emprendida por el Gobierno socialista ha permitido bajar las tasas universitarias, disparadas por las recetas conservadoras aplicadas a la universidad. Para el desarrollo de estas políticas el Gobierno de España ha contado con la alianza e implicación de las Comunidades Autónomas gobernadas por los socialistas que consiguieron amortiguar parte de las políticas de recortes de los conservadores, con medidas como la congelación de las tasas universitarias."
+ },
+ {
+  "id": "psoe-0626",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "Además, la recientemente aprobada nueva Ley Orgánica del Sistema Universitario refuerza la financiación pública de las universidades, la reducción de la precariedad, la formación a lo largo de la vida para adaptarse a las necesidades actuales de la sociedad, el impulso de la movilidad internacional del estudiantado; una carrera académica más predecible, más corta y más estable y más autonomía en la gobernanza universitaria, así como la participación del estudiantado en los órganos de gobierno de la universidad.\n\nApostamos por una universidad pública y de calidad, independientemente del lugar donde vivan los estudiantes y de los recursos económicos de sus familias."
+ },
+ {
+  "id": "psoe-0627",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Incrementaremos la dotación del sistema de becas y ayudas al estudio y estableceremos la gratuidad de los estudios universitarios y de FP superior para aquellos alumnos que vayan aprobando las asignaturas a la primera, mediante un sistema de crédito ETC aprobado a la primera = crédito ETC que será gratuito en el siguiente curso. Seguiremos mejorando en cuantías y cantidad los presupuestos, ampliando las necesidades para movilidad y estancias en el extranjero, incluido el programa Erasmus"
+ },
+ {
+  "id": "psoe-0628",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- **Incrementaremos la dotación del sistema de becas y ayudas al estudio e impulsaremos la reducción de tasas universitarias** para asegurar la igualdad de oportunidades en el acceso a la universidad."
+ },
+ {
+  "id": "psoe-0629",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Reforzaremos las convocatorias de empleo público para renovar las plantillas y reducir la precariedad y la temporalidad laboral del personal universitario."
+ },
+ {
+  "id": "psoe-0630",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Pondremos en marcha un registro único de todas las convocatorias para promover la transparencia y la atracción y retorno de profesorado en el extranjero."
+ },
+ {
+  "id": "psoe-0631",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Actualizaremos los procesos de acreditación y acceso del personal docente e investigador, potenciando su simplificación y la agilización de los plazos."
+ },
+ {
+  "id": "psoe-0632",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Impulsaremos la **modernización de las infraestructuras de los campus universitarios** y los centros de investigación y fomentaremos la internacionalización en materia de investigación y docencia."
+ },
+ {
+  "id": "psoe-0633",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Seguiremos impulsando las unidades de igualdad y diversidad en las universidades españolas para avanzar en igualdad real entre hombres y mujeres y en el respeto e integración de la diversidad en la universidad, con especial foco en abordar y prevenir los casos de acoso en el entorno laboral académico."
+ },
+ {
+  "id": "psoe-0634",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Velaremos **por que las universidades privadas cumplan con los criterios de acreditación** que aseguran la calidad educativa de estos centros y su dedicación a la investigación."
+ },
+ {
+  "id": "psoe-0635",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Impulsaremos el trabajo de las administraciones públicas y las empresas con las universidades para fortalecer un sistema de formación permanente a lo largo de la vida."
+ },
+ {
+  "id": "psoe-0636",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- Aceleraremos la puesta en marcha un **programa de cátedras y becas universidadindustria** para potenciar el talento en España en sectores de alta tecnología (IA, semiconductores)."
+ },
+ {
+  "id": "psoe-0637",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Universidad: Una universidad pública para la transformación y el progreso de la sociedad"
+  ],
+  "texto": "- **Agilizaremos y reduciremos la burocracia de los sistemas de reconocimiento y certificación de títulos**, con el fin de disponer de herramientas digitales, robotizar los procesos y tener mecanismos casi automáticos para los títulos europeos, alineando el sistema con los más eficientes a nivel internacional."
+ },
+ {
+  "id": "psoe-0638",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "Las sucesivas crisis de estos últimos años han mostrado la importancia de la ciencia para afrontar pandemias o crisis energéticas, así como su papel estratégico en el bienestar actual y futuro del país. Por ello, resulta esencial otorgar un protagonismo a la ciencia en el desarrollo social, en la toma de decisiones políticas y económicas, así como el aumento de la inversión en ciencia e innovación."
+ },
+ {
+  "id": "psoe-0639",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "Los Gobiernos del Partido Popular deterioraron notablemente el sistema de I+D+I, en especial el sistema público de ciencia. Entre 2010 y 2015, descendió la financiación estatal en más del 30%, siendo el país de la UE que más recortó en este ámbito, a lo que se sumó en un claro deterioro en las condiciones laborales de las personas dedicadas a la investigación. Como consecuencia, desparecieron más de 10.000 plazas de científicos a tiempo completo en el sector público. De igual modo, los recortes crearon un tapón generacional bloqueando la entrada de nuevos investigadores, con una tasa de reposición 0 durante cuatro años (2012-2015). A causa de este bloqueo generacional, muchos jóvenes investigadores fueron obligados a salir de España en busca de oportunidades en otros países. En lugar de tratar la innovación y el desarrollo como una política anticíclica, como hicieron otros países europeos para impulsar la recuperación económica, fue una de las partidas que más recortes sufrió en la aplicación de las políticas de austeridad."
+ },
+ {
+  "id": "psoe-0640",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "La llegada del PSOE al Gobierno en 2018 supuso un punto de inflexión para la recuperación del sistema de ciencia en España. En primer lugar, **la ciencia y la innovación recuperaron su voz en el Consejo de Ministros. En segundo lugar, el presupuesto del Ministerio de Ciencia e Innovación se ha duplicado hasta alcanzar los 3.991 millones de euros entre 2020 y 2023, siendo España el segundo país de la Unión Europea que más fondos del Plan de Recuperación ha dedicado a la I+D+** I. Este aumento de la financiación ha venido acompañado de la reforma de la Ley de la Ciencia, la Tecnología y la Innovación. Entre sus principales objetivos está el de garantizar una financiación pública de la I+D+I estable y creciente, con el objetivo de que en 2030 alcance el 1,25% del PIB, siguiendo la recomendación de la Comisión Europea. Esta senda de crecimiento se ha visto respaldada, además, por un aumento del 20% del presupuesto nacional en I+D+I en 2023. En paralelo, se ha publicado la mayor oferta pública de empleo en el sistema público de ciencia y se ha lanzado el Plan de atracción y retención del talento científico e innovador con el objetivo de facilitar el retorno del talento que en años recientes salió de España ante la ausencia de oportunidades."
+ },
+ {
+  "id": "psoe-0641",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "De igual modo, debemos destacar el desarrollo de Proyectos Estratégicos para la Recuperación y la Transformación Económica (PERTE) como el de Salud de Vanguardia o el Aeroespacial, con el fin de impulsar y fortalecer sectores prioritarios, que, en la agenda del Plan de Recuperación aprobada en junio de 2023, se han visto incrementado en 1.300 millones de euros para acciones de I+D+I. Por otro lado, se ha puesto en marcha un nuevo un novedoso instrumento en política científica, los Planes Complementarios de I+D+I en áreas estratégicas, programas cofinanciados y cogobernados por la Administración General del Estado y las CCAA.\n\nEstas inversiones y reformas ya están dando resultados claros en el cambio de modelo productivo: desde la pandemia, 1 de cada 4 nuevos empleos son en el ámbito de la ciencia y la innovación. En concreto, se han creado más de 270.000 nuevos empleos en dos sectores muy intensivos en conocimiento y que requieren de una alta cualificación como lo son el sector de la digitalización, las telecomunicaciones y el de las actividades profesionales científico-técnicas."
+ },
+ {
+  "id": "psoe-0642",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "Esta senda debe ser no solo consolidada, sino que abre la puerta a una nueva etapa para España en la que la ciencia y la innovación pueden tener un papel determinante y ser políticas palanca de enorme retorno y utilidad para contribuir decisivamente a un modelo sostenible de desarrollo, mejorar el bienestar de toda la sociedad y luchar contra el cambio climático."
+ },
+ {
+  "id": "psoe-0643",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Continuaremos desarrollando los programas ya lanzados de apoyo a las empresas innovadoras como las Misiones; la compra pública innovadora; la coinversión en empresas de base tecnológica; o el Plan de Transferencia y Colaboración para incentivar la colaboración público-privada en I+D+I e impulsar la capacidad innovadora de las empresas españolas."
+ },
+ {
+  "id": "psoe-0644",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Seguiremos promoviendo un **_Estado emprendedor_ , que impulse la investigación y la innovación para aumentar la competitividad y productividad de la economía y las empresas españolas.** Culminaremos los programas en marcha, impulsando el modelo de misiones y de programas complementarios de investigación con las Comunidades Autónomas, de forma que España se sitúa entre el TOP20 de los países innovadores a nivel mundial en cuatro años"
+ },
+ {
+  "id": "psoe-0645",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Aumentaremos el **apoyo en las primeras fases de las empresas emergentes innovadoras o de base tecnológica**, que por su alto riesgo tienen dificultades para obtener financiación en los circuitos habituales."
+ },
+ {
+  "id": "psoe-0646",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Afianzaremos **la contratación prioritaria de personal de investigación en el sector público con el nuevo contrato indefinido** para el sector, así como medidas de estímulo de su contratación en empresas para atraer y retornar talento y acabar con la precariedad de los investigadores e investigadoras."
+ },
+ {
+  "id": "psoe-0647",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Seguiremos incrementando el número de investigadores en los próximos cuatro años en universidades y centros de investigación."
+ },
+ {
+  "id": "psoe-0648",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Implementaremos un nuevo modelo de financiación de la investigación más flexible, menos burocrático y centrado en su impacto social. En esta línea, se consolidará un nuevo programa de fondos a grupos de investigación, que les permitan disponer de recursos estructurales para consolidar sus líneas de trabajo."
+ },
+ {
+  "id": "psoe-0649",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- **Dentro del PERTE de la Nueva Economía de la Lengua, impulsaremos la ciencia en español,** apoyando los repositorios existentes y desarrollando nuevos mecanismos para reforzar la presencia de los investigadores e investigadoras y de científicas y científicos españoles en las publicaciones de referencia a nivel internacional"
+ },
+ {
+  "id": "psoe-0650",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Promoveremos nuevos proyectos de colaboración público-privada en ámbitos como la extinción de incendios o el uso eficiente del agua, para reforzar la investigación aplicada a mitigar los efectos del cambio climático, y seguiremos apostando por los ya existentes en las áreas de Salud de Vanguardia y Espacio."
+ },
+ {
+  "id": "psoe-0651",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Crearemos **un nuevo programa de investigación e innovación en cambio climático, sequía y otros fenómenos meteorológicos extremos**."
+ },
+ {
+  "id": "psoe-0652",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Crearemos un **nuevo programa de investigación e innovación en energías renovables en línea con el PERTE de Energías Renovables**, para afianzar el cambio de modelo energético y avanzar hacia una España autónoma en energía 100% renovable y sostenible."
+ },
+ {
+  "id": "psoe-0653",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Aseguraremos las inversiones en investigación biosanitaria con el objetivo de que los centros y las empresas españolas diseñen y produzcan al menos 10 nuevas terapias y tratamientos avanzados que se incorporen al sistema público de salud."
+ },
+ {
+  "id": "psoe-0654",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Aceleraremos el **despliegue completo de la Agencia Espacial Española e impulsaremos la primera Ley del Espacio en nuestro país** para desarrollar operaciones y aplicaciones en el cosmos que repercutan en el bienestar y autonomía de nuestra sociedad. Un país líder en sectores punteros como el aeroespacial, que mejoran la vida de la ciudadanía a través de la monitorización y seguimiento del calentamiento global o los desastres naturales."
+ },
+ {
+  "id": "psoe-0655",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Pondremos en marcha políticas de **asesoramiento científico al Gobierno de España y el Parlamento,** que permita que las evidencias científicas se tomen en cuenta a la hora de definir las políticas públicas."
+ },
+ {
+  "id": "psoe-0656",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Continuaremos apostando por el modelo de Planes Complementarios de I+D+I para áreas estratégicas como instrumento de corresponsabilidad y cofinanciación en política científica entre la Administración General del Estado y las CCAA."
+ },
+ {
+  "id": "psoe-0657",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- **Seguiremos fortaleciendo la Red Innpulso de Ciudades de la Ciencia** y la Innovación con iniciativas de alto potencial transformación como el programa de agentes locales de innovación."
+ },
+ {
+  "id": "psoe-0658",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Fomentaremos políticas de igualdad efectiva entre hombres y mujeres dentro del sistema científico, universitario y empresarial, en desarrollo de la Ley de la Ciencia y de la Ley de Universidades."
+ },
+ {
+  "id": "psoe-0659",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Implantaremos los compromisos de la Estrategia Nacional de Ciencia Abierta 2023-2027 recientemente aprobada, con actuaciones como el refuerzo de los repositorios en abierto de resultados y datos de investigación, así como iniciativas para avanzar hacia un modelo de publicación y evaluación basado en el acceso abierto y la evaluación del impacto social de la investigación."
+ },
+ {
+  "id": "psoe-0660",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Impulsaremos el trabajo del Comité Español de Ética en la Investigación creado en 2023 para que tenga la independencia y medios necesarios para realizar su trabajo en ética e integridad de la actividad científica."
+ },
+ {
+  "id": "psoe-0661",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Promoveremos una mayor participación social y ciudadana en la ciencia, impulsado planes y la divulgación científica con especial atención a su vinculación con las cuestiones de actualidad de la sociedad."
+ },
+ {
+  "id": "psoe-0662",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Promoveremos una mayor divulgación en medios sociales de comunicación y de difusión de la información, del trabajo que científicos y Organismos Públicos de Investigación desarrollan, así como el trabajo conjunto con Cultura y con los medios públicos de radiotelevisión para el desarrollo de formatos audiovisuales sobre ciencia y tecnología. Se promoverá en estos contenidos, ofrecer la visibilización e información sobre el papel de la mujer en la ciencia y la historia del desarrollo humano."
+ },
+ {
+  "id": "psoe-0663",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- Se reforzarán los programas de actividades educativas en áreas STEM, tales como _Ferias de Ciencia_ o actividades extraescolares dedicadas a promover vocaciones científicas y tecnológicas entre niños y niñas."
+ },
+ {
+  "id": "psoe-0664",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Ciencia, innovación y universidad:",
+   "Ciencia e innovación al servicio del bienestar de las personas"
+  ],
+  "texto": "- De manera más específica, promoveremos en cooperación con científicas y mujeres tecnólogas, la visibilización del papel de la mujer en la ciencia en medios sociales y pedagógicos, aportando ejemplos para las niñas y mujeres jóvenes."
+ },
+ {
+  "id": "psoe-0665",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "La cultura es un pilar fundamental de nuestra identidad como sociedad, parte indispensable de nuestro Estado de Bienestar y un factor claro para el desarrollo económico de España. **El progreso está íntimamente ligado al desarrollo cultural individual y colectivo**, como síntoma inequívoco de una sociedad buena, justa y de libertad.\n\nEl reconocimiento en el artículo 44 de **la Constitución de la cultura como un derecho** implica también la obligatoriedad de una actuación pública que promueva el desarrollo cultural y el acceso a los bienes culturales. Es necesario, pues, trasladar desde los poderes públicos y las instituciones educativas la idea de que el acceso a la cultura y la posibilidad de participar en ella es vital para las personas. Así lo ha hecho la UNESCO al ratificar la Declaración de Florencia que reivindica poner la cultura en el centro de las políticas públicas, haciendo de ella una herramienta y una solución para el progreso.\n\nAdemás, **la cultura española es una de las más influyentes a nivel mundial por su idioma, por su potencia creativa en todas las disciplinas artísticas, por el patrimonio cultural material e inmaterial que atesora** y por el dinamismo y reconocimiento a su talento."
+ },
+ {
+  "id": "psoe-0666",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "Representa el 3,5% del PIB y da trabajo a más de 700.000 trabajadores y trabajadoras, siendo también uno de los principales activos de la industria turística, tan esencial en nuestro modelo económico. Además, **es un sector creativo por excelencia, algo vital para construir un modelo de desarrollo y crecimiento innovador y sostenible**, que nos permita imaginar sociedades con mayor bienestar, más cohesionadas, inclusivas y con mayor salud democrática.\n\nEs necesario, pues, trasladar desde los poderes públicos y las instituciones educativas la idea de que el acceso a la cultura y la posibilidad de participar en ella es vital para las personas. Así lo ha hecho la UNESCO al ratificar la Declaración de Florencia que reivindica poner la cultura en el centro de las políticas públicas, haciendo de ella una herramienta y una solución para el progreso.\n\nLa recuperación del rango ministerial para la Cultura fue la primera acción para la dignificación en la política de un sector capital en nuestra sociedad. Una manera de demostrar el papel central que debe jugar la cultura en el proyecto de nuestro país."
+ },
+ {
+  "id": "psoe-0667",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "A lo largo del profundo impacto que ha tenido en nuestra sociedad la pandemia provocada por la Covid-19, el papel de la Cultura en nuestras vidas cotidianas ha quedado más de manifiesto que nunca hasta la fecha. Por ello, por primera vez en la historia, en los Presupuestos Generales del Estado para 2023 se ha incluido la cultura como bien público de carácter esencial, algo especialmente necesario tras los efectos producidos en la pandemia en el sector.\n\nLos socialistas queremos defender que no se debe considerar a la cultura como una parte accesoria de un proyecto político y que **constituye un elemento importante del Estado de Bienestar y un recurso para la transformación económica que busca España**. Por estas dos razones, el Gobierno de **España ha situado la Cultura entre las diez políticas tractoras del Plan Nacional de Recuperación, Transformación y Resiliencia** que agrupan los sectores productivos con mayor capacidad de transformación de nuestro tejido económico y social."
+ },
+ {
+  "id": "psoe-0668",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "Lograr este doble objetivo tiene también cuatro premisas indispensables: la primera es proteger a todos los agentes que componen el entramado cultural, que son los creadores, pero también técnicos, intérpretes y gestores; y es por ello que el PSOE está comprometido con la mejora de sus condiciones de trabajo, jubilación y de salud. La segunda premisa de este objetivo es hacer una política concertada, que permita trazar una ruta de colaboración y una visión estratégica.\n\nLa tercera constituye una declaración de propósito con el hemos predicado en el Gobierno y en la oposición: **promoveremos el diálogo sobre la cultura con los distintos grupos políticos representados en el Parlamento con el fin de acordar un Pacto de Estado por la Cultura** buscando el consenso y fomentando avances que sean lo más estables posibles.\n\nLa cuarta premisa parte de entender que la cultura es una competencia compartida del Estado, Comunidades Autónomas y municipios, que necesita una labor coordinada de todos los ámbitos para que desde el apoyo público pueda ponerse en valor todo el ecosistema cultural de forma eficiente y ordenada. Desde el PSOE consideramos que debemos avanzar en promover una legislación general sobre cultura y promover una mayor implicación, cooperación y coordinación de sus protagonistas en el diseño de la política cultural."
+ },
+ {
+  "id": "psoe-0669",
+  "partido": "psoe",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "Necesitamos reforzar y poner en marcha estructuras e instituciones culturales sostenibles con el máximo consenso y con la dotación de recursos suficientes para desarrollar con total plenitud las políticas públicas culturales que persigan este objetivo. Por todo ello **:**"
+ },
+ {
+  "id": "psoe-0670",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Trabajaremos para **alcanzar un Pacto de Estado por la Cultura** con el resto de las fuerzas políticas, gobiernos autonómicos y la Federación Española de Municipios y Provincias."
+ },
+ {
+  "id": "psoe-0671",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Avanzaremos hacia **la construcción de un marco legislativo específico y general de la cultura** que nos permita avanzar en sus garantías y en su desarrollo, así como articular la participación del sector en su diseño."
+ },
+ {
+  "id": "psoe-0672",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- **Reformaremos el Instituto Nacional de las Artes Escénicas y de la Música (INAEM)** dotándolo de mayor autonomíaa y exhibición territorial."
+ },
+ {
+  "id": "psoe-0673",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Modernizaremos las instituciones culturales de titularidad del Ministerio de Cultura y Deporte (museos, archivos y bibliotecas) para reforzar así el servicio público para la ciudadanía y la vertebraciónn del territorio a través de la cultura, a través de su digitalización y transición ecológica."
+ },
+ {
+  "id": "psoe-0674",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Continuaremos con el reconocimiento del patrimonio industrial y el paisaje cultural, reforzando su sostenibilidad, su accesibilidad universal y su papel como elemento de cohesión territorial."
+ },
+ {
+  "id": "psoe-0675",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Fortaleceremos el papel de la cultura al servicio de la ciudadanía con la creación de otras instituciones culturales estatales como:\n - El Centro Nacional de Fotografía como institución cultural singular e innovadora que reúna las características esenciales de preservación, estudio, difusión e investigación de la manifestación artística de la fotografía en España.\n - El Centro de Tabacalera como centro de producción y de residencias artísticas y culturales, para la reactivación del tejido creativo y la promoción de un espacio de investigación artística e intercambio de experiencias entre artistas."
+ },
+ {
+  "id": "psoe-0676",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Pondremos en marcha un “Foro transversal de la cultura” con los Ministerios de Educación, Transición ecológica, Ciencia y Sanidad para desarrollar proyectos culturales conjuntos relacionados con la salud de las personas, los retos en el aula, la crisis climática, la despoblación y la innovación científica y tecnológica."
+ },
+ {
+  "id": "psoe-0677",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- De manera más específica, impulsaremos la colaboración de la creación artística y su producción con el objetivo de la divulgación y la cultura científica, especialmente en el ámbito de la creación y producción audiovisual y digital."
+ },
+ {
+  "id": "psoe-0678",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Abordaremos la transición ecológica de los principales museos y centros culturales dependientes del Ministerio de Cultura y Deporte, y fomentaremos ayudas para que otros agentes y centros culturales aborden esta transición."
+ },
+ {
+  "id": "psoe-0679",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- **Facilitaremos la entrada a la mayoría de edad y la formación de nuevos públicos de la mano de la cultura manteniendo el programa del Bono Cultural Joven.**"
+ },
+ {
+  "id": "psoe-0680",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Habilitaremos la **creación de un “Comité Asesor Juvenil” en el seno del Ministerio de Cultura y Deporte** con el objetivo de que participen en el diseño de políticas culturales orientadas a jóvenes y adolescentes."
+ },
+ {
+  "id": "psoe-0681",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Reimpulsaremos y actualizaremos las acciones y adecuaciones para que las personas con discapacidad puedan acceder y participar de servicios culturales, las dotaciones y la vida cultural."
+ },
+ {
+  "id": "psoe-0682",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- **Promoveremos la creación de las mujeres en todos los ámbitos** (cine y audiovisual, libro, artes visuales, etc.)."
+ },
+ {
+  "id": "psoe-0683",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Seguiremos la evolución del acceso de las mujeres al sector de la cultura a través de un Observatorio de Igualdad de Género en el ámbito de la cultura."
+ },
+ {
+  "id": "psoe-0684",
+  "partido": "psoe",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Bloque III. Un ascensor social que garantice el bienestar y la igualdad de oportunidades para los jóvenes",
+   "Cultura para la vida, vivir dignamente de la cultura",
+   "Cultura, una cuestión de Estado"
+  ],
+  "texto": "- Promoveremos las **mejoras normativas necesarias para avanzar en las garantías para la realización del derecho a la plena participación en la vida cultural de las personas de origen diverso,** incluyendo la perspectiva de diversidad cultural y estableciendo medidas que fomenten en el ámbito escénico, cinematográfico y audiovisual la incorporación de personas con otros orígenes culturales y/o étnico-raciales."
+ }
+]

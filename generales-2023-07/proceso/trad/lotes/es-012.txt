@@ -1,0 +1,872 @@
+@@@ ecp-0149
+@t
+- Incrementar la cobertura en cas d’atur pel que fa a les persones joves. Cal reformar les actuals prestacions i ajuts que exclouen a moltes persones joves, situant-se en risc d’exclusió social i sense poder endegar un projecte vital autònom.
+@@@ ecp-0150
+@t
+Sumar En Comú Podem volem un mercat de treball amb igualtat d’oportunitats i de condicions entre homes i dones, joves, persones nouvingudes, persones amb diversitat funcional i persones d’edat avançada. Cal garantir els drets laborals com un primer pas per a assolir la igualtat, però també hem de fer polítiques que l’estimulin. Per fer-ho possible ens comprometem a:
+@@@ ecp-0151
+@t
+- Acabar amb la discriminació laboral de les dones. Impulsar polítiques d’igualtat que evitin qualsevol discriminació de gènere i en especial la discriminació salarial de facto.
+@@@ ecp-0152
+@t
+- Mesures de suport a la participació de les dones als consells d’Administració.
+@q
+Mesures de suport a la participació de les dones als consells d’Administració
+@@@ ecp-0153
+@t
+- Augment de la dotació pressupostària dels plans d’ocupació destinats a dones. Estudiar i potenciar fórmules de creació de llocs de treball per als sectors femenins més desfavorits, especialment per a dones víctimes de la violència masclista, aturades de llarga durada, nouvingudes i dones en situació d’exclusió social.
+@@@ ecp-0154
+@t
+- Incorporació d’indicadors de gènere als sistemes de seguiment i avaluació de serveis i recursos estatals de formació i ocupació, de manera que permetin valorar els resultats obtinguts i el seu impacte en termes de gènere i, si s’escau, el disseny i incorporació de mesures correctores.
+@@@ ecp-0155
+@t
+Les treballadores autònomes són un col·lectiu especialment vulnerable enfront dels factors d’inestabilitat productiva i econòmica, d’aquí la seva afectació per situacions com la crisi associada a la pandèmia de la Covid – 19, l’erupció del volcà de la Palma o la guerra a Ucraïna. Tot i que la participació del nostre espai al govern de l’estat, molt principalment des del Ministeri de Treball s’ha traduït en un avenç en drets d’aquest col·lectiu encara ens queda molt camí a recórrer per garantir la seva equiparació en drets a altres treballadores. Per això ens comprometem a:
+@@@ ecp-0156
+@t
+- Possibilitar el pagament trimestral de les quotes de cotització a la SS de les treballadores autònomes, en lloc de mensual. Analitzar la possibilitat de desenvolupar un règim de cotitzacions a temps parcial.
+@@@ ecp-0157
+@t
+- Impulsar una modificació de l’Estatut del Treball Autònom que garanteixi i ampliï els drets de les treballadores autònomes dependents i del col·lectiu que es pot incloure sota aquesta denominació.
+@@@ ecp-0158
+@t
+- Impulsar la reivindicació que els autònoms i autònomes en situació de cessament de l’activitat professional tinguin dret, en les mateixes condicions que les persones provinents del món assalariat, a l’accés a les prestacions no contributives i els subsidis existents en cada moment.
+@@@ ecp-0159
+@t
+- Modificar la normativa per tal d’ampliar l’actual termini a un mínim de 5 anys, fi que les persones assalariades, amb dret a prestació per desocupació i que sense esgotar-la s’hagin establert com a autònomes i cessin posteriorment en l’activitat com a tals, puguin cobrar les prestacions suspeses i no exhaurides en el seu dia.
+@@@ ecp-0160
+@t
+- Modificar l’actual normativa de les mútues per tal que els autònoms i autònomes també puguin accedir, com les empreses, als òrgans de govern i control.
+@@@ ecp-0161
+@t
+- Establir un pla específic per a la detecció de falsos autònoms i autònomes i el reconeixement de la condició de treballadors assalariats amb els drets inherents.
+@@@ ecp-0162
+@t
+Les reformes legals aprovades pel PSOE i el PP, amb el suport parlamentari de l’antiga CDC van causar una greu desregulació del mercat de treball, individualització de les relacions laborals i pèrdua de força dels representants dels treballadors i treballadores. Aquesta és una etapa superada per la reforma laboral impulsada pel Ministeri de Treball de Yolanda Díaz, però per consolidar aquest canvi al model de relacions laborals és essencial introduir la democràcia als centres de treball.
+
+Així doncs, impulsarem:
+@q
+Aquesta és una etapa superada per la reforma laboral impulsada pel Ministeri de Treball de Yolanda Díaz, però per consolidar aquest canvi al model de relacions laborals és essencial introduir la democràcia als centres de treball
+@@@ ecp-0163
+@t
+- Introduir la flexibilitat interna negociada, basada a la negociació col·lectiva i major participació en l’organització del treball, la modificació substancial de les condicions de treball deixaria així de ser potestat exclusiva de l’empresa.
+@@@ ecp-0164
+@t
+- Introduir als òrgans directius de les grans empreses, amb veu i vot, la representació unitària dels treballadors i treballadores.
+@@@ ecp-0165
+@t
+- Restringir la regulació de la classificació professional i la mobilitat funcional al conveni col·lectiu sectorial.
+@@@ ecp-0166
+@t
+- Recuperar l’autorització administrativa prèvia tant per a la modificació substancial de les condicions de treball, com per als Eros de suspensió i reducció de jornada.
+@q
+Recuperar l’autorització administrativa prèvia tant per a la modificació substancial de les condicions de treball, com per als Eros de suspensió i reducció de jornada
+@@@ ecp-0167
+@t
+- Garantir els drets de les treballadores en cas d’externalització productiva.
+@@@ ecp-0168
+@t
+- Responsabilitat solidària de l’empresa principal, respecte al compliment de totes les obligacions laborals i limitació de la cadena de subcontractes amb garantia del conveni col·lectiu aplicable, amb la finalitat d’evitar el dumping empresarial.
+@@@ ecp-0169
+@t
+- Equiparació de drets entre les treballadores de l’empresa principal i la subsidiària.
+@@@ ecp-0170
+@t
+- Estendre el concepte de successió d’empresa a la transmissió de l’activitat empresarial que no vagi acompanyada de mitjans de producció.
+@@@ ecp-0171
+@t
+La reactivació de l’economia necessitava aturar la caiguda dels salaris i que aquests recuperessin la seva capacitat adquisitiva, de manera que la participació de la massa salarial en la renda s’estabilitzés, primer, i recuperés el perdut en els anys de crisi. La despesa de la població assalariada és un dels factors (junt amb la millora de les prestacions d’atur i la despesa en serveis públics) que ha permès augmentar la demanda interna i contribuir no poc a generar ocupació estable i de qualitat, demostrant així que una altra política era possible i oferia millors resultats que les retallades salarials dels anys precedents.
+
+Malgrat les pujades anuals de l’SMI, fins a situar-lo als 1080€ actuals, en compliment de la Carta Social Europea, els guanys empresarials no han deixat de créixer, de la mà de l’increment a la inflació, menor que a la resta de la UE, però, així i tot, insostenible per als treballadors i treballadores, a qui se li estan traspassant els costos de l’escenari bèl·lic, i fent necessària una reversió d’aquest procés per motius de justícia social.
+
+Per revertir la situació ens comprometem a:
+@@@ ecp-0172
+@t
+- Seguir incrementant el salari mínim per anar reduint el diferencial amb la resta de països del nostre entorn, aplicant la mateixa ràtio a les pensions mínimes contributives.
+@q
+Seguir incrementant el salari mínim per anar reduint el diferencial amb la resta de països del nostre entorn
+@@@ ecp-0173
+@t
+- Derogar la llei de desindexació de l’economia espanyola, tornant a fer de l’IPC l’índex de referència per a l’actualització de preus en tots els sectors de l’economia.
+@@@ ecp-0174
+@t
+- Introduir clàusules de revisió salarial, en funció de l’IPC real.
+@@@ ecp-0175
+@t
+- Ampliar els nivells de cobertura del Fons de Garantia Salarial, augmentant el nombre de mensualitats i els imports màxims, tant pel que fa a indemnitzacions com a salaris.
+@@@ ecp-0176
+@t
+La formació professional ha de ser el pilar fonamental per a la millora de la qualificació de la població activa, amb l’objectiu de garantir el principi d’igualtat d’oportunitats. Unes polítiques formatives, que han de garantir l’accés a la formació professional al llarg de la nostra vida, i permetre també el nostre enriquiment i creixement com a persones. Un objectiu que requereix un disseny i execució amb participació dels agents socials i que, necessàriament, ha de respectar el marc competencial de les comunitats autònomes en l’execució d’aquestes. Per tal de fer-ho possible, ens comprometem a:
+@@@ ecp-0177
+@t
+- Regular totes les etapes de l’FP, tant la inicial com les accions d’inserció i reinserció laboral, i la formació contínua.
+@@@ ecp-0178
+@t
+- Solucionar el desequilibri entre educació superior i FP, així com el gran dèficit en formació professional de grau mitjà. Ampliar i facilitar el sistema d’acreditació de competències professionals.
+@@@ ecp-0179
+@t
+- Invertir en la millora de l’FP de grau mitjà com a eina d’accés a nous sectors productius i nous llocs de treball, prestigiant-la i vinculant-la a les apostes estratègiques dels nostres sectors.
+@@@ ecp-0180
+@t
+- Potenciar l’FP dual, com a eina combinada de formació i experiència laboral. Regular les condicions laborals associades a la realització de pràctiques a les empreses, garantint que compten amb els mateixos drets laborals que reconeixen els contractes en pràctiques. Recuperar escoles Taller i Cases d’Oficis.
+@@@ ecp-0181
+@t
+L’aposta per polítiques laborals que recuperen el principi de causalitat laboral, fent del contracte indefinit el contracte de referència i derogant aquelles modalitats que poguessin implicar la desaparició de la causa al contracte, han reduït la temporalitat, amb xifres rècord de contractació indefinida mes rere mes.
+
+Però no renunciem a seguir millorant aquesta situació i, per tant, ens comprometem a:
+@@@ ecp-0182
+@t
+- Derogar l’última reforma legal del contracte de treball a temps parcial: La jornada no superarà el 80% de la jornada a temps complet. Se suprimeixen les hores complementàries en contractes de durada determinada. Queda suprimida la possibilitat de realitzar hores extra o complementàries voluntàries. En cas contrari, amb el consentiment de la persona contractada, s’operarà la conversió automàtica del contracte en contracte a jornada completa. Garantir la plena protecció social a efectes de còmput del temps de cotització, amb l’única diferència de l’import de les bases de cotització.
+@@@ ecp-0183
+@t
+- Reformar els programes d’incentiu a la contractació, canalitzar-ho cap a ajuts directes a programes i actuacions de creació d’ocupació. Implementar els sistemes de bonus-malus per bonificar l’estabilitat a la contractació i penalitzar la precarietat, l’acomiadament i l’eventualitat a la contractació.
+@@@ ecp-0184
+@t
+Malgrat la reducció de la disponibilitat unilateral per part de les empreses en les condicions de treball, inclosa la modalitat de contractació, subsisteix la facilitat així com la reducció de costos en l’acomiadament, el que porta a una situació de gran inseguretat jurídica respecte a la durada de la relació laboral. La flexibilitat a l’acomiadament ha contribuït a crear un clima social en què la rotació de plantilles es considera una eina de gestió més, en lloc d’un error estratègic en la gestió empresarial que perjudica greument els resultats de les empreses, així com un element de precarietat per la població laboral a l’estat espanyol. Per això ens comprometem a:
+@@@ ecp-0185
+@t
+- Considerar que la falta de causa, el frau de llei i la falta d’activitat probatòria respecte a la causa per part de l’empresa determinaran la nul·litat de l’acomiadament.
+@@@ ecp-0186
+@t
+- Considerar que, als supòsits d’acomiadament per causes econòmiques, l’àmbit per a l’acreditació de la causa serà el conjunt del grup empresarial.
+@@@ ecp-0187
+@t
+- Recuperar la capacitat d’opció del treballador/a en cas d’acomiadament improcedent.
+@@@ ecp-0188
+@t
+- Recuperar el dret a la percepció de salaris de A tramitació, així com les quanties de les indemnitzacions per acomiadament que hi havia abans de la reforma laboral de l’any 2012.
+@q
+les quanties de les indemnitzacions per acomiadament que hi havia abans de la reforma laboral de l’any 2012
+@@@ ecp-0189
+@t
+- Recuperar la capacitat contractual de la representació de les treballadores en la tramitació dels acomiadaments col·lectius: re-implantar el període de consultes amb emissió d’informe i amb recuperació del tràmit d’autorització administrativa de la decisió extintiva.
+@q
+re-implantar el període de consultes amb emissió d’informe i amb recuperació del tràmit d’autorització administrativa de la decisió extintiva
+@@@ ecp-0190
+@t
+L’administració pública ha esdevingut el primer operador econòmic al mercat laboral a l’estat espanyol, i ho és des d’una doble perspectiva: directament com a empleador i, indirectament, com a generadora d’ocupació a les empreses adjudicatàries dels contractes públics.
+
+Aquesta creixent importància de la contractació administrativa ha donat lloc a una problemàtica molt específica: l’avaluació de la prestació dels serveis públics i els criteris d’adjudicació d’aquests en relació a la qualitat de l’ocupació necessària per a la prestació del servei públic. Per fer front a aquesta realitat proposem:
+@@@ ecp-0191
+@t
+- Regular els criteris per a l’acreditació d’empreses i els plecs de condicions. Garantir la participació sindical a l’elaboració dels Plecs de Condicions i l’adjudicació dels contractes. Introducció de clàusules socials en matèries com: ocupació, salut laboral i medi ambient, polítiques d’igualtat, subcontractació, revisió de preus o reducció de la jornada laboral, entre d’altres.
+@@@ ecp-0192
+@t
+- Introduir el concepte de solvència social, prèviament a l’adjudicació, tant com a criteri per a la classificació d’empreses, com a les clàusules de tots els plecs de condicions, amb referències a l’obligació de compliment de la normativa laboral general i el conveni col·lectiu de referència.
+@@@ ecp-0193
+@t
+- Introduir el concepte d’insolvència social sobrevinguda, en cas d’incompliment reiterat dels requisits d’ocupació es resoldrà anticipadament l’adjudicació.
+@@@ ecp-0194
+@t
+- Introduir el concepte de baixa temerària social, els casos en què una oferta no contempli el compliment de la normativa laboral o el conveni col·lectiu de referència, constituirà causa per a la desestimació de l’oferta.
+@@@ ecp-0195
+@t
+La prevenció de riscos laborals (PRL) ha de ser una inversió per a la millora de la salut i la seguretat de treballadors i treballadores, i la competitivitat de les empreses. Per tal d’assolir aquest objectiu cal impulsar les mesures necessàries per aconseguir avençar en les condicions de treball i la qualitat de la prevenció de riscos laborals a les empreses. Així doncs, proposem:
+@@@ ecp-0196
+@t
+- Garantir el compliment de la legislació vigent en matèria de prevenció de riscos laborals, tant al sector privat com a les administracions públiques. Considerar com a requisit imprescindible per demanar ajuts o subvencions públiques, així com per accedir a l’adjudicació de contractes públics, tenir aprovat prèviament el Pla de Prevenció de Riscos Laborals d’Empresa, així com no superar la taxa de sinistralitat mitjana del sector productiu corresponent.
+@@@ ecp-0197
+@t
+- Desenvolupar polítiques formatives de PRL: incloure continguts preventius a l’ESO, estudis d’arquitectura i enginyeries tècniques i superiors. Establir una línia de suport a la investigació (R+D+I) en el camp de la prevenció de riscos laborals.
+@@@ ecp-0198
+@t
+- Impulsar polítiques específiques adreçades a les PIMES per millorar la gestió i la qualitat de les accions en matèria de PRL.
+@@@ ecp-0199
+@t
+- Garantir la perspectiva de gènere en totes les accions que es plantegin en matèria de PRL.
+@@@ ecp-0200
+@t
+- Aplicació al 100% de la legislació de salut pública en els apartats concrets de salut laboral i desenvolupament dels apartats sobre tractament preventiu de malalties professionals.
+@@@ ecp-0201
+@t
+Cal abordar l’actuació de les Mútues Col·laboradores de la Seguretat Social (en endavant MATPSS) com a entitats que gestionen recursos públics que, per causa de la seva gestió en base a criteris exclusivament privats, no redunden en una millora de la salut dels ciutadans i ciutadanes. Per revertir la situació impulsarem:
+@@@ ecp-0202
+@t
+- Introduir un sistema de tutela administrativa de fons públics: nomenament d’un interventor de la SS a cada MATPSS. Sotmetre-les a la llei de contractes de l’estat. Tutela sanitària per l’Administració de la concessió i extinció de la prestació pública.
+@@@ ecp-0203
+@t
+- Democratitzar el control de la gestió de la Seguretat Social. Gestió independent de les MATEPSS sota tutela de l’administració. Elecció de la modalitat d’assistència sanitària exclusivament per part de la treballadora.
+@@@ ecp-0204
+@t
+- Garantir l’accés de les treballadores a la prestació de risc durant l’embaràs o lactància, enfront de la seva denegació injustificada d’acord amb criteris aliens als riscos existents al lloc de treball.
+@@@ ecp-0205
+@t
+- Equiparar els drets de totes les usuàries de la sanitat. Control exclusiu de la incapacitat temporal comú d’altes, baixes i seguiment pels facultatius de la SS. Retorn de la gestió econòmica d’IT per contingències comunes a la Seguretat Social. Increment de la quantia de la prestació per incapacitat comú al 75% des del primer dia, i al 100% per contingències professionals.
+@@@ ecp-0206
+@t
+- Posar fi a la discriminació en el pagament de quotes entre les empreses cobertes per la SS i les empreses cobertes per entitats col·laboradores equiparant els imports. Eliminació del RD 404/2010, de 31 de març, de reducció de les cotitzacions per contingències professionals.
+@@@ ecp-0207
+@t
+Durant dècades hem assistit a un progressiu desmantellament del teixit productiu a l’estat espanyol, afeblint la indústria, contribuint a la destrucció i la precarització de l’ocupació, el desequilibri territorial i pèrdua de cohesió social, així com a la pèrdua de sobirania econòmica, augmentant la dependència de la producció industrial d’altres països. Cal iniciar un procés de reindustrialització, en sectors d’alt valor afegit, amb inversions en innovació, vinculada al teixit productiu local, com a eina generadora de riquesa i cohesió social, implantant un nou model productiu sostenible i basat en l’ocupació estable, segura i de qualitat. Només un ric teixit industrial local permet garantir les necessitats més elementals de la població, com vam poder comprovar durant la crisi de la Covid-19. Per revertir aquesta situació impulsarem:
+@@@ ecp-0208
+@t
+- Potenciar la internacionalització de la infraestructura productiva a l’estat espanyol, explorant les noves oportunitats d’atracció d’activitat productiva exterior.
+@@@ ecp-0209
+@t
+- Garantir que els ajuts públics a empreses multinacionals es tradueixin en compromisos de creació de treball estable, de qualitat i de permanència a llarg termini a l’estat. L’incompliment dels compromisos d’inversió donaran lloc al retorn dels ajuts i la penalització en l’accés futur a ajuts o contractacions públiques.
+@@@ ecp-0210
+@t
+- Fer una política activa del teixit productiu i industrial que afavoreixi la relocalització i territorialització d’activitats industrials. Que doni suport a noves activitats i empreses, dotant dels serveis i infraestructures necessaris els polígons d’activitat econòmica i vetllant per l’equilibri territorial.
+@@@ ecp-0211
+@t
+- Desenvolupar un Pla Nacional de Reindustrialització, per tal de fer de la indústria una part fonamental del teixit productiu del país. Una indústria que mantingui la seva aportació a la creació de riquesa i ocupació, moderna, sostenible i orientada a productes d’alt valor afegit.
+@@@ ecp-0212
+@t
+Les successives reformes del sistema públic de pensions i les consegüents retallades de drets de la ciutadania han estat un exemple més de les polítiques d’un partit, el PP, que legisla per als sectors empresarials que representa. Retallades que només recentment hem aconseguit començar a revertir, però encara queda a fer. I per això impulsarem:
+@@@ ecp-0213
+@t
+- Modificació de les normes de càlcul de la jubilació, amb reducció del temps de cotització i període de càlcul.
+@@@ ecp-0214
+@t
+- Recuperació dels 65 anys com a edat de jubilació.
+@q
+Recuperació dels 65 anys com a edat de jubilació
+@@@ ecp-0215
+@t
+- Derogació del límit de cobertura de 48 llacunes de cotització.
+@@@ ecp-0216
+@t
+- Increment de la pensió mínima contributiva fins a l’SMI.
+@@@ ecp-0217
+@t
+- Finançament mitjançant la recuperació dels tipus patronals de cotització per desocupació, i l’eliminació del topall màxim de cotització avançant cap a la progressivitat en la cotització, sense modificar l’import de la pensió màxima; revisió de la cotització per pluriocupació.
+@@@ ecp-0218
+@t
+- Combatre l’economia submergida, estimada en un 23% del PIB, l’equivalent a 4 anys de pensions.
+@@@ ecp-0219
+@t
+- Gestionar plans de pensions públics per part de la Tresoreria de la SS, via cotitzacions complementàries, suprimint els incentius fiscals als plans de pensions privats.
+@q
+Gestionar plans de pensions públics per part de la Tresoreria de la SS, via cotitzacions complementàries, suprimint els incentius fiscals als plans de pensions privats
+@@@ ecp-0220
+@t
+- Garantir un finançament suficient del sistema públic de pensions, aprofundint en fórmules de finançament mixt a càrrec de pressupostos generals de l’Estat, i en què la SS pugui rebre part dels seus ingressos del sistema tributari.
+@@@ ecp-0221
+@t
+El temps és una qüestió política i la forma d’organitzar el temps determina el tipus de model social establert, que s’ha d’adaptar als canvis estructurals de cada època i evolucionar amb el progrés de la societat. La importància de regular el temps de treball és històrica. El 1919, el primer conveni de l’Organització Internacional del Treball (OIT) es va focalitzar a regular el temps de treball.
+
+Espanya té un problema amb els horaris i els seus usos del temps comparat amb la resta d’Europa. Això genera impactes negatius en salut, eficiència, igualtat i sostenibilitat democràtica i mediambiental, pobresa del temps (no tenir temps per a un mateix) i un gran malestar per a la majoria de la ciutadania.
+
+Algunes dades:
+ - A Espanya dormim menys que la mitjana europea.
+ - Sortim de treballar més tard que la mitja europea.
+ - Tenim una capacitat de conciliació menor que la resta d’Europa.
+ - El 35% de les dones amb fills pateixen pobresa del temps (no tenen temps).
+ - Tenim una productivitat, nivell de teletreball, desconnexió digital i autonomia en els horaris de treball més baixa que la resta d’Europa.
+@@@ ecp-0222
+@t
+A més, com altres països desenvolupats, el model horari actual respon a una societat preindustrial, dissenyat al segle XIX, basat en les 8-8-8 hores. Aquest model cal modernitzar-lo a la societat actual i incorporant les cures. Espanya va ser el primer estat del món a introduir, per llei, la jornada laboral de 8 hores a tots els sectors laborals. Ara volem ser el primer país al segle XXI a fer una llei d’usos del temps integral que ha de buscar aconseguir aquests grans beneficis:
+ - Augmentar els nivells de benestar social, la salut física i mental. Donar valor al temps de descans. Es calcula que, si descansem més i millor, puguem assolir una millora d’entre l’1 i 2% del PIB.
+ - Reduir la pobresa del temps i assolir uns nivells més alts de conciliació i corresponsabilitat i harmonitzar les condicions horàries del mercat laboral, que actualment tendeix a la dualització.
+ - Millorar la competitivitat de les empreses per mitjà de la millora de la productivitat, reduint els índexs d’absentisme i la rotació del personal i ser més competitius, en poder atreure millor el talent.
+ - Assegurar uns usos del temps sostenibles amb el planeta i contribuir a l’estalvi energètic.
+
+Proposem aplicar les següents mesures per fomentar una organització més equilibrada del temps i de racionalització horària:
+@@@ ecp-0223
+@t
+1. Aprovar la Llei dels Usos del Temps i Racionalització Horària, una llei holística que permeti avançar en una organització del temps més equilibrada a Espanya, que fomenti el benestar de les persones i l’eficiència del teixit empresarial i associatiu. La llei ha d’establir un marc regulatori mínim i que deixi espai a la negociació col·lectiva i s’adapti a les singularitats de cada sector i territori.
+@@@ ecp-0224
+@t
+A nivell laboral per la seva rellevància i incidència, en l’àmbit laboral i per assolir una ordenació del temps de treball equilibrada, les mesures no passen només per racionalitzar i reduir el temps de treball, sinó que hi ha altres objectius igualment essencials:
+
+Una racionalització del temps de treball. L’estat espanyol és el país on les persones treballadores acaben més tard la seva jornada laboral. Un 30% treballa fins a les 7 de la tarda i fins a un 10% treballa després de les 9h de la nit. Per tant, un primer objectiu ha de ser la racionalització del temps de treball.
+@@@ ecp-0225
+@t
+- En concret, proposem reduir gradualment la jornada setmanal màxima per assolir les 37,5 hores el 2024 i les 32 hores setmanals el 2030. La reducció de la jornada permetria alinear la regulació laboral amb una tendència que han començat molts països i empreses de reducció de la jornada, amb la jornada aplicable en l’Administració Pública i la regulada en molts convenis col·lectius.
+@q
+proposem reduir gradualment la jornada setmanal màxima per assolir les 37,5 hores el 2024 i les 32 hores setmanals el 2030
+@@@ ecp-0226
+@t
+- Compactació de la jornada. proposem establir una única interrupció en les jornades partides i amb una durada màxima d’1 hora, llevat que per conveni col·lectiu s’ampliï. Limitar les interrupcions en la jornada és especialment important en el contracte a temps parcial; el contracte a temps parcial; el contracte a temps parcial molt feminitzat i, en moltes ocasions involuntari, ja que moltes persones que treballen a temps parcial ho fan per no trobar feina a temps complet o per necessitats de conciliació.
+@@@ ecp-0227
+@t
+Assolir una ordenació del temps de treball més saludable i segura. Hem de tenir en compte que l’estrès explica el 30% de les baixes laborals i que el 60% de les persones treballadores afirmen tenir estrès a la feina. Per tant, la seguretat i la salut de les persones és un altre objectiu essencial en l’ordenació del temps de treball.
+@@@ ecp-0228
+@t
+- Proposem una reforma de la regulació del treball a torns i del treball nocturn. L’evidència científica ens diu que les persones que treballen a torns o en horari nocturn té més risc de patir problemes de salut derivats de la feina. Per exemple, proposem que les persones que treballen en torns rotatoris no puguin treballar més de cinc nits consecutives. O introduir un dret de canvi de torn de treball per a les persones majors de 50 anys
+@@@ ecp-0229
+@t
+- Garantir major transparència i previsibilitat en l’ordenació del temps de treball. Reforçar l’obligació de l’empresa d’informar les persones treballadores i a la seva representació de tots aquells aspectes relacionats amb el temps de treball, com la jornada, l’horari o la regulació aplicable a l’empresa de les hores extraordinàries
+@@@ ecp-0230
+@t
+- Flexibilitat en l’ordenació del temps de treball. És important augmentar l’autonomia de les persones en la gestió del temps de treball per, d’aquesta manera, contribuir a incrementar la satisfacció de les persones treballadores i afavorir també la productivitat de les empreses. Apostem per una major flexibilitat pactada en l’organització del temps de treball (ex. Borses d’hores).
+@@@ ecp-0231
+@t
+- Avançar en una ordenació del temps de treball corresponsable i igualitària. Sense cap mena de dubte, l’actual organització del temps de treball dificulta i, fins i tot en alguns casos, impossibilita la conciliació de la vida familiar i personal. Moltes persones -majoritàriament dones- es veuen obligades a reduir la seva jornada o, fins i tot, renunciar a la seva carrera professional per poder conciliar les seves responsabilitats familiars i laboral. Proposem ampliar les opcions de reducció de la jornada permetent, per exemple, que la reducció de jornada pugui ser discontínua al llarg de la setmana, del mes o de l’any o permetre la reducció de jornada per a persones que convisquin en el mateix domicili, encara que no existeixi una relació de parentiu.
+@@@ ecp-0232
+@t
+- Fomentar una major participació en l’empresa en l’ordenació del temps de treball. Per això proposem que les empreses de 50 o més persones treballadores hagin d’elaborar i aplicar un Pla de Millora de l’Organització del Temps de Treball i els Usos del Temps. L’objectiu és que el Pla, negociat entre l’empresa i la representació legal de la plantilla, i incloure un diagnòstic de quina és la situació a l’empresa i, en atenció a això, adopti mesures necessàries per avançar cap a uns horaris més equilibrats.
+@@@ ecp-0233
+@t
+- Promoure uns horaris més racionals en el sector audiovisual. Pel que fa a països del nostre entorn, l’hora punta dels programes televisius comencen 2 hores més tard, amb la qual cosa retarda la nostra hora de dormir i la quantitat d’hores dormides. Un pacte d’Estat per avançar el prime time i la promoció d’una programació horària audiovisual responsable que tingui en compte el públic objectiu més vulnerable, especialment menors i adolescents.
+@@@ ecp-0234
+@t
+- Avançar els horaris de tancament del comerç. Espanya és un dels països on de forma habitual el comerç tanca més tard (el 30% dels espanyols a les 19h encara estan treballant). A la majoria dels països europeus, l’horari de tancament del comerç és entre les 17h-19h. Compactar la pausa del migdia dels comerços i tancar abans de les 19h de la nit.
+@q
+Compactar la pausa del migdia dels comerços i tancar abans de les 19h de la nit
+@@@ ecp-0235
+@t
+- Uns horaris educatius més saludables, més conciliadors. Espanya té més hores lectives que la mitjana de UE i OCDE, tot i que el rendiment acadèmic està per sota de la mitjana de l’OCDE i la UE i els alumnes demanen més temps lliure i passar més temps amb les seves famílies. a. Adaptar els horaris de les escoles i centres de formació als ritmes circadians, començant les classes més tard per a adolescents i joves universitaris, i seguir el model de “centres oberts” de Portugal i Alemanya, sense augmentar les hores lectives però augmentat els extraescolars.
+@@@ ecp-0236
+@t
+- Més participació de la ciutadania i el teixit social i productiu en els horaris quotidians del seu municipi. Això és una mesura que ciutats europees porten diverses dècades aplicant per millorar els seus horaris i serveis (ex. Fomentar l’entrada a la ciutat durant l’hora punta o Establir l’obligatorietat de tenir Plans d’Organització del Temps del Municipi per a municipis majors de 50.000 habitants)
+@@@ ecp-0237
+@t
+- Una Administració Pública exemple i impulsor d’aquests horaris més racionals tant internament, humanitzant els horaris especialment dels alts càrrecs (ex. Horaris de plens i rodes de premsa i actes públics) com externament, impulsant mesures per a:
+ - Establir mesures d’estímul per a empreses i organitzacions per a aquest canvi cultural i organitzacional (estímul econòmic, fiscal o de reconeixement social)
+ - Creació d’una Taula de Concertació Social per als Usos del Temps i Racionalització Horària a Espanya amb els agents socials més representatius.
+ - Definir campanyes de sensibilització cap a la ciutadania, per a uns usos del temps més equilibrats i saludables.
+@@@ ecp-0238
+@t
+L’emergència climàtica, amb les desigualtats socials i la pobresa, és un dels principals reptes que ha d’afrontar la humanitat, i que afectarà les generacions actuals i futures.
+
+Les seves conseqüències són ben presents, segons indiquen els informes científics, amb especial incidència a la península Ibèrica i el Mediterrani. Els darrers anys s’han incrementat els fenòmens meteorològics extrems, les sequeres, la reducció de recursos hídrics, la desertització i la pèrdua de biodiversitat, fenòmens que afecten també la salut de les persones. Els anys amb les temperatures més altes es concentren en el segle XXI. Cal un nou model econòmic que garanteixi la prosperitat i el progrés social per a la majoria, sense un posar en perill els ecosistemes i sense superar els límits físics del planeta.
+
+Les evidències científiques demostren que en són responsables tant les activitats de combustió de diferents sectors (energia, transport, indústria, construcció...) com altres activitats productives, la producció agrària i ramadera o fins i tot els incendis forestals.
+
+La descarbonització de l’economia ha esdevingut una emergència social. Segons diferents informes de l’IPCC, el grup intergovernamental de persones expertes, en canvi, climàtic de Nacions Unides, és imprescindible prendre mesures immediates la pròxima dècada.
+@@@ ecp-0239
+@t
+El 2022 va acabar amb millors acords globals sobre clima i biodiversitat, tot i que encara són insuficients. La Conferència de l’ONU sobre Canvi Climàtic, la COP27, va salvar la fractura Nord-Sud, però amb compromisos per reduir emissions molt insuficients: si es complissin tots l’escalfament arribaria a finals de segle als 2,2-3,4 °C, quan es considera que 1,5 °C és el llindar de seguretat per evitar impactes creixents. La Conferència sobre Biodiversitat, la COP15, va aconseguir un inesperat acord històric per protegir el 30% del planeta el 2030, tot i que sembla que serà molt difícil de complir.
+
+L’emergència climàtica és el paradigma d’un conflicte ecològic distributiu, en què una minoria global s’apropia d’uns recursos comuns, en aquest cas les reserves de combustibles fòssils o l’atmosfera del nostre planeta, beneficiant econòmicament la seva explotació i deixant per a una majoria els passius ambientals generats en el procés.
+@@@ ecp-0240
+@t
+Aquest deute ecològic no només existeix entre diferents estats, sinó que en el si de cada Estat hi ha diferències substancials entre els col·lectius socials més responsables de l’emergència climàtica i els grups de població més vulnerables, entre els quals destaquen particularment les dones, que pateixen o patiran les pitjors conseqüències del canvi climàtic. Des d’aquest punt de vista, la posada en marxa de polítiques efectives de lluita contra l’emergència climàtica és, més enllà de la seva dimensió purament ambiental, una qüestió de justícia social.
+
+Per tant, posem de relleu el concepte de transició justa, d’acord amb el qual cal protegir adequadament aquelles persones i territoris que, sense ser responsables de la degradació ambiental, es vegin perjudicades per les mesures necessàries per corregir-la, evitant que la transició de model energètic esdevingui una nova font d’injustícia i desigualtat. Cal començar la transició justa cap a un nou model de viure, treballar, consumir, moure’ns i relacionar-nos que aturi l’emergència climàtica, preservi la biodiversitat, el sòl fèrtil i el cicle de l’aigua per garantir a tothom una vida digna, incloses les generacions futures.
+@@@ ecp-0241
+@t
+La transició s’ha de planificar. És imprescindible per gestionar el temps disponible, per guanyar temps i retardar la superació del llindar de seguretat dels 1,5 °C. Necessitem transformar aquesta mateixa dècada el sistema energètic, de mobilitat, alimentari, donar direcció a l’economia per posar-la al servei de la transició, transformar la cultura hegemònica cap a una civilització sostenible. Necessitem accelerar la transició a la sostenibilitat i un canvi en la manera de produir i consumir que afectarà el model energètic, la mobilitat, la gestió de l’aigua, la indústria, les ciutats, l’agricultura i la ramaderia i la mateixa administració pública.
+
+La transició s’ha de concretar en plans de reindustrialització per crear nous llocs de treball en aquells territoris que es veuran afectats pel tancament de les centrals nuclears i tèrmiques, contribuir al canvi en sectors industrials que han d’assumir el repte climàtic, una política efectiva per erradicar la pobresa energètica i reduir el preu de la factura elèctrica garantint el dret a l’energia i millorant la competitivitat de les empreses.
+@@@ ecp-0242
+@t
+Proposem un pla de garantia o (Pacte de transicions justes) que garanteixi, en el marc del diàleg social i la concertació, la participació dels treballadors i treballadores. Que prevegi mesures compensatòries per a empreses en crisi i persones en risc d’atur. Que faciliti la formació per a l’ocupabilitat digital i per reduir les bretxes de gènere, edat, idioma o procedència. Que posi els recursos i els ajuts públics necessaris per acompanyar les transicions amb plans alternatius de reindustrialització. Que impulsi un nou model de turisme, comerç o regulació del sistema financer. I que reguli les pràctiques abusives que aprofiten el treball en línia per desposseir de drets les persones treballadores.
+
+La lluita contra l’emergència climàtica és crucial per pal·liar les greus conseqüències que genera: amenaces sobre el litoral per l’augment del nivell del mar, la pèrdua de la fertilitat dels sòls o l’augment del risc d’incendis forestals i inundacions, entre d’altres. Lluitar contra el canvi climàtic és lluitar per la societat d’avui i de demà.
+@@@ ecp-0243
+@t
+L’eix de la nostra proposta és **el Pacte Social Verd i Feminista,** un Green New Deal, que utilitzant els recursos europeus del Next Generation mobilitzi el màxim de recursos per a la transició ecològica, la digitalització i les polítiques d’igualtat i de cohesió social amb la creació de nous llocs de treball en les energies renovables, la rehabilitació energètica d’habitatges, l’economia circular, l’estalvi i l’eficiència en els processos industrials, l’electrificació de la mobilitat, la recerca i la innovació.
+
+No es tracta només d’un canvi tecnològic, la sobirania energètica no s’assoleix només canviant els combustibles fòssils importats per energia neta i renovable, sinó passant d’un model dominat per l’oligopoli a un model d’energia distribuïda i descentralitzada. Es tracta de democratitzar l’energia, de posar en el centre la ciutadania, que pot produir la seva pròpia energia; els municipis; les petites i mitjanes empreses o les cooperatives per superar el domini d’unes poques empreses que controlen la producció, la distribució i la comercialització de l’energia:
+@@@ ecp-0244
+@t
+- Incrementar l’ambició de la Llei de canvi climàtic i transició energètica:
+ - 55% de reducció d’emissions el 2030
+ - 50% d’electrificació de la demanda total d’energia el 2030
+ - 55% de millora de l’eficiència en l’ús final de l’energia
+ - 90% d’energia renovable a la generació d’electricitat el 2030
+ - Emissions netes nul·les el 2040
+@q
+Incrementar l’ambició de la Llei de canvi climàtic i transició energètica
+@@@ ecp-0245
+@t
+- Garantir les inversions i reformes necessàries per a la transició ecològica.
+@@@ ecp-0246
+@t
+- Promoure un Pla d’inversions per a la transició ecològica. Aquest pla ha de mobilitzar recursos públics i privats equivalents a un mínim del 2,5% del PIB en les renovables, l’eficiència energètica, la mobilitat.
+@@@ ecp-0247
+@t
+- Manteniment d’una Vicepresidència del Govern de transició ecològica per a coordinar, amb la necessària autoritat davant de la resta de ministeris, per realitzar una veritable política transversal de lluita contra l’emergència climàtica.
+@@@ ecp-0248
+@t
+- Contribuir financerament amb els països més empobrits en els seus programes d’adaptació i mitigació, atès que tenim més responsabilitat en l’escalfament global.
+@@@ ecp-0249
+@t
+- Liderar la iniciativa política a escala europea i mundial per fer front al canvi climàtic i recollir els compromisos adquirits a la COP21 de París, entesos com a pactes de mínims.
+@@@ ecp-0250
+@t
+- Desenvolupar un pla de mitigació i adaptació en tots els àmbits responsables de les emissions, tant directes com difuses, a través de la relocalització de l’economia.
+@@@ ecp-0251
+@t
+- Tramitar com a llei, cada cinc anys, uns pressupostos del carboni amb els límits contrets d’emissions per sectors, per assolir els objectius globals de reducció d’emissions.
+@@@ ecp-0252
+@t
+- Potenciar el paper de les comunitats autònomes i els municipis en la lluita contra l’emergència climàtica, tot desplegant plans d’adaptació propis en ciutats, administracions públiques i sectors estratègics (energia, transport, etc.).
+@@@ ecp-0253
+@t
+Per tal de garantir a qualsevol persona la màxima protecció davant els episodis climàtics extrems que s’aniran normalitzant els pròxims anys i protegir la població més vulnerable, impulsarem un paquet de mesures adaptatives i de regulació sota el paraigua d’una Estratègia Nacional per a la calor extrema i recurrent com a part específica del Pla Nacional d’Adaptació al canvi climàtic.
+
+Entre altres elements d’actuació s’inclouran:
+@@@ ecp-0254
+@t
+- Impulsarem un Pla de xoc d’inversió per adaptar espais públics per a crear refugis climàtics, amb una atenció especial a escoles i residències, a les onades de calor. En col·laboració amb els municipis, el pla inclourà espais d’interior i exterior (reverdiment, ombres, fonts, aires condicionats) i la creació d’una xarxa de refugis climàtics d’àmplia cobertura.
+@@@ ecp-0255
+@t
+- Inclourem l’alerta per onada de calor a l’àmbit de la salut pública, amb el consegüent desenvolupament de plans de preparació i resposta i crear un sistema d’alerta mòbil.
+@@@ ecp-0256
+@t
+- Reforçarem el nostre sistema sanitari per adaptar-lo a la prevenció de les onades de calor, així com als protocols d’actuació.
+@@@ ecp-0257
+@t
+Els pròxims anys l’era dels combustibles fòssils haurà de donar pas a un model energètic sostenible i sense emissions. Volem aprofitar aquest pas per democratitzar el sector de l’energia en totes les seves vessants, començant per un sector elèctric que a l’estat espanyol està en mans d’una minoria privilegiada.
+
+El sector elèctric està en mans d’un oligopoli que domina totes les fases del procés, des de la generació fins a la comercialització, i opera amb enormes beneficis escandalosos . Hi ha un excés de capacitat de generació elèctrica instal·lada molt per sobre dels màxims històrics de consum, un dels preus de l’electricitat més elevats d’Europa.
+
+Per això proposem apostar per un sistema elèctric públic, més democràtic i més descentralitzat:
+@@@ ecp-0258
+@t
+- Impulsar un nou **operador públic energètic estatal** seguint el model de Barcelona.
+@@@ ecp-0259
+@t
+- Internalitzar mitjançant una llei, la gestió directa de les centrals hidroelèctriques quan la concessió caduqui, sigui quina sigui la seva titularitat. L’explotació serà assumida pels organismes públics corresponents.
+@q
+Internalitzar mitjançant una llei, la gestió directa de les centrals hidroelèctriques quan la concessió caduqui, sigui quina sigui la seva titularitat
+@@@ ecp-0260
+@t
+- Reforma profunda del mercat elèctric, incloent-hi un càrrec a la sobre-retribució que acabi amb els «beneficis caiguts del cel» de certes centrals de generació.
+@@@ ecp-0261
+@t
+- Un sistema tarifari per al consumidor domèstic, que sigui progressiu i tingui en compte les característiques de la unitat familiar. Aquest sistema assegurarà un consum mínim vital garantit per als primers 1.500 kWh/any, amb un IVA superreduït del 4% i reducció de càrrecs regulats i peatges, convertint-se automàticament a **Tarifa social a cost zero** per a consumidores vulnerables. El sistema anirà incrementant l’IVA i els costos regulats de manera proporcional al consum en tres trams: consum normalitzat, que és la llar mitjana espanyola (entre 1.500 kWh/ any fins als 4.000 kWh/any), amb un IVA del 10%, però eliminant les asimetries per les quals el sector residencial subvenciona la indústria, sobreconsum, amb IVA del 10% però més participació en costos regulats, i sobre-consum excessiu (més de 7.500 kWh/any), que incrementarà el coeficient de càrrecs i amb l’IVA a l’IVA 21%.
+@@@ ecp-0262
+@t
+- Mesures de democratització del sistema elèctric, incloent-hi:
+ - L’obligació que, per a nous projectes de generació renovable, s’obri part de la inversió a les persones que resideixin a les proximitats d’aquest, així com a cooperatives, petites i mitjanes empreses i municipis propers.
+ - Atorgar ajuts directes a la inversió per a les instal·lacions de petita potència promogudes per entitats locals, ciutadanes o cooperatives per al consum elèctric de proximitat.
+ - Obligació per part de l’Estat d’incrementar progressivament la seva participació en el capital de Xarxa Elèctrica d’Espanya fins a assolir el 100%.
+ - Re-apropiar-se des de l’àmbit públic de la xarxa de transport. Impulsarem l’obligació per part de l’Estat d’incrementar progressivament la seva participació en el capital de Red.
+ - Impulsar la modernització de la REE per adaptar-la al nou model energètic de generació descentralitzada, facilitant línies d’evacuació i transport amb el mínim impacte ambiental i sobre l’activitat agrària. (acceptada).
+ - Posar fi al domini de l’oligopoli. Garantir la separació real i efectiva dels grups verticalment integrats del sector elèctric, de forma que les mateixes empreses no puguin tenir una posició dominant en la producció, la distribució i la comercialització d’energia.
+@@@ ecp-0263
+@t
+- Implementar mesures per assegurar que no se sobredimensionin les infraestructures del sector energètic, fet que comporta un perjudici a les persones contribuents. Cal posar especial atenció a les infraestructures de gas natural (perquè com a combustible fòssil que és l’objectiu a mitjà i llarg termini és la reducció del seu consum) i a les interconnexions en el sector elèctric.
+@@@ ecp-0264
+@t
+- Promoure el desenvolupament de sistemes d’autoconsum a les cobertes dels edificis públics que hauran de reduir la dependència externa d’energia al mateix temps que exercir un paper exemplaritzant.
+@@@ ecp-0265
+@t
+- Promoure en el nivell local i supramunicipal el desenvolupament de les comunitats energètiques tant a l’àmbit residencial, industrial, etc; i ampliar distància màxima actual de 2 km entre les instal·lacions de producció i punts de consum, per tal de facilitar la implantació i adaptar-se a les necessitats del territori.
+@@@ ecp-0266
+@t
+- Promoure l’autoconsum comunitari que fomenti l’associacionisme i empoderi la ciutadania en contraposició al model d’autoconsum individual.
+@@@ ecp-0267
+@t
+- Facilitar i promoure la creació d’empreses públiques a l’àmbit estatal, català i local per promoure la instal·lació d’energies renovables.
+@@@ ecp-0268
+@t
+- Impulsar un Pacte Social i Territorial com a compromís estratègic que el procés de transformació de l’estructura energètica espanyola es desplega en un procés ordenat que compleixi els màxims estàndards socials i ambientals, en diàleg amb les comarques i municipis en la instal·lació de les noves plantes i revertint-hi la riquesa generada de manera prioritària.
+@@@ ecp-0269
+@t
+- Impulsar als pressupostos generals de l’Estat una línia de finançament per a projectes energètics d’àmbit local i plans de formació per apoderar la ciutadania.
+@@@ ecp-0270
+@t
+L’ús dels hidrocarburs i l’energia nuclear són els principals responsables del canvi climàtic i de la generació de residus radioactius perillosos que deixem injustament a les generacions futures.
+
+Per això cal accelerar la transició cap a un món en el qual la generació d’energia sigui distribuïda i basada al 100% en l’ús de les energies renovables. L’economia verda i el model de generació descentralitzada asseguren la generació de feina sostenible, distribuïda entre autònoms i autònomes i petites i mitjanes empreses.
+
+Així doncs, cal:
+@@@ ecp-0271
+@t
+- Pla Estatal d’Energies Renovables mitjançant els recursos procedents del Programa Europeu Next Generation. Amb una planificació adequada per assolir els objectius de renovables, impulsant l’energia eòlica, solar fotovoltaica geotèrmia, biomassa de baixa emissió; promovent la recerca, especialment en camps com l’emmagatzemament, i una política industrial per promoure el sector de les renovables, inclosa la fabricació. El Pla inclourà un programa d’ajuts a les petites i mitjanes instal·lacions renovables en les quals participi la ciutadania, els ens locals o cooperatives.
+@@@ ecp-0272
+@t
+- Pla Estatal per promoure la instal·lació de tecnologies que afavoreixen l’eficiència energètica en les petites i mitjanes empreses i el petit comerç.
+@@@ ecp-0273
+@t
+- Implementar l’Estratègia de Contractació Pública Verda, que establirà l’obligació de les administracions públiques de contractar el subministrament elèctric 100% renovable de tots els seus consums elèctrics i promoure que les administracions públiques contractin el proveïment amb empreses que comercialitzin exclusivament electricitat d’origen renovable.
+@@@ ecp-0274
+@t
+- Definir un pla nacional d’impuls de l’R+D+I per a les energies renovables.
+@@@ ecp-0275
+@t
+- Impulsar l’IDAE per garantir el desplegament equilibrat de la generació amb renovables a tot l’Estat i els sectors econòmics.
+@@@ ecp-0276
+@t
+- Impulsar mesures de foment de la mobilitat elèctrica:
+ - Compromís a mantenir el calendari de tancament del parc nuclear, aplicant una moratòria a qualsevol nova iniciativa nuclear, exigint revisions i inversions per garantir la seguretat del procés i subratllant-hi la responsabilitat dels propietaris. Mentrestant, es proposa treure l’energia nuclear del mercat marginalista pel seu efecte distorsionant, incrementar la taxa de residus radioactius i assegurar un procés de transició justa dels treballadors vinculats al sector.
+ - Establir plans de transició justa per a les comarques afectades pels tancaments de centrals, impulsant polítiques de reindustrialització i creació de nova ocupació, especialment en el sector de les renovables i l’economia verda, i plans socials per als treballadors i treballadores de les empreses afectades.
+@q
+Compromís a mantenir el calendari de tancament del parc nuclear, aplicant una moratòria a qualsevol nova iniciativa nuclear
+@q
+es proposa treure l’energia nuclear del mercat marginalista pel seu efecte distorsionant
+@@@ ecp-0277
+@t
+- Propiciar una desinversió de l’Estat en combustibles fòssils. L’Estat s’abstindrà d’invertir, directament o indirectament, en empreses que es dediquin a l’exploració, extracció, refinat, processat o distribució de combustibles fòssils.
+@@@ ecp-0278
+@t
+El sector energètic està en mans d’un oligopoli que opera buscant els seus interessos empresarials i en contra del bé comú. De moment els municipis no existeixen com a actors en la planificació energètica a gran escala. La transició energètica cap a un model 100% renovable s’ha de basar en la producció i la gestió descentralitzada de l’energia i això significa que el paper de les administracions locals -a més de la ciutadania i el moviment cooperatiu- és fonamental en un model basat en l’autoproducció.
+
+Per això proposem:
+@@@ ecp-0279
+@t
+- Incorporar els municipis com a actors fonamentals en el desenvolupament de la planificació energètica. És molt important que aquesta política incorpori el treball, les iniciatives, l’experiència i el coneixement dels municipis, i que els municipis assumeixin la seva corresponsabilitat en aquesta transició i comprenguin les oportunitats que això suposa.
+@@@ ecp-0280
+@t
+- Incrementar la dotació dels municipis dels instruments necessaris per reduir les emissions de gasos d’efecte hivernacle, del consum energètic i fer-lo més eficient, incrementar la producció local, el consum i, especialment, l’autoconsum d’energia renovable en un horitzó del 100% renovable.
+@@@ ecp-0281
+@t
+- Incentivar la creació d’operadors energètics municipals i/o supramunicipals que afavoreixin el canvi de model energètic des d’una òptica local, ciutadana, la democratització en l’accés a l’energia i la seva gestió com a servei públic.
+@@@ ecp-0282
+@t
+- Concedir ajudes directes a la inversió per a les instal·lacions de petita potència promogudes per entitats locals, ciutadanes o cooperatives per al consum elèctric de proximitat.
+@@@ ecp-0283
+@t
+- Permetre que l’explotació de la xarxa de distribució pugui ser considerada un servei públic de titularitat municipal. Els municipis, les mancomunitats o associacions de municipis que ho considerin convenient podran exercir el dret a adquirir i gestionar la seva xarxa de distribució.
+@@@ ecp-0284
+@t
+L’energia més barata i verda és la que no es consumeix. Les tecnologies que hi ha disponibles actualment permetrien estalviar immediatament més d’un 30% d’energia primària (2020, respecte al 2007) per obtenir el mateix nivell de producció i serveis.
+
+Així doncs, proposem:
+@@@ ecp-0285
+@t
+- Posar en marxa un pla estatal de rehabilitació energètica que estableixi els recursos i les prioritats d’intervenció, i que prioritzi les actuacions destinades a reduir els consums energètics dels habitatges en situació de pobresa energètica. Actuarem en 500.000 llars prioritzant aquelles amb famílies o a barris més vulnerables. Dit pla és complementari al fons de millora de barris creat per la nostra llei de barris verds aprovada al Parlament de Catalunya.
+@@@ ecp-0286
+@t
+- Desenvolupar les tecnologies, els recursos i les capacitats per garantir el compliment dels objectius europeus en relació amb la implementació dels edificis de consum d’energia gairebé nul.
+@@@ ecp-0287
+@t
+- Obligar les companyies elèctriques a posar a disposició dels ciutadans les dades dels seus consums i promoure programes de reducció de la factura energètica domèstica i del petit comerç.
+@@@ ecp-0288
+@t
+- Implementar gradualment sistemes de processos d’eficiència energètica al sector primari, amb auditories energètiques per a empreses amb un elevat consum energètic. Les auditories hauran d’incloure un inventari de les emissions de gasos d’efecte hivernacle resultants de la seva activitat, una anàlisi de la seva vulnerabilitat davant l’emergència climàtica i propostes d’adaptació i de reducció dels seus consums.
+@@@ ecp-0289
+@t
+L’aire és un dels pilars clau en el benestar de les persones. Les polítiques públiques hi han de posat l’atenció en la seva qualitat i els factors que produeixen impactes negatius. Volem impulsar una política potent i transversal sobre la qualitat de l’aire.
+
+Les evidències científiques fan palès que la contaminació atmosfèrica té greus efectes sobre el medi ambient i la salut humana. Els principals problemes de contaminació de l’aire a les zones més poblades deriven, des de fa anys, de les emissions de diòxid de nitrogen (NO2) i partícules menors de 10 micres (PM10). Combatre aquest problema és una prioritat per a les administracions públiques i l’Administració municipal ha de vetllar per la protecció del medi atmosfèric en les zones urbanes.
+@@@ ecp-0290
+@t
+La qualitat de l’aire és un aspecte fonamental en la vida, la salut i el benestar de tothom. Es calcula que cada any la contaminació atmosfèrica provoca 27.000 morts prematures a tot l’Estat i una despesa pública superior als 38.000 milions d’euros. Tots els sectors productius hi estan relacionats, des del transport i la mobilitat fins a la indústria i les infraestructures. Tanmateix, no es compleix el principi de “qui contamina paga”. Perquè volem un aire net i sa, creiem que cal reduir la contaminació atmosfèrica actual i promoure la corresponsabilització, articulant les polítiques d’aire amb les energètiques i de canvi climàtic.
+
+L’experiència de Catalunya a través dels diferents acords i cimeres sobre la Qualitat de l’Aire impulsat per diferents administracions (Generalitat de Catalunya, ATM, AMB, Ajuntament de Barcelona, Diputació de Barcelona,
+
+Autoritat Portuària de Barcelona, AMTU, Associació Catalana de Municipis i Federació de Municipis de Catalunya) pot ser una excel·lent referència a estendre en l’àmbit de l’Estat.
+
+En aquest sentit, proposem:
+@@@ ecp-0291
+@t
+- Crear una comissió científica independent que faci el seguiment dels acords signats per l’Estat en el COP 27.
+@@@ ecp-0292
+@t
+- **Confeccionar un calendari de reducció d’emissió de gasos hivernacle d’obligat compliment per a totes les administracions.**
+@@@ ecp-0293
+@t
+- **Crear un sistema de sancions administratives i depenent la gravetat també penal, que sancionin l’incompliment de l’anterior punt.**
+@@@ ecp-0294
+@t
+- **Crear un cos d’inspectors que faci aquest seguiment a totes les administracions locals i autonòmiques, amb poders per sancionar administrativament i obrir expedients penals.**
+@@@ ecp-0295
+@t
+- **Legislar de manera que els incompliments siguin tractats com delicte contra el medi ambient.**
+@@@ ecp-0296
+@t
+- **Crear un Jutjat especialitzat en delictes contra el medi ambient.**
+@@@ ecp-0297
+@t
+- Portar a terme les accions estructurals necessàries per accelerar la millora de la qualitat de l’aire i tendir, progressivament, a assolir els nivells que recomana l’OMS.
+@@@ ecp-0298
+@t
+- Donar continuïtat a les estratègies coordinades d’informació, sensibilització i educació ambiental per implicar a la indústria i la ciutadania per tal que esdevingui un agent actiu i compromès en la modificació dels hàbits que tenen incidència en la qualitat de l’aire i en la seva salut, vetllant per una transició justa que no deixi ningú enrere.
+@@@ ecp-0299
+@t
+- Donar suport a la recerca i promoure el coneixement de les causes i el comportament de la contaminació atmosfèrica a Catalunya, així com el seu impacte sobre la salut.
+@@@ ecp-0300
+@t
+- D’acord amb la normativa, els municipis de més de 50.000 habitants han d’implantar Zones de Baixes Emissions (ZBE). Aquesta obligatorietat també aplica als municipis de més de 20.000 habitants on se superin els valors límit de qualitat de l’aire regulats. Acordem fer un pas endavant i assumim el compromís de treballar per a la implementació de ZBE a tots els municipis de Catalunya de més de 20.000 habitants abans d’acabar l’any 2025.
+@q
+assumim el compromís de treballar per a la implementació de ZBE a tots els municipis de Catalunya de més de 20.000 habitants abans d’acabar l’any 2025
+@@@ ecp-0301
+@t
+- El disseny de les ZBE ha de respondre a uns criteris comuns i consensuats que facilitin la comprensió per part de la ciutadania i que vetllin per una transició justa i inclusiva. L’experiència de la ZBE Rondes de Barcelona, on viuen més de 2 milions de ciutadans i ciutadanes, ha de ser un referent. Alhora, cal que aquest model general comú sigui adaptable a les diferents realitats territorials, socials i ambientals dels municipis.
+@@@ ecp-0302
+@t
+- Posarem en marxa un Pla Nacional d’Ozó Troposfèric
+@@@ ecp-0303
+@t
+- Crearem de carrils bus VAO a totes les carreteres i autovies d’accés a les àrees urbanes sense que això suposi un augment del nombre de carrils convencionals existents.
+@@@ ecp-0304
+@t
+- Renovarem els parcs de vehicles cap a flotes amb menys emissions i ambientalització de les flotes de les administracions públiques.
+@@@ ecp-0305
+@t
+- Revisarem profundament el sistema d’etiquetes de la DGT de manera que permeti discriminar els vehicles per la seva contaminació real i no per allò que declari l’empresa fabricant.
+@@@ ecp-0306
+@t
+- Establir una normativa ambiental als ports i aeroports de l’Estat tenint en compte quins aparells són més contaminants. Pressionarem per la creació de l’ECA (Àrea de Control d’Emissions) al Mediterrani, de manera que es prohibeixi l’ús de combustibles molt contaminants en el transport marítim.
+@@@ ecp-0307
+@t
+- Electrificarem els ports de l’Estat perquè els vaixells que hi amarrin puguin connectar-se a la xarxa elèctrica i evitar l’emissió de partícules contaminants.
+@@@ ecp-0308
+@t
+- Promoure la implantació de captadors de CO₂ en les instal·lacions dels grans emissors.
+@@@ ecp-0309
+@t
+Reduir la contaminació acústica és un compromís per a millorar el benestar i la salut de les persones. L’Organització Mundial de la Salut considera que la contaminació acústica —o el soroll— és la primera molèstia ambiental als països desenvolupats, una problemàtica que afecta especialment les zones metropolitanes. Un augment de l’estrès, l’alteració del son i el risc d’infart i d’hipertensió són algunes de les conseqüències de viure en un ambient sorollós. Tot i que la Llei del soroll del 2003 va intentar ordenar les diferents disposicions i normatives existents fins aleshores —i que la mateixa Unió Europea ha regulat—, avui dia encara estem molt lluny de viure en un ambient acústicament sa.
+
+Per això proposem un pla d’acció estatal que inclogui:
+@@@ ecp-0310
+@t
+- Promourem la mobilitat sostenible, especialment a les zones urbanes, incentivant la reducció de la velocitat del trànsit rodat.
+@@@ ecp-0311
+@t
+- Actuarem sobre el paisatge urbà, utilitzant pantalles acústiques i asfalts porosos.
+@@@ ecp-0312
+@t
+- Implementar millors mesures de control i seguiment sobre la contaminació acústica a tot el territori.
+@@@ ecp-0313
+@t
+- Facilitarem amb recursos que les administracions autonòmiques i locals aprovin els mapes estratègics de soroll i els corresponents plans d’acció, amb especial interès en la zonificació per capacitat acústica.
+@@@ ecp-0314
+@t
+- Impulsarem campanyes de sensibilització tant per a la ciutadania com per a les mateixes administracions.
+@@@ ecp-0315
+@t
+Venim d’uns anys en què la visió de l’aigua com un negoci s’ha imposat a la visió de l’aigua com un bé comú, de tots i totes i sobre el qual ningú no hauria de poder fer negoci a costa de la privació d’altres. Nombroses veus estan ja obrint el camí cap a una nova cultura de l’aigua i volem impulsar-les i potenciar-les.
+
+Considerem l’accés a l’aigua com un dret humà universal inalienable, i per tant els poders públics han de garantir la seva accessibilitat, assequibilitat, qualitat i disponibilitat.
+
+La gestió de l’aigua ha de ser pública, ha d’estar fora de les lleis del mercat, dels interessos privats o de mans privades amb interessos comercials i ànim de lucre.
+
+Gestionar públicament el servei d’aigua implica disposar del quadre de comandament de l’obtenció de l’aigua del medi, d’una manera sostenible. Catalunya no pot tenir privatitzada la gestió ni de l’aigua, ni la del medi. Ni per raons ambientals, ni per raons socials, ni per raons polítiques. Els serveis públics de l’aigua s’han de regir per paràmetres d’eficàcia social, ambiental i econòmica, alhora que han de promoure la participació, el control ciutadà, i una gestió transparent.
+@@@ ecp-0316
+@t
+L’abastament d’aigua als domicilis és competència dels municipis, que poden decidir si volen prestar aquest servei ells mateixos o delegar-lo en una empresa privada. La privatització afecta avui més de la meitat de la població espanyola i un 84% de la població catalana, amb unes tarifes un 25% més cares de mitjana, talls d’aigua indiscriminats a qui no pot pagar el rebut, opacitat i poca (o nul·la) sensibilitat ambiental
+
+En canvi, països com Holanda o l’Uruguai han protegit per llei el caràcter públic de la gestió de l’aigua i garanteixen l’accés a aquest recurs arreu. Així mateix, molts pobles i ciutats d’aquí i de tot el món estan tornant a la gestió pública, municipalitzant el servei i incorporant la veu dels veïns i veïnes en les seves decisions.
+
+Proposem:
+@@@ ecp-0317
+@t
+- Blindar legalment el caràcter públic de la gestió de l’aigua des d’una perspectiva de bé comú, promocionant formes de gestió público-cooperatives i publico-comunitàries i d’altres no mercantils amb protagonisme ciutadà.
+@@@ ecp-0318
+@t
+- Eliminar la figura del cànon de concessió, un instrument recaptatori que encareix innecessàriament el rebut de l’aigua sense que aquest increment es reflecteixi en una millora del servei.
+@@@ ecp-0319
+@t
+- Donar suport als processos de remunicipalització de l’aigua que s’estan donant a través de la creació d’equip jurídic i tècnics que puguin acompanyar i assessorar els municipis.
+@@@ ecp-0320
+@t
+- Introduir i ampliar en els òrgans de decisió la veu dels col·lectius socials i dels veïns i veïnes per avançar cap a una gestió més democràtica de l’aigua.
+@@@ ecp-0321
+@t
+L’any 2010 l’Assemblea General de l’ONU va reconèixer que l’accés a l’aigua i al sanejament havien de ser considerats un dret humà fonamental sense el qual no és possible la realització d’altres drets humans.
+
+En aquesta mateixa direcció s’ha expressat el Parlament Europeu, amb una iniciativa que va recollir dos milions de signatures i on la Comissió Europea va recordar als estats que són competents o en aquesta matèria. Però al mateix temps, milers de famílies continuen tenint problemes per pagar el rebut de l’aigua o pateixen talls de subministrament per motius econòmics, i des de les administracions es permet que les grans empreses del sector vagin arrelant a la societat, amb presència a les universitats i amb influència en el sector judicial mentre es continuen donant portes giratòries.
+
+Per tot això:
+@@@ ecp-0322
+@t
+- Reconeixerem legalment l’accés a l’aigua i al sanejament com un dret humà dins de la Llei d’aigües estatal.
+@@@ ecp-0323
+@t
+- Garantirem un mínim universal de 50 litres per persona i dia.
+@@@ ecp-0324
+@t
+- Impulsarem els partenariats i les col·laboracions entre empreses públiques d’aigua, tant en l’àmbit estatal, com en l’àmbit internacional.
+@@@ ecp-0325
+@t
+Davant l’escenari de sequera actual i les previsions de què hi hagi una reducció significativa de les precipitacions en els pròxims anys cal activar dues línies d’acord per fomentar que la situació actual serveixi com a estímul per a provocar un salt que faci que la gestió sigui menys dependents del cicle natural de l’aigua.
+
+La primera línia d’actuació correspon a les mesures urgents per a fer front a l’actual situació. Encaminada a mobilitzar recursos i a millorar la resposta de les diferents administracions per fer front a la situació de sequera present i a garantir, en un escenari incert, l’abastament d’aigua al conjunt del territori.
+
+La segona via d’actuació és aquella de caràcter estratègic, per adaptar el país a una situació de canvi, té caire estructural i busca construir respostes estructurals davant la disminució de les precipitacions.
+@@@ ecp-0326
+@t
+- Introduirem l’actual context de sequera, el concepte de les ciutats esponja amb el disseny d’infraestructura verda que permet que l’aigua es filtri al subsòl, combinant les zones inundables per emmagatzemar aigües, i zones verdes que envien l’aigua cap avall.
+@@@ ecp-0327
+@t
+- Mesures i actuacions urgents per a la modernització dels sistemes de reg i l’optimització de l’ús de l’aigua en el sector ramader.
+@@@ ecp-0328
+@t
+- Fons extraordinaris per a fer front a les actuacions urgents.
+@@@ ecp-0329
+@t
+- Mesures i actuacions urgents per a reduir les pèrdues en les xarxes de subministrament i clavegueram.
+@@@ ecp-0330
+@t
+- Mesures extraordinàries d’estalvi d’aigua que restringeixi consums
+@@@ ecp-0331
+@t
+El riu Ebre fa anys que és objecte de mercadeig per part d’aquells que consideren que l’aigua és un recurs econòmic més, il·limitat i al servei de qui en pugui treure més benefici econòmic. Dels intents dels governs del PP de promoure un Pla Hidrològic amb construcció massiva de nous embassaments i l’augment desmesurat de les terres que a què podrien fer desaparèixer el delta, un espai d’alt valor ecològic i en el qual viuen i treballen 50.000 persones. Volem uns rius que siguin portadors de vida com a garantia d’un present i un futur millors per a tothom, i per fer-ho cal recuperar i aplicar una visió sostenibilista de l’Ebre i tota la seva conca, incloent-hi la Noguera Pallaresa, la Noguera Ribagorçana i el Segre, entre d’altres.
+@@@ ecp-0332
+@t
+- Incorporar uns cabals ambientals que tinguin en compte la Directiva Marc de l’Aigua i les propostes del Consell de Sostenibilitat de les Terres de l’Ebre, i protegir de projectes urbanístics les zones inundables de la llera.
+@@@ ecp-0333
+@t
+- Elaborar un pla de garantia d’abastament que permeti minimitzar el transvasament de l’Ebre cap a Tarragona.
+@@@ ecp-0334
+@t
+- Implementar les mesures necessàries perquè els sediments puguin circular fins als deltes i no quedin emmagatzemats en els embassaments.
+@@@ ecp-0335
+@t
+- Eliminar el transvasament del Siurana.
+@q
+Eliminar el transvasament del Siurana
+@@@ ecp-0336
+@t
+- Reformular les confederacions hidrològiques actuals per democratitzar-les i donar veu a tots els actors, a més d’implicar l’Agència Catalana de l’Aigua en la cogestió de la conca de l’Ebre, que suposa un 50% del territori català.
+@@@ ecp-0337
+@t
+- Impulsar un model agrari sostenible, arrelat i lliure de grans infraestructures, com el canal Segarra-Garrigues o el Hard Rock.
+@@@ ecp-0338
+@t
+En aquesta línia proposem:
+@@@ ecp-0339
+@t
+- Estudiarem una moratoria en la creació de nous regadius.
+@q
+Estudiarem una moratoria en la creació de nous regadius
+@@@ ecp-0340
+@t
+- Impulsarem reformes legislatives i en concret una nova llei d’Aigües que l’elimini els transvasaments, protegeixi els patrimonis aquàtics i els efectes de la sequera i del canvi climàtic.
+@q
+Impulsarem reformes legislatives i en concret una nova llei d’Aigües que l’elimini els transvasaments
+@@@ ecp-0341
+@t
+El consum desmesurat ens ha portat no només a produir cada cop més sinó també, per extensió, a tenir un volum de residus cada cop més elevat. Des de Sumar En Comú Podem treballarem per reduir el nombre de residus fins a arribar al “residu zero”, així com millorar els processos de tractament actuals.
+
+Promoure instruments econòmics per millorar la gestió de residus:
+@@@ ecp-0342
+@t
+- Eximirem de pagar l’IVA a productes reutilitzats o a activitats de reparació i reutilització de productes. Desplegar el sistema de dipòsit com a instrument per promoure la recollida de determinats tipus de productes d’interès especial (piles, acumuladors, telèfons, etc.) per la seva perillositat o perquè contenen materials estratègics (metalls preciosos, terres rares).
+@@@ ecp-0343
+@t
+- Implantarem el sistema de dipòsit, devolució i retorn (SDDR), inicialment per als envasos de begudes d’un sol ús, però que es podria estendre a altres productes envasats.
+@@@ ecp-0344
+@t
+- Obrirem el debat sobre el paper i el futur de la valorització energètica i la incineració a l’Estat, amb la voluntat de reduir el pes de la incineració com a tractament finalista, en la línia dels estàndards europeus, i establirem un calendari progressiu d’eliminació d’aquest tractament per evitar els impactes ambientals i sobre la salut que comporta aquest tractament finalista.
+@@@ ecp-0345
+@t
+- Actuar sobre l’abandonament de residus al mar, com un dels problemes més urgents en l’àmbit estatal i internacional, aplicant instruments legals, econòmics i fiscals més eficaços, com els SDDR, mesures en el sector pesquer i de transport marítim, etc.
+@@@ ecp-0346
+@t
+- Crear una comissió científica independent que faci el seguiment dels acords signats per l’Estat en el COP 27.
+@@@ ecp-0347
+@t
+- Confeccionar un calendari de reducció d’emissió de gasos hivernacle d’obligat compliment per a totes les administracions.
+@@@ ecp-0348
+@t
+- Crear un sistema de sancions administratives i depenent la gravetat també penal, que sancionin l’incompliment de l’anterior punt.
+@@@ ecp-0349
+@t
+- Crear un cos d’inspectors que faci aquest seguiment a totes les administracions locals i autonòmiques, amb poders per sancionar administrativament i obrir expedients penals.
+@@@ ecp-0350
+@t
+- Legislar de manera que els incompliments siguin tractats com delicte contra el medi ambient.
+@@@ ecp-0351
+@t
+- Crear un Jutjat especialitzat en delictes contra el medi ambient.
+@@@ ecp-0352
+@t
+La matèria orgànica suposa el 40% del total de residus. No recollir selectivament la matèria orgànica suposa no només un problema ambiental per la potencialitat d’emissió de gasos d’aquesta fracció si no és tractada de manera adequada a les instal·lacions especialitzades, sinó que perdem un recurs importantíssim per la millora de la qualitat dels nostres sòls.
+
+El 30% de la superfície espanyola corre risc de desertificació per erosió dels sòls a causa de pràctiques agrícoles i forestals inadequades, incendis forestals i altres factors. D’altra banda, l’agricultura estatal és molt dependent de la importació de fertilitzants químics. Aquestes situacions es podrien atenuar recuperant els residus orgànics i utilitzant-los com a adob o esmena per als sòls empobrits.
+
+Per tot això:
+@@@ ecp-0353
+@t
+- Establirem objectius de qualitat de la matèria orgànica recollida.
+@@@ ecp-0354
+@t
+- Fomentarem la gestió de la fracció orgànica en plantes de proximitat descentralitzades i afavorir el compostatge domèstic o comunitari.
+@@@ ecp-0355
+@t
+- Farem una diagnosi de la necessitat de matèria orgànica en els sòls per zones o regions per promoure l’aplicació dels residus orgànics com a esmena agrícola i per lluitar contra la desertificació i la pèrdua de sòls.
+@@@ ecp-0356
+@t
+- Promoure els sistemes de recollida més efectius, com la recollida porta a porta.
+@@@ ecp-0357
+@t
+La prevenció de residus és la primera prioritat en les polítiques de gestió. El Govern estatal va aprovar la Llei 7/2022, del 8 d’abril, de residus i sòls contaminats per a una economia circular. I ara calen mesures concretes i pressupostades per promoure la reducció en origen, la reutilització i la desmaterialització en tots els àmbits:
+@@@ ecp-0358
+@t
+- Fomentarem l’ecodisseny per minimitzar la incorporació al mercat de productes no reutilitzables o no reciclables o amb presència de productes tòxics, nocius o perillosos.
+@@@ ecp-0359
+@t
+- Investigarem i combatrem els casos d’obsolescència programada. Promourem la redacció i aprovació d’una llei que reconegui l’existència de l’obsolescència programada i sancioni la pràctica de predeterminar la vida útil d’un producte, així com les tècniques que hi introdueixin defectes, debilitats, parades programades, obstacles per a la seva reparació i limitacions tècniques. L’objectiu és superar un model de fabricació que incideix directament en l’esgotament de les matèries primeres, l’augment d’emissions de CO₂ i l’endeutament de famílies, empreses i, fins i tot, Estats.
+@@@ ecp-0360
+@t
+- Potenciarem la reutilització d’envasos i embalatges. Promoure l’estandardització dels envasos —especialment de begudes— per facilitar la competitivitat dels envasos i embalatges reutilitzables. Establir objectius vinculants de reutilització en el sector dels envasos i embalatges comercials, així com per als fluxos amb alt potencial de reutilització, com RAEE, mobles o tèxtils.
+@@@ ecp-0361
+@t
+- Potenciarem la preparació per a la reutilització de productes com els residus d’aparells elèctrics i electrònics (RAEE), els mobles o la roba —garantint-ne la recollida separada i establint objectius específics de reutilització—, així com el consum de productes reutilitzats.
+@@@ ecp-0362
+@t
+- Actuarem contra el malbaratament alimentari en el sector primari i agroalimentari, així com en l’àmbit de la distribució, la restauració i l’àmbit domèstic.
+@@@ ecp-0363
+@t
+- Restringirem fins a eliminar els plàstics d’un sòl ús.
+@@@ ecp-0364
+@t
+- Impulsarem un model sostenible de gestió de residus agraris i ramaders, en benefici del reciclatge i de la producció energètica sostenible, i que distribueixi la responsabilitat a totes les capes de la cadena de producció i distribució de l’aliment (en especial, a les grans empreses integradores.
+@@@ ecp-0365
+@t
+La producció neta, la responsabilitat ampliada del productor i el residu zero ha esdevingut una prioritat en les polítiques de residus arreu. Cal complir els mandats de la Unió Europea, especialment pel que fa als nivells de recollida selectiva i la reincorporació dels materials al cicle productiu en un concepte d’economia circular. Tot això ens porta al compromís d’assolir una taxa de reciclatge del 55 % el 2025 i del 60 % el 2030.
+@@@ ecp-0366
+@t
+- Col·laborarem amb el món local a:
+ - Implementarem models que permetin assolir els percentatges de recollida selectiva i reciclatge imposats per la Unió Europea (50% el 2020 i 60% el 2030) amb ajudes i suport al món local.
+ - Prioritzarem la recollida de la fracció orgànica dels residus municipals (FORM), amb un tractament diferenciat per als grans generadors (sectors de la restauració, el comerç alimentari, les escoles, les residències, etc.)
+@@@ ecp-0367
+@t
+- Implantarem sistemes que promoguin la individualització i descartarem l’anonimat. Aquest model s’ha de basar en les mesures següents:
+@@@ ecp-0368
+@t
+- Sistema de recollida de porta a porta o altres vies d’individualització, com ara contenidors tancats amb sistema d’obertura per targeta o xip.
+@@@ ecp-0369
+@t
+- Establirem una estructura que fiscal sigui capaç de visualitzar amb transparència el cost de la recollida i el tractament, i que faciliti l’estímul de la recollida selectiva a través de bonificacions en la taxa en funció del comportament individual (pagament per generació) i dels resultats globals.
+@@@ ecp-0370
+@t
+- Promourem polítiques per la prevenció de residus amb capacitat de ser implementades a nivell local: lluita contra el malbaratament alimentari, extensió dels compostadors domèstics allà on sigui possible, campanyes educatives per fomentar la compra de productes a granel o sense embalatge addicional, etc.
+@@@ ecp-0371
+@t
+- Potenciar les polítiques educatives i de sensibilització en matèria de residus. Apostar per la figura dels i les agents mediambientals a peu de carrer.
+@@@ ecp-0372
+@t
+El sector agrari d’aquest país es configura com a sector estratègic, per la seva rellevància econòmica i social, però sobretot perquè garanteix la seguretat alimentària de la població subministrant els productes més essencials, els aliments. El nostre sector primari fa anys que durament castigat pels processos de concentració, on cada cop menys actors controlen tot el procés de producció i distribució. Les polítiques de foment de l’activitat rural han de permetre re-equilibrar el territori i donar igualtat d’oportunitats a tots i totes, a la vegada que han de promoure pràctiques sostenibles i incentivar els circuits locals i de proximitat. Però l’últim quadrienni ha estat crític. Des del 2020, ha estat sotmès a grans tensions causades per factors exògens que s’han superposat: la pandèmia de COVID-19 –durant la qual es va mantenir en tot moment la cadena de producció i distribució d’aliments–, la crisi logística de 2021 i la situació de costos i mercats generada per la invasió d’Ucraïna el febrer de 2022, que encara perdura i a la qual s’afegeix ara un escenari prolongat de sequera, altes temperatures i fenòmens climatològics extraordinaris. El govern de coalició ha dut a terme diferents decrets amb mesures subvencionades per abordar la pèrdua de collites per la sequera dels cultius més compromesos per la manca de pluges i les elevades temperatures.
+@@@ ecp-0373
+@t
+El nostre eix central en les polítiques agrícoles és la defensa un nou model de territoris agroecològics que integrin espais urbans sostenibles amb un món rural viu a través d’aliments sans i altres serveis ecosistèmics, una economia circular que redueixi i recicli els residus en nous parcs eco-industrials, i una mobilitat basada en el transport públic col·lectiu i la bicicleta, que posin la cura de la vida en el centre.
+@@@ ecp-0374
+@t
+El despoblament, l’envelliment i la masculinització de la població rural és un problema ecosocial i té a veure amb la manca de polítiques que garanteixin uns serveis i un desenvolupament adequat de les noves tecnologies, que promoguin la generació d’ocupació de qualitat i la incorporació de joves ben formats i amb iniciatives per crear riquesa i ocupació. Hem d’assegurar un món rural viu, amb serveis equivalents als que ofereixen les àrees metropolitanes. Un món rural ple d’oportunitats laborals de qualitat.
+
+Per això proposem:
+@@@ ecp-0375
+@t
+- Crearem una Mesa Estatal del Medi Rural amb entitats representatives, administracions públiques a tots els nivells i experts.
+@@@ ecp-0376
+@t
+- Recuperar les obligacions d’avaluació d’impacte ambiental i sobre l’activitat agrària de les instal·lacions d’energies renovables.
+@@@ ecp-0377
+@t
+- Vetllarem amb tots els instruments propis de l’Estat perquè els habitants de les zones rurals gaudeixin de tots els serveis necessaris i de qualitat: sanitat, transport públic, accés a la cultura i a l’educació de qualitat, connexions a xarxes de telefonia, bancs, tràmits burocràtics, fiscalitat per a població resident i per a la implantació d’activitats econòmiques, amb especial atenció a la singularitat dels micropobles, etc.
+@@@ ecp-0378
+@t
+- Reactivarem la Llei 45/2007 de desenvolupament sostenible del medi rural, dotant-la d’un pressupost adequat, i elaborar un nou Programa de Desenvolupament Sostenible del Medi Rural, assegurant la sostenibilitat de les activitats i la qualitat de la vida en el medi rural.
+@@@ ecp-0379
+@t
+- Executarem un pla de promoció de les xarxes de consum de proximitat, distribució i venda de quilòmetre zero i cooperatives de consum, cercant fórmules d’innovació que garanteixin un preu just per als productors/es i els consumidors/es i adaptant les normes per fer-ho viable.
+@@@ ecp-0380
+@t
+- Millorar l’oferta de formació professional amb noves titulacions relacionades amb la producció agroecològica, la pesca sostenible, la transformació agroalimentària artesanal, l’aprofitament de recursos forestals, les energies alternatives en l’àmbit rural l’ecoturisme.
+@@@ ecp-0381
+@t
+- Impulsar la protecció, reconeixement i posada en valor de l’arquitectura tradicional en pedra seca.
+@@@ ecp-0382
+@t
+- Aprofundir en la representació democràtica del món agrari.
+@@@ ecp-0383
+@t
+- Defensar la representativitat de la dona en el món rural.
+@@@ ecp-0384
+@t
+La sobirania alimentària és fonamental el nostre deure que tota la població tingui accés a aliments de qualitat i en una quantitat suficient. Per ferho hem de vetllar perquè els productors agraris d’escala familiar, la petita i mitjana empresa i les cooperatives de productors siguin la unitat bàsica de l’agricultura. No podem deixar l’agricultura i, per tant, l’alimentació en mans de grans empreses amb forts interessos econòmics i convertir els agricultors en treballadors precaritzats.
+
+Per tot això ens comprometem a:
+@@@ ecp-0385
+@t
+- Afavorir l’accés a la terra i evitar l’especulació i la concentració de la propietat de terres, cosa que desplaça la població i posa en risc la seguretat alimentària.
+@@@ ecp-0386
+@t
+- Promoure una reforma fiscal basada en principis ambientals i socials, incloent-hi una redefinició dels impostos segons els principis de “qui contamina paga” i “qui conserva rep”, que permeti un suport efectiu a la gestió sostenible de les explotacions agràries i forestals i el manteniment de les pràctiques amb més valor ambiental.
+@@@ ecp-0387
+@t
+- Regular la contractació de treballadors temporals, immigrants, per lluitar contra els abusos afavorint els acords bilaterals i la contractació en origen.
+@@@ ecp-0388
+@t
+- Revisar profundament el model d’aplicació de la Política Agrícola Comuna (PAC)
+@@@ ecp-0389
+@t
+- Treballar per un preu just agrari, impulsant mesures de restricció de les posicions oligopolístiques, de compliment (i desenvolupament) de la llei de cadena alimentària, de restricció del lliure comerç amb tercers països (en competència deslleial), d’ajudes als sectors més afeblits (arrossers, fruita d’os i cítrics, lactis, etc.).

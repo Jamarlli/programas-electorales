@@ -1,0 +1,36 @@
+general: mismos criterios que es-006: «Generalitat de Catalunya», «Rodalies», «Rodalies de Catalunya» en catalán; «haver de» → «tener que»; «cal» → «hay que / es necesario»; «donar suport» → «dar apoyo»; «desplegament» → «despliegue»; «mitjana» → «media»; «atur» → «paro» (salvo «prestaciones por desempleo», junts-0304 y 0326); «ocupació» → «empleo»; «minorar» se mantiene.
+general: organismos de la Generalitat con nombre oficial en catalán, sin traducir: IFERCAT (0156), «Autoritat del Transport Metropolità» (0172), «Consell de l’Audiovisual de Catalunya» (0190), «Autoritat Catalana de Protecció de Dades» (0208), «Agència Tributària de Catalunya» (0248), «Institut Català de Finances» (0272). Se traducen los descriptivos: «Inspección de Trabajo de Cataluña» (0290), «Ventanilla Única Empresarial» (0363).
+general: quitadas las comas que en el original aíslan el complemento entre verbo y objeto («Traspassar, a la Generalitat, la gestió»): 0153, 0185, 0186, 0188, 0198, 0202, 0241, 0332.
+general: «tanmateix» → «sin embargo» (0229, 0238, 0317, 0360), aunque en 0229 y 0238 parece usado como «asimismo».
+junts-0125: «l'última dada anual disponible, que és la del 2012» y «un de cada tres anys»: copiados aunque no cuadran.
+junts-0129: «aplicat l'any 2008» → «aplicado», concuerda con «Estatuto», como en el original; «fa quasi un any i mig» copiado.
+junts-0131: «titularitat estatals» → «titularidad estatal» (concordancia).
+junts-0151: «tant per… com pels… com per…» → literal («por»); podría entenderse como «para».
+junts-0156: «solcs» → «surcos» (término ferroviario).
+junts-0157: «uns serveis… que permeti» → «permitan» (concordancia).
+junts-0161: «tercer fil» → «tercer hilo»; «llera del riu» → «cauce del río».
+junts-0165: «fons marítims» → «fondos marinos».
+junts-0175: «capçaleres de demarcació» → «capitales de demarcación».
+junts-0201: «dades… utilitzades en perfilats o anàlisis estadístiques» → «utilizados» (datos).
+junts-0205: «la IA continuarà persistint» queda sin complemento, literal.
+junts-0206: puntos y comas del original mantenidos, aunque parten la enumeración.
+junts-0212: «visió ciutadana i cèntrica» literal (quizá «ciudadanocéntrica»).
+junts-0215: «acomboiar» → «acompañar».
+junts-0217: «del PGE» → «de los PGE» (concordancia; quizá debería decir PIB, no se corrige).
+junts-0219: «Els temps d'incertesa actuals, l'acció de govern…» (falta la preposición) → «En los tiempos…».
+junts-0226: «pimes, autònoms i els sectors» literal.
+junts-0237: «avançar, els primers mesos de l'any, les convocatòries» → «adelantar, a los primeros meses del año».
+junts-0243: «a l'Estat espanyol, és a un dels llocs on» → «el Estado español es uno de los lugares donde» (sintaxis corregida).
+junts-0244: «rendes mitjanes» → «rentas medias».
+junts-0253: «l'exclusivitat dels actuals» literal, referente poco claro.
+junts-0263: «tancar buits legals que evitin la deslocalització» literal, aunque dice lo contrario de lo que parece querer decir; «Cal Restablir» → minúscula.
+junts-0268: «no està subjecte» → «sujeta» (concordancia).
+junts-0280: «convenis col·lectius d'àmbit col·lectiu» literal (quizá «català»).
+junts-0282, 0315: «reocupació» → «recolocación»; «reocupar» → «volver a emplear», para no repetir «recolocación».
+junts-0286: «1.319 €/mes, de l'actual salari mitjà europeu» y «1.400, 1500» copiados.
+junts-0306: «capil·laritat de població pel que s'ha ideat» → «para la que se ha ideado» (concordancia); «cobert» → «cubierta» (la población).
+junts-0307: «posar fil a l'agulla» → «ponerse manos a la obra».
+junts-0324: «cal incentivar-la» → femenino mantenido, sin antecedente claro.
+junts-0344: «programes per reprendre» → «programas para reemprender»; también podría ser «retomar» la actividad.
+junts-0353, 0356: «centres especials de treball (CET)» → «centros especiales de trabajo (CET)», como en es-006.
+junts-0366: ríos en su forma catalana y en masculino.

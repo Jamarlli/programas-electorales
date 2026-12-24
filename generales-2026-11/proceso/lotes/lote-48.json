@@ -1,0 +1,602 @@
+[
+ {
+  "id": "upn-pp-0001",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "España necesita un cambio"
+  ],
+  "texto": "- Recuperar el respeto a la Constitución y a las instituciones."
+ },
+ {
+  "id": "upn-pp-0002",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "España necesita un cambio"
+  ],
+  "texto": "- Garantizar la separación de poderes."
+ },
+ {
+  "id": "upn-pp-0003",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "España necesita un cambio"
+  ],
+  "texto": "- Reforzar el papel de las Cortes Generales."
+ },
+ {
+  "id": "upn-pp-0004",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "España necesita un cambio"
+  ],
+  "texto": "- Tolerancia cero con la corrupción."
+ },
+ {
+  "id": "upn-pp-0005",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Navarra decide su futuro"
+  ],
+  "texto": "- Navarra es y va a seguir siendo una Comunidad Foral."
+ },
+ {
+  "id": "upn-pp-0006",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Navarra decide su futuro"
+  ],
+  "texto": "- Defensa del Fuero y del Convenio Económico."
+ },
+ {
+  "id": "upn-pp-0007",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Navarra decide su futuro"
+  ],
+  "texto": "- Supresión de la Transitoria Cuarta, que abre la puerta a anexionar Navarra con el País Vasco."
+ },
+ {
+  "id": "upn-pp-0008",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Navarra nunca será moneda de cambio"
+  ],
+  "texto": "- Solo aceptamos acuerdos dignos, con quien respeta la democracia y las instituciones."
+ },
+ {
+  "id": "upn-pp-0009",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Navarra nunca será moneda de cambio"
+  ],
+  "texto": "- Memoria, dignidad, justicia y verdad para las víctimas del terrorismo."
+ },
+ {
+  "id": "upn-pp-0010",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- Una sanidad pública que vuelva a ser referente."
+ },
+ {
+  "id": "upn-pp-0011",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- Menos listas de espera para diagnosticar antes y tratar mejor."
+ },
+ {
+  "id": "upn-pp-0012",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- Más prevención y mejores resultados."
+ },
+ {
+  "id": "upn-pp-0013",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- Más plazas MIR."
+ },
+ {
+  "id": "upn-pp-0014",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- En dependencia, plazos más cortos."
+ },
+ {
+  "id": "upn-pp-0015",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Menos espera y mejor atención"
+  ],
+  "texto": "- Ayudas sin duplicidades ni abusos."
+ },
+ {
+  "id": "upn-pp-0016",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Formar para un futuro mejor"
+  ],
+  "texto": "- Educación de calidad orientada a la mejora del rendimiento escolar."
+ },
+ {
+  "id": "upn-pp-0017",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Formar para un futuro mejor"
+  ],
+  "texto": "- FP dual conectada con las empresas y un sistema de becas garantizado para quien las necesite."
+ },
+ {
+  "id": "upn-pp-0018",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Vivir con tranquilidad"
+  ],
+  "texto": "- Más medios y mejor coordinación entre todas las policías."
+ },
+ {
+  "id": "upn-pp-0019",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Vivir con tranquilidad"
+  ],
+  "texto": "- Calles seguras en cada barrio y pueblo."
+ },
+ {
+  "id": "upn-pp-0020",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Que tu dinero llegue más lejos"
+  ],
+  "texto": "- Un alivio fiscal que genere más actividad, que ayude a las personas a tener más poder adquisitivo y a las empresas a ser más competitivas."
+ },
+ {
+  "id": "upn-pp-0021",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Que tu dinero llegue más lejos"
+  ],
+  "texto": "- Que la inflación no te suba los impuestos. Pensiones que mantengan tu poder adquisitivo."
+ },
+ {
+  "id": "upn-pp-0022",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Las inversiones que Navarra necesita"
+  ],
+  "texto": "- Calendario y financiación para la segunda fase del Canal de Navarra, el recrecimiento de Yesa, el tren de alta velocidad y la autovía A-15."
+ },
+ {
+  "id": "upn-pp-0023",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Las inversiones que Navarra necesita"
+  ],
+  "texto": "- Red eléctrica para la industria."
+ },
+ {
+  "id": "upn-pp-0024",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Las inversiones que Navarra necesita"
+  ],
+  "texto": "- Mejores conexiones aéreas."
+ },
+ {
+  "id": "upn-pp-0025",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Las inversiones que Navarra necesita"
+  ],
+  "texto": "- Internet y cobertura en todos los pueblos."
+ },
+ {
+  "id": "upn-pp-0026",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Una vivienda que puedas pagar"
+  ],
+  "texto": "- Más oferta para bajar los precios."
+ },
+ {
+  "id": "upn-pp-0027",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Una vivienda que puedas pagar"
+  ],
+  "texto": "- Suelo público para vivienda asequible."
+ },
+ {
+  "id": "upn-pp-0028",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Una vivienda que puedas pagar"
+  ],
+  "texto": "- Menos trámites para desbloquear las 20.000 viviendas protegidas que esperan en Navarra."
+ },
+ {
+  "id": "upn-pp-0029",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Una vivienda que puedas pagar"
+  ],
+  "texto": "- Okupas fuera en 48 horas."
+ },
+ {
+  "id": "upn-pp-0030",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Más oportunidades y mejores empleos"
+  ],
+  "texto": "- Refuerzo del tejido empresarial, la industria y los servicios, con un ecosistema innovador."
+ },
+ {
+  "id": "upn-pp-0031",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Más oportunidades y mejores empleos"
+  ],
+  "texto": "- Salarios dignos y respeto a la concertación social."
+ },
+ {
+  "id": "upn-pp-0032",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Más oportunidades y mejores empleos"
+  ],
+  "texto": "- Contratación en origen y títulos homologados en 6 meses."
+ },
+ {
+  "id": "upn-pp-0033",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Más oportunidades y mejores empleos"
+  ],
+  "texto": "- Autónomos: cuota cero los dos primeros años, sin IVA hasta 85.000€ de facturación y mayor cobertura social."
+ },
+ {
+  "id": "upn-pp-0034",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Llegar con orden, trabajar con futuro"
+  ],
+  "texto": "- Inmigración legal, ordenada, con derechos y obligaciones."
+ },
+ {
+  "id": "upn-pp-0035",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Pueblos con vida"
+  ],
+  "texto": "- Una PAC para agricultores y ganaderos profesionales, con relevo generacional."
+ },
+ {
+  "id": "upn-pp-0036",
+  "partido": "upn-pp",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Pueblos con vida"
+  ],
+  "texto": "- Servicios y actividad económica en todos nuestros pueblos."
+ },
+ {
+  "id": "ahi-0001",
+  "partido": "ahi",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "Nuestra identidad, nuestros derechos y nuestro territorio"
+ },
+ {
+  "id": "ahi-0002",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "1. **Nuestra doble insularidad** Vivir en El Hierro no puede significar tener menos oportunidades. Defenderemos medidas que compensen los sobrecostes y garanticen la igualdad de derechos."
+ },
+ {
+  "id": "ahi-0003",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "2. **Nuestro modelo de desarrollo sostenible** Queremos que las decisiones sobre el futuro de la isla se tomen contando con los herreños, protegiendo nuestro territorio frente a proyectos impuestos desde fuera."
+ },
+ {
+  "id": "ahi-0004",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "3. **El Mar de las Calmas** Su protección debe ir acompañada de una participación efectiva de El Hierro en la gestión, para conservar su riqueza natural y las actividades tradicionales que dependen de ella."
+ },
+ {
+  "id": "ahi-0005",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "4. **Nuestro sector primario** Proteger la agricultura, la ganadería y la pesca artesanal significa defender el empleo, nuestras producciones y una parte fundamental de nuestra identidad."
+ },
+ {
+  "id": "ahi-0006",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "5. **Nuestros pueblos** Frente a la despoblación, defenderemos el mantenimiento de servicios, el patrimonio y las condiciones necesarias para que las familias puedan seguir viviendo en ellos."
+ },
+ {
+  "id": "ahi-0007",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "6. **Una inmigración humana y responsable** Exigiremos una mayor implicación del Estado y de Europa, con el objetivo de garantizar una atención digna, combatir las mafias y evitar que El Hierro asuma esta responsabilidad en solitario."
+ },
+ {
+  "id": "ahi-0008",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Defender"
+  ],
+  "texto": "7. **Nuestra voz propia en Madrid** Para que las necesidades de El Hierro estén presentes allí donde se toman las decisiones, mantendremos una representación centrada en los intereses de nuestra isla."
+ },
+ {
+  "id": "ahi-0009",
+  "partido": "ahi",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "Medidas concretas para mejorar la vida de los herreños"
+ },
+ {
+  "id": "ahi-0010",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "1. **Una deducción del 60% en el IRPF** Impulsaremos una fiscalidad diferenciada en las islas verdes que alivie la carga fiscal de sus residentes y compense las dificultades de vivir en territorios alejados."
+ },
+ {
+  "id": "ahi-0011",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "2. **Una reducción del 50% en las cuotas de autónomos** Menos costes para emprender, mantener abiertos nuestros negocios y favorecer la creación de empleo en El Hierro."
+ },
+ {
+  "id": "ahi-0012",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "3. **Más conexiones aéreas Mediante la OSP** Garantizar dos vuelos diarios con Gran Canaria y trabajar para establecer una nueva Obligación de Servicio Público con La Palma, mejorando así las posibilidades de desplazamiento de los herreños."
+ },
+ {
+  "id": "ahi-0013",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "4. **Un aeropuerto adaptado a nuestras Necesidades** Seguiremos reclamando la retirada del AFIS, la ampliación de aparcamientos, mejores horarios y mayor capacidad operativa, evitando que las limitaciones actuales condicionen nuestras conexiones."
+ },
+ {
+  "id": "ahi-0014",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "5. **DNI y pasaporte sin salir de El Hierro** Una Unidad Permanente de Documentación permitiría realizar estos trámites en la isla, ahorrando desplazamientos, tiempo y dinero a los vecinos."
+ },
+ {
+  "id": "ahi-0015",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "6. **Oportunidades para que nuestros jóvenes regresen** Impulsar el empleo cualificado y favorecer la contratación de profesionales formados fuera de la isla, de manera que puedan volver y construir aquí su futuro."
+ },
+ {
+  "id": "ahi-0016",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Conseguir"
+  ],
+  "texto": "7. **Un transporte de mercancías más asequible** Reducir los sobrecostes del abastecimiento y de la comercialización de productos contribuirá a mejorar la economía de las familias y la competitividad de nuestras empresas."
+ },
+ {
+  "id": "ahi-0017",
+  "partido": "ahi",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "Proyectos y actuaciones para construir el futuro de nuestra isla"
+ },
+ {
+  "id": "ahi-0018",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "1. **Recuperar las viviendas vacías de nuestros pueblos** Promoveremos un inventario insular y buscaremos financiación para su rehabilitación, facilitando que puedan destinarse al alquiler residencial y que nuestros jóvenes encuentren una vivienda en El Hierro."
+ },
+ {
+  "id": "ahi-0019",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "2. **Mejorar la atención de los servicios del Estado** La Seguridad Social, la Delegación del Gobierno y Correos deben ofrecer una atención adecuada y accesible, evitando esperas excesivas y desplazamientos innecesarios."
+ },
+ {
+  "id": "ahi-0020",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "3. **Garantizar notaría, Registro de la Propiedad y médico forense** Trabajaremos por una atención estable y efectiva en la isla, incluyendo la reivindicación de un Registro de la Propiedad propio y único para El Hierro, que permita agilizar los trámites y reducir retrasos."
+ },
+ {
+  "id": "ahi-0021",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "4. **Modernizar el puerto de La Estaca** Mejorar sus instalaciones y servicios resulta fundamental para disponer de conexiones marítimas más eficientes y facilitar el movimiento de pasajeros y mercancías."
+ },
+ {
+  "id": "ahi-0022",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "5. **Recuperar el muelle de La Restinga** Seguiremos reclamando la reorganización de las instalaciones migratorias y la recuperación de espacios portuarios, de manera que pescadores, empresas y vecinos puedan desarrollar su actividad en mejores condiciones."
+ },
+ {
+  "id": "ahi-0023",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "6. **Buscar soluciones para la piña tropical** Impulsaremos alternativas frente a las plagas, investigación y medidas de apoyo al cultivo, con el propósito de recuperar la producción y proteger el trabajo de nuestros agricultores."
+ },
+ {
+  "id": "ahi-0024",
+  "partido": "ahi",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Trabajar"
+  ],
+  "texto": "7. **Exigir las inversiones comprometidas con Canarias** El cumplimiento del REF, el POSEI y los compromisos estatales debe traducirse en recursos y actuaciones que respondan a las necesidades reales de El Hierro."
+ }
+]

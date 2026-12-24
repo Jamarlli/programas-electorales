@@ -1,0 +1,30 @@
+arames-0002, 0054, 0069: «illenc» → «isleño», como en generales-2023-07 (es-018).
+arames-0003: «una igualtat de poder adquisitiu que els de la península» → «una igualdad de poder adquisitivo con los de la península» (corrección gramatical).
+arames-0004: «no superin el 5 % del preu mitjà» se deja literal, aunque probablemente quiera decir «en más de un 5 %».
+arames-0016: «TCAI» → «TCAE», sigla castellana asentada del mismo término común (técnicas en cuidados auxiliares de enfermería). «millorararem» es errata: «mejoraremos».
+arames-0018: «els transport públic» → «el transporte público», como en 2023. Sin punto final en el original.
+arames-0020: «trens al Llevant» → «trenes a Llevant» (comarca de Mallorca, en su forma original).
+arames-0024: «la compra de persones jurídiques amb ànim de lucre» → «la compra por personas jurídicas con ánimo de lucro» (sentido claro: son las compradoras). Se deja la construcción «Se prohibirá… así como la prohibición absoluta».
+arames-0026: «limitarà… en el 25 %… a tot estirar» → «limitará… al 25 %… como mucho». «La reducción será un 30 % mayor» se deja literal, aunque no se ha hablado antes de una reducción.
+arames-0027: «protegir, de fins a 300 €» → «proteger, con hasta 300 €» (corrección gramatical).
+arames-0031: «S’eximirà de l’Impost… de la compra» → «Se eximirá del Impuesto… la compra» (corrección gramatical). «tota vegada que» → «toda vez que», literal. «recàrrec del 200 % del segon habitatge» se deja literal.
+arames-0039: «es reorientarà» y «tendrà en compte» van en singular con sujeto compuesto; se mantiene el singular.
+arames-0042: «Prohibirem…, fonamentada en…»: el participio no tiene nombre con el que concordar; se ha repetido «prohibición» para que la frase se sostenga.
+arames-0056, 0057: «pagesia» → «campesinado»; arames-0058: «pagesos» → «agricultores», como en 2023.
+arames-0057, 0060: «el suport de la pagesia… a l’adaptació» y «suport de les cooperatives» se dejan con «de» (ambiguo: quién apoya a quién).
+arames-0074: «consells» se deja (consells insulars).
+arames-0081: «escoletes» → «escuelas infantiles» (0-3 años en Baleares).
+arames-0092: «Duplicarem les hores… i el reconeixement legal» se deja literal.
+arames-0097: se quita un paréntesis de cierre suelto al final («Formentera).»).
+arames-0098: «VioGen» → «VioGén», grafía oficial en castellano.
+arames-0109: «així com augmentar» se deja en infinitivo.
+arames-0113: «ammb» es errata. «illots de Ponent» → «islotes de Poniente».
+arames-0116, 0141: «Govern de les Illes Balears» se deja, como en 2023; arames-0041: «Parlament de les Illes Balears» → «Parlamento de las Islas Baleares».
+arames-0122: «es Fortí», «Torre d’en Pau» y «Port de Sóller» se dejan.
+arames-0134: «d’especialitat rellevància» es errata: «de especial relevancia».
+arames-0138: «i també amb els de les altres confessions» → «y también los de las otras confesiones» (corrección gramatical).
+arames-0145: «se n’avaluarà… la vulnerabilitat i assignació de representació legal» se deja literal.
+arames-0146: «fins a la meitat en concepte d’IRPF» se deja literal (pasaje oscuro).
+arames-0149: «ni els ports i ni el territori» → «ni los puertos ni el territorio».
+arames-0156: «l’Administració locals» → «la Administración local».
+arames-0157: «S’eliminaran qualsevol tipus» y «S’acabaran la resta» → en singular («Se eliminará», «Se acabará»), por concordancia.

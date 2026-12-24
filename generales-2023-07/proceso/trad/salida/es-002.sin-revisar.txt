@@ -1,0 +1,798 @@
+@@@ erc-0181
+@t
+- Alcanzar el 0,7 % de ayuda oficial de cooperación al desarrollo y solidaridad internacional en los presupuestos del Estado y ejecutar la parte alícuota a través de la Agència Catalana de Cooperació al Desenvolupament y el Fons Català.
+@@@ erc-0182
+@t
+- Desplegar la ley española de cooperación al desarrollo y solidaridad global garantizando su cumplimiento, en especial en lo que se refiere a potenciar la participación de las comunidades autónomas y los gobiernos locales a la hora de ejecutar recursos de AOD de la administración general del estado, así como en la cooperación delegada de la UE
+@@@ erc-0183
+@t
+- Defender el derecho a la autodeterminación del Sáhara Occidental y forzar al gobierno español a rectificar el apoyo a la propuesta autonomista del Reino de Marruecos y a aceptar su responsabilidad como potencia colonial administradora, recuperando el posicionamiento alineado con las resoluciones de Naciones Unidas.
+@q
+Defender el derecho a la autodeterminación del Sáhara Occidental y forzar al gobierno español a rectificar el apoyo a la propuesta autonomista del Reino de Marruecos
+@@@ erc-0184
+@t
+- Exigir a las empresas transnacionales domiciliadas en el Estado español o con participación de la Administración General del Estado el cumplimiento de los Derechos Humanos allí donde operen.
+@@@ erc-0185
+@t
+- Trabajar por una ciudadanía informada, sensibilizada y movilizada a través de las políticas de educación para la justicia global, como la mejor garantía ante los intentos de vulneración de los derechos humanos individuales y colectivos.
+@@@ erc-0186
+@t
+- Reforzar las ONG y los actores de la sociedad civil activa, garantizando que puedan asumir y ejecutar acciones de cooperación al desarrollo, paz y derechos humanos, con el fin de garantizar el buen funcionamiento de los contrapoderes democráticos y la tarea de incidencia sobre las instituciones y las administraciones para que estas cumplan con los compromisos.
+@@@ erc-0187
+@t
+- Desmilitarizar las políticas públicas y la vida social, impidiendo las subvenciones a las empresas armamentísticas y los desfiles, las exhibiciones militares y las maniobras fuera de los terrenos militares.
+@@@ erc-0188
+@t
+- Detener la deriva armamentista, el modelo de Defensa y sus programas especiales de armamento, y exigir el cumplimiento de la ley general presupuestaria y de estabilidad presupuestaria aplicable al Ministerio de Defensa con el fin de evitar la presentación de futuros reales decretos para cubrir gastos ya conocidos.
+@@@ erc-0189
+@t
+- Reducir el gasto militar español, tanto en efectivos como en capacidad armamentística, con el fin de revertir el incremento de la última década.
+@q
+Reducir el gasto militar español, tanto en efectivos como en capacidad armamentística, con el fin de revertir el incremento de la última década
+@@@ erc-0190
+@t
+- Identificar y erradicar la presencia de la extrema derecha en las fuerzas armadas, su influencia e intromisión en los diversos poderes y organismos del Estado.
+@@@ erc-0191
+@t
+- Reducir un 50 % el presupuesto anual del Ministerio de Defensa destinado a partidas y programas armamentísticos, así como en aquellos otros Ministerios en los que se presupuesten partidas destinadas a la investigación y desarrollo de la industria armamentística.
+@q
+Reducir un 50 % el presupuesto anual del Ministerio de Defensa destinado a partidas y programas armamentísticos, así como en aquellos otros Ministerios en los que se presupuesten partidas destinadas a la investigación y desarrollo de la industria armamentística
+@q
+Reducir un 50 % el presupuesto anual del Ministerio de Defensa destinado a partidas y programas armamentísticos
+@@@ erc-0192
+@t
+- Suspender inmediatamente las licencias de exportación de armamento y material de defensa de cualquier índole y empleabilidad a cualquier Estado tercero, independientemente de su pertenencia a la Unión Europea o de tratados comerciales vigentes.
+@q
+Suspender inmediatamente las licencias de exportación de armamento y material de defensa de cualquier índole y empleabilidad a cualquier Estado tercero
+@@@ erc-0193
+@t
+- Detener las transacciones comerciales armamentísticas a países que vulneran los Derechos Humanos (Arabia Saudí, Egipto, Unión de los Emiratos Árabes, Israel, Irak, Turquía).
+@q
+Detener las transacciones comerciales armamentísticas a países que vulneran los Derechos Humanos
+@@@ erc-0194
+@t
+- Suspender las exportaciones de material de defensa empleado como material antidisturbios, como pistolas eléctricas o TASERs, en estados que vulneran los Derechos Humanos.
+@q
+Suspender las exportaciones de material de defensa empleado como material antidisturbios, como pistolas eléctricas o TASERs, en estados que vulneran los Derechos Humanos
+@@@ erc-0195
+@t
+- Mejorar los procesos de evaluación de riesgo de las operaciones de envío de material antidisturbios a cuerpos policiales con un historial de violaciones de derechos humanos.
+@@@ erc-0196
+@t
+- Revocar la autorización de las licencias de material letal en vigor y las no ejecutadas.
+@q
+Revocar la autorización de las licencias de material letal en vigor y las no ejecutadas
+@@@ erc-0197
+@t
+- Reformar la Ley 9/1968, de 5 de abril, sobre secretos oficiales. Esta ley franquista se mantiene prácticamente intacta desde 1968 y es una herramienta del estado español para continuar cubriendo crímenes y delitos cometidos por el estado y ocultar decisiones sobre el comercio de armas y las exportaciones de material de defensa y doble uso en España.
+@q
+Reformar la Ley 9/1968, de 5 de abril, sobre secretos oficiales. Esta ley franquista se mantiene prácticamente intacta desde 1968 y es una herramienta del estado español para continuar cubriendo crímenes y delitos cometidos por el estado
+@@@ erc-0198
+@t
+- Reformar la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, para que se supriman como motivo de limitación al acceso de información los intereses económicos y comerciales.
+@@@ erc-0199
+@t
+- Aplicar debidamente la Ley 53/2007, sobre el control del comercio exterior de material de defensa y de doble uso.
+@@@ erc-0200
+@t
+- Impulsar la investigación sobre las múltiples informaciones que vinculan a la Casa Real del Estado español con la exportación armamentística, especialmente, aquella exportación relacionada con países que vulneran los derechos humanos.
+@@@ erc-0201
+@t
+- Urgir el cometido de transparencia a las entidades bancarias a través de la expresa comunicación a sus clientes de las inversiones y especulaciones en el mercado armamentístico de las cuales son partícipes.
+@@@ erc-0202
+@t
+- Asegurar el cumplimiento de las medidas de mitigación de riesgo anunciadas por la UE en la exportación de armamento a Ucrania.
+@@@ erc-0203
+@t
+- Garantizar la transparencia en el comercio armamentístico con Ucrania.
+@@@ erc-0204
+@t
+- Impedir la exportación armamentística a Ucrania si existe un riesgo de que puedan usarse para cometer o facilitar violaciones graves del Derecho Internacional de Derechos Humanos.
+@q
+Impedir la exportación armamentística a Ucrania si existe un riesgo de que puedan usarse para cometer o facilitar violaciones graves del Derecho Internacional de Derechos Humanos
+@@@ erc-0205
+@t
+- Impedir el atraque en puertos del Estado de los denominados “barcos de la muerte” saudíes y dar explicaciones de qué tipo de cargas realizan estos barcos en sus visitas al Estado español.
+@@@ erc-0206
+@t
+- Impulsar la adopción y armonización en la UE de medidas comunes lo más estrictas posible sobre el control del uso final de las exportaciones de armas, así como la adopción de la propuesta de Directiva sobre la diligencia debida de las empresas en materia de sostenibilidad.
+@@@ erc-0207
+@t
+A pesar de que la Constitución española define el Estado como aconfesional, los Acuerdos con la Santa Sede (concebidos y blindados como un anexo constitucional) continúan otorgando una preeminencia en la esfera pública a la religión católica sobre las demás, a la vez que se establecen determinados privilegios a las creencias. Es la herencia del nacionalcatolicismo.
+
+Como consecuencia de los Acuerdos con el Estado Vaticano, la ley española sigue manteniendo la religión como una asignatura dogmática en el marco de la educación obligatoria con un profesorado y unos contenidos determinados por la propia Iglesia católica, confundiendo los términos y el espacio donde se tiene que desarrollar la formación religiosa. El derecho a la formación religiosa tiene que ser escrupulosamente garantizado, pero en el marco de cada una de las confesiones. En la educación reglada los contenidos que se deberían impartir son humanísticos o científicos, los contenidos dogmáticos de fe tienen que tener otro espacio y no como una asignatura más. La formación religiosa se tiene que producir en las iglesias, en las mezquitas o en el espacio que cada culto decida, pero no en el marco de la educación institucional reglada. En la LOMLOE, sin embargo, y sin poder derogar la enseñanza dogmática por los citados Acuerdos, conseguimos que los centros educativos pudieran ofrecer, alternativamente a la enseñanza confesional, una asignatura no confesional de “Cultura de las Religiones”.
+@@@ erc-0208
+@t
+Por otro lado, fruto de una herencia histórica, símbolos y ritos religiosos están presentes en ceremonias institucionales, como los funerales de estado o la toma de posesión de los ministros. La neutralidad del Estado no es compatible con la presencia de los símbolos religiosos en los lugares públicos destinados al ejercicio de las funciones propias de la comunidad política, como por ejemplo oficinas, escuelas, tribunales, hospitales o prisiones.
+
+Asimismo, el Estado no puede establecer ningún tipo de discriminación positiva en la legislación, como lo hace la ley de subvenciones o el IRPF, ni otorgar a miembros de las confesiones responsabilidades de carácter público oficial, como hacer de notarios públicos, por ejemplo, en bodas o en inscripción de bienes. En este sentido, las confesiones se tienen que autofinanciar, sin que esto sea obstáculo para que el Estado subvencione de manera finalista las actividades o funciones sociales que puedan realizar organizaciones religiosas, de la misma manera que se realiza con las organizaciones laicas.
+@q
+las confesiones se tienen que autofinanciar, sin que esto sea obstáculo para que el Estado subvencione de manera finalista las actividades o funciones sociales que puedan realizar organizaciones religiosas
+@@@ erc-0209
+@t
+La República Catalana garantizará la libertad de conciencia y, en consecuencia, la libertad religiosa de las personas sin discriminaciones de ningún tipo, por lo cual, atendiendo a la neutralidad del Estado y a la separación absoluta entre sus instituciones y las confesiones religiosas, la ciudadanía podrá desarrollar con plenitud de derechos sus creencias sin que este hecho pueda otorgar ningún privilegio individual o colectivo.
+@@@ erc-0210
+@t
+1. **La Declaración Universal de los Derechos Humanos como fuente inspiradora** de principios y valores.
+@@@ erc-0211
+@t
+2. **El espacio público como espacio de encuentro** de las libertades de conciencia y de creencias.
+@@@ erc-0212
+@t
+3. **Una educación laica y gratuita para todo el mundo** con enseñanza histórica y cultural de las creencias.
+@@@ erc-0213
+@t
+4. **Actualización laica del calendario laboral y escolar** preservando el calendario festivo popular y tradicional.
+@@@ erc-0214
+@t
+- Anular los acuerdos entre la Santa Sede y el Estado español de 1979 que establecen privilegios religiosos y obligan a ofrecer religión católica en la educación reglada; y, si fuera necesario, pedir también al Estado que revise los acuerdos suscritos en el año 1992 con federaciones de entidades representativas, respectivamente, de las confesiones evangélica, islámica y judía.
+@q
+Anular los acuerdos entre la Santa Sede y el Estado español de 1979 que establecen privilegios religiosos y obligan a ofrecer religión católica en la educación reglada
+@@@ erc-0215
+@t
+- Eliminar del ordenamiento jurídico cualquier tipo de acción o de discriminación positiva por motivos religiosos o de promoción por parte de las instituciones y servicios públicos de cualquier confesión o acción religiosa por cualquier medio. Crear una comisión parlamentaria para estudiar estas medidas, establecer mecanismos que aseguren su cumplimiento y, si procede, proponer nuevas medidas para dar cumplimiento a la aconfesionalidad del Estado.
+@@@ erc-0216
+@t
+- Cumplir con el derecho de abandonar la confesión propia (reconocido en el artículo 2 de la actual ley orgánica de libertad religiosa) sin ningún tipo de condicionamiento. En este sentido, el cumplimiento de este derecho incluye que su ejercicio abarque todas las instancias de esta confesión en que figure la persona que lo pide. Asimismo, se tendrá que garantizar el cumplimiento del artículo 16 de la ley orgánica de protección de datos. En este sentido, se velará por el cumplimiento del plazo establecido, así como por el bloqueo de los datos en los términos establecidos en la misma ley.
+@@@ erc-0217
+@t
+- Revisión de las inmatriculaciones realizadas por la Iglesia Católica y reversión de aquellas indebidas.
+@@@ erc-0218
+@t
+La coalición formada por PSOE y Unidas Podemos se comprometió a la elaboración de una auténtica ley de memoria histórica para hacer justicia y auténtica reparación hacia las víctimas del fascismo y la dictadura franquista. En mandatos pretéritos el Partido Socialista había dado por acabado este debate de manera definitiva a pesar de los avisos de Esquerra Republicana de que se había cerrado en falso. Quince años después nos daban la razón. No obstante, la propuesta que surgió del Consejo de Ministros fue muy pobre y totalmente insuficiente y se quedó, como suele ser habitual en aquello que proviene del PSOE, en lo más superficial y en lo más puramente simbólico. En este sentido, pues, desde el Grupo Republicano se intentó mejorar la norma durante el trámite parlamentario.
+
+En concreto, una vez acabada la negociación, se constató que el texto final:
+@@@ erc-0219
+@t
+- **Reconocía la ilegalidad del régimen franquista** y de los órganos que eran parte indisociable de él y, en consecuencia, la nulidad de las sentencias que promulgaron. Esta era una reivindicación histórica de nuestro partido que conseguimos que quedara fijada en el texto. A pesar de todo, quedaba por esclarecer qué consecuencia en términos de reparación comportaría este hecho.
+@@@ erc-0220
+@t
+- **Reconocía la persecución de las lenguas y culturas** gallega, vasca y catalana. Reivindicación también histórica de nuestro partido que, finalmente, se incorporaba.
+@@@ erc-0221
+@t
+- **No reconocía las responsabilidades directas del Estado en el expolio de bienes** ni hacía ninguna propuesta concreta de reparación. Aunque se reconocía a las víctimas, su derecho a denunciar y perseguir los delitos cometidos, y planteaba un reconocimiento general y el derecho a la reparación, no hacía ninguna propuesta concreta y dejaba al libre albedrío del Gobierno de turno el desarrollo de un reglamento y de las indemnizaciones que se determinaran. De hecho, el texto explicitaba que de la nulidad de las sentencias no se derivaba un reconocimiento de responsabilidad patrimonial por parte del Estado y/o cualquier administración. Desde Esquerra considerábamos fundamental que los bienes patrimoniales robados por un régimen que se declara ilegal pudieran ser reclamados ante la justicia así como que se estableciera un reglamento que reconociera la reparación que se deriva de la declaración de ilegalidad de las sentencias y mandatos promulgados por los órganos ilegalizados por ley.
+@@@ erc-0222
+@t
+- **No modificaba la Ley de Amnistía**. Este es el otro punto fundamental para Esquerra Republicana, y así lo hemos dicho desde el primer día y desde siempre. Solo hay una manera de impedir que la ley de Amnistía de 1977 pueda entorpecer las investigaciones por delitos y crímenes del franquismo: o bien modificando la propia Ley de Amnistía o bien el Código Penal. De otra manera, nos encontramos con que, por más leyes de memoria que se aprueben, hay familiares que continúan teniendo que recurrir a la jurisdicción internacional -el caso de la denominada Querella Argentina-.
+@@@ erc-0223
+@t
+Así pues, el Estado no ha cumplido con la responsabilidad de hacer efectivo el derecho de las víctimas y sus descendientes a la verdad, adoptando una actitud activa y directa en la localización de las personas desaparecidas (incluyendo los bebés robados). De la misma manera, tampoco se ha hecho efectiva la restitución por parte del Estado de los patrimonios, la documentación, el papel moneda ni el conjunto de bienes expoliados a personas e instituciones, ni se ha promovido su resarcimiento por parte de las empresas y los grupos empresariales que acumularon beneficios mediante el trabajo esclavo de miles y miles de ciudadanos antifranquistas condenados.
+
+El Estado ha blindado así el modelo de impunidad español, pactado durante la Transición española, en que deja impunes los casos de crímenes de lesa humanidad protagonizados por el franquismo, en contra de lo que establece la legalidad internacional.
+@@@ erc-0224
+@t
+La República Catalana tiene que ser un referente en el mundo de la memoria democrática, la defensa de los derechos humanos y la justicia universal. El modelo de impunidad español, a estas alturas, ha hecho imposible la condena de la dictadura franquista y el reconocimiento de las víctimas de la represión, hecho por el cual no se ha podido impartir justicia ni reparar los daños a los familiares de las víctimas del franquismo, como tampoco a entidades, partidos políticos, etc. La República tendrá que ser ejemplar en la recuperación de la memoria histórica y en la condena de los regímenes totalitarios, para reconocer a las víctimas de crímenes contra la humanidad, restablecer sus honores y reparar los daños a sus familiares.
+
+En el ámbito de memoria, los ejes son los siguientes:
+@@@ erc-0225
+@t
+1. **Verdad, justicia y reparación** como base de las políticas públicas de memoria, con el reconocimiento y la reparación de las víctimas de la represión y juzgando a los responsables de los crímenes cometidos.
+@@@ erc-0226
+@t
+2. **Exigir la asunción de responsabilidades por parte del Estado español** en la represión y una actitud de disculpa, revisión y resarcimiento por los crímenes cometidos por el franquismo.
+@@@ erc-0227
+@t
+3. **Memoria republicana de largo alcance** para la consolidación de una sociedad libre, justa y democrática.
+@@@ erc-0228
+@t
+4. **Promover la justicia universal** sobre los crímenes de lesa humanidad con la creación de una fiscalía de estado que impulse los procesos judiciales oportunos.
+@@@ erc-0229
+@t
+- Asunción por parte del Estado español de su responsabilidad por el colaboracionismo con las potencias del Eje, con la protección de jerarcas nazis y fascistas refugiados en el Estado español, cuya extradición se denegó. Pedir perdón por la actuación de la División Azul, incorporada al ejército alemán, durante la campaña rusa.
+@@@ erc-0230
+@t
+- Derogación de la ley de amnistía de 15 de octubre de 1977 y de la Ley orgánica 1/2014 de modificación de la Ley orgánica 6/1985 del Poder Judicial, relativa a la justicia universal, así como de sus consecuencias.
+@@@ erc-0231
+@t
+- Garantizar el cumplimiento de la Ley de Memoria Democrática aunque no sea la que nosotros habríamos querido. En este sentido, poner en marcha de forma urgente las comisiones de evaluación, para dar contenido a la norma y muy especialmente en aquello que tiene relación con las indemnizaciones, la devolución del patrimonio robado y similares, así como instar a la creación de la oficina de atención a la ciudadanía y de apoyo a las querellas que se puedan presentar.
+@q
+Garantizar el cumplimiento de la Ley de Memoria Democrática aunque no sea la que nosotros habríamos querido
+@@@ erc-0232
+@t
+- Llevar a cabo la anulación de las condenas impuestas por consejos de guerra sumarísimos franquistas, ahora que la Ley vigente considera nulas las sentencias e ilegal el régimen franquista, por haber sido dictadas sin ningún tipo de garantía procesal. En especial, pedir un reconocimiento oficial a la figura del Molt Honorable President de la Generalitat Lluís Companys i Jover.
+@q
+Llevar a cabo la anulación de las condenas impuestas por consejos de guerra sumarísimos franquistas, ahora que la Ley vigente considera nulas las sentencias e ilegal el régimen franquista
+@@@ erc-0233
+@t
+- Reclamar los derechos a la verdad y a la reparación de los bebés robados, con el apoyo económico adecuado. Que finalicen los trabajos parlamentarios de la ley sobre bebés robados que se ha estado tramitando durante toda la legislatura y que no ha salido adelante por la parálisis impuesta por el PSOE y su falta de voluntad política.
+@@@ erc-0234
+@t
+- Reclamar la finalización de los trabajos de auditoría de bienes expoliados a asociaciones, ateneos y entidades asimilables tal como marca la nueva ley vigente.
+@q
+Reclamar la finalización de los trabajos de auditoría de bienes expoliados a asociaciones, ateneos y entidades asimilables tal como marca la nueva ley vigente
+@@@ erc-0235
+@t
+- Reclamar las conclusiones de los grupos de trabajo constituidos a raíz de la aprobación de la nueva normativa estatal para que hagan las respectivas propuestas de reparación y resarcimiento con el fin de ponerlas en conocimiento de la ciudadanía. Asimismo para que las autoridades competentes pongan en marcha todos los mecanismos a su alcance para dar cumplimiento a las recomendaciones.
+@q
+Reclamar las conclusiones de los grupos de trabajo constituidos a raíz de la aprobación de la nueva normativa estatal para que hagan las respectivas propuestas de reparación y resarcimiento
+@@@ erc-0236
+@t
+- Reclamar financiación con el fin de asegurar el buen funcionamiento del banco de ADN de los desaparecidos de la Guerra Civil.
+@@@ erc-0237
+@t
+- Promover una política activa de exhumación de víctimas desaparecidas, identificación de cuerpos y búsqueda de nuevas posibles fosas, y dar plena autonomía y apoyo económico, a aquellas nacionalidades (autonomías) que estén ya trabajando estos temas
+@@@ erc-0238
+@t
+- Reivindicación de la justicia universal para juzgar los crímenes de derecho internacional.
+@@@ erc-0239
+@t
+- Transferencia a la Generalitat de la Comisaría de la Via Laietana y del resto de espacios que tienen un significado en la memoria represiva del régimen.
+@@@ erc-0240
+@t
+- Devolución a Cataluña, País Valenciano e Islas Baleares de la documentación de ciudadanos, instituciones y personas jurídicas, ya sea el Archivo Nacional como directamente a particulares, que todavía figuran en archivos públicos y privados relacionados con las víctimas de esta ley.
+@@@ erc-0241
+@t
+La ley de extranjería (LOEX), aprobada en el año 1985 es la causante del racismo institucional que se refleja en acciones discriminatorias como el acceso a derechos sociales: padrón, salud, trabajo, vivienda, educación y el ejercicio a la plena ciudadanía (el derecho a votar).
+
+La misma ley permite que las personas sean tratadas como mercancía de intercambio. Un ejemplo es que con el estallido de la crisis, las personas migradas fueron las primeras en sufrir el impacto de su efecto: perdieron el trabajo, la residencia que les había costado colas y mucho dinero, consecuencia de circuitos burocráticos deficientes. Las personas que se hipotecaron, tuvieron que volver a su país con una deuda inasumible y los que habían conseguido traer a su familia tuvieron que sufrir una nueva migración de vuelta.
+@@@ erc-0242
+@t
+También es la responsable de la desprotección y la vulneración jurídica de las personas que son encerradas en los centros de internamiento de extranjeros (CIE) y que obedece a la ley del Parlamento de la Unión Europea de la denominada Directiva de retorno (115/2008), más conocida en el contexto de los Derechos Humanos como “directiva de la vergüenza”. Esta directiva autoriza la privación de libertad de toda persona extranjera no comunitaria que se encuentre de manera irregular en el territorio europeo, por un periodo de hasta dieciocho meses (un año y medio), por el solo hecho de no tener papeles y no ser europeo de la Unión.
+
+Finalmente, esta ley pone en continua contraposición a la administración del Estado español como responsable de la gestión de los flujos migratorios con las administraciones autonómicas y las entidades sociales que acaban haciendo el trabajo de la gestión de las personas que están en una posición de continua vulnerabilidad porque así lo prevé la ley de extranjería.
+
+La injusta legislación de extranjería supone un freno a generar condiciones para una buena acogida y el impulso de políticas que favorezcan la cohesión social. Por ello una primera tarea imprescindible es la denuncia de todas las legislaciones discriminatorias, que nos afectan a toda la sociedad porque atentan contra los derechos humanos y suponen un freno a generar condiciones de acogida.
+@@@ erc-0243
+@t
+Los Países Catalanes son una sociedad diversa y esta realidad la asumimos como una riqueza. Por ello tenemos que denunciar toda legislación o formas de discriminación que supongan una vulneración de los derechos humanos que supone también un freno a la cohesión social. Este programa da continuidad a la tarea hecha en las últimas legislaturas para favorecer la igualdad de oportunidades, la cohesión social, el combate al racismo y para garantizar la no discriminación.
+@@@ erc-0244
+@t
+La República Catalana se constituirá como una sociedad diversa, garantizando los mismos derechos y oportunidades para todo el mundo, promoviendo la interculturalidad y el plurilingüismo como riqueza del país y configurando una sociedad cohesionada, inclusiva, solidaria y antirracista, de acuerdo con los valores republicanos y los derechos humanos. Una república laica, con libertad de creencias y convicciones, donde las actitudes discriminatorias no tengan cabida y donde la diversidad sea vivida y entendida como una riqueza.
+@@@ erc-0245
+@t
+1. **Una República en la que serán nacionales todas las personas** que habiten en Cataluña en el momento fundacional y que tengan la voluntad de adquirir la nacionalidad catalana, así como la ciudadanía del resto de los Países Catalanes que lo solicite.
+@@@ erc-0246
+@t
+2. **Una sociedad diversa e intercultural** para vivir juntos los que somos diferentes, desarrollando una cultura cívica común basada en los valores de la democracia, la libertad y los derechos humanos.
+@@@ erc-0247
+@t
+3. **Una República laica, con libertad de creencias y convicciones**, que garantice la libre práctica de las creencias y el pluralismo religioso partiendo del principio de laicidad del espacio público.
+@@@ erc-0248
+@t
+4. **Itinerario de acogida, de acomodación y de acceso a la ciudadanía**, con un diseño que marque que el pasado nunca pueda hipotecar el futuro y que el esfuerzo se valore como contrato con el país de acogida.
+@@@ erc-0249
+@t
+5. **Regulación de los flujos migratorios** desde una perspectiva real y objetiva de las causas de las migraciones para la buena gestión de las entradas y salidas.
+@@@ erc-0250
+@t
+6. **Una República comprometida con el derecho de asilo** y la protección internacional de las personas perseguidas por razón de etnia, lengua, opinión política, creencia o cualquier otra vulneración de los derechos humanos.
+@@@ erc-0251
+@t
+Es urgente un cambio radical en el enfoque y la orientación de la política en materia de migración y asilo para que se habiliten vías seguras adoptando medidas como:
+@@@ erc-0252
+@t
+- Reconocer el derecho al voto activo y pasivo a toda la ciudadanía, inherente a la persona y, en todo caso, vinculado a la residencia reconocida mediante el empadronamiento.
+@@@ erc-0253
+@t
+- Derogar la ley de extranjería y promover la ley de movilidad humana que garantice el trato digno para todas las personas mediante vías legales y seguras, que permita la obtención de la nacionalidad por residencia con un máximo real de cinco años y que flexibilice la concesión de permisos de residencia. De lo contrario no se respetan los derechos humanos y repercute negativamente en la cohesión social de nuestro país.
+@q
+que permita la obtención de la nacionalidad por residencia con un máximo real de cinco años
+@q
+Derogar la ley de extranjería y promover la ley de movilidad humana que garantice el trato digno para todas las personas mediante vías legales y seguras
+@@@ erc-0254
+@t
+- Hasta que no se apruebe la ley de movilidad humana, modificación del Reglamento de la ley de extranjería con el objetivo de facilitar las oportunidades, en todos los sentidos y, consecuentemente, mejorar la inserción social y laboral de los jóvenes migrados solos atendidos por el sistema de protección.
+@q
+mejorar la inserción social y laboral de los jóvenes migrados solos atendidos por el sistema de protección
+@@@ erc-0255
+@t
+- Poner fin a la irregularidad sobrevenida, con más flexibilización de los criterios para la renovación de las autorizaciones de residencia y trabajo.
+@@@ erc-0256
+@t
+- Ratificación del Protocolo adicional núm. 16 al Convenio Europeo de Derechos Humanos, en vigor desde el 1 de agosto de 2018. El protocolo, ratificado por muchos estados europeos, entre ellos Francia, comporta una ampliación de las facultades consultivas del Tribunal Europeo de Derechos Humanos. De esta forma se permitiría que los más altos tribunales estatales puedan solicitar a este tribunal, con sede en Estrasburgo, opiniones consultivas y el asesoramiento oportuno antes de pronunciarse sobre un tema en concreto que pueda dar pie a interpretaciones conflictivas con el Convenio Europeo de Derechos Humanos.
+@@@ erc-0257
+@t
+- Establecer vías legales y seguras de entrada en el Estado español, para garantizar el acceso a la libre circulación y al derecho de asilo a las personas desplazadas forzosamente, ante las vulneraciones en el acceso al asilo y la protección internacional.
+@@@ erc-0258
+@t
+- Poner fin a la práctica ilegal de las devoluciones en caliente. Hay que eliminar el mecanismo específico de devoluciones y expulsiones en Ceuta y Melilla por ser discriminatorio en relación con el resto de población y por falta de garantías jurídicas básicas de todo procedimiento.
+@q
+Poner fin a la práctica ilegal de las devoluciones en caliente. Hay que eliminar el mecanismo específico de devoluciones y expulsiones en Ceuta y Melilla
+@@@ erc-0259
+@t
+- Poner fin a las detenciones arbitrarias y a las operaciones de expulsión colectiva, en particular las efectuadas en las ciudades autónomas españolas de Ceuta y Melilla, derogando para ello la Disposición adicional décima de la Ley orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en el Estado español y su integración social, y la Disposición final primera.
+@q
+derogando para ello la Disposición adicional décima de la Ley orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en el Estado español y su integración social
+@q
+Poner fin a las detenciones arbitrarias y a las operaciones de expulsión colectiva, en particular las efectuadas en las ciudades autónomas españolas de Ceuta y Melilla
+@@@ erc-0260
+@t
+- Agilizar los trámites para cumplir el derecho a vivir en familia para conseguir la reagrupación familiar de las personas migradas.
+@@@ erc-0261
+@t
+- Aumentar considerablemente los visados humanitarios y de reasentamiento que permitan llegar a las personas refugiadas de manera segura.
+@@@ erc-0262
+@t
+- Definir una política clara de actuación ante las embarcaciones que se encuentran en peligro en alta mar de acuerdo con el Derecho Internacional de los Derechos Humanos, según el cual los estados tienen la obligación de “prestar auxilio a cualquier persona que se encuentre en peligro, independientemente de la nacionalidad o estatus o las circunstancias en que fueron encontradas”.
+@@@ erc-0263
+@t
+- Poner fin a los acuerdos de externalización de fronteras (Marruecos, Mauritania, Mali, Senegal) que tienen como consecuencia la falta de garantías sobre el cumplimiento de las obligaciones en materia de derechos humanos.
+@@@ erc-0264
+@t
+- La creación de mecanismos efectivos de control y rendición de cuentas para garantizar la protección e integridad física y moral de las personas migrantes que cruzan o tratan de atravesar la frontera.
+@@@ erc-0265
+@t
+- Reformar el artículo 35 de la LO 4/2000 para que prevalezca la protección de las y los menores que llegan al Estado español sin la compañía de una persona adulta en lugar de la devolución a su país de procedencia.
+@q
+para que prevalezca la protección de las y los menores que llegan al Estado español sin la compañía de una persona adulta en lugar de la devolución a su país de procedencia
+@q
+Reformar el artículo 35 de la LO 4/2000 para que prevalezca la protección de las y los menores que llegan al Estado español sin la compañía de una persona adulta
+@@@ erc-0266
+@t
+- Garantizar urgentemente la reforma del procedimiento de determinación de la edad, incorporando los Dictámenes del Comité de los Derechos del Niño y la jurisprudencia del Tribunal Supremo, de manera que impere el principio de protección del menor.
+@@@ erc-0267
+@t
+- Garantizar el principio de la presunción de minoría cuando existan dudas fundadas después de la práctica de las pruebas pertinentes. En el caso de que la persona menor de edad cuente con documentación del país de origen, esta documentación tiene que ser suficiente para la determinación de la edad.
+@@@ erc-0268
+@t
+- Incluir en el Anteproyecto de Ley por el que se regula el Procedimiento de Evaluación de la Edad sistemas unificados a nivel estatal de determinación de la edad, priorizando procedimientos que garanticen los derechos de los niños y las niñas, evitando procesos invasivos. Procedimientos que incorporen la participación de diferentes profesionales, como trabajadores sociales, pediatras, psicólogos, psiquiatras, pedagogos, intérpretes y/o mediadores culturales, médicos forenses y abogados, teniendo en consideración todos los aspectos madurativos del menor y no únicamente su desarrollo físico.
+@@@ erc-0269
+@t
+- Reforzar los recursos de apoyo psicológico a menores con necesidades, especialmente víctimas de trata, garantizando su atención en todos los casos (aun en aquellas situaciones en las que pueda haber dificultades con su documentación: sin tarjeta sanitaria, sin documentación identificativa, apátridas…).
+@@@ erc-0270
+@t
+- Garantizar que el procedimiento de asilo y el sistema de acogida estén adaptados a la infancia y contemplen el cumplimiento de sus derechos, en particular su derecho a ser escuchada, informada de manera adaptada y a que su interés superior sea priorizado en todas las decisiones que la afecten.
+@@@ erc-0271
+@t
+- Dar continuidad al Plan de respuesta ante crisis migratorias para menores de edad migrantes 2022-2023 con el reparto de menores de edad bajo el enfoque de derechos de infancia, con atención al respeto del interés superior del menor de edad y el derecho a ser escuchado; y la implementación del sistema de información común integrado previsto en el “Modelo de gestión de contingencias migratorias para la infancia y adolescencia no acompañada”.
+@q
+Dar continuidad al Plan de respuesta ante crisis migratorias para menores de edad migrantes 2022-2023 con el reparto de menores de edad bajo el enfoque de derechos de infancia
+@@@ erc-0272
+@t
+- Aprobar la Ley integral contra la Trata, en línea con los estándares internacionales en la materia (CEDAW, Directiva Europea), con un enfoque transversal de derechos de la infancia y de género.
+@@@ erc-0273
+@t
+El Comité para la Eliminación de la Discriminación contra la Mujer (CEDAW) publicó en mayo de 2023 las Observaciones finales sobre el noveno informe periódico del Estado español. En relación con la situación de las mujeres migrantes destaca los avances normativos, pero manifiesta su preocupación por la limitada efectividad y la falta de evaluación de impacto de estas leyes, especialmente en el acceso al aborto, las garantías para mujeres refugiadas y migrantes, y el acceso a la justicia. Señala también la falta de aplicación efectiva del principio de interseccionalidad para garantizar la igualdad de género a las mujeres víctimas de discriminación interseccional.
+@@@ erc-0274
+@t
+- Implementar las recomendaciones de la CEDAW tratando de transversalizar la perspectiva de género en el documento para visibilizar y reforzar el reconocimiento de derechos de las mujeres migrantes.
+@@@ erc-0275
+@t
+- Garantizar el derecho de asilo a las personas refugiadas descentralizando el sistema de acogida y creando un fondo de acogida para financiarlo.
+@@@ erc-0276
+@t
+- Garantizar el acceso a protección internacional en su dimensión exterior con medidas como la aplicación del artículo 38 de la Ley de Asilo en embajadas y consulados, flexibilizar los requisitos de reagrupación familiar, eliminar los visados de tránsito para las personas originarias de países en conflicto con una alta tasa de reconocimiento y la expedición de visados humanitarios a personas susceptibles de recibir protección internacional, entre otras.
+@@@ erc-0277
+@t
+- Dictar el reglamento de desarrollo de la Ley 12/2009 reguladora del derecho de asilo y de la protección subsidiaria de manera que se desplieguen efectivamente los mecanismos para garantizar los derechos adquiridos por la normativa comunitaria.
+@@@ erc-0278
+@t
+- Garantizar el acceso al procedimiento de protección internacional, al estudio individualizado de cada solicitud y al cumplimiento de las garantías debidas y al principio de no devolución.
+@@@ erc-0279
+@t
+- Aplicar cambios en la práctica administrativa, especialmente de la Oficina de Asilo y Refugio (OAR), así como de las embajadas y consulados, para que de manera proactiva desplieguen y cumplan sus obligaciones en materia de protección internacional de los solicitantes en el exterior.
+@@@ erc-0280
+@t
+- Dedicar todos los recursos económicos y humanos necesarios para mejorar las instalaciones y las condiciones de estancia de las personas solicitantes de protección internacional que presentan una solicitud de asilo en frontera y asegurar que reciben información, asistencia jurídica y de intérprete de calidad para garantizar los principios de seguridad jurídica, de igualdad ante la ley y de equidad.
+@@@ erc-0281
+@t
+- Mantener los CREADE (Centros de Recepción, Atención y Derivación), puestos en marcha en respuesta a la emergencia en Ucrania como espacios de registro, documentación y acceso al procedimiento, como una estructura fija del sistema de asilo.
+@@@ erc-0282
+@t
+- Aumentar las plazas disponibles para el reasentamiento, establecer una mayor coordinación con Comunidades Autónomas y Entes locales, así como con el Tercer Sector, en la acogida de personas reasentadas, y de aquellas que accedan a protección internacional por otras vías.
+@@@ erc-0283
+@t
+- Crear un protocolo de detección de situaciones de vulnerabilidad que garantice las medidas necesarias para asegurar tanto la asesoría jurídica como el acompañamiento médico, psicológico y social desde el inicio del procedimiento y a lo largo de todas sus fases.
+@@@ erc-0284
+@t
+- Reformar el Reglamento de reconocimiento del estatuto de apátrida para que cubra las necesidades de protección de las personas solicitantes del estatuto de apátrida desde una perspectiva de derechos humanos.
+@@@ erc-0285
+@t
+- Reforzar las condiciones de acogida que tengan en cuenta las cuestiones de género y elaboren medidas sólidas de prevención y respuesta a la violencia sexual y de género en el propio sistema de acogida, tal y como indican las Recomendaciones del Comité de las Naciones Unidas sobre la Eliminación de Todas las Formas de Discriminación contra las Mujeres de 2023. Adoptar directrices y capacitar adecuadamente a las y los profesionales del sistema de asilo sobre la persecución de mujeres por motivos de género para garantizar procedimientos fronterizos efectivos y acelerados y la evaluación adecuada de las solicitudes de asilo. Adoptar y aplicar procedimientos operativos estándar y mecanismos de remisión al desembarcar para atender las necesidades específicas de las mujeres que llegan irregularmente por mar. Exigir los medios para promover la seguridad jurídica en los procedimientos administrativos de solicitud de protección internacional y subsanar la brecha de implementación de la normativa de asilo. Se tiene que velar por el cumplimiento de la función notarial consular con la finalidad de que las personas en necesidad de protección internacional tengan acceso a un recurso efectivo.
+@@@ erc-0286
+@t
+Ante la sistemática violación de los derechos humanos recogidos en el derecho internacional:
+@@@ erc-0287
+@t
+- Garantizar los derechos políticos y civiles de las personas migradas. Hay que defender y proteger las libertades individuales, como por ejemplo el derecho de movilización, de disponer del propio cuerpo, a la libertad de expresión, a no ser juzgado fuera de un proceso regular, entre otros. También la participación en el gobierno de la sociedad, en la participación en lugares de toma de decisiones, como el derecho a votar y ser votado, porque este derecho forma parte indisociable del conjunto de derechos civiles y políticos, tal como los define el Pacto Internacional de Derechos Civiles y Políticos de 1966. En una sociedad democrática, el derecho al voto es una herramienta imprescindible de diálogo y participación, que tiene que acompañar cualquier proceso de inclusión social.
+@@@ erc-0288
+@t
+- Cierre de los Centros de Internamiento de Extranjeros (CIE). Los Centros de internamiento de extranjeros son contrarios a los principios de no discriminación e igualdad de trato ante la ley. Las medidas privativas de libertad tienen que quedar restringidas a los supuestos previstos en el Código penal.
+@q
+Cierre de los Centros de Internamiento de Extranjeros (CIE)
+@@@ erc-0289
+@t
+- La búsqueda de la verdad, la justicia y la reparación de las víctimas de la masacre de Melilla, del 24/06/2022. Se tienen que abrir mecanismos de búsqueda independientes de las personas desaparecidas, y efectivos que cumplan con la obligación del Estado español de perseguir los crímenes internacionales, especialmente aquellos perpetrados por sus propios agentes en contra de personas negras y racializadas; también hay que poner a disposición inmediata de las familias todos los mecanismos necesarios para la búsqueda de las personas desaparecidas, así como para la identificación y recuperación de los restos de las víctimas mortales.
+@@@ erc-0290
+@t
+- Ratificar la Convención Internacional sobre la protección de los Derechos de todos los Trabajadores Migrantes y sus familias.
+@@@ erc-0291
+@t
+- Defender en las negociaciones del Pacto Europeo de Migración y Asilo la apuesta por el pleno respeto de los derechos humanos en todos los mecanismos contemplados.
+@@@ erc-0292
+@t
+- Dar apoyo al codesarrollo como vía para potenciar y reconocer la tarea de las personas migrantes en su triple dimensión: como agentes de desarrollo con sus pueblos de origen, como agentes de vigilancia que les permita velar por los derechos humanos en los países del proceso de tránsito y como agentes que promuevan la interacción social para favorecer una buena acogida y favorezca la cohesión en los países de destino como es Cataluña, el País Valenciano y las Islas Baleares.
+@@@ erc-0293
+@t
+- Derogar la ley mordaza. Introducir la prohibición expresa del uso de perfiles raciales en la Ley orgánica 4/2015, de 30 de marzo de protección de la seguridad ciudadana, en la Ley de Igualdad de Trato y No Discriminación y en cualquier normativa relacionada, adoptando y aplicando todas las medidas necesarias para eliminar la utilización de perfiles raciales o étnicos por parte de las Fuerzas y Cuerpos de Seguridad del Estado.
+@q
+Derogar la ley mordaza. Introducir la prohibición expresa del uso de perfiles raciales
+@@@ erc-0294
+@t
+- Fortalecer los mecanismos de control y vigilancia de las actuaciones policiales, garantizando la investigación y enjuiciamiento de las posibles vulneraciones de derechos que puedan producirse, respetando los principios de verdad, justicia y reparación de las víctimas y sus familiares.
+@@@ erc-0295
+@t
+- Establecer un organismo independiente de supervisión de las actuaciones policiales, con facultad para recibir quejas y tramitarlas.
+@@@ erc-0296
+@t
+- Incorporar la materia de interculturalidad a la formación profesional y curricular de las Fuerzas y Cuerpos de Seguridad del Estado.
+@@@ erc-0297
+@t
+- Nuevas vías de regularización para personas migrantes, porque la realidad de las personas extranjeras es diversa, pero las opciones para regularizarse pasan, casi en exclusiva, por un contrato de trabajo, sin tener en cuenta otros criterios. Al no tener alternativas de regularización, su situación de vulnerabilidad social empeora.
+@@@ erc-0298
+@t
+- Regularizar a las personas en situación administrativa irregular, incluidas las personas inexpulsables, en base a la Iniciativa Legislativa Popular llevada a cabo por el movimiento ¡Regularización Ya!, conformado por colectivos y organizaciones de personas migrantes y antirracistas, que después de meses de intensa movilización social, entregó más de 700.000 firmas para registrar una ILP para proponer la aprobación de un proceso de regularización extraordinaria que reconozca plenos derechos a las aproximadamente 500.000 personas que se estima se encuentran en situación administrativa irregular en todo el Estado español.
+@q
+Regularizar a las personas en situación administrativa irregular, incluidas las personas inexpulsables, en base a la Iniciativa Legislativa Popular llevada a cabo por el movimiento ¡Regularización Ya!
+@@@ erc-0299
+@t
+- Agilizar los procedimientos para la obtención de las autorizaciones de trabajo y residencia.
+@@@ erc-0300
+@t
+- Adopción de todas las medidas necesarias para garantizar que se cumple con la legislación que reconoce el derecho a empadronarse a cualquier persona, independientemente de las características de su domicilio y de su situación administrativa.
+@@@ erc-0301
+@t
+- Modificación de las instrucciones de la Resolución de la Presidencia del Instituto Nacional de Estadística y de la Dirección General de Cooperación Autonómica y Local, por la que se dictan instrucciones técnicas a los ayuntamientos sobre la gestión del Padrón municipal, que actualmente obliga a disponer de permiso de residencia o visado a las personas extranjeras con residencia efectiva en las ciudades autónomas de Ceuta y Melilla para solicitar el empadronamiento.
+@@@ erc-0302
+@t
+- Eliminación de la obligatoriedad de renovar el empadronamiento cada dos años para las personas extranjeras.
+@@@ erc-0303
+@t
+- Implementación de protocolos que garanticen la no utilización de los datos del padrón con finalidades de control de la inmigración y de aplicación de las leyes de extranjería.
+@@@ erc-0304
+@t
+- Reconocer el derecho al voto activo y pasivo a toda la ciudadanía, y que sea inherente a la persona y, en todo caso, vinculado a la residencia reconocida mediante el empadronamiento y no esté ligado a la nacionalidad.
+@@@ erc-0305
+@t
+- Modificar la legislación vigente, entre otras el artículo 13 de la Constitución, para garantizar la participación de las personas migrantes en la vida pública, eliminando la reciprocidad e inscripción electoral.
+@@@ erc-0306
+@t
+- Adoptar medidas para garantizar la representatividad en las instituciones públicas de las personas migrantes.
+@@@ erc-0307
+@t
+- Elaborar una ley contra el racismo y la xenofobia que tenga como objetivo ilegalizar las prácticas discriminatorias por razón de origen y creencia.
+@@@ erc-0308
+@t
+- Crear de manera urgente la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, encargada de proteger y promover la igualdad de trato y no discriminación de las personas por razón de las causas y en los ámbitos competencia del Estado previstos en la norma legal, tanto en el sector público como en el privado.
+@@@ erc-0309
+@t
+- Reformar el actual Consejo para la Eliminación de la Discriminación Racial o Étnica a fin de que pase a ser un órgano independiente, con competencias propias y dotado de un presupuesto adecuado.
+@@@ erc-0310
+@t
+- Habilitar recursos que garanticen la atención y asistencia integral a las víctimas de discriminación.
+@@@ erc-0311
+@t
+- Mejorar la recogida de datos estadísticos sobre delitos de odio, de manera que permitan dibujar una imagen fiel de la dimensión del fenómeno.
+@@@ erc-0312
+@t
+- Reforzar un discurso público con base empírica utilizando datos contrastados, contextualizados y no tergiversados sobre la realidad migratoria.
+@@@ erc-0313
+@t
+- Desarrollar planes de formación específicos en materia de igualdad de trato, no discriminación, diversidad cultural y enfoque de defensa de los derechos humanos, para las personas trabajadoras de las administraciones públicas.
+@@@ erc-0314
+@t
+- Realizar campañas de sensibilización para favorecer la contratación y creación de oportunidades para la población migrada, aumentando el apoyo institucional en la mediación laboral con empresas.
+@@@ erc-0315
+@t
+- Elaborar e implementar en los centros educativos planes de diversidad, políticas de discriminación positiva y medidas respetuosas con los condicionantes religiosos y culturales del alumnado, para construir una comunidad educativa diversa.
+@@@ erc-0316
+@t
+- Adoptar medidas efectivas contra la discriminación racial en el ámbito de la vivienda, entre ellas la intervención de las administraciones públicas para velar por prácticas no discriminatorias entre las empresas inmobiliarias y arrendatarios y la realización de campañas públicas de sensibilización para fomentar el alquiler de viviendas sin discriminación.
+@@@ erc-0317
+@t
+- Con la finalidad de reducir la brecha digital y sus consecuencias como barrera para conseguir la igualdad de trato y el acceso a derechos, diseñar procedimientos alternativos a los medios telemáticos de las administraciones públicas para la atención directa de las personas.
+@@@ erc-0318
+@t
+- Realizar las reformas legislativas necesarias para garantizar el acceso a la tutela judicial efectiva de todas las personas con independencia de su situación administrativa, garantizando que las personas extranjeras en situación administrativa irregular que son presuntas víctimas de un delito puedan formular denuncia, sin que se les derive por esta causa la incoación de un procedimiento de expulsión del territorio nacional, equiparando el caso a la normativa sobre violencia de género y trata; introduciendo o reforzando las leyes que conceden la suspensión de la orden de deportación durante el proceso penal; y otorgando autorizaciones de residencia temporal para garantizar la participación de las personas en situación administrativa irregular en el proceso penal relacionado con su caso.
+@@@ erc-0319
+@t
+- Reconocer autorizaciones especiales para las víctimas de delitos que se encuentran en situación administrativa irregular, fundamentadas ante todo en la lógica de la protección.
+@@@ erc-0320
+@t
+- Mejorar la ley de jurisdicción social para promover la aplicación de procedimientos de denuncia segura en el ámbito laboral y facilitar a las personas cuyos derechos de residencia dependen de su relación con el empleador, cónyuge o familiar abusivo, la solicitud de una autorización de residencia autónoma, o la posibilidad de obtener un estatus migratorio regular después de salir de la situación de abuso.
+@@@ erc-0321
+@t
+- Establecer “cortafuegos” formales, como mecanismos de denuncia segura, que impidan que se compartan los datos personales de personas en situación administrativa irregular con finalidades de control de la inmigración y de aplicación de las leyes de extranjería.
+@@@ erc-0322
+@t
+- Aprobar el Proyecto de Ley orgánica contra la trata y explotación de seres humanos, reforzando el enfoque de prevención y protección contra la trata, continuando con la estrecha colaboración con la sociedad civil. Fortalecer las políticas públicas para combatir la trata de personas y la explotación sexual, particularmente en términos de procedimientos de identificación de víctimas y simplificación de los procedimientos de acceso a la justicia, reforzando los recursos de apoyo a las mujeres víctimas de trata.
+@@@ erc-0323
+@t
+- Garantizar mecanismos de denuncia segura para las personas en situación de irregularidad administrativa que son víctimas de abusos y explotación laboral.
+@@@ erc-0324
+@t
+- Avanzar en la plena equiparación de derechos laborales de las trabajadoras de hogar y cuidados.
+@@@ erc-0325
+@t
+- Fomentar la diversidad en el entorno laboral mediante la contratación de personas migradas, habilitando puestos de trabajo que eliminen de sus requisitos la obligación de la nacionalidad y se implementen protocolos de contratación inclusiva.
+@@@ erc-0326
+@t
+- Elaborar y adoptar planes de diversidad en todas las áreas de las diferentes administraciones públicas.
+@@@ erc-0327
+@t
+- Aumentar las convocatorias, y facilitar su acceso, para la acreditación de las competencias profesionales adquiridas a través de la experiencia laboral o de vías no formales de formación.
+@@@ erc-0328
+@t
+- Facilitar las homologaciones de títulos superiores que permitan la inserción laboral en trabajos cualificados, flexibilizando la documentación requerida, difícil de conseguir en el país de origen, y reduciendo el plazo de respuesta de las solicitudes y el importe de las tasas.
+@@@ erc-0329
+@t
+- Prevenir y combatir la trata de mujeres migrantes que se convierten en víctimas del trabajo forzoso, asegurando también la aplicación del principio de no devolución para garantizar la protección contra la violencia de género. Mantener y potenciar los esfuerzos para erradicar las desigualdades salariales, en particular en lo que se refiere a las trabajadoras temporales y las trabajadoras migrantes y garantizar el acceso a la seguridad social de todas las mujeres, mediante la aplicación efectiva del Real decreto legislativo 2/2023.
+@@@ erc-0330
+@t
+- Garantizar el reconocimiento de la situación específica de las mujeres migrantes y refugiadas y en el sector agrícola.
+@@@ erc-0331
+@t
+- Desarrollar las medidas contempladas en el Art. 6 de la Ley 12/2023, de 24 de mayo por el derecho a la vivienda, relativo al Principio de igualdad y no discriminación en la vivienda.
+@q
+Desarrollar las medidas contempladas en el Art. 6 de la Ley 12/2023, de 24 de mayo por el derecho a la vivienda
+@@@ erc-0332
+@t
+- Adoptar medidas para garantizar el acceso a la vivienda a las personas en situación de vulnerabilidad y dotar de alternativas residenciales para las personas residentes en asentamientos informales, promoviendo su realojamiento y soluciones residenciales temporales para aquellas que solo lo hacen durante las campañas agrícolas.
+@@@ erc-0333
+@t
+- Elaborar e implementar planes de choque contra la pobreza energética y las viviendas precarias, inhabitables e insalubres.
+@@@ erc-0334
+@t
+- Aprobar una estrategia estatal de erradicación de asentamientos de chabolismo e infravivienda 2030 que garantice el pleno respeto de las garantías legales y los derechos fundamentales de las personas residentes, y asegure una alternativa residencial digna y adecuada.
+@@@ erc-0335
+@t
+- Modificar el Real decreto-ley 7/2018 para vincular el derecho a la atención sanitaria con cargo a fondos públicos a la residencia efectiva en el Estado español, sin atender a un tiempo mínimo de estancia, ni vincular su prueba exclusivamente al empadronamiento, y eliminando la exigencia de una residencia mínima de 90 días, así como los requisitos para probar la no exportación del derecho y la no existencia de un tercero obligado al pago.
+@q
+vincular el derecho a la atención sanitaria con cargo a fondos públicos a la residencia efectiva en el Estado español, sin atender a un tiempo mínimo de estancia, ni vincular su prueba exclusivamente al empadronamiento
+@@@ erc-0336
+@t
+- Financiación estatal y reconocimiento del derecho a la atención sanitaria gratuita a las personas mayores – padres, madres, abuelos y abuelas – que han llegado al Estado español fruto de un proceso legal de reagrupación familiar.
+@q
+reconocimiento del derecho a la atención sanitaria gratuita a las personas mayores – padres, madres, abuelos y abuelas – que han llegado al Estado español fruto de un proceso legal de reagrupación familiar
+@@@ erc-0337
+@t
+- Garantizar la aplicación efectiva y generalizada de la legislación sobre el aborto (Ley orgánica 1/2023) a través de un aumento de los servicios a nivel local, preservando el acceso universal a la atención, con especial atención a las mujeres en situaciones desfavorecidas, especialmente mujeres inmigrantes en situación administrativa irregular.
+@q
+preservando el acceso universal a la atención, con especial atención a las mujeres en situaciones desfavorecidas, especialmente mujeres inmigrantes en situación administrativa irregular
+@q
+Garantizar la aplicación efectiva y generalizada de la legislación sobre el aborto (Ley orgánica 1/2023) a través de un aumento de los servicios a nivel local, preservando el acceso universal a la atención
+@@@ erc-0338
+@t
+- Formar al personal de los centros de salud y hospitales en diversidad y no discriminación y dotar a los centros de salud y hospitales de servicio de acompañamiento y/o interpretación.
+@@@ erc-0339
+@t
+Vivimos en una sociedad patriarcal que limita los derechos de las mujeres y que es la raíz de las discriminaciones y las desigualdades de género que sufrimos. Discriminaciones en el ámbito laboral, brecha salarial, pobreza de tiempo, sobrecarga de las tareas de los cuidados, vulneración de los derechos sexuales y reproductivos, presión estética, cultura de la violación y violencias machistas son algunas de las consecuencias con más impacto de esta cultura patriarcal, machista y homófoba de la cual el Estado español no está exento.
+@@@ erc-0340
+@t
+Ya en época republicana, en los años 30, se hicieron grandes avances en derechos feministas: las mujeres llegaron a los parlamentos, accedieron a cargos públicos (como las notarías), conquistaron el derecho al voto, se prohibieron los despidos por embarazo, se aprobó el seguro obligatorio de maternidad. De manera especialmente destacada, el 25 de diciembre de 1936, el Parlamento de Cataluña aprobó el aborto libre durante las primeras 12 semanas del embarazo. Sin embargo, con la victoria del bando fascista, liderado por Francisco Franco, y durante los cuarenta y dos años que duró la represión del régimen franquista, se derogaron todas estas conquistas y las mujeres desaparecieron de la vida política y social para quedar sometidas a la vida doméstica bajo la autoridad masculina. Se prohibió el divorcio, la anticoncepción, el aborto y se recuperó la educación segregada por sexos, donde las mujeres eran preparadas para ejercer el rol de cuidados del hogar.
+@@@ erc-0341
+@t
+A pesar del fin del régimen franquista y el comienzo de una transición que prometía revertir todos los retrocesos sociales sufridos, la reconquista de los derechos y la consecución de nuevos derechos feministas se ha encontrado con un Estado heredero de la cultura heteropatriarcal, machista y homófoba que ha obstruido y dificultado cada avance hacia la igualdad de género y hacia una sociedad libre de violencias machistas. No fue hasta 2004 cuando se aprobó la primera ley contra la violencia de género o hasta 2007 la primera ley de igualdad. Leyes que se toparon con la negativa de la derecha y el boicot del poder judicial.
+@@@ erc-0342
+@t
+Una evidencia reciente de esta herencia machista es la contrarreforma a la "Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual”, conocida popularmente como la “ley del sí es sí”. Bajo el amparo de un terror sexual sobre la liberación de agresores sexuales y rebajas de condenas, el PSOE cedió a las presiones de la derecha y la extrema derecha para, a la hora de juzgar violaciones y agresiones sexuales, recuperar como criterio determinante la resistencia y la reacción de la víctima. De esta manera, el consentimiento de las víctimas ha vuelto a quedar en segundo plano y los juicios se vuelven a centrar en la capacidad de la víctima de demostrar que ha sufrido violencia.
+
+Esquerra Republicana no cede a chantajes de la derecha más reaccionaria, los derechos de las mujeres no están a debate, solo pueden avanzar. Lo estamos demostrando y, desde los Departamentos de la Generalitat de Catalunya, hemos mejorado, profundizado y conquistado nuevos derechos feministas. Un claro ejemplo, hemos logrado un derecho largamente reivindicado en Cataluña: que las mujeres, vivan donde vivan, puedan ejercer con equidad territorial su derecho a escoger el método farmacológico o quirúrgico en la interrupción voluntaria del embarazo. Es decir, una mujer de l’Alt Pirineu i l’Aran, ya no tendrá que desplazarse a Lleida para interrumpir su embarazo.
+@@@ erc-0343
+@t
+Allí donde Esquerra Republicana está presente, lo está también el feminismo; en el País Valenciano hemos pedido la gratuidad de los productos para la menstruación mediante una Iniciativa Legislativa Popular, que todavía no ha podido ser debatida en las Corts por falta de voluntad política de PSPV, Compromís y Podem
+
+Mientras tanto, la lucha feminista de Esquerra Republicana en el Congreso de los Diputados en Madrid no descansa. Blindamos el modelo catalán de abordaje de las violencias machistas y las políticas públicas de género para evitar que el Estado imponga su visión obsoleta, damos voz a las reivindicaciones feministas e interpelamos a los gobiernos españoles sobre sus carencias y discriminaciones. Ante una vulneración de derechos de las mujeres, Esquerra Republicana no se queda callada. Y luchamos por mejorar los derechos de las mujeres en todos los ámbitos en los que el marco constitucional actual solo deja legislar al Estado. Como por ejemplo, el Código Penal, donde conseguimos la criminalización de la persecución y el acoso a todas las y los profesionales que trabajan en las clínicas abortivas. Porque no solo defendemos nuestros derechos, sino que también luchamos por proteger a quien hace posible su ejercicio.
+@@@ erc-0344
+@t
+En unos momentos en que los derechos de las mujeres están amenazados por esta derecha más reaccionaria, Cataluña será refugio y punta de lanza de los derechos de las mujeres. Esquerra Republicana apuesta por la transformación feminista poniendo los derechos de las mujeres en el centro y combatiendo todo tipo de desigualdades, violencias y discriminaciones, con políticas que blindan derechos y que devienen un verdadero freno a los posicionamientos fascistas.
+@@@ erc-0345
+@t
+Los feminismos son sinónimo de garantía de derechos humanos, a la vez que son un embate a las desigualdades y las injusticias, y asientan dos de los principales valores de la democracia: la igualdad y la libertad. Por este motivo, solo una República feminista puede garantizar una sociedad de mujeres y hombres libres, sin discriminaciones, desigualdades ni violencias machistas, LGBTIfóbicas o racistas. Para hacerlo efectivo, es imprescindible impulsar cambios estructurales que permitan avanzar hacia la justicia de género y que pongan la vida en el centro de las políticas públicas.
+
+En feminismos, los ejes son:
+@@@ erc-0346
+@t
+1. **Erradicación de las violencias machistas** como cuestión de país, con recursos presupuestarios necesarios para hacer más y mejor prevención y para hacer más y mejor reparación a las mujeres y sus hijos e hijas. Tenemos derecho a vivir vidas libres de violencias machistas, por eso hace falta una transformación social y cultural profunda que requiere de la máxima implicación de todas las instituciones, las empresas, los agentes económicos y sociales o las redes vecinales, las entidades feministas y del conjunto de la ciudadanía.
+@@@ erc-0347
+@t
+2. **Democratización de los cuidados y derecho al tiempo**. Las tareas asociadas a los cuidados todavía se adjudican mayoritariamente a las mujeres, hecho que se traduce en desigualdades en el ámbito laboral, social y personal, incluyendo una mayor pobreza de tiempo para las mujeres. Es clave que las administraciones avancen en la corresponsabilidad pública de los cuidados (criaturas, personas mayores y personas con discapacidad o situación de enfermedad), como también es necesario que lo hagan las empresas y la sociedad en su conjunto.
+@@@ erc-0348
+@t
+3. **Equidad de género en el mundo laboral**, facilitando el acceso de las mujeres y cerrando de una vez por todas la brecha salarial, al mismo tiempo que hay que revertir la precarización de los trabajos más feminizados que contribuye a la feminización de la pobreza.
+@@@ erc-0349
+@t
+4. **Paridad radical en todos los ámbitos de representación y toma de decisiones** de la vida pública, atendiendo también a toda la diversidad de la sociedad, que implica no solo una distribución justa de los puestos de representación, sino cambios en la cultura organizativa de las instituciones para que la igualdad en la participación sea efectiva.
+@q
+Paridad radical en todos los ámbitos de representación y toma de decisiones de la vida pública
+@@@ erc-0350
+@t
+5. **Garantía de los derechos sexuales y reproductivos**, a partir de la profundización en los derechos ya reconocidos, como el derecho al acceso a la interrupción voluntaria del embarazo con equidad territorial o la anticoncepción gratuita de larga duración, y la introducción de nuevos derechos, como el derecho a la equidad menstrual o el derecho a la educación sexual, entendiendo la educación sexual como palanca transformadora antipatriarcal y pieza clave en la prevención de las violencias machistas y LGBTI-fóbicas.
+@q
+Garantía de los derechos sexuales y reproductivos, a partir de la profundización en los derechos ya reconocidos, como el derecho al acceso a la interrupción voluntaria del embarazo con equidad territorial
+@@@ erc-0351
+@t
+- Defender los avances del movimiento feminista y la conquista de nuevos derechos. Seremos dique de contención ante la contrarreacción que la derecha y la extrema derecha suponen para los derechos de las mujeres, las personas LGBTI+ y para toda la ciudadanía. Ante la amenaza de derogar las leyes de igualdad, nosotros defendemos los avances feministas y seguiremos empujando para conseguir nuevos derechos.
+@@@ erc-0352
+@t
+- Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, para que contemple la prevención y la reparación para todas las formas y ámbitos de las violencias contra las mujeres, siguiendo el marco del Convenio de Estambul del Consejo de Europa, ratificado por el Estado español.
+@q
+Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, para que contemple la prevención y la reparación para todas las formas y ámbitos de las violencias contra las mujeres
+@@@ erc-0353
+@t
+- Adecuar la legislación a las violencias machistas digitales, creando una definición, categorización y tipologías, así como sistemas propios y gratuitos de certificación y peritaje digital. Regulando los sistemas de protección de las plataformas y el acceso a contenidos en función de la edad.
+@@@ erc-0354
+@t
+- Realizar las modificaciones legislativas oportunas para prevenir y eliminar los actos de violencia machista facilitados por la tecnología, mejorar las respuestas informadas a las supervivientes, la certificación de las acciones violentas, y los procesos acelerados para facilitar la rápida eliminación de los contenidos ilegales, nocivos o no consentidos que se hayan podido registrar y difundir electrónicamente.
+@@@ erc-0355
+@t
+- Incorporar en la legislación la violencia económica, como aquella que supone la privación de los recursos económicos de una mujer (o sus hijos o hijas), pero también otros aspectos, como por ejemplo el impago reiterado de pensiones alimenticias estipuladas en caso de separación o divorcio.
+@@@ erc-0356
+@t
+- Ampliación de los Juzgados especializados, convirtiendo los Juzgados de VIDO en juzgados de violencias machistas (incluyendo todos los ámbitos y formas, por supuesto también las violencias sexuales). Asegurando su formación especializada y obligatoria.
+@@@ erc-0357
+@t
+- Garantizar formación obligatoria, especializada y periódica en perspectiva de género y violencias machistas a toda la magistratura, incluyendo las audiencias provinciales, un Tribunal Superior de Justicia, el Tribunal Supremo o el Tribunal Constitucional.
+@@@ erc-0358
+@t
+- Exigir al Consejo General del Poder Judicial que recopile, analice y publique periódicamente datos estadísticos completos sobre todos los delitos cometidos contra la libertad sexual de las mujeres y las niñas, incluyendo información sobre las medidas cautelares, los enjuiciamientos, las sentencias y las reparaciones otorgadas a las víctimas, de acuerdo con los estándares internacionales
+@@@ erc-0359
+@t
+- Exigir el cumplimiento de las obligaciones adquiridas en 2009 con la ratificación por parte del Estado Español del Convenio del Consejo de Europa sobre la lucha contra la trata de seres humanos de Varsovia en 2005. Las principales víctimas de la trata son mujeres y niñas forzadas a la explotación sexual y es necesario que el Estado deje de mirar hacia otro lado.
+@@@ erc-0360
+@t
+- Crear un fondo para la indemnización de las víctimas de trata y explotación sexual como una de las herramientas clave para la reparación de las víctimas y asegurar que, en el caso de que los tratantes y explotadores no hagan frente a la indemnización a la que hayan sido condenados, las instituciones asuman la responsabilidad y acompañen a las víctimas.
+@@@ erc-0361
+@t
+- Blindar el derecho de asistencia jurídica gratuita a todas las supervivientes de violencias sexuales, también a las víctimas de la trata de personas, en especial para las mujeres y niñas víctimas de explotación sexual.
+@@@ erc-0362
+@t
+- Garantizar la continuidad del “Pacto de Estado contra la violencia de género”, con un incremento de recursos, con transferencia plurianual, evaluación continuada y el máximo respeto a las competencias de cada nivel de gobierno.
+@q
+Garantizar la continuidad del “Pacto de Estado contra la violencia de género”, con un incremento de recursos
+@@@ erc-0363
+@t
+- Modificar las políticas de extranjería estatales para:
+ - a) Combatir de forma efectiva la problemática de la _trata_ y explotación de seres humanos.
+ - b) Garantizar los derechos de las mujeres trabajadoras del hogar en situación administrativa irregular que trabajan fuera del mercado laboral regulado y en condiciones de esclavitud.
+@@@ erc-0364
+@t
+- Aplicar el IVA del 4 % a los productos menstruales reutilizables, para garantizar el derecho a la equidad menstrual, dado el ahorro económico que suponen, su bajo impacto ambiental y la mayor protección de la salud.
+@@@ erc-0365
+@t
+- Aprobar una modificación normativa y/o legislativa necesaria para regularizar a las trabajadoras del hogar en situación administrativa irregular. Es imprescindible abordar las desigualdades, discriminaciones y violencias en las profesiones feminizadas del mundo laboral con un enfoque estructural e interseccional.
+@q
+Aprobar una modificación normativa y/o legislativa necesaria para regularizar a las trabajadoras del hogar en situación administrativa irregular
+@@@ erc-0366
+@t
+- Acabar con el Régimen Especial para Empleados de Hogar e incorporar a este colectivo al Régimen General de la Seguridad Social. Esto quiere decir, incorporación en el Estatuto de los Trabajadores. El régimen especial que regula a las trabajadoras del hogar no garantiza de forma efectiva sus derechos laborales. Esta medida incluiría equiparar las indemnizaciones por despido de las trabajadoras del hogar al Régimen General de la Seguridad Social.
+@@@ erc-0367
+@t
+- Mientras tanto, aplicar la cotización retroactiva de todas las trabajadoras del hogar, a raíz de la aprobación de la nueva ley en septiembre de 2022, sobre las personas trabajadoras al servicio del hogar, que solo contempla la cotización a partir de la aprobación de la propia ley, siendo injusto y no ofreciendo soluciones a corto y medio plazo a las trabajadoras del hogar que, aunque lleven años trabajando, si ahora se quedan sin trabajo no tendrán derecho a la prestación por desempleo.
+@@@ erc-0368
+@t
+- Garantizar que las camareras de piso (kellys) trabajen para la empresa principal, en igualdad de condiciones laborales y salariales con el resto de trabajadoras y trabajadores, respetando los convenios colectivos del sector a través de la prohibición de subcontratación de trabajadores encargados de tareas inherentes a la propia actividad de la empresa.
+@@@ erc-0369
+@t
+- Actualizar con perspectiva de género el cuadro de enfermedades profesionales en el sistema de la Seguridad Social, incluyendo las enfermedades autoinmunes que tienen mayor incidencia en las mujeres (como la fibromialgia, la fatiga crónica, o el lupus).
+@@@ erc-0370
+@t
+- Calcular la aportación de las tareas de cuidado no remuneradas en el PIB estatal.
+@@@ erc-0371
+@t
+- Regular la utilización de filtros que incluya la señalización en la publicidad y la que aparece en las redes sociales que fomenten la presión estética, presentando imágenes del cuerpo o partes del cuerpo que hayan sido manipuladas o retocadas, al igual que se hace con los contenidos audiovisuales para mayores de edad.
+@@@ erc-0372
+@t
+- Realizar las modificaciones normativas y legislativas necesarias para prohibir las comunicaciones comerciales audiovisuales que fomenten o induzcan a las personas consumidoras a tener hábitos no saludables que puedan incitar o fomentar trastornos alimentarios como la anorexia o la bulimia, siendo las principales afectadas por estas las mujeres y las niñas.
+@@@ erc-0373
+@t
+- Crear un permiso laboral retribuido que reconozca el derecho al duelo gestacional entre la semana 6 y el día 179 de gestación. El Estado solo reconoce el derecho a partir del día 180 y esto es insuficiente porque desde las instituciones también se tiene que reconocer y acompañar el duelo de las familias que pasan por una pérdida prenatal independientemente del momento en que se produce.
+@@@ erc-0374
+@t
+- Equiparar el permiso de maternidad y paternidad en los casos de pérdida gestacional a partir del día 180 de gestación. De la misma manera que los permisos por nacimiento ya son equiparables, también lo tienen que ser en los casos de pérdida gestacional.
+@@@ erc-0375
+@t
+- Extender el permiso de maternidad a las familias monoparentales, de manera que puedan sumar los permisos de los dos progenitores.
+@@@ erc-0376
+@t
+- Equiparar a las familias numerosas los derechos fiscales, sociales y laborales de las familias monoparentales.
+@@@ erc-0377
+@t
+- Equiparación de derechos en el acceso de las parejas estables a la pensión de viudedad, mediante la modificación de la Ley General de Seguridad Social. Hay que garantizar que las parejas estables, que lo son de acuerdo con el Código Civil de Cataluña aun sin estar inscritas en ningún registro, puedan acceder a ella en igualdad de condiciones respecto a los matrimonios y las parejas de hecho registradas.
+@@@ erc-0378
+@t
+- Garantizar la financiación estable por parte del Estado de servicios de cuidados a niños y personas dependientes.
+@@@ erc-0379
+@t
+- Regular el acceso de los menores a la pornografía.
+@@@ erc-0380
+@t
+- Aprobar una Ley de Usos del Tiempo. La disposición de tiempo determina e influye en el Bienestar. La falta de tiempo es una expresión más de las desigualdades sociales, económicas, políticas y de género, ya que afecta especialmente a las mujeres. El derecho al tiempo tiene que ser garantizado como un derecho de ciudadanía.
+@@@ erc-0381
+@t
+- Abandonar el huso horario franquista y dejar de cambiar la hora dos veces al año. Para tener más tiempo solar en verano e invierno, así como que nuestra salud mejore por ir más de acuerdo con los ritmos circadianos y que no perjudiquen los cambios a las personas más vulnerables y a quienes las cuidan, se tiene que adoptar el huso horario que nos corresponde y que se mantenga estable todo el año.
+@@@ erc-0382
+@t
+En los últimos años se han conseguido importantes avances legislativos que nos han permitido avanzar en el respeto y el reconocimiento de la diversidad afectiva, sexual, de identidades y expresiones de género, y de características sexuales. Esquerra Republicana, de la mano de las entidades y las personas, ha estado al frente de esta lucha. Los avances, primero al margen de las instituciones y después desde las posiciones que hemos ganado, están llegando gracias a muchos años de lucha y sacrificio de las personas LGTBI, resistiendo el menosprecio y la represión. De la incomprensión al rechazo y la agresión, de la invisibilización a la exposición deshumanizadora, las personas LGTBI han sufrido todas las violencias por el solo hecho de existir. Y aun así, aquí estamos, persistiendo y caminando al lado de las entidades y colectivos LGTBI para conseguir el pleno reconocimiento de todos los derechos.
+
+No es suficiente, todavía estamos lejos de la igualdad plena. Hay nuevas leyes y normas, y más visibilidad y aceptación de la diversidad afectiva, sexual, de identidades y expresiones de género y de características sexuales en la sociedad. Pero sabemos que todo paso adelante genera resistencias, y más aún cuando lo que se cuestiona es la jerarquía de los géneros y las estructuras patriarcales que encarcelan a todo el mundo en roles sociales.
+@@@ erc-0383
+@t
+La última legislatura estatal ha estado marcada por la tramitación y aprobación de la ley trans y LGTBI. Era una deuda pendiente, como hemos reivindicado y defendido siempre desde Esquerra Republicana, tanto en lo que se refiere a la lucha contra las discriminaciones LGTBI-fóbicas como por el reconocimiento del derecho a la autodeterminación de género, hecho que implica despatologizar el hecho trans. A pesar de las renuncias, recortes y bloqueos, también desde sectores pretendidamente progresistas del propio gobierno, hoy ya es una realidad.
+
+Pero no estamos todas. La ley finalmente aprobada ha dejado atrás a las personas menores trans, la garantía de derechos de las personas trans migrantes, y el reconocimiento de las personas no binarias, que ni siquiera nombra. Tenemos que seguir trabajando para que nadie quede atrás, como corresponde a todos los derechos fundamentales.
+
+Ahora estamos ante una ola reaccionaria y abiertamente fascista, que amenaza el país y el resto del mundo, y que tiene en el punto de mira los derechos de las personas que no están en lo alto de la pirámide del género. Las personas LGTBI y el republicanismo catalán hemos estado, y volveremos a estar, al frente de la defensa de los derechos y las libertades.
+@q
+La ley finalmente aprobada ha dejado atrás a las personas menores trans, la garantía de derechos de las personas trans migrantes, y el reconocimiento de las personas no binarias, que ni siquiera nombra. Tenemos que seguir trabajando para que nadie quede atrás
+@@@ erc-0384
+@t
+La República Catalana tiene que ser justa y tiene que garantizar los mismos derechos y oportunidades para todo el mundo. Queremos una República respetuosa con la diversidad y exenta de LGTBI-fobia, y donde el derecho a la libre orientación afectiva y sexual, a la autodeterminación de género y a constituir una familia, sea cual sea, forme parte de su ADN. Por ello hay que trabajar en la aprobación de leyes que nos permitan alcanzar la equiparación legal de las personas LGTBI y el desarrollo de todas las políticas que, de manera transversal, nos permitan avanzar hacia la igualdad real y efectiva y la erradicación de la lgtbi-fobia y toda forma de violencia dentro de nuestra sociedad.
+@@@ erc-0385
+@t
+1. **Reconocer en la constitución los derechos fundamentales** de vivir en libertad la orientación afectiva y sexual, de poder constituir una familia, y de ver reconocida la identidad de género y el respeto de las características sexuales.
+@@@ erc-0386
+@t
+2. **Luchar por la igualdad y la no discriminación y contra la LGTBI-fobia**, con el fin de garantizar el derecho de las personas LGTBI a vivir con libertad y pleno reconocimiento de la orientación afectiva y sexual y la identidad y expresión de género en su vida personal, pública y profesional; en todas las etapas vitales.
+@@@ erc-0387
+@t
+3. **Devenir referente internacional de respeto a los derechos humanos, la diversidad afectiva, sexual, la identidad de género y las características sexuales**, una vez presentes de manera directa en los organismos internacionales, y así incidir en las políticas globales.
+@@@ erc-0388
+@t
+- Oposición frontal a cualquier intento de retroceso en el ámbito legislativo de los derechos de las personas LGTBI por parte de los partidos y organizaciones de la extrema derecha, y de grupos de presión contra las identidades LGTBI y, en particular, trans.
+@@@ erc-0389
+@t
+- Modificar la Ley 19/2007 contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte con el fin de incluir a las personas trans y reforzar los mecanismos de protección de las personas LGTBI en el ámbito de la práctica deportiva.
+@@@ erc-0390
+@t
+- Aplicar las medidas fijadas en la resolución sobre el auge de la violencia neofascista en Europa aprobada en el Parlamento Europeo y que apuesta por la persecución y sanción de los delitos de odio, la protección de colectivos y organizaciones que luchan contra el fascismo o el hecho de que entidades que promueven valores como la homofobia no reciban ninguna ayuda pública.
+@@@ erc-0391
+@t
+- Garantizar el derecho de asilo a las personas LGTBI refugiadas que en sus países de origen son perseguidas por su orientación sexual o identidad de género.
+@@@ erc-0392
+@t
+- Asegurar que todas las personas trans refugiadas, solicitantes de asilo y migrantes con residencia legal en el Estado español puedan rectificar el sexo legal o el nombre en su documentación.
+@@@ erc-0393
+@t
+- Impulsar que en toda la legislación estatal se reconozca la identidad de género como tal y se haga referencia explícita a ella, en lugar de la expresión “identidad sexual”, que es incorrecta y vincula el hecho trans a los cambios corporales.
+@@@ erc-0394
+@t
+- Reparar de manera efectiva a las víctimas del colectivo LGTBI, especialmente a las personas trans, durante la persecución vivida en el franquismo y la transición. Asimismo, recuperar la memoria histórica del colectivo LGTBI, de la persecución, la violencia sistemática y la vulneración de derechos, y de la lucha y organización del activismo LGTBI.
+@@@ erc-0395
+@t
+- Mejorar la nueva Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, para que se vean reflejadas todas las reivindicaciones del colectivo que han quedado fuera:
+ - c) Reformar el Código Penal para criminalizar las terapias de conversión.
+ - d) Reconocer legalmente a las personas no binarias y sus derechos.
+ - e) Reconocer legalmente a los menores trans de menos de doce años y proveer de mecanismos para rectificar su sexo registral.
+ - f) Incluir en la cartera de servicios comunes del Sistema Nacional de Salud los tratamientos relacionados con los procesos de transición.
+ - g) Desplegar de manera inmediata los reglamentos que desarrollen la ley.
+@q
+Desplegar de manera inmediata los reglamentos que desarrollen la ley
+@q
+Reconocer legalmente a las personas no binarias y sus derechos. - e) Reconocer legalmente a los menores trans de menos de doce años y proveer de mecanismos para rectificar su sexo registral
+@@@ erc-0396
+@t
+El Estado español ha ignorado de manera sistemática a la juventud. Se han llevado a cabo políticas públicas paternalistas independientemente de los partidos que gobiernen España, con grandes eslóganes y políticas asistencialistas que no tienen ningún impacto ante la precariedad estructural que hace tiempo que sufre la juventud. Esta falta de ambición también se ha visto reflejada en el gobierno de coalición que ha habido en esta legislatura, un hecho que ha provocado una mayor desafección de buena parte de la población y de los votantes, especialmente entre los más jóvenes.
+
+Ante este hecho, hacemos una apuesta clara y decidida por la juventud, proponiendo una vez más la modificación de la ley electoral española para reconocer los derechos políticos de las personas de 16 y 17 años. Una medida que el Estado español rechaza negando la participación de una parte de la ciudadanía que a pesar de no tener este derecho garantizado, sí que tiene que responder haciendo frente a responsabilidades laborales, tributarias e, incluso, penales. No solo se ha rechazado de manera reiterada el derecho al voto a los 16 años, sino que además el Estado español es incapaz de revertir la tasa de paro juvenil, liderando los rankings a nivel europeo, y de implementar medidas para que la juventud pueda emanciparse con libertad.
+@@@ erc-0397
+@t
+Como republicanos, defendemos una sociedad plenamente democrática, justa e igualitaria. Creemos que la transformación de nuestra sociedad se hace desde la participación. Se tiene que impulsar la participación política activa de la juventud y acercar las instituciones dando apoyo a aquellos espacios de participación política donde esté. Creemos en una República donde todo el mundo sea igual ante la ley, libre de discriminaciones, donde todo el mundo tenga las mismas oportunidades y donde el poder resida realmente en el pueblo.
+
+En definitiva, defendemos una república que implique un nuevo modelo de sociedad; feminista que avance en la conquista de derechos para todo el mundo garantizando la igualdad real; ecologista para construir un país para las generaciones presentes y futuras, sostenible y comprometido con el planeta; socialista para garantizar unas vidas dignas de ser vividas al conjunto de la ciudadanía; antifascista para dotar al país de valores como la tolerancia, la interculturalidad y la acogida.
+
+En juventud, los ejes son los siguientes:
+@@@ erc-0398
+@t
+1. **Voto a los 16 años**. Hay que garantizar la ampliación del derecho al voto a las personas entre 16 y 17 años. La participación política de la juventud tiene que ser una realidad como acto de democracia, justicia y en defensa de los derechos políticos de la ciudadanía.
+@@@ erc-0399
+@t
+2. **Defender la limitación e impulsar la reducción de los precios del alquiler.** Hay que garantizar la emancipación juvenil en libertad. La lucha por la regulación de los precios de alquiler, defendida por Esquerra Republicana tanto en el Parlamento de Cataluña como en el Congreso de los Diputados se tiene que mantener y asegurar su ejecución como medida estructural para conseguir que la emancipación juvenil no sea un objetivo utópico.
+@q
+Defender la limitación e impulsar la reducción de los precios del alquiler
+@@@ erc-0400
+@t
+3. **Garantizar un trabajo juvenil no precarizado**. El alto índice de paro juvenil, la temporalidad y un marco de relaciones laborales perjudicial han provocado una precariedad estructural en la juventud del país, y revertir esta situación tiene que ser una prioridad. Vemos como las prácticas se acaban convirtiendo en un instrumento para precarizar, todavía más, a la juventud trabajadora. Ante este hecho es necesario que todas las prácticas sean remuneradas y no impliquen un gasto al estudiantado. De la misma manera, es necesario que las prácticas den derecho a paro y a prestaciones de Seguridad Social en igualdad de condiciones que los trabajadores y que se potencie la posterior contratación del estudiantado en prácticas. También necesitamos construir un escudo que proteja a las clases trabajadoras ante los abusos del mercado, que recupere instrumentos como los salarios de tramitación o la autorización administrativa de los ERE, refuerce otros como la indemnización por despido e implemente medidas como la jornada laboral de cuatro días.
+@q
+que recupere instrumentos como los salarios de tramitación o la autorización administrativa de los ERE, refuerce otros como la indemnización por despido
+@@@ erc-0401
+@t
+- Impulsar el derecho al voto a partir de los 16 años. Ampliar el derecho al voto a las personas de 16 y 17 años implicando a más juventud en la participación política como acto democrático. Entendemos que si la juventud puede tener responsabilidades penales, laborales y tributarias también tiene que tener garantizado el derecho al voto a partir de los 16 años.
+@@@ erc-0402
+@t
+- Alcanzar el traspaso de la competencia y los recursos de becas universitarias a los gobiernos de Cataluña, País Valenciano y las Islas Baleares con el fin de superar el agravio actual de reparto en función de la población y garantizar el acceso a la educación superior.
+@q
+Alcanzar el traspaso de la competencia y los recursos de becas universitarias a los gobiernos de Cataluña, País Valenciano y las Islas Baleares
+@@@ erc-0403
+@t
+- Impulsar la remuneración de las prácticas curriculares. Luchar contra la precarización de la juventud con la remuneración de las prácticas, evitando que estas sean instrumentalizadas como herramienta para tener trabajadores con un salario inferior. Que sean unas prácticas formativas y que el estudiantado pueda disfrutar de los mismos derechos que los trabajadores y trabajadoras.

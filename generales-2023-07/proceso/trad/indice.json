@@ -1,0 +1,212 @@
+{
+ "es-001": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 180,
+  "palabras": 11999,
+  "partidos": [
+   "erc"
+  ]
+ },
+ "es-002": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 223,
+  "palabras": 11885,
+  "partidos": [
+   "erc"
+  ]
+ },
+ "es-003": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 186,
+  "palabras": 11956,
+  "partidos": [
+   "erc"
+  ]
+ },
+ "es-004": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 235,
+  "palabras": 11982,
+  "partidos": [
+   "erc"
+  ]
+ },
+ "es-005": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 188,
+  "palabras": 11997,
+  "partidos": [
+   "erc"
+  ]
+ },
+ "es-006": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 162,
+  "palabras": 11891,
+  "partidos": [
+   "erc",
+   "junts"
+  ]
+ },
+ "es-007": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 246,
+  "palabras": 11999,
+  "partidos": [
+   "junts"
+  ]
+ },
+ "es-008": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 252,
+  "palabras": 11975,
+  "partidos": [
+   "junts"
+  ]
+ },
+ "es-009": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 203,
+  "palabras": 11998,
+  "partidos": [
+   "junts"
+  ]
+ },
+ "es-010": {
+  "idioma": "es",
+  "origen": [
+   "gl"
+  ],
+  "extractos": 220,
+  "palabras": 11997,
+  "partidos": [
+   "bng"
+  ]
+ },
+ "es-011": {
+  "idioma": "es",
+  "origen": [
+   "ca",
+   "gl"
+  ],
+  "extractos": 247,
+  "palabras": 11973,
+  "partidos": [
+   "bng",
+   "ecp"
+  ]
+ },
+ "es-012": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 241,
+  "palabras": 11963,
+  "partidos": [
+   "ecp"
+  ]
+ },
+ "es-013": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 231,
+  "palabras": 11972,
+  "partidos": [
+   "ecp"
+  ]
+ },
+ "es-014": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 277,
+  "palabras": 11983,
+  "partidos": [
+   "ecp"
+  ]
+ },
+ "es-015": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 287,
+  "palabras": 11997,
+  "partidos": [
+   "ecp"
+  ]
+ },
+ "es-016": {
+  "idioma": "es",
+  "origen": [
+   "ca",
+   "va"
+  ],
+  "extractos": 269,
+  "palabras": 11973,
+  "partidos": [
+   "ecp",
+   "compromis"
+  ]
+ },
+ "es-017": {
+  "idioma": "es",
+  "origen": [
+   "ca",
+   "va"
+  ],
+  "extractos": 213,
+  "palabras": 6789,
+  "partidos": [
+   "compromis",
+   "eif"
+  ]
+ },
+ "es-018": {
+  "idioma": "es",
+  "origen": [
+   "ca"
+  ],
+  "extractos": 56,
+  "palabras": 1663,
+  "partidos": [
+   "mes"
+  ]
+ },
+ "es-rutas": {
+  "idioma": "es",
+  "extractos": 699,
+  "palabras": 5151
+ }
+}

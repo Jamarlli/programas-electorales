@@ -1,0 +1,602 @@
+[
+ {
+  "id": "mes-0001",
+  "partido": "mes",
+  "tipo": "texto",
+  "numero": null,
+  "ruta": [],
+  "texto": "Eleccions estatals 23 de juliol de 2023"
+ },
+ {
+  "id": "mes-0002",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "1. Treballarem per un concert econòmic entre l’Estat i les Illes Balears que ens permeti tenir un major control sobre els nostres recursos públics."
+ },
+ {
+  "id": "mes-0003",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "2. Farem que l’Administració general de l’Estat compensi retroactivament els incompliments en les seves obligacions amb la Comunitat Autònoma de les Illes Balears, especialment pels conceptes estatutaris aprovats des de 2007."
+ },
+ {
+  "id": "mes-0004",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "3. Vetlarem i negociarem el compliment efectiu de tots els aspectes del règim econòmic i fiscal com a veritable eina de compensació de la insularitat i no de simple igualació amb les comunitats peninsulars o de desviació d’altres inversions territorialitzades, de manera que s’estableixi un suport suficient al transport, tant de mercaderies com de persones, un fons insular suficient per compensar els costos d’insularitat i les necessàries mesures fiscals."
+ },
+ {
+  "id": "mes-0005",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "4. Revisarem el règim especial per incorporar un IVA propi reduït, fora de l’IVA general, que compensi la situació d’insularitat i plurinsularitat de les Illes Balears i que ens iguali a d’altres territoris extrapeninsulars de l’Estat. I proposarem l’eliminació de l’IVA en el transport de mercaderies."
+ },
+ {
+  "id": "mes-0006",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "5. Calcularem el deute autonòmic ocasionat per un finançament insuficient dels serveis públics transferits i farem que l’assumeixi l’Estat."
+ },
+ {
+  "id": "mes-0007",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "1. Finançament i inversions"
+  ],
+  "texto": "6. Els pressupostos generals de l’Estat asseguraran el desenvolupament del Pla de mobilitat, la implantació d’un nou model energètic a les Illes Balears i la depuració terciària de totes les aigües, entre d’altres."
+ },
+ {
+  "id": "mes-0008",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "2. Diversificació econòmica"
+  ],
+  "texto": "7. Impulsarem la diversificació econòmica de les Illes Balears, per mitjà de l’incentiu a l’establiment d’empreses en sectors estratègics, com les noves tecnologies, les energies renovables, la cultura, la indústria o el sector agroalimentari."
+ },
+ {
+  "id": "mes-0009",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "2. Diversificació econòmica"
+  ],
+  "texto": "8. Fomentarem el retorn del jovent format fora de les Illes Balears, amb programes de retorn específics, particularment en el cas de les illes de Menorca, Eivissa i Formentera."
+ },
+ {
+  "id": "mes-0010",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "2. Diversificació econòmica"
+  ],
+  "texto": "9. Establirem un Fons de Capital Públic amb finançament estatal a través del qual el sector public cofinançarà i serà copropietari d’empreses, amb la finalitat de fer costat als emprenedors en els sectors estratègics per la diversificació econòmica: noves tecnologies, industrial, cultural i primari."
+ },
+ {
+  "id": "mes-0011",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "3. Medi ambient i territori"
+  ],
+  "texto": "10. Engegarem l’elaboració d’una Estratègia marina per a la mar balear que en permeti la protecció de forma transversal i multisectorial."
+ },
+ {
+  "id": "mes-0012",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "3. Medi ambient i territori"
+  ],
+  "texto": "11. Crearem la Reserva Marina de Tramuntana."
+ },
+ {
+  "id": "mes-0013",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "3. Medi ambient i territori"
+  ],
+  "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+ },
+ {
+  "id": "mes-0014",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "3. Medi ambient i territori"
+  ],
+  "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+ },
+ {
+  "id": "mes-0015",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "4. Agricultura, ramaderia i pesca"
+  ],
+  "texto": "14. Assegurarem la sostenibilitat de les pesqueries de les Illes Balears, tot establint reserves de pesca exclusives per als pescadors illencs."
+ },
+ {
+  "id": "mes-0016",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "4. Agricultura, ramaderia i pesca"
+  ],
+  "texto": "15. Reclamarem, per la via del Règim especial de les Illes Balears i de la nova política agraria comuna (PAC), la compensació dels costs de la insularitat en relació amb el conjunt de les Illes Balears, a Menorca i Eivissa la doble insularitat, i a Formentera la triple."
+ },
+ {
+  "id": "mes-0017",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "4. Agricultura, ramaderia i pesca"
+  ],
+  "texto": "16. Aplicarem fórmules de contraprestació als pagesos i ramaders pels beneficis ambientals que generen per al conjunt de la societat, com les ajudes de Manteniment del Paisatge o les ajudes a Zones Desfavorides, fins aconseguir una renda adequada que garanteixi la pervivència de les explotacions i la igualtat d’oportunitats respecte del continent."
+ },
+ {
+  "id": "mes-0018",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "5. Energia"
+  ],
+  "texto": "17. Aprovarem un règim econòmic per a les energies renovables i l’emmagatzematge d’energia que permeti el desenvolupament d’una transició energètica a les Illes Balears."
+ },
+ {
+  "id": "mes-0019",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "5. Energia"
+  ],
+  "texto": "18. Augmentarem el suport pressupostari i d’assessorament legal per triplicar la producció i l’autoconsum d’energies renovables."
+ },
+ {
+  "id": "mes-0020",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "5. Energia"
+  ],
+  "texto": "19. Llançarem procediments de concurrència competitiva que permetin actualitzar els sistemes de generació elèctrica, amb vocació de reduir dràsticament les seves emissions, per mitjà de la substitució dels combustibles o la hibridació amb emmagatzematge o sistemes renovables, particularment en les centrals en nuclis urbans, com les de Maó o Eivissa."
+ },
+ {
+  "id": "mes-0021",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "5. Energia"
+  ],
+  "texto": "20. Impulsarem una revisió de la Planificació energètica, per tal d’incloure-hi una segona interconnexió entre Mallorca i Menorca, i Mallorca i Eivissa."
+ },
+ {
+  "id": "mes-0022",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "5. Energia"
+  ],
+  "texto": "21. Assegurarem que la normativa en matèria de seguretat de subministrament elèctric no és un fre a la transició energètica. En aquest sentit, acabarem amb les mesures sense fonament tècnic, com les que limiten la connexió d’instal·lacions majors de 500 kW en sistemes insulars."
+ },
+ {
+  "id": "mes-0023",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "22. Defensarem el corredor mediterrani com a àmbit d’intercanvi econòmic principal i com una infraestructura clau per millorar la competitivitat de la indústria de les Illes Balears."
+ },
+ {
+  "id": "mes-0024",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "23. Dotarem pressupostàriament els serveis essencials que ja inclou el Règim Especial de les Illes Balears (REIB) en matèria de mobilitat, amb especial cura de les connexions intrainsulars i el transport públic, per permetre una cohesió territorial efectiva i una mobilitat sostenible."
+ },
+ {
+  "id": "mes-0025",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "24. Establirem un sostre en el preu de les connexions aèries amb la península, a més d’exigir un ferri control administratiu que garanteixi la correcta aplicació del descompte de resident per part de les línies aèries."
+ },
+ {
+  "id": "mes-0026",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "25. Millorarem la connectivitat aèria de Menorca i Eivissa amb Mallorca, Madrid, Barcelona i València, tot millorant les freqüències i establint tarifes màximes. En aquest sentit, donarem màxima prioritat a l’OSP entre Menorca i Barcelona, que estarà regulada per una tarifa màxima de quinze euros per a residents. L’acompanyament de menors en les rutes regulades per OSP serà gratuït."
+ },
+ {
+  "id": "mes-0027",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "26. Lluitarem contra el frau de les companyies aèries amb el descompte de resident."
+ },
+ {
+  "id": "mes-0028",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "27. Limitarem les arribades de creuers a tots els ports de les Illes Balears de titularitat estatal."
+ },
+ {
+  "id": "mes-0029",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "28. Evitarem el lloguer d’embarcacions sense titulació."
+ },
+ {
+  "id": "mes-0030",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes sostenibles",
+   "6. Mobilitat"
+  ],
+  "texto": "29. Mantindrem els fons econòmic per mantenir la gratuïtat en els transport públic de tots els residents."
+ },
+ {
+  "id": "mes-0031",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "30. Desenvoluparem la normativa pertinent per limitar la compra d’habitatges als no residents."
+ },
+ {
+  "id": "mes-0032",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "31. Modificarem la llei d’habitatge per baixar els preus de lloguer per no superar la taxa d’esforç del 30%."
+ },
+ {
+  "id": "mes-0033",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+ },
+ {
+  "id": "mes-0034",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "33. Farem la transmissió dels pisos de la SAREB, almenys la part proporcional de la participació estatal en aquesta i altres entitats, perquè els gestioni la Comunitat Autònoma de les Illes Balears i els pugui dedicar a habitatge social."
+ },
+ {
+  "id": "mes-0035",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "34. Implantarem un salari mínim illenc que permeti compensar les diferències existents entre el cost de vida de les Balears i el d’altres comunitats autònomes."
+ },
+ {
+  "id": "mes-0036",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+ },
+ {
+  "id": "mes-0037",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "36. Garantirem una atenció suficient dels serveis estatals d’ocupació (SEPE) a totes les illes."
+ },
+ {
+  "id": "mes-0038",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "37. Augmentarem els recursos econòmics per desenvolupar polítiques actives d’ocupació com a eix vertebrador del canvi de model econòmic que necessiten les Illes Balears, per estimular la reconversió de treballadors cap a nous nínxols de treball i assegurant-ne la diversificació de l’economia."
+ },
+ {
+  "id": "mes-0039",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "38. Reclamarem que s’aprovi un complement especial insular per a les pensions, de tal manera que les que es cobren a les Illes Balears mai no puguin estar per davall de les pensions mitjanes que es cobren a les comunitats peninsulars de l’Estat ni, tampoc, del salari mínim interprofessional"
+ },
+ {
+  "id": "mes-0040",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "39. Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes."
+ },
+ {
+  "id": "mes-0041",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "40. Revisarem els imports corresponents a les transferència de la competència de sanitat, per tal que també cobreixi els increments dels complements salarials per insularitat esmentats, així com totes les mesures necessàries per fidelitzar el personal sanitari a les Illes Balears."
+ },
+ {
+  "id": "mes-0042",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "41. De manera anàloga, revisarem els imports de les transferències en matèria d’educació, per tal de garantir que cobreixen el cost real de la prestació del servei."
+ },
+ {
+  "id": "mes-0043",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes socials"
+  ],
+  "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+ },
+ {
+  "id": "mes-0044",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "43. Avançarem en l’autogovern, amb la gestió del repartiment competencial des d’una perspectiva insular i amb vocació d’assumir el màxim sostre competencial."
+ },
+ {
+  "id": "mes-0045",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+ },
+ {
+  "id": "mes-0046",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+ },
+ {
+  "id": "mes-0047",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "46. Impulsarem en el si de la Unió Europea l’aprovació d’un Estatut de territoris insulars que prevegi les especificitats del nostre arxipèlag i que ofereixi marge a les nostres institucions per aplicar polítiques que afectin el transport, la fiscalitat, el règim de propietat, la política comercial, el territori i el medi ambient, entre d’altres."
+ },
+ {
+  "id": "mes-0048",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "47. Aprovarem una llei de llengües que reconegui com a llengües oficials totes les llengües de l’Estat espanyol, admetent així la realitat plurilingüe de l’Estat."
+ },
+ {
+  "id": "mes-0049",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+ },
+ {
+  "id": "mes-0050",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "49. Adaptarem la Plataforma de contractació de l’Estat per tal que publiqui els models en català i, així, afavorir-ne l’ús en la contractació."
+ },
+ {
+  "id": "mes-0051",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "50. Blindarem una inversió pressupostària relacionada amb la llengua catalana que, sobre la base del nombre de parlants de cada llengua dins les fronteres de l’Estat, sigui proporcional a la destinada a la llengua castellana i les seves institucions"
+ },
+ {
+  "id": "mes-0052",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "51. Farem que Radiotelevisió Espanyola, com a entitat pública i juntament amb agències de propietat estatal com EFE, enforteixin el seu compromís amb la normalització lingüística mitjançant l’ampliació d’hores d’emissió en català en desconnexió a les Illes Balears i amb actituds lingüísticament responsables."
+ },
+ {
+  "id": "mes-0053",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "1. Autogovern i llengua"
+  ],
+  "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+ },
+ {
+  "id": "mes-0054",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "2. Memòria democràtica"
+  ],
+  "texto": "53. Acabarem amb tots aquells vestigis d’enaltiment de la dictadura franquista, com el monolit feixista de s’Esplanada de Maó o el de la Feixina a Palma."
+ },
+ {
+  "id": "mes-0055",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "2. Memòria democràtica"
+  ],
+  "texto": "54. Retornarem els béns requisats per l’Estat durant la guerra civil als hereus, com la casa d’Emili Darder a Palma."
+ },
+ {
+  "id": "mes-0056",
+  "partido": "mes",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "Illes democràtiques i sobiranes",
+   "2. Memòria democràtica"
+  ],
+  "texto": "55. Transferirem al Govern de les Illes Balears espais emblemàtics per a la memòria democràtica, com el fortí d’Illetes."
+ }
+]

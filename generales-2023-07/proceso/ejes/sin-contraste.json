@@ -1,0 +1,542 @@
+[
+ {
+  "asunto": "Rebajar a 16 años la edad para votar",
+  "subtema": "inst-electoral",
+  "motivo": "solo-un-lado",
+  "eje": "eje-voto16-2023",
+  "pregunta": "¿Qué hacer con la edad mínima para votar?",
+  "posiciones": [
+   {
+    "id": "rebajar",
+    "nombre": "Rebajarla a los 16 años"
+   }
+  ],
+  "explicacion": "Seis programas piden bajarla a los 16 años. Ninguno defiende los 18.",
+  "apoyos": [
+   {
+    "id": "sumar-0515",
+    "partido": "sumar",
+    "posicion": "rebajar",
+    "cita": "Reconocimiento del derecho de sufragio a partir de los 16 años",
+    "grupo": "18"
+   },
+   {
+    "id": "erc-0396",
+    "partido": "erc",
+    "posicion": "rebajar",
+    "cita": "proposant una vegada més la modificació de la llei electoral espanyola per reconèixer els drets polítics de les persones de 16 i 17 anys",
+    "grupo": "18"
+   },
+   {
+    "id": "erc-0398",
+    "partido": "erc",
+    "posicion": "rebajar",
+    "cita": "Cal garantir l’ampliació del dret a vot a les persones entre 16 i 17 anys",
+    "grupo": "18"
+   },
+   {
+    "id": "erc-0401",
+    "partido": "erc",
+    "posicion": "rebajar",
+    "cita": "Impulsar el dret a vot a partir dels 16 anys",
+    "grupo": "18"
+   },
+   {
+    "id": "junts-0543",
+    "partido": "junts",
+    "posicion": "rebajar",
+    "cita": "Avançar cap al reconeixement del dret de vot a setze anys",
+    "grupo": "18"
+   },
+   {
+    "id": "bng-0289",
+    "partido": "bng",
+    "posicion": "rebajar",
+    "cita": "Recoñecer o dereito das mozas e dos mozos de 16 e 17 anos a poderen votar nas diferentes convocatorias electorais",
+    "grupo": "18"
+   },
+   {
+    "id": "ecp-1049",
+    "partido": "ecp",
+    "posicion": "rebajar",
+    "cita": "Incloure el dret al vot a partir dels 16 anys en la reforma de la LOREG",
+    "grupo": "18"
+   },
+   {
+    "id": "ecp-1229",
+    "partido": "ecp",
+    "posicion": "rebajar",
+    "cita": "Això inclou persones que avui com avui, de forma injusta, no el tenen legalitzat malgrat poder patir-ne les conseqüències amb plena responsabilitat: els i les menors a partir dels 16 anys",
+    "grupo": "18"
+   },
+   {
+    "id": "ecp-1231",
+    "partido": "ecp",
+    "posicion": "rebajar",
+    "cita": "Garantir el dret de vot a partir dels 16 anys en totes les eleccions",
+    "grupo": "18"
+   },
+   {
+    "id": "compromis-0043",
+    "partido": "compromis",
+    "posicion": "rebajar",
+    "cita": "garantir la paritat en la representació parlamentària mitjançant les llistes cremallera i fer efectiu el dret a vot des dels 16 anys",
+    "grupo": "18"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "inst-electoral"
+   ],
+   "patron": "(?i)(16|setze|dieciséis|dezaseis|hamasei|18|dieciocho)[^.]{0,20}(a[ñn]os|anys|anos|urte)[^.]{0,80}(vot|sufrag)|(vot|sufrag)[^.]{0,80}(16|setze|dieciséis|dezaseis|18|dieciocho)[^.]{0,20}(a[ñn]|an[yo])|edad (de voto|para votar|electoral)|edat de vot|idade de voto"
+  }
+ },
+ {
+  "asunto": "Ampliar el derecho de voto de los extranjeros residentes",
+  "subtema": "inst-electoral",
+  "motivo": "solo-un-lado",
+  "eje": "eje-voto-extranjeros",
+  "pregunta": "¿Qué hacer con el derecho de voto de los extranjeros residentes?",
+  "posiciones": [
+   {
+    "id": "ampliar",
+    "nombre": "Reconocerlo en todas las elecciones"
+   }
+  ],
+  "explicacion": "Dos programas piden reconocerlo en todas las elecciones. Los demás no hablan del voto de los extranjeros, salvo sumar-0533, que promueve su participación sin decir en qué elecciones.",
+  "apoyos": [
+   {
+    "id": "erc-0252",
+    "partido": "erc",
+    "posicion": "ampliar",
+    "cita": "Reconèixer el dret a vot actiu i passiu a tota la ciutadania, inherent a la persona i, en tot cas, vinculat a la residència reconeguda mitjançant l’empadronament",
+    "grupo": "19"
+   },
+   {
+    "id": "erc-0287",
+    "partido": "erc",
+    "posicion": "ampliar",
+    "cita": "També la participació en el govern de la societat, en la participació en llocs de presa de decisions, com el dret a votar i ser votat, perquè aquest dret forma part indissociable del conjunt de drets civils i polítics",
+    "grupo": "19"
+   },
+   {
+    "id": "erc-0304",
+    "partido": "erc",
+    "posicion": "ampliar",
+    "cita": "Reconèixer el dret a vot actiu i passiu a tota la ciutadania, i que sigui inherent a la persona i, en tot cas, vinculat a la residència reconeguda mitjançant l’empadronament i no estigui lligat a la nacionalitat",
+    "grupo": "19"
+   },
+   {
+    "id": "erc-0305",
+    "partido": "erc",
+    "posicion": "ampliar",
+    "cita": "Modificar la legislació vigent, entre altres l'article 13 de la Constitució, per a garantir la participació de les persones migrants en la vida pública, eliminant la reciprocitat i inscripció electoral",
+    "grupo": "19"
+   },
+   {
+    "id": "ecp-1083",
+    "partido": "ecp",
+    "posicion": "ampliar",
+    "cita": "incorporar el dret a vot actiu i passiu en totes les eleccions per a les persones estrangeres a partir d’un any de residència a l’Estat espanyol",
+    "grupo": "19"
+   },
+   {
+    "id": "ecp-1084",
+    "partido": "ecp",
+    "posicion": "ampliar",
+    "cita": "Eliminació del requisit d’acords entre països per a l’exercici del sufragi, prioritzant la residència al país a partir d’un any",
+    "grupo": "19"
+   },
+   {
+    "id": "ecp-1230",
+    "partido": "ecp",
+    "posicion": "ampliar",
+    "cita": "Garantir el dret de vot per a les persones immigrades en totes les eleccions, a partir dels tres anys de residència",
+    "grupo": "19"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "inst-electoral"
+   ],
+   "patron": "(?i)(dere(cho|ito)|dret|participaci[oó]n?|sufrag|\\bvot(o|ar|en)?\\b)[^.]{0,120}(extranjer|estranger|estranxeir|migra|immigra|inmigra|resid|empadron|nacionalidad|nacionalitat)|(extranjer|estranger|estranxeir|migra|immigra|inmigra)[^.]{0,120}(\\bvot|sufrag|elec(cio|toral)|participaci[oó]n? pol)|art[ií]cul?[eo]? 13"
+  }
+ },
+ {
+  "asunto": "Recuperar la jurisdicción universal",
+  "subtema": "ext-ddhh",
+  "motivo": "solo-un-lado",
+  "eje": "eje-jurisdiccion-universal",
+  "pregunta": "¿Qué hacer con la jurisdicción universal de los tribunales españoles?",
+  "posiciones": [
+   {
+    "id": "recuperar",
+    "nombre": "Recuperarla como era antes de las reformas de 2009 y 2014"
+   }
+  ],
+  "explicacion": "Cuatro programas piden recuperarla. Ninguno defiende los límites de 2009 y 2014.",
+  "apoyos": [
+   {
+    "id": "sumar-0618",
+    "partido": "sumar",
+    "posicion": "recuperar",
+    "cita": "Recuperación de la justicia universal penal como medio para evitar la impunidad de acciones que atentan contra los derechos más fundamentales del ser humano",
+    "grupo": "06"
+   },
+   {
+    "id": "sumar-0668",
+    "partido": "sumar",
+    "posicion": "recuperar",
+    "cita": "Recuperaremos la jurisdicción universal para perseguir la vulneración de derechos humanos en todo el mundo",
+    "grupo": "06"
+   },
+   {
+    "id": "erc-0094",
+    "partido": "erc",
+    "posicion": "recuperar",
+    "cita": "Esquerra Republicana ha defensat sempre l’aplicació del principi de jurisdicció universal per als crims internacionals com els de guerra o lesa humanitat, oposant-se així a les reformes del PSOE i el PP",
+    "grupo": "06"
+   },
+   {
+    "id": "erc-0230",
+    "partido": "erc",
+    "posicion": "recuperar",
+    "cita": "Derogació de la llei d’amnistia de 15 d’octubre de 1977 i de la Llei orgànica 1/2014 de modificació de la Llei orgànica 6/1985 del Poder Judicial, relativa a la justícia universal",
+    "grupo": "06"
+   },
+   {
+    "id": "pnv-0038",
+    "partido": "pnv",
+    "posicion": "recuperar",
+    "cita": "permitir a las autoridades investigar y procesar a toda persona sospechosa de un crimen de derecho humanitario internacional, con independencia del lugar en el que se haya perpetrado el delito o de la nacionalidad de la persona acusada",
+    "grupo": "06"
+   },
+   {
+    "id": "ecp-1302",
+    "partido": "ecp",
+    "posicion": "recuperar",
+    "cita": "Cal restablir la jurisdicció universal en la Llei orgànica del poder judicial, en el sentit de retornar a la situació legal anterior a la reforma del 2009",
+    "grupo": "06"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "ext-ddhh"
+   ],
+   "patron": "(?i)(jurisdicci[oó]n?|justicia|just[ií]cia|xustiza|xurisdici[oó]n)[^.]{0,20} universal|1/2014|1/2009|lesa human|jurisdikzio unibertsal"
+  }
+ },
+ {
+  "asunto": "Usar u oficializar las lenguas cooficiales en las instituciones del Estado",
+  "subtema": "cul-lenguas-oficiales",
+  "motivo": "solo-un-lado",
+  "eje": "eje-lenguas-instituciones",
+  "pregunta": "¿Qué hacer con las lenguas cooficiales en las instituciones comunes del Estado?",
+  "posiciones": [
+   {
+    "id": "oficiales",
+    "nombre": "Usarlas u oficializarlas también en ellas"
+   }
+  ],
+  "explicacion": "Ocho programas van en la misma dirección. El programa que más defiende el español (vox-0006, vox-0008) habla de garantizarlo en todo el territorio y de atender «al menos» en español, no de excluir las demás lenguas de las instituciones comunes.",
+  "apoyos": [
+   {
+    "id": "sumar-0597",
+    "partido": "sumar",
+    "posicion": "oficiales",
+    "cita": "La pluralidad lingüística no se debe limitar a las comunidades autónomas con lengua propia, sino que su promoción y uso debe extenderse al conjunto de España y sus instituciones",
+    "grupo": "27"
+   },
+   {
+    "id": "erc-0970",
+    "partido": "erc",
+    "posicion": "oficiales",
+    "cita": "Modificar el Reglament del Congrés dels Diputats per tal que el català, el basc, el gallec, l’aragonès, l’asturlleonès, l’occità i les llengües de signes siguin llengües d’ús i de treball de la seva activitat",
+    "grupo": "27"
+   },
+   {
+    "id": "erc-0971",
+    "partido": "erc",
+    "posicion": "oficiales",
+    "cita": "garantir que les institucions estatals atenen oralment, per escrit i virtualment en la llengua oficial que tria el ciutadà",
+    "grupo": "27"
+   },
+   {
+    "id": "erc-0975",
+    "partido": "erc",
+    "posicion": "oficiales",
+    "cita": "Promoure les regulacions necessàries per tal que les traduccions del BOCG i del BOE en les llengües oficials diferents al castellà siguin oficials",
+    "grupo": "27"
+   },
+   {
+    "id": "junts-0682",
+    "partido": "junts",
+    "posicion": "oficiales",
+    "cita": "Cal que el Govern espanyol torni a publicar, amb cost íntegre a càrrec de l’Estat, el BOE en català, eusquera i gallec",
+    "grupo": "27"
+   },
+   {
+    "id": "junts-0758",
+    "partido": "junts",
+    "posicion": "oficiales",
+    "cita": "Assegurar la disponibilitat lingüística dels webs, dels butlletins i de les publicacions de l’Estat (com el BOE) en català",
+    "grupo": "27"
+   },
+   {
+    "id": "junts-0762",
+    "partido": "junts",
+    "posicion": "oficiales",
+    "cita": "Modificar el reglament intern del Congrés per permetre l'ús de les llengües oficials diferents del castellà en les sessions plenàries i a les comissions",
+    "grupo": "27"
+   },
+   {
+    "id": "bildu-0071",
+    "partido": "bildu",
+    "posicion": "oficiales",
+    "cita": "Garantizar el uso del euskera en todas las administraciones públicas dependientes del Estado",
+    "grupo": "27"
+   },
+   {
+    "id": "pnv-0022",
+    "partido": "pnv",
+    "posicion": "oficiales",
+    "cita": "Defenderemos el derecho de las personas al uso de su lengua propia, la correcta aplicación de la cooficialidad y su pleno uso en todos los ámbitos dependientes de la Administración del Estado",
+    "grupo": "27"
+   },
+   {
+    "id": "bng-0277",
+    "partido": "bng",
+    "posicion": "oficiales",
+    "cita": "Asegurar a plena normalización do uso da lingua galega por parte da administración central",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-0919",
+    "partido": "ecp",
+    "posicion": "oficiales",
+    "cita": "oficialitat oral i escrita al Congrés, al Senat, a la resta d’institucions, òrgans i empreses que comparteixen",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-1168",
+    "partido": "ecp",
+    "posicion": "oficiales",
+    "cita": "Aquesta llei també ha de permetre l’ús del català i d’altres llengües de l’estat en institucions, estatals i europees",
+    "grupo": "27"
+   },
+   {
+    "id": "eif-0049",
+    "partido": "eif",
+    "posicion": "oficiales",
+    "cita": "Assegurem la presència de totes les llengües de l’estat en els portals i recursos d’Internet de l’Administració de l’Estat",
+    "grupo": "27"
+   },
+   {
+    "id": "eif-0088",
+    "partido": "eif",
+    "posicion": "oficiales",
+    "cita": "l’oficialitat de les quatre llengües de l’estat a les institucions i organismes comuns i a la documentació i elements d’imatge lingüística de l’estat",
+    "grupo": "27"
+   },
+   {
+    "id": "eif-0089",
+    "partido": "eif",
+    "posicion": "oficiales",
+    "cita": "que les institucions autonòmiques, i els ciutadans de tot l’estat, puguin adreçar-se a les institucions estatals en qualsevol de les quatre llengües",
+    "grupo": "27"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "cul-lenguas-oficiales"
+   ],
+   "patron": "(?i)(lenguas?|lleng[uü]e?s?|linguas?|idiomas?|catal[aàá]n?|gallego|galego|euskera|euskara|valenci[aà])[^.]{0,120}(Congr[eé]s|Senad?|Cortes|Corts|instituci[^.]{0,20}(estat|estad|com[uú]n)|Administraci[oó]n? (General|del Estad|de l.Estat)|oficialidad|oficialitat|oficialidade)|cooficial|plurili?ng|uso del (español|castellano)|[uú]s del castell[aà]|hizkuntz"
+  }
+ },
+ {
+  "asunto": "Dar prevalencia a los convenios autonómicos o tener un marco propio de relaciones laborales",
+  "subtema": "trab-salarios",
+  "motivo": "solo-un-lado",
+  "eje": "eje-convenios-autonomicos",
+  "pregunta": "¿Qué convenio colectivo aplicar si chocan el autonómico y el estatal?",
+  "posiciones": [
+   {
+    "id": "autonomico",
+    "nombre": "Dar prevalencia al autonómico"
+   }
+  ],
+  "explicacion": "Probada también como marco propio de relaciones laborales (erc-0706, junts-0288, bildu-0007, pnv-0156, bng-0020) y como prioridad entre convenio de empresa y de sector (bng-0049): nadie defiende por escrito lo contrario. Junts quiere impulsar los pactos de empresa, pero no pide que prevalezcan.",
+  "apoyos": [
+   {
+    "id": "bildu-0005",
+    "partido": "bildu",
+    "posicion": "autonomico",
+    "cita": "Fin de la estatalización de los convenios, recuperando la prioridad aplicativa de los convenios propios de ámbito vasco, provincial y autonómico",
+    "grupo": "09"
+   },
+   {
+    "id": "pnv-0006",
+    "partido": "pnv",
+    "posicion": "autonomico",
+    "cita": "seguiremos propugnando la prelación de los convenios autonómicos y la defensa de un marco propio de relaciones laborales",
+    "grupo": "09"
+   },
+   {
+    "id": "pnv-0159",
+    "partido": "pnv",
+    "posicion": "autonomico",
+    "cita": "reflejarse la prevalencia de los convenios colectivos de Comunidad Autónoma sobre los estatales cuando resulten más favorables para los y las trabajadoras",
+    "grupo": "09"
+   },
+   {
+    "id": "bng-0049",
+    "partido": "bng",
+    "posicion": "autonomico",
+    "cita": "a prevalencia dos convenios de ámbito provincial ou galego sobre os convenios de ámbito estatal",
+    "grupo": "09"
+   },
+   {
+    "id": "bng-0053",
+    "partido": "bng",
+    "posicion": "autonomico",
+    "cita": "en todo o caso, os convenios de nivel superior ao de empresa teñan prevalencia sobre os de rango inferior e tamén os estatais",
+    "grupo": "09"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "trab-salarios"
+   ],
+   "patron": "(?i)conveni(o|os|s)? (colectiv|co[l·]+ectiu|sectorial|auton|estatal|galeg|vasc|catal|provinc|de empresa|d.empresa|de [aá]mbito|d.[aà]mbit|de nivel)|prelaci[oó]n|prevale[nç][cz]?ia[^.]{0,40}conveni|hitzarmen|marcos? (propio|vasco|galego|gallego|catal[aá]n|auton[oó]mic)[^.]{0,60}(laboral|relaci)|marc (propi|catal[aà])[^.]{0,30}(laboral|relaci)|negociaci[oó]n? colectiva|negociació col"
+  }
+ },
+ {
+  "asunto": "Garantizar que la gestión del agua sea pública",
+  "subtema": "amb-agua-abastecimiento",
+  "motivo": "solo-un-lado",
+  "eje": "eje-gestion-agua",
+  "pregunta": "¿Qué hacer con la gestión del abastecimiento de agua?",
+  "posiciones": [
+   {
+    "id": "publica",
+    "nombre": "Garantizar que sea pública"
+   }
+  ],
+  "explicacion": "Tres programas la piden pública y erc-0777 quiere que «tendeixi a la gestió pública». Ninguno defiende las concesiones a empresas privadas.",
+  "apoyos": [
+   {
+    "id": "sumar-0264",
+    "partido": "sumar",
+    "posicion": "publica",
+    "cita": "Estableceremos el carácter público de la gestión del ciclo integral del agua a través de una ley orgánica, evitando cualquier atisbo de privatización del recurso o su gestión",
+    "grupo": "27"
+   },
+   {
+    "id": "pnv-0133",
+    "partido": "pnv",
+    "posicion": "publica",
+    "cita": "consideramos que la seguridad del abastecimiento y su suministro siempre deben quedar en manos de la gestión pública",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-0035",
+    "partido": "ecp",
+    "posicion": "publica",
+    "cita": "la propietat i la gestió no puguin caure en mans d’interessos lucratius, com en el cas del suport a la remunicipalització de l’aigua",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-0315",
+    "partido": "ecp",
+    "posicion": "publica",
+    "cita": "La gestió de l’aigua ha de ser pública, ha d’estar fora de les lleis del mercat, dels interessos privats",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-0317",
+    "partido": "ecp",
+    "posicion": "publica",
+    "cita": "Blindar legalment el caràcter públic de la gestió de l’aigua des d’una perspectiva de bé comú",
+    "grupo": "27"
+   },
+   {
+    "id": "ecp-0319",
+    "partido": "ecp",
+    "posicion": "publica",
+    "cita": "Donar suport als processos de remunicipalització de l’aigua que s’estan donant",
+    "grupo": "27"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "amb-agua-abastecimiento"
+   ],
+   "patron": "(?i)(agua|aigua|auga|ur\\b)[^.]{0,120}(gesti[oó]n? (p[uú]blic|privad|direct)|xesti[oó]n p[uú]b|p[uú]blico-?privad|privatiz|privatitz|municipali[tz]|bien (com[uú]n|p[uú]blico)|b[eé] (com[uú]|p[uú]blic)|concesi|concessi|canon)|(gesti[oó]n?|privati|municipali)[^.]{0,80}(agua|aigua|auga)|ciclo (integral|urbano) del agua|cicle (integral )?de l.aigua"
+  }
+ },
+ {
+  "asunto": "Sacar la religión del currículo escolar",
+  "subtema": "edu-convivencia",
+  "motivo": "solo-un-lado",
+  "eje": "eje-religion-escuela",
+  "pregunta": "¿Qué hacer con la enseñanza de la religión en la escuela?",
+  "posiciones": [
+   {
+    "id": "retirar",
+    "nombre": "Sacarla del currículo escolar"
+   }
+  ],
+  "explicacion": "La otra posición solo tenía vox-0072, una iniciativa parlamentaria de marzo de 2022 que el programa cita entre sus acciones y no repite como medida. Ningún otro programa defiende por escrito la enseñanza de la religión en la escuela.",
+  "apoyos": [
+   {
+    "id": "sumar-0803",
+    "partido": "sumar",
+    "posicion": "retirar",
+    "cita": "las enseñanzas confesionales no deben integrarse ni en el currículo ni en el horario escolar",
+    "grupo": "20"
+   },
+   {
+    "id": "erc-0207",
+    "partido": "erc",
+    "posicion": "retirar",
+    "cita": "La formació religiosa s’ha de produir a les esglésies, a les mesquites o a l’espai que cada culte decideixi, però no en el marc de l’educació institucional reglada",
+    "grupo": "20"
+   },
+   {
+    "id": "erc-0214",
+    "partido": "erc",
+    "posicion": "retirar",
+    "cita": "Anul·lar els acords entre la Santa Seu i l’Estat espanyol del 1979 que estableixen privilegis religiosos i obliguen a oferir religió catòlica en l’educació reglada",
+    "grupo": "20"
+   },
+   {
+    "id": "bng-0134",
+    "partido": "bng",
+    "posicion": "retirar",
+    "cita": "A materia de Relixión non formará parte do currículo escolar",
+    "grupo": "20"
+   },
+   {
+    "id": "ecp-0689",
+    "partido": "ecp",
+    "posicion": "retirar",
+    "cita": "eliminar l’assignatura confessional de religió del currículum escolar, que quedarà exclosa de l’escola pública",
+    "grupo": "20"
+   },
+   {
+    "id": "ecp-1368",
+    "partido": "ecp",
+    "posicion": "retirar",
+    "cita": "Eliminar la religió del currículum escolar",
+    "grupo": "20"
+   }
+  ],
+  "filtro": {
+   "subtemas": [
+    "edu-convivencia",
+    "inst-laicidad"
+   ],
+   "patron": "(?i)(religi[oó]n?|relixi[oó]n|religios[ao]|relixios[ao]|confesional|confessional|laic[ao]?)[^.]{0,120}(escuela|escola|curr[ií]cul|asignatura|assignatura|materia|matèria|ense[ñn]a|ensenyament|ensino|educati|educaci|centros|centres|hijos|fills)|(asignatura|assignatura|materia|matèria|ense[ñn]anza|ensenyament|ensino|formaci[oó]n?|educaci[oó]n?|escola|escuela)[^.]{0,60}(religi|relixi|confes|laic)"
+  }
+ }
+]

@@ -1,0 +1,59 @@
+general: mismos criterios que es-007 y es-008: «Generalitat de Catalunya» y «Mossos d'Esquadra» en catalán; «Govern de Catalunya» → «Gobierno de Cataluña»; «haver de» → «tener que»; «cal» → «hay que / es necesario»; «donar suport» → «dar apoyo»; «recerca» → «investigación»; sin punto final donde el original no lo lleva (0666, 0742).
+general: organismos catalanes con forma castellana de uso (Consejo del Audiovisual de Cataluña, Servicio Meteorológico de Cataluña, Agentes Rurales, CCMA, institutos de investigación de 0656, Museo Nacional de Arte de Cataluña, Comité Olímpico de Cataluña) traducidos; «Memorial Democràtic» (0704) y «Fundació Catalunya Cultura» (0771), sin traducir.
+junts-0624: «metastàtic» → «metastásico».
+junts-0625: «terra enganxós» → «suelo pegajoso»; «la sensibilització, l'atenció i la prevenció… ha de ser» → singular mantenido.
+junts-0631: «així com per la igualtat» → «así como por la igualdad», construcción mantenida.
+junts-0635: «que puguin gaudir cadascun i de manera no simultània» → literal.
+junts-0639: «dones i noies» → «mujeres y chicas»; «deep fake porno» copiado.
+junts-0647: «La falta… és degut» → «se debe» (concordancia).
+junts-0648: «que cap govern… s'ha atrevit a derogar-la» → sin el pronombre repetido.
+junts-0649: «1618 anys» copiado (falta el guion de 16-18); «adequarlos» → «adecuarlos» (guion perdido), también en la cita.
+junts-0651: «captació de talent d'arreu dels nostres centres» → «de todas partes de nuestros centros», pasaje oscuro, literal.
+junts-0652: «Un nou estat» → «Un nuevo estado».
+junts-0656: «de gestió de personal i acadèmica» literal; «hi destinen» → «destinan a ello»; «Fons d'Inversió Barcelona Graduate School of Economics (GSE)» → «Fondo de Inversión…».
+junts-0661: «LRSAL el 2015» copiado (la ley es de 2013; 0705 dice 2013).
+junts-0665: «els ajuntaments Els ajuntaments» → se mantiene la falta de puntuación entre el epígrafe y el texto; «dotar-lo» → «dotarla» (la financiación).
+junts-0668: quitado el espacio antes del punto.
+junts-0669: «els secretaris i interventors que… Catalunya havia realitzat amb èxit» → literal, frase oscura del original; «EAPC» copiada.
+junts-0683: «una norma que… ni tampoc ha estat avalat» → «avalada» (concordancia).
+junts-0684: «tal com estava previst a les lleis… i a la connivència» → «y a la connivencia», ambigüedad mantenida.
+junts-0686: «darrera instància» → «última instancia».
+junts-0690: «procura» se deja (profesión de los procuradores).
+junts-0691: «Palau de Medinaceli» → «Palacio de Medinaceli».
+junts-0693: «un import mínim equiparable a les del règim públic» → «a las», sin antecedente, literal; «que les pensions…, es pugui sol·licitar el seu complement» → «que de las pensiones… se pueda solicitar su complemento» (construcción corregida).
+junts-0697: «mitjançant la introducció.» → frase truncada en el original, literal; «ocupació il·legal» → «ocupación ilegal».
+junts-0702: «acompleixen llur activitat» → «llevan a cabo su actividad», también en la cita.
+junts-0705: «PNB» → «PNV» (sigla castellana del partido).
+junts-0709: «Llei mordassa» → «Ley mordaza»; «aplicatius» → «aplicativos».
+junts-0710: «Per Exemple» → «Por ejemplo» (mayúscula errónea); «i que no ho ha fet» → literal.
+junts-0712: «competències… que seran assumides» → literal.
+junts-0720: «Mossos D'esquadra» → «Mossos d'Esquadra» (errata).
+junts-0722: «Els continuats problemes… és un exemple» → singular mantenido.
+junts-0724: «hi ha de disposar les estructures perquè estiguin preparades» → «tiene que disponer para ello las estructuras», pasaje poco claro.
+junts-0726: «els ADF» → «las ADF» (agrupaciones de defensa forestal).
+junts-0727: «model… que disposa Catalunya» → «del que dispone».
+junts-0733: «triple actuació» de la que el original solo da una parte; literal.
+junts-0735: «Ministeri de defensa» → «Ministerio de Defensa» (como en 0734); «a banda de» → «al margen de».
+junts-0737: «destinarlos» con el guion perdido en el original.
+junts-0739: «al marge del de la federació» → «de la de la federación» (concordancia con «autorización»); «i es bo» → «y es bueno».
+junts-0740: «nouvinguts» → «recién llegados»; «nens» → «niños».
+junts-0746: «senyera» → «señera»; «estelada» se deja (DLE).
+junts-0753: «quan vèiem que cada any es rebaixen» → tiempos mantenidos.
+junts-0754: «Unió Europa» → «Unión Europea» (errata); «Conselleria» → «Consejería».
+junts-0757: «País Valencià» → «País Valenciano», como en los demás lotes.
+junts-0760: «Condicionar els suports… perquè es compleixi» → «para que se cumpla».
+junts-0768: «les inversions que han de fer» → sin sujeto explícito, literal.
+junts-0769: «racionalitzar i professionalitzar-los» → «racionalizarlas y profesionalizarlas» (las enseñanzas).
+junts-0771: «entre d'altres» → «entre otros».
+junts-0774: «evitar que marxin» → «que se marchen», sin sujeto claro, literal.
+junts-0775, 0776: «múltiple(s)» de TDT → «múltiplex» (término castellano).
+junts-0781: «la necessitat que la Catalunya estat ha d'abordar» → «la necesidad de que… tiene que abordar», construcción mantenida.
+junts-0782: «GEH» → «GEI»; «Impulsar… i promourem» → mezcla mantenida; «en el que en correspongui» → «en lo que corresponda».
+junts-0800: «Ley de Montes» en castellano en el original.
+junts-0806: «si poden tractar-se» → «sí pueden» (tilde).
+junts-0810: «pirotècnica» → «pirotecnia».
+junts-0814: «formació dels mitjans de comunicació» literal.
+junts-0818: «plant based» copiado.
+junts-0820: «suplir les mancances que han quedat fora de regulació» literal.
+junts-0823: «prohibició de sacrifici d'aus en un dia» → literal (seguramente, aves de un día).
+junts-0825: «un petit percentatge… siguin» → «sea» (concordancia).

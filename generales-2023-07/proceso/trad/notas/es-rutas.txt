@@ -1,0 +1,27 @@
+general: mismas pautas que es-001…017: «ocupació» laboral → «empleo»; «tothom» → «todo el mundo»; «recerca» → «investigación»; «tracta» → «trata»; «Països Catalans» → «Países Catalanes»; «Galiza» → «Galicia»; «Generalitat de Catalunya» y «Rodalies» en catalán; numeración, puntuación final y mayúsculas como en el original, aunque sean irregulares.
+titulo:erc: «Defensa Catalunya!» → «¡Defiende Cataluña!» (imperativo), como en erc-0002.
+titulo:junts, ruta:junts:1: «Per Catalunya» → «Por Cataluña» (lema); el «Per» + infinitivo de los apartados 1, 2 y 3 → «Para».
+titulo:ecp: «A favor teu» → «A tu favor» (lema).
+ruta:erc:44: «en defesa» → «en defensa» (errata).
+ruta:erc:79, 104, 126: «vers» → «frente a» (contraposición).
+ruta:erc:103: «reforma fiscal integra» → «íntegra» (falta la tilde; también podría ser errata de «integral»).
+ruta:erc:104: «rendes dels treball» → «rentas del trabajo» (errata).
+ruta:erc:145: «pensions sostenibles i equiparades» → plural mantenido (concuerda con las pensiones, no con el sistema).
+ruta:erc:146: el original repite el número 6 (131 y 146); copiado.
+ruta:erc:160: «no defensa el animals» → «no defiende a los animales» (errata).
+ruta:junts:39: «Impagament disposició addicional tercera de l'EAC» → sin nexo, como el original; EAC se copia.
+ruta:junts:74: «TRADEs» copiado con su -s.
+ruta:junts:92: «Mix elèctric i al tancament de les nuclears» → «Mix eléctrico y al cierre de las nucleares»: el «al» descolgado se deja literal, sentido oscuro.
+ruta:junts:115 y 17: «Ensenyament» → «Enseñanza»; «Educació» → «Educación».
+ruta:ecp:15: «pel canvi de model» → «por el cambio de modelo» (podría ser causa o fin).
+ruta:ecp:35: «Aprofundir les reformes al sistema» → «Profundizar las reformas en el sistema».
+ruta:ecp:56: «per impulsarne una política pública forta» → «para impulsar una política pública fuerte al respecto»: «al respecto» recoge el pronombre «-ne».
+ruta:ecp:75: «La gestió els ports» → «La gestión de los puertos» (falta «de» en el original).
+ruta:ecp:94: «dret a ser infant» → «derecho a ser niño».
+ruta:ecp:112: «mesures fiscals que protegeixin… i fomenti» → singular mantenido («fomente»), puede referirse a la ley.
+ruta:ecp:129: «la seva internacionalització… els seus territoris» → «su», «sus», sin antecedente en el título.
+ruta:ecp:211: «donar suport les experiències» → «dar apoyo a las experiencias» (falta la preposición).
+ruta:ecp:216: «els i les nostres representants» → «nuestros y nuestras representantes».
+ruta:ecp:243: «Desgovernamentar» → «Desgubernamentalizar».
+ruta:compromis:7: «Espors» → «Deportes» (errata de «Esports»).
+ruta:compromis:4: «Administracions Properes» → «Administraciones Cercanas».

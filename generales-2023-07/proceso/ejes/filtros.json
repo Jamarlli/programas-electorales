@@ -1,0 +1,673 @@
+{
+ "eje-unidad-mercado": {
+  "subtemas": [
+   "eco-pymes",
+   "eco-comercio"
+  ],
+  "patron": "(?i)unidad de(l)? mercado|unitat de mercat|unidade de mercado|20/2013|llic[èe]ncia comercial única|mercado interior"
+ },
+ "eje-mercosur-2023": {
+  "subtemas": [
+   "eco-comercio-exterior",
+   "ext-latam"
+  ],
+  "patron": "(?i)mercosu[rl]|(acuerdo|acord|tratado|tractat)s? (comercial|de libre comercio|de lliure comer|de libre comercio)|\\bTTIP\\b|\\bCETA\\b"
+ },
+ "eje-irpf-2023": {
+  "subtemas": [
+   "hac-irpf"
+  ],
+  "patron": "(?i)\\bIRPF\\b|[Rr]enta de las [Pp]ersonas|[Rr]enda (de les|das) [Pp]erso|[Dd]eflact|quen máis renda|escales impositives|progresividad (fiscal|del sistema)|\\bPFEZ\\b"
+ },
+ "eje-grandes-fortunas": {
+  "subtemas": [
+   "hac-riqueza"
+  ],
+  "patron": "(?i)[Gg]randes [Ff]ortunas|GRANDES FORTUNAS|[Gg]rans fortunes|[Gg]randes patrimonios|[Gg]rans patrimonis|[Ii]mpuestos? (de solidaridad|sobre la riqueza)|[Ii]mpost sobre la [Rr]iquesa|fortuna handi|impuesto global|impost de patrimoni"
+ },
+ "eje-patrimonio-sucesiones": {
+  "subtemas": [
+   "hac-riqueza"
+  ],
+  "patron": "(?i)[Ii]mpuesto (sobre (el )?|de(l)? )[Pp]atrimonio|[Ii]mpost(os)? (de|sobre) (el )?[Pp]atrimoni|[Ii]mposto (sobre|de) (o )?[Pp]atrimonio|[Ss]ucesion(es|s)|[Ss]uccessions|[Hh]erencia universal|[Dd]umping fiscal|competencia fiscal|suelo fiscal|sòl fiscal|(impuesto|régimen)[^.]{0,40}grandes patrimonios|oinordetza"
+ },
+ "eje-gravamenes-banca-energeticas": {
+  "subtemas": [
+   "hac-riqueza",
+   "terr-foral"
+  ],
+  "patron": "(?i)(impuesto|impost|imposto|gravamen|gravámenes|gravàmen|prestaci)[^.]{0,120}(banca|bancari|energétic|energètic|enerxétic|financier)|(banca|energétic|energètic|enerxétic)[^.]{0,80}(impuesto|impost|gravam|grav[àá]men)"
+ },
+ "eje-sociedades-2023": {
+  "subtemas": [
+   "hac-sociedades"
+  ],
+  "patron": "(?i)(impuesto|impost|imposto) (de|sobre) (les |las |a renda das )?(sociedades|societats)|tipo mínimo|tipus mínim|tributación mínima|\\bBEPS\\b"
+ },
+ "eje-reforma-laboral-2021": {
+  "subtemas": [
+   "trab-legislacion"
+  ],
+  "patron": "(?i)[Rr]eforma(s)? [Ll]aboral|[Rr]eformes laborals|contrarreformas? laborais|[Rr]eformas laborais|[Rr]eformas en marcha|[Rr]eformes del Mercat de Treball|Estatut[oa]? d(e los|el|els|o) [Tt](rabajadores|reball)|lan-erreforma|estatuto do trab|estatuto del trabajo del"
+ },
+ "eje-despido-2023": {
+  "subtemas": [
+   "trab-legislacion"
+  ],
+  "patron": "(?i)[Dd]espido|DESPIDO|[Aa]comiadament|[Dd]espedimento|cuentas individuales|[Mm]o(ch|tx)ila austr|fons de capitalització|salari(o)?s de (tramitac|[AT] tramit)|45 d[ií][ae]s|kaleratze"
+ },
+ "eje-smi-2023": {
+  "subtemas": [
+   "trab-salarios"
+  ],
+  "patron": "(?i)salario mínimo|salari mínim|\\bSMI\\b|60 ?% (do|del) sal[aá]ri"
+ },
+ "eje-jornada-2023": {
+  "subtemas": [
+   "trab-jornada"
+  ],
+  "patron": "(?i)[Jj]ornad(a|as|es) (laboral|m[aà]xim|setmanal|semanal|de treball|de trabajo)|[Xx]ornada|cuatro días|quatre dies|catro días|semana laboral|setmana laboral|(32|35|37,5) hor|lanaldi"
+ },
+ "eje-jubilacion-2023": {
+  "subtemas": [
+   "trab-jubilacion"
+  ],
+  "patron": "(?i)[Ee]da[dt] (legal |ordin[aà]ria |efectiva )?de (la )?jubilaci|[Jj]ubilaci[óo]n? (ordin|anticip|parcial|activa|flexible)|[Xx]ubilación (ordin|antic|parc)|65 (anos|años|anys)|esperan[zç]a de vida|factor de sosteni|erretiro"
+ },
+ "eje-ingreso-minimo-2023": {
+  "subtemas": [
+   "soc-pobreza"
+  ],
+  "patron": "(?i)ingreso mínimo|ingr[eé]s mínim|\\bIMV\\b|renta (mínima|garantizada)|renda (mínima|garantida)|reinserción laboral"
+ },
+ "eje-gestacion-2023": {
+  "subtemas": [
+   "soc-familias"
+  ],
+  "patron": "(?i)[Ss]ubrogad|[Vv]ientres de|[Vv]entres de|gestaci[óo]n? per |gestación por sustitución|surrogat"
+ },
+ "eje-gestion-sanidad": {
+  "subtemas": [
+   "san-sns"
+  ],
+  "patron": "(?i)[Pp]rivati[tz][^.]{0,120}[Ss]ani|[Ss]ani[^.]{0,160}[Pp]rivat|[Ss]alu[td][^.]{0,120}[Pp]rivati[tz]|[Ss]anitat (pública|privada)|[Ss]anidade? (pública|privada)|(gestió|gestión|xestión)[^.]{0,60}(sanitat|sanitari|sanidad|sanidade|salu[td])|15/(19)?97|[Cc]oncierto[^.]{0,40}sani|[Cc]oncert[^.]{0,40}sani|serveis totalment privatitzats|mercantilitzar la salut|osasun"
+ },
+ "eje-aborto-2023": {
+  "subtemas": [
+   "san-ive"
+  ],
+  "patron": "(?i)[Aa]bort|[Ii]nterrup(ción|ció) (voluntaria|voluntària|do|del|de l)|INTERRUPCIÓN VOLUNTARIA|\\bIVE\\b|172 quater|objeción de conciencia|OBJECIÓN DE CONCIENCIA|objecció de consciència|haurdunaldi|avort|embar(azo|às|azada)|172 quater"
+ },
+ "eje-eutanasia-2023": {
+  "subtemas": [
+   "san-eutanasia"
+  ],
+  "patron": "(?i)[Ee]utan[aà]sia|muerte digna|mort digna|morte digna|ayuda para morir|3/2021|morir dign|dignitat"
+ },
+ "eje-lomloe-2023": {
+  "subtemas": [
+   "edu-sistema"
+  ],
+  "patron": "(?i)lomloe|celaá|le(y|i) (orgánica )?(nacional )?de educación|llei d.educació|lei galega de educación|leyes educativas|lleis educatives"
+ },
+ "eje-concertada-2023": {
+  "subtemas": [
+   "edu-centros"
+  ],
+  "patron": "(?i)[Cc]entros (públicos, privados o )?concertados|CENTROS CONCERTADOS|(xarxa|red|places|plazas|escola|escuela|enseñanza|educación|ensenyament|ensino|rede) concertad[ao]s?|places concertades|ensenyament concertat|[Cc]oncertos? educativos|concertos en todos|[Cc]onciertos? educ|[Cc]oncerts educ|[Cc]heque escolar|[Ll]ibre elección de centro|LIBERTAD DE LOS PADRES|[Ll]ibertad de (los )?(padres|elección)|segrega|\\bLODE\\b|itunpeko"
+ },
+ "eje-ebau-2023": {
+  "subtemas": [
+   "edu-universidad",
+   "edu-sistema"
+  ],
+  "patron": "(?i)\\bEBAU\\b|\\bEvAU\\b|selectividad|selectivitat|\\bABAU\\b|(prueba|prova|proba)s? (única |común )?d.{1,3}acc[eé]so?|acceso a la universidad|accés a la universitat"
+ },
+ "eje-selecciones-2023": {
+  "subtemas": [
+   "cul-selecciones"
+  ],
+  "patron": "(?i)[Ss]eleccion(e)?s|[Ss]eleccións|[Ss]elecci[óo]n (vasca|gallega|galega|catalana|nacional|española)|competicion(e)?s (oficiales )?internacional|competicións deportivas|presencia internacional|competicions|[Ll]ey del [Dd]eporte|federacion(e)?s (catalan|galeg|vasc|deportiv)|[Ss]elekzio"
+ },
+ "eje-requisito-linguistico": {
+  "subtemas": [
+   "cul-lenguas-oficiales"
+  ],
+  "patron": "(?i)requisit[^.]{0,30}(ling|leng|lleng|idioma)|(coneixement|conocimiento|coñecemento|desconocimiento|capacitació|competència)[^.]{0,40}(lengua|llengua|lingua|lingüística|català|catalán|euskera|galego|gallego|valenci)|(català|catalán|euskera|galego|gallego|valencià)[^.]{0,40}requisit"
+ },
+ "eje-lengua-escuela": {
+  "subtemas": [
+   "cul-lengua-ensenanza"
+  ],
+  "patron": "(?i)[Ii]mmersió|[Ii]nmersión|[Ii]nmersion|[Vv]ehicular|educado en español|no imposición del|modelo lingüístico|model lingüístic|equilibrio lingüístico|en (castellano|català|galego|euskera|valencià)\\b|lengua cooficial|murgiltze|educación en español|ensino en galego|ensenyament en "
+ },
+ "eje-eolica-marina": {
+  "subtemas": [
+   "ener-renovables"
+  ],
+  "patron": "(?i)e[óòo]lic[ao]s?[^.]{0,20}(mari|off|flot)|off-?shore|\\bPOEM\\b"
+ },
+ "eje-mercado-electrico": {
+  "subtemas": [
+   "ener-mercado"
+  ],
+  "patron": "(?i)[Mm]arginalista|[Mm]ercado (mayorista|eléctrico|marginal)|MERCADO MAYORISTA|[Mm]ercat (elèctric|majorista|marginal)|tope al gas|topall? (al|del) gas|excepci[óo]n? ib[eè]ric|subhasta|subasta|precio de la (luz|electricidad)|preu de (la llum|l.electricitat)|prezo da|merkatu elektriko|excepción ibérica|excepció ibèrica"
+ },
+ "eje-nuclear-2023": {
+  "subtemas": [
+   "ener-mix"
+  ],
+  "patron": "(?i)[Nn]uclear|NUCLEAR|radi[oa]activ|\\bSMR\\b|central(e|é)?s atómicas"
+ },
+ "eje-clima-2023": {
+  "subtemas": [
+   "amb-clima"
+  ],
+  "patron": "(?i)[Ll]e(y|i) (estatal )?de [Cc]ambio [Cc]lim[aá]tico|[Ll]lei de [Cc]anvi [Cc]lim[aà]tic|[Aa]cuerdos? de París|[Aa]cords? de París|[Aa]cordos? de París|7/2021|[Oo]b[jx]e[ct]*ti?(vos|us)[^.]{0,60}([Dd]escarboni|[Ee]mis|[Cc]lim)|([Rr]educción|[Rr]educció|[Rr]edución|[Rr]educir|[Rr]eduir)[^.]{0,30}[Ee]mis|[Nn]eutralidade? (climática|en carbono)|[Nn]eutralitat climàtica|[Cc]ompromisos climáticos|[Ee]missions (netes )?nul|[Pp]acto [Vv]erde|[Pp]acte [Vv]erd|fanatismo climático|religión climática|klima-aldaketa"
+ },
+ "eje-costas-2023": {
+  "subtemas": [
+   "amb-costas"
+  ],
+  "patron": "(?i)(ley|llei|lei) de cost|servidumbre de protec|servitud de protec|deslinde|dominio público marítimo|domini públic marítim|llei costes|normativa de costas|competencias en materia de costas|franja litoral|competències[^.]{0,250}\\bcostes\\b"
+ },
+ "eje-zonas-bajas-emisiones": {
+  "subtemas": [
+   "amb-residuos",
+   "trans-publico"
+  ],
+  "patron": "(?i)baj(as|es) emisiones|baixes emissions|baixas emisi|\\bZBE\\b|restricciones a la movilidad|etiquetas? ambiental|calidad del aire|qualitat de l.aire|calidade do ar"
+ },
+ "eje-tauromaquia-2023": {
+  "subtemas": [
+   "amb-animales"
+  ],
+  "patron": "(?i)[Tt]auro[mb]|[Tt]aurom[aà]quia|[Tt]aurin|[Tt]oros\\b|\\bbraus?\\b|[Cc]urses de|18/2013|[Bb]ous\\b|zezenket|\\btouradas?\\b|\\btouros\\b|corridas de"
+ },
+ "eje-trasvases": {
+  "subtemas": [
+   "amb-agua-planificacion"
+  ],
+  "patron": "(?i)[Tt]ra[sn]s?vas(e|es|ament|aments)\\b|[Ii]nterconexi[óo]n(es)? de|[Ii]nterconnexi[^.]{0,20}(conques|xarx)|PACTO NACIONAL DEL AGUA|[Pp]lan (Nacional del Agua|Hidrológico Nacional)|Tajo-Segura|Tajo|unidad de cuenca|urjauzi"
+ },
+ "eje-regadio-2023": {
+  "subtemas": [
+   "amb-agua-planificacion",
+   "agri-pac"
+  ],
+  "patron": "(?i)regad[ií]o|regadiu|superficie de riego|regantes|regants"
+ },
+ "eje-lobo-2023": {
+  "subtemas": [
+   "agri-rural",
+   "amb-biodiversidad"
+  ],
+  "patron": "(?i)\\blobos?\\b|\\bllops?\\b|LESPRE|especies amenazadas|control de (las )?poblaciones"
+ },
+ "eje-peajes": {
+  "subtemas": [
+   "trans-carreteras"
+  ],
+  "patron": "(?i)[Pp]eaje|[Pp]eatge|[Pp]eaxe|[Vv]inyeta|[Vv]iñeta|[Pp]ago por uso|[Pp]agament per ús|[Aa]utopist|[Aa]utoestrada|\\bAP-|bidesari"
+ },
+ "eje-motor-combustion": {
+  "subtemas": [
+   "trans-publico",
+   "eco-industria"
+  ],
+  "patron": "(?i)combusti(ón|ó)[^.]{0,20}(interna|2035)|(motor|motores|motors|coches|vehículos|vehicles|cotxes)[^.]{0,20}combusti|2035|2040"
+ },
+ "eje-ley-vivienda-2023": {
+  "subtemas": [
+   "viv-alquiler"
+  ],
+  "patron": "(?i)[Ll]ey (12/2023 )?(estatal )?(de|por el derecho a la) [Vv]ivienda|[Ll]lei (estatal )?(12/2023,? )?(de 24 de maig )?(d.|pel dret a l.)[Hh]abitatge|[Ll]ei (estatal )?(de|da|pola) [Vv]ivenda|12/2023|[Mm]erca(do|t) tensiona|[Zz]on(as|es) tensiona|[Cc]ontrol de rentas|[Rr]egulaci[óo]n?[^.]{0,30}(alquiler|lloguer|aluguer)|[Pp]re(cio|u|zo)s?[^.]{0,25}(alquiler|lloguer|aluguer)|[Aa]rrendam[ei]e?nt|contención de los precios|etxebizitza lege|ley de derecho a la vivienda"
+ },
+ "eje-regularizacion-2023": {
+  "subtemas": [
+   "mig-extranjeria",
+   "mig-fronteras"
+  ],
+  "patron": "(?i)[Rr]egularitz|[Rr]egularización (administrativa|permanente|extraordinaria|de (las )?personas|de inmig)|[Rr]egularizar (a|l)|(institución|proceso|figuras|vías) de(l)? arraigo|arrelament|[Ee]xpulsi[óo]n?|[Ee]xpulsa|situació(n)? (administrativa )?(irregular|ilegal|en frontera)|situación de ilegalidad|administrativ[ae]? irregular|([Ii]n)?[Mm]igra(ntes|ción|ció|nts|tòria) (irregular|ilegal|il·legal)|[Dd]eportaci|[Ll]e(y|i) d[ea] [Ee]([xs])tranjer|[Ll]lei d.estrangeria|[Mm]igración (regular|circular)|\\bLOEX\\b|erregulariza"
+ },
+ "eje-nacionalidad-2023": {
+  "subtemas": [
+   "mig-extranjeria",
+   "mig-emigracion"
+  ],
+  "patron": "(?i)nacionalidad|nacionalitat|nacionalidade|naturalizaci|ius soli"
+ },
+ "eje-devoluciones-frontera": {
+  "subtemas": [
+   "mig-fronteras",
+   "mig-asilo",
+   "mig-extranjeria"
+  ],
+  "patron": "(?i)devoluci(ón|ones|ó|ons|óns)[^.]{0,40}(calient|calent|quent|sum[aà]ri|front|inmediat|immediat|puerto|marroc|marruecos)|rechazo en frontera|expulsions immediates|bloqueo naval|concertin|valla|\\btanques\\b"
+ },
+ "eje-cie-2023": {
+  "subtemas": [
+   "mig-fronteras",
+   "mig-extranjeria"
+  ],
+  "patron": "(?i)\\bCIEs?\\b|centros? de internam|centres? d.internament|internamiento de extranj"
+ },
+ "eje-menores-migrantes": {
+  "subtemas": [
+   "mig-menores"
+  ],
+  "patron": "(?i)no acompa(ñ|ny|ñ)|sin referente|(?-i:\\bMENAs?\\b)|[Mm]enores (extranj|migr|inmigr)|[Mm]enors (estrang|migr)|migra(ts|ntes) sols|referent familiar|[Jj]oves (migra|extut)|[Mm]enores migrantes|adingabe|(niñ[oa]s|menores|infants|menors|nenos)[^.]{0,30}(migrant|migrad|acompañad|acompanyad)"
+ },
+ "eje-prestaciones-extranjeros": {
+  "subtemas": [
+   "mig-prestaciones"
+  ],
+  "patron": "(?i)[Pp]rioridad nacional|preferencia sanitaria|[Aa]cceso universal|[Aa]ccés universal|7/2018|[Ee]mpadron|[Pp]adr[óo]n? (municipal|como)|residencia legal|residente legal|lugar de nacimiento|qüestions d.origen|poboación migrante|(ayudas|prestaciones|sanitaria|sanitari|prestacions|ajuts)[^.]{0,80}([Ii]nmigra|[Mm]igrant|extranjer|estranger)|([Ii]nmigra|[Mm]igrant|migrad|extranjer|estranger)[^.]{0,80}(ayudas|prestacion|sanitat|sanidad|sanitari|ajuts)|situación irregular"
+ },
+ "eje-cgpj-2023": {
+  "subtemas": [
+   "jus-cgpj"
+  ],
+  "patron": "(?i)CGPJ|[Pp]oder [Jj]udicial|PODER JUDICIAL|[Pp]oder [Xx]udicial|govern dels jutges|gobierno de los jueces|vocales|vocals|Botere Judizial"
+ },
+ "eje-instruccion-penal": {
+  "subtemas": [
+   "jus-cgpj",
+   "jus-penal"
+  ],
+  "patron": "(?i)instrucci(ón|ó)[^.]{0,40}(penal|fiscal|causa)|(fiscal|fiscalía|fiscalia)[^.]{0,40}instru|juez de garantías|jutge de garanties|enjuiciamiento criminal|enjudiciament criminal"
+ },
+ "eje-prision-permanente": {
+  "subtemas": [
+   "jus-penal"
+  ],
+  "patron": "(?i)[Pp]risión permanente|PRISIÓN PERMANENTE|[Pp]resó permanent|[Cc]aden?a perp[eè]tua|biziarteko"
+ },
+ "eje-policias-autonomicas": {
+  "subtemas": [
+   "jus-policia"
+  ],
+  "patron": "(?i)polic[ií]as? (autonómic|autonòmic|foral|galega|canaria|integral|de catalunya)|mossos|ertzain|foruzain|agrupaci[óo]n? de tr[áa](fico|nsit)|(competencia|competèncie)s[^.]{0,40}(seguridad|seguretat|seguranza)"
+ },
+ "eje-paridad-2023": {
+  "subtemas": [
+   "der-igualdad-genero",
+   "der-igualdad-laboral"
+  ],
+  "patron": "(?i)cuotas? de (género|mujeres)|quotes? de g[èe]nere|\\bparidade?\\b|\\bparitat\\b|\\bparit[aà]ri|llist(a|es) cremallera|listas? (electorales )?cremallera|representación equilibrada|presencia equilibrada|(mujeres|mulleres|dones)[^.]{0,60}(directiv|(de|en) decisi|liderazgo|lideratge|cargos)|presencia (de (las )?mujeres|femenina)"
+ },
+ "eje-violencia-genero-2023": {
+  "subtemas": [
+   "der-violencia-genero"
+  ],
+  "patron": "(?i)[Ll]e(y|i|yes)[^.]{0,60}[Vv]iolencia (de|contra|sobre|machista|intrafam|dom)|[Ll]lei[^.]{0,60}[Vv]iol[eè]nci|1/2004|[Pp]acto de Estado contra la|[Pp]acte d.Estat contra|PACTO DE ESTADO|[Vv]iolencia (intrafamiliar|doméstica|en el ámbito doméstico)|[Nn]egacioni|[Cc]onveni[o]? de [EIeIi]stanbul|[Cc]onveni d.Istanbul|Estambul|[Tt]eoría de género|asimetría penal|genero-indarkeria|violencias? machistas?|violèncie?s? masclist"
+ },
+ "eje-libertad-sexual": {
+  "subtemas": [
+   "der-violencia-genero",
+   "jus-penal"
+  ],
+  "patron": "(?i)s[óo]lo s[ií] es s[ií]|s[ií] és s[ií]|10/2022|libertad sexual|llibertat sexual|liberdade sexual|centros de crisis|centres de crisi"
+ },
+ "eje-prostitucion-2023": {
+  "subtemas": [
+   "der-trata"
+  ],
+  "patron": "(?i)[Pp]rostitu|[Pp]roxenet|[Tt]ercer[ií]a locativa|[Tt]rabajo sexual|[Tt]reball sexual|explotaci[óo]n? sexual|[Aa]bolici|[Tt]rata de (mujeres|seres|personas)|prostituzio"
+ },
+ "eje-ley-trans-2023": {
+  "subtemas": [
+   "der-lgtbi"
+  ],
+  "patron": "4/2023|[Tt]rans\\b|TRANS|[Tt]ransex|LGTBI|LGTBQ|LGBT|no binari|no binàri|cambio de sexo|autodeterminación de género"
+ },
+ "eje-ley-seguridad-ciudadana": {
+  "subtemas": [
+   "der-libertades"
+  ],
+  "patron": "(?i)[Ss]eguridad [Cc]iudadana|[Ss]eguretat [Cc]iutadana|[Ss]eguridade [Cc]idadá|4/2015|[Mm]orda(za|ssa)|principio de autoridad|pelotas de goma|bales de goma|[Mm]ozal|agentes? de (la )?autoridad"
+ },
+ "eje-simbolos-corona": {
+  "subtemas": [
+   "der-libertades"
+  ],
+  "patron": "(?i)ultra[jt]|aldrax|inj[uú]ri|símbolos[^.]{0,30}(nación|nacional|estado|españa)|delit(o|os|e|es) d(e|’|.)[^.]{0,20}(opini|expres|odi)|libertad de expresión|llibertat d.expressió|liberdade de expresión"
+ },
+ "eje-memoria-2023": {
+  "subtemas": [
+   "der-memoria"
+  ],
+  "patron": "(?i)[Mm]emoria|MEMORIA|[Mm]emòria|[Cc]oncordia|[Ff]ranquis|FRANQUIS|[Ff]osas|[Ff]osses|[Ee]xhumaci|[Cc]uelgamuros|[Mm]emoriaren"
+ },
+ "eje-referendo-autodeterminacion": {
+  "subtemas": [
+   "terr-autodeterminacion",
+   "terr-proces-penal"
+  ],
+  "patron": "(?i)[Rr]efer[éeè]nd|[Aa]utodetermin|[Dd]erecho a decidir|[Dd]ret a decidir|[Dd]ereito a decidir|decidir (el seu|lliurement|libremente|nuestro|su)[^.]{0,20}[Ff]utur|estat independent|[Ss]ecesi|[Ss]eparatis|erabakitze eskubide|autodeterminazio"
+ },
+ "eje-sedicion-2023": {
+  "subtemas": [
+   "terr-proces-penal"
+  ],
+  "patron": "(?i)[Ss]edici|[Mm]alversaci|[Dd]es[óo]rden|[Dd]esordres públics|sedizio"
+ },
+ "eje-amnistia-proces": {
+  "subtemas": [
+   "terr-proces-penal"
+  ],
+  "patron": "(?i)[Aa]mnist[ií]a|[Aa]mnistiar|[Ii]ndult|[Rr]epresaliad|[Dd]esjudiciali|[Ll]awfare|[Cc]auses judicials|integridad territorial|judicialització"
+ },
+ "eje-competencias-autonomicas": {
+  "subtemas": [
+   "terr-competencias",
+   "terr-general"
+  ],
+  "patron": "(?i)competencias (pendientes|en Educación|autonómicas|transferidas)|competències (pendents|autonòmiques|exclusives)|[Tt]ransferencia (de|das|del|de las|de todas|completa)[^.]{0,30}([Cc]ompetencia|[Rr]égimen|[Gg]estión|xestión)|[Tt]ransferir[^.]{0,30}([Cc]ompet|gesti)|[Tt]ransferència[^.]{0,40}[Cc]ompet|[Tt]rasp[aà]s[^.]{0,30}([Cc]ompet|integral|gesti)|[Tt]raspaso[^.]{0,20}[Cc]ompet|[Aa]utogob|[Aa]utogov|[Rr]ecentrali|[Dd]evolución[^.]{0,30}competencias|(estado|Estado) (unitario|autonómico)|capacidad legislativa autonómica|[Bb]ilateralid|[Bb]ilateralit|eskumenak|autogobernu|traspas|traspàs|trasp[aà]s|transf[^.]{0,60}(Generalitat|Goberno|Gobierno (vasco|gallego|de Canarias)|Euskadi|comunidades aut|comunitats aut|autonom[ií]|Galiza|Galicia|Catalunya|Canarias|CAV\\b)|(Generalitat|Euskadi|Galiza|Catalunya)[^.]{0,40}transf|marco competencial|lealtad institucional|conferencias? (de president|sectorial)|cogob|cogovern|solapamiento|duplicidad|(defen[sd]|blind|preserv|vulner|invad|enva[iï]|respec?t)\\w*[^.]{0,25}(compet[eè]nci(as|es)\\b|atribuci)|invasi\\w+ (de )?compet"
+ },
+ "eje-financiacion-2023": {
+  "subtemas": [
+   "terr-financiacion"
+  ],
+  "patron": "(?i)([Ff]inanciación|FINANCIACIÓN)[^.]{0,25}([Aa]utonómica|AUTONÓMICA|de las [Cc]omunidades|de la Generalitat)|([Ss]istema|SISTEMA|[Mm]odelo|[Nn]uevo modelo|[Ss]istema|[Mm]odel) de (financiación|finançament|financiamento)|[Nn]ou sistema de finan|[Nn]ovo modelo de finan|[Ff]inançament (autonòmic|de Catalunya|valencià|just|singular)|[Oo]rdinali|[Cc]oncierto [Ee]con|[Cc]oncert(o)? [Ee]con|[Dd][ée]ficit fiscal|[Dd]èficit fiscal|[Aa]gencias [Tt]ributari|[Aa]gència [Tt]ributària de Cat|AEAT|[Ss]obirania fiscal|[Tt]ot(s|es) els (tributs|impostos)|\\bFLA\\b|[Ii]nfrafinan|[Ee]xpolio|[Ee]spoli|finantzaketa"
+ },
+ "eje-regimenes-forales": {
+  "subtemas": [
+   "terr-foral"
+  ],
+  "patron": "(?i)[Cc]oncierto|[Cc]onvenio [Ee]con|[Ff]oral|[Ff]uero|[Dd]erechos [Hh]istóricos|“derechos históricos”|[Aa]mejoramiento|[Cc]upo\\b|[Tt]ransitoria Cuarta|[Dd]rets històrics|[Kk]ontzertu|[Ff]oru"
+ },
+ "eje-diputaciones-2023": {
+  "subtemas": [
+   "terr-local"
+  ],
+  "patron": "(?i)diputaci(ón|ones|ó|ons) provincia|diputacions|deputaci[óo]n|provincias? como|vegueri|(suprimir|supresión|supressió)[^.]{0,40}(diputaci|deputaci|prov[ií]nci)|diputaciones"
+ },
+ "eje-monarquia": {
+  "subtemas": [
+   "inst-organos"
+  ],
+  "patron": "(?i)[Mm]onarqu[ií]|[Mm]onàrqui|\\b[Cc]orona\\b|\\bRey\\b|\\b[Rr]ei\\b|República federal|forma (política )?d(el|e l.)[Ee]sta[dt]|monarquia o república|establiment de la República|[Cc]asa Re[ai]l|[Ii]nviolab|[Jj]efatura del Estado|monarkia|errepublika|república (catalana|galega|vasca|federal)|\\bcoroa\\b"
+ },
+ "eje-senado": {
+  "subtemas": [
+   "inst-organos"
+  ],
+  "patron": "(?i)\\bSena(do|t)\\b[^.]{0,120}([Tt]erritorial|[Rr]eform)|([Rr]eforma|REFORMA|[Ss]upr[ei]\\w+|[Cc]onvertir)[^.]{0,20}(SENAT|\\bSena(do|t)\\b)|[Cc][áa]mara (de representación )?territorial|[Cc]ambra (de representació )?(territorial|autonòmica)|Senatua"
+ },
+ "eje-acuerdos-santa-sede": {
+  "subtemas": [
+   "inst-laicidad"
+  ],
+  "patron": "(?i)[Ss]anta [Ss]e(de|u)|Santa Sé|[Cc]oncordat|[Ii]glesia|[Ee]sglésia|[Ii]grexa|confesion(es|s)|confessions|LIBERTAD RELIGIOSA|laic|Eliza"
+ },
+ "eje-unanimidad-ue": {
+  "subtemas": [
+   "ext-ue"
+  ],
+  "patron": "(?i)[Uu]nanimi|[Mm]ayorías? cualificad|[Mm]ajori(a|es) qualificad|[Mm]aioría cualificada|[Dd]erecho de veto|[Dd]ret de vet|aho bate"
+ },
+ "eje-sahara": {
+  "subtemas": [
+   "ext-magreb"
+  ],
+  "patron": "(?i)S[áàa]hara|SÁHARA|[Ss]a(ha|h)rau|sahrau|MINURSO|Tinduf|Marruecos|Marroc|Marrocos|Maroko"
+ },
+ "eje-ucrania-armas": {
+  "subtemas": [
+   "ext-ddhh",
+   "ext-defensa"
+  ],
+  "patron": "(?i)ucr[aà]ni?a|ucra[ïií]na"
+ },
+ "eje-otan-2023": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "(?i)\\bOTAN\\b|\\bNATO\\b|[Aa]lianza [Aa]tlántica|ALIANZA ATLÁNTICA|[Aa]liança [Aa]tlàntica|Atlántico Norte|[Aa]utonomía estratégica|[Aa]utonomia estratègica|[Bb]ases? (militar|americana|estadounid)"
+ },
+ "eje-gasto-defensa": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "(?i)[Gg]asto (militar|en [Dd]efensa)|[Dd]espesa militar|2 ?% d(el|o) PIB|[Pp]resup[^.]{0,40}[Dd]efensa|[Pp]ressupost[^.]{0,40}[Dd]efensa|[Ii]nversi(ón|ó|ones|ons) en ([Dd]efensa|armament)|inversiones de Defensa|[Aa]rmament|[Bb]elicis|[Mm]ilitarit?z|gastu militar"
+ },
+ "eje-ministerio-igualdad": {
+  "subtemas": [
+   "der-igualdad-genero"
+  ],
+  "patron": "(?i)minist[eè]ri[oe]? (de |de la |d.)i(gualdad|gualtat|gualdade)|minist[eè]rio da igualdade|chiringuito|berdintasun"
+ },
+ "eje-accion-exterior-autonomica": {
+  "subtemas": [
+   "terr-competencias",
+   "ext-ue"
+  ],
+  "patron": "(?i)acci[oó]n?s? exterior|acció exterior|representaci[oó]n?[^.]{0,20}exterior|delegaci[oó]n?s?[^.]{0,30}(exterior|Generalitat|UE\\b|Europ)|delegacions[^.]{0,40}(exterior|Catalunya)|afers exteriors|(presencia|presència|participaci[oó]n?|participació)[^.]{0,50}(exterior|internacional|Consejo de la U|Consell de la U|instituciones europeas|institucions europees)|Comit[eèé] de (las|les) Reg|paradiplom|kanpo ekintza"
+ },
+ "eje-agenda-2030": {
+  "subtemas": [
+   "ext-cooperacion"
+  ],
+  "patron": "(?i)agenda 2030|2030 agenda|\\bODS\\b|objetivos (de|del) desarrollo sostenible|objectius? de(l)? desenvolupament sostenible|obxectivos de desenvolvemento|globalis"
+ },
+ "eje-pacto-verde": {
+  "subtemas": [
+   "amb-clima"
+  ],
+  "patron": "(?i)pact[eo] verd|green deal|de la granja a la mesa|del camp a la taula|farm to fork|itun berde|fit for 55|objeti[uv]o? 55"
+ },
+ "eje-modelo-ue": {
+  "subtemas": [
+   "ext-ue"
+  ],
+  "patron": "(?i)europa[^.]{0,60}(federal|confederal|naciones|nacions|pueblos|pobles|pobos)|federal[^.]{0,60}(uni[oó]n?|unió|europ|UE\\b)|federalis|soberan[ií]a[^.]{0,60}(estados miembros|uni[oó]n)|club d.estats|integraci[oó]n? europe|tratados? europeo|tractats? (de la UE|europeu)|reforma de(ls)? (los )?tra(tados|ctats)|parlament(o)? europeu?|instituciones (comunes|comunitarias|europeas)|institucions (comunitàries|europees)|construcci[oó]n? europea|projecte europeu|proyecto europeo"
+ },
+ "eje-primacia-derecho-ue": {
+  "subtemas": [
+   "ext-ue"
+  ],
+  "patron": "(?i)prim(ac[ií]a|ac[ií]a|azia)|dere(cho|cha)[^.]{0,20}(europeo|comunitario|de la uni[oó]n)|dret[^.]{0,20}(europeu|comunitari|de la uni[oó])|dereito[^.]{0,20}(europeo|comunitario)|\\bTJUE\\b|euroorden|euroordre|soberan[ií]a de nuestros jueces"
+ },
+ "eje-deficit-deuda": {
+  "subtemas": [
+   "hac-presupuesto"
+  ],
+  "patron": "(?i)estabili(dad|tat|dade) (presupuestaria|pressupost|orzament|y crecimiento|i creixement|e crecemento)|egonkortasun|regl(as|es) fiscal|regla de gasto|regla de despesa|teito de gasto|techo de gasto|art[ií]c(ulo|le|ulo) 135|austeri|equilibrio presup|equilibri pressup|d[eèé]ficit (p[uú]blic|cero|zero|estructural|y deuda|i deute)|marge(n)? de d[eèé]ficit|marge dèficit|deu(da|te) p[uú]blic|d[eé]beda p[uú]blica|consolidaci[oó]n? (fiscal|presup)|racionali(z|tz)aci[oó]n? de (la |l.)administraci[oó]n? p|senda(s)? (de|diferenc)"
+ },
+ "eje-desalojo-viviendas": {
+  "subtemas": [
+   "viv-okupacion"
+  ],
+  "patron": "(?i)okupa|ocupa(ci[oó]n?|cions|ciones|ci[oó]ns)[^.]{0,20} (i[l·]+egal|de vivienda|d.habitatge)|ocupas|usurpaci|desaloj|desallotja|desaloxo"
+ },
+ "eje-educacion-especial": {
+  "subtemas": [
+   "edu-convivencia"
+  ],
+  "patron": "(?i)educaci[oó]n? especial|centr[eo]s especia(ls|is|les)|(educaci[oó]n?|escuela|escola|educativ[ao]) inclusiv|hezkuntza berezi|necesidades (educativas )?(especiales|específicas)|necessitats (educatives )?(especials|específiques)"
+ },
+ "eje-educacion-sexual": {
+  "subtemas": [
+   "edu-convivencia"
+  ],
+  "patron": "(?i)(afectiv|sexoafectiv|sexo afectiv|sexual)[^.]{0,60}(educa|aula|curr[ií]c|escol|ense|padres)|(educaci[oó]n?|formaci[oó]n?|salud|salut|saúde)[^.]{0,20}(afectiv|sexual|sexoafectiv|sexe)|coeduca|pin parental|autoridad de (los|sus) padres|contenid[^.]{0,40}(ideol[oó]gic|LGBT)|contid[^.]{0,40}LG|sexu hezkuntza"
+ },
+ "eje-aforamientos": {
+  "subtemas": [
+   "inst-organos"
+  ],
+  "patron": "(?i)afora(mient|ment|d[oa]|t)|inviolabili|inmunidad parlament|immunitat parlament|suplicatori"
+ },
+ "eje-copago-farmaceutico": {
+  "subtemas": [
+   "san-medicamentos"
+  ],
+  "patron": "(?i)copag|repag|prepaga|farmac[eéèi]utic[^.]{0,60}(aportaci|gratu)|(aportaci[oó]n?|gratu)[^.]{0,60}(medicament|f[aà]rmac)|visado farmac"
+ },
+ "eje-palestina": {
+  "subtemas": [
+   "ext-ddhh"
+  ],
+  "patron": "(?i)palest|israel|gaza\\b|cisjordan|oriente (medio|pr[oó]ximo)|orient mitjà"
+ },
+ "eje-fiscal-general": {
+  "subtemas": [
+   "jus-cgpj"
+  ],
+  "patron": "(?i)fiscal(ía|ia|es)? general|minist[eè]ri[oe]? (fiscal|p[uú]blic)|fiscal[ií]a|fiskal"
+ },
+ "eje-ley-familias": {
+  "subtemas": [
+   "soc-familias"
+  ],
+  "patron": "(?i)ley (estatal )?de (protecci[oó]n integral de la )?famil|llei (estatal )?de fam[ií]li|lei (estatal )?de familias|(tipos|modali(dad|tat)|modelos?|models?|diversidad|diversitat)[^.]{0,30}fam[ií]li|familia lege"
+ },
+ "eje-mar-menor": {
+  "subtemas": [
+   "amb-biodiversidad"
+  ],
+  "patron": "(?i)mar menor|personalidad jur[ií]dica|personalitat jur[ií]dica|personalidade xur[ií]dica|derechos de la naturaleza|drets de la natura|ecosistema como sujeto"
+ },
+ "eje-presas": {
+  "subtemas": [
+   "amb-agua-planificacion"
+  ],
+  "patron": "(?i)\\bpresas\\b|\\bPRESAS\\b|\\bpreses\\b|embalse|embassament|encoro|pantano|pant[aà]\\b|pantans|\\bazud|\\bassut|escoller|obras? hidr[aá]ulic|obres? hidr[aà]uli|infraestructur[ae]s hidr|barreras? fluvial|urtegi"
+ },
+ "eje-paradores": {
+  "subtemas": [
+   "eco-turismo"
+  ],
+  "patron": "(?i)parador"
+ },
+ "eje-dinero-efectivo": {
+  "subtemas": [
+   "eco-pymes"
+  ],
+  "patron": "(?i)(dinero|pagos?|pagar|retirada|uso|acceso|cobro)[^.]{0,20} (en |de |del )?(efectivo|met[aá]lico)|en efectiu|di[nñ]eiro en|diners en|billetes y monedas|cajero|caixer|pag(o|ament)s? electr[oòó]ni|transacci[^.]{0,20}electr|\\be?skudiru"
+ },
+ "eje-banca-publica": {
+  "subtemas": [
+   "eco-pymes"
+  ],
+  "patron": "(?i)banc(o|a|) p[uú]blic|p[uú]blic[ao]?[^.]{0,20} banc|banco de inversi|banca (de inversi|d.inversi|[eè]tica)|\\bICO\\b|Instituto? de Cr[eèé]dito? Oficial|Institut Catal[aà] de Finances|\\bICF\\b|llic[eè]ncia bancària|oficinas de Correos|banku publiko"
+ },
+ "eje-puertos-aeropuertos": {
+  "subtemas": [
+   "trans-aeropuertos"
+  ],
+  "patron": "(?i)aeropuerto|aeroport|\\bAENA\\b|aireportu|(puertos?|ports?|portos?) (de inter[eéè]s|d.inter[eè]s|de Barcelona|de Tarragona|de Val[eè]ncia|del Estado|estatal)|Puertos? del Estado|(puertos|ports|portos) (y|i|e) (aero|costas|costes)|autoridad(es)? portuari|autoritats? portu[aà]ri"
+ },
+ "eje-permisos-nacimiento": {
+  "subtemas": [
+   "soc-familias"
+  ],
+  "patron": "(?i)permis(o|os)?[^.]{0,60}(nacimiento|naixement|nacemento|maternidad|maternitat|maternidade|paternidad|paternitat|paternidade|parental|progenitor)|permís[^.]{0,60}(matern|patern|naix)|baixa (matern|patern)|baja (de |por )?(matern|patern)|prestaci[oó]n? por nacimiento|(20|veinte|32|24|26) (semanas|setmanes|semanas)|amatasun|aitatasun"
+ },
+ "eje-descuentos-transporte": {
+  "subtemas": [
+   "trans-publico"
+  ],
+  "patron": "(?i)(gratu|bonific|descuent|descompt|desconto|rebaj|rebaix|reducci[oó]n? del precio|tarif|abono|bono|\\bbons\\b|billete|bitllet)[^.]{0,80}(transport|cercan[ií]as|rodalies|tren|guagua|autob[uú]s|movilidad|mobilitat)|(transporte?|cercan[ií]as|rodalies|guaguas)[^.]{0,80}(gratu|bonific|descuent|descompt|abono|tarif|asequible|preu)|garraio"
+ },
+ "eje-modelo-territorial": {
+  "subtemas": [
+   "terr-general",
+   "terr-autodeterminacion",
+   "terr-competencias"
+  ],
+  "patron": "(?i)plurinacional|nazioanitz|estado? (unitario|unitari|auton[oó]mic|federal|confederal|compost|compuesto)|rep[uú]blica federal|federalis|cogob|cogovern|modelo (territorial|de estado)|model (territorial|d.estat)|pac(to|te) territorial|centraliza|independ[eè]ncia (de|catalana|nacional)|estat (propi|independent|català)|estado (propio|galego|vasco|independiente)|rep[uú]blica (da galiza|galega|independent)"
+ },
+ "eje-cannabis-2023": {
+  "subtemas": [
+   "san-salud-publica"
+  ],
+  "patron": "(?i)c[aáà]nn?[aáà]bi|cannabin|marihuana|marihuan|c[aá][nñ]amo|\\bcànem|c[aá]nabo|kalamu|\\bdrog(a|as|ues|ues il)\\b|drogodep|toxicoman"
+ },
+ "eje-horarios-comerciales": {
+  "subtemas": [
+   "eco-comercio"
+  ],
+  "patron": "(?i)hor[aà]ri(o|os|s)?[^.]{0,20}comerci|llibertat d.horaris|libertad (de|horaria)[^.]{0,10}(horari|comerc)|(apertura|obertur|abrir)[^.]{0,60}festi|festiv?[iou]+s|calendar[^.]{0,15}comercial|20/2012|1/2004|merkataritza ordutegi"
+ },
+ "eje-fiscalidad-confesiones": {
+  "subtemas": [
+   "inst-laicidad"
+  ],
+  "patron": "(?i)confesi(on|ón)[^.]{0,20}relig|confessi[oó]ns?|confesi[oó]ns relix|iglesia|esgl[eé]sia|igrexa|eliza\\b|(casilla|casella)[^.]{0,60}(igles|esgl|renta)|notorio arraigo"
+ },
+ "eje-exportacion-armas": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "(?i)(export|vent|vend|comerci|comerç|comercio|llic[eè]nci|licenci|transacci)[^.]{0,60}(arma[ms]?|armament|defensa)|arma(s|ment|mento|mentístic)[^.]{0,60}(export|comerç|comerci|vent|vend)|industria de defensa|arma salmenta"
+ },
+ "eje-idi-militar": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "(?i)(I ?\\+ ?D|R ?\\+ ?D|investigaci[oó]n?|recerca|innovaci[oó]n?|tecnol[oó]gic|tecnològic)[^.]{0,100}(militar|defensa|defensiv|armament|\\bdual)|(militar|defensa|armament)[^.]{0,100}(I ?\\+ ?D|R ?\\+ ?D|investigaci|recerca|innovaci|tecnol)|CETEDEX"
+ },
+ "eje-iva-alimentos": {
+  "subtemas": [
+   "hac-irpf"
+  ],
+  "patron": "\\b(IVA|IVE|BEZ)\\b"
+ },
+ "eje-planes-pensiones": {
+  "subtemas": [
+   "trab-pensiones"
+  ],
+  "patron": "(?i)(plan(e?s)?|fon(do|s)s?) de pension|pensi[oó](n|ns|nes)?s? (complement|privad)|pensions (complement|privad|de capitalit)|pensió complement|segundo pilar|segon pilar|sistemas de empleo|capitalizaci[oó]n|capitalització|\\bEPSV\\b|previsi[oó]n? social|pentsio"
+ },
+ "eje-hidroelectricas": {
+  "subtemas": [
+   "ener-mercado"
+  ],
+  "patron": "(?i)hidr(o)?-?el[eèé]ctri|central(es|s)? hidr[aáà]ul|gran hidr[aáà]ulica|encoro|embals[^.]{0,60}(concesi|energ)|saltos? (hidr|de agua)|concesi[oó](n|ns|nes)?[^.]{0,40}(hidr|encoro|embals)|concessions? hidr"
+ },
+ "eje-ley-administracion-local": {
+  "subtemas": [
+   "terr-local"
+  ],
+  "patron": "(?i)LRSAL|27/2013|racionali(z|tz)a[^.]{0,60}local|reforma local|bases (de|del) r[eéè]gim(en)? local|bases (de|del) r[eé]xime local|7/1985|ley(es)? de gobiernos locales|lleis? de governs? locals|competencias (locales|innecesarias|de los ayunt)|autonom[ií]a (local|municipal|de los municipios)|toki araubide"
+ },
+ "eje-ley-extranjeria": {
+  "subtemas": [
+   "mig-extranjeria",
+   "mig-fronteras"
+  ],
+  "patron": "(?i)extranjer[ií]a|estrangeria|estranxeir[ií]a|\\bLOEX\\b|4/2000|atzerritar"
+ },
+ "eje-prestacion-hijo": {
+  "subtemas": [
+   "soc-familias"
+  ],
+  "patron": "(?i)(prestaci[oó]n?s?|prestació|ayudas?|ajud?[at]s?|ajuts?|axudas?|renta|deducci[oó]n?)[^.]{0,80}(por hij|per fill|por fill|hij[oa]s? a cargo|fills?[^.]{0,20}c[aà]rrec|crianza|criança|menores a cargo|natalidad|natalitat|infancia|inf[aà]ncia)|(hijos?|fills?)[^.]{0,40}(prestaci|deducci)|umeen"
+ },
+ "eje-secretos-oficiales": {
+  "subtemas": [
+   "der-libertades"
+  ],
+  "patron": "(?i)secretos? oficial|secrets? oficial|segredos? oficia|9/1968|clasificad|classificad|desclas|sekretu ofizial"
+ },
+ "eje-precio-alquiler": {
+  "subtemas": [
+   "viv-alquiler"
+  ],
+  "patron": "(?i)(precios?|preus?|prezos?|rentas?|rendes)[^.]{0,60}(alquiler|lloguer|aluguer|arrendamiento|arrendament)|(alquiler|lloguer|aluguer|arrendamiento)[^.]{0,60}(preci|preu|prezo|l[ií]mit|regula|tope|control)|zon(as|es) tensiona|mercat tensionat|mercado tensionado|control de rentas|[ií]ndex? de refer[eè]nc|[ií]ndice de referencia|alokairu"
+ },
+ "eje-vuelos-cortos": {
+  "subtemas": [
+   "trans-aeropuertos"
+  ],
+  "patron": "(?i)\\bvuelos?\\b|\\bvols?\\b|\\bvoos?\\b|hegaldi|aviaci[oó]n?|avi[oó]n"
+ },
+ "eje-fracking": {
+  "subtemas": [
+   "ener-mix"
+  ],
+  "patron": "(?i)fracking|fractura(ci[oó]n?)? hidr|fracturació|prospecci|hidrocarbur|yacimiento|jaciment|petr[oó]leo|petroli|gas (natural|fósil)|recursos (minerales|naturales) nacionales|subsuelo|subs[oò]l|explora(r|ci[oó]n?)|explota[^.]{0,30}(recursos|gas|minera)|miner[ií]a|proyectos mineros|combustibl[^.]{0,8} f[oó]ss?il|recursos (minerales|geol[oó]gicos)"
+ }
+}

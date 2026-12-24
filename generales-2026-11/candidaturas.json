@@ -265,12 +265,15 @@
    "senado": "95"
   },
   "socios_boe": [],
-  "programas": [],
-  "sin_programa": {
-   "estado": "no-encontrado",
-   "nota": "No se encontró programa.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md: «Agrupación Herreña Independiente | Nada»"
-  },
+  "programas": [
+   {
+    "programa": "ahi",
+    "papel": "base",
+    "relacion": "propio",
+    "fuente": "https://ahi-elhierro.es/29n-defender/"
+   }
+  ],
+  "sin_programa": null,
   "resultados": {
    "diputados": null,
    "votos_congreso": null,
@@ -416,12 +419,15 @@
    "MS",
    "FRONT AMPLI"
   ],
-  "programas": [],
-  "sin_programa": {
-   "estado": "anunciado",
-   "nota": "Anuncia programa propio, pero no lo ha publicado.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md: «Aramés-Front Ampli (Baleares) | No publicado; parece propio»"
-  },
+  "programas": [
+   {
+    "programa": "arames",
+    "papel": "base",
+    "relacion": "propio",
+    "fuente": "https://media.timtul.com/media/web_mespermallorca/ProgramaElectoral29N_Corregit%20(1)_20261117173133.pdf"
+   }
+  ],
+  "sin_programa": null,
   "resultados": {
    "diputados": 1,
    "votos_congreso": 76139,
@@ -495,8 +501,8 @@
   "programas": [],
   "sin_programa": {
    "estado": "papel",
-   "nota": "Lo ha repartido en papel; no está en internet.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md: «Agrupación Socialista Gomera | No publicado: repartido en papel»"
+   "nota": "Lo repartió en papel por la isla y no está en internet: su web solo resume los diez ejes. Si tienes una copia, puedes aportarla con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales.",
+   "fuente": "Nota de ASG del 13-11-2026, https://www.agrupacionsocialistagomera.es/asg-inicia-la-campana-electoral-con-un-programa-abierto-a-las-aportaciones-de-todos-los-gomeros-y-gomeras/; Programas 29N, candidaturas/programas-29N.md: «Agrupación Socialista Gomera | No publicado: repartido en papel»"
   },
   "resultados": {
    "diputados": null,
@@ -813,12 +819,15 @@
    "CCa",
    "1.ºCAN"
   ],
-  "programas": [],
-  "sin_programa": {
-   "estado": "pdf-sin-procesar",
-   "nota": "Tiene «Bases del programa», 23 páginas, el mismo documento en las dos provincias; aún sin procesar en Programas 29N.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md: «Coalición Canaria-Primero Canarias | Propio: «Bases del programa», 23 p.; mismo documento en las dos provincias»"
-  },
+  "programas": [
+   {
+    "programa": "cca",
+    "papel": "base",
+    "relacion": "propio",
+    "fuente": "https://coalicioncanaria.org/wp-content/uploads/2026/11/CCA-26-Programa_Electoral-29NOV.pdf"
+   }
+  ],
+  "sin_programa": null,
   "resultados": {
    "diputados": 2,
    "votos_congreso": 129066,
@@ -9167,12 +9176,15 @@
    "UPN",
    "PP"
   ],
-  "programas": [],
-  "sin_programa": {
-   "estado": "anunciado",
-   "nota": "Su pacto anuncia un programa conjunto con una parte navarra; no publicado a 17-11-2026.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md: «UPN-PP: su pacto anuncia un programa conjunto con parte navarra; no publicado a 17-11»"
-  },
+  "programas": [
+   {
+    "programa": "upn-pp",
+    "papel": "base",
+    "relacion": "propio",
+    "fuente": "https://upn-pp.es/"
+   }
+  ],
+  "sin_programa": null,
   "resultados": {
    "diputados": 2,
    "votos_congreso": 118540,

@@ -1,0 +1,1510 @@
+[
+ {
+  "eje": "eje-jornada-2023",
+  "pregunta": "¿Qué hacer con la jornada laboral máxima?",
+  "posiciones": [
+   {
+    "id": "reducir-ley",
+    "nombre": "Reducirla por ley sin bajar el salario",
+    "apoyos": [
+     {
+      "id": "sumar-0003",
+      "cita": "En 2024 se establecerá por ley una jornada laboral máxima de 37,5 horas"
+     },
+     {
+      "id": "ecp-0225",
+      "cita": "proposem reduir gradualment la jornada setmanal màxima per assolir les 37,5 hores el 2024 i les 32 hores setmanals el 2030"
+     },
+     {
+      "id": "bng-0050",
+      "cita": "implantación da xornada laboral de 35 horas semanais sen redución salarial"
+     },
+     {
+      "id": "compromis-0062",
+      "cita": "Avanç en la reducció de la jornada laboral a 32 hores setmanals amb el mateix salari"
+     }
+    ]
+   },
+   {
+    "id": "incentivar",
+    "nombre": "Incentivar a las empresas que la reduzcan o la concentren",
+    "apoyos": [
+     {
+      "id": "psoe-0206",
+      "cita": "Continuaremos impulsando el proyecto piloto de reducción de jornada laboral para empresas industriales"
+     },
+     {
+      "id": "psoe-0814",
+      "cita": "reformas legales y de incentivos a empresas para que ofrezcan a sus trabajadores una mejor conciliación"
+     }
+    ]
+   }
+  ],
+  "n": 76,
+  "palabras": 6695,
+  "candidatos": [
+   {
+    "id": "pp-0197",
+    "partido": "pp",
+    "titular": "Potenciar la flexibilidad del horario laboral y un banco de horas",
+    "marca_actual": [],
+    "texto": "163. **POTENCIAREMOS LA FLEXIBILIDAD DEL HORARIO LABORAL Y UN BANCO DE HORAS,** para que las empresas ofrezcan más flexibilidad a los trabajadores sin afectar ni a las horas trabajadas ni al salario."
+   },
+   {
+    "id": "psoe-0090",
+    "partido": "psoe",
+    "titular": "Plan Nacional de conciliación con jornadas híbridas y semana de cuatro días",
+    "marca_actual": [
+     "incentivar"
+    ],
+    "texto": "- **Pondremos en marcha un Plan Nacional** para que las empresas ofrezcan una mejor conciliación mediante jornadas híbridas que combinen lo presencial con lo remoto, horarios más adaptables, y la posibilidad de concentrar en cuatro días su semana laboral"
+   },
+   {
+    "id": "psoe-0206",
+    "partido": "psoe",
+    "titular": "Continuar el piloto de reducción de jornada sin merma salarial en empresas industriales",
+    "marca_actual": [
+     "incentivar"
+    ],
+    "texto": "- Continuaremos impulsando el proyecto piloto de reducción de jornada laboral para empresas industriales con medidas destinadas a la reducción de las jornadas laborales sin merma salarial."
+   },
+   {
+    "id": "psoe-0500",
+    "partido": "psoe",
+    "titular": "Impulsar fórmulas laborales de teletrabajo o mixtas en el mundo rural",
+    "marca_actual": [],
+    "texto": "- Impulsaremos fórmulas laborales de teletrabajo o mixtas presencial-virtual."
+   },
+   {
+    "id": "psoe-0808",
+    "partido": "psoe",
+    "titular": "Acompañar los cuidados con horarios racionales y usos del tiempo igualitarios",
+    "marca_actual": [],
+    "texto": "Y deben ir acompañados de una verdadera Política de tiempos basada en la racionalización de los horarios y en unos usos del tiempo, de trabajo, de cuidados y de ocio, cada vez más iguales entre mujeres y hombres.\n\nY deben ir acompañados de una verdadera Política de tiempos basada en la racionalización de los horarios y en unos usos del tiempo, de trabajo, de cuidados y de ocio, cada vez más iguales entre mujeres y hombres."
+   },
+   {
+    "id": "psoe-0814",
+    "partido": "psoe",
+    "titular": "Plan Nacional para el trabajo flexible, con semana laboral de cuatro días posible",
+    "marca_actual": [
+     "incentivar"
+    ],
+    "texto": "- Pondremos en marcha un Plan Nacional para el trabajo flexible con un paquete de reformas legales y de incentivos a empresas para que ofrezcan a sus trabajadores una mejor conciliación de la vida personal y la profesional, mediante jornadas híbridas que combinen lo presencial con lo remoto, horarios más adaptables, y la posibilidad de concentrar en cuatro días su semana laboral."
+   },
+   {
+    "id": "psoe-0822",
+    "partido": "psoe",
+    "titular": "La racionalización de horarios como clave de igualdad y conciliación",
+    "marca_actual": [],
+    "texto": "El fortalecimiento de un Estado del Bienestar que garantice servicios públicos de cuidado, accesibles y de calidad, debe ir a acompañado de una verdadera política de tiempos. El uso del tiempo no es solo un asunto individual y privado. También es colectivo y público.\n\nLa organización y distribución del tiempo es un componente clave para establecer una sociedad igualitaria en cuanto a las oportunidades y las libertades de hombres y mujeres, y resulta un planteamiento estratégico por las múltiples repercusiones en muy diferentes aspectos de la vida de la ciudadanía. Facilitaría la conciliación de la vida laboral, familiar y personal, fomentando la corresponsabilidad y tendría un impacto positivo, también estudiado, en la productividad laboral y en el bienestar de las personas trabajadoras, así como la de sus familias.\n\nLa racionalización de los horarios y la transformación de los usos del tiempo tienen como finalidad la redistribución de los tiempos acoplándolos a las necesidades vitales de la ciudadanía. Horarios escolares, comerciales, laborales, de ocio y entretenimiento, etc. debieran establecerse teniendo en cuenta estas necesidades. Una tarea ingente, que precisamente por su dimensión, requiere de una convergencia de voluntades de todos los ámbitos de la sociedad: económico, político, educativo, mediático, etc. Se trata de una reivindicación largamente demandada que ahora más que nunca es imprescindible llevar a cabo."
+   },
+   {
+    "id": "psoe-0823",
+    "partido": "psoe",
+    "titular": "Políticas de tiempos centradas en igualdad, salud, eficiencia y sostenibilidad",
+    "marca_actual": [],
+    "texto": "El objetivo es articular políticas de tiempos que vayan más allá de propuestas sobre días u horas máximas de trabajo remunerado y que aborden una racionalización de nuestros horarios que tenga como referencia una propuesta centrada en la igualdad entre mujeres y hombres, la salud integral de la sociedad, la eficiencia y la sostenibilidad.\n\nEs una gran transformación de la sociedad para la que necesitamos consolidar un compromiso compartido."
+   },
+   {
+    "id": "psoe-0824",
+    "partido": "psoe",
+    "titular": "Pacto por la racionalización de los horarios y ley de usos del tiempo",
+    "marca_actual": [
+     "incentivar"
+    ],
+    "texto": "- Promoveremos un gran **Pacto Social por la Racionalización de los horarios** que pueda reflejarse en iniciativas legislativas y con la implicación de todos los agentes implicados de todos los ámbitos: político, de la Administración y de la sociedad civil, sindicatos y organizaciones empresariales, comunidad educativa, comercios, medios de comunicación para que adapten los horarios de máxima audiencia, promoción a través de la FEMP de pactos locales para la gestión del tiempo, etc. Entre otras medidas, puede incluir la creación de una Mesa de Concertación Social para los Usos del Tiempo y Racionalización Horaria.\n - Seguiremos trabajando en la **Ley de usos del tiempo y racionalización de los horarios,** una ley que debe permitir avanzar hacia una organización del tiempo más equilibrada entre mujeres y hombres, y fomentar el bienestar de las personas y la eficiencia del tejido empresarial y asociativo.\n - **Pondremos en marcha un Plan Nacional para el trabajo flexible** con un paquete de reformas legales y de incentivos a empresas para que ofrezcan a sus trabajadores una mejor conciliación de la vida personal y la profesional, mediante jornadas híbridas que combinen lo presencial con lo remoto, horarios más adaptables, y la posibilidad de concentrar en cuatro días su semana laboral."
+   },
+   {
+    "id": "psoe-0825",
+    "partido": "psoe",
+    "titular": "Realizar la Encuesta sobre Empleo del Tiempo con la periodicidad de Eurostat",
+    "marca_actual": [],
+    "texto": "- La Encuesta sobre Empleo del Tiempo del INE deberá realizarse con la periodicidad que marca Eurostat. Para poner en marcha políticas de usos del tiempo y racionalización horaria es indispensable contar con los datos más recientes, completos."
+   },
+   {
+    "id": "psoe-1352",
+    "partido": "psoe",
+    "titular": "Mejorar el derecho a la desconexión digital de los trabajadores",
+    "marca_actual": [],
+    "texto": "- **Mejoraremos el derecho a la desconexión digital** y, en el marco del diálogo social, desarrollaremos medidas que ayuden a garantizar los derechos digitales de los trabajadores y trabajadoras."
+   },
+   {
+    "id": "psoe-1403",
+    "partido": "psoe",
+    "titular": "Impulsar el puesto de trabajo digital y el teletrabajo de empleados públicos",
+    "marca_actual": [],
+    "texto": "- Impulsaremos el puesto de trabajo digital, que conllevará la capacitación de nuestros profesionales, la organización del trabajo por objetivos, el teletrabajo, la evaluación y el derecho a la desconexión digital de las empleadas y empleados públicos."
+   },
+   {
+    "id": "psoe-1475",
+    "partido": "psoe",
+    "titular": "Plan de conciliación en la Justicia con base en el teletrabajo",
+    "marca_actual": [],
+    "texto": "- Se aplicará un Plan de actuación específico sobre la conciliación familiar, personal y laboral, con base en el teletrabajo."
+   },
+   {
+    "id": "vox-0044",
+    "partido": "vox",
+    "titular": "Avanzar hacia un marco jurídico y laboral adaptado al teletrabajo",
+    "marca_actual": [],
+    "texto": "39. Avanzaremos hacia un marco jurídico y laboral adaptado a las cada vez más comunes circunstancias de teletrabajo, que puede servir para mejorar la conciliación siempre y cuando se aseguren unas condiciones laborales adecuadas. Esta nueva modalidad de empleo puede servir también para que muchas familias tengan la libertad de salir de los grandes núcleos urbanos y volver a sus pueblos y ciudades."
+   },
+   {
+    "id": "vox-0405",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas sobre IVA infantil del 4 %, cuidados, custodia compartida y natalidad",
+    "marca_actual": [],
+    "texto": "Proposición no de Ley relativa al establecimiento del tipo superreducido del 4% del Impuesto sobre el Valor Añadido sobre determinados productos infantiles y geriátricos (marzo 2020).\n\nProposición de Ley para la incorporación de la perspectiva de familia a cualquier norma procedente del Gobierno (noviembre 2022).\n\nProposición no de Ley relativa a la valoración social y a la protección de la libre dedicación al cuidado en el hogar de menores y personas con discapacidad o en situación de dependencia. Se insta a los poderes públicos a reconocer la labor social que realizan quienes se dedican a estas tareas de cuidado y, para ello, reducen su jornada laboral o renuncian a ella por un tiempo (septiembre 2021).\n\nProposición no de Ley relativa al fomento de la guarda y custodia compartida, como mejor forma de proteger el interés del menor, al ser el sistema que más promueve la implicación activa del padre y de la madre en la vida del menor, y facilita la relación de este con la familia extensa de ambos progenitores (julio 2022).\n\nProposición no de Ley relativa a la promoción de ayudas para mujeres embarazadas destinadas al fomento de la natalidad y protección del no nacido (febrero 2022)."
+   },
+   {
+    "id": "sumar-0003",
+    "partido": "sumar",
+    "titular": "Jornada máxima de 37,5 horas en 2024, hasta alcanzar 32, sin reducir salario",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "3. **Reordenaremos el tiempo de trabajo, incluyendo la reducción y la distribución de la jornada laboral, pero sin reducción de salario.** En 2024 se establecerá por ley una jornada laboral máxima de 37,5 horas y se abrirá un proceso de diálogo social para seguir reduciendo la jornada hasta alcanzar las 32 horas semanales. Con ello, mejorará la compatibilidad del tiempo de trabajo con el resto de los usos del tiempo, desde un reparto equilibrado de las tareas de cuidados y autocuidado al tiempo destinado a la formación, al ocio o a la participación social. Además, se debe controlar mejor las horas extras y compensarlas con tiempo libre, eliminar los horarios variables sin control, regular los horarios de los servicios públicos y procurar una gestión más flexible de la distribución de la jornada anual o del tiempo a lo largo de la carrera profesional de las personas, incluyendo el contrato de relevo. Se procurará trasladar el mayor número de días no laborables a los lunes, tanto para facilitar un mejor disfrute del ocio como por razones de organización de la producción."
+   },
+   {
+    "id": "sumar-0093",
+    "partido": "sumar",
+    "titular": "Fijar por ley 37,5 horas semanales en 2024 y avanzar hacia las 32",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "4. **Ganar más tiempo para la vida, limitando el tiempo de trabajo efectivo.** Esta propuesta pretende la reducción y el reparto equitativo del tiempo de trabajo, evitando situaciones de desempleo, subempleo y sobreexplotación, así como garantizar el derecho a un uso del tiempo según las necesidades sociales y colectivas que haga realidad, con carácter general, el principio de adaptación del trabajo a la persona. En 2024 se establecerá por ley una jornada laboral máxima de 37,5 horas y se abrirá un proceso de diálogo social para seguir reduciendo la jornada hasta alcanzar las 32 horas semanales."
+   },
+   {
+    "id": "sumar-0094",
+    "partido": "sumar",
+    "titular": "Garantizar el derecho a adaptar horarios y a formas híbridas de trabajo",
+    "marca_actual": [],
+    "texto": "5. **Garantizaremos la soberanía sobre el tiempo y la flexibilidad horaria decidida por la persona trabajadora, bajo la premisa de unos tiempos regulares y previsibles.** Debe aumentarse la autonomía de las personas trabajadoras en la gestión del tiempo de trabajo, lo que incluye el derecho a adaptar los horarios de trabajo y el derecho a formas híbridas de trabajo (presencial y a distancia). Con estas medidas, se contribuye a incrementar la satisfacción de las personas y también a favorecer la productividad de las empresas."
+   },
+   {
+    "id": "sumar-0095",
+    "partido": "sumar",
+    "titular": "Limitar la jornada irregular, encarecer las horas extra impagadas y garantizar la desconexión digital",
+    "marca_actual": [],
+    "texto": "6. **Impulso del trabajo saludable medido en tiempo (ni una hora más), garantizando el derecho de las personas a la preservación de su salud física y mental en el trabajo.** Con este fin, se propone: la limitación efectiva del tiempo de trabajo, por la cual la distribución irregular de la jornada se realice por periodos máximos de cuatro meses; el incremento del 100% del precio de la hora extraordinaria que no se haya pagado ni compensado con tiempos de descanso equivalentes; el establecimiento de periodos de descanso para proteger a las personas frente a condiciones de trabajo que impliquen un ritmo monótono y repetitivo y la garantía del derecho de las personas trabajadoras a la desconexión digital, incluyendo la prohibición de la empresa de contactar con ellas fuera de la jornada laboral."
+   },
+   {
+    "id": "sumar-0096",
+    "partido": "sumar",
+    "titular": "Permitir reducciones de jornada discontinuas y ampliar permisos retribuidos para conciliar",
+    "marca_actual": [],
+    "texto": "7. **Alcanzaremos una ordenación del tiempo de trabajo corresponsable e igualitario que facilite la conciliación de la vida laboral con la vida familiar y personal,** evitando que muchas personas (mayoritariamente mujeres) se vean obligadas a reducir su jornada o a renunciar a su carrera profesional para poder conciliar las responsabilidades familiares y laborales. Debe permitirse, asimismo, una reducción de jornada con carácter discontinuo a lo largo de la semana, del mes o del año, así como la reducción de jornada para personas que convivan en el mismo domicilio, aunque no exista entre ellas relación de parentesco. Otra medida a implementar es la ampliación de los permisos retribuidos, incluyendo un permiso retribuido para asistir a visitas médicas de hijos, hijas y familiares."
+   },
+   {
+    "id": "sumar-0097",
+    "partido": "sumar",
+    "titular": "Limitar las jornadas partidas a una sola interrupción de una hora como máximo",
+    "marca_actual": [],
+    "texto": "8. **Establecimiento de una sola interrupción en las jornadas partidas, con una duración máxima de una hora, que podrá ser ampliada por convenio colectivo.** Esta medida es especialmente relevante en el contrato a tiempo parcial, muy feminizado y en muchas ocasiones involuntario, debido a que muchas personas que trabajan a tiempo parcial lo hacen por no encontrar trabajo a tiempo completo o por necesidades de conciliación. Debe garantizarse que el trabajo a tiempo parcial no se extienda en exceso mediante múltiples interrupciones."
+   },
+   {
+    "id": "sumar-0098",
+    "partido": "sumar",
+    "titular": "Limitar a cinco las noches consecutivas de trabajo en turnos rotatorios",
+    "marca_actual": [],
+    "texto": "9. **Reforma de la regulación del trabajo a turnos y del trabajo nocturno**. Las personas que trabajan a turnos o en horario nocturno tienen mayor riesgo de sufrir problemas de salud derivados del trabajo. En atención a estas circunstancias, se propone que las personas que trabajan en turnos rotatorios no puedan trabajar más de cinco noches consecutivas, así como la introducción de un derecho de cambio de turno de trabajo para las personas mayores de cincuenta años con el fin de que puedan transitar de un turno de noche a un turno de día disponible en la empresa y para el que tengan la cualificación profesional necesaria."
+   },
+   {
+    "id": "sumar-0099",
+    "partido": "sumar",
+    "titular": "Reforzar la información y la participación de la plantilla sobre el tiempo de trabajo",
+    "marca_actual": [],
+    "texto": "10. **Reforzaremos la obligación de la empresa de informar a las personas trabajadoras y dar participación a la representación de las trabajadoras en todos los aspectos relacionados con el tiempo de trabajo** (jornada, horario y regulación de las horas extraordinarias). Esta propuesta se justifica en atención a que el derecho de las personas trabajadoras a la transparencia y a la previsibilidad en la ordenación del tiempo de trabajo no se corresponde con la incertidumbre en el tiempo de trabajo derivada de horarios completamente variables e inciertos, que contribuyen a una mayor pobreza del tiempo."
+   },
+   {
+    "id": "sumar-0100",
+    "partido": "sumar",
+    "titular": "Aplicar planes de usos del tiempo en empresas de cincuenta o más trabajadores",
+    "marca_actual": [],
+    "texto": "11. **Aplicación, en las empresas de cincuenta o más personas trabajadoras, de un plan de mejora de la organización del tiempo de trabajo y los usos del tiempo**. El plan, que debe ser negociado entre la empresa y la representación legal de la plantilla, ha de incluir un diagnóstico previo de la situación en la empresa (también negociado) que permita establecer las medidas necesarias para avanzar hacia unos horarios equilibrados y que tome en consideración las exigencias de las personas en la concreción de su prestación laboral."
+   },
+   {
+    "id": "sumar-0101",
+    "partido": "sumar",
+    "titular": "Reconocer el derecho a sustituir tiempo de trabajo por funciones de representación sindical",
+    "marca_actual": [],
+    "texto": "12. **Reconoceremos el derecho a sustituir tiempo de trabajo efectivo en la empresa** por tiempo dedicado al ejercicio de funciones de representación colectiva y sindical y de otros derechos fundamentales."
+   },
+   {
+    "id": "sumar-0102",
+    "partido": "sumar",
+    "titular": "Usar la inteligencia artificial para controlar la jornada y proteger la salud laboral",
+    "marca_actual": [],
+    "texto": "13. **Garantizaremos que la digitalización esté al servicio del trabajo decente,** haciendo uso de la inteligencia artificial y de la tecnología algorítmica para la limitación y el control efectivo del tiempo de trabajo, impidiendo así la prolongación de la jornada más allá de lo previsto en el convenio colectivo y llevando las tecnologías digitales al ámbito de la protección de la seguridad y la salud de las personas trabajadoras."
+   },
+   {
+    "id": "sumar-0151",
+    "partido": "sumar",
+    "titular": "Proteger a quienes trabajan a distancia: desconexión, datos personales y riesgos psicosociales",
+    "marca_actual": [],
+    "texto": "62. **Crearemos mecanismos eficaces que garanticen la protección de las personas trabajadoras, especialmente de las que desarrollan el trabajo a distancia.** La creciente conectividad resultante de las tecnologías de la información y las comunicaciones ha hecho posible el teletrabajo, que aumentó durante la crisis del COVID-19 y es probable que se mantenga junto a las modalidades de trabajo «híbridas». Ha facilitado una mayor flexibilidad en la organización del trabajo, ha preservado puestos de trabajo y ha mantenido la protección de las personas trabajadoras en muchos países durante la pandemia; pero también el teletrabajo puede ser fuente de un estrés importante si no se aseguran y se respetan los límites al tiempo de trabajo y la protección para que las trabajadoras y los trabajadores puedan desconectarse, de conformidad con la regulación nacional y por acuerdo entre las partes. Los desafíos también incluyen la protección de los datos personales de las trabajadoras y los trabajadores y su derecho a la vida privada, el impacto de las decisiones automatizadas en los derechos laborales, en el empleo y en la asignación de tareas, así como la prevención de los riesgos de salud mental y psicosociales."
+   },
+   {
+    "id": "sumar-0446",
+    "partido": "sumar",
+    "titular": "Diagnóstico: los cuidados recaen mayoritariamente sobre las mujeres y en condiciones precarias",
+    "marca_actual": [],
+    "texto": "La crisis del COVID-19 marcó un antes y un después en relación con los cuidados, tanto en España como en la Unión Europea. La adopción de la Estrategia Europea de Cuidados ha supuesto un punto de inflexión y es fundamental contar con medidas ambiciosas que incorporen plenamente la perspectiva de género en el ámbito nacional. No podemos olvidar que los servicios de cuidado inadecuados tienen un impacto desproporcionado sobre las mujeres, ya que las responsabilidades de cuidado no profesionales recaen mayoritariamente sobre ellas y esto afecta a la conciliación de su vida familiar y profesional y a sus opciones de conseguir un trabajo remunerado. Se acogen a más permisos, reducen su jornada de trabajo y se retiran prematuramente del mercado laboral, agrandando la brecha laboral y de pensiones. Como además las mujeres viven más años por término medio, pero con peor salud que los hombres, necesitan más cuidados durante períodos más largos y tienen que afrontarlo con menor capacidad económica. Unas buenas condiciones de trabajo en el sector de cuidados son esenciales no solamente para garantizar la resiliencia del sector, sino también la igualdad de género. Las mujeres son quienes cuidan mayoritariamente y en la mayor parte de los casos lo hacen con trabajos parciales, precarios y mal remunerados. Carecen de perspectivas de promoción profesional y la formación disponible no es proporcional a sus necesidades de perfeccionamiento profesional. Además, algunos grupos como las cuidadoras internas o las trabajadoras domésticas son especialmente vulnerables ante determinadas condiciones de trabajo abusivas."
+   },
+   {
+    "id": "sumar-0460",
+    "partido": "sumar",
+    "titular": "Acabar con la temporalidad del personal sanitario y reformar el Estatuto Marco",
+    "marca_actual": [],
+    "texto": "4. **Fin de la precariedad del personal sanitario: mejora de sus condiciones laborales.** Nos comprometemos a acabar con la temporalidad y la precariedad del personal sanitario, lo que es necesario para impulsar la sostenibilidad del sistema de salud y garantizar la oferta de servicios de suficiente calidad. Realizaremos una reordenación de las competencias profesionales de las diferentes categorías presentes en el Sistema Nacional de Salud, llevando a cabo una actualización de la categoría profesional, dentro de un marco de trabajo cooperativo que ponga al paciente en el centro.\n Acometeremos una reforma del Estatuto Marco y el resto de legislación bajo la que se regulan las condiciones de trabajo de los y las profesionales del sector sanitario, de modo que se ponga fin al sistema actual y se reconozca el derecho a jornadas y horarios racionales, previsibles y respetuosos con los derechos de los trabajadores, para garantizar la conciliación de la vida familiar y la vida profesional, según lo establecido en la Directiva 2003/88 (sobre tiempo de trabajo), la Directiva 2019/1152 (sobre trabajo previsible) y la Directiva 2019/1158 (sobre conciliación). Acabaremos con las guardias médicas de matronas y enfermeras de 24 horas, avanzando desde el sistema de guardias a un sistema de turnos, como ocurre en otros países europeos. Promoveremos la reorganización de plantillas para avanzar hacia la aplicación de la semana laboral de 32 horas en el sector público.\n Crearemos un plan de retorno del talento dirigido a recuperar para la sanidad pública española a las y los profesionales sanitarios a quienes la precariedad ha obligado a emigrar o a abandonar el sector."
+   },
+   {
+    "id": "sumar-0473",
+    "partido": "sumar",
+    "titular": "Diagnóstico: baja inversión en infancia, pobreza infantil y dificultades de crianza",
+    "marca_actual": [],
+    "texto": "La forma en la que hoy tratamos a la infancia define cómo es nuestro país y cómo va a ser en el futuro. Se ha de garantizar una eficaz protección de los derechos de los niños y las niñas y de sus familias.\n\nLa crianza de los hijos y las hijas es compleja, enfrenta las dificultades derivadas de las extensas jornadas laborales, la falta de conciliación entre la vida laboral y la vida familiar, o los procesos de rápida transformación tecnológica y cultural que estamos viviendo. Se trata de problemas complejos, conectados con la crisis de los cuidados y con la invisibilización del trabajo reproductivo que realizan mayoritariamente las mujeres.\n\nNuestras políticas sociales no están respondiendo a estos desafíos. España es uno de los países de la UE que menos invierte en la infancia y las ayudas públicas para apoyar a las familias en la crianza, así como las infraestructuras públicas para el cuidado, son claramente insuficientes. Como consecuencia, somos uno de los países europeos con mayor pobreza infantil y con menor tasa de natalidad."
+   },
+   {
+    "id": "sumar-0482",
+    "partido": "sumar",
+    "titular": "Ampliar el permiso para cuidadores de cinco a siete días",
+    "marca_actual": [],
+    "texto": "7. **Permiso de cuidados para enfermedades comunes**. Cualquiera que tenga a cargo hijos o hijas menores de edad, o familiares en situación de dependencia, sabe hasta qué punto las enfermedades de diferente gravedad y las urgencias quiebran los arreglos de conciliación cotidianos. Nos comprometemos a hacer efectivo el recién aprobado permiso de cinco días (al igual que el permiso de cuatro días por razones de fuerza mayor), cumpliendo con la directiva europea de conciliación que introdujo el permiso para cuidadores de cinco días, con el objetivo de ampliarlo, al menos, a siete días."
+   },
+   {
+    "id": "sumar-0537",
+    "partido": "sumar",
+    "titular": "El feminismo como movimiento con capacidad de movilizar y lograr cambios",
+    "marca_actual": [],
+    "texto": "En los últimos años hemos visto cómo el feminismo se ha convertido en uno de los movimientos (sociales, políticos y de pensamiento) con más capacidad para movilizar, proponer cambios y llevarlos a cabo. Así lo han demostrado las movilizaciones masivas de mujeres que han llenado las calles de muchos países para denunciar las violencias machistas, para defender el derecho al aborto o para reivindicar igualdad salarial y unas condiciones dignas de trabajo, entre otras muchas demandas. El feminismo ha impulsado una inmensa toma de conciencia, situando los derechos y exigencias de las mujeres como innegociables para una mayoría social. Mujeres y hombres de todas las generaciones, en todo el mundo, no están dispuestas a retroceder en los avances y logros conseguidos. Nuestro país es parte de ese movimiento. El mundo entero miró aquel 8 de marzo de 2018, cuando las mujeres españolas hicieron huelga durante todo el día para denunciar la discriminación sexual, la violencia machista y la diferencia salarial, y salieron a la calla en gigantescas manifestaciones por miles de pueblos y ciudades. Además, en los últimos años son incontables las reivindicaciones y protestas de distintos sectores laborales de mujeres en defensa de sus derechos. Las mujeres han desarrollado nuevas formas de sindicalismo para incidir de manera directa en sus condiciones de trabajo y de vida. Además, la economía feminista juega un papel fundamental al impulsar políticas dirigidas a generar un sistema productivo respetuoso con el planeta, incluyendo la valoración de los trabajos de cuidado, la reducción de las jornadas laborales y el reparto del trabajo productivo y reproductivo."
+   },
+   {
+    "id": "sumar-0543",
+    "partido": "sumar",
+    "titular": "Ampliar los permisos retribuidos y la flexibilidad horaria para conciliar",
+    "marca_actual": [],
+    "texto": "4. **Conciliar la vida personal, familiar y profesional de progenitores y cuidadores.** Para conciliar la vida personal, familiar y profesional y alcanzar la corresponsabilidad y, por tanto, un reparto equilibrado de las tareas domésticas y de las responsabilidades familiares, así como una distribución justa de los tiempos de vida de mujeres y hombres, son esenciales medidas en pro de la flexibilidad horaria y la ampliación de los permisos retribuidos, así como políticas e inversión pública que hagan al Estado corresponsable de los cuidados, entendiendo que estos van mucho más allá del ámbito de las familias. Se avanzará en el debate sobre la reducción de la jornada laboral al apostar por esta como vía para reorganizar los tiempos de trabajo y equilibrar las necesidades laborales, de ocio y de cuidados.\n Además, se ampliarán los servicios del teléfono de información sobre derechos de las mujeres, orientándolo a la información sobre recursos, servicios y derechos para la conciliación corresponsable."
+   },
+   {
+    "id": "sumar-0628",
+    "partido": "sumar",
+    "titular": "Mejorar retribuciones, pensiones, jornada y salud mental del personal policial",
+    "marca_actual": [],
+    "texto": "6. **Convertiremos el bienestar del personal de las fuerzas y cuerpos de seguridad en una prioridad estratégica.** Para ello, negociaremos con los agentes sociales mejoras en las retribuciones, las pensiones, la jornada laboral y aquellas medidas orientadas a dar respuesta adecuada a los problemas de salud mental que los retos de esta profesión plantean. Propondremos reformas legales orientadas a conseguir estos objetivos (como la Ley de Derechos y Deberes de la Guardia Civil)."
+   },
+   {
+    "id": "erc-0347",
+    "partido": "erc",
+    "titular": "Democratizar los cuidados con corresponsabilidad pública y garantizar el derecho al tiempo",
+    "marca_actual": [],
+    "texto": "2. **Democratització de les cures i dret al temps**. Les tasques associades a les cures encara s’adjudiquen majoritàriament a les dones, fet que es tradueix en desigualtats en l’àmbit laboral, social i personal, incloent una major pobresa de temps per a les dones. És clau que les administracions avancin en la corresponsabilitat pública de les cures (criatures, persones grans i persones amb discapacitat o situació de malaltia), com també cal que ho facin les empreses i la societat en el seu conjunt."
+   },
+   {
+    "id": "erc-0380",
+    "partido": "erc",
+    "titular": "Aprobar una ley de usos del tiempo",
+    "marca_actual": [],
+    "texto": "- Aprovar una Llei d’Usos del Temps. La disposició de temps determina i influeix en el Benestar. La falta de temps és una expressió més de les desigualtats socials, econòmiques, polítiques i de gènere, ja que afecta especialment les dones. El dret al temps ha de ser garantit com un dret de ciutadania."
+   },
+   {
+    "id": "erc-0381",
+    "partido": "erc",
+    "titular": "Abandonar el huso horario franquista y suprimir el cambio de hora",
+    "marca_actual": [],
+    "texto": "- Abandonar el fus horari franquista i deixar de canviar l’hora dos cops l’any. Per tenir més temps solar a estiu i hivern, així com que la nostra salut millori per anar més d’acord amb els ritmes circadians i que no perjudiquin els canvis a les persones més vulnerables i a qui les cuiden, s’ha d’adoptar el fus horari que ens pertoca i que es mantingui estable tot l’any."
+   },
+   {
+    "id": "erc-0400",
+    "partido": "erc",
+    "titular": "Garantizar empleo juvenil no precario, prácticas remuneradas y jornada de cuatro días",
+    "marca_actual": [],
+    "texto": "3. **Garantir un treball juvenil no precaritzat**. L’alt índex d’atur juvenil, la temporalitat i un marc de relacions laborals perjudicial han provocat una precarietat estructural en el jovent del país, i revertir aquesta situació ha de ser una prioritat. Veiem com les pràctiques s’acaben convertint en un instrument per tal de precaritzar, encara més, el jovent treballador. Davant d’aquest fet cal que totes les pràctiques siguin remunerades i no impliquin una despesa a l’estudiantat. De la mateixa manera, cal que les pràctiques donin dret a atur i a prestacions de Seguretat Social en igualtat de condicions que els treballadors i que es potenciï la posterior contractació de l’estudiantat en pràctiques. També necessitem bastir un escut que protegeixi les classes treballadores davant els abusos del mercat, que recuperi instruments com els salaris de tramitació o l’autorització administrativa dels ERO, en reforci d’altres com la indemnització per acomiadament i implementi mesures com la jornada laboral de quatre dies."
+   },
+   {
+    "id": "erc-0423",
+    "partido": "erc",
+    "titular": "Reorganizar los usos del tiempo para la conciliación y la corresponsabilidad",
+    "marca_actual": [],
+    "texto": "7. **Reorganització dels usos del temps** per a la millora del benestar de les persones i de les famílies incentivant la corresponsabilitat entre dones i homes, la conciliació vital i la criança positiva. Impuls del dret al temps."
+   },
+   {
+    "id": "erc-0708",
+    "partido": "erc",
+    "titular": "Reforma horaria e incentivo del teletrabajo para conciliar",
+    "marca_actual": [],
+    "texto": "3. **Reforma horària i un nou model productiu sostenible** que gestioni l’eficiència per sobre de la presència, que incentivi el teletreball i que redistribueixi l’ús del temps per conciliar la vida personal, familiar i laboral."
+   },
+   {
+    "id": "erc-0738",
+    "partido": "erc",
+    "titular": "Mejorar la ley de trabajo a distancia y plantear la semana de 4 días",
+    "marca_actual": [],
+    "texto": "- Millorar la llei de treball a distància i plantejar la setmana de 4 dies com a eines per conciliar la vida personal amb la laboral."
+   },
+   {
+    "id": "junts-0504",
+    "partido": "junts",
+    "titular": "Propiciar horarios más racionales para la conciliación",
+    "marca_actual": [],
+    "texto": "- Propiciar la implantació d’horaris més racionals i beneficiosos per a la conciliació de la vida familiar, personal i laboral."
+   },
+   {
+    "id": "junts-0632",
+    "partido": "junts",
+    "titular": "Impulsar una ley de corresponsabilidad y conciliación con flexibilidad horaria",
+    "marca_actual": [],
+    "texto": "- Impulsar una llei de corresponsabilitat i conciliació entre dones i homes amb mesures per les empreses per fomentar també la flexibilitat horària."
+   },
+   {
+    "id": "junts-0635",
+    "partido": "junts",
+    "titular": "Implementar el derecho a cuidar y reducciones de jornada intransferibles para ambos progenitores",
+    "marca_actual": [],
+    "texto": "- Implementar el dret i el deure de tenir cura per consanguinitat i que les reduccions de jornada laboral siguin un dret intransferible per a ambdós progenitors, que puguin gaudir cadascun i de manera no simultània."
+   },
+   {
+    "id": "bildu-0005",
+    "partido": "bildu",
+    "titular": "Despido con 45 días, convenios vascos prioritarios y jornada de 32 horas",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "1. Trabajaremos para lograr la recuperación de las medidas laborales más importantes para los y las trabajadoras que quedaron excluidas de la última Reforma Laboral:\n - Indemnización por despido de 45 días.\n - Salarios de tramitación\n - Fin de la estatalización de los convenios, recuperando la prioridad aplicativa de los convenios propios de ámbito vasco, provincial y autonómico, asegurando así un aumento salarial superior al pactado a nivel estatal.\n - Reducción de la jornada laboral hasta las 32 horas semanales sin reducción salarial ni modificación de condiciones, respondiendo a la exigencia de la mayoría sindical vasca.\n - Medidas específicas orientadas a mujeres y personas jóvenes que atajen la brecha salarial que hoy sufren esos sectores, así como la precariedad, temporalidad y parcialidad presentes en gran parte de los mismos."
+   },
+   {
+    "id": "pnv-0143",
+    "partido": "pnv",
+    "titular": "Modificar la Ley 3/2007 para garantizar la presencia equilibrada de mujeres y hombres",
+    "marca_actual": [],
+    "texto": "- **Igualdad entre mujeres y hombres.** EAJ-PNV seguirá trabajando por la efectiva y eficaz aplicación y despliegue de todo el marco jurídico existente para la eliminación de todas las formas de discriminación contra las mujeres, así como por la incorporación de la perspectiva de género con enfoque feminista en todas las políticas públicas. Para ello:\n - Profundizaremos en el desarrollo y seguimiento de las políticas de igualdad, e impulsaremos iniciativas que permitan avanzar en alcanzar la igualdad real y efectiva entre mujeres y hombres, con el objetivo de garantizar la presencia equilibrada de mujeres y hombres, a través de la modificación y adaptación de la Ley 3/2007, de 22 de marzo, sobre la Igualdad Efectiva de Mujeres y Hombres.\n - Fomentar medidas que permitan a las mujeres su participación igualitaria en ámbitos de decisión, además de implementar modelos que sigan desarrollando la corresponsabilidad, con políticas de racionalización de horarios y usos de tiempo.\n - Cumplir las medidas para la garantía de igualdad retributiva y la igualdad de trato y oportunidades entre mujeres y hombres en el empleo, para erradicar la brecha de genero salarial, así como de las medidas adoptadas para la reducción de la brecha de género de las pensiones."
+   },
+   {
+    "id": "bng-0049",
+    "partido": "bng",
+    "titular": "Derogar las reformas laborales y recuperar los 45 días por despido improcedente",
+    "marca_actual": [],
+    "texto": "- Derrogación íntegra das contrarreformas laborais que consolidaron a mudanza aprobada en 2021 e impulso dunha **modificación integral do Estatuto do traballo** para restituír, entre outros dereitos:\n - Os 45 días de indemnización por despedimento improcedente\n - A autorización administrativa nos despedimentos colectivos\n - Os salarios de tramitación\n - Que non se poidan producir descolgues dos convenios por parte das empresas\n - Que non poida haber modificación das condicións laborais ou de xornada sen que exista un acordo previo coa representación laboral\n - Medidas que poñan control á subcontratación para a equiparación real de dereitos dos traballadores e traballadoras e para que haxa un refortalecemento da negociación colectiva.\n - A prevalencia dos convenios sectoriais sobre o da empresa —non só nos salarios— así como a prevalencia dos convenios de ámbito provincial ou galego sobre os convenios de ámbito estatal"
+   },
+   {
+    "id": "bng-0050",
+    "partido": "bng",
+    "titular": "Promover la jornada laboral de 35 horas semanales sin reducción salarial",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "- Promover a implantación da **xornada laboral de 35 horas semanais** sen redución salarial."
+   },
+   {
+    "id": "bng-0056",
+    "partido": "bng",
+    "titular": "Impulsar un plan de acción contra la siniestralidad laboral",
+    "marca_actual": [],
+    "texto": "- Impulsar un plan de acción contra a sinistralidade laboral que abranga a promoción do emprego estábel naqueles sectores con maiores taxas de sinistralidade, un maior control e fiscalización das empresas e sectores que acumulan un elevado número de accidentes no traballo e a redución obrigatoria da xornada laboral nas actividades máis perigosas, entre outras medidas."
+   },
+   {
+    "id": "bng-0089",
+    "partido": "bng",
+    "titular": "Apoyar la conciliación compensando reducciones de jornada y excedencias",
+    "marca_actual": [],
+    "texto": "- Impulso de políticas de **apoio á conciliación** persoal e de coidados incluíndo a compensación económica das reducións de xornada, a garantía de ingresos en períodos de excedencia e a achega económica da Administración Xeral do Estado no financiamento da gratuidade das escolas infantís galegas."
+   },
+   {
+    "id": "ecp-0125",
+    "partido": "ecp",
+    "titular": "Reducir por ley la jornada laboral sin bajar sueldos y penalizar horas extra",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "- Repartir el treball mitjançant la reducció generalitzada de la jornada laboral, per llei, sense reducció de sous. Penalitzar les empreses que realitzin hores extra. Treballar per combatre el treball involuntari a temps pericial, evitant la seva feminització."
+   },
+   {
+    "id": "ecp-0191",
+    "partido": "ecp",
+    "titular": "Introducir cláusulas sociales y participación sindical en los pliegos de contratación pública",
+    "marca_actual": [],
+    "texto": "- Regular els criteris per a l’acreditació d’empreses i els plecs de condicions. Garantir la participació sindical a l’elaboració dels Plecs de Condicions i l’adjudicació dels contractes. Introducció de clàusules socials en matèries com: ocupació, salut laboral i medi ambient, polítiques d’igualtat, subcontractació, revisió de preus o reducció de la jornada laboral, entre d’altres."
+   },
+   {
+    "id": "ecp-0221",
+    "partido": "ecp",
+    "titular": "Diagnóstico: los horarios españoles perjudican la salud, la igualdad y la conciliación",
+    "marca_actual": [],
+    "texto": "El temps és una qüestió política i la forma d’organitzar el temps determina el tipus de model social establert, que s’ha d’adaptar als canvis estructurals de cada època i evolucionar amb el progrés de la societat. La importància de regular el temps de treball és històrica. El 1919, el primer conveni de l’Organització Internacional del Treball (OIT) es va focalitzar a regular el temps de treball.\n\nEspanya té un problema amb els horaris i els seus usos del temps comparat amb la resta d’Europa. Això genera impactes negatius en salut, eficiència, igualtat i sostenibilitat democràtica i mediambiental, pobresa del temps (no tenir temps per a un mateix) i un gran malestar per a la majoria de la ciutadania.\n\nAlgunes dades:\n - A Espanya dormim menys que la mitjana europea.\n - Sortim de treballar més tard que la mitja europea.\n - Tenim una capacitat de conciliació menor que la resta d’Europa.\n - El 35% de les dones amb fills pateixen pobresa del temps (no tenen temps).\n - Tenim una productivitat, nivell de teletreball, desconnexió digital i autonomia en els horaris de treball més baixa que la resta d’Europa."
+   },
+   {
+    "id": "ecp-0222",
+    "partido": "ecp",
+    "titular": "Propuesta de una ley integral de usos del tiempo y sus beneficios",
+    "marca_actual": [],
+    "texto": "A més, com altres països desenvolupats, el model horari actual respon a una societat preindustrial, dissenyat al segle XIX, basat en les 8-8-8 hores. Aquest model cal modernitzar-lo a la societat actual i incorporant les cures. Espanya va ser el primer estat del món a introduir, per llei, la jornada laboral de 8 hores a tots els sectors laborals. Ara volem ser el primer país al segle XXI a fer una llei d’usos del temps integral que ha de buscar aconseguir aquests grans beneficis:\n - Augmentar els nivells de benestar social, la salut física i mental. Donar valor al temps de descans. Es calcula que, si descansem més i millor, puguem assolir una millora d’entre l’1 i 2% del PIB.\n - Reduir la pobresa del temps i assolir uns nivells més alts de conciliació i corresponsabilitat i harmonitzar les condicions horàries del mercat laboral, que actualment tendeix a la dualització.\n - Millorar la competitivitat de les empreses per mitjà de la millora de la productivitat, reduint els índexs d’absentisme i la rotació del personal i ser més competitius, en poder atreure millor el talent.\n - Assegurar uns usos del temps sostenibles amb el planeta i contribuir a l’estalvi energètic.\n\nProposem aplicar les següents mesures per fomentar una organització més equilibrada del temps i de racionalització horària:"
+   },
+   {
+    "id": "ecp-0223",
+    "partido": "ecp",
+    "titular": "Aprobar la Ley de los Usos del Tiempo y Racionalización Horaria",
+    "marca_actual": [],
+    "texto": "1. Aprovar la Llei dels Usos del Temps i Racionalització Horària, una llei holística que permeti avançar en una organització del temps més equilibrada a Espanya, que fomenti el benestar de les persones i l’eficiència del teixit empresarial i associatiu. La llei ha d’establir un marc regulatori mínim i que deixi espai a la negociació col·lectiva i s’adapti a les singularitats de cada sector i territori."
+   },
+   {
+    "id": "ecp-0224",
+    "partido": "ecp",
+    "titular": "Racionalizar el tiempo de trabajo como primer objetivo en el ámbito laboral",
+    "marca_actual": [],
+    "texto": "A nivell laboral per la seva rellevància i incidència, en l’àmbit laboral i per assolir una ordenació del temps de treball equilibrada, les mesures no passen només per racionalitzar i reduir el temps de treball, sinó que hi ha altres objectius igualment essencials:\n\nUna racionalització del temps de treball. L’estat espanyol és el país on les persones treballadores acaben més tard la seva jornada laboral. Un 30% treballa fins a les 7 de la tarda i fins a un 10% treballa després de les 9h de la nit. Per tant, un primer objectiu ha de ser la racionalització del temps de treball."
+   },
+   {
+    "id": "ecp-0225",
+    "partido": "ecp",
+    "titular": "Reducir la jornada máxima a 37,5 horas en 2024 y 32 en 2030",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "- En concret, proposem reduir gradualment la jornada setmanal màxima per assolir les 37,5 hores el 2024 i les 32 hores setmanals el 2030. La reducció de la jornada permetria alinear la regulació laboral amb una tendència que han començat molts països i empreses de reducció de la jornada, amb la jornada aplicable en l’Administració Pública i la regulada en molts convenis col·lectius."
+   },
+   {
+    "id": "ecp-0226",
+    "partido": "ecp",
+    "titular": "Limitar a una hora la única interrupción en las jornadas partidas",
+    "marca_actual": [],
+    "texto": "- Compactació de la jornada. proposem establir una única interrupció en les jornades partides i amb una durada màxima d’1 hora, llevat que per conveni col·lectiu s’ampliï. Limitar les interrupcions en la jornada és especialment important en el contracte a temps parcial; el contracte a temps parcial; el contracte a temps parcial molt feminitzat i, en moltes ocasions involuntari, ja que moltes persones que treballen a temps parcial ho fan per no trobar feina a temps complet o per necessitats de conciliació."
+   },
+   {
+    "id": "ecp-0227",
+    "partido": "ecp",
+    "titular": "La seguridad y la salud como objetivo de la ordenación del tiempo",
+    "marca_actual": [],
+    "texto": "Assolir una ordenació del temps de treball més saludable i segura. Hem de tenir en compte que l’estrès explica el 30% de les baixes laborals i que el 60% de les persones treballadores afirmen tenir estrès a la feina. Per tant, la seguretat i la salut de les persones és un altre objectiu essencial en l’ordenació del temps de treball."
+   },
+   {
+    "id": "ecp-0228",
+    "partido": "ecp",
+    "titular": "Reformar el trabajo a turnos y nocturno, con máximo de cinco noches consecutivas",
+    "marca_actual": [],
+    "texto": "- Proposem una reforma de la regulació del treball a torns i del treball nocturn. L’evidència científica ens diu que les persones que treballen a torns o en horari nocturn té més risc de patir problemes de salut derivats de la feina. Per exemple, proposem que les persones que treballen en torns rotatoris no puguin treballar més de cinc nits consecutives. O introduir un dret de canvi de torn de treball per a les persones majors de 50 anys"
+   },
+   {
+    "id": "ecp-0229",
+    "partido": "ecp",
+    "titular": "Obligar a las empresas a informar con transparencia sobre jornada y horarios",
+    "marca_actual": [],
+    "texto": "- Garantir major transparència i previsibilitat en l’ordenació del temps de treball. Reforçar l’obligació de l’empresa d’informar les persones treballadores i a la seva representació de tots aquells aspectes relacionats amb el temps de treball, com la jornada, l’horari o la regulació aplicable a l’empresa de les hores extraordinàries"
+   },
+   {
+    "id": "ecp-0230",
+    "partido": "ecp",
+    "titular": "Aumentar la flexibilidad pactada del tiempo de trabajo, como las bolsas de horas",
+    "marca_actual": [],
+    "texto": "- Flexibilitat en l’ordenació del temps de treball. És important augmentar l’autonomia de les persones en la gestió del temps de treball per, d’aquesta manera, contribuir a incrementar la satisfacció de les persones treballadores i afavorir també la productivitat de les empreses. Apostem per una major flexibilitat pactada en l’organització del temps de treball (ex. Borses d’hores)."
+   },
+   {
+    "id": "ecp-0231",
+    "partido": "ecp",
+    "titular": "Ampliar las opciones de reducción de jornada para conciliar, también sin parentesco",
+    "marca_actual": [],
+    "texto": "- Avançar en una ordenació del temps de treball corresponsable i igualitària. Sense cap mena de dubte, l’actual organització del temps de treball dificulta i, fins i tot en alguns casos, impossibilita la conciliació de la vida familiar i personal. Moltes persones -majoritàriament dones- es veuen obligades a reduir la seva jornada o, fins i tot, renunciar a la seva carrera professional per poder conciliar les seves responsabilitats familiars i laboral. Proposem ampliar les opcions de reducció de la jornada permetent, per exemple, que la reducció de jornada pugui ser discontínua al llarg de la setmana, del mes o de l’any o permetre la reducció de jornada per a persones que convisquin en el mateix domicili, encara que no existeixi una relació de parentiu."
+   },
+   {
+    "id": "ecp-0232",
+    "partido": "ecp",
+    "titular": "Exigir planes de usos del tiempo a empresas de 50 o más trabajadores",
+    "marca_actual": [],
+    "texto": "- Fomentar una major participació en l’empresa en l’ordenació del temps de treball. Per això proposem que les empreses de 50 o més persones treballadores hagin d’elaborar i aplicar un Pla de Millora de l’Organització del Temps de Treball i els Usos del Temps. L’objectiu és que el Pla, negociat entre l’empresa i la representació legal de la plantilla, i incloure un diagnòstic de quina és la situació a l’empresa i, en atenció a això, adopti mesures necessàries per avançar cap a uns horaris més equilibrats."
+   },
+   {
+    "id": "ecp-0233",
+    "partido": "ecp",
+    "titular": "Adelantar el prime time televisivo mediante un pacto de Estado",
+    "marca_actual": [],
+    "texto": "- Promoure uns horaris més racionals en el sector audiovisual. Pel que fa a països del nostre entorn, l’hora punta dels programes televisius comencen 2 hores més tard, amb la qual cosa retarda la nostra hora de dormir i la quantitat d’hores dormides. Un pacte d’Estat per avançar el prime time i la promoció d’una programació horària audiovisual responsable que tingui en compte el públic objectiu més vulnerable, especialment menors i adolescents."
+   },
+   {
+    "id": "ecp-0234",
+    "partido": "ecp",
+    "titular": "Adelantar el cierre del comercio antes de las 19 h",
+    "marca_actual": [],
+    "texto": "- Avançar els horaris de tancament del comerç. Espanya és un dels països on de forma habitual el comerç tanca més tard (el 30% dels espanyols a les 19h encara estan treballant). A la majoria dels països europeus, l’horari de tancament del comerç és entre les 17h-19h. Compactar la pausa del migdia dels comerços i tancar abans de les 19h de la nit."
+   },
+   {
+    "id": "ecp-0235",
+    "partido": "ecp",
+    "titular": "Adaptar los horarios escolares a los ritmos circadianos sin aumentar horas lectivas",
+    "marca_actual": [],
+    "texto": "- Uns horaris educatius més saludables, més conciliadors. Espanya té més hores lectives que la mitjana de UE i OCDE, tot i que el rendiment acadèmic està per sota de la mitjana de l’OCDE i la UE i els alumnes demanen més temps lliure i passar més temps amb les seves famílies. a. Adaptar els horaris de les escoles i centres de formació als ritmes circadians, començant les classes més tard per a adolescents i joves universitaris, i seguir el model de “centres oberts” de Portugal i Alemanya, sense augmentar les hores lectives però augmentat els extraescolars."
+   },
+   {
+    "id": "ecp-0236",
+    "partido": "ecp",
+    "titular": "Fomentar planes de organización del tiempo en municipios de más de 50.000 habitantes",
+    "marca_actual": [],
+    "texto": "- Més participació de la ciutadania i el teixit social i productiu en els horaris quotidians del seu municipi. Això és una mesura que ciutats europees porten diverses dècades aplicant per millorar els seus horaris i serveis (ex. Fomentar l’entrada a la ciutat durant l’hora punta o Establir l’obligatorietat de tenir Plans d’Organització del Temps del Municipi per a municipis majors de 50.000 habitants)"
+   },
+   {
+    "id": "ecp-0237",
+    "partido": "ecp",
+    "titular": "Impulsar horarios racionales desde la Administración, con estímulos y una mesa social",
+    "marca_actual": [],
+    "texto": "- Una Administració Pública exemple i impulsor d’aquests horaris més racionals tant internament, humanitzant els horaris especialment dels alts càrrecs (ex. Horaris de plens i rodes de premsa i actes públics) com externament, impulsant mesures per a:\n - Establir mesures d’estímul per a empreses i organitzacions per a aquest canvi cultural i organitzacional (estímul econòmic, fiscal o de reconeixement social)\n - Creació d’una Taula de Concertació Social per als Usos del Temps i Racionalització Horària a Espanya amb els agents socials més representatius.\n - Definir campanyes de sensibilització cap a la ciutadania, per a uns usos del temps més equilibrats i saludables."
+   },
+   {
+    "id": "ecp-0955",
+    "partido": "ecp",
+    "titular": "Realizar cada año la encuesta de usos del tiempo",
+    "marca_actual": [],
+    "texto": "- Realitzar de forma anual l’enquesta dels usos dels temps."
+   },
+   {
+    "id": "ecp-0957",
+    "partido": "ecp",
+    "titular": "Promover un pacto nacional por el reparto equitativo de trabajos y horarios racionales",
+    "marca_actual": [],
+    "texto": "- Promoure el Pacte nacional pel repartiment equitatiu dels treballs i la racionalització dels temps i els horaris que impliqui administracions, empreses, agents socials i la ciutadania."
+   },
+   {
+    "id": "ecp-0958",
+    "partido": "ecp",
+    "titular": "Crear un debate ciudadano sobre los tiempos de trabajo y de vida",
+    "marca_actual": [],
+    "texto": "- Crear un debat ciutadà sobre l’organització dels temps de treball productiu o laborals i dels temps per a la sostenibilitat de la vida, la quotidianitat, el gaudi, l’afectivitat, etc. Per abordar un dels factors clau per superar les desigualtats de gènere cal aprofundir en la divisió sexual dels treballs i avançar en la incorporació dels homes a la cura i els treballs reproductius i domèstics. Un pacte que posi les bases per fer un gir cap a un sistema econòmic sostenible ecològicament i humanament, el qual sigui realment equitatiu per a dones i homes."
+   },
+   {
+    "id": "ecp-0959",
+    "partido": "ecp",
+    "titular": "Promover medidas para racionalizar los horarios laborales",
+    "marca_actual": [],
+    "texto": "- Per això, dins d’aquest gran acord cal promoure mesures per a la racionalització dels horaris laborals per tal que no determinin la vida i la resta d’àmbits de les persones."
+   },
+   {
+    "id": "ecp-1020",
+    "partido": "ecp",
+    "titular": "Garantizar un empleo juvenil de calidad con equiparación salarial y de jornada",
+    "marca_actual": [],
+    "texto": "- Garantir una ocupació juvenil de qualitat que permeti que les persones joves puguin tirar endavant els seus projectes de vida autònoms. Promoure l’equiparació salarial i de jornada laboral i la cobertura de les prestacions d’atur."
+   },
+   {
+    "id": "ecp-1296",
+    "partido": "ecp",
+    "titular": "Reducir las horas mensuales y regular los permisos en la seguridad privada",
+    "marca_actual": [],
+    "texto": "- Reduir hores de quadrant mensual i una adequada normativa en matèria de permisos."
+   },
+   {
+    "id": "compromis-0062",
+    "partido": "compromis",
+    "titular": "Aumentar la indemnización por despido y avanzar hacia las 32 horas semanales",
+    "marca_actual": [
+     "reducir-ley"
+    ],
+    "texto": "2. Aprofundir les reformes del Mercat de Treball que milloren les condicions laborals de treballadors i treballadores i augmenten la indemnització per acomiadament. Avanç en la reducció de la jornada laboral a 32 hores setmanals amb el mateix salari."
+   }
+  ]
+ },
+ {
+  "eje": "eje-nuclear-2023",
+  "pregunta": "¿Qué hacer con las centrales nucleares?",
+  "posiciones": [
+   {
+    "id": "prorrogar",
+    "nombre": "Alargar su vida útil",
+    "apoyos": [
+     {
+      "id": "pp-0138",
+      "cita": "LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES"
+     },
+     {
+      "id": "vox-0276",
+      "cita": "promoveremos la extensión de la vida útil de las centrales nucleares existentes"
+     }
+    ]
+   },
+   {
+    "id": "cerrar",
+    "nombre": "Cerrarlas según el calendario previsto",
+    "apoyos": [
+     {
+      "id": "sumar-0261",
+      "cita": "mantener el calendario de cierre del parque nuclear español"
+     },
+     {
+      "id": "ecp-0276",
+      "cita": "Compromís a mantenir el calendari de tancament del parc nuclear"
+     }
+    ]
+   }
+  ],
+  "n": 72,
+  "palabras": 4707,
+  "candidatos": [
+   {
+    "id": "pp-0075",
+    "partido": "pp",
+    "titular": "Mejorar la compensación de los gastos de CO2 a la industria electrointensiva",
+    "marca_actual": [],
+    "texto": "56. **EN EL MARCO DE LAS MEDIDAS QUE FAVORECERÁN QUE LA INDUSTRIA ESPAÑOLA CUENTE CON UN PRECIO ELÉCTRICO ESTABLE** para competir en igualdad de condiciones con el resto de países europeos, mejoraremos la dotación de acuerdo con la normativa europea para la compensación de los gastos de CO2 de la industria electrointensiva, con los ingresos procedentes de las subastas de derechos de emisión."
+   },
+   {
+    "id": "pp-0138",
+    "partido": "pp",
+    "titular": "Proponer la extensión de la vida útil de las centrales nucleares existentes",
+    "marca_actual": [
+     "prorrogar"
+    ],
+    "texto": "114. **PROPONDREMOS, CON EL VISTO BUENO DEL CONSEJO DE SEGURIDAD NUCLEAR, LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES** en nuestro país, en el marco de la normativa europea."
+   },
+   {
+    "id": "psoe-0120",
+    "partido": "psoe",
+    "titular": "Una fiscalidad justa, progresiva y adaptada al siglo XXI",
+    "marca_actual": [],
+    "texto": "El Partido Socialista cree firmemente en el valor de lo público y en la justicia social como la base de nuestra convivencia democrática. De ahí que el sistema fiscal no sólo tiene la función de asegurar los ingresos necesarios para la provisión de las políticas públicas que garantizan los derechos y libertades de la ciudadanía. También debe cumplir los principios constitucionales de equidad y progresividad, así como asegurar que la igualdad de oportunidades sea efectiva y reducir la desigualdad social, territorial y de género.\n\nPor ello a lo largo de esta legislatura **hemos impulsado una política fiscal acorde a los principios constitucionales de equidad y progresividad,** de manera de las mayores rentas y patrimonios, así como los grupos multinacionales y grandes empresas, contribuyan en mayor medida mientras que los más desfavorecidos reciben el mayor nivel de ayuda protegidos por el escudo social.\n\nLa fiscalidad no puede ser abordaba a través de un debate cortoplacista o basado en la demagogia. Es un debate nuclear en la concepción del país al que aspiramos y necesita pedagogía. Por ello desde el Partido Socialista planteamos una fiscalidad justa e inteligente, adaptada al siglo XXI y capaz de hacer frente a los retos de una economía globalizada, marcada por la digitalización, la transición verde y la lucha contra el fraude fiscal."
+   },
+   {
+    "id": "psoe-0202",
+    "partido": "psoe",
+    "titular": "Apoyar a los sectores intensivos en energía y lanzar el PERTE de descarbonización",
+    "marca_actual": [],
+    "texto": "- Para seguir acelerando la transición ecológica **, vamos a apoyar a los sectores intensivos en energía, para que puedan reducir el coste de la electricidad y el gas**. Pondremos en marcha las convocatorias del PERTE de descarbonización industrial que permitirá acompañar a las empresas en su transición hacia modelos y procesos más respetuosos con el medio ambiente."
+   },
+   {
+    "id": "psoe-0205",
+    "partido": "psoe",
+    "titular": "Reindustrializar con renovables las comarcas en reconversión industrial y energética",
+    "marca_actual": [],
+    "texto": "- **Impulsaremos una reindustrialización estratégica gracias a las posibilidades que nos ofrece la transición ecológica justa**, aprovechando las potencialidades que los empleos derivados de las energías renovables pueden aportar a las comarcas que han experimentado una reconversión del modelo industrial y energético."
+   },
+   {
+    "id": "psoe-0333",
+    "partido": "psoe",
+    "titular": "Balance de la transición ecológica desde 2018",
+    "marca_actual": [],
+    "texto": "Desde junio de 2018 hemos gobernado para conseguir una sociedad más justa, reduciendo desigualdades y modernizando nuestro tejido productivo. La transición ecológica es una de las herramientas para conseguir estos objetivos.\n\nHemos trabajado para transformar nuestras ciudades, nuestra movilidad, la energía, la industria y los servicios buscando la mayor eficiencia en el uso de los recursos, soluciones respetuosas con el medio ambiente y el sistema climático, conservando y restaurando ecosistemas y haciendo de nuestros municipios sitios sanos y saludables, pensados para los vecinos.\n\n**En estos años, hemos activado un cambio profundo de nuestro sistema energético, haciéndolo más eficiente y renovable**. Lo hemos hecho acompañando a trabajadores, trabajadoras y consumidores domésticos e industriales, persiguiendo una transición justa, pero dando cobertura en los momentos difíciles, no sólo para reducir la pobreza energética y generar oportunidades en las comarcas del carbón, sino también en el área de influencia de la central nuclear de Garoña, abandonada por el PP, que ahora cuenta con un plan específico. También en los tiempos duros, en los que la COVID nos encerró en casa o en los meses en los que la energía se convirtió en un arma de guerra en manos de Putin."
+   },
+   {
+    "id": "psoe-0344",
+    "partido": "psoe",
+    "titular": "Aprobar el 7º Plan General de Residuos Radioactivos",
+    "marca_actual": [
+     "cerrar"
+    ],
+    "texto": "- **Aprobaremos el 7º Plan General de Residuos Radioactivos**. Este nuevo plan integrará las necesidades para la gestión de residuos radioactivos y las futuras necesidades en el desmantelamiento ordenado y progresivo de las centrales nucleares."
+   },
+   {
+    "id": "psoe-0351",
+    "partido": "psoe",
+    "titular": "Continuar el apoyo a personas y territorios vinculados a la transición energética",
+    "marca_actual": [],
+    "texto": "- Continuaremos con **el apoyo y acompañamiento a las personas y territorios vinculados a la transición energética para la diversificación y reactivación de sus economías** locales desde un marco de sostenibilidad, innovación energética y creación de empleo."
+   },
+   {
+    "id": "psoe-0352",
+    "partido": "psoe",
+    "titular": "Extender las herramientas del cierre de térmicas a otros procesos de cierre",
+    "marca_actual": [],
+    "texto": "- Utilizaremos las herramientas desplegadas con los cierres de la térmica, pioneras en Europa, para diseñar y poner en marcha las herramientas de apoyo social y económico a los territorios implicados en otros procesos de cierre o reconversión."
+   },
+   {
+    "id": "psoe-0353",
+    "partido": "psoe",
+    "titular": "Complementar la Estrategia de Transición Justa en otros sectores económicos",
+    "marca_actual": [],
+    "texto": "- Complementaremos la implementación de la Estrategia de Transición Justa, abordando estrategias de gobernanza y anticipación en otros sectores económicos y productivos implicados en la descarbonización y transición ecológica."
+   },
+   {
+    "id": "psoe-0800",
+    "partido": "psoe",
+    "titular": "Incorporar a las mujeres en los planes de reconversión, con reservas de plazas",
+    "marca_actual": [],
+    "texto": "- Fomentaremos la incorporación de las mujeres en los planes de reconversión y de nuevos empleos. En las zonas de reconversión, dado que son sectores muy masculinizados, es necesario un esfuerzo específico. Tanto con actuaciones dirigidas a las mujeres como con reservas de plazas en programas o actividades, como con las relacionadas con formación y recualificación profesional."
+   },
+   {
+    "id": "vox-0249",
+    "partido": "vox",
+    "titular": "Impulsar la exploración y explotación de los recursos minerales nacionales",
+    "marca_actual": [],
+    "texto": "221. Impulsaremos la exploración, investigación y explotación de los recursos minerales en territorio nacional, facilitando las inversiones y proyectos mineros que puedan atraer industria auxiliar, colocando a España como referente internacional gracias a los yacimientos con los que contamos."
+   },
+   {
+    "id": "vox-0269",
+    "partido": "vox",
+    "titular": "Plan Nacional de Soberanía Energética para reducir la dependencia del exterior",
+    "marca_actual": [],
+    "texto": "239. Impulsaremos un Plan Nacional de Soberanía Energética para asegurar que los recursos energéticos de que dispone España sean aprovechados para la generación energética y reducir la dependencia del exterior al máximo."
+   },
+   {
+    "id": "vox-0270",
+    "partido": "vox",
+    "titular": "Elaborar un plan de emergencia ante cortes de energía o de suministros",
+    "marca_actual": [],
+    "texto": "240. España debe asegurar con todos los medios a su alcance su soberanía energética. El suministro energético de todos los españoles no puede depender de la especulación de terceros países. Además de todas las medidas encaminadas a alcanzar nuestra soberanía energética, elaboraremos un plan de emergencia para hacer frente a cortes de energía o de suministros inesperados y prolongados."
+   },
+   {
+    "id": "vox-0274",
+    "partido": "vox",
+    "titular": "Detener el cierre súbito de plantas industriales y energéticas",
+    "marca_actual": [],
+    "texto": "244. Vamos a detener el cierre súbito de plantas industriales y energéticas provocado por las imposiciones de la nueva religión climática. España debe adaptar los plazos de la transformación a una economía menos contaminante sin poner en peligro el empleo de los españoles y pensando en el interés nacional."
+   },
+   {
+    "id": "vox-0275",
+    "partido": "vox",
+    "titular": "Implantar mini reactores nucleares (SMR) en centrales nucleares y térmicas cerradas",
+    "marca_actual": [],
+    "texto": "245. Utilizaremos los emplazamientos de las centrales nucleares cerradas y los nodos de vertido de las centrales térmicas clausuradas en España para implantar en dichas localizaciones mini reactores nucleares (SMR)."
+   },
+   {
+    "id": "vox-0276",
+    "partido": "vox",
+    "titular": "Extender la vida útil de las centrales nucleares existentes",
+    "marca_actual": [
+     "prorrogar"
+    ],
+    "texto": "246. Fomentaremos la inversión y actualización del parque de generación nuclear y promoveremos la extensión de la vida útil de las centrales nucleares existentes."
+   },
+   {
+    "id": "vox-0277",
+    "partido": "vox",
+    "titular": "Promover todas las fuentes de energía que contribuyan a la soberanía energética",
+    "marca_actual": [],
+    "texto": "247. Promoveremos todas las fuentes de energía que contribuyan a alcanzar la soberanía energética de España con una planificación ordenada y que responda al interés nacional, dejando a un lado intereses especulativos que amenazan la sostenibilidad social, económica y medioambiental de nuestra Nación."
+   },
+   {
+    "id": "vox-0278",
+    "partido": "vox",
+    "titular": "Estimular un mix energético con fotovoltaica, eólica, hidráulica y nuclear",
+    "marca_actual": [],
+    "texto": "248. Estimularemos la disponibilidad de un mix energético que incluya energía fotovoltaica, eólica, hidráulica y nuclear y las utilice de forma proporcionada para garantizar la soberanía energética."
+   },
+   {
+    "id": "vox-0281",
+    "partido": "vox",
+    "titular": "Garantizar las vías de recepción de gas del norte de África",
+    "marca_actual": [],
+    "texto": "251. Garantizaremos las vías de recepción de gas procedente del norte de África, revirtiendo a tal efecto las recientes acciones en política exterior del Gobierno que perjudican el interés nacional en materia energética."
+   },
+   {
+    "id": "vox-0285",
+    "partido": "vox",
+    "titular": "Abandonar los acuerdos lesivos para la soberanía energética, como el Acuerdo de París",
+    "marca_actual": [],
+    "texto": "255. Abandonaremos todos los acuerdos lesivos para la soberanía energética de España y en detrimento del interés nacional, como el Acuerdo de París."
+   },
+   {
+    "id": "vox-0291",
+    "partido": "vox",
+    "titular": "Derogar la ley de cambio climático para explotar los recursos naturales nacionales",
+    "marca_actual": [],
+    "texto": "261. Derogación inmediata de la ley de cambio climático y transición energética a fin de poder explorar e investigar y explotar los recursos naturales y yacimientos minerales existentes en el territorio nacional, con pleno respeto a la protección del patrimonio natural."
+   },
+   {
+    "id": "vox-0295",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas sobre soberanía energética, reindustrialización y fabricación de semiconductores",
+    "marca_actual": [
+     "prorrogar"
+    ],
+    "texto": "Proposición no de ley para la inclusión del concepto de soberanía energética y reversión de la prohibición de exploración, investigación y explotación de los recursos propios, minerales y energéticos de España. La delirante Ley de Cambio Climático que nos prohíbe el aprovechamiento de los recursos naturales propios que nos permitirían garantizar nuestra soberanía energética fue aprobada con el único voto contrario de VOX (septiembre 2022).\n\nPNL dirigida a reducir la dependencia energética de España a través del impulso de las diferentes industrias energéticas existentes en el país que solicitaba paralizar el desmantelamiento de las centrales energéticas, térmicas o nucleares, e impulsar el desarrollo de las infraestructuras e instalaciones necesarias de todas las fuentes de energía posibles (julio 2022).\n\nPNL para la puesta en marcha de un Plan de Reindustrialización en España con el objetivo de que el sector industrial supere con amplitud el 20% de nuestro PIB y mantenga los empleos estables y de calidad ligados a la industria mediante la simplificación administrativa, ayudas del Estado, inversión en I+D+i y la Formación Profesional (febrero 2020).\n\nPNL para promover la implantación y desarrollo de una industria de fabricación de semiconductores en España (octubre 2021)."
+   },
+   {
+    "id": "vox-0296",
+    "partido": "vox",
+    "titular": "Moción para cambiar las políticas energéticas en favor de la soberanía energética",
+    "marca_actual": [],
+    "texto": "Moción sobre medidas concretas para cambiar el rumbo de sus políticas energéticas y dirigirlas así a los intereses de los españoles. La soberanía energética de España representa un objetivo fundamental que alcanzar, a pesar de que el gobierno insiste en establecer un modelo energético a espaldas de los españoles, impidiendo aprovechar todas las tecnologías y recursos disponibles (ictubre 2022)."
+   },
+   {
+    "id": "sumar-0192",
+    "partido": "sumar",
+    "titular": "Ampliar la estrategia de transición justa a nuevos sectores y territorios",
+    "marca_actual": [],
+    "texto": "3. **Transición justa en el mundo del trabajo**\n- **3.1. Ampliación de la estrategia nacional de transición justa** con medidas específicas en nuevos sectores (automoción, agricultura, gas, petróleo, aeronáutica y turismo) además de definir planes territoriales de transición justa para territorios y comarcas con altos impactos causa del cambio climáticos (Doñana, el Mar Menor, el Delta del Ebro, la Mancha Húmeda o los territorios insulares)."
+   },
+   {
+    "id": "sumar-0193",
+    "partido": "sumar",
+    "titular": "Plan de garantía de transición justa con recualificación laboral y ayudas a la reindustrialización",
+    "marca_actual": [],
+    "texto": "- **3.2. Plan de garantía de transición ecológica justa,** liderado por el Instituto de Transición Justa que asegure procesos de capacitación y reconversión laboral, en el marco del diálogo social y la concertación, asegurando la participación de los trabajadores y las trabajadoras, con los siguientes objetivos:\n - Facilitar la formación para las nuevas industrias verdes y la empleabilidad digital, con especial atención en reducir las brechas de género, edad, idioma o procedencia.\n - Contribuir con recursos y ayudas públicas necesarias para acompañar las transiciones con planes alternativos de reindustrialización o nuevos modelos de negocio dentro de los sectores más afectados por la transición ecológica y los consecuencias del cambio climático."
+   },
+   {
+    "id": "sumar-0208",
+    "partido": "sumar",
+    "titular": "Sustituir calefacciones de combustibles fósiles por bombas de calor, con ayudas",
+    "marca_actual": [],
+    "texto": "- **2.2. Edificios.** Electrificar la calefacción y el agua caliente sanitaria de los edificios es una de las medidas con más impacto en la reducción de emisiones. Apostamos por una sustitución progresiva del gas por alternativas eléctricas de menor consumo. Para ello:\n - Apostamos por la bomba de calor en climatización y en ACS y por la puesta en marcha de un plan de sustitución de sistemas de calefacción dependientes de combustibles fósiles (incluyendo el gas natural), con la obligatoriedad de sustituir las calderas con más de 15 años, acompañado de ayudas para los hogares de menor renta.\n - Fijamos como objetivo la descarbonización de los sistemas de calefacción y agua caliente de 500.000 viviendas al año, adicional a los objetivos de rehabilitación.\n - En respeto a las competencias municipales de planificación urbanístico se regulará el desarrollo de nuevas redes de gas en nuevos proyectos de urbanización."
+   },
+   {
+    "id": "sumar-0218",
+    "partido": "sumar",
+    "titular": "Detener nuevas inversiones y subvenciones al gas natural y otros combustibles fósiles",
+    "marca_actual": [],
+    "texto": "4. **Desengancharse de los combustibles fósiles**\n- **4.1. Detención de las nuevas inversiones y subvenciones al gas natural** y a otros combustibles fósiles."
+   },
+   {
+    "id": "sumar-0219",
+    "partido": "sumar",
+    "titular": "Dejar de considerar los combustibles fósiles como energía de transición en el transporte",
+    "marca_actual": [],
+    "texto": "- **4.2. Eliminación de cualquier referencia explícita o implícita a la consideración de cualquier combustible fósil,** incluyendo el gas natural y las tecnologías de captura y almacenamiento de carbono, como posible energía alternativa o combustible de transición en el transporte."
+   },
+   {
+    "id": "sumar-0220",
+    "partido": "sumar",
+    "titular": "Prohibir la publicidad y los patrocinios de combustibles fósiles",
+    "marca_actual": [],
+    "texto": "- **4.3. Prohibición de la publicidad y los patrocinios de combustibles fósiles**, por ser productos nocivos para la salud y responsables de los cada vez mayores impactos del cambio climático en nuestro país."
+   },
+   {
+    "id": "sumar-0257",
+    "partido": "sumar",
+    "titular": "Reformar el mercado eléctrico marginalista hasta eliminarlo a medio plazo",
+    "marca_actual": [],
+    "texto": "- **6.4. Reforma del mercado marginalista** con el objetivo, a medio plazo, de eliminarlo y sacar, a corto plazo del mercado las energías inframarginales no gestionables, como la nuclear. También apostaremos por todos los mecanismos bilaterales y a plazo, tanto por PPA (Power Purchase Agreement) como por CFD (Contract for Difference). También realizaremos subastas de capacidad, incluyendo almacenamiento e inclusión de la demanda y almacenamiento en consumo."
+   },
+   {
+    "id": "sumar-0261",
+    "partido": "sumar",
+    "titular": "Mantener el calendario de cierre nuclear y aplicar una moratoria a nuevas iniciativas",
+    "marca_actual": [
+     "cerrar"
+    ],
+    "texto": "9. **Hacia un cierre nuclear seguro y socialmente justo.** Sumar se compromete a mantener el calendario de cierre del parque nuclear español, aplicando una moratoria a cualquier nueva iniciativa nuclear, exigiendo revisiones e inversiones para garantizar la seguridad del proceso y subrayando la responsabilidad de los propietarios en el mismo. Mientras tanto, se propone sacar la energía nuclear del mercado marginalista por su efecto distorsionante, incrementar la tasa de residuos radiactivos y asegurar un proceso de transición justa de los trabajadores vinculados al sector."
+   },
+   {
+    "id": "sumar-0297",
+    "partido": "sumar",
+    "titular": "Sustituir la Ley de Minas de 1973 por una ley de protección del subsuelo",
+    "marca_actual": [],
+    "texto": "13. **Protección del subsuelo y los recursos geológicos.** Propondremos una nueva Ley de Protección del Subsuelo y los Recursos Geológicos que sustituya la de Minas de 1973, para impulsar una minería con los más altos estándares ambientales y que garantice la conservación de la biodiversidad. También elaboraremos una estrategia nacional de extracción de minerales y áridos que se adapte a un futuro sostenible para las generaciones futuras. Impediremos el uso de laderas como escombreras ya que su recuperación es así como las balsas de aguas y lixiviados sin tratamiento. Fomentaremos la creación de geoparques para la protección de áreas paisajísticas de excepcional valor geológico. Por último, propondremos al resto de partidos la derogación de la expropiación forzosa y la búsqueda de alternativas de consentimiento previo libre e informado de las comunidades afectadas previo a la concesión de permisos."
+   },
+   {
+    "id": "sumar-0654",
+    "partido": "sumar",
+    "titular": "Apoyar un Tratado de No Proliferación de Combustibles Fósiles",
+    "marca_actual": [],
+    "texto": "- Apoyaremos la adopción de un Tratado de No Proliferación de Combustibles Fósiles, con los objetivos de detener la explotación de nuevos campos gaspetroleros y de proyectar un cronograma ambicioso y factible para el abandono de los combustibles fósiles."
+   },
+   {
+    "id": "sumar-0661",
+    "partido": "sumar",
+    "titular": "Abolir las armas nucleares y ratificar el Tratado sobre su prohibición",
+    "marca_actual": [],
+    "texto": "- Lideraremos los esfuerzos internacionales destinados a abolir las armas nucleares, impulsando la ratificación del Tratado sobre la Prohibición de Armas Nucleares y reforzando la aplicación de los diferentes instrumentos relativos a la reducción y no proliferación de armamento nuclear —JCPOA, INF, New START y NPT."
+   },
+   {
+    "id": "erc-0062",
+    "partido": "erc",
+    "titular": "Promover la ratificación del Tratado de Prohibición de las Armas Nucleares",
+    "marca_actual": [],
+    "texto": "- Promoure la ratificació del Tractat de Prohibició de les Armes Nuclears"
+   },
+   {
+    "id": "erc-0178",
+    "partido": "erc",
+    "titular": "Un modelo de seguridad humana basado en prevención, desarme y desnuclearización",
+    "marca_actual": [],
+    "texto": "3. **Un model de seguretat humana compromesa amb la pau**, que es doti d’un sistema de defensa i de seguretat que aposti per mecanismes preventius, amb un sistema d’intel·ligència que analitzi les amenaces i els riscos, i que a escala global aposti per la cooperació, el desarmament i la desnuclearització davant dels conflictes internacionals."
+   },
+   {
+    "id": "erc-0415",
+    "partido": "erc",
+    "titular": "Crítica a la impugnación estatal de los impuestos creados por Cataluña",
+    "marca_actual": [],
+    "texto": "Gairebé tots els impostos creats els últims anys han estat a la diana de l’Estat. L’euro per recepta, l’impost sobre els dipòsits bancaris, a les centrals nuclears, a les operadores d’internet, als pisos buits... Aquests impostos intentaven redistribuir rendes i gravar activitats que generen externalitats negatives. En el cas de l’impost sobre els dipòsits bancaris, els magistrats del TC van considerar que era gairebé idèntic a un impost de valor 0 aprovat posteriorment pel govern espanyol amb l’objectiu de deixar-lo sense efecte per incompatibilitat. Aquestes impugnacions no són només un atac a la sobirania de Catalunya i a les possibilitats de desenvolupar el seu autogovern, sinó que hi ha una clara voluntat de protecció dels poders fàctics del règim del 78, que en el cas de l’impost sobre els dipòsits bancaris, és la banca."
+   },
+   {
+    "id": "erc-0596",
+    "partido": "erc",
+    "titular": "Fomentar la eficiencia industrial, la cogeneración y el agua regenerada",
+    "marca_actual": [],
+    "texto": "- Fomentar la inversió en les millors tècniques disponibles per augmentar la competitivitat del sector industrial, alhora que contribuir a assolir els objectius en matèria de transició energètica de més eficiència i menors emissions. Fomentar la cogeneració i l’aigua regenerada per pal·liar els efectes de la crisi energètica i la sequera."
+   },
+   {
+    "id": "erc-0827",
+    "partido": "erc",
+    "titular": "Exigir que el Estado contribuya al Fondo de Transición Nuclear de la Generalitat",
+    "marca_actual": [],
+    "texto": "- Exigir la contribució de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya, amb el mateix import que aporta anualment l’administració catalana, mitjançant la recaptació finalista de l’impost sobre les instal·lacions amb impacte ambiental, que anirà a càrrec dels ingressos públics estatals provinents del sector de l’energia nuclear."
+   },
+   {
+    "id": "erc-0834",
+    "partido": "erc",
+    "titular": "Desarrollar un marco para la cogeneración de alta eficiencia",
+    "marca_actual": [],
+    "texto": "- Desenvolupar un marc pel desenvolupament de la cogeneració d’alta eficiència."
+   },
+   {
+    "id": "junts-0016",
+    "partido": "junts",
+    "titular": "El exilio como base de la internacionalización del caso catalán",
+    "marca_actual": [],
+    "texto": "Per altra banda, l’exili encapçalat pel president Puigdemont ha demostrat, dia rere dia, que el problema dels catalans amb l’Estat espanyol no és amb un jutge o amb una jerarquia judicial, sinó amb tot un entramat polític, judicial, mediàtic, judicial i policial, que té com a únic objectiu la venjança contra l’independentisme català i que està disposat a avantposar la unitat d’Espanya a qualsevol dret. Les sentències judicials a Bèlgica, Alemanya, Escòcia, Itàlia o Luxemburg, fins i tot la sentència més recent, del 5 de juliol de 2023, que desestima la demanda del Molt Honorable President Puigdemont i dels consellers Comín i Ponsatí sobre la seva immunitat com a europarlamentaris, posen de manifest l’autoritarisme de l’Estat espanyol i l’atac als drets i a les llibertats fonamentals dels darrers anys, i són una de les bases sobre la qual cal continuar construint la internacionalització del cas català. La lluita i la persistència de l’exili són, doncs, part nuclear d’allò que és Junts per Catalunya."
+   },
+   {
+    "id": "junts-0074",
+    "partido": "junts",
+    "titular": "Una presencia internacional de Cataluña basada en los derechos humanos",
+    "marca_actual": [],
+    "texto": "- Ens manifestem per una presència de Catalunya en l’àmbit internacional, caracteritzada pel seu compromís envers un món més lliure, just i en pau i amb els principis democràtics essencials. Per aquest motiu, considerem la defensa, la protecció i la garantia dels drets humans, individuals i col·lectius, com un eix nuclear de la política exterior del nostre país. Compartim els valors fundacionals de la Unió Europea."
+   },
+   {
+    "id": "junts-0478",
+    "partido": "junts",
+    "titular": "Sacar la nuclear y la gran hidráulica de la subasta eléctrica",
+    "marca_actual": [],
+    "texto": "- Treure la nuclear i la gran hidràulica de la subhasta elèctrica i tancar contractes a llarg termini."
+   },
+   {
+    "id": "junts-0653",
+    "partido": "junts",
+    "titular": "Consolidar el sistema universitario y de investigación al nivel de la UE-15",
+    "marca_actual": [],
+    "texto": "- Consolidar el sistema universitari i de centres de recerca, i assolir paràmetres comparables als dels països de l’Europa occidental (UE15), com a elements nuclears de l’estratègia catalana cap a una societat més basada en el coneixement."
+   },
+   {
+    "id": "pnv-0113",
+    "partido": "pnv",
+    "titular": "Revisar los criterios para ser consumidor electrointensivo e incluir a más empresas",
+    "marca_actual": [],
+    "texto": "- Revisar y mejorar los criterios de obtención de la condición de consumidor electrointensivo, ya que actualmente un gran número de empresas se queda fuera de esta calificación por no cumplir alguno de los requisitos requeridos. Algunos puntos de mejora del Estatuto serían: reducir la exigencia de consumo mínimo en periodo tarifario P6, considerar a las empresas de un mismo grupo empresarial por encima de un umbral de consumo eléctrico conjunto, o facilitar el cumplimiento de la obligación de contratar consumo eléctrico a plazo mediante la posibilidad de su participación en las subastas de renovables."
+   },
+   {
+    "id": "pnv-0114",
+    "partido": "pnv",
+    "titular": "Cubrir el 100 % de la compensación por costes indirectos de CO2",
+    "marca_actual": [],
+    "texto": "- Incrementar la dotación presupuestaria para la compensación de los costes indirectos de CO2, justificada por el incremento constante de los costes de los derechos de emisión, y asegurarse de que la cantidad presupuestada cubre el 100% de los costes subvencionables."
+   },
+   {
+    "id": "pnv-0115",
+    "partido": "pnv",
+    "titular": "Mejorar la retribución de la cogeneración industrial para reactivar su actividad",
+    "marca_actual": [],
+    "texto": "- Mejorar las condiciones económicas para activar su funcionamiento, ya que es un sector clave para la descarbonización de la industria. La producción de la cogeneración en los 12 últimos meses se ha visto reducida un 40%. Para poder reactivar la actividad de cogeneración es muy importante que la metodología de cálculo de la retribución de la operación refleje realmente los costes y se apruebe en tiempo y forma."
+   },
+   {
+    "id": "pnv-0116",
+    "partido": "pnv",
+    "titular": "Ajuste de carbono en frontera y precios energéticos máximos subvencionados para la industria",
+    "marca_actual": [],
+    "texto": "- Establecer y fortalecer los mecanismos regulatorios a nivel europeo que posibiliten a las industrias pertenecientes a sectores estratégicos para un Estado miembro que compitan a nivel internacional puedan deslocalizarse por los altos costes energéticos: apoyar la aprobación de la normativa de ajuste de carbono en frontera europea, establecer un marco temporal de precios energéticos máximos subvencionados ante la perspectiva de precios futuros altos, fijar de forma permanente la normativa de ayudas de Estado para afrontar de forma inmediata los momentos de graves crisis energéticas."
+   },
+   {
+    "id": "pnv-0201",
+    "partido": "pnv",
+    "titular": "Coordinar las políticas de industria y energía",
+    "marca_actual": [],
+    "texto": "- **Impulsar una mayor coordinación en las políticas de industria y energía.** Puesto que la gestión energética es una de las variables más importante para la industria, porque en muchos sectores la energía supone el coste más elevado dentro de sus factores de producción. Es necesario que la política energética acompañe al fortalecimiento de la industria y analizar el impacto que las medidas en política energética puedan tener en el precio de los consumidores domésticos, empresas e industria."
+   },
+   {
+    "id": "bng-0201",
+    "partido": "bng",
+    "titular": "Dejar a Galicia libre de eólica marina y de minería submarina",
+    "marca_actual": [],
+    "texto": "- A necesidade de que a Galiza fique libre de eólica mariña e da minaría submarina, nomeadamente nas Áreas Mariñas Protexidas e nas Áreas Mariñas de Importancia Ecolóxica ou Biolóxica, incluíndo o Banco de Galiza frente ás costas galegas."
+   },
+   {
+    "id": "bng-0231",
+    "partido": "bng",
+    "titular": "Crear un estatuto especial para las empresas electrointensivas y mantener el empleo",
+    "marca_actual": [],
+    "texto": "- **Estatuto especial para as empresas electrointensivas** e mantemento dos postos de traballo."
+   },
+   {
+    "id": "bng-0232",
+    "partido": "bng",
+    "titular": "Impulsar concursos de transición justa con los megavatios liberados por centrales cerradas",
+    "marca_actual": [],
+    "texto": "- Impulso de **concursos de transición xusta para a Galiza** respecto dos megavatios liberados no peche das centrais, de forma que se incentiven proxectos industriais con investimento e creación de emprego nos concellos afectados, mediante un proceso con bases de concorrencia e supervisado a través da empresa pública REDEIA."
+   },
+   {
+    "id": "bng-0234",
+    "partido": "bng",
+    "titular": "Convocar regularmente las mesas de transición y aprobar los Convenios de Transición Justa",
+    "marca_actual": [],
+    "texto": "- Garantía de seguimento, diálogo e concreción das medidas de transición enerxética a través da **convocatoria regular das mesas de transición** e da aprobación dos correspondentes Convenios de Transición Xusta."
+   },
+   {
+    "id": "bng-0235",
+    "partido": "bng",
+    "titular": "Compensar a las comarcas mineras gallegas por el incumplimiento de los Planes del Carbón",
+    "marca_actual": [],
+    "texto": "- Compensación da débeda histórica do Estado coas comarcas mineiras galegas polo incumprimento e pola exclusión dos sucesivos **Plans do Carbón.**"
+   },
+   {
+    "id": "bng-0236",
+    "partido": "bng",
+    "titular": "Mantener la prohibición de la fractura hidráulica (fracking)",
+    "marca_actual": [],
+    "texto": "- Compromiso de mantemento da **prohibición da fractura hidráulica (fracking)** e doutras técnicas semellantes pola súa perigosidade para o medio e para a saúde."
+   },
+   {
+    "id": "bng-0264",
+    "partido": "bng",
+    "titular": "Regenerar las rías gallegas y revocar la prórroga de ENCE en Pontevedra",
+    "marca_actual": [],
+    "texto": "- **En materia de ordenación, xestión e protección do litoral e do medio mariño:**\n - Posta en marcha de medidas estabelecidas na Estratexia do Medio Mariño, co fin de avanzar na recuperación do estado do medio, así como da conservación das especies e dos recursos naturais.\n - Impulso do saneamento integral e da rexeneración das rías galegas, transferindo á Galiza os recursos necesarios, así como a capacidade para a aprobación e a execución das infraestruturas hidráulicas que actualmente ten atribuídas o goberno central.\n - Creación dunha rede equipada de bases de loita contra a contaminación do medio mariño ao longo de todo o corredor marítimo frente á costa galega.\n - Revisión e derrogación da prórroga concedida a ENCE na ría de Pontevedra por contravir a normativa de Costas, a directiva europea de servizos e o Plan de Ordenación do Litoral (POL), e impulso da rexeneración da ría de Pontevedra e do dominio público marítimo terrestre. Recuperación e rexeneración dos terreos en dominio público marítimo terrestre ocupados pola Xunta e o estado no ENIL da Xunqueira do Alba (Pontevedra).\n - Demanda dun programa permanente de inspección e seguimento do estado e seguridade do vertedoiro de 140.000 toneladas de residuos nucleares na Foxa Atlántica, a 600 km da costa galega.\n - Desafección do uso militar de espazos costeiros, castelos e da illa de Tambo, e transferencia da súa titularidade á Galiza."
+   },
+   {
+    "id": "ecp-0079",
+    "partido": "ecp",
+    "titular": "Acercar el impuesto a los carburantes a la media europea y gravar la nuclear",
+    "marca_actual": [],
+    "texto": "- Tendir progressivament a anivellar l’impost sobre el petroli i el gasoil amb la mitjana europea, en funció de les emissions contaminants, i crear un impost sobre l’energia nuclear i l’emmagatzematge de residus radioactius, la recaptació del qual es destinaria en part a un fons, gestionat per les comunitats autònomes, per al desenvolupament alternatiu de les zones on se situen les centrals, per millorar-ne el teixit econòmic."
+   },
+   {
+    "id": "ecp-0241",
+    "partido": "ecp",
+    "titular": "Planificar la transición ecológica con reindustrialización y derecho a la energía",
+    "marca_actual": [],
+    "texto": "La transició s’ha de planificar. És imprescindible per gestionar el temps disponible, per guanyar temps i retardar la superació del llindar de seguretat dels 1,5 °C. Necessitem transformar aquesta mateixa dècada el sistema energètic, de mobilitat, alimentari, donar direcció a l’economia per posar-la al servei de la transició, transformar la cultura hegemònica cap a una civilització sostenible. Necessitem accelerar la transició a la sostenibilitat i un canvi en la manera de produir i consumir que afectarà el model energètic, la mobilitat, la gestió de l’aigua, la indústria, les ciutats, l’agricultura i la ramaderia i la mateixa administració pública.\n\nLa transició s’ha de concretar en plans de reindustrialització per crear nous llocs de treball en aquells territoris que es veuran afectats pel tancament de les centrals nuclears i tèrmiques, contribuir al canvi en sectors industrials que han d’assumir el repte climàtic, una política efectiva per erradicar la pobresa energètica i reduir el preu de la factura elèctrica garantint el dret a l’energia i millorant la competitivitat de les empreses."
+   },
+   {
+    "id": "ecp-0242",
+    "partido": "ecp",
+    "titular": "Proponer un pacto de transiciones justas con participación de los trabajadores",
+    "marca_actual": [],
+    "texto": "Proposem un pla de garantia o (Pacte de transicions justes) que garanteixi, en el marc del diàleg social i la concertació, la participació dels treballadors i treballadores. Que prevegi mesures compensatòries per a empreses en crisi i persones en risc d’atur. Que faciliti la formació per a l’ocupabilitat digital i per reduir les bretxes de gènere, edat, idioma o procedència. Que posi els recursos i els ajuts públics necessaris per acompanyar les transicions amb plans alternatius de reindustrialització. Que impulsi un nou model de turisme, comerç o regulació del sistema financer. I que reguli les pràctiques abusives que aprofiten el treball en línia per desposseir de drets les persones treballadores.\n\nLa lluita contra l’emergència climàtica és crucial per pal·liar les greus conseqüències que genera: amenaces sobre el litoral per l’augment del nivell del mar, la pèrdua de la fertilitat dels sòls o l’augment del risc d’incendis forestals i inundacions, entre d’altres. Lluitar contra el canvi climàtic és lluitar per la societat d’avui i de demà."
+   },
+   {
+    "id": "ecp-0263",
+    "partido": "ecp",
+    "titular": "Evitar sobredimensionar las infraestructuras energéticas, especialmente las de gas natural",
+    "marca_actual": [],
+    "texto": "- Implementar mesures per assegurar que no se sobredimensionin les infraestructures del sector energètic, fet que comporta un perjudici a les persones contribuents. Cal posar especial atenció a les infraestructures de gas natural (perquè com a combustible fòssil que és l’objectiu a mitjà i llarg termini és la reducció del seu consum) i a les interconnexions en el sector elèctric."
+   },
+   {
+    "id": "ecp-0270",
+    "partido": "ecp",
+    "titular": "Acelerar la transición hacia una generación distribuida y 100 % renovable",
+    "marca_actual": [],
+    "texto": "L’ús dels hidrocarburs i l’energia nuclear són els principals responsables del canvi climàtic i de la generació de residus radioactius perillosos que deixem injustament a les generacions futures.\n\nPer això cal accelerar la transició cap a un món en el qual la generació d’energia sigui distribuïda i basada al 100% en l’ús de les energies renovables. L’economia verda i el model de generació descentralitzada asseguren la generació de feina sostenible, distribuïda entre autònoms i autònomes i petites i mitjanes empreses.\n\nAixí doncs, cal:"
+   },
+   {
+    "id": "ecp-0276",
+    "partido": "ecp",
+    "titular": "Mantener el calendario de cierre nuclear y aprobar planes de transición justa",
+    "marca_actual": [
+     "cerrar"
+    ],
+    "texto": "- Impulsar mesures de foment de la mobilitat elèctrica:\n - Compromís a mantenir el calendari de tancament del parc nuclear, aplicant una moratòria a qualsevol nova iniciativa nuclear, exigint revisions i inversions per garantir la seguretat del procés i subratllant-hi la responsabilitat dels propietaris. Mentrestant, es proposa treure l’energia nuclear del mercat marginalista pel seu efecte distorsionant, incrementar la taxa de residus radioactius i assegurar un procés de transició justa dels treballadors vinculats al sector.\n - Establir plans de transició justa per a les comarques afectades pels tancaments de centrals, impulsant polítiques de reindustrialització i creació de nova ocupació, especialment en el sector de les renovables i l’economia verda, i plans socials per als treballadors i treballadores de les empreses afectades."
+   },
+   {
+    "id": "ecp-0277",
+    "partido": "ecp",
+    "titular": "Propiciar la desinversión del Estado en combustibles fósiles",
+    "marca_actual": [],
+    "texto": "- Propiciar una desinversió de l’Estat en combustibles fòssils. L’Estat s’abstindrà d’invertir, directament o indirectament, en empreses que es dediquin a l’exploració, extracció, refinat, processat o distribució de combustibles fòssils."
+   },
+   {
+    "id": "ecp-0445",
+    "partido": "ecp",
+    "titular": "Auditar el proyecto Castor e investigar las responsabilidades jurídicas",
+    "marca_actual": [],
+    "texto": "- Auditar el projecte Castor, avaluar el deute públic que ha generat i investigar les responsabilitats jurídiques que se’n puguin derivar"
+   },
+   {
+    "id": "ecp-0446",
+    "partido": "ecp",
+    "titular": "Prohibir por ley el fracking y las prospecciones petrolíferas en el litoral",
+    "marca_actual": [],
+    "texto": "- Prohibir legalment la fracturació hidràulica (fracking) i les prospeccions petrolíferes al litoral."
+   },
+   {
+    "id": "ecp-0448",
+    "partido": "ecp",
+    "titular": "Poner fin a los vertidos masivos de Iberpotash en las minas de sal",
+    "marca_actual": [],
+    "texto": "- Posar fi a l’activitat descontrolada i els abocaments massius d’Iberpotash a les mines de sal."
+   },
+   {
+    "id": "ecp-0451",
+    "partido": "ecp",
+    "titular": "Avanzar en el cierre de las nucleares y desplegar renovables cuidando el paisaje",
+    "marca_actual": [
+     "cerrar"
+    ],
+    "texto": "- Seguirem avançant en el tancament de les centrals nuclears al llarg d’aquesta legislatura. Per a això, volem crear un marc efectiu de desenvolupament de les energies renovables implantades amb cura pel paisatge i pel medi. Proposem que es defineixin via cartes del paisatge les condicions d’implantació de molins eòlics i plaques fotovoltaiques, i s’estableixin programes ambiciosos que permetin complir amb els compromisos adoptats per la Unió Europea (com Kyoto i París) que despleguin de forma intensiva la rehabilitació energètica als nostres pobles, viles i ciutats i la instal·lació d’energies renovables a cobertes d’edificis -en particular cobertes d’edificis industrials."
+   },
+   {
+    "id": "ecp-0455",
+    "partido": "ecp",
+    "titular": "Prohibir el extractivismo minero y energético en zonas naturales protegidas",
+    "marca_actual": [],
+    "texto": "- Lluitarem contra l’extractivisme miner i energètic: Prohibició en zones naturals protegides (Xarxa Natura, PEIN, ZEPA, etc.) i garantia de Compliment de la normativa d’aigües i d’aus a la resta, amb especial cura en règim de Garanties i fiances de restauració de les afectacions."
+   },
+   {
+    "id": "ecp-0683",
+    "partido": "ecp",
+    "titular": "La diversidad cultural y la laicidad como base de la educación pública",
+    "marca_actual": [],
+    "texto": "L’educació pública garanteix l’atenció a la diversitat de les persones, siguin quines siguin les seves creences o formes de vida. L’educació pública ha de ser l’espai social en el qual es pugui superar la visió de la diversitat com a problema, per entendre-la com una oportunitat d’enriquiment.\n\nLa diversitat cultural ha de ser un element nuclear del currículum escolar. Des d’una perspectiva intercultural, el currículum ha de ser capaç d’obrir oportunitats d’aprenentatge per tal que l’alumnat conegui i reconegui la diversitat lingüística de l’estat, afavorida per les migracions recents, i comprengui la societat multicultural actual en clau de laïcitat. Volem una educació pública construïda sobre els principis dels drets humans.\n\nPer això proposem:"
+   },
+   {
+    "id": "ecp-1407",
+    "partido": "ecp",
+    "titular": "Crear un fondo mundial y un tribunal internacional de justicia climática",
+    "marca_actual": [],
+    "texto": "- Compromís amb la justícia climàtica global: Alineació amb el grup de països més ambiciosos; creació del Fons Mundial per a la Mitigació del Canvi Climàtic tant per a la implementació de projectes com per compensar i reparar els territoris més impactats; impuls d’un tribunal internacional de justícia climàtica per lluitar contra l’ecocidi; adopció d’un Tractat per a limitar les extraccions de combustibles fòssils."
+   },
+   {
+    "id": "compromis-0092",
+    "partido": "compromis",
+    "titular": "Prohibir las prospecciones marinas, el fracking y la importación de gas así obtenido",
+    "marca_actual": [],
+    "texto": "8. Prohibició de les prospeccions marines, el fracking, l'extracció de combustibles fòssils de terres rares i la importació de gas procedent d’aquest tipus de tècniques extractives."
+   }
+  ]
+ },
+ {
+  "eje": "eje-patrimonio-sucesiones",
+  "pregunta": "¿Qué hacer con los impuestos de Patrimonio y de Sucesiones y Donaciones?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos en todo el territorio",
+    "apoyos": [
+     {
+      "id": "vox-0172",
+      "cita": "Suprimiremos el Impuesto sobre el Patrimonio, el Impuesto sobre Sucesiones y Donaciones y Plusvalías municipales en todo el territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "minimo",
+    "nombre": "Fijar un mínimo común que las comunidades no puedan rebajar",
+    "apoyos": [
+     {
+      "id": "sumar-0049",
+      "cita": "se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar"
+     },
+     {
+      "id": "compromis-0102",
+      "cita": "un mínim del tipus impositiu de l’Impost de Successions i Donacions per a tot l’Estat"
+     }
+    ]
+   }
+  ],
+  "n": 44,
+  "palabras": 2856,
+  "candidatos": [
+   {
+    "id": "pp-0060",
+    "partido": "pp",
+    "titular": "Reformar el sistema fiscal y eliminar el impuesto a las grandes fortunas",
+    "marca_actual": [],
+    "texto": "42. **REALIZAREMOS UNA REFORMA INTEGRAL DEL SISTEMA FISCAL** con criterios de eficacia, equidad y sostenibilidad de los servicios públicos destinada a proteger el ahorro, la inversión y fomentar la creación de empleo. Eliminaremos el impuesto a las grandes fortunas, y simplificaremos el IRPF y el Impuesto sobre Sociedades para las pymes, con especial atención a las empresas con pérdidas y aquellas que incrementen el promedio de su plantilla de trabajadores con contratos indefinidos."
+   },
+   {
+    "id": "pp-0338",
+    "partido": "pp",
+    "titular": "Devolver el IBI y Patrimonio pagados por el propietario durante la ocupación",
+    "marca_actual": [],
+    "texto": "286. **IMPULSAREMOS REFORMAS DE LA LEGISLACIÓN TRIBUTARIA** para que se puedan devolver las cantidades abonadas por el propietario en concepto de IBI y en el Impuesto sobre el Patrimonio por el periodo que haya durado la ocupación; y para que la vivienda ocupada sea considerada como residencia habitual de su propietario si lo era antes de la privación ilegítima de su posesión, de forma que esta situación no conlleve la pérdida de beneficios fiscales si los hubiere."
+   },
+   {
+    "id": "psoe-0134",
+    "partido": "psoe",
+    "titular": "Evaluar la prórroga y ajustes de los gravámenes a banca y energéticas",
+    "marca_actual": [],
+    "texto": "- Evaluaremos la prórroga y ajustes de los gravámenes temporales sobre la banca y energéticas, para que ambos sectores sigan contribuyendo a la justicia fiscal y al sostenimiento del Estado de bienestar."
+   },
+   {
+    "id": "psoe-0135",
+    "partido": "psoe",
+    "titular": "Evaluar el Impuesto Temporal de Solidaridad de las Grandes Fortunas",
+    "marca_actual": [],
+    "texto": "- Evaluaremos los resultados del Impuesto Temporal de Solidaridad de las Grandes Fortunas y, en su caso, avanzaremos en el debate sobre la tributación de la riqueza en el marco del modelo de financiación autonómica para acabar con la competencia fiscal desleal entre territorios."
+   },
+   {
+    "id": "vox-0005",
+    "partido": "vox",
+    "titular": "Suprimir los privilegios legales y fiscales amparados en «derechos históricos»",
+    "marca_actual": [],
+    "texto": "4. Suprimiremos todos los privilegios legales y fiscales amparados en supuestos “derechos históricos” que provocan la desigualdad entre territorios. VOX respeta y defiende los Fueros de carácter civil en su vertiente privada (familia, matrimonio, sucesiones), que han sido desnaturalizados y degenerados en un sistema injusto de privilegios y ventajas fiscales, de carácter público financiero y tributario."
+   },
+   {
+    "id": "vox-0172",
+    "partido": "vox",
+    "titular": "Suprimir los impuestos de Patrimonio, Sucesiones y Donaciones y las plusvalías municipales",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "151. Suprimiremos el Impuesto sobre el Patrimonio, el Impuesto sobre Sucesiones y Donaciones y Plusvalías municipales en todo el territorio nacional, impuestos que suponen confiscaciones injustas, duplicadas o desproporcionadas del patrimonio de los españoles."
+   },
+   {
+    "id": "vox-0204",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas: suprimir Sucesiones, rebajar impuestos y elaborar presupuestos de base cero",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "Proposición de Ley y Proposición No de Ley para suprimir el Impuesto sobre Sucesiones y Donaciones (noviembre 2020).\n\nProposición no de Ley para la protección de las familias y mejorar la capacidad adquisitiva de las familias a través de reducciones en el IRPF, cotizaciones sociales, reducción de impuestos asociados a la adquisición de vivienda y la supresión del Impuesto sobre Sucesiones y Donaciones; frente al actual expolio fiscal (marzo 2023).\n\nProposición no de Ley para establecer medidas que protejan las empresas españolas e incentiven la inversión en España como reformas para reducir el esfuerzo fiscal, promoviendo un marco fiscal y laboral de simplificación normativa y de rebaja de impuestos que incentive la contratación, acompañado de una reducción del gasto político improductivo que reduzca el déficit público (marzo 2023).\n\nProposición no de Ley para asegurar la coherencia de los Presupuestos Generales del Estado con las necesidades reales de los españoles y el alivio de la carga fiscal de las clases medias y populares mejorando la eficiencia del gasto público, estableciendo la metodología de base cero en la elaboración de los presupuestos y sometiendo a consulta pública las políticas llevadas a cabo con impacto presupuestario que han sido tomadas a espaldas de los españoles (noviembre 2022)."
+   },
+   {
+    "id": "sumar-0042",
+    "partido": "sumar",
+    "titular": "Implementar una «herencia universal» de 20.000 € al cumplir los 23 años",
+    "marca_actual": [],
+    "texto": "1. **Implementaremos una «herencia universal».** Las políticas de protección a la ciudadanía puestas en marcha con la crisis del COVID-19 han logrado que, por primera vez en nuestra historia, la desigualdad y la pobreza hayan disminuido rápidamente después de una crisis. Pero hay que seguir actuando para que España deje de ser uno de los países más desiguales de la UE. Para ello, se propone implementar, financiada con un nuevo impuesto a las grandes fortunas, una «herencia universal» de 20.000€, que se hará efectiva al cumplir los 23 años, para ayudar a las personas jóvenes a seguir formándose, iniciar su andadura profesional e independizarse."
+   },
+   {
+    "id": "sumar-0049",
+    "partido": "sumar",
+    "titular": "Hacer permanente el impuesto a las grandes fortunas y fijar un mínimo en sucesiones",
+    "marca_actual": [
+     "minimo"
+    ],
+    "texto": "2. **Implementaremos un impuesto a las grandes fortunas de forma permanente,** reforzando además su progresividad, hasta llegar a tipos impositivos de al menos el 4% para los patrimonios más elevados. Los impuestos sobre la riqueza son justos en una sociedad en la que la desigualdad y la pobreza alcanzan niveles inaceptables, además de necesarios para financiar medidas como la «herencia universal». Ponerlo en práctica generará una importante redistribución y una mejora notable de la igualdad de oportunidades entre las personas jóvenes. En el impuesto sobre sucesiones y donaciones se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar. Las herencias son una de las principales fuentes de desigualdad social. Por ese motivo, es necesario recuperar este impuesto en toda España para los herederos que superen los importes que se fijan como referencia en la ley estatal vigente."
+   },
+   {
+    "id": "sumar-0051",
+    "partido": "sumar",
+    "titular": "Mantener los impuestos extraordinarios a energéticas y financieras hasta reformar el de sociedades",
+    "marca_actual": [],
+    "texto": "4. **Mantendremos los impuestos extraordinarios sobre las empresas energéticas y financieras mientras se aprueba e implementa completamente la reforma integral del impuesto de sociedades.** El Estado ha desplegado cuantiosas medidas para compensar la pérdida del poder adquisitivo de las familias trabajadoras derivada de la subida de los precios y de las hipotecas. Es justo que quienes, por el contrario, se han beneficiado de la subida de los precios y de los tipos de interés contribuyan a sufragarlas."
+   },
+   {
+    "id": "sumar-0052",
+    "partido": "sumar",
+    "titular": "Eliminar los privilegios fiscales de las SICAV y las SOCIMI",
+    "marca_actual": [],
+    "texto": "5. **Eliminaremos los privilegios** de las sociedades de inversión de capital variable (SICAV, que disfrutan de gravamen del 1%) y de las sociedades anónimas cotizadas de inversión en el mercado inmobiliario (SOCIMI, que pagan el 0%)."
+   },
+   {
+    "id": "sumar-0056",
+    "partido": "sumar",
+    "titular": "Ampliar el impuesto de transacciones financieras a los derivados financieros",
+    "marca_actual": [],
+    "texto": "9. **Reforma de la normativa del impuesto de transacciones financieras.** Para gravar también las operaciones más especulativas que actualmente no están sujetas a tributación, se incluirán no solo la compra de acciones, sino también los derivados financieros."
+   },
+   {
+    "id": "sumar-0187",
+    "partido": "sumar",
+    "titular": "Gravar los beneficios extraordinarios de la industria fósil",
+    "marca_actual": [],
+    "texto": "- **2.1. Gravamen a los beneficios extraordinarios de la industria fósil,** responsable directa del cambio climático."
+   },
+   {
+    "id": "sumar-0594",
+    "partido": "sumar",
+    "titular": "Reformar de inmediato la financiación autonómica con un suelo fiscal",
+    "marca_actual": [],
+    "texto": "2. **Competencias y financiación para las comunidades autónomas.** Para garantizar el autogobierno territorial y desarrollar las políticas propias en el ámbito competencial autonómico, es necesario el pleno respeto de las competencias autonómicas, así como garantizar una financiación suficiente para las comunidades autónomas, acordando un nuevo modelo que incluya un suelo fiscal para prestar unos servicios públicos de calidad, ya que el actual está caducado desde 2014. Así pues, es necesario impulsar el desarrollo del pleno cumplimiento de los Estatutos de Autonomía, encauzar las reformas de aquellos que necesiten ser actualizados e impulsar de forma inmediata la reforma del sistema de financiación."
+   },
+   {
+    "id": "sumar-0617",
+    "partido": "sumar",
+    "titular": "Crear juzgados especializados y atribuir la instrucción penal al Ministerio Fiscal",
+    "marca_actual": [],
+    "texto": "17. **Reformas en los distintos ámbitos jurisdiccionales.** Deben existir juzgados de familia en todos los territorios e instancias, ajustando la normativa sustantiva a la realidad social y a los valores de igualdad, fortaleciendo los equipos psicosociales y ofreciendo a las familias recursos de justicia terapéutica. Asimismo, es imprescindible la existencia de órganos especializados en el ámbito de la discapacidad y dotados de equipos técnicos adecuados.\n En el orden social se promoverá la especialización de juzgados en materia de seguridad y salud en el trabajo y se propondrá ante los organismos competentes la creación de un tribunal social internacional.\n En la jurisdicción de menores, la norma sancionadora debe ser fundamentalmente educativa, evitando que la respuesta sea solo de castigo, prohibiéndose la privatización de la ejecución de las medidas. Reforzaremos los equipos técnicos y llevaremos a cabo un adecuado control en los centros del cumplimiento de las medidas y de protección.\n En el ámbito contencioso-administrativo se ha de facilitar el allanamiento por parte de la Administración cuando se trate de asuntos muy difícilmente defendibles. Se debe, además, mejorar el aprovechamiento de mecanismos como los pleitos testigos y la extensión de los efectos de las sentencias, así como eliminar las dilaciones derivadas del defectuoso funcionamiento de determinados tribunales económicos administrativos a los que los ciudadanos se ven en ocasiones obligados a acudir como vía previa a la judicial.\n En la justicia penal hay que llevar a cabo un adecuado control de las conformidades que evite la vulneración de los derechos de igualdad y de defensa, especialmente en el caso de personas extranjeras. Promulgaremos una nueva ley de indultos ajustada a la realidad social actual y que refuerce la exigencia del interés público en su concesión.\n Por otra parte, se impulsará la lucha contra la violencia de género, con una mayor coordinación entre las oficinas de víctimas del delito y el resto de recursos de la Administración de Justicia y la recuperación de los juzgados de violencia de género.\n Propondremos que, en la reforma de la Ley de Enjuiciamiento Criminal, se atribuya la instrucción al Ministerio Fiscal, creando la figura del juez de garantías para el control de las medidas a adoptar que afecten a derechos fundamentales.\n En general, impulsaremos la promulgación de leyes procesales agilizadoras y la reforma de leyes sustantivas desfasadas de la realidad social (entre otras, en materia de sucesiones) y de los valores de igualdad que reclama la sociedad actual."
+   },
+   {
+    "id": "sumar-0658",
+    "partido": "sumar",
+    "titular": "Agencia fiscal internacional e impuesto global sobre la riqueza y las transacciones financieras",
+    "marca_actual": [],
+    "texto": "- Promoveremos la creación de una agencia fiscal internacional y un tribunal de justicia económica para juzgar los crímenes financieros transnacionales, así como el establecimiento de un impuesto global sobre la riqueza y sobre las transacciones financieras."
+   },
+   {
+    "id": "sumar-0730",
+    "partido": "sumar",
+    "titular": "Ampliar los recursos propios de la UE con impuestos supranacionales",
+    "marca_actual": [],
+    "texto": "- Reformaremos y expandiremos sustancialmente el sistema de recursos propios de la Unión Europea, de modo que su presupuesto adopte una escala suficiente como para dotar a la Unión de una auténtica política fiscal, financiada con impuestos supranacionales y figuras tributarias (como un nuevo impuesto global sobre la riqueza y sobre las transacciones financieras) que garanticen la suficiencia financiera de la Unión y la progresividad de los tributos europeos."
+   },
+   {
+    "id": "sumar-0760",
+    "partido": "sumar",
+    "titular": "Financiar el desarrollo con exacciones globales, como un impuesto a la riqueza",
+    "marca_actual": [],
+    "texto": "- Defenderemos que la agenda de desarrollo se financie progresivamente con recursos derivados de exacciones globales, como un impuesto global a la riqueza."
+   },
+   {
+    "id": "erc-0014",
+    "partido": "erc",
+    "titular": "Revertir el déficit fiscal y crear impuestos sobre las grandes fortunas",
+    "marca_actual": [],
+    "texto": "7. **Combatre i revertir el dèficit fiscal** i assegurar que els que més tenen contribueixin més al bé comú: lluitar contra el frau fiscal i l'evasió de capitals, crear impostos sobre les grans fortunes, les transaccions financeres o les emissions de CO2."
+   },
+   {
+    "id": "erc-0409",
+    "partido": "erc",
+    "titular": "Diagnóstico: grandes empresas y rentas del capital tributan menos",
+    "marca_actual": [],
+    "texto": "Les grans empreses que generen beneficis milionaris paguen menys impostos que les pimes. De la mateixa manera, les rendes del capital i especulatives tributen molt menys que les rendes del treball.\n\nEl sistema fiscal continua gravant amb més intensitat el treball de la ciutadania que el capital que tinguin. Es bonifiquen els impostos de patrimoni i successions, fins i tot per a les grans fortunes, i es permet l’enginyeria fiscal que fomenta l’elusió de l’impost de societats."
+   },
+   {
+    "id": "erc-0533",
+    "partido": "erc",
+    "titular": "Hacer permanentes los impuestos a banca y energéticas y transferir el 50 %",
+    "marca_actual": [],
+    "texto": "Tant el sector de la banca com el de l’energia, són dos sectors que s’han anat concentrat progressivament i que, a més, actuen com un oligopoli. Això comporta que obtinguin uns beneficis més relacionats amb el seu poder de mercat que no pas amb el servei que presten a la ciutadania.\n\nEncara més, són dos sectors que, per al seu bon funcionament, depenen en última instancia del sector públic. Ja sigui en la confiança d’un rescat per part de l’Estat, com va passar en el cas del sector bancari, o bé en l'explotació de béns i recursos públics, pel sector de l’energia.\n\nPer tant, és imprescindible que garantim que aquests sectors oligopolístics i amb tendència a la captura regulatoria no només socialitzen els costos, sinó que comparteixen els beneficis. I, a més, que aquests es destinin a compensar les externalitats negatives de la seva activitat econòmica.\n\nPer aquest motiu, Esquerra aposta per convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents i que, conseqüentment, un 50% del recaptat es transfereix directament a les comunitats autònomes, atenent que son els principals responsables de la despesa social."
+   },
+   {
+    "id": "erc-0534",
+    "partido": "erc",
+    "titular": "Mejorar el impuesto a las grandes fortunas frente a los «paraísos fiscales internos»",
+    "marca_actual": [],
+    "texto": "Garantir que actua com a mecanisme de garantia d’ingressos davant el que l’OECD defineix com a “paradisos fiscals interns” dintre de l’Estat Espanyol, recuperant les esmenes que Esquerra Republicana va presentar a el Senat per a garantir-ne el bon funcionament."
+   },
+   {
+    "id": "erc-0536",
+    "partido": "erc",
+    "titular": "Incluir derivados y operaciones de alta frecuencia en el impuesto sobre transacciones financieras",
+    "marca_actual": [],
+    "texto": "- Modificar l’estructura de l’Impost sobre Transaccions Financeres (ITF) per incloure els productes més especulatius, com els contractes de derivats i les operacions d’alta freqüència, com a productes subjectes a l’impost."
+   },
+   {
+    "id": "erc-0541",
+    "partido": "erc",
+    "titular": "Recaudar en la Generalitat la parte proporcional de impuestos a banca y energéticas",
+    "marca_actual": [],
+    "texto": "- Exigir que la recaptació de la part proporcional dels nous impostos a les entitats financeres i a les empreses energètiques sigui efectuada per la Generalitat de Catalunya. Es tracta d’una mesura que ajudaria a acabar amb el procés de desequilibri vertical dels darrers anys, que ha provocat que els ingressos de l’administració estatal augmentin en proporció molt superior al de les CCAA."
+   },
+   {
+    "id": "erc-0543",
+    "partido": "erc",
+    "titular": "Evitar el uso fraudulento del préstamo para eludir el impuesto de donaciones",
+    "marca_actual": [],
+    "texto": "- Modificació del Reial Decret Legislatiu 1/1993 i la Llei 29/1987 per a tal de millorar la eficiència dels mecanismes de Gestió Tributària que permeten assegurar que no es fa un us fraudulent de la figura del préstec amb l’únic objectiu d’evitar l’impost de donacions."
+   },
+   {
+    "id": "junts-0255",
+    "partido": "junts",
+    "titular": "Reducir la presión fiscal sobre las empresas catalanas para evitar el dumping fiscal",
+    "marca_actual": [],
+    "texto": "- Reduir la pressió fiscal sobre les empreses catalanes, equiparant-la al que paguen les empreses en altres comunitats autònomes, per evitar el dumping fiscal i el greuge competitiu que pateixen actualment."
+   },
+   {
+    "id": "junts-0262",
+    "partido": "junts",
+    "titular": "Impulsar en la UE la tasa a las transacciones financieras",
+    "marca_actual": [],
+    "texto": "- Impulsar també, en el si de la Unió Europea i, preferentment, de manera conjunta per part de tots els estats, l’entrada en vigor de la taxa a les transaccions financeres, amb exempcions per al deute públic i pels mercats especialitzats per a Pimes; tal com ja va acordar el Parlament Europeu l’any 2012 amb l'objectiu de millorar la recaptació fiscal del sistema amb recursos aliens al consum o a l’activitat laboral."
+   },
+   {
+    "id": "bildu-0019",
+    "partido": "bildu",
+    "titular": "Impuesto especial sobre los beneficios de grandes distribuidoras alimentarias",
+    "marca_actual": [],
+    "texto": "- Impuesto especial sobre los beneficios de grandes distribuidoras alimentarias."
+   },
+   {
+    "id": "bildu-0035",
+    "partido": "bildu",
+    "titular": "Aumentar y hacer permanentes los impuestos a banca, energéticas y grandes fortunas",
+    "marca_actual": [],
+    "texto": "- Aumentar la carga impositiva y convertir en permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la competencia y capacidad de nuestras haciendas forales en la gestión y recaudación de los mismos."
+   },
+   {
+    "id": "bildu-0036",
+    "partido": "bildu",
+    "titular": "Impuesto especial sobre los beneficios de grandes cadenas distribuidoras alimentarias",
+    "marca_actual": [],
+    "texto": "- Aprobar un impuesto especial sobre los beneficios de grandes cadenas distribuidoras alimentarias."
+   },
+   {
+    "id": "pnv-0084",
+    "partido": "pnv",
+    "titular": "Tramitar como impuestos concertables los gravámenes a la banca y las energéticas",
+    "marca_actual": [],
+    "texto": "- En cuanto a las **prestaciones patrimoniales no tributarias** al sector energético y a la banca establecidas de forma temporal y extraordinaria, desde EAJ-PNV entendemos que las mismas, en caso de querer mantenerlas, deberían incluirse en una reforma tributaria y tramitarse como impuestos, y no como la figura de prestaciones patrimoniales que impiden su concertación con los Gobiernos de Euskadi y Nafarroa y que lo que hacen es una suerte de bypass al Concierto Económico, minando nuestra competencia. Reclamaremos en su caso la competencia regulatoria para las instituciones a vascas."
+   },
+   {
+    "id": "bng-0176",
+    "partido": "bng",
+    "titular": "Hacer permanentes los impuestos a banca, energéticas y grandes fortunas y traspasar su gestión",
+    "marca_actual": [],
+    "texto": "- Estabelecer **a permanencia dos impostos específicos aos beneficios da banca, das grandes enerxéticas e ás grandes fortunas, reducir os límites de exención, aumentar a súa progresividade e traspasar a súa xestión á Galiza.**"
+   },
+   {
+    "id": "ecp-0014",
+    "partido": "ecp",
+    "titular": "Crear moratorias y separar la banca comercial de la de inversión",
+    "marca_actual": [],
+    "texto": "- Crear una moratòria (moratòries en situacions de vulnerabilitat), especialment els bancs que han estat rescatats.\n - Sotmetre els bancs privats a una estricta regulació per evitar que excedeixin un cert volum, limitant-ne les activitats especulatives i separant la banca comercial de la banca d’inversió.\n - Reinstaurar les limitacions tradicionals de l’activitat bancària, com són la separació entre banca comercial i banca d’inversió, la prohibició de donar crèdit a la borsa i l’obligació de consolidar en el balanç totes les societats satèl·lits (SIV).\n - Prohibir a la borsa les pràctiques que de sempre se sap que són nocives (venda a crèdit, compra a crèdit, etc.) i de les inventades recentment, com els productes derivats i els sintètics.\n - Establir taxes que gravin fortament les operacions sense període de maduració i especialment les relacionades amb el mercat intradia a la borsa.\n - Impulsar l’existència de moltes llicències bancàries en mans de bancs petits que competeixin entre ells i que en cas d’incompliment normatiu puguin ser tancats sense causar risc sistèmic."
+   },
+   {
+    "id": "ecp-0061",
+    "partido": "ecp",
+    "titular": "Eliminar los privilegios fiscales de las SICAV y las SOCIMI",
+    "marca_actual": [],
+    "texto": "- Garantir un tracte igualitari en l’impost de Societats per a les societats productives i les d’inversió, i que aquestes tributin al mateix tipus que les productives. En aquest sentit, estaríem parlant d’eliminar els privilegis fiscals de les Societats d’Inversió de Capital Variable (SICAV, tipus de gravamen 1%) i de les Societats Anònimes Cotitzades d’Inversió en el Mercat Immobiliari (SOCIMI, tipus del 0%) respecte a o d’altres figures societàries que es graven al 18%."
+   },
+   {
+    "id": "ecp-0063",
+    "partido": "ecp",
+    "titular": "Crear un Impuesto sobre la Riqueza cedido al 100 % a las comunidades autónomas",
+    "marca_actual": [],
+    "texto": "- Crear un impost que superi l’antic impost de Patrimoni, amb el nou Impost sobre la Riquesa (IR) cedit al 100% a les comunitats autònomes."
+   },
+   {
+    "id": "ecp-0067",
+    "partido": "ecp",
+    "titular": "Ceder a las comunidades autónomas el impuesto sobre los depósitos bancarios",
+    "marca_actual": [],
+    "texto": "- Incorporar una modificació a l’actual impost estatal sobre els dipòsits de la banca consistent en: cedir-lo a les comunitats autònomes d’acord amb el criteri del lloc de residència del titular dels dipòsits."
+   },
+   {
+    "id": "ecp-0068",
+    "partido": "ecp",
+    "titular": "Gravar los depósitos bancarios al 0,4 % y al 0,5 % desde 600 millones",
+    "marca_actual": [],
+    "texto": "- Establir dos trams impositius d’acord amb els diners que en forma de dipòsits de tercers gestionen les entitats: fins a 600 milions, del 0,4%, i més de 600 milions, del 0,5%."
+   },
+   {
+    "id": "ecp-0072",
+    "partido": "ecp",
+    "titular": "Imponer una Tasa Tobin y auditar los acuerdos de doble imposición",
+    "marca_actual": [],
+    "texto": "- Imposar de forma immediata una Taxa Tobin sobre les Transaccions Financeres que a més de garantir ingressos també és una taxa per lluitar contra l’especulació financera. Auditar els acords bilaterals de doble imposició."
+   },
+   {
+    "id": "ecp-0073",
+    "partido": "ecp",
+    "titular": "Fijar tipos efectivos mínimos en los impuestos autonómicos contra el dumping fiscal",
+    "marca_actual": [
+     "minimo"
+    ],
+    "texto": "- Evitar el dumping fiscal en els impostos en què les comunitats autònomes tinguin capacitat normativa mitjançant l’establiment de mínims en els tipus efectius."
+   },
+   {
+    "id": "ecp-0663",
+    "partido": "ecp",
+    "titular": "Suprimir las ventajas fiscales de inmobiliarias, fondos buitre, SICAV y SOCIMI",
+    "marca_actual": [],
+    "texto": "- Suprimir els avantatges fiscals de les empreses immobiliàries o que gestionin propietats immobiliàries , especialment aquelles dedicades al mercat de lloguer (Fons voltor, SICAV, SOCIMI, Family offices)."
+   },
+   {
+    "id": "ecp-1384",
+    "partido": "ecp",
+    "titular": "Coordinar con Estado y Generalitat la lucha contra el fraude y el dumping fiscal",
+    "marca_actual": [],
+    "texto": "- Coordinar actuacions amb l’administració de l’Estat i la Generalitat per buscar fórmules de lluita contra el frau i el dumping fiscal."
+   },
+   {
+    "id": "compromis-0102",
+    "partido": "compromis",
+    "titular": "Establecer un tipo mínimo estatal en el Impuesto de Sucesiones y Donaciones",
+    "marca_actual": [
+     "minimo"
+    ],
+    "texto": "6. Establiment d'un mínim del tipus impositiu de l’Impost de Successions i Donacions per a tot l’Estat que eleve els mínims exempts i el dote de millor progressivitat."
+   },
+   {
+    "id": "compromis-0103",
+    "partido": "compromis",
+    "titular": "Hacer permanentes los impuestos a grandes fortunas, banca y energéticas",
+    "marca_actual": [],
+    "texto": "7. Impost permanent a les grans fortunes per tal d’aprofundir en la redistribució de la riquesa, fent que qui més tinga més puga aportar. Fer permanent l’impost als beneficis extraordinaris de la banca i les empreses energètiques."
+   },
+   {
+    "id": "compromis-0105",
+    "partido": "compromis",
+    "titular": "Gravar las transacciones financieras especulativas según el modelo de la Tasa Tobin",
+    "marca_actual": [],
+    "texto": "9. Impost a les transaccions financeres especulatives, seguint el model de la Taxa Tobin."
+   }
+  ]
+ }
+]

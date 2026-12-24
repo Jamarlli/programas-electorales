@@ -1,0 +1,49 @@
+general: mismos criterios que es-001 a es-004: «Países Catalanes», «Generalitat de Catalunya», «Govern de les Illes Balears», «Rodalies», «Mossos d'Esquadra» y «procés» en catalán; «haver de» → «tener que»; «cal» → «hay que»; «donar suport» → «dar apoyo»; «desplegament» → «despliegue». «estat» en minúscula o mayúscula según el original.
+general: lema de Junts «Ja n'hi ha prou» → «Ya basta», con la mayúscula del original en mitad de frase (junts-0002, 0005, 0006, 0007, 0008, 0010). Tiene que coincidir con ruta:junts:4 y ruta:junts:7 en es-rutas.
+general: «consellers» → «consejeros» (junts-0015, 0016, 0108); «Govern de la Generalitat / de Catalunya» → «Gobierno de…».
+general: quitados los espacios sobrantes antes de coma, punto o cierre (erc-1030, junts-0007, 0008, 0056, 0068, 0070, 0116).
+erc-1013: «som conscient» → «somos conscientes» (concordancia).
+erc-1014: «apostem i defensem un model» → «apostamos por y defendemos» (régimen verbal). «La convicció de que som…» queda sin verbo, como en el original.
+erc-1015: «Patronat Escolar de Barcelona» se deja en catalán; «CPEPC» se copia.
+erc-1018: «al centre del sistema del procés» literal.
+erc-1024: «producte d'un model» sin coma, como en el original.
+erc-1027: «publiques» (errata) → «públicas».
+erc-1028: «per desenvolupament» (falta el artículo) → «para el desarrollo».
+erc-1031: «sordcega» (concordancia) → «sordociegas», como el título oficial de la Ley 27/2007.
+erc-1036: «amb preus públics que avanci»: singular mantenido (la enseñanza).
+erc-1037: «elaborin… i que impulsi» → «impulsen» (concordancia con «universidades»).
+erc-1041: «complert» → «completo» (errata).
+erc-1042: «la concessió irregulars» → «la concesión irregular» (también podría ser «concesiones irregulares»).
+erc-1050: «Agència per a la Qualitat del Sistema Universitari (AQU)» se deja en catalán (nombre oficial, sin «de Catalunya» en el original).
+junts-0001: «tria» → «elección»: queda «La verdadera elección en estas elecciones», literal.
+junts-0009: nombres de partidos y coaliciones en catalán («Demòcrates de Catalunya», «Més Esquerres de Catalunya», «Junts pel Sí»).
+junts-0011: «a als quals» (errata) → «a los que»; «Catalan Gate» aquí y «CatalanGate» en 0081, como en el original.
+junts-0015: «També han vist com» → «También han visto», plural sin sujeto claro, mantenido.
+junts-0016: «polític, judicial, mediàtic, judicial i policial» → quitado el segundo «judicial» (palabra repetida, regla 11). «Molt Honorable President» en catalán, como en erc-0232. «una de les bases sobre la qual» → singular mantenido.
+junts-0018: «ferho» → «hacerlo»; «la lluita pels drets i llibertats del nostre poble del president Puigdemont i de l'exili» y «constitueixin un grup objectivament identificable»: sintaxis del original mantenida.
+junts-0022: «havia de suposar» → «tenía que suponer».
+junts-0028, 0044, 0059: «tenirne», «fentles», «acusantla» (guion perdido) → «tener una», «dejándolas», «acusándola».
+junts-0031: «Consell General de Serveis Socials» se deja en catalán (órgano de la Generalitat).
+junts-0034: «Centres especials de treball (CET)» → «Centros especiales de trabajo (CET)», para conservar la sigla; el nombre estatal es «centros especiales de empleo». «contractar persones pels centres» → «por los centros», literal: también podría ser «para los centros».
+junts-0036: «0'7 %» → «0,7 %» (formato decimal, también en la cita).
+junts-0043: «fet que respon a la necessitat» literal, aunque el hecho parece ser el acceso y no su negativa.
+junts-0044: «fentles fora» → «dejándolas fuera».
+junts-0050: títulos de leyes ya en castellano; solo se traduce «Aprovació BOE», «Llei de l'audiovisual» y «Llei de la ciència». Fechas copiadas aunque algunas no cuadran.
+junts-0055: «juliol passat» → «pasado julio».
+junts-0057: «tant és el partit que governi» → «da igual el partido que gobierne».
+junts-0059: «acusantla de malversació i de reprimir el dret de protesta» literal, aunque parece que quien reprime es la judicatura.
+junts-0065: «incorpori, en l'informe… que, anualment, tramet les dades» (falta el complemento) → literal; «funcions… contraris» → «contrarias» (concordancia).
+junts-0068: «per delictes de rebel·lió o terrorisme, però també de l'Administració pública» → literal, sin añadir «contra»; «Comissió de Drets Humans de l'ONU» se copia (el dictamen es del Comité).
+junts-0071: «La defensa dels interessos…, el de tots» → singular mantenido.
+junts-0073: quitada una coma entre sujeto y verbo del original.
+junts-0080: «Catalunya del Nord» → «Cataluña del Norte» (en ERC, «Catalunya Nord» → «Cataluña Norte»).
+junts-0089: «el seu article 96.1», «ho són»: referentes mantenidos.
+junts-0090: «reclamarem que siguin públiques»: referente poco claro, mantenido.
+junts-0095: «per fer facilitar i adaptar» → «para facilitar y adaptar» (sobra «fer»).
+junts-0105: «A les institucions catalanes…» no encaja con «colaborar en:»; se deja literal.
+junts-0110: «amb vista als atacs» → «con vistas a los ataques», literal; «Així mateix, amb la resta de delegacions» literal.
+junts-0113: «bestretes» → «anticipos»; «ofec» → «asfixia».
+junts-0115: «els que no se'n senten» → «los que no se sienten independentistas» (el castellano obliga a repetir el adjetivo).
+junts-0116: «la injusta discriminació que el sistema… atorga» → «otorga», literal.
+junts-0117: «casi el 75 %», y la suma de 70.000 millones: cifras copiadas.
+junts-0122: «disposició addicional tercera de l'Estatut… a compte de què» → «a cuenta de qué».

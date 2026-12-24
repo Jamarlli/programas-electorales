@@ -1,0 +1,829 @@
+[
+ {
+  "eje": "eje-otan-2023",
+  "pregunta": "¿Qué hacer con la pertenencia de España a la OTAN?",
+  "posiciones": [
+   {
+    "id": "salir",
+    "nombre": "Salir de la alianza",
+    "apoyos": [
+     {
+      "id": "bng-0315",
+      "cita": "Defender a saída da OTAN e a disolución desta alianza militar"
+     }
+    ]
+   },
+   {
+    "id": "reducir-dependencia",
+    "nombre": "Depender menos de ella con una defensa europea propia",
+    "apoyos": [
+     {
+      "id": "sumar-0671",
+      "cita": "el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral"
+     },
+     {
+      "id": "ecp-1404",
+      "cita": "fer-la menys dependent de l’OTAN o dels Estats Units"
+     }
+    ]
+   },
+   {
+    "id": "seguir",
+    "nombre": "Seguir en ella y cumplir los compromisos",
+    "apoyos": [
+     {
+      "id": "psoe-1572",
+      "cita": "Continuaremos trabajando en el seno de la OTAN por la defensa de la paz y la seguridad"
+     },
+     {
+      "id": "pp-0407",
+      "cita": "ASUMIREMOS UN PAPEL ACTIVO DE ESPAÑA EN LA ALIANZA ATLÁNTICA"
+     },
+     {
+      "id": "junts-0098",
+      "cita": "exigim a l’Estat espanyol que compleixi els seus compromisos com a membre de l’OTAN"
+     }
+    ]
+   }
+  ],
+  "n": 109,
+  "palabras": 7234,
+  "candidatos": [
+   {
+    "id": "pp-0050",
+    "partido": "pp",
+    "titular": "Participar en la regulación europea y aprovechar el potencial de la inteligencia artificial",
+    "marca_actual": [],
+    "texto": "_La inteligencia artificial representa una de las grandes transformaciones de la era digital que estamos viviendo. Tal y como ha señalado la Unión Europea, de cómo abordemos su regulación dependerá en gran medida nuestro futuro. En este sentido, queremos participar activamente en el proceso legislativo de la UE, señalando las prioridades de la autonomía estratégica abierta y planteando para nuestro país una Estrategia Nacional de Inteligencia Artificial que aproveche todo su potencial, poniendo siempre a la persona en el centro. Tenemos la ambición de hacer de nuestro país uno de los protagonistas del mundo que viene._"
+   },
+   {
+    "id": "pp-0072",
+    "partido": "pp",
+    "titular": "Promover una estrategia industrial y tecnológica para los sectores aeroespacial y defensa",
+    "marca_actual": [],
+    "texto": "53. **PROMOVEREMOS UNA ESTRATEGIA INDUSTRIAL Y TECNOLÓGICA PARA LOS SECTORES AEROESPACIAL Y DEFENSA** con el fin de clarificar las tecnologías y los activos con visión de medio-largo plazo (10/15 años), coordinando efectivamente su implementación por el Ministerio de Defensa. Favoreceremos la consolidación del sector, propiciando empresas con posibilidad de competir."
+   },
+   {
+    "id": "pp-0375",
+    "partido": "pp",
+    "titular": "La vocación exterior de España y su influencia en Europa y el mundo",
+    "marca_actual": [],
+    "texto": "Nuestro país ha mirado siempre al exterior. La huella de España se deja notar en todo el mundo. Es un legado del que los españoles podemos sentir orgullo y que, al mismo tiempo, conlleva un alto grado de responsabilidad. De España se espera un papel protagonista en la escena internacional, como miembro de la Unión Europea, con una profunda relación de vecindad con Marruecos y Argelia, y una realidad atlántica, tanto por geografía como por los vínculos históricos y personales con Iberoamérica y los acuerdos con Estados Unidos y la pertenencia a la OTAN. La defensa constructiva de nuestros intereses nacionales en el exterior es una tarea compatible con la cooperación en todos los retos que la humanidad tiene en común.\n\nEspaña aspira a ejercer una auténtica influencia como miembro destacado en la comunidad occidental. Debemos participar activamente en la toma de decisiones y en la creación de consensos, tanto en Europa como en el mundo, y aportar la visión específica de una nación con siglos de vocación global y una posición privilegiada entre tres continentes."
+   },
+   {
+    "id": "pp-0377",
+    "partido": "pp",
+    "titular": "Reforzar las Fuerzas Armadas y mantener el compromiso con las misiones internacionales",
+    "marca_actual": [],
+    "texto": "Ocupar una posición de liderazgo e influencia global pasa por mantener el compromiso con las misiones internacionales de la mano de nuestros socios y aliados. Reforzaremos las Fuerzas Armadas como garantía del prestigio nacional, la disuasión y la defensa ante toda amenaza. España necesita un Gobierno compacto que no arroje dudas sobre sus lealtades en asuntos como la guerra de Ucrania o la promoción de la democracia, el pluralismo político y los derechos humanos allí donde se cuestionan."
+   },
+   {
+    "id": "pp-0383",
+    "partido": "pp",
+    "titular": "Impulsar una autonomía estratégica europea complementaria de la Alianza Atlántica",
+    "marca_actual": [],
+    "texto": "314. **IMPULSAREMOS UNA AUTONOMÍA ESTRATÉGICA ABIERTA** que desarrolle una Europa de la seguridad y la defensa, así como una base industrial y tecnológica europea, complementaria de la Alianza Atlántica."
+   },
+   {
+    "id": "pp-0397",
+    "partido": "pp",
+    "titular": "Mantener las sanciones a Rusia y el apoyo militar y humanitario a Ucrania",
+    "marca_actual": [],
+    "texto": "326. **MANTENDREMOS EL APOYO A LAS SANCIONES A RUSIA** por su invasión de Ucrania. Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario. España apoyará las aspiraciones de Ucrania a unirse a la UE y a la OTAN, así como su proceso de reformas para conseguirlo."
+   },
+   {
+    "id": "pp-0398",
+    "partido": "pp",
+    "titular": "Reforzar las relaciones bilaterales con Estados Unidos y las comunidades hispanas",
+    "marca_actual": [],
+    "texto": "327. **REFORZAREMOS LAS RELACIONES BILATERALES CON ESTADOS UNIDOS** como aliado esencial en todos los ámbitos, especialmente en las relaciones económicas y en el campo de la seguridad. Estrecharemos el vínculo con las comunidades hispanas, que constituyen casi el 20% de la población, poniendo en valor el legado de España en ese país."
+   },
+   {
+    "id": "pp-0405",
+    "partido": "pp",
+    "titular": "Definir una Estrategia Nacional de Seguridad y Defensa y reforzar las Fuerzas Armadas",
+    "marca_actual": [],
+    "texto": "_El mundo ha cambiado profundamente. España necesita definir una Estrategia Nacional de Seguridad y Defensa que identifique el interés nacional, fije los fines y objetivos estratégicos y cuente con los recursos materiales y humanos necesarios para su consecución. Las Fuerzas Armadas, la principal institución que garantiza la seguridad y protección de los españoles, se reforzarán. Promoveremos la cultura de la defensa como elemento esencial para la seguridad interior y exterior de España. Junto a ello, apoyaremos el desarrollo de una industria de la defensa, que es un elemento con un alto valor añadido, intensiva en I+D, generadora de puestos de trabajo y cohesión social y territorial._"
+   },
+   {
+    "id": "pp-0406",
+    "partido": "pp",
+    "titular": "Defender la integridad territorial y reforzar las Fuerzas Armadas",
+    "marca_actual": [],
+    "texto": "334. **DEFENDEREMOS LA INTEGRIDAD TERRITORIAL, LA SOBERANÍA NACIONAL Y EL ORDEN CONSTITUCIONAL** como máxima prioridad del Gobierno y de su política de defensa. Reforzaremos las Fuerzas Armadas como instrumento de disuasión y defensa ante cualquier posible amenaza."
+   },
+   {
+    "id": "pp-0407",
+    "partido": "pp",
+    "titular": "Papel activo en la Alianza Atlántica y 2 % del PIB en defensa",
+    "marca_actual": [
+     "seguir"
+    ],
+    "texto": "335. **ASUMIREMOS UN PAPEL ACTIVO DE ESPAÑA EN LA ALIANZA ATLÁNTICA** y en la construcción de la Europa de la Defensa. Cumpliremos el compromiso adquirido por los aliados de destinar un 2% del PIB nacional en seguridad y defensa."
+   },
+   {
+    "id": "pp-0408",
+    "partido": "pp",
+    "titular": "Elevar los efectivos de las Fuerzas Armadas a 140.000 en dos legislaturas",
+    "marca_actual": [],
+    "texto": "336. **ELEVAREMOS EL NÚMERO DE EFECTIVOS DE LAS FUERZAS ARMADAS** durante dos legislaturas hasta alcanzar los 140.000 previstos por la ley y mejoraremos sus condiciones sociolaborales resolviendo años de injusticia, de acuerdo con los parámetros del Observatorio de la Vida Militar y con los principios de mérito y capacidad. Se computarán los años de servicio en las Fuerzas Armadas para todas las ofertas públicas de empleo, en especial para aquellos cuerpos y funciones relacionados con la seguridad del Estado, incluidas las policías autonómicas y locales respetando los marcos competenciales. Invertiremos en recursos y medios, especialmente tecnológicos y digitales, para responder a los riesgos que puedan presentarse."
+   },
+   {
+    "id": "pp-0409",
+    "partido": "pp",
+    "titular": "Desarrollar un nuevo modelo de reserva militar voluntaria",
+    "marca_actual": [],
+    "texto": "337. **DESARROLLAREMOS UN NUEVO MODELO DE RESERVA MILITAR VOLUNTARIA** que mejore las capacidades operativas y haga realidad el compromiso ciudadano con la defensa nacional."
+   },
+   {
+    "id": "pp-0410",
+    "partido": "pp",
+    "titular": "Incentivar la industria de defensa nacional con compromisos de inversión plurianuales",
+    "marca_actual": [],
+    "texto": "338. **INCENTIVAREMOS LA INDUSTRIA DE DEFENSA NACIONAL** como sector estratégico precursor de la I+D+i y dinamizador de la investigación civil. Promoveremos compromisos de inversión plurianuales para acometer proyectos de largo plazo. Priorizaremos la inversión en España, promoviendo que el suministro de material de defensa se realice por nuestras empresas o con aliados."
+   },
+   {
+    "id": "psoe-0021",
+    "partido": "psoe",
+    "titular": "El Plan de Recuperación como hoja de ruta, con hasta 160.000 millones",
+    "marca_actual": [],
+    "texto": "**De cara al futuro, el Plan de Recuperación, Transformación y Resiliencia sigue siendo la mejor hoja de ruta para continuar mejorando la calidad de vida de las personas, posicionando a España como motor de prosperidad y autonomía estratégica de Europa en el ámbito energético, agroalimentario, industrial, tecnológico y digital**. Con los fondos europeos _Next Generation_ ya estamos movilizando inversiones por un total de hasta 160.000 millones de euros. Esta inversiones se concretan en conectividad digital para todo el territorio, grandes infraestructuras ferroviarias, despliegue de techos solares y renovación de vivienda, puntos de recarga eléctrica de vehículos y sustitución del parque automovilístico, plazas de formación profesional y escolarización infantil de 0 a 3 años, competencias digitales de la ciudadanía, rehabilitación y resiliencia de ecosistemas naturales, zonas de bajas emisiones en las ciudades, digitalización de la Administración y de las pymes, renovación de los equipos de tecnología punta para los hospitales, modernización de regadíos…"
+   },
+   {
+    "id": "psoe-0056",
+    "partido": "psoe",
+    "titular": "Impulsar la autonomía estratégica de España y Europa culminando los PERTE",
+    "marca_actual": [],
+    "texto": "- **Impulsaremos la autonomía estratégica de España y Europa**. Culminaremos los proyectos estratégicos del Plan de Recuperación (PERTEs), apoyando la participación activa de PYMEs y autónomos, con el fin de disponer de ecosistemas empresariales resilientes en todo el territorio que contribuyan a la industrialización estratégica en el ámbito energético, agroalimentario, de seguridad y defensa, tecnológico y digital."
+   },
+   {
+    "id": "psoe-0104",
+    "partido": "psoe",
+    "titular": "España como país central en la Unión Europea y su integración",
+    "marca_actual": [],
+    "texto": "Durante estos cinco años, España se ha consolidado como un país central en la Unión Europea, liderando los principales debates y apoyando las iniciativas dirigidas a reforzar la integración económica y social, la autonomía estratégica de la UE y la construcción de un espacio de valores y libertad. Para seguir avanzando en esta dirección:"
+   },
+   {
+    "id": "psoe-0107",
+    "partido": "psoe",
+    "titular": "Impulsar la competitividad de las empresas europeas y la autonomía estratégica",
+    "marca_actual": [],
+    "texto": "- **Impulsaremos la competitividad de las empresas europeas y la autonomía estratégica** apoyando las mejoras del marco de ayudas de estado, la protección del buen funcionamiento del mercado interior, la reforma del mercado energético europeo, el avance tecnológico en el ámbito verde y digital y el impulso de capacidades en el ámbito de la ciberseguridad y la industria de defensa."
+   },
+   {
+    "id": "psoe-0185",
+    "partido": "psoe",
+    "titular": "Reindustrialización y autonomía estratégica para reducir la dependencia externa",
+    "marca_actual": [],
+    "texto": "En los últimos tiempos, la economía mundial y las cadenas globales de suministro se están viendo sometidas a fuertes tensiones y cambios disruptivos, tanto desde el punto de vista tecnológico como geopolítico, que suponen un desafío sin precedentes para las empresas industriales y también para los estados comunitarios. Reducir la dependencia externa y asegurar el abastecimiento de productos de carácter estratégico es fundamental tanto para Europa como para nuestro país. Reforzar la capacidad de resiliencia ante los desafíos descritos pasa por promocionar la reindustrialización y la autonomía estratégica que aporte seguridad y garantice la competitividad de nuestra economía.\n\nNo hay más alternativa que impulsar políticas ante la necesidad de una política industrial más activa y coordinada a nivel comunitario. Una política que favorezca la integración de las nuevas tecnologías y la digitalización, que mejore la productividad de nuestra economía y que impulse la descarbonización y la sostenibilidad de los procesos industriales. Y esa es precisamente la política industrial inclusiva y sostenible que queremos llevar a cabo."
+   },
+   {
+    "id": "psoe-0186",
+    "partido": "psoe",
+    "titular": "Proteger la industria europea ante la competencia tecnológica entre China y Estados Unidos",
+    "marca_actual": [],
+    "texto": "Desde el punto de vista tecnológico, estamos afrontando una serie de cambios de gran calado que podríamos calificar como una nueva industria conectada. Estamos ante la nueva reindustrialización del siglo XXI y se está acelerando como consecuencia de factores geopolíticos. Actualmente asistimos a la competencia por la hegemonía mundial entre China y Estados Unidos. Una competencia que se ha fijado como primer objetivo la supremacía tecnológica e industrial en áreas como las energías renovables, los semiconductores, la computación cuántica, la ciberseguridad y la inteligencia artificial.\n\nEn este contexto, **hemos reaccionado para preservar el modelo de bienestar europeo e impulsar la autonomía estratégica abierta de la Unión Europea**. Una autonomía que pasa inevitablemente por proteger a nuestra industria, contrarrestando la competencia desleal y el riesgo de deslocalización que estas medidas suponen, y fomentando su competitividad y sostenibilidad. Y todo ello, debemos hacerlo dentro de los principios inspiradores del mercado único, es decir, evitando la ruptura del mercado interior en una carrera de ayudas entre los distintos Estados miembros.\n\nDesde el PSOE, en línea con la política activa industrial impulsada estos años para un modelo productivo en transformación, impulsaremos medidas para conseguir los siguientes objetivos:"
+   },
+   {
+    "id": "psoe-0191",
+    "partido": "psoe",
+    "titular": "Encabezar en la Unión Europea las políticas de autonomía estratégica abierta",
+    "marca_actual": [],
+    "texto": "- Encabezar, en la Unión Europea, las políticas necesarias para avanzar en el concepto de una autonomía estratégica abierta."
+   },
+   {
+    "id": "psoe-0796",
+    "partido": "psoe",
+    "titular": "Diagnóstico: las mujeres solo acceden al 18 % de los empleos verdes",
+    "marca_actual": [],
+    "texto": "Así mismo, la brecha en los trabajos vinculados con la transición verde es también muy elevada. Según los estudios más recientes, las mujeres solo acceden al 18% de los empleos, y la mitad de los puestos son administrativos, debido entre otras razones, a la menor presencia en carreras y puestos científicos y técnicos.\n\nNecesitamos modificar estas cifras si queremos avanzar en igualdad y si queremos que España esté a la vanguardia de estas transiciones, situarnos de manera ventajosa en las cadenas de valor internacionales y garantizar nuestra autonomía estratégica y resiliencia frente a posibles futuras crisis o emergencias."
+   },
+   {
+    "id": "psoe-1532",
+    "partido": "psoe",
+    "titular": "Impulsar la Autonomía Estratégica Abierta de la UE",
+    "marca_actual": [],
+    "texto": "- Daremos un **impulso a la Autonomía Estratégica Abierta de la UE a corto y medio plazo** con el objetivo de formular una agenda consensuada para una Unión más fuerte, competitiva y resiliente en los próximos años, que sea socialmente justa y medioambientalmente sostenible."
+   },
+   {
+    "id": "psoe-1570",
+    "partido": "psoe",
+    "titular": "Balance: relaciones con Estados Unidos al máximo nivel",
+    "marca_actual": [],
+    "texto": "En esta legislatura, el Gobierno de Pedro Sánchez ha llevado las relaciones entre España y los Estados Unidos al máximo nivel."
+   },
+   {
+    "id": "psoe-1571",
+    "partido": "psoe",
+    "titular": "Fortalecer la alianza con Estados Unidos sin renunciar al europeísmo",
+    "marca_actual": [],
+    "texto": "- Seguiremos fortaleciendo las excelentes relaciones de amistad y alianza entre España y los Estados Unidos sin renunciar a nuestro europeísmo, avanzando en proyectos entre los dos países que benefician a nuestras sociedades."
+   },
+   {
+    "id": "psoe-1572",
+    "partido": "psoe",
+    "titular": "Seguir trabajando en la OTAN por la paz y la seguridad",
+    "marca_actual": [
+     "seguir"
+    ],
+    "texto": "- Continuaremos trabajando en el seno de la OTAN por la defensa de la paz y la seguridad, del orden internacional y de los valores democráticos."
+   },
+   {
+    "id": "psoe-1611",
+    "partido": "psoe",
+    "titular": "Diagnóstico: un contexto internacional de seguridad marcado por la incertidumbre",
+    "marca_actual": [],
+    "texto": "Los cambios en la arquitectura internacional de seguridad producidos durante la última década, tanto por la erosión del orden internacional, el incremento del recurso a la fuerza, el incremento de actores no estatales (terrorismo y crimen organizado) con capacidad para amenazar la seguridad de nuestras sociedades, la utilización de acciones de desinformación y las agresiones en el ciberespacio, la presión económica y otras estrategias en la «zona gris» han configurado un contexto internacional caracterizado por la incertidumbre y la constante aparición de nuevos desafíos como ha puesto de manifiesto la guerra en Ucrania y sus consecuencias económicas y sociales para el conjunto de Europa.\n\nEsta situación exige de una aproximación multidisciplinar para afrontar de manera exitosa los retos. En ella, la Defensa proporciona capacidades, especialización y disponibilidad únicas para ampliar las posibilidades de acción en múltiples escenarios, incluido el de la demandante lucha contra el terrorismo internacional y los ataques en el ciberespacio, que son imprescindibles para la construcción de un sistema de seguridad nacional integrador, capaz de desarrollar estrategias que permitan anticipar, identificar y contrarrestar tempranamente cualquier amenaza."
+   },
+   {
+    "id": "psoe-1612",
+    "partido": "psoe",
+    "titular": "Reforzar la participación española en las organizaciones de Seguridad y Defensa",
+    "marca_actual": [],
+    "texto": "En este nuevo entorno caracterizado por la _transnacionalidad_ y la existencia de riesgos y amenazas compartidas, la colaboración entre socios y aliados se revela como un elemento esencial si se quiere hacer frente a los desafíos con cierto éxito. Por ello, España **ha de reforzar su participación en las organizaciones internacionales con responsabilidades en Seguridad y Defensa** de las que es parte, así como reforzar la red de relaciones bilaterales; de modo que nos integremos en un sistema muy sólido y flexible que actúa como multiplicador de nuestras capacidades e influencia sobre situaciones de riesgo; lo que también exige el compromiso de aportación solidaria a los esfuerzos realizados por estas organizaciones. Por lo tanto, y en coherencia con lo dicho:"
+   },
+   {
+    "id": "psoe-1613",
+    "partido": "psoe",
+    "titular": "Mantener el liderazgo en la Europa de la Defensa y la seguridad cooperativa",
+    "marca_actual": [],
+    "texto": "- Seguiremos manteniendo el liderazgo de España en la escena internacional y especialmente en la Europa de la Defensa, fomentando la aplicación de un modelo de seguridad cooperativa con la colaboración de los actores locales en las iniciativas internacionales de paz como, por ejemplo, en las regiones del Sahel y del Golfo de Guinea, y la aplicación de los principios de Kigali y Vancouver."
+   },
+   {
+    "id": "psoe-1614",
+    "partido": "psoe",
+    "titular": "Reforzar las capacidades de defensa de la UE y los proyectos PESCO",
+    "marca_actual": [],
+    "texto": "- Contribuiremos al **reforzamiento de las capacidades propias de la Unión Europea** en materia de defensa y reforzaremos la participación española en los proyectos PESCO."
+   },
+   {
+    "id": "psoe-1615",
+    "partido": "psoe",
+    "titular": "Impulsar el Concepto Estratégico de Madrid 2022 con prioridad al flanco sur",
+    "marca_actual": [],
+    "texto": "- Daremos a España el lugar que le corresponde en la consolidación e impulso del Concepto Estratégico aprobado en la Cumbre de Madrid de 2022, dando especial importancia al desarrollo del concepto de seguridad y defensa frente a todas las amenazas externas, con atención prioritaria en el flanco sur."
+   },
+   {
+    "id": "psoe-1616",
+    "partido": "psoe",
+    "titular": "Mantener el apoyo a aliados afectados por Ucrania y las misiones internacionales",
+    "marca_actual": [],
+    "texto": "- Mantendremos el **apoyo solidario de España a los aliados afectados por el conflicto en Ucrania;** así como mantendremos el compromiso con las diferentes misiones en las que España participa activamente con Naciones Unidas o con otros organismos internacionales de los que somos parte, como la misión en el Líbano, la lucha contra la piratería en el océano Índico, las misiones de vigilancia y control del espacio aéreo de países aliados que no disponen de tal capacidad, o la relativa al cumplimiento de los acuerdos de paz en Colombia."
+   },
+   {
+    "id": "psoe-1617",
+    "partido": "psoe",
+    "titular": "Contribuir desde Defensa a la Agenda Mujeres, Paz y Seguridad",
+    "marca_actual": [],
+    "texto": "- Vamos a seguir contribuyendo desde la política de Defensa a la Agenda Mujeres, Paz y Seguridad de Naciones Unidas, al programa de Escuelas Seguras y a la lucha contra el cambio climático y sus consecuencias."
+   },
+   {
+    "id": "psoe-1618",
+    "partido": "psoe",
+    "titular": "Balance: doblar el presupuesto de Defensa e impulsar su industria",
+    "marca_actual": [],
+    "texto": "Cuando en junio de 2018 el PSOE asumió el Gobierno de España, tuvo que hacer frente a las consecuencias de años de desinversión en Defensa de los gobiernos del Partido Popular. Desde entonces, hemos trabajado sin descanso para revertir la situación. Actualmente, hemos doblado el presupuesto que la derecha destinaba a la Defensa, con el objetivo de lograr unas Fuerzas Armadas modernas y adaptabas a los retos del siglo XXI.\n\nCreemos que nuestras Fuerzas Armadas cumplen con el importante deber, plasmado en nuestra Constitución, de garantizar la seguridad de España y con ella, los derechos, libertades y bienestar que nuestra sociedad disfruta.\n\nLas necesidades que nuestras Fuerzas Armadas tienen para cumplir su papel han llevado a desbloquear e impulsar un importante número programas de adquisición y actualización de sus capacidades. Con ello, hemos impulsado, y continuaremos impulsando el desarrollo de la industria española de Defensa, asegurando así nuestra autonomía estratégica, en ámbitos innovadores, en el I+D+i, cada vez con un carácter más dual, y en la generación de productos con alto valor añadido y empleo cualificado **.**\n\nPara continuar con esta importante labor:"
+   },
+   {
+    "id": "psoe-1619",
+    "partido": "psoe",
+    "titular": "Reforzar el presupuesto de Defensa según los compromisos internacionales",
+    "marca_actual": [],
+    "texto": "- **Reforzaremos el presupuesto específico de Defensa** que permita desarrollar los proyectos de planeamiento y programas del Ministerio, así como el cumplimiento del incremento de las inversiones de Defensa en el marco de los compromisos internacionales asumidos por España."
+   },
+   {
+    "id": "psoe-1620",
+    "partido": "psoe",
+    "titular": "Política industrial de defensa que asegure la autonomía estratégica",
+    "marca_actual": [],
+    "texto": "- Lideraremos una **política industrial de defensa que asegure nuestra autonomía estratégica** mediante el fomento de la competitividad, el desarrollo tecnológico y el empleo. Suponen una gran inversión y la creación de miles de puestos de trabajo en Galicia, Asturias, Andalucía, País Vasco, Madrid y Murcia, entre otros territorios.\n - Mantendremos el impulso dado en la anterior legislatura a los programas de los vehículos VCR 8X8, fragatas F-110, submarinos S-80, sistema FCAS/NGWS, cazas Halcon y drones Euromale.\n - Pondremos en marcha los programas de los buques BAM-IS, y los vehículos de combate Pizarro y VAC."
+   },
+   {
+    "id": "psoe-1621",
+    "partido": "psoe",
+    "titular": "Invertir 220 M€ en el CETEDEX de Jaén y otros centros de defensa",
+    "marca_actual": [],
+    "texto": "- Nos comprometemos con la investigación, el desarrollo y la innovación (I+D+i) aplicadas a la Defensa y Seguridad:\n - Impulsaremos el Centro Tecnológico de Desarrollo y Experimentación (CETEDEX) en Jaén, invirtiendo 220 M€ y creando 2.500 empleos para proyectos de defensa anti-dron, vehículos inteligentes e Inteligencia Artificial.\n - Reforzaremos el proyecto CEUS en Huelva, como centro de investigación de los sistemas no tripulados.\n - Impulsaremos la Base Conde de Gazola (León), dotándola de medios e instalaciones para la recién creada Unidad de Drones de la UME (UDRUME). Vamos a realizar una inversión total de unos 40 M€ para drones de altas prestaciones, de equipos de apoyo, mando y control, vehículos y materiales necesarios."
+   },
+   {
+    "id": "psoe-1622",
+    "partido": "psoe",
+    "titular": "Desconcentrar unidades militares: base logística en Córdoba y Monte la Reina",
+    "marca_actual": [],
+    "texto": "- Estos proyectos se unen a los criterios de la Estrategia Nacional frente al Reto Demográfico, fomentando la desconcentración de unidades militares por el territorio nacional para el desarrollo de nuevas oportunidades y ejercer de impulsor económico:\n - Construiremos la Base Logística del Ejército de Tierra en Córdoba, que creará 1.600 puestos de trabajo.\n - Continuaremos con los trabajos de reapertura de las instalaciones militares de Monte la Reina en Toro (Zamora)"
+   },
+   {
+    "id": "psoe-1623",
+    "partido": "psoe",
+    "titular": "El personal militar como columna vertebral de las Fuerzas Armadas",
+    "marca_actual": [],
+    "texto": "La columna vertebral de nuestras Fuerzas Armadas son nuestras y nuestros: oficiales, suboficiales, tropa y marinería. Son ellos y ellas, con su profesionalidad, esfuerzo y devoción de servicio los que hacen posible que tengamos unas Fuerzas Armadas profesionales y ejemplares, no sólo para nuestros compatriotas, sino también para nuestros socios. Hemos de sentirnos orgullos de los hombres y mujeres que componen y trabajan en nuestras Fuerzas Armadas.\n\nEs por eso por lo que las y los socialistas hemos trabajado en el desarrollo de una política de personal que atienda la moral, calidad de vida, formación y adiestramiento de los miembros de los Ejércitos y de la Armada. Los hombres y mujeres que integran las Fuerzas Armadas constituyen el núcleo de esta institución esencial para garantizar la seguridad y con ella los derechos, libertades y bienestar que nuestra sociedad disfruta."
+   },
+   {
+    "id": "psoe-1624",
+    "partido": "psoe",
+    "titular": "Facilitar salidas profesionales a los militares de tropa y marinería",
+    "marca_actual": [],
+    "texto": "- Continuaremos con la ejecución de las medidas aprobadas por la Subcomisión para el estudio del régimen profesional de los militares de tropa y marinería de las Fuerzas Armadas, facilitando salidas profesionales a los militares profesionales de tropa y marinería, al tiempo que revisamos la eficacia de las medidas tomadas."
+   },
+   {
+    "id": "psoe-1625",
+    "partido": "psoe",
+    "titular": "Profundizar en las medidas de conciliación familiar en las Fuerzas Armadas",
+    "marca_actual": [],
+    "texto": "- Continuaremos profundizando en la implementación de medidas de conciliación familiar en las Fuerzas Armadas."
+   },
+   {
+    "id": "psoe-1626",
+    "partido": "psoe",
+    "titular": "Mejorar las condiciones de vida en instalaciones de las Fuerzas Armadas",
+    "marca_actual": [],
+    "texto": "- Proseguiremos con el programa de mejora de las condiciones de vida en instalaciones de las Fuerzas Armadas."
+   },
+   {
+    "id": "vox-0208",
+    "partido": "vox",
+    "titular": "Reconocer como agentes de autoridad a los funcionarios de Prisiones",
+    "marca_actual": [],
+    "texto": "184. Los funcionarios de Prisiones serán agentes de autoridad y junto a los miembros de las FFAA y FCSE recibirán la adecuada instrucción y adiestramiento y dispondrán de los medios humanos, recursos materiales, seguridad jurídica y amparo legal necesarios para no padecer un calvario judicial o administrativo derivado de actuaciones practicadas en el ejercicio de sus funciones, impulsando su sectorización."
+   },
+   {
+    "id": "vox-0209",
+    "partido": "vox",
+    "titular": "Aprobar una Estrategia de Seguridad Nacional que integre Defensa, Interior e Inteligencia",
+    "marca_actual": [],
+    "texto": "185. Una nueva Estrategia de Seguridad Nacional integrará Defensa, Interior e Inteligencia y permitirá prevenir y evitar eficazmente cualquier peligro, amenaza o agresión contra la independencia o la integridad territorial de España, los intereses nacionales, las infraestructuras críticas, ciberseguridad y soberanía de datos, soberanía industrial y energética, recursos naturales, así como la estabilidad del Estado de Derecho y sus instituciones."
+   },
+   {
+    "id": "vox-0210",
+    "partido": "vox",
+    "titular": "Equiparar salarios y jubilación de Fuerzas Armadas y todas las policías",
+    "marca_actual": [],
+    "texto": "186. La recuperación de competencias exige que las FFAA y todas las policías dependan en última instancia del Estado a través del Ministerio correspondiente. Hasta que sea efectivo, alcanzaremos la equiparación real en salario y la justa jubilación para las Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad del Estado (Guardia Civil, Cuerpo Nacional de Policía), Servicio de Vigilancia Aduanera y policías autonómicas y locales. Dignificación del trabajo policial y aumento de las sanciones a la resistencia a la autoridad o a sus agentes en el ejercicio de sus funciones."
+   },
+   {
+    "id": "vox-0211",
+    "partido": "vox",
+    "titular": "Crear un Mando Integrado de Fronteras y desplegar militares en Ceuta, Melilla y Canarias",
+    "marca_actual": [],
+    "texto": "187. Un Mando Integrado de Gestión de las Fronteras salvaguardará la inviolabilidad del territorio nacional mediante la vigilancia, control e inspección de personas y mercancías extranjeras en el acceso a España por vía terrestre, marítima y aérea. Despliegue militar en las fronteras de Ceuta, Melilla y Canarias para garantizar la protección de esos territorios ante invasiones promocionadas desde estados vecinos u organizaciones internacionales."
+   },
+   {
+    "id": "vox-0212",
+    "partido": "vox",
+    "titular": "Ley de Carrera Militar única con permanencia en Defensa tras los 45 años",
+    "marca_actual": [],
+    "texto": "188. Dignificación de la vocación profesional militar. Una Ley de Carrera Militar única para las Escalas de Oficiales, Suboficiales y Tropa y Marinería, que permita que después de los 45 años los mejores puedan permanecer en la estructura del Ministerio de Defensa mediante el desempeño de funciones logísticas, administrativas, de seguridad y protección de las instalaciones, salvaguardando una estructura operativa joven en los Ejércitos y Armada."
+   },
+   {
+    "id": "vox-0213",
+    "partido": "vox",
+    "titular": "Homologar los estudios militares y reservar plazas de empleo público a militares",
+    "marca_actual": [],
+    "texto": "189. Las Academias militares serán centros de la Universidad de Defensa. Homologación civil de los estudios y especialidades militares, así como de las competencias profesionales en materia de seguridad privada, protección de personas y explosivos. El tiempo de servicio prestado en las Fuerzas Armadas servirá de mérito para el acceso al empleo público, con reserva de plazas.\n - España no debe abandonar a quienes han dedicado los mejores años de su vida a servir a la patria en las Fuerzas Armadas. Se favorecerá su continuidad laboral tras su tiempo de servicio."
+   },
+   {
+    "id": "vox-0214",
+    "partido": "vox",
+    "titular": "Servicio Militar de reserva voluntaria y Sistema Nacional de Protección Civil",
+    "marca_actual": [],
+    "texto": "190. Complementariamente a un modelo de Ejército profesional permanente, desarrollaremos el Servicio Militar de reserva voluntaria, en el que todos los españoles sin exclusión podrán ejercer su derecho y deber de defender a España previsto en el art. 30.1 CE. Un Sistema Nacional de Protección Civil vertebrará de forma unitaria la respuesta ante emergencias, catástrofes, incendios e inundaciones y unificará el régimen de personal y protocolos de actuación."
+   },
+   {
+    "id": "vox-0216",
+    "partido": "vox",
+    "titular": "Exigir que la OTAN incluya de forma explícita a Ceuta y Melilla",
+    "marca_actual": [],
+    "texto": "192. Exigiremos la modificación del Tratado del Atlántico Norte para que este recoja e incluya, de forma explícita, a las ciudades españolas de Ceuta y Melilla bajo la protección de la OTAN."
+   },
+   {
+    "id": "vox-0218",
+    "partido": "vox",
+    "titular": "Lucha contra el terrorismo y el yihadismo con colaboración de responsables islámicos",
+    "marca_actual": [],
+    "texto": "194. Lucha incesante contra el terrorismo. Se exigirá a los responsables de la religión islámica en España su colaboración para la detención de radicales. España participará en misiones de seguridad internacional y lucha contra el yihadismo según nuestros intereses y capacidades."
+   },
+   {
+    "id": "vox-0219",
+    "partido": "vox",
+    "titular": "Aumentar la inversión en Defensa y asegurar sueldos dignos a los militares",
+    "marca_actual": [],
+    "texto": "195. Aumentaremos la inversión en Defensa y aseguraremos sueldos dignos y ayudas a la movilidad geográfica y a la vivienda y alojamiento, que serán deducibles. Dotaremos adecuadamente los programas de modernización para las Fuerzas Armadas, impulsando el desarrollo y la contratación de servicios e industria nacional de Defensa en los ámbitos terrestre, naval, aeronáutico, espacial y de inteligencia."
+   },
+   {
+    "id": "vox-0220",
+    "partido": "vox",
+    "titular": "Mantener los homenajes y tradiciones militares y difundir la Cultura de Defensa",
+    "marca_actual": [],
+    "texto": "196. Garantizaremos que en el seno de las FFAA y FCSE se celebre sin excepción el debido reconocimiento y homenaje a todos los que, desde perspectivas históricas diferentes, lucharon por España. Mantendremos nuestras tradiciones militares, señas de identidad, patronos, armas y cuerpos, etc., y nuestro rico patrimonio histórico-militar, en especial panteones y cementerios militares. Difusión de la Cultura de Defensa a fin de que la sociedad española conozca, valore y se identifique con su historia y el esfuerzo solidario y efectivo mediante el cual las Fuerzas Armadas salvaguardan los intereses nacionales."
+   },
+   {
+    "id": "vox-0225",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas sobre equiparación salarial, prisiones, fronteras y carrera militar",
+    "marca_actual": [],
+    "texto": "Proposición de Ley Orgánica relativa a la modificación del Código Penal, en relación con los delitos de atentado, resistencia y desobediencia a la autoridad (octubre 2021).\n\nProposición no de Ley relativa a medidas en apoyo del colectivo de funcionarios de prisiones (febrero 2020).\n\nProposición de Ley para la igualdad y equiparación salarial de las Fuerzas y Cuerpos de Seguridad del Estado y la Proposición no de Ley relativa a la adopción de medidas para la adecuación salarial del personal de las Fuerzas Armadas (marzo 2020).\n\nProposición no de Ley relativa al refuerzo de medios de las Fuerzas y Cuerpos de Seguridad del Estado destinadas al control de fronteras en las ciudades de Ceuta y Melilla (julio 2021).\n\nProposición de Ley por la que se modifica la Ley 39/2007, de 19 de noviembre, de la carrera militar, con el fin de establecer un régimen profesional único para el personal militar profesional (abril 2021)."
+   },
+   {
+    "id": "sumar-0024",
+    "partido": "sumar",
+    "titular": "Introducir el principio de autonomía estratégica en la política industrial",
+    "marca_actual": [],
+    "texto": "6. **Introducción, de forma efectiva, del principio de autonomía estratégica en las decisiones de política industrial, no solo en situaciones de crisis, sino de modo estructural.** Esta autonomía estratégica se entiende como la capacidad de garantizar el funcionamiento mínimo de los sectores básicos del aparato productivo y de las necesidades básicas de la población española, al margen de las decisiones que puedan tomar los actores internacionales. Las reconversiones del aparato productivo español han reducido la soberanía económica en muchos sectores básicos. Asimismo la ruptura de las cadenas de producción y de algunos suministros durante la pandemia, en el momento de abrirse las restricciones y tras la invasión de Ucrania, pone de manifiesto los riesgos que supone ignorar este principio en la especialización de nuestro aparato productivo. Especialmente, en presencia de riesgos tan importantes como el cambio climático, se considerará fomentar la soberanía agroalimentaria nacional, por su papel fundamental en la economía del sector agroalimentario español y sus singulares ventajas comparativas."
+   },
+   {
+    "id": "sumar-0067",
+    "partido": "sumar",
+    "titular": "Crear una Agencia Europea de Inversión permanente financiada con deuda pública europea",
+    "marca_actual": [],
+    "texto": "2. **Impulso, de forma permanente, de un mecanismo común para financiar las inversiones en bienes públicos europeos**, **como los relacionados con la transición ecológica, en línea con el Pacto Verde Europeo, la infraestructura social o la autonomía estratégica.** La magnitud de las inversiones necesarias para abordar los desafíos de la transición ecológica o de la digitalización, para aumentar la autonomía estratégica de las economías europeas y asegurar que este proceso de cambio se hace de forma justa y con cohesión social es muy importante. La reforma de las reglas fiscales no contempla excepciones para asegurar que estas se pueden llevar a cabo por los Gobiernos nacionales y, además, muchas de estas inversiones tienen la naturaleza de «bienes públicos» para el conjunto de la UE. Dados los buenos resultados de los fondos Next Generation, se propone establecer de forma permanente una Agencia Europea de Inversión para financiar estas actividades, emitiendo para ello deuda pública europea."
+   },
+   {
+    "id": "sumar-0660",
+    "partido": "sumar",
+    "titular": "Adoptar una Estrategia Nacional de Seguridad Humana en la política de defensa",
+    "marca_actual": [],
+    "texto": "- Adoptaremos, en el ámbito específico de la política de defensa, una Estrategia Nacional de Seguridad Humana que fortalezca el compromiso con el derecho internacional humanitario."
+   },
+   {
+    "id": "sumar-0661",
+    "partido": "sumar",
+    "titular": "Abolir las armas nucleares y ratificar el Tratado sobre su prohibición",
+    "marca_actual": [],
+    "texto": "- Lideraremos los esfuerzos internacionales destinados a abolir las armas nucleares, impulsando la ratificación del Tratado sobre la Prohibición de Armas Nucleares y reforzando la aplicación de los diferentes instrumentos relativos a la reducción y no proliferación de armamento nuclear —JCPOA, INF, New START y NPT."
+   },
+   {
+    "id": "sumar-0662",
+    "partido": "sumar",
+    "titular": "Auditar los Programas Especiales de Armamento y otros gastos de defensa",
+    "marca_actual": [],
+    "texto": "- Promoveremos la revisión y auditoría de los Programas Especiales de Armamento y otros gastos asociados a planes de defensa con el fin de dotarlos de mayor transparencia."
+   },
+   {
+    "id": "sumar-0663",
+    "partido": "sumar",
+    "titular": "Prohibir la venta de armas a países que vulneren los derechos humanos",
+    "marca_actual": [],
+    "texto": "- Revisaremos en profundidad la política de exportación de armamento, tanto a nivel estatal como europeo, para prohibir la venta de armas a países que vulneren los derechos humanos, y aseguraremos la plena aplicación del Tratado sobre el Comercio de Armas."
+   },
+   {
+    "id": "sumar-0671",
+    "partido": "sumar",
+    "titular": "Pasar de las garantías de la OTAN a una autonomía estratégica europea",
+    "marca_actual": [
+     "reducir-dependencia"
+    ],
+    "texto": "- Promoveremos el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral al servicio de la ciudadanía europea y no de la industria armamentística, un espacio europeo de seguridad sujeto a control democrático, que desarrolle las garantías derivadas del artículo 42(7) del Tratado de la Unión Europea e incluya entre sus objetivos prioritarios el respeto a los derechos humanos, así como el bienestar social y medioambiental de los países europeos y sus áreas de vecindad."
+   },
+   {
+    "id": "sumar-0705",
+    "partido": "sumar",
+    "titular": "Impulsar una planificación industrial verde en la Unión Europea",
+    "marca_actual": [],
+    "texto": "- Impulsaremos una planificación industrial verde que corrija las desigualdades territoriales en el seno de la Unión, promueva la creación de empleo verde en toda Europa y desarrolle una base industrial propia en el sector de las energías renovables, profundizando así en la autonomía estratégica de la UE."
+   },
+   {
+    "id": "erc-0062",
+    "partido": "erc",
+    "titular": "Promover la ratificación del Tratado de Prohibición de las Armas Nucleares",
+    "marca_actual": [],
+    "texto": "- Promoure la ratificació del Tractat de Prohibició de les Armes Nuclears"
+   },
+   {
+    "id": "erc-0065",
+    "partido": "erc",
+    "titular": "Hacer seguimiento del comercio de armamento español usado en conflictos",
+    "marca_actual": [],
+    "texto": "- Fer seguiment del comerç armamentístic, especialment, en aquells estats que utilitzen armament espanyol en conflictes on es produeixen vulneracions de Drets Humans"
+   },
+   {
+    "id": "erc-0167",
+    "partido": "erc",
+    "titular": "Fiscalizar el modelo de Defensa y sus programas especiales de armamento",
+    "marca_actual": [],
+    "texto": "- Fiscalitzar sistemàticament el model de Defensa espanyol i els seus programes especials d’armament i exigir el compliment de la llei general pressupostària i d’estabilitat pressupostària aplicable al Ministeri de Defensa per tal d’evitar la presentació de futurs reials decrets que pretenguin cobrir despeses ja conegudes. Però també denunciar l’adjudicació de contractes públics a empreses implicades (i condemnades), sistemàticament, en casos de corrupció."
+   },
+   {
+    "id": "erc-0171",
+    "partido": "erc",
+    "titular": "Denuncia del gasto militar español, el 2,17 % del PIB en 2023",
+    "marca_actual": [],
+    "texto": "A Espanya l’exèrcit ha estat un instrument de repressió dels drets i les llibertats dels pobles, més que no pas una institució garant de la seva defensa i seguretat.\n\nLa despesa militar espanyola per a l’any 2023 supera els 27.617 milions d’euros (el doble de l’assignat al Ministeri de Defensa). Això significa que l’Estat espanyol ja sobrepassarà el 2023 l'objectiu de despesa de l'OTAN, dedicant el 2,17% del seu PIB a despeses de caràcter militar. De fet, de cada 10 euros que inverteixi l'Estat el 2023, tres seran per a armaments. I per acabar-ho d’adobar, s’arrossega un deute militar de més de 30.000 milions que hipoteca els Pressupostos Generals de l’Estat fins al 2040 en el pagament dels grans super-projectes armamentístics (només a través del Ministeri d’Indústria, el suport d’R+D per finançar els Programes Especials d’Armaments van augmentar un 126% respecte del 2022)."
+   },
+   {
+    "id": "erc-0172",
+    "partido": "erc",
+    "titular": "Rechazo social al incremento del gasto militar según las encuestas",
+    "marca_actual": [],
+    "texto": "Segons les dades de l’Institut Català Internacional per la Pau, l’increment de despesa militar que està aplicant el govern espanyol emparant-se a l’atac rus contra Ucraïna és innecessari per a una majoria de la societat catalana. Així ho apunta l‘Enquesta ICIP sobre convivència i cohesió a Catalunya 2022, segons la qual un 62% dels catalans creu que l’Estat espanyol destina massa recursos al pressupost militar i de defensa. L’última vegada que el CIS va preguntar 2022, el resultat va ser que més de la meitat d’espanyols no recolzava l’augment del pressupost de defensa. Des de llavors, el CIS no pregunta sobre el tema."
+   },
+   {
+    "id": "erc-0173",
+    "partido": "erc",
+    "titular": "Denuncia de la industria armamentística y de sus exportaciones",
+    "marca_actual": [],
+    "texto": "La indústria armamentística de l’Estat espanyol és una de les indústries estatals més subvencionades. De fet, l’Estat espanyol és el vuitè exportador d’armes del món i el primer en exportació d’armes lleugeres a l’Àfrica, la qual cosa significa que els nens soldats maten i moren amb armes espanyoles. Segons les dades de l’Institut Internacional de Recerca per a la Pau d’Estocolm, el SIPRI, la posició d’Espanya al rànquing de la mort es manté des del 2013 i s’ha consolidat amb els acords aconseguits amb l’Aràbia Saudita després de l’inici dels atacs contra el Iemen el 2015.\n\nAmb la connivència activa i passiva del govern espanyol, la indústria armamentística està incomplint l’article 8 de la llei d’exportació d’armes (tal com assenyalen en el seu informe anual Amnistia Internacional, Fundipau, Greenpeace i Oxfam Intermón i el Centre Delàs d’Estudis per la Pau), que és el que condiciona que el comerç d’armament ha d’estar supeditat a garanties que el país receptor no viola sistemàticament els drets humans o les reexporta a països que ho facin, o que no posen en risc l’estabilitat de la regió."
+   },
+   {
+    "id": "erc-0174",
+    "partido": "erc",
+    "titular": "Exigencia de desmilitarización y desarme del Estado español",
+    "marca_actual": [],
+    "texto": "Esquerra Republicana, ha exigit la desmilitarització i el desarmament de l’Estat espanyol en el context de la seguretat i la defensa internacional, i ha mantingut aquesta posició al Congrés i al Senat malgrat la deriva armamentista desfermada des de la guerra d’Ucraïna."
+   },
+   {
+    "id": "erc-0178",
+    "partido": "erc",
+    "titular": "Un modelo de seguridad humana basado en prevención, desarme y desnuclearización",
+    "marca_actual": [],
+    "texto": "3. **Un model de seguretat humana compromesa amb la pau**, que es doti d’un sistema de defensa i de seguretat que aposti per mecanismes preventius, amb un sistema d’intel·ligència que analitzi les amenaces i els riscos, i que a escala global aposti per la cooperació, el desarmament i la desnuclearització davant dels conflictes internacionals."
+   },
+   {
+    "id": "erc-0187",
+    "partido": "erc",
+    "titular": "Desmilitarizar las políticas públicas, sin subvenciones a armamentísticas ni desfiles",
+    "marca_actual": [],
+    "texto": "- Desmilitaritzar les polítiques públiques i la vida social, impedint les subvencions a les empreses armamentístiques i les desfilades, les exhibicions militars i les maniobres fora dels terrenys militars."
+   },
+   {
+    "id": "erc-0188",
+    "partido": "erc",
+    "titular": "Detener la deriva armamentista y exigir disciplina presupuestaria en Defensa",
+    "marca_actual": [],
+    "texto": "- Aturar la deriva armamentista, el model de Defensa i els seus programes especials d’armament, i exigir el compliment de la llei general pressupostària i d’estabilitat pressupostària aplicable al Ministeri de Defensa per tal d’evitar la presentació de futurs reials decrets per cobrir despeses ja conegudes."
+   },
+   {
+    "id": "erc-0189",
+    "partido": "erc",
+    "titular": "Reducir el gasto militar en efectivos y capacidad armamentística",
+    "marca_actual": [],
+    "texto": "- Reduir la despesa militar espanyola, tant en efectius com en capacitat armamentística, per tal de revertir l’increment de l’última dècada."
+   },
+   {
+    "id": "erc-0190",
+    "partido": "erc",
+    "titular": "Identificar y erradicar la extrema derecha en las fuerzas armadas",
+    "marca_actual": [],
+    "texto": "- Identificar i erradicar la presencia de l’extrema dreta en les forces armades, la seva influencia i intromissió en els diversos poders i organismes de l’Estat."
+   },
+   {
+    "id": "erc-0191",
+    "partido": "erc",
+    "titular": "Reducir un 50 % el presupuesto anual de programas armamentísticos",
+    "marca_actual": [],
+    "texto": "- Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics, així com en aquells altres Ministeris on es pressupostin partides destinades a la recerca i desenvolupament de la indústria armamentística."
+   },
+   {
+    "id": "erc-0192",
+    "partido": "erc",
+    "titular": "Suspender de inmediato las licencias de exportación de armas a cualquier Estado",
+    "marca_actual": [],
+    "texto": "- Suspendre immediatament les llicències d'exportació d'armament i material de defensa de qualsevol índole i ocupabilitat a qualsevol Estat tercer, independentment de la seva pertinença a la Unió Europea o de tractats comercials vigents."
+   },
+   {
+    "id": "erc-0193",
+    "partido": "erc",
+    "titular": "Detener el comercio de armas con países que vulneran los derechos humanos",
+    "marca_actual": [],
+    "texto": "- Detenir les transaccions comercials armamentístiques a països que vulneren els Drets Humans (Aràbia Saudita, Egipte, Unió dels Emirats Àrabs, Israel, l'Iraq, Turquia)."
+   },
+   {
+    "id": "erc-0194",
+    "partido": "erc",
+    "titular": "Suspender la exportación de material antidisturbios a Estados que vulneran derechos humanos",
+    "marca_actual": [],
+    "texto": "- Suspendre les exportacions de material de defensa emprat com a material antidisturbis, com a pistoles elèctriques o TASERs, en estats que vulneren els Drets Humans."
+   },
+   {
+    "id": "erc-0195",
+    "partido": "erc",
+    "titular": "Mejorar la evaluación de riesgo de los envíos de material antidisturbios",
+    "marca_actual": [],
+    "texto": "- Millorar els processos d'avaluació de risc de les operacions d'enviament de material antidisturbis a cossos policials amb un historial de violacions de drets humans."
+   },
+   {
+    "id": "erc-0196",
+    "partido": "erc",
+    "titular": "Revocar las licencias de material letal en vigor y no ejecutadas",
+    "marca_actual": [],
+    "texto": "- Revocar l'autorització de les llicències de material letal en vigor i les no executades."
+   },
+   {
+    "id": "erc-0197",
+    "partido": "erc",
+    "titular": "Reformar la ley de secretos oficiales de 1968",
+    "marca_actual": [],
+    "texto": "- Reformar de la Llei 9/1968, de 5 d'abril, sobre secrets oficials. Aquesta llei franquista es manté pràcticament intacte des de 1968 i és una eina de l'estat espanyol per a continuar cobrint crims i delictes comesos per l'estat i ocultar decisions sobre el comerç d'armes i les exportacions de material de defensa i doble ús a Espanya."
+   },
+   {
+    "id": "erc-0199",
+    "partido": "erc",
+    "titular": "Aplicar debidamente la ley de control del comercio de material de defensa",
+    "marca_actual": [],
+    "texto": "- Aplicar degudament la Llei 53/2007, sobre el control del comerç exterior de material de defensa i de doble ús."
+   },
+   {
+    "id": "erc-0200",
+    "partido": "erc",
+    "titular": "Investigar los vínculos de la Casa Real con la exportación de armas",
+    "marca_actual": [],
+    "texto": "- Impulsar la recerca sobre les múltiples informacions que vinculen la Casa Reial de l'Estat espanyol amb l'exportació armamentística, especialment, aquella exportació relacionada amb països que vulneren els drets humans."
+   },
+   {
+    "id": "erc-0201",
+    "partido": "erc",
+    "titular": "Exigir a los bancos informar a sus clientes de sus inversiones armamentísticas",
+    "marca_actual": [],
+    "texto": "- Urgir la comesa de transparència a les entitats bancàries a través de l'expressa comunicació als seus clients de les inversions i especulacions en el mercat armamentístic de les quals són partícips."
+   },
+   {
+    "id": "erc-0202",
+    "partido": "erc",
+    "titular": "Asegurar la mitigación de riesgos en la exportación de armas a Ucrania",
+    "marca_actual": [],
+    "texto": "- Assegurar el compliment de les mesures de mitigació de risc anunciades per la UE en l'exportació d'armament a Ucraïna."
+   },
+   {
+    "id": "erc-0203",
+    "partido": "erc",
+    "titular": "Garantizar la transparencia en el comercio de armas con Ucrania",
+    "marca_actual": [],
+    "texto": "- Garantir la transparència en el comerç armamentístic amb Ucraïna."
+   },
+   {
+    "id": "erc-0204",
+    "partido": "erc",
+    "titular": "Impedir exportar armas a Ucrania si hay riesgo para los derechos humanos",
+    "marca_actual": [],
+    "texto": "- Impedir l'exportació armamentística a Ucraïna si existeix un risc que puguin usar-se per a cometre o facilitar violacions greus del Dret Internacional de Drets Humans."
+   },
+   {
+    "id": "erc-0205",
+    "partido": "erc",
+    "titular": "Impedir el atraque de los «barcos de la muerte» saudíes",
+    "marca_actual": [],
+    "texto": "- Impedir l'atracament en ports de l'Estat dels denominats “vaixells de la mort” saudites i donar explicacions de quin tipus de càrregues realitzen aquests vaixells en les seves visites a l'Estat espanyol."
+   },
+   {
+    "id": "erc-0206",
+    "partido": "erc",
+    "titular": "Armonizar en la UE el control del uso final de las armas",
+    "marca_actual": [],
+    "texto": "- Impulsar l'adopció i harmonització a la UE de mesures comunes el més estrictes possibles sobre el control de l'ús final de les exportacions d'armes, així com l'adopció de la proposta de Directiva sobre la diligència deguda de les empreses en matèria de sostenibilitat."
+   },
+   {
+    "id": "erc-0412",
+    "partido": "erc",
+    "titular": "Crítica: recortes de derechos sociales para mantener el gasto militar",
+    "marca_actual": [],
+    "texto": "A l’Estat espanyol s’estan retallant drets socials per mantenir la despesa militar. En primer lloc, perquè estan destinant recursos a armament en lloc de destinar-los a sanitat, dependència, educació o d’altres despeses socials. No en va, el finançament estatal per garantir el dret a la dependència (que és un dret) es xifrava en uns 800 milions d’euros, que és precisament la quantitat en què l’Estat incrementa anualment i de manera estructural, alterant els Pressupostos de l’Estat, la despesa militar amb l’excusa de pagar els grans projectes armamentístics.\n\nEn segon lloc, perquè la despesa militar, disparada arran dels Governs Aznar i la cimera de l’OTAN de juny del 2022, ha contribuït de manera important amb més de 30.000 milions d’euros a la generació del deute amb què els governs espanyols han justificat les retallades socials i la manca d’inversió en polítiques socials. I finalment, perquè segueixen ampliant la despesa militar pressupostada ‒encara que no hi hagi diners‒ a compte de deute públic, obligant a noves retallades en el futur."
+   },
+   {
+    "id": "erc-0523",
+    "partido": "erc",
+    "titular": "Blindar el gasto social y reducir gasto superfluo, militar y de la casa real",
+    "marca_actual": [],
+    "texto": "L’any 2008 la primera resposta a la crisi va ser una resposta expansiva. En canvi, l’any 2010 les institucions europees van forçar un canvi de rumb propiciat per una diagnosi errònia que va provocar un cicle d’austeritat i retallades.\n\nEl nostre compromís és evitar els mateixos errors. Per aquest motiu, considerem imprescindible blindar la despesa i la inversió en educació, sanitat, seguretat social i acció social.\n\nQualsevol ruta de consolidació fiscal ha de passar per fer que els que més tenen, contribueixin més a la solidaritat comuna i per la reducció de despesa supèrflua, com pot ser la estructura administrativa de ministeris que tenen les competències transferides, l’elevat i injustificat cost de la diplomàcia de l’Estat, la despesa militar o la despesa associada a al casa real que es realitza pràcticament sense justificació, ni fiscalització.\n\nUn compromís que protegeixi Catalunya, garantint la inversió imprescindible per a la transició ecològica i la cohesió social.\n\nLa represa del pacte d’estabilitat torna en un moment clau per a la transformació econòmica cap a un model d’emissions zero, circular i sostenible. Les mateixes institucions Europees són conscients d’aquest moment i volen conjugar la consolidació pressupostària amb l’aposta inversora que representen els fons Next Generation."
+   },
+   {
+    "id": "erc-0654",
+    "partido": "erc",
+    "titular": "Priorizar la I+D+i civil sobre la militar hasta la media europea",
+    "marca_actual": [],
+    "texto": "Cal recordar que, en el marc de la negociació de la nova llei i el del repartiment dels Fons Europeus, vam aconseguir el compromís explícit del Govern espanyol de presentar i negociar una proposta de nou finançament basal del sistema de centres de R+D+I basat en el model de centres catalans que anteposi sempre l’excel·lència per davant d’altres consideracions. Cal, doncs, desplegar i fer efectiu aquest compromís per tal de corregir l’anomalia que suposa tenir projectes punters a tot el món que es veuen llastrats per la falta de finançament o bé a expenses de subvencions puntuals amb el risc que suposa pel personal investigador i la continuïtat de les seves carreres.\n\nFinalment cal assenyalar l’important pes que ha mantingut la R+D+I militar (en bona part crèdits que no han estat retornats) en detriment de la R+D+I civil. És per això que Esquerra Republicana fa anys que defensa que es prioritzi l’R+D+I civil fins a situar-la en la mitjana europea, que es comptabilitzi l’R+D+I militar com a despesa militar i que es retornin els préstecs d’R+D+I militar per tal de poder-los invertir en R+D+I civil."
+   },
+   {
+    "id": "erc-0673",
+    "partido": "erc",
+    "titular": "Fiscalizar que el gasto en I+D+i no se destine a industria militar",
+    "marca_actual": [],
+    "texto": "- Fiscalitzar que la despesa declarada en R+D+i no vagi destinada a la recerca i desenvolupament de la indústria militar."
+   },
+   {
+    "id": "junts-0098",
+    "partido": "junts",
+    "titular": "Apoyar a Ucrania y cumplir los compromisos con la OTAN",
+    "marca_actual": [
+     "seguir"
+    ],
+    "texto": "- Declarem el nostre suport a Ucraïna enfront de la invasió il·legal russa i, congruentment, exigim a l’Estat espanyol que compleixi els seus compromisos com a membre de l’OTAN i ofereixi l’ajut corresponent a Ucraïna."
+   },
+   {
+    "id": "junts-0733",
+    "partido": "junts",
+    "titular": "Reforzar la defensa común europea y avanzar hacia un ejército europeo",
+    "marca_actual": [],
+    "texto": "- Cal una triple actuació que ha d’incloure, necessàriament, l’impuls d’una més alta interrelació amb els exèrcits dels països membres de la UE, amb l'objectiu d’enfortir la política comuna de seguretat i defensa i d’avançar cap a la consolidació d’un exèrcit europeu."
+   },
+   {
+    "id": "junts-0734",
+    "partido": "junts",
+    "titular": "Revisar en profundidad el modelo de defensa y sus programas especiales de armamento",
+    "marca_actual": [],
+    "texto": "- Revisar, en profunditat, el model de defensa i els seus programes especials d’armament. El Ministeri de Defensa, com tots els ministeris, ha de complir la Llei general pressupostària i les lleis que regulen a Europa l’estabilitat pressupostària."
+   },
+   {
+    "id": "junts-0735",
+    "partido": "junts",
+    "titular": "Rechazar que Defensa decida sus programas de armamento con opacidad presupuestaria",
+    "marca_actual": [],
+    "texto": "- No és admissible que, a Espanya, el Ministeri de defensa acordi i decideixi els seus programes armamentistes amb opacitat, a banda de la legislació vigent i assumint compromisos de gran magnitud pressupostària a molt llarg termini, i a banda de la normalitat pressupostària."
+   },
+   {
+    "id": "junts-0736",
+    "partido": "junts",
+    "titular": "No exportar material de defensa a países que violan los derechos humanos",
+    "marca_actual": [],
+    "texto": "- El compromís de no exportació de material de defensa, d’altres materials o productes i tecnologies de doble ús a països on es violen els drets humans i es comet o facilita una violació greu del dret internacional, tal com hem denunciat en la darrera legislatura amb el cas de les exportacions a Aràbia Saudita."
+   },
+   {
+    "id": "junts-0737",
+    "partido": "junts",
+    "titular": "Traspasar el cuartel del Bruc a Barcelona y la Generalitat para usos cívicos",
+    "marca_actual": [],
+    "texto": "- El traspàs urgent dels equipaments de la caserna del Bruc a l’Ajuntament de Barcelona i a la Generalitat de Catalunya, amb l’objectiu de destinarlos a la universitat, a habitatge social o a altres equipaments cívics, socials i de recerca que la ciutat necessita. No té cap sentit que, en ple segle XXI, hi hagi un gran equipament de defensa enmig de la ciutat de Barcelona que allotgi unitats d’infanteria i un arxiu de la Regió Militar Pirinenca, que podrien situar-se en molts altres indrets, i aquests equipaments podrien tenir usos molt més prioritaris per a la ciutat i el país."
+   },
+   {
+    "id": "pnv-0185",
+    "partido": "pnv",
+    "titular": "Apoyar al pueblo ucraniano y avanzar en la Autonomía Estratégica de la UE",
+    "marca_actual": [],
+    "texto": "- La guerra de agresión de Rusia contra Ucrania y sus consecuencias geopolíticas, económicas y sociales seguirán estando en el punto número uno de la agenda de trabajo del conjunto de la Unión durante los próximos meses y años. Resulta imprescindible que la UE siga adoptando, asegurando y preservando la unidad de acción, las medidas y las actuaciones necesarias para proteger y ayudar al pueblo ucraniano. En este sentido, desde EAJ-PNV apoyaremos cuantas medidas sirvan para avanzar de manera decidida en la Autonomía Estratégica abierta de la UE, actuando en diversos sectores y, en especial, en lo referido a la industria y a las materias primas críticas, así como en lo relacionado con la Política Exterior y de Seguridad Común (PESC), aplicando y, en su caso, adaptando a la nueva realidad geopolítica la Brújula Estratégica de la UE."
+   },
+   {
+    "id": "pnv-0187",
+    "partido": "pnv",
+    "titular": "Definir un nuevo marco europeo de gobernanza energética, económica, financiera y digital",
+    "marca_actual": [],
+    "texto": "- En este sentido EAJ-PNV defenderá que la Unión avance inexcusablemente en la definición del nuevo marco de gobernanza energética, económica, financiera y digital, que impulse la industrialización, la autonomía estratégica, la cohesión social y territorial."
+   },
+   {
+    "id": "bng-0264",
+    "partido": "bng",
+    "titular": "Regenerar las rías gallegas y revocar la prórroga de ENCE en Pontevedra",
+    "marca_actual": [],
+    "texto": "- **En materia de ordenación, xestión e protección do litoral e do medio mariño:**\n - Posta en marcha de medidas estabelecidas na Estratexia do Medio Mariño, co fin de avanzar na recuperación do estado do medio, así como da conservación das especies e dos recursos naturais.\n - Impulso do saneamento integral e da rexeneración das rías galegas, transferindo á Galiza os recursos necesarios, así como a capacidade para a aprobación e a execución das infraestruturas hidráulicas que actualmente ten atribuídas o goberno central.\n - Creación dunha rede equipada de bases de loita contra a contaminación do medio mariño ao longo de todo o corredor marítimo frente á costa galega.\n - Revisión e derrogación da prórroga concedida a ENCE na ría de Pontevedra por contravir a normativa de Costas, a directiva europea de servizos e o Plan de Ordenación do Litoral (POL), e impulso da rexeneración da ría de Pontevedra e do dominio público marítimo terrestre. Recuperación e rexeneración dos terreos en dominio público marítimo terrestre ocupados pola Xunta e o estado no ENIL da Xunqueira do Alba (Pontevedra).\n - Demanda dun programa permanente de inspección e seguimento do estado e seguridade do vertedoiro de 140.000 toneladas de residuos nucleares na Foxa Atlántica, a 600 km da costa galega.\n - Desafección do uso militar de espazos costeiros, castelos e da illa de Tambo, e transferencia da súa titularidade á Galiza."
+   },
+   {
+    "id": "bng-0308",
+    "partido": "bng",
+    "titular": "Anular el aumento del gasto militar al 2 % del PIB",
+    "marca_actual": [],
+    "texto": "- Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal, de maneira que se destinen ditos fondos ao incremento de diferentes partidas de gasto social."
+   },
+   {
+    "id": "bng-0309",
+    "partido": "bng",
+    "titular": "Eliminar la venta de armamento a regímenes dictatoriales y países con intereses neocoloniales",
+    "marca_actual": [],
+    "texto": "- Eliminar a política de venda de armamento a réximes ditatoriais e autoritarios, así como a países con intereses neocoloniais, que o empregan para agredir outros pobos; e reforzar o control parlamentario dos datos das exportacións en materia de defensa."
+   },
+   {
+    "id": "bng-0310",
+    "partido": "bng",
+    "titular": "Retirar las tropas de misiones exteriores que comporten ocupación o agresión militar",
+    "marca_actual": [],
+    "texto": "- Retirar as tropas do Estado español en misións exteriores que comporten a ocupación ou a agresión militar."
+   },
+   {
+    "id": "bng-0315",
+    "partido": "bng",
+    "titular": "Defender la salida de la OTAN y su disolución",
+    "marca_actual": [
+     "salir"
+    ],
+    "texto": "- Defender a saída da OTAN e a disolución desta alianza militar do imperialismo."
+   },
+   {
+    "id": "ecp-1403",
+    "partido": "ecp",
+    "titular": "Asegurar la autonomía estratégica y una política exterior europea propia",
+    "marca_actual": [],
+    "texto": "- Assegurar l’autonomia estratègica europea i una política exterior i diplomàcia europees pròpies i proactives, per exemple en la relació polièdrica amb la Xina."
+   },
+   {
+    "id": "ecp-1404",
+    "partido": "ecp",
+    "titular": "Reforzar la defensa europea para depender menos de la OTAN y Estados Unidos",
+    "marca_actual": [
+     "reducir-dependencia"
+    ],
+    "texto": "- Augmentar la coordinació i garantir les capacitats de la defensa europea per adaptar-la als nous reptes en seguretat i fer-la menys dependent de l’OTAN o dels Estats Units."
+   },
+   {
+    "id": "compromis-0119",
+    "partido": "compromis",
+    "titular": "Potenciar la labor social del ejército y reducir la inversión en armamento",
+    "marca_actual": [],
+    "texto": "11. Potenciació de la tasca social de l'exercit en emergències, i missions humanitàries. Reducció de la inversió en armament."
+   },
+   {
+    "id": "eif-0031",
+    "partido": "eif",
+    "titular": "Lograr la cesión de residencias militares para vivienda y usos sociales",
+    "marca_actual": [],
+    "texto": "- Aconseguir la cessió per part del Ministeri de Defensa de les Residències militars \"Héroes de Filipinas\" d'Eivissa i Sant Antoni per a destinar-les a política d'habitatge i usos socials."
+   }
+  ]
+ }
+]

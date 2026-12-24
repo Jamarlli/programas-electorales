@@ -1,0 +1,254 @@
+[
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "vox-0010",
+  "posicion": "suprimir",
+  "cita": "Supresión progresiva – mediante reducción de competencias y efectivos – de las policías autonómicas e incorporación de sus miembros a los cuerpos nacionales"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "erc-0165",
+  "posicion": "ampliar",
+  "cita": "substituint el SEPRONA de la Guàrdia Civil pel Cos de Mossos d’Esquadra; una competència que correspon als Mossos d’Esquadra i als agents rurals"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "junts-0712",
+  "posicion": "ampliar",
+  "cita": "Vetllarem perquè la Guàrdia Civil i la Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "junts-0715",
+  "posicion": "ampliar",
+  "cita": "Assumir, per part del cos de Mossos d'Esquadra, les competències en control d'armes i explosius"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "junts-0720",
+  "posicion": "ampliar",
+  "cita": "cal que, també, s’assumeixin les competències sobre salvament marítim que, actualment, exerceixen el SEPRONA i el Servei Marítim"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "pnv-0029",
+  "posicion": "ampliar",
+  "cita": "la Ertzaintza sería, en todos los casos, la Policía judicial en el ámbito vasco"
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "id": "bng-0022",
+  "posicion": "ampliar",
+  "cita": "Traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "sumar-0025",
+  "posicion": "estatal",
+  "cita": "Crearemos el Banco de Inversión para la Nueva Economía (BINE), un ente público de inversión"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "sumar-0034",
+  "posicion": "estatal",
+  "cita": "Esta medida, junto a la creación del banco de desarrollo industrial a partir del ICO, permitirá recuperar una banca pública en España"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "sumar-0423",
+  "posicion": "estatal",
+  "cita": "Crearemos un banco público para que contrarreste el oligopolio bancario y se pueda rebajar el coste de las hipotecas"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "sumar-0764",
+  "posicion": "estatal",
+  "cita": "Promoveremos la creación de un banco público de desarrollo sostenible"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "ecp-0012",
+  "posicion": "estatal",
+  "cita": "Constituir una banca pública per donar una orientació del crèdit d’acord amb les necessitats socials"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "ecp-0015",
+  "posicion": "estatal",
+  "cita": "La creació d’una banca pública constitueix un instrument de poder en mans de l’Estat que li permet superar la pressió dels mercats financers privats"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "compromis-0108",
+  "posicion": "estatal",
+  "cita": "Creació d’una Banca Pública que oferisca especialment crèdit a les PIMES"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "erc-0547",
+  "posicion": "autonomica",
+  "cita": "Reclamarem el ple reconeixement de la banca pública de Catalunya"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "erc-0603",
+  "posicion": "autonomica",
+  "cita": "Reclamar el ple reconeixement de la banca pública de Catalunya per a garantir l'accés al crèdit de les pimes"
+ },
+ {
+  "eje": "eje-banca-publica",
+  "id": "junts-0272",
+  "posicion": "autonomica",
+  "cita": "Adoptar les mesures necessàries per fer que l’Institut Català de Finances disposi de la llicència bancària per poder actuar com a entitat de crèdit"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "pp-0112",
+  "posicion": "derogar",
+  "cita": "Derogaremos la ley de vivienda, que ha generado inseguridad jurídica y no resuelve ninguno de los problemas de fondo del mercado de la vivienda"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "vox-0088",
+  "posicion": "derogar",
+  "cita": "Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "upn-0054",
+  "posicion": "derogar",
+  "cita": "Derogación de la Ley de Vivienda y respeto a las competencias que en la materia tiene la Comunidad Foral de Navarra"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "psoe-0490",
+  "posicion": "desarrollar",
+  "cita": "compatible con una mayor disponibilidad de vivienda asequible y accesible desplegando la Ley de Vivienda"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "psoe-0740",
+  "posicion": "desarrollar",
+  "cita": "Desplegaremos todas las medidas de la ley de vivienda para alcanzar el incremento al 20 % de parque público de vivienda"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "psoe-1270",
+  "posicion": "desarrollar",
+  "cita": "nos comprometemos a activar y desarrollar los instrumentos previstos en la ley"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0396",
+  "posicion": "desarrollar",
+  "cita": "quedan muchos elementos pendientes y necesitamos hacer que dicha ley se cumpla"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0426",
+  "posicion": "desarrollar",
+  "cita": "Desarrollaremos y haremos cumplir la declaración de mercado tensionado de la Ley por el Derecho a la Vivienda en todos los ámbitos geográficos que cumplan los requisitos"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "erc-0331",
+  "posicion": "desarrollar",
+  "cita": "Desenvolupar les mesures contemplades en l'Art. 6 de la Llei 12/2023, de 24 de maig pel dret a l'habitatge"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "ecp-0617",
+  "posicion": "desarrollar",
+  "cita": "queden molts elements pendents i necessitem ferlo complir"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "ecp-0653",
+  "posicion": "desarrollar",
+  "cita": "Desenvolupar i fer complir la declaració de mercat tensionat de la Llei pel dret a l’habitatge en tots els àmbits geogràfics que compleixin els requisits"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "ecp-0666",
+  "posicion": "desarrollar",
+  "cita": "En aplicació de la llei d’Habitatge vigent, regular els preus del lloguer per a impedir lloguers abusius allà on els ajuntaments i/o comunitats autònomes ho reclamin"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "eif-0025",
+  "posicion": "desarrollar",
+  "cita": "Implementació per part de l’estat de la normativa que desenvolupa la Llei estatal d’habitatge"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0411",
+  "posicion": "ampliar",
+  "cita": "Modificaremos la Ley 12/2023 de Vivienda para incluir: el alquiler social obligatorio para grandes tenedores, la dación en pago"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0412",
+  "posicion": "ampliar",
+  "cita": "Habilitaremos al Estado Central o a las Administracione locales a instar a la comunidad autónoma que no lo haya hecho a declarar zona de mercado tensionado"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0416",
+  "posicion": "ampliar",
+  "cita": "haremos obligatoria la declaración de zona de mercado tensionado en las áreas geográficas en las que se cumplan objetivamente los requisitos que la Ley de Vivienda establece"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "sumar-0426",
+  "posicion": "ampliar",
+  "cita": "reformaremos el sistema de incentivos fiscales de la Ley de Vivienda, beneficiando fiscalmente solo a los propietarios que alquilen sus viviendas al precio igual o por debajo del índice de referencia"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "ecp-0652",
+  "posicion": "ampliar",
+  "cita": "Modificar la Llei 12/2023 d’Habitatge per incloure: el lloguer social obligatori per a grans tenidors, la dació en pagament"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "erc-0918",
+  "posicion": "autonomicas",
+  "cita": "puguin regular íntegrament els contractes d’arrendaments urbans, incloent la regulació dels preus de lloguer, la durada dels contractes i les seves pròrrogues"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "junts-0523",
+  "posicion": "autonomicas",
+  "cita": "En cas que no s’avanci cap a la modificació profunda de la LAU, exigir la transferència en les competències de legislació sobre el lloguer d’immobles per aprovar una llei pròpia d’arrendaments urbans a Catalunya"
+ },
+ {
+  "eje": "eje-palestina",
+  "id": "sumar-0694",
+  "posicion": "reconocer",
+  "cita": "Abogaremos por políticas efectivas para avanzar hacia el reconocimiento del Estado palestino"
+ },
+ {
+  "eje": "eje-palestina",
+  "id": "bng-0312",
+  "posicion": "reconocer",
+  "cita": "ocupación e colonialismo nos territorios ocupados da Palestina. Recoñecemento do Estado palestino"
+ },
+ {
+  "eje": "eje-palestina",
+  "id": "ecp-1416",
+  "posicion": "reconocer",
+  "cita": "Reconeixement de l’Estat de Palestina, suport a les investigacions internacionals sobre els possibles crims vinculats a l’ocupació per part d’Israel"
+ },
+ {
+  "eje": "eje-palestina",
+  "id": "pp-0400",
+  "posicion": "dos-estados",
+  "cita": "Debemos trabajar para la resolución de conflictos, especialmente el israelo-palestino, por medio de la solución de dos Estados"
+ },
+ {
+  "eje": "eje-palestina",
+  "id": "psoe-1582",
+  "posicion": "dos-estados",
+  "cita": "seguiremos promoviendo y apoyando los esfuerzos dirigidos a retomar las conversaciones de paz, necesarias para avanzar en la solución de los dos Estados"
+ }
+]

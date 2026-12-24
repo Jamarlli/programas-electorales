@@ -1,0 +1,1943 @@
+[
+ {
+  "eje": "eje-planes-pensiones",
+  "pregunta": "¿Qué hacer con los planes de pensiones que complementan la pensión pública?",
+  "posiciones": [
+   {
+    "id": "empleo",
+    "nombre": "Impulsar los planes de empleo acordados en las empresas",
+    "apoyos": [
+     {
+      "id": "psoe-0041",
+      "cita": "Profundizaremos en la creación de fondos de pensiones de empleo"
+     },
+     {
+      "id": "pnv-0174",
+      "cita": "desarrollar e impulsar el llamado segundo pilar o de sistemas de empleo, basados en la negociación colectiva"
+     },
+     {
+      "id": "junts-0556",
+      "cita": "el dret de tots els treballadors assalariats i autònoms a una pensió complementària de capitalització"
+     }
+    ]
+   },
+   {
+    "id": "publicos",
+    "nombre": "Crear planes públicos y retirar los incentivos a los privados",
+    "apoyos": [
+     {
+      "id": "ecp-0219",
+      "cita": "suprimint els incentius fiscals als plans de pensions privats"
+     }
+    ]
+   }
+  ],
+  "n": 140,
+  "palabras": 9681,
+  "candidatos": [
+   {
+    "id": "pp-0040",
+    "partido": "pp",
+    "titular": "Garantizar la revalorización de las pensiones en el marco del Pacto de Toledo",
+    "marca_actual": [],
+    "texto": "25. **ASEGURAREMOS LA SOSTENIBILIDAD Y SUFICIENCIA DEL SISTEMA DE PENSIONES PARA LAS GENERACIONES ACTUALES Y FUTURAS. GARANTIZAREMOS LA REVALORIZACIÓN DE LAS PENSIONES EN EL MARCO DEL PACTO DE TOLEDO.** Impulsaremos la contributividad del sistema y lo dotaremos de mayor transparencia y accesibilidad, de modo que todos los trabajadores puedan acceder con mayor sencillez a la estimación de la pensión futura. Analizaremos la situación de los mutualistas alternativos en aras a promover junto a las mutualidades unas condiciones de jubilación dignas."
+   },
+   {
+    "id": "psoe-0040",
+    "partido": "psoe",
+    "titular": "Seguir llenando la hucha de las pensiones para garantizar su sostenibilidad",
+    "marca_actual": [],
+    "texto": "- **Seguiremos llenando la hucha de las pensiones** con el fin de garantizar la sostenibilidad a largo plazo y poder mantener pensiones dignas para las generaciones futuras."
+   },
+   {
+    "id": "psoe-0041",
+    "partido": "psoe",
+    "titular": "Profundizar en la creación de fondos de pensiones de empleo",
+    "marca_actual": [],
+    "texto": "- **Profundizaremos en la creación de fondos de pensiones de empleo,** desarrollando el segundo pilar de protección, en el ámbito laboral, para aumentar las posibilidades de ahorro y mejorar la calidad de vida de las personas de cara a la jubilación."
+   },
+   {
+    "id": "psoe-0147",
+    "partido": "psoe",
+    "titular": "Capitalizar prestaciones por desempleo para transformar empresas en cooperativas o sociedades laborales",
+    "marca_actual": [],
+    "texto": "- Fomentaremos la capitalización de las prestaciones por desempleo para la transformación de las empresas en sociedades cooperativas o sociedades laborales."
+   },
+   {
+    "id": "psoe-0777",
+    "partido": "psoe",
+    "titular": "Balance: permisos iguales de 16 semanas, brecha salarial y pensiones de las mujeres",
+    "marca_actual": [],
+    "texto": "En el ámbito de la igualdad en el empleo, aprobamos el Real Decreto-Ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo, que disponía: la ampliación de permisos iguales e intransferibles hasta las 16 semanas; obligaciones para las empresas en cuanto a la reducción de la brecha salarial; o la recuperación de las cotizaciones a la Seguridad Social para las cuidadoras y cuidadores no profesionales del Sistema Nacional de Dependencia (derecho que habían perdido durante los gobiernos del PP), entre otras medidas.\n\nHemos incrementado la pensión media de jubilación para las trabajadoras y la pensión de viudedad. También hemos subido las pensiones no contributivas, lo que tiene impacto principalmente en las mujeres, junto a los factores correctivos como el complemento para la reducción de la brecha de género."
+   },
+   {
+    "id": "psoe-0811",
+    "partido": "psoe",
+    "titular": "Reconocer a cada progenitor un año cotizado por cada hijo",
+    "marca_actual": [],
+    "texto": "- Se reconoce a cada uno de los progenitores un periodo de año cotizado por cada hija o hijo."
+   },
+   {
+    "id": "psoe-0941",
+    "partido": "psoe",
+    "titular": "Aumentar la pensión mínima hasta alcanzar la media europea",
+    "marca_actual": [],
+    "texto": "- Defendemos el derecho a una pensión digna y seguiremos aumentando el montante de la pensión mínima durante esta legislatura, como se ha hecho en la presente, hasta conseguir la media europea."
+   },
+   {
+    "id": "psoe-0942",
+    "partido": "psoe",
+    "titular": "Subir otro 10 % el complemento de brecha de género en 2026-2027",
+    "marca_actual": [],
+    "texto": "- El incremento del 10% de la cuantía del complemento para la reducción de la brecha de género previsto para 2024-5 se completará con otro 10% adicional durante el bienio 2026-7"
+   },
+   {
+    "id": "psoe-0946",
+    "partido": "psoe",
+    "titular": "Compromisos sociales: pensiones, Ingreso Mínimo Vital, salud mental, dependencia y vivienda",
+    "marca_actual": [],
+    "texto": "Son muchos y muy profundos los avances que hemos abanderado las y los socialistas, y no son menos los que tenemos en cartera para el futuro. En la próxima legislatura seguiremos la senda que nos ha traído hasta aquí: una senda coherente, de avances en el reconocimiento de derechos y en el acceso a prestaciones y servicios. Los pensionistas tendrán garantizada la revalorización de su pensión. Aumentaremos el montante de las pensiones mínimas. Mejoraremos el acceso al Ingreso Mínimo Vital. Promoveremos la atención a la salud mental, una atención pública y gratuita, y crearemos una Agencia Estatal de Salud Pública. Seguiremos ampliando los permisos parentales y extendiendo los derechos y la protección de la infancia. Garantizar el derecho a la atención temprana en la infancia figurará entre nuestras prioridades. No dejaremos hasta asegurar que las personas dependientes cuenten con la atención y los cuidados que necesiten en el momento en que la precisen. Y no escatimaremos en inversiones para lograrlo. Hacer asequible la vivienda es el gran caballo de batalla de la próxima legislatura."
+   },
+   {
+    "id": "psoe-0948",
+    "partido": "psoe",
+    "titular": "Crítica a la gestión de la hucha de las pensiones por el PP",
+    "marca_actual": [],
+    "texto": "El Partido Popular de Rajoy recibió del PSOE en el año 2011 una herencia de 67.000 millones de euros en el Fondo de reservas—conocido como hucha de las pensiones— que en gran medida fue fruto del superávit registrado en las cuentas de la Seguridad Social durante los años del gobierno socialista de Zapatero.\n\nEn tan sólo 7 años el Partido Popular dilapidó esa herencia que habíamos generado con la gestión del gobierno socialista. Un ahorro sobre el que se debía cimentar la sostenibilidad del sistema cuando se encuentre más tensionado (a partir de principios de la próxima esta década) por la jubilación de la denominada generación del baby boom, la mayor de nuestra historia.\n\nPor si no bastara con dinamitar el futuro del sistema, en el año 2013 el Partido Popular impuso el rodillo de su mayoría absoluta para aprobar una aberrante reforma del sistema público de pensiones sin diálogo social ni el aval del Pacto de Toledo. Esta reforma suponía de facto y para siempre un empobrecimiento constante y paulatino de losa y laso pensionistas presentes y futuros."
+   },
+   {
+    "id": "psoe-0949",
+    "partido": "psoe",
+    "titular": "Balance: se revierte la reforma de pensiones de 2013 con diálogo social",
+    "marca_actual": [],
+    "texto": "Una reforma que condenaba las pensiones a la pérdida de poder adquisitivo por la aplicación de una revalorización mísera del 0,25% anual, al tiempo que reducía la cuantía inicial de todas las pensiones a futuro a través del factor de sostenibilidad. Estas medidas suponían la ruptura de nuestro sistema de pensiones de reparto, que perdía así sus señas de identidad y nos condenaba a unas pensiones cada vez más exiguas.\n\n**Desde junio de 2018, el PSOE se comprometió a revertir los recortes del Partido Popular y a recuperar esas señas de identidad del sistema público de pensiones, devolviendo la suficiencia económica a los y las pensionistas. Hoy podemos decir con orgullo que hemos cumplido con ese compromiso.**\n\nRetomando la senda del diálogo sobre el que se fraguó la reforma de 2011, hemos realizado una reforma del sistema de pensiones enmarcada en las recomendaciones del Pacto de Toledo, y tras de un intenso y fructífero proceso de interlocución con las organizaciones sindicales y empresariales. Porque **las pensiones para las y los socialistas son un derecho** que entendemos como un **asunto de Estado, y por ello consideramos necesario legitimar las reformas en este ámbito mediante el consenso social derivado de esa mesa tripartita de negociación.**"
+   },
+   {
+    "id": "psoe-0950",
+    "partido": "psoe",
+    "titular": "Balance: revalorización de pensiones del 8,5 % en 2023 y subida de mínimas",
+    "marca_actual": [],
+    "texto": "El consenso que ha avalado las reformas emprendidas ha permitido garantizar en todo momento una **paz social** que contrasta con la situación que vivió España con la reforma del PP de 2013, o con la que ha conocido Francia recientemente. Y, además, se ha enmarcado dentro del Plan de Recuperación, Transformación y Resiliencia como una de las principales reformas estructurales que sirve para garantizar la pervivencia del sistema en los próximos treinta años.\n\nComo primer gran hito, se ha recuperado el derecho a la revalorización de las pensiones para garantizar el mantenimiento de su poder adquisitivo. Se ofrece así certidumbre al colectivo de pensionistas en un contexto extraordinariamente complicado, pese al cual la revalorización en 2023 ha supuesto una subida del 8,5%.\n\nTambién hemos cumplido con nuestro compromiso de **dignificar las pensiones más bajas,** y por ello hemos establecido una senda de subida para las pensiones mínimas y no contributivas por encima de la revalorización de las pensiones contributivas, con la intención de evitar así situaciones de exclusión social derivadas de la falta de recursos en la tercera edad."
+   },
+   {
+    "id": "psoe-0951",
+    "partido": "psoe",
+    "titular": "Balance: complemento de brecha de género y refuerzo de ingresos del sistema",
+    "marca_actual": [],
+    "texto": "Además, se trata de una medida que tiene un gran impacto en la **reducción de la brecha de género,** dado que las mujeres cobran pensiones más bajas. En esta misma línea, hemos creado el complemento económico de brecha de género, y hemos aplicado medidas que permiten reducir el impacto de las lagunas de cotización de la vida laboral, un fenómeno feminizado por causa de la maternidad.\n\nTodo ello se hace dentro del marco de una estrategia integral con la que **equilibrar las cuentas de la seguridad social por la vía de los ingresos, terminando con la insolvencia heredada** y fortaleciendo la estructura de ingresos del sistema.\n\nPor otro lado, la reforma introduce importantes elementos redistributivos. Sabemos que la reducción de la desigualdad es el fundamental para lograr el bienestar social, y por ello nuestra reforma tiene la **solidaridad como principio motor.**\n\nEl socialismo propone el diálogo y el acuerdo como forma de legitimación, y es por ese planteamiento que aprueba sus reformas reforzando, no recortando.\n\n**Gracias al gobierno socialista de Pedro Sánchez, el sistema de pensiones es hoy más sostenible, digno, garantista, igualitario e inclusivo. Y se puede comprobar objetivamente que los resultados refuerzan ya la orientación de las reformas realizadas.**"
+   },
+   {
+    "id": "psoe-0952",
+    "partido": "psoe",
+    "titular": "Balance: las reformas de pensiones se aprobaron con la oposición del PP",
+    "marca_actual": [],
+    "texto": "Es importante resaltar que estas reformas se han implementado con la oposición frontal del PP, siendo la voluntad transformadora y progresista del PSOE la que ha **devuelto a las y los pensionistas los derechos arrebatados por la derecha**:"
+   },
+   {
+    "id": "psoe-0953",
+    "partido": "psoe",
+    "titular": "Balance: eliminado el factor de sostenibilidad que reducía las pensiones futuras",
+    "marca_actual": [],
+    "texto": "- **Los futuros pensionistas**, especialmente las y los más jóvenes, son quienes más beneficiados de la eliminación del factor de sostenibilidad que cercenaba su derecho a una pensión digna (con la reforma del PP, los jóvenes habrían perdido de media 300 euros mensuales en su pensión futura)."
+   },
+   {
+    "id": "psoe-0954",
+    "partido": "psoe",
+    "titular": "Balance: 10 millones de pensionistas recuperan el mantenimiento de su poder adquisitivo",
+    "marca_actual": [],
+    "texto": "- **Más de 10 millones de pensionistas actuales** han recuperado el derecho al mantenimiento del poder adquisitivo de sus pensiones.\n - De este modo, una persona pensionista que cobraba 1090€ cuando llegamos al gobierno cobra hoy en día 1367€, en lugar de los 1104€ que cobraría de haberse mantenido la reforma del PP. **La diferencia son 3.681€ anuales**.\n - De esos más de 10 millones de pensionistas, **2,5 millones se beneficiarán de la dignificación de las pensiones mínimas, y otro medio millón de la subida de las pensiones no contributivas**."
+   },
+   {
+    "id": "psoe-0955",
+    "partido": "psoe",
+    "titular": "Balance: mejora de prestaciones con igualdad, compromiso intergeneracional y solidaridad",
+    "marca_actual": [],
+    "texto": "- **Hemos ampliado derechos y mejorado todas las prestaciones de la Seguridad Social** de acuerdo con tres ejes de actuación.\n - **Igualdad entre mujeres y hombres**. Por vez primera, se hace explícito el objetivo de reducción de la brecha de género en el sistema de pensiones. Ello se traduce, más allá de las actuaciones para la eliminación de la brecha salarial, en la adopción de medidas dirigidas específicamente a corregir la injusta desigualdad existente entre las pensiones de las mujeres frente a las de los hombres.\n - **Compromiso intergeneracional**. Algunas de las medidas adoptadas están dirigidas a los más jóvenes: de forma destacada, la derogación del factor de sostenibilidad —el instrumento diseñado por el PP para reducir automáticamente la cuantía de las pensiones— y su sustitución por el mecanismo de equidad intergeneracional.\n - **Solidaridad y redistribución**: La capacidad financiera de nuestro sistema de Seguridad Social se ha reforzado significativamente a través de medidas que piden un esfuerzo adicional, pero asequible, a quienes tienen una mayor capacidad adquisitiva."
+   },
+   {
+    "id": "psoe-0956",
+    "partido": "psoe",
+    "titular": "Balance: reducción del déficit de la Seguridad Social heredado, del 1,6 %",
+    "marca_actual": [],
+    "texto": "**Hemos garantizado el equilibrio de la seguridad social**. Después de heredar un déficit del 1,6% del gobierno de Rajoy, las medidas basadas en el aumento de ingresos y la asunción por parte del Estado de los gastos de naturaleza no contributiva han permitido una reducción rápida de ese déficit que, tal y como recoge el Plan de Estabilidad, se convertirá en equilibrio presupuestario en la próxima legislatura. Hemos logrado este resultado bajo situaciones extraordinarias como una pandemia o una guerra en Europa, y afrontando esas realidades mediante la protección social.\n\nHemos avanzado en la recuperación de la confianza en el sistema:"
+   },
+   {
+    "id": "psoe-0957",
+    "partido": "psoe",
+    "titular": "Recuperar el Fondo de Reserva, que alcanzará 130.000 millones de euros",
+    "marca_actual": [],
+    "texto": "- **Garantizando la sostenibilidad financiera**: al reforzar la estructura de ingresos del sistema que permitirá recuperar el Fondo de Reserva (la hucha de las pensiones,) que superará los 5.000 millones este año (la primera vez que aumenta desde 2011) y que, con la reforma aprobada, alcanzará 130 mil millones de euros cuando más se necesita para combatir el reto demográfico."
+   },
+   {
+    "id": "psoe-0958",
+    "partido": "psoe",
+    "titular": "Balance: revalorización blindada por ley y pensiones mínimas dignificadas",
+    "marca_actual": [],
+    "texto": "- **Garantizando la sostenibilidad social:** al blindar legalmente la revalorización de las pensiones para garantizar el mantenimiento del poder adquisitivo, y al dignificar las pensiones mínimas y no contributivas, preservando la suficiencia y adecuación de las pensiones que proclama nuestra Constitución."
+   },
+   {
+    "id": "psoe-0959",
+    "partido": "psoe",
+    "titular": "Balance: reformas de pensiones acordadas en el Pacto de Toledo y diálogo social",
+    "marca_actual": [],
+    "texto": "- **Garantizando la sostenibilidad política, mediante el fortalecimiento de la legitimación democrática de nuestro sistema de pensiones,** al hacer que las reformas aprobadas sean el resultado de intensos procesos de negociación y diálogo, desarrollados en dos planos:\n - **El político:** todas las recomendaciones del Pacto de Toledo han sido, total o parcialmente, atendidas.\n - **El social:** todas las reformas han sido discutidas y enriquecidas en el marco del diálogo social con las organizaciones sindicales y empresariales, siendo las más importantes el producto de grandes acuerdos tripartitos."
+   },
+   {
+    "id": "psoe-0960",
+    "partido": "psoe",
+    "titular": "El sistema público de pensiones ha transformado la vida tras la jubilación",
+    "marca_actual": [],
+    "texto": "Los segmentos superiores de la pirámide de población son probablemente los que han experimentado cambios más sustanciales en los últimos 40 años, suponiendo una auténtica transformación en su modo de vida.\n\nA un notable aumento de la esperanza de vida —6 años más que entonces— debemos añadir la mejora de la calidad de la misma a partir de los 65 años, todo un logro sin duda que hace que hoy disfrutemos de una jubilación más larga y más plena.\n\nSon las políticas emprendidas por los distintos gobiernos socialistas las que han hecho posible esa transformación, por su innegable contribución para la reducción de las desigualdades sociales, la mejora de las condiciones laborales y la creación y fortalecimiento de los pilares del Estado del bienestar Todas estas medidas han consolidado en poco tiempo en España un Estado Social y Democrático de Derecho sustentado sobre una gran clase media trabajadora.\n\nLa robustez y el alcance del sistema público de pensiones es la herramienta clave que ha hecho que la jubilación dejara de ser una etapa vital marcada por la carencia de autonomía, la inactividad, el sedentarismo y en muchos casos la dependencia de las hijas o hijos, para convertirse en un periodo vital caracterizado por una combinación de autonomía personal y tiempo libre para ser disfrutado en plenitud."
+   },
+   {
+    "id": "psoe-0961",
+    "partido": "psoe",
+    "titular": "Defensa del sistema público de pensiones basado en la solidaridad intergeneracional",
+    "marca_actual": [],
+    "texto": "**El sistema de pensiones se basa en la solidaridad intergeneracional**. Quienes cobrarán una pensión los próximos años ya han contribuido a la jubilación de las generaciones anteriores, por lo que el Estado tiene la obligación de proveerles una pensión digna. Debemos, por tanto, combatir el discurso neoliberal que pretende buscar un enfrentamiento generacional que allane el camino hacia el desmantelamiento del sistema.\n\nPor todo ello, **vamos a seguir reforzando la confianza en el sistema público de pensiones** desde mayor consenso social y político posible, y siguiendo los criterios de sostenibilidad del sistema y suficiencia económica de los y las pensionistas.\n\n**Para el PSOE, el sistema público de pensiones es un derecho esencial y sostenible, siendo imprescindible garantizar el poder adquisitivo de los y las pensionistas a largo plazo**. Esa es la única manera de dar cumplimiento al verdadero espíritu del artículo 50 de la Constitución, que obliga a los poderes públicos a garantizar unas pensiones “adecuadas y periódicamente actualizadas”.\n\nHay dos visiones enfrentadas sobre el modo en que se debe afrontar el reto planteado al sistema de pensiones por la realidad demográfica. Y la visión que se imponga va a impactar decisivamente en la configuración de la sociedad venidera."
+   },
+   {
+    "id": "psoe-0962",
+    "partido": "psoe",
+    "titular": "Modelo de pensiones basado en igualdad, solidaridad y redistribución frente a los recortes",
+    "marca_actual": [],
+    "texto": "Un planteamiento basado en los recortes y en la reducción del gasto aumentaría la desigualdad y la exclusión social, minaría la independencia y obstaculizaría la posibilidad de envejecimiento activo de la mayoría de las personas mayores, beneficiando solo a aquellas personas que más tienen.\n\nFrente a esta sociedad, desde el partido socialista proponemos un modelo distinto en el que las personas puedan desarrollar sus proyectos vitales contemplando la última etapa con confianza .Y, para lograrlo, **seguiremos utilizando fórmulas basadas en la igualdad, la solidaridad y la redistribución,** garantizando ingresos suficientes a quienes reciban una pensión, que permitan que las pensiones puedan desempeñar su papel esencial como herramienta de cohesión."
+   },
+   {
+    "id": "psoe-0963",
+    "partido": "psoe",
+    "titular": "Blindar en la Constitución la revalorización de las pensiones con el IPC",
+    "marca_actual": [],
+    "texto": "- Blindaremos el poder adquisitivo de las pensiones con un cambio constitucional **. Garantizaremos ante cualquier circunstancia el poder adquisitivo de todas las pensiones** con arreglo al IPC.\n - Hemos recuperado el derecho a la revalorización de las pensiones para asegurar el mantenimiento de su poder adquisitivo después de derogar el 0,25% del PP. Ahora se trata de ir un paso más allá y de llevarlo al texto constitucional, como manifestación de la trascendencia que tiene esta cuestión para la sociedad española."
+   },
+   {
+    "id": "psoe-0964",
+    "partido": "psoe",
+    "titular": "Seguir revalorizando las pensiones mínimas y no contributivas",
+    "marca_actual": [],
+    "texto": "- **Seguiremos revalorizando las pensiones mínimas y no contributivas** durante la próxima legislatura, para reforzar su efectividad en la reducción de la pobreza."
+   },
+   {
+    "id": "psoe-0965",
+    "partido": "psoe",
+    "titular": "Subir el complemento de brecha de género un 10 % adicional en 2026-2027",
+    "marca_actual": [],
+    "texto": "- **Seguiremos profundizando en la ambiciosa agenda de reducción de la brecha de género de las pensiones, con una subida del complemento contra la brecha de género del IPC +10% adicional en 2026-2027.**\n - En esta legislatura se ha puesto en marcha el complemento para la reducción de la brecha de género, así como la mejora de la cobertura de lagunas en las cotizaciones de las mujeres.\n - El incremento del 10% de la cuantía del complemento para la reducción de la brecha de género previsto para 2024-2025 se completará con otro 10% adicional durante el bienio 2026-2027."
+   },
+   {
+    "id": "psoe-0968",
+    "partido": "psoe",
+    "titular": "Reconocer un año de cotización por hijo a cada progenitor",
+    "marca_actual": [],
+    "texto": "- Por el **nacimiento o adopción de cada hijo reconoceremos a cada uno de los progenitores un periodo de cotización** de un año, que redundará en su futura pensión."
+   },
+   {
+    "id": "psoe-0969",
+    "partido": "psoe",
+    "titular": "Reformar las pensiones de orfandad y viudedad para mejorarlas",
+    "marca_actual": [],
+    "texto": "- Continuando con la **implementación plena de las recomendaciones del Pacto de Toledo,** vamos a reformar las pensiones de muerte y supervivencia con el objeto **dignificar las pensiones de orfandad y mejorar las pensiones de viudedad** de aquellas viudas en situación de vulnerabilidad."
+   },
+   {
+    "id": "psoe-0970",
+    "partido": "psoe",
+    "titular": "Reconocer un año cotizado por nacimiento o adopción a cada progenitor",
+    "marca_actual": [],
+    "texto": "- Reconoceremos un periodo de cotización de un año por el nacimiento o adopción de cada hijo a cada uno de los progenitores para su futura pensión."
+   },
+   {
+    "id": "psoe-0971",
+    "partido": "psoe",
+    "titular": "Dotar el Fondo de Reserva con más de 20.000 millones en 2027",
+    "marca_actual": [],
+    "texto": "- Completaremos el despliegue de las medidas de fortalecimiento de la estructura de ingresos adoptadas para garantizar la sostenibilidad del sistema a largo plazo. Ello incluye culminar el proceso que iniciamos en 2021 de **separación de fuentes de financiación** con la asunción por el Estado de todos los gastos impropios, de naturaleza no contributiva, así como el despliegue del mecanismo de equidad intergeneracional. **Rellenaremos la hucha de las pensiones. El Fondo de Reserva de la Seguridad Social estará dotado con más de 20.000 millones de euros en 2027.**"
+   },
+   {
+    "id": "psoe-0972",
+    "partido": "psoe",
+    "titular": "Recuperar el Fondo de Reserva con el mecanismo de equidad intergeneracional",
+    "marca_actual": [],
+    "texto": "- Recuperaremos la centralidad del **Fondo de Reserva de la seguridad social** con las contribuciones derivadas del mecanismo de equidad intergeneracional y los previsibles excedentes del sistema en los próximos años."
+   },
+   {
+    "id": "psoe-1076",
+    "partido": "psoe",
+    "titular": "Integrar las prestaciones no contributivas en torno al Ingreso Mínimo Vital",
+    "marca_actual": [],
+    "texto": "- **Culminaremos la integración de prestaciones no contributivas en torno al IMV.**\n - Mejoraremos la eficacia y la eficiencia de los recursos públicos dirigidos a las personas vulnerables y en riesgo de exclusión social, asegurando una cobertura de renta adecuada.\n - Articularemos un sistema más sencillo, incorporando prestaciones complementarias al IMV, con mejoras significativas en requisitos y cuantías, que, además, permitan atender circunstancias como la presencia de menores de edad, de personas con discapacidad o de personas en edad de jubilación.\n - Actuaremos en coherencia con el resto de los esquemas de protección del estado del bienestar, de tal manera que no se generen desincentivos en los ámbitos de la cotización y activación laboral, combinando así la eficacia y eficiencia de los sistemas de protección.\n - Este nuevo esquema y gestión integrada de prestaciones supone la consolidación del sistema no contributivo, asegurando continuidad en la cobertura de rentas de los hogares más vulnerables."
+   },
+   {
+    "id": "vox-0047",
+    "partido": "vox",
+    "titular": "Asegurar las pensiones desmontando el sistema autonómico y reduciendo el gasto político",
+    "marca_actual": [],
+    "texto": "42. A nuestros mayores se les ha chantajeado con sus pensiones, y se sigue haciendo, con fines partidistas mientras sentencian el futuro de nuestros hijos. La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico que asola nuestra nación.\n - Aseguraremos la sostenibilidad del sistema de pensiones desmontando el sistema autonómico, poniendo fin a las duplicidades administrativas, reduciendo el número de ministerios, consejerías, diputados y parlamentos y terminando con el despilfarro político."
+   },
+   {
+    "id": "sumar-0038",
+    "partido": "sumar",
+    "titular": "Favorecer el aumento del tamaño medio de las empresas con financiación y licitación pública",
+    "marca_actual": [],
+    "texto": "4. **Favoreceremos el aumento del tamaño medio de las empresas.** El crecimiento de las empresas medianas se encuentra muchas veces limitado por el excesivo poder de mercado de las grandes, lo que dificulta a las más pequeñas el acceso a redes más extensas y el aprovechamiento de sinergias. Por eso, hay que actuar con determinación para impulsar la competencia e introducir nuevos procedimientos que permitan a las pequeñas empresas acceder en mayor medida y en mejores condiciones a la licitación pública, por ejemplo incorporando cláusulas sociales que favorezcan a autónomos y pymes, o reduciendo la subcontratación a una parte residual de la licitación. También debe replantearse el papel de las sociedades de garantía recíproca para impulsar este crecimiento y crear un fondo de capitalización público orientado precisamente a tal objetivo, así como impulsar los servicios de apoyo a startups y scaleups."
+   },
+   {
+    "id": "sumar-0044",
+    "partido": "sumar",
+    "titular": "Actualizar las pensiones con el IPC y subir más las mínimas y no contributivas",
+    "marca_actual": [],
+    "texto": "3. **Garantía de la suficiencia de las pensiones y refuerzo del sistema público**. Durante esta legislatura se ha garantizado por ley, por fin, una reivindicación histórica: la actualización automática de las pensiones de acuerdo con el crecimiento del IPC para asegurar el poder adquisitivo de las mismas. Este compromiso se mantendrá de forma absoluta, pero además se subirán por encima del IPC las pensiones mínimas y las pensiones no contributivas, hasta que su cuantía alcance, al menos, el umbral de la pobreza. También se seguirá reforzando el sistema público de pensiones con más ingresos, derivados tanto de los nuevos mecanismos de financiación como del aumento de cotizantes y de mayores bases de cotización."
+   },
+   {
+    "id": "sumar-0135",
+    "partido": "sumar",
+    "titular": "Incentivar proyectos de economía social con menos trámites, financiación y ayudas específicas",
+    "marca_actual": [],
+    "texto": "46. **Incentivaremos la promoción de proyectos empresariales de economía social,** simplificando los trámites administrativos; eliminando trabas disuasorias a proyectos empresariales colectivos; forjando alianzas que garanticen el acceso a financiación privada (a través de finanzas éticas) y pública (mediante mecanismos de crédito e inversión estatales); desarrollando una legislación fiscal que tenga en cuenta el valor económico de la aportación social de estas empresas; consolidando y optimizando mecanismos como la capitalización del desempleo; con ayudas específicas para las personas más jóvenes y para las mujeres; con recursos económicos focalizados en sectores emergentes como las energías renovables, la innovación tecnológica o la regeneración económica y social de entornos rurales y urbanos."
+   },
+   {
+    "id": "sumar-0163",
+    "partido": "sumar",
+    "titular": "Reformar la Constitución para blindar los derechos sociales y la Seguridad Social",
+    "marca_actual": [],
+    "texto": "74. **Impulsaremos una reforma constitucional que garantice sólidamente los derechos sociales y, en concreto, que blinde el derecho a la Seguridad Social.** El sistema de la Seguridad Social es el núcleo esencial de lo que, de un modo amplio, se denomina protección social. El texto constitucional explicitará que el sistema de la Seguridad Social es una función del Estado de la que está excluida toda operación de lucro privado, así como que el sistema está basado en el principio solidario que impone un mecanismo financiero de reparto, una caja única, la consideración conjunta de las contingencias y la redistribución de rentas de los que más a los que menos tienen. En tanto esa reforma constitucional no se produzca, estas garantías vendrán de la mano de leyes ordinarias."
+   },
+   {
+    "id": "sumar-0164",
+    "partido": "sumar",
+    "titular": "Revalorizar por ley las prestaciones, como mínimo, con la subida del IPC",
+    "marca_actual": [],
+    "texto": "75. **Aseguraremos que la suficiencia de las prestaciones, inseparable de la revalorización de las prestaciones,** se siga haciendo mediante ley, de acuerdo, como mínimo, con la subida del IPC para asegurar su poder adquisitivo."
+   },
+   {
+    "id": "sumar-0165",
+    "partido": "sumar",
+    "titular": "Reconocer viudedad y orfandad según los lazos reales de convivencia y afecto",
+    "marca_actual": [],
+    "texto": "76. **Protección de la familia en situaciones de viudedad, orfandad, etcétera se lleve a cabo exclusivamente en consideración a los lazos reales de convivencia y afecto** que puedan ser acreditados por cualquier medio de prueba válido en derecho y no solo a través de actos registrados oficialmente. La perspectiva de género se incorporará de manera efectiva en el ordenamiento de la Seguridad Social."
+   },
+   {
+    "id": "sumar-0166",
+    "partido": "sumar",
+    "titular": "Garantizar la Seguridad Social a todos los residentes, también a trabajadores en situación irregular",
+    "marca_actual": [],
+    "texto": "77. **Garantizaremos que todas las personas residentes en España tengan derecho a la protección por la Seguridad Social,** incluidas las personas residentes en situación de irregularidad desde el momento en que presten trabajo por cuenta ajena: si tienen derecho al salario, también han de tenerlo a la Seguridad Social. Asimismo, mejoraremos las fuentes de financiación del sistema para evitar que el equilibrio financiero se busque a través del recorte de las prestaciones."
+   },
+   {
+    "id": "sumar-0494",
+    "partido": "sumar",
+    "titular": "Complementar las pensiones más bajas y ayudar a adaptar las viviendas",
+    "marca_actual": [],
+    "texto": "1. **Seguridad económica de las personas mayores.** Vamos a asegurar que los ingresos mínimos de las personas mayores sean suficientes para un buen envejecimiento, complementando las pensiones más bajas y en especial las no contributivas para asegurar que no condenan a nadie a la vulnerabilidad social. También se establecerán ayudas económicas para la adaptación de la vivienda con el fin de mejorar la autonomía y la accesibilidad, previniendo accidentes y caídas y facilitando la movilidad, para mantener el confort térmico en el hogar y para desarrollar actividades de ocio cultural y de ejercicio físico."
+   },
+   {
+    "id": "sumar-0541",
+    "partido": "sumar",
+    "titular": "Reforzar el complemento de brecha de género y subir las pensiones mínimas",
+    "marca_actual": [],
+    "texto": "2. **Reducir la brecha de género en las pensiones.** La vinculación de las mujeres a un trabajo estable y de calidad es esencial para reducir la brecha salarial, así como la consiguiente brecha de las pensiones que de ella se deriva y que tiene incidencia directa en los mayores niveles de pobreza de las mujeres mayores. Se hace necesario seguir apostando por reforzar el complemento de las pensiones para la reducción de la brecha de género, con el que se persigue reparar el perjuicio que han sufrido a lo largo de su carrera profesional las mujeres por asumir un papel principal en los cuidados.\n Es necesario plantear un aumento de la cuantía actual de las pensiones mínimas, tanto de las contributivas como de las no contributivas. Igualmente, las pensiones de viudedad deben incrementarse para aquellas mujeres que no poseen cotizaciones propias y cuya única fuente de ingresos es, por lo tanto, la que perciben en caso de viudedad."
+   },
+   {
+    "id": "sumar-0890",
+    "partido": "sumar",
+    "titular": "Regular las profesiones del deporte y apoyar la inserción laboral de deportistas",
+    "marca_actual": [],
+    "texto": "10. **Garantizar la adecuada regulación profesional y las salidas laborales de deportistas de alto rendimiento en España**\n - Contribuir al desarrollo de una legislación estatal de regulación profesional.\n - Aplicar un sistema de inspección del personal contratado en las tareas profesionales de la actividad física y deportiva para evitar el intrusismo y garantizar la salud pública.\n - Diseñar planes de empleo deportivo para promover la diversificación profesional y la incorporación de profesionales del sector mediante conciertos en los servicios de empleo, empresas, organizaciones no gubernamentales, federaciones, ayuntamientos, etcétera.\n - Promover mejoras en las herramientas de apoyo a la inserción laboral de las y los deportistas de alto rendimiento tras la finalización de sus etapas deportivas y establecer un convenio especial con la Seguridad Social para la cotización, con efecto retroactivo, de los años de dedicación como Deportistas de Alto Nivel (DAN) mientras se disfrutaba de becas oficiales.\n - Articular servicios de atención y cuidado de la salud mental para deportistas de alto nivel y alto rendimiento tanto en activo como retirados de la actividad deportiva y que incorporen planes de intervención y preparación (a corto, medio y largo plazo) de la transición tras retirarse de la vida deportiva activa."
+   },
+   {
+    "id": "erc-0006",
+    "partido": "erc",
+    "titular": "Balance de avances sociales y coalición con EH-Bildu al Senado",
+    "marca_actual": [],
+    "texto": "Però també hem defensat Catalunya i la seva gent blindant l’ús del català a l’escola, empenyent el govern espanyol a limitar els preus dels lloguers per fer front a l’emergència habitacional. Hem defensat Catalunya i els catalans i les catalanes defensant i augmentant les pensions públiques i oposant-nos a obrir la porta al negoci de la banca amb els plans de pensions privats. Hem buscat la màxima utilitat a la ciutadania, i hem negociat per augmentar el Salari Mínim Interprofessional en un moment de complexitat per a moltes famílies que, a causa de la inflació, han vist reduir-se el seu poder adquisitiu. Hem defensat Catalunya apostant per l’avenç nacional i l’avenç social, donant suport a les lleis que han blindat i han garantit nous drets a les dones i al col·lectiu LGTBIQ+, com la Llei Trans.\n\nI tot això, en aliança estratègica amb l’independentisme d’esquerres basc, amb qui compartim no només una història de lluita conjunta pel nostre dret a ser i existir, sinó un futur de construcció de les pròpies repúbliques que responguin als anhels i reptes de les societats catalana i basca. Un futur just i lliure. Aquest 23-J, fem un pas més i ens presentem en coalició amb EH-Bildu al Senat."
+   },
+   {
+    "id": "erc-0120",
+    "partido": "erc",
+    "titular": "Incorporar a la Seguridad Social las cuotas cotizadas en mutualidades alternativas",
+    "marca_actual": [],
+    "texto": "- Promoure la legislació per a la incorporació al règim general de pensions de la seguretat social de les quotes cotitzades pels membres dels col·legis professionals a les mutualitats alternatives."
+   },
+   {
+    "id": "erc-0377",
+    "partido": "erc",
+    "titular": "Equiparar el acceso de las parejas estables a la pensión de viudedad",
+    "marca_actual": [],
+    "texto": "- Equiparació de drets en l'accés de les parelles estables a la pensió de viduïtat, mitjançant la modificació de la Llei General de Seguretat Social. Cal garantir que les parelles estables, que ho són d'acord amb el Codi Civil de Catalunya tot i no estar inscrites a cap registre, puguin accedir-hi en igualtat de condicions respecte els matrimonis i les parelles de fet registrades."
+   },
+   {
+    "id": "erc-0428",
+    "partido": "erc",
+    "titular": "Traspasar la gestión íntegra del Ingreso Mínimo Vital y prestaciones no contributivas",
+    "marca_actual": [],
+    "texto": "- Fer efectiu el traspàs de la gestió íntegra de l’Ingrés Mínim Vital a favor de Catalunya , el País Valencià i Illes Balears, així com la resta de prestacions no contributives de l’Estat realitzant, si s’escau, les modificacions legislatives oportunes i la formalització dels corresponents Convenis entre les dues Administracions. L’objectiu és millorar l’eficiència de cara a les persones de la gestió d’aquestes prestacions."
+   },
+   {
+    "id": "erc-0494",
+    "partido": "erc",
+    "titular": "Crear un régimen especial o reducir cuotas para técnicos de entidades deportivas",
+    "marca_actual": [],
+    "texto": "- Crear un règim especial a la seguretat social o una reducció de quotes de la seguretat social per al personal tècnic vinculat laboralment a les entitats esportives."
+   },
+   {
+    "id": "erc-0712",
+    "partido": "erc",
+    "titular": "Un acceso a la jubilación más real y justo",
+    "marca_actual": [],
+    "texto": "7. **Un accés a la jubilació més real i just**, amb uns requisits que s’ajustin a totes les etapes d’una persona en el decurs de la seva vida laboral i amb el manteniment de l’aportació de la cotització dels treballadors per garantir i millorar l’actual nivell retributiu de les pensions."
+   },
+   {
+    "id": "erc-0729",
+    "partido": "erc",
+    "titular": "Equiparar el acceso de autónomos mayores de 52 años a pensión no contributiva",
+    "marca_actual": [],
+    "texto": "- Equiparació de drets entre treballadors assalariats i treballadors autònoms a en les condicions d’accés a la pensió no contributiva per persones més grans de 52 anys."
+   },
+   {
+    "id": "erc-0736",
+    "partido": "erc",
+    "titular": "Equiparar la cobertura de lagunas de cotización de autónomos y asalariados",
+    "marca_actual": [],
+    "texto": "- Equiparació de drets entre treballadors assalariats i treballadors autònoms a efectes de cobertura de llacunes de cotització per períodes en què no s’han pogut prestar serveis."
+   },
+   {
+    "id": "erc-0753",
+    "partido": "erc",
+    "titular": "El sistema público de pensiones como conquista solidaria de la clase trabajadora",
+    "marca_actual": [],
+    "texto": "El sistema públic de pensions és una conquesta de la classe treballadora que, des dels valors de la solidaritat, ha aconseguit aquesta mesura de garantia de les condicions materials de vida de les persones treballadores en els moments en què no poden cobrir les seves necessitats per mitjà de la percepció d’un salari.\n\nEls sistemes de pensions de repartiment, com és el cas de l’espanyol, funcionen a partir de les aportacions que mensualment fan les persones treballadores. Les aportacions s’ingressen a la caixa única de la Seguretat Social, des d’on s’afronten els pagaments de les prestacions contributives de jubilació, d’incapacitat, etc. Amb l’esforç dels qui treballen avui, s’abonen les pensions dels qui les cobren en aquest mateix moment. Així, es crea un sistema de solidaritat de classe i intergeneracional. En aquest tipus de sistemes, hi ha una relació directa entre la sostenibilitat de les pensions i la salut del mercat de treball. A més treball, i a més treball de qualitat, més resistència del sistema."
+   },
+   {
+    "id": "erc-0754",
+    "partido": "erc",
+    "titular": "Denuncia: 103.000 millones de gastos asumidos indebidamente por la Seguridad Social",
+    "marca_actual": [],
+    "texto": "Avui, la realitat estadística ens demostra que, atenent als ingressos per via de cotitzacions a la Seguretat Social i a les despeses en forma de prestacions contributives, malgrat la magra situació del mercat laboral espanyol, la sostenibilitat del sistema públic de pensions és ferma i robusta. De fet, la única cosa que ha posat en perill aquest balanç positiu han estat les il·legítimes i il·legals gestions dels diferents governs del Partit Popular i del Partit Socialista, que han emprat els diners de la caixa de la Seguretat Social per finançar polítiques públiques que haurien d’haver-se afrontat des de les arques de l’estat. En aquest sentit, el passat any 2022, el Tribunal de Cuentas va acreditar una primera quantitat de 103.000 milions d’euros que van ser indegudament assumits per part de la Seguretat Social entre 1989 i 2018.\n\nDesemmascarar aquesta gestió fraudulenta ha estat una de les tasques que ha liderat Esquerra Republicana al Congrés de Diputats conjuntament amb els diferents moviments de pensionistes. Fruit d’aquesta reivindicació, per primera vegada, la Comisión de Seguimiento y Evaluación de los Acuerdos del Pacto de Toledo va començar a reconèixer les irregularitats sota l’eufemisme de “gastos impropios” i va establir com a objectiu assolir la “separación de fuentes”."
+   },
+   {
+    "id": "erc-0755",
+    "partido": "erc",
+    "titular": "Cuantificar el saqueo de la Seguridad Social para mejorar pensiones y jubilación",
+    "marca_actual": [],
+    "texto": "Així doncs, resulta imprescindible aprofundir i quantificar la totalitat del saqueig a la caixa de la seguretat social. Conèixer aquell import té una triple utilitat: 1. Acreditar que ha estat la classe treballadora qui ha finançat doblement la construcció de l’estat del benestar durant les darreres dècades; 2. Demostrar la solvència del sistema de pensions i deixar en evidència els discursos interessats de la dreta que tenen com a objectiu privatitzar el sistema; i 3. Garantir la conquesta de drets socials i la millora de les condicions de les persones treballadores en situació de jubilació en forma d’increments de pensions i rebaixa de l’edat de jubilació."
+   },
+   {
+    "id": "erc-0756",
+    "partido": "erc",
+    "titular": "Un sistema de pensiones de reparto sostenible, contributivo y universal",
+    "marca_actual": [],
+    "texto": "La República Catalana ha de tenir un sistema de pensions de repartiment sostenible, que ha de pivotar sobre dues potes: contributiva i universal. La contributiva ha de ser sostenible per si mateixa a partir de les aportacions dels treballadors, sense que el seu finançament pugui restar afectat pel vessant universal o no contributiu. Aquest sistema contributiu, públic i de repartiment, ha de permetre pensions justes a les persones, i ha d’estar en relació amb la cotització al llarg de tota la vida laboral, però, alhora, ha de tenir uns mínims que garanteixin un nivell d’ingressos adequat.\n\nEl vessant universal, o no contributiu, ha de permetre a les persones un nivell de terra social que els permeti una vida digna quan no puguin acreditar cotitzacions, i ha d’estar vinculat, d’una banda, a les situacions de necessitat equiparables a les situacions de prestacions contributives (jubilació, viduïtat, incapacitat permanent, etc.), però també, d’altra banda, al sistema de garantia d’ingressos de rendes garantides o de ciutadania que es puguin establir, i ha de ser finançada per les aportacions dels pressupostos públics, no per les aportacions dels treballadors en actiu."
+   },
+   {
+    "id": "erc-0758",
+    "partido": "erc",
+    "titular": "Elegir los 15 mejores años de cotización para calcular la pensión",
+    "marca_actual": [],
+    "texto": "- Capacitat d’elecció dels 15 millors anys d’entre tota la carrera de cotització a efectes de còmput de la pensió de jubilació."
+   },
+   {
+    "id": "erc-0759",
+    "partido": "erc",
+    "titular": "Auditar las cuentas de la Seguridad Social y las partidas ajenas a ella",
+    "marca_actual": [],
+    "texto": "- Realitzar una auditoria als comptes de la Seguretat Social en els termes de la Disposició Addicional sisena de la Llei 21/2021, de 28 de desembre, per desemmascarar el saqueig de la Seguretat Social a través de totes les partides destinades a finalitats alienes als objectius de la Seguretat social."
+   },
+   {
+    "id": "erc-0762",
+    "partido": "erc",
+    "titular": "Compensar y devolver a la Seguridad Social las cantidades destinadas a gastos impropios",
+    "marca_actual": [],
+    "texto": "- Establir un pla de compensació i retorn de les quantitats sostretes de la caixa de la Seguretat Social per mitjà de despeses impròpies."
+   },
+   {
+    "id": "erc-0763",
+    "partido": "erc",
+    "titular": "Incrementar las pensiones mínimas y revalorizarlas según el Salario Mínimo Interprofesional",
+    "marca_actual": [],
+    "texto": "- Incrementar les pensions mínimes i establir revalortizacions automàtiques ancorant-les a l’evolució del Salari Mínim Interprofessional donant compliment a les exigències de la Carta Social Europea."
+   },
+   {
+    "id": "erc-0764",
+    "partido": "erc",
+    "titular": "Garantizar la cotización del 100 % en reducciones y excedencias por cuidado de hijos",
+    "marca_actual": [],
+    "texto": "- Garantir la cotització corresponent al 100% de la jornada a tots els efectes i sense límit temporal en aquells casos de reducció de jornada, interrupció en la prestació de serveis o excedència amb la finalitat de tenir cura de fills a càrrec."
+   },
+   {
+    "id": "erc-0765",
+    "partido": "erc",
+    "titular": "Garantizar la cotización del 100 % por riesgo en el embarazo o la lactancia",
+    "marca_actual": [],
+    "texto": "- Garantir la cotització corresponent al 100% de la jornada a tots els efectes i sense límit temporal en situacions de risc durant l’embaràs o la lactància natural."
+   },
+   {
+    "id": "erc-0766",
+    "partido": "erc",
+    "titular": "Incrementar el complemento contra la brecha de género en las pensiones",
+    "marca_actual": [],
+    "texto": "- Incrementar el complement contra la bretxa de gènere en les pensions per acabar amb la discriminació masclista del mercat de treball que es veu reproduïda i amplificada en forma de discriminació en la percepció de prestacions públiques."
+   },
+   {
+    "id": "erc-0767",
+    "partido": "erc",
+    "titular": "Cubrir hasta 84 mensualidades de lagunas de cotización contra la brecha de género",
+    "marca_actual": [],
+    "texto": "- Millorar el mecanisme de cobertura de llacunes de cotització complementant fins a 84 mensualitats per import de la cotització mitjana de la persona treballadora per tal de lluitar contra la bretxa de gènere en les pensions."
+   },
+   {
+    "id": "junts-0245",
+    "partido": "junts",
+    "titular": "Usar la política fiscal como estímulo de la competitividad y la sostenibilidad",
+    "marca_actual": [],
+    "texto": "- La política fiscal ha de ser un instrument important d’estímul per facilitar la competitivitat. Per exemple, des del 2013 hi ha vint-i-cinc estats de la UE que han ampliat els seus incentius a l’R+D+I. Un instrument que incorpori criteris mediambientals i de sostenibilitat, avui molt poc desenvolupats a la nostra fiscalitat. La fiscalitat mediambiental ha de promoure l’energia neta i la reducció d’emissions. Caldrà adequar aquesta fiscalitat de la mà de les reformes previstes a la UE, que han de servir per moderar la fiscalitat sobre el treball. També ha de ser un instrument que faci créixer la inversió i la capitalització de les petites i mitjanes empreses —cal reduir el tractament favorable a l’endeutament versus els fons propis a les empreses—; que permeti incrementar els recursos en mans de les famílies, especialment les rendes del treball, facilitant la recuperació de la demanda interna; que gravi més el capital improductiu i menys el capital productiu, i que fomenti la inversió estrangera i no suposi un fet diferencial negatiu en vers altres comunitats autònomes."
+   },
+   {
+    "id": "junts-0289",
+    "partido": "junts",
+    "titular": "Regular la «mochila austriaca» y un nuevo sistema de indemnizaciones por despido",
+    "marca_actual": [],
+    "texto": "- Per crear més ocupació estable, proposem articular l’anomenada «motxilla austríaca», regulant:\n - La constitució d’un fons de capitalització per als treballadors que estigui nodrit d’aportacions empresarials mensuals en funció del salari; que el treballador podria fer efectiu en els supòsits d'acomiadament, de canvi d’empresa o de jubilació.\n - Un nou sistema d’indemnitzacions per acomiadament que faci més costoses les extincions a curt termini."
+   },
+   {
+    "id": "junts-0491",
+    "partido": "junts",
+    "titular": "Transferir el 100 % de los gastos de gestión de las prestaciones delegadas",
+    "marca_actual": [],
+    "texto": "- L’Estat ha de transferir el 100 % del finançament de les despeses de gestió d’aquelles prestacions que l’Estat ha delegat a la Generalitat (com ara les dues modalitats de pensió no contributiva)."
+   },
+   {
+    "id": "junts-0545",
+    "partido": "junts",
+    "titular": "Compromiso con el poder adquisitivo de las pensiones y la viabilidad del sistema",
+    "marca_actual": [],
+    "texto": "El compromís de mantenir el poder adquisitiu de les pensions i de garantir la viabilitat del sistema de pensions per poder assegurar el pagament de les futures pensions, constitueix un dels eixos bàsics del nostre estat del benestar i de la nostra força política.\n\nLes pensions no poden modificar-se de manera conjuntural, depenent de quina força política governi, sinó que requereixen amplis acords polítics i amb els agents socials i una visió intergeneracional, és a dir, amb compromisos de curt, mitjà i llarg termini i una voluntat de generar un sistema de pensions sostenible en el temps i d’adequar i de modular el sistema en funció de les vicissituds que sorgeixen en el temps.\n\nEn el cas de Catalunya, la relació d’ingressos i despeses de la Seguretat Social catalana, tradicionalment, ha mostrat un balanç millor que el de l’Estat espanyol en conjunt; i, per tant, si Catalunya esdevé un estat, tindrà la capacitat de garantir i millorar les pensions dels catalans i de generar un flux de tresoreria positiu, fet que serà la millor garantia per establir la seva sostenibilitat en el si de la integració europea.\n\nEn aquest sentit:"
+   },
+   {
+    "id": "junts-0546",
+    "partido": "junts",
+    "titular": "Decidir la política de pensiones en la concertación social y el consenso político",
+    "marca_actual": [],
+    "texto": "- La política sobre pensions de la Seguretat Social, sigui a Catalunya o sigui en el context de l’Estat, s’ha de dur a terme en el marc de la concertació social, amb les organitzacions sindicals i empresarials, i en el marc del diàleg i el consens polític."
+   },
+   {
+    "id": "junts-0547",
+    "partido": "junts",
+    "titular": "Continuar la revalorización de las pensiones para mantener su poder adquisitivo",
+    "marca_actual": [],
+    "texto": "- Vam contribuir a fer possible l’augment i la revalorització de les pensions com a nou marc normatiu en diferents reformes durant aquesta legislatura per mantenir el seu poder adquisitiu; i continuarem sent propositius perquè aquesta revalorització es pugui continuar donant els anys vinents."
+   },
+   {
+    "id": "junts-0548",
+    "partido": "junts",
+    "titular": "Mejorar gradualmente las pensiones mínimas, de orfandad y de viudedad",
+    "marca_actual": [],
+    "texto": "- A més, aquest increment ha de ser compatible amb una millora gradual de les pensions mínimes, de les d’orfenesa i de les de viduïtat, per tal d’intentar reduir els efectes de la bretxa entre pensions contributives i no contributives."
+   },
+   {
+    "id": "junts-0549",
+    "partido": "junts",
+    "titular": "Mejorar hasta el 75 % las bases reguladoras de las pensiones no contributivas",
+    "marca_actual": [],
+    "texto": "- Continuarem millorant les bases reguladores de les pensions no contributives fins al 75 % per rendes baixes i millorarem la fiscalitat de les pensions que es compatibilitzen amb rendes procedents del treball."
+   },
+   {
+    "id": "junts-0550",
+    "partido": "junts",
+    "titular": "Incorporar el coste de la vida por territorio al cálculo de las prestaciones",
+    "marca_actual": [],
+    "texto": "- S’ha d’introduir un mecanisme que incorpori la variable «cost de la vida» a l’hora de calcular els imports de les prestacions i poder individualitzar per territori quan aquest cost de vida sigui indicatiu. Ho hem proposat aquesta passada legislatura i ho continuarem posant sobre la taula."
+   },
+   {
+    "id": "junts-0551",
+    "partido": "junts",
+    "titular": "Eliminar los déficits anuales de la Seguridad Social separando fuentes de financiación",
+    "marca_actual": [],
+    "texto": "- Per assegurar el sistema de les pensions, en la legislatura vinent, urgeix eliminar els dèficits anuals que avui registra la Seguretat Social. Continuar avançant en la separació de les fonts de finançament de la Seguretat Social és una de les vies per reduir aquest dèficit."
+   },
+   {
+    "id": "junts-0552",
+    "partido": "junts",
+    "titular": "Incluir la natalidad y la inmigración como factores de sostenibilidad de las pensiones",
+    "marca_actual": [],
+    "texto": "- Així mateix, propugnem incloure les polítiques de natalitat i immigració com a factors de sostenibilitat del sistema."
+   },
+   {
+    "id": "junts-0553",
+    "partido": "junts",
+    "titular": "Vincular cualquier retraso de la edad de jubilación a la esperanza de vida",
+    "marca_actual": [],
+    "texto": "- L’estabilitat del sistema també requereix la introducció d’un factor de sostenibilitat que vinculi qualsevol retard en l’edat legal de jubilació a l’augment de l’esperança de vida."
+   },
+   {
+    "id": "junts-0554",
+    "partido": "junts",
+    "titular": "Garantizar a todos los trabajadores una pensión complementaria acordada en la negociación colectiva",
+    "marca_actual": [],
+    "texto": "- Cal garantir el dret de tots els treballadors a una pensió complementària de capitalització que hagi estat acordada en el si de la negociació col·lectiva i amb una regulació que la incentivi, que no depengui del sector en què desenvolupi la seva activitat."
+   },
+   {
+    "id": "junts-0555",
+    "partido": "junts",
+    "titular": "Preservar las competencias catalanas en planes de pensiones y extenderlos a pymes y autónomos",
+    "marca_actual": [],
+    "texto": "- Preservar les competències en matèria de fons i plans de pensions de Catalunya, fent que aquests instruments de plans de pensions complementàries siguin capil·lars als treballadors de tot el teixit productiu i no es quedi en un instrument en l’àmbit de les grans empreses, per la qual cosa se n’hauria de fomentar la utilització en micro, petites i mitjanes empreses, així com en l’àmbit dels autònoms."
+   },
+   {
+    "id": "junts-0556",
+    "partido": "junts",
+    "titular": "Garantizar a asalariados y autónomos una pensión complementaria de capitalización",
+    "marca_actual": [],
+    "texto": "- Cal garantir el dret de tots els treballadors assalariats i autònoms a una pensió complementària de capitalització que hagi estat acordada en el si de la negociació col·lectiva i amb una regulació que la incentivi, independentment del sector de treball en el qual estigui circumscrit."
+   },
+   {
+    "id": "junts-0557",
+    "partido": "junts",
+    "titular": "Dar más transparencia e información sobre pensiones, cotizaciones y previsión complementaria",
+    "marca_actual": [],
+    "texto": "- El sistema de la Seguretat Social ha de ser més transparent pels treballadors i beneficiaris, ha de donar més i millor informació sobre pensions presents i futures, sobre les cotitzacions empresarials i sobre els productes complementaris de previsió social del sector privat."
+   },
+   {
+    "id": "junts-0558",
+    "partido": "junts",
+    "titular": "Aproximar la rebaja fiscal en el IRPF de autónomos y asalariados",
+    "marca_actual": [],
+    "texto": "- Reforçar l’equitat entre els treballadors autònoms i els treballadors assalariats pel que fa a la rebaixa fiscal a l’IRPF, per tal que s’aproximin a una paritat de drets i beneficis i es generin millores i bonificacions fiscals a les aportacions a les capitalitzacions futures."
+   },
+   {
+    "id": "junts-0559",
+    "partido": "junts",
+    "titular": "Avanzar en la convergencia entre el SMI y la pensión mínima contributiva",
+    "marca_actual": [],
+    "texto": "- Cal avançar en una convergència entre l’SMI vigent i la pensió mínima contributiva; cal entendre que la pensió és el salari de les persones jubilades."
+   },
+   {
+    "id": "junts-0567",
+    "partido": "junts",
+    "titular": "Elevar las pensiones no contributivas por discapacidad al menos hasta el IPREM",
+    "marca_actual": [],
+    "texto": "- Elevar la quantia de les pensions no contributives per discapacitat a fi que s’equiparin, almenys, a l’Indicador públic de renda d’efectes múltiples (IPREM) vigent."
+   },
+   {
+    "id": "junts-0568",
+    "partido": "junts",
+    "titular": "Computar solo la renta individual en las pensiones no contributivas por discapacidad",
+    "marca_actual": [],
+    "texto": "- La legislació reguladora de les pensions no contributives per discapacitat s’ha de modificar perquè només es computin com a renda, a l’efecte de determinar els ingressos econòmics, els de la persona beneficiària a títol individual i no els de la unitat econòmica en la qual estigui integrada."
+   },
+   {
+    "id": "junts-0569",
+    "partido": "junts",
+    "titular": "Ampliar las pensiones no contributivas a personas con discapacidad inferior al 65 %",
+    "marca_actual": [],
+    "texto": "- Avançar en l’ampliació de les pensions no contributives per discapacitat a persones amb discapacitats inferiors al 65 %."
+   },
+   {
+    "id": "junts-0572",
+    "partido": "junts",
+    "titular": "Garantizar una pensión digna y recuperar el poder adquisitivo",
+    "marca_actual": [],
+    "texto": "- Pensions. Garantir una pensió digna i recuperar el poder adquisitiu . El compromís de mantenir el poder adquisitiu de les pensions, sense cap mena de discriminació per raó de sexe, i de garantir la viabilitat del sistema de pensions per poder assegurar el pagament de les futures pensions, constitueix un dels eixos bàsics del nostre estat del benestar i de la nostra força política."
+   },
+   {
+    "id": "junts-0573",
+    "partido": "junts",
+    "titular": "Un estado catalán tendría capacidad para garantizar y mejorar las pensiones",
+    "marca_actual": [],
+    "texto": "- En el cas de Catalunya, la relació d’ingressos i despeses de la Seguretat Social a Catalunya, tradicionalment, ha mostrat un balanç millor que el de l’Estat espanyol en conjunt; i, per tant, si Catalunya esdevé un estat, tindrà la capacitat de garantir i millorar les pensions dels catalans."
+   },
+   {
+    "id": "junts-0575",
+    "partido": "junts",
+    "titular": "Transferir las competencias de la Seguridad Social al Gobierno de Cataluña",
+    "marca_actual": [],
+    "texto": "- Transferir les competències de la Seguretat Social al Govern de Catalunya. Alhora que treballem per la independència de Catalunya, cal treballar per millorar el poder polític del Govern. Cal dotar-nos d’estructures d’estat."
+   },
+   {
+    "id": "junts-0585",
+    "partido": "junts",
+    "titular": "Compatibilizar el trabajo con las pensiones no contributivas de invalidez",
+    "marca_actual": [],
+    "texto": "- Compatibilitzar el treball amb la percepció de pensions no contributives d’invalidesa."
+   },
+   {
+    "id": "junts-0693",
+    "partido": "junts",
+    "titular": "Equiparar las pensiones mínimas de las mutuas de abogados y procuradores al régimen público",
+    "marca_actual": [],
+    "texto": "- Mútues d’advocats i procuradors. Instar modificacions legislatives que permetin equiparar, als mutualistes alternatius al RETA, un import mínim equiparable a les del règim públic. Permetre que les pensions de jubilació, a les quals no es garanteixi un import mínim equiparable als que estan reconeguts pel règim públic de Seguretat Social, es pugui sol·licitar el seu complement."
+   },
+   {
+    "id": "bildu-0013",
+    "partido": "bildu",
+    "titular": "Aumentar de inmediato las pensiones mínimas hasta los 1.080 euros",
+    "marca_actual": [],
+    "texto": "- Aumento inmediato de las pensiones mínimas hasta los 1.080€, asumiendo también la capacidad propia para complementar estas pensiones aplicando a nuestra realidad las directrices marcadas por la Carta Social Europea para asegurar pensiones mínimas suficientes."
+   },
+   {
+    "id": "bildu-0014",
+    "partido": "bildu",
+    "titular": "Nueva subida de las pensiones mínimas de viudedad y las no contributivas",
+    "marca_actual": [],
+    "texto": "- Nuevo alza en las pensiones mínimas de viudedad y las no contributivas, alcanzando un objetivo de suficiencia tras el aumento del 15% acordado por EH Bildu con el Gobierno."
+   },
+   {
+    "id": "bildu-0015",
+    "partido": "bildu",
+    "titular": "Rechazar cualquier aumento de la edad de jubilación o del periodo de cómputo",
+    "marca_actual": [],
+    "texto": "- Rechazo a cualquier aumento de la edad de jubilación y/o del periodo de cómputo de las pensiones."
+   },
+   {
+    "id": "bildu-0016",
+    "partido": "bildu",
+    "titular": "Transferir el régimen económico de la Seguridad Social a instituciones vascas y navarras",
+    "marca_actual": [],
+    "texto": "- Transferencia del Régimen Económico de la Seguridad Social a las instituciones vascas y navarras."
+   },
+   {
+    "id": "pnv-0006",
+    "partido": "pnv",
+    "titular": "Europa social, marco laboral propio y transferencia de la Seguridad Social",
+    "marca_actual": [],
+    "texto": "También somos plenamente conscientes de que las políticas europeas y las del Estado español nos afectan. Por ello, abogamos por una **Europa socialmente avanzada, cohesionada, económicamente competitiva y en la que Euskadi tenga voz propia**.\n\nPor su parte, dentro del Estado español defenderemos y seguiremos impulsando regulaciones laborales que favorezcan la contratación, la calidad del empleo y una mejor utilización de los recursos públicos, porque de ello dependen también en gran medida nuestras empresas y, por tanto, la ciudadanía vasca. Y **seguiremos propugnando la prelación de los convenios autonómicos y la defensa de un marco propio de relaciones laborales.**\n\nDe igual modo, la Seguridad Social nos concierne directamente y consideramos primordial garantizar su sostenibilidad a futuro, para asegurar a nuestra ciudadanía y mayores prestaciones y pensiones que les permitan afrontar sus necesidades y mantener un modo de vida digno. Para ello, seguiremos reclamando la **transferencia del régimen económico de la Seguridad Social** en cumplimiento del vigente Estatuto de Gernika como la mejor manera de asegurar su adecuada gestión."
+   },
+   {
+    "id": "pnv-0093",
+    "partido": "pnv",
+    "titular": "Incluir a las entidades financieras en el pago de obligaciones de Seguridad Social",
+    "marca_actual": [],
+    "texto": "- **Impulsar la modificación del TRLGSS** para incluir nuevos sistemas de colaboración en el pago de las obligaciones de la Seguridad Social que favorezcan la inclusión financiera. Incluir no solo a las entidades de crédito, sino también a las entidades financieras."
+   },
+   {
+    "id": "pnv-0170",
+    "partido": "pnv",
+    "titular": "Reconocer la singularidad de los sistemas de cobertura de las cooperativas de trabajo",
+    "marca_actual": [],
+    "texto": "Y no podemos olvidar la existencia de una realidad propia y diferenciada, con especial penetración en el ámbito de la CAV y Navarra, que es el de las cooperativas de trabajo asociado que cuentan con sus propios sistemas de cobertura, respecto de los que volveremos a insistir en la reclamación del reconocimiento de su singularidad."
+   },
+   {
+    "id": "pnv-0172",
+    "partido": "pnv",
+    "titular": "Defensa de un Sistema vasco de previsión social según el Estatuto de Gernika",
+    "marca_actual": [],
+    "texto": "Uno de los principios de EAJ-PNV es su compromiso con la construcción de una Euskadi para todas y para todos a través de la generación de una prosperidad inclusiva, generando actividad económica y riqueza en colaboración público-privada, pero compatibilizándola con la protección social, con la justicia social.\n\nEn este sentido, EAJ-PNV mantiene un compromiso irrevocable con la construcción de una Euskadi también para todas las generaciones y, especialmente, con las personas mayores y jubiladas, configurando a este efecto un sistema de protección social sostenible siendo una de sus manifestaciones más relevante la previsión social.\n\nPor esto hemos contemplado siempre la existencia de un Sistema vasco de previsión social que dé cobertura a nuestra ciudadanía a través de la plena efectividad de las competencias estatutarias en materia de Seguridad Social y de su régimen económico, como dispone el Estatuto de Gernika."
+   },
+   {
+    "id": "pnv-0173",
+    "partido": "pnv",
+    "titular": "Defensa de un sistema público de pensiones de reparto, solidario y sostenible",
+    "marca_actual": [],
+    "texto": "EAJ-PNV aboga por la defensa de un Sistema público de pensiones que siga siendo uno de los pilares básicos y fundamentales del estado del bienestar, basado en la solidaridad intergeneracional y en la redistribución de la riqueza, generada a través de empleos de calidad y de aportaciones públicas (en las no contributivas) que garanticen unas **pensiones dignas y predecibles** en un marco de transparencia, sostenido por fuentes de financiación ciertas. Como muestra de este compromiso, **EAJ-PNV consiguió incrementar las pensiones según el IPC en 2018** (un 1,6%) y **2019**, además de retrasar el factor de sostenibilidad y de incrementar también las pensiones de viudedad (aumentando su base reguladora).\n\nEste Sistema público que defendemos debe también dar respuesta a nuevos desafíos entre los que destacamos los demográficos y los relativos a su sostenibilidad.\n\nEl Sistema de previsión social debe atender a los principios de:\n - Estabilidad y seguridad jurídica a largo plazo.\n - Sostenibilidad en sus fuentes y suficiencia en su cuantía.\n - Carácter público e irregresivo.\n - De reparto.\n - Solidario e intergeneracional.\n - Sobre la base de un profundo diálogo y acuerdo social.\n\nY, tal y como hemos señalado, gestionado, en nuestro territorio, por las instituciones públicas vascas."
+   },
+   {
+    "id": "pnv-0174",
+    "partido": "pnv",
+    "titular": "Impulsar los sistemas de pensiones de empleo como complemento del pilar público",
+    "marca_actual": [],
+    "texto": "Asimismo, EAJ-PNV, y atendiendo a los modelos comparados existentes en nuestro entorno cultural europeo (cuyas respuestas nos parecen clarificadoras en dicho sentido), entiende la conveniencia de desarrollar e impulsar el llamado segundo pilar o de sistemas de empleo, basados en la negociación colectiva, con carácter complementario y en ningún caso con intención de sustituir o debilitar este primer pilar de carácter público, permitiendo así canalizar un compromiso adicional y compartido de empresas y personas trabajadoras con la previsión futura de una pensión suficiente y sostenible.\n\nSin perjuicio, por su parte, de ofrecer su espacio al tercer pilar, que se desarrolla a través de planes individuales de ahorro para la jubilación, en el bien entendido caso de su vocación complementaria y en ningún caso sustitutoria del pilar público, ofreciendo la posibilidad de abordar un mayor esfuerzo personal y familiar en el diseño de una pensión futura. Bajo estos principios, planteamos las siguientes propuestas orientadas a garantizar unas pensiones justas y dignas:"
+   },
+   {
+    "id": "pnv-0175",
+    "partido": "pnv",
+    "titular": "Transferir a Euskadi la gestión del régimen económico de la Seguridad Social",
+    "marca_actual": [],
+    "texto": "- Para el pleno respeto al marco jurídico político vigente en el Estatuto de Gernika, de conformidad con lo dispuesto en su artículo 18.2 y la disposición transitoria quinta, exigimos la **transferencia de las competencias de gestión del régimen económico de la Seguridad Social,** dentro de su carácter unitario y del respeto al principio de solidaridad. No se trata, únicamente, de hacer efectivo el cumplimiento íntegro del Estatuto de Gernika, sino de dotar a las instituciones vascas de una herramienta de gestión necesaria para la prestación de un Sistema de atención integral a nuestra ciudadanía."
+   },
+   {
+    "id": "pnv-0176",
+    "partido": "pnv",
+    "titular": "Vincular las pensiones al IPC y garantizar la sostenibilidad financiera del sistema",
+    "marca_actual": [],
+    "texto": "- **Mantener el espíritu del Pacto de Toledo:**\n - Impidiendo la no actualización de las pensiones en base al IPC. El Pacto de Toledo es el marco básico de estudio y propuesta de medidas y recomendaciones dirigidas a garantizar la sostenibilidad del Sistema de pensiones. En línea con la subida generalizada de pensiones impulsada y conseguida por EAJ-PNV para los años 2018 y 2019, defenderemos la vinculación de las pensiones conforme al IPC para que esa revalorización sea irregresiva.\n - Impulsando medidas que garanticen la sostenibilidad financiera del Sistema de pensiones, entendiendo que las cotizaciones deben ser destinadas exclusivamente a financiar prestaciones contributivas, y sin perjuicio de las aportaciones que los Presupuestos Generales deban realizar en garantía del Sistema."
+   },
+   {
+    "id": "pnv-0177",
+    "partido": "pnv",
+    "titular": "Medidas estructurales contra la brecha de género en las pensiones",
+    "marca_actual": [],
+    "texto": "- **Brecha de género y pensiones.** Medidas en línea con la Resolución del Parlamento Europeo 2016/2061 sobre la necesidad de una estrategia de la Unión Europea para eliminar y prevenir la brecha de género en materia de pensiones. Las políticas de igualdad en materia de pensiones se han basado fundamentalmente en el establecimiento de medidas puntuales que han actuado como correctoras de las disfunciones en materia de cotización que sobre las mujeres había impuesto a lo largo del tiempo el propio Sistema. Por ello, y al margen del mantenimiento de las adoptadas hasta el momento, impulsaremos la adopción de medidas de carácter estructural para evitar las consecuencias derivadas de la interrupción de la carrera de cotización o de los vacíos de cotización involuntarios."
+   },
+   {
+    "id": "pnv-0178",
+    "partido": "pnv",
+    "titular": "Recuperar el tope del 3 % en el uso del Fondo de Reserva",
+    "marca_actual": [],
+    "texto": "- **Reformar el TRLGSS** a fin de impedir o limitar la libre disposición del Fondo de Reserva de las Pensiones, recuperando el tope del 3% para que dicho mecanismo solo pueda seguir siendo utilizado en situaciones excepcionales, a través de mecanismos de control extraordinarios y como mecanismo de garantía financiera de sostenibilidad del Sistema público de pensiones."
+   },
+   {
+    "id": "pnv-0179",
+    "partido": "pnv",
+    "titular": "Pasar los gastos impropios de la Seguridad Social a los Presupuestos Generales",
+    "marca_actual": [],
+    "texto": "- **Revisar y, en su caso, eliminar los gastos impropios del Sistema de Seguridad Social** entre los que se encuentran las exenciones, bonificaciones y reducciones de la cotización de las empresas en la Seguridad Social, así como los gastos de administración de la Seguridad Social, que deberán ser financiados directamente desde los Presupuestos Generales del Estado."
+   },
+   {
+    "id": "pnv-0180",
+    "partido": "pnv",
+    "titular": "Impulsar los planes de pensiones de empresa mediante la negociación colectiva",
+    "marca_actual": [],
+    "texto": "- EAJ-PNV entiende conveniente **impulsar** de forma decidida **los planes de empresa.** Para ello, proponemos introducir en la normativa laboral la obligación de que en la negociación colectiva se informe sobre la relevancia de los planes de empresa orientados a dicho propósito, así como a la orientación de las políticas fiscales que la promuevan."
+   },
+   {
+    "id": "pnv-0181",
+    "partido": "pnv",
+    "titular": "Incorporar trabajadores inmigrantes de forma legal, segura y ordenada",
+    "marca_actual": [],
+    "texto": "- **Trabajadores migrantes y Seguridad Social.** La política migratoria se ha convertido en elemento fundamental para el equilibrio demográfico y, en consecuencia, para el desarrollo y consolidación del mercado laboral y para el crecimiento económico. Como proyección de lo anterior, también como condición de fortalecimiento y de viabilidad del Sistema de pensiones. Todos los estudios confirman que el futuro del aistema estará sustentado, parcialmente, por la incorporación de trabajadores inmigrantes, por lo que resulta imprescindible adoptar medidas para que esta incorporación sea ‘legal, segura y ordenada’, en línea con las recomendaciones del reciente Pacto Mundial para la Migración celebrado en Marrakech (5 y 6 de diciembre de 2018)."
+   },
+   {
+    "id": "pnv-0217",
+    "partido": "pnv",
+    "titular": "Permitir que los cooperativistas coticen solo por sus rendimientos de trabajo",
+    "marca_actual": [],
+    "texto": "- En este sentido, defenderemos que la Seguridad Social reconozca la especificidad del movimiento cooperativo a la hora de establecer las condiciones de cotización; es decir, que los cooperativistas puedan cotizar por sus rendimientos de trabajo exclusivamente, sin tener en cuenta los retornos."
+   },
+   {
+    "id": "pnv-0218",
+    "partido": "pnv",
+    "titular": "Defender el modelo de pensiones mixto de Lagun Aro",
+    "marca_actual": [],
+    "texto": "- Asimismo, defenderemos el modelo de pensiones mixto de Lagun Aro que ha sido marginado por las reformas del Sistema de cotizaciones con el consiguiente riesgo de que pueda llevar a su desaparición."
+   },
+   {
+    "id": "bng-0021",
+    "partido": "bng",
+    "titular": "Transferir a Galicia las competencias de Seguridad Social y pensiones",
+    "marca_actual": [],
+    "texto": "- Transferencia das competencias en materia de Seguranza Social e pensións, co obxectivo de garantir un sistema sanitario e de atención social ben financiado e unhas pensións dignas para as persoas xubiladas."
+   },
+   {
+    "id": "bng-0057",
+    "partido": "bng",
+    "titular": "Crítica a la reforma de pensiones de 2023 y defensa del sistema público",
+    "marca_actual": [],
+    "texto": "A reforma das pensións aprobada en 2023 consolida as reformas anteriores (2011 e 2013), cuestionando a viabilidade do sistema público co obxectivo único de promover e favorecer os fondos privados de pensións. Ademais, responde unicamente ás duras exixencias impostas pola Unión Europea para acceder aos fondos europeos.\n\nO Bloque Nacionalista Galego defende o traspaso a Galiza das competencias correspondentes ao réxime da Seguridade Social para garantir unhas pensións dignas para toda a poboación en idade de xubilación. Entre tanto isto non acontece, traballamos para asegurar o sistema público de pensións e mellorar as condicións e a calidade de vida das e dos pensionistas presentes e futuros."
+   },
+   {
+    "id": "bng-0058",
+    "partido": "bng",
+    "titular": "Subir las pensiones mínimas hasta el 60 % del salario medio",
+    "marca_actual": [],
+    "texto": "- Incremento das **pensións mínimas** até situalas no 60 % do salario medio."
+   },
+   {
+    "id": "bng-0059",
+    "partido": "bng",
+    "titular": "Revalorizar cada año las pensiones conforme al IPC real",
+    "marca_actual": [],
+    "texto": "- **Revalorización** anual das pensións conforme ao IPC real."
+   },
+   {
+    "id": "bng-0061",
+    "partido": "bng",
+    "titular": "Sostener las pensiones con presupuestos e impuestos que graven la riqueza",
+    "marca_actual": [],
+    "texto": "- Garantía de sostemento do sistema público de pensións a través da supresión do veto ao financiamento público, con cargo aos orzamentos e aos impostos que gravan a riqueza."
+   },
+   {
+    "id": "bng-0062",
+    "partido": "bng",
+    "titular": "Calcular la pensión sobre 10 años elegidos por la persona beneficiaria",
+    "marca_actual": [],
+    "texto": "- Mudar **o período de cálculo da base reguladora**, que deberá realizarse a partir dun período de 10 anos escollidos pola persoa beneficiaria."
+   },
+   {
+    "id": "bng-0169",
+    "partido": "bng",
+    "titular": "Subir del 10 % al 25 % la reserva de capitalización de las pymes",
+    "marca_actual": [],
+    "texto": "- Aplicar un **incremento da porcentaxe de redución da base impoñíbel** do IS do 10 % ao 25 %, pola denominada **reserva de capitalización** ás entidades de reducida dimensión ou PEMES, premiando a non-distribución dos beneficios, para que as empresas se capitalicen cos seus propios beneficios en lugar de recorreren ao financiamento externo, reducindo a súa débeda."
+   },
+   {
+    "id": "cc-0028",
+    "partido": "cc",
+    "titular": "Garantizar pensiones públicas actualizadas al coste de la vida mediante un Pacto de Estado",
+    "marca_actual": [],
+    "texto": "23. Las personas pensionistas han sido uno de los colectivos más afectados por la crisis. Defenderemos la sostenibilidad del sistema de pensiones públicas. Garantizando pensiones dignas y actualizadas en función del coste de la vida. Reduciendo la actual brecha de género. Tomando decisiones, como la financiación vía Presupuestos Generales del Estado, que eliminen incertidumbres y blinden su presente y futuro. Para ello, apoyaremos el impulso de un Pacto de Estado, suscrito por todos los partidos políticos parlamentarios y con la participación de todos los actores sociales, que garantice un sistema de pensiones dignas, fiable y duradero, teniendo como objetivo la sostenibilidad y la suficiencia de las pensiones actuales y futuras, y tramitándose en la comisión del Pacto de Toledo."
+   },
+   {
+    "id": "upn-0038",
+    "partido": "upn",
+    "titular": "Defender un sistema de pensiones duradero, con pensiones dignas y sin recortes",
+    "marca_actual": [],
+    "texto": "- Defenderemos un sistema de pensiones que perdure en el tiempo con pensiones dignas y sin recortes."
+   },
+   {
+    "id": "ecp-0131",
+    "partido": "ecp",
+    "titular": "Elevar la pensión mínima contributiva hasta el SMI",
+    "marca_actual": [],
+    "texto": "- Seguir aprofundint el camí endegat per l’última reforma del sistema de pensions per garantir pensions dignes per a tothom. Increment de la pensió mínima contributiva fins a l’SMI."
+   },
+   {
+    "id": "ecp-0172",
+    "partido": "ecp",
+    "titular": "Seguir subiendo el salario mínimo y aplicar la misma ratio a pensiones mínimas",
+    "marca_actual": [],
+    "texto": "- Seguir incrementant el salari mínim per anar reduint el diferencial amb la resta de països del nostre entorn, aplicant la mateixa ràtio a les pensions mínimes contributives."
+   },
+   {
+    "id": "ecp-0203",
+    "partido": "ecp",
+    "titular": "Someter las mutuas a tutela pública y dejar a la trabajadora elegir asistencia",
+    "marca_actual": [],
+    "texto": "- Democratitzar el control de la gestió de la Seguretat Social. Gestió independent de les MATEPSS sota tutela de l’administració. Elecció de la modalitat d’assistència sanitària exclusivament per part de la treballadora."
+   },
+   {
+    "id": "ecp-0206",
+    "partido": "ecp",
+    "titular": "Equiparar cuotas entre mutuas y Seguridad Social y eliminar el RD 404/2010",
+    "marca_actual": [],
+    "texto": "- Posar fi a la discriminació en el pagament de quotes entre les empreses cobertes per la SS i les empreses cobertes per entitats col·laboradores equiparant els imports. Eliminació del RD 404/2010, de 31 de març, de reducció de les cotitzacions per contingències professionals."
+   },
+   {
+    "id": "ecp-0212",
+    "partido": "ecp",
+    "titular": "Diagnóstico: revertir los recortes de las sucesivas reformas de pensiones",
+    "marca_actual": [],
+    "texto": "Les successives reformes del sistema públic de pensions i les consegüents retallades de drets de la ciutadania han estat un exemple més de les polítiques d’un partit, el PP, que legisla per als sectors empresarials que representa. Retallades que només recentment hem aconseguit començar a revertir, però encara queda a fer. I per això impulsarem:"
+   },
+   {
+    "id": "ecp-0213",
+    "partido": "ecp",
+    "titular": "Modificar el cálculo de la jubilación reduciendo el tiempo de cotización",
+    "marca_actual": [],
+    "texto": "- Modificació de les normes de càlcul de la jubilació, amb reducció del temps de cotització i període de càlcul."
+   },
+   {
+    "id": "ecp-0215",
+    "partido": "ecp",
+    "titular": "Derogar el límite de cobertura de 48 lagunas de cotización",
+    "marca_actual": [],
+    "texto": "- Derogació del límit de cobertura de 48 llacunes de cotització."
+   },
+   {
+    "id": "ecp-0216",
+    "partido": "ecp",
+    "titular": "Elevar la pensión mínima contributiva hasta el SMI",
+    "marca_actual": [],
+    "texto": "- Increment de la pensió mínima contributiva fins a l’SMI."
+   },
+   {
+    "id": "ecp-0217",
+    "partido": "ecp",
+    "titular": "Eliminar el tope máximo de cotización sin modificar la pensión máxima",
+    "marca_actual": [],
+    "texto": "- Finançament mitjançant la recuperació dels tipus patronals de cotització per desocupació, i l’eliminació del topall màxim de cotització avançant cap a la progressivitat en la cotització, sense modificar l’import de la pensió màxima; revisió de la cotització per pluriocupació."
+   },
+   {
+    "id": "ecp-0218",
+    "partido": "ecp",
+    "titular": "Combatir la economía sumergida, estimada en un 23 % del PIB",
+    "marca_actual": [],
+    "texto": "- Combatre l’economia submergida, estimada en un 23% del PIB, l’equivalent a 4 anys de pensions."
+   },
+   {
+    "id": "ecp-0219",
+    "partido": "ecp",
+    "titular": "Crear planes de pensiones públicos y suprimir incentivos fiscales a los privados",
+    "marca_actual": [],
+    "texto": "- Gestionar plans de pensions públics per part de la Tresoreria de la SS, via cotitzacions complementàries, suprimint els incentius fiscals als plans de pensions privats."
+   },
+   {
+    "id": "ecp-0220",
+    "partido": "ecp",
+    "titular": "Garantizar la financiación de las pensiones con cotizaciones y Presupuestos del Estado",
+    "marca_actual": [],
+    "texto": "- Garantir un finançament suficient del sistema públic de pensions, aprofundint en fórmules de finançament mixt a càrrec de pressupostos generals de l’Estat, i en què la SS pugui rebre part dels seus ingressos del sistema tributari."
+   },
+   {
+    "id": "ecp-0851",
+    "partido": "ecp",
+    "titular": "Convenio con la Seguridad Social para cotizar los años de deportista becado",
+    "marca_actual": [],
+    "texto": "- Aprovar la regulació d’un conveni especial amb la seguretat social pel que fa a la cotització, amb efecte retroactiu, dels anys de dedicació com esportistes d’alt nivell amb gaudi de beques oficials."
+   },
+   {
+    "id": "ecp-0943",
+    "partido": "ecp",
+    "titular": "Subir las pensiones no contributivas hasta el mínimo de las contributivas",
+    "marca_actual": [],
+    "texto": "- Augmentar les pensions no contributives fins al mínim de les contributives."
+   },
+   {
+    "id": "ecp-0944",
+    "partido": "ecp",
+    "titular": "Computar todos los periodos cotizados en la base de la jubilación",
+    "marca_actual": [],
+    "texto": "- Tenir en compte, per a la base cotitzable de la jubilació, tots els moments cotitzats en la vida laboral: donar el mateix valor a totes les incursions temporals dins del món del treball oficial, incloent-hi els canvis personals en el transcurs dels diferents cicles de la vida i aconseguint trencar amb el model homogeneïtzador masculí de participació en el mercat laboral."
+   },
+   {
+    "id": "ecp-0945",
+    "partido": "ecp",
+    "titular": "Elevar las pensiones de viudedad más bajas al 75 % o al 100 %",
+    "marca_actual": [],
+    "texto": "- Abordar, com a pla de xoc, la millora de les pensions de viduïtat més baixes, fins que constitueixin el 75% del salari o de la pensió de la parella i que arribin al 100% en cas que els ingressos resultants siguin inferiors als índexs de renda mínima."
+   },
+   {
+    "id": "ecp-0946",
+    "partido": "ecp",
+    "titular": "Pacto social para que la pensión no sea un derecho derivado de la pareja",
+    "marca_actual": [],
+    "texto": "- Impulsar un nou pacte social per al sistema de pensions que superi l’actual concepte de dret derivat de la parella i el transformi en dret garantit per la condició ciutadana."
+   },
+   {
+    "id": "ecp-1054",
+    "partido": "ecp",
+    "titular": "Acercar las pensiones al salario mínimo, sin ninguna bajo la renta de suficiencia",
+    "marca_actual": [],
+    "texto": "- Garantir la suficiència econòmica de les persones grans. Cap pensió per sota de l’Indicador de Renda de Suficiència de Catalunya: les pensions haurien d’apropar-se al Salari Mínim Interprofessional."
+   },
+   {
+    "id": "ecp-1055",
+    "partido": "ecp",
+    "titular": "Mejorar las pensiones de viudedad hasta el 70 % del salario o pensión",
+    "marca_actual": [],
+    "texto": "- Millorar les pensions de viduïtat fins que constitueixin el 70% del salari o la pensió de la parella, i el 100% en cas d’ingressos insuficients. Endegar un gran Pacte Social i Generacional que prepari la societat per respondre al nou escenari de les dècades 2040 i 2050, complint els objectius anteriors."
+   },
+   {
+    "id": "ecp-1056",
+    "partido": "ecp",
+    "titular": "Aumentar las pensiones más bajas y crear una Pensión Básica Universal",
+    "marca_actual": [],
+    "texto": "- Augmentar progressivament les pensions que estan al nivell més baix. Crear la Pensió Bàsica Universal per sobre de l’índex de suficiència (que no seria necessària un cop aprovada la RGC). Suprimir el límit del 25% autonòmic per complementar les pensions no contributives, tenint en compte l’increment del cost de la vida."
+   },
+   {
+    "id": "compromis-0065",
+    "partido": "compromis",
+    "titular": "Blindar las pensiones en la Constitución y subir las mínimas",
+    "marca_actual": [],
+    "texto": "5. Blindatge de les pensions constitucionalment per evitar qualsevol intent de privatització. Continuar dignificant les pensions per equiparar-les a la mitjana europea, incrementant les pensions mínimes com a mínim fins al 60% del salari mitjà."
+   },
+   {
+    "id": "eif-0042",
+    "partido": "eif",
+    "titular": "Mejorar las prestaciones, con especial atención a las pensiones mínimas",
+    "marca_actual": [],
+    "texto": "- Millora de les prestacions amb especial atenció a les pensions mínimes."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mercado-electrico",
+  "pregunta": "¿Qué hacer con la fijación de precios en el mercado mayorista eléctrico?",
+  "posiciones": [
+   {
+    "id": "reformar",
+    "nombre": "Cambiar el sistema marginalista",
+    "apoyos": [
+     {
+      "id": "vox-0289",
+      "cita": "Exigiremos una modificación del mecanismo marginalista de fijación del precio de mercado de la electricidad"
+     },
+     {
+      "id": "sumar-0030",
+      "cita": "Reforma del mercado eléctrico mayorista para sustituir el actual mecanismo marginalista"
+     },
+     {
+      "id": "erc-0829",
+      "cita": "Actualitzar i redefinir el sistema marginalista de fixació de preus"
+     },
+     {
+      "id": "bildu-0045",
+      "cita": "el cambio y transformación del sistema marginalista de fijación de precios energéticos europeos"
+     }
+    ]
+   },
+   {
+    "id": "no-intervenir",
+    "nombre": "Eliminar las medidas excepcionales de intervención",
+    "apoyos": [
+     {
+      "id": "pp-0140",
+      "cita": "EVITAREMOS LAS MEDIDAS EXCEPCIONALES (Y ELIMINAREMOS LAS EXISTENTES) DE INTERVENCIÓN DEL MERCADO MAYORISTA ELÉCTRICO"
+     }
+    ]
+   }
+  ],
+  "n": 123,
+  "palabras": 7520,
+  "candidatos": [
+   {
+    "id": "pp-0075",
+    "partido": "pp",
+    "titular": "Mejorar la compensación de los gastos de CO2 a la industria electrointensiva",
+    "marca_actual": [],
+    "texto": "56. **EN EL MARCO DE LAS MEDIDAS QUE FAVORECERÁN QUE LA INDUSTRIA ESPAÑOLA CUENTE CON UN PRECIO ELÉCTRICO ESTABLE** para competir en igualdad de condiciones con el resto de países europeos, mejoraremos la dotación de acuerdo con la normativa europea para la compensación de los gastos de CO2 de la industria electrointensiva, con los ingresos procedentes de las subastas de derechos de emisión."
+   },
+   {
+    "id": "pp-0137",
+    "partido": "pp",
+    "titular": "Crear un Bono Social Único que sustituya los bonos eléctrico y térmico",
+    "marca_actual": [],
+    "texto": "113. **MEJORAREMOS LA PROTECCIÓN DE LOS CONSUMIDORES VULNERABLES.** Crearemos un Bono Social Único (BSU), como un pago directo al consumidor, que sustituirá y mejorará los actuales bonos eléctrico y térmico y será compatible con cualquier tipo de contrato de electricidad y gas. Obligaremos a las comercializadoras a estandarizar una amplia oferta de productos en el mercado libre (con precio estable, discriminación horaria, cuotas fijas, cuotas planas) para todos los clientes en baja tensión."
+   },
+   {
+    "id": "pp-0140",
+    "partido": "pp",
+    "titular": "Eliminar las medidas excepcionales de intervención del mercado mayorista eléctrico",
+    "marca_actual": [
+     "no-intervenir"
+    ],
+    "texto": "116. **EVITAREMOS LAS MEDIDAS EXCEPCIONALES (Y ELIMINAREMOS LAS EXISTENTES) DE INTERVENCIÓN DEL MERCADO MAYORISTA ELÉCTRICO.** España tiene que estar en el centro del debate energético de la UE y no en la política energética que nos ha aislado regulatoriamente de las propuestas por la UE, provocando inseguridad regulatoria y restando atractivo a nuestro país como receptor de inversiones en el sector energético."
+   },
+   {
+    "id": "pp-0143",
+    "partido": "pp",
+    "titular": "Desarrollar interconexiones energéticas con un reparto proporcional de los costes",
+    "marca_actual": [],
+    "texto": "119. **IMPULSAREMOS EL DESARROLLO DE LAS INTERCONEXIONES ENERGÉTICAS** bajo criterios técnicos y económicos que aseguren un reparto proporcional del coste de las mismas en base a los beneficios a cada sistema eléctrico interconectado."
+   },
+   {
+    "id": "pp-0387",
+    "partido": "pp",
+    "titular": "Garantizar el suministro energético a precios asequibles para familias y empresas",
+    "marca_actual": [],
+    "texto": "318. **IMPULSAREMOS UNA POLÍTICA ENERGÉTICA** que garantice el suministro a precios asequibles para familias y empresas."
+   },
+   {
+    "id": "psoe-0016",
+    "partido": "psoe",
+    "titular": "Balance: contención de la inflación energética y modernización con fondos Next Generation",
+    "marca_actual": [],
+    "texto": "Las medidas contundentes y eficaces de respuesta a la escalada de los precios de la energía han permitido también contener la inflación, proteger las rentas de las familias, así como la competitividad de autónomos y empresas. En efecto, la “solución ibérica” para bajar el precio de la electricidad, las fuertes rebajas de la fiscalidad energética, el apoyo a las familias y las ayudas para los sectores más afectados por la subida de costes (transporte, industria electro y gas-intensiva, sector agroalimentario, etc.) han permitido un ahorro de 5.000 millones de euros para empresas y familias.\n\n**Además de responder a los retos de manera eficaz, se ha puesto en marcha un programa de modernización que, impulsado con los fondos europeos** **_Next Generation_ , ya está aumentando la inversión, la productividad y la competitividad de la economía española**. Después de una década perdida tras la crisis financiera iniciada en 2008 —una década de caída de la inversión, recortes del estado de bienestar, precariedad del empleo y parálisis reformista—, en estos últimos cinco años se ha desplegado una agenda de reformas para posicionar a España entre los países con un marco normativo más avanzado y más favorable a impulsar y atraer tanto inversión como talento."
+   },
+   {
+    "id": "psoe-0107",
+    "partido": "psoe",
+    "titular": "Impulsar la competitividad de las empresas europeas y la autonomía estratégica",
+    "marca_actual": [],
+    "texto": "- **Impulsaremos la competitividad de las empresas europeas y la autonomía estratégica** apoyando las mejoras del marco de ayudas de estado, la protección del buen funcionamiento del mercado interior, la reforma del mercado energético europeo, el avance tecnológico en el ámbito verde y digital y el impulso de capacidades en el ámbito de la ciberseguridad y la industria de defensa."
+   },
+   {
+    "id": "psoe-0341",
+    "partido": "psoe",
+    "titular": "Fomentar en la UE reformas del mercado eléctrico que beneficien a los consumidores",
+    "marca_actual": [],
+    "texto": "- Fomentaremos, en el seno de la Unión Europea, las reformas del mercado eléctrico necesarias para poder trasladar el beneficio de las energías renovables a los consumidores y proporcionar la estabilidad necesaria para atraer a los inversores."
+   },
+   {
+    "id": "psoe-0342",
+    "partido": "psoe",
+    "titular": "Balance: debate europeo sobre el mercado eléctrico y «solución ibérica»",
+    "marca_actual": [],
+    "texto": "España, con el Gobierno socialista al frente, ha abierto en Europa el debate sobre la reforma de mercado eléctrico, algo que, al principio de la legislatura, parecía un tabú y que, como medida transitoria durante la crisis, logró la “solución ibérica” que ha permitido ahorrar miles de millones de euros a los consumidores españoles y portugueses y ha sido reclamada por consumidores en otros países europeos."
+   },
+   {
+    "id": "psoe-0349",
+    "partido": "psoe",
+    "titular": "Continuar las ayudas del bono social para acabar con la pobreza energética",
+    "marca_actual": [],
+    "texto": "La transición energética no puede olvidar a los consumidores más vulnerables. Durante esta legislatura hemos reforzado las ayudas a través del bono social, especialmente, ante la crisis energética que hemos vivido. Debemos continuar en esta dirección para acabar con la lacra que supone la pobreza energética."
+   },
+   {
+    "id": "psoe-0350",
+    "partido": "psoe",
+    "titular": "Reforzar los bonos sociales y crear la figura del consumidor electrodependiente",
+    "marca_actual": [],
+    "texto": "- **Desplegaremos las medidas incluidas en la Estrategia contra la Pobreza Energética.** Reforzaremos los bonos sociales térmico y eléctrico y crearemos la figura del “consumidor electrodependiente” para mejorar el acceso a la energía en igualdad de condiciones y así garantizar la redistribución y justicia social."
+   },
+   {
+    "id": "psoe-0998",
+    "partido": "psoe",
+    "titular": "Crear una prestación para el coste energético de las personas electrodependientes",
+    "marca_actual": [],
+    "texto": "- Impulsar una **prestación para las personas electrodependientes** que les permita hacer frente al coste energético que supone el depender de un soporte vital."
+   },
+   {
+    "id": "psoe-1130",
+    "partido": "psoe",
+    "titular": "Crear ayudas para los gastos energéticos de pacientes con terapias electrodependientes",
+    "marca_actual": [],
+    "texto": "- Crearemos un plan de ayudas económicas para cubrir los gastos energéticos de pacientes con terapias electrodependientes."
+   },
+   {
+    "id": "psoe-1534",
+    "partido": "psoe",
+    "titular": "Desplegar renovables y completar la reforma del mercado energético europeo",
+    "marca_actual": [],
+    "texto": "- Trabajaremos por lograr el **despliegue de las energías renovables**, apostando por una mayor soberanía energética europea, y por completar la reforma del mercado energético europeo."
+   },
+   {
+    "id": "psoe-1575",
+    "partido": "psoe",
+    "titular": "Exportar soluciones ibéricas, como la excepción a los precios de la energía",
+    "marca_actual": [],
+    "texto": "- Seguiremos exportando soluciones ibéricas en beneficio de la ciudadanía española y portuguesa, como es la excepción a los precios de la energía refrendada por las instituciones europeas."
+   },
+   {
+    "id": "vox-0175",
+    "partido": "vox",
+    "titular": "Reducir los impuestos sobre los suministros del hogar familiar",
+    "marca_actual": [],
+    "texto": "154. A su vez, aplicaremos una reducción progresiva de impuestos y gravámenes que pesan sobre los suministros del hogar familiar y, especialmente, sobre las familias numerosas (electricidad, agua, gas…)."
+   },
+   {
+    "id": "vox-0248",
+    "partido": "vox",
+    "titular": "Diagnóstico: compatibilizar el patrimonio natural con el desarrollo frente a la agenda ecologista",
+    "marca_actual": [],
+    "texto": "España es una nación de una belleza sin igual, compuesta por una gran diversidad de climas y paisajes y rica en recursos naturales. VOX parte del principio de que la persona es el elemento más importante del medio ambiente, por lo que es necesario hacer compatible el cuidado de nuestro patrimonio natural con el desarrollo económico y el bienestar de los españoles.\n\nEn medio de una crisis energética y varios períodos de sequía, el gobierno de Sánchez ha asumido la agenda ecologista radical, yendo incluso un paso más allá que cualquier otro gobierno u organización en el mundo. El gobierno socialista ha destruido en los últimos tres años más de 300 presas y azudes, además de centrales energéticas, cuando el precio de la luz era el más alto de la historia. Del mismo modo, ha restado libertad a las familias imponiendo restricciones a la movilidad en las ciudades y ha asfixiado a nuestro campo con impuestos verdes que han encarecido costes hasta hacer inviable que nuestros agricultores y ganaderos salgan adelante.\n\nEsta indolencia hacia las necesidades de los españoles contrasta con la docilidad hacia potencias contaminantes extranjeras: Sánchez ha mirado a otro lado cada vez que países como Marruecos o China abrían nuevas centrales térmicas o disparaban sus niveles de contaminación."
+   },
+   {
+    "id": "vox-0271",
+    "partido": "vox",
+    "titular": "Suprimir los impuestos que pesan sobre la factura de la luz",
+    "marca_actual": [],
+    "texto": "241. Supresión de los impuestos que pesan sobre la factura de la luz y que fueron establecidos por los sucesivos gobiernos del bipartidismo que asumieron los costes del desarrollo de las energías renovables, costes que siguen pagando los españoles con la factura más cara de la historia."
+   },
+   {
+    "id": "vox-0286",
+    "partido": "vox",
+    "titular": "Despolitizar los consejos de administración de las eléctricas",
+    "marca_actual": [],
+    "texto": "256. Despolitizaremos los consejos de administración de las eléctricas. Las puertas giratorias han provocado una abundancia de políticos en los consejos causando pérdida de soberanía energética, sueldos millonarios para los expolíticos y pobreza energética para los españoles."
+   },
+   {
+    "id": "vox-0288",
+    "partido": "vox",
+    "titular": "Reformar el operador del mercado para dar transparencia a los precios energéticos",
+    "marca_actual": [],
+    "texto": "258. Transparencia total sobre los precios de la energía, desglosándolos por tipo de producción, mediante una reforma completa del operador del mercado."
+   },
+   {
+    "id": "vox-0289",
+    "partido": "vox",
+    "titular": "Exigir la modificación del mecanismo marginalista de fijación del precio eléctrico",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "259. Exigiremos una modificación del mecanismo marginalista de fijación del precio de mercado de la electricidad, en el que la tecnología más cara fija el precio final."
+   },
+   {
+    "id": "vox-0290",
+    "partido": "vox",
+    "titular": "Exigir a la Unión Europea suprimir el mercado de emisiones de CO2",
+    "marca_actual": [],
+    "texto": "260. Exigiremos, en el seno de la Unión Europea, la supresión del mercado de emisiones de CO2 y del mecanismo de asignación de los derechos a través de subasta por su carácter especulativo, ya que lastra la economía y provoca la pérdida de industria y capacidad productiva esencial de los Estados Miembros."
+   },
+   {
+    "id": "sumar-0029",
+    "partido": "sumar",
+    "titular": "Intervenir mercados con prácticas no competitivas mediante regulación y control selectivo de precios",
+    "marca_actual": [],
+    "texto": "2. **Garantizaremos los instrumentos necesarios para intervenir directamente en mercados afectados por prácticas desleales o no competitivas, que pongan en peligro los suministros o provoquen inflación y sobrecostes para los hogares y para otras empresas.** La vivienda, el crédito, la luz, el agua o la cesta básica de alimentos, entre otros, son bienes de interés general, y el acceso a los mismos debe garantizarse mediante precios que respondan a sus verdaderos costes. Además de las medidas anteriores para proteger la competencia, esto debe asegurarse también a través de la regulación y de nuevos sistemas selectivos de control de precios para evitar la propagación de espirales inflacionarias en mercados altamente concentrados, como el ejemplo del tope al precio del gas aplicado con la denominada «excepción ibérica»."
+   },
+   {
+    "id": "sumar-0030",
+    "partido": "sumar",
+    "titular": "Reformar el mercado eléctrico marginalista y crear una empresa pública de energía",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "3. **Reducción del poder del oligopolio eléctrico, abaratamiento el precio de la electricidad y lucha contra la pobreza energética.** Para ello, se desarrollarán las siguientes medidas:\n - Reforma del mercado eléctrico mayorista para sustituir el actual mecanismo marginalista y terminar así con los beneficios caídos del cielo, lo que permitirá el abaratamiento permanente del suministro eléctrico para hogares y empresas.\n - Reforma de la Ley del Sector Eléctrico para separar la actividad de distribución de energía eléctrica de las de generación y comercialización, evitando así conflictos de intereses y abusos de posición dominante.\n - En las subastas futuras que se realicen para fomentar la instalación de generación eléctrica renovable se reservará una cuota específica para instalaciones renovables promovidas por entidades locales, ciudadanas o cooperativas para el consumo eléctrico de proximidad.\n - Con el objetivo de incentivar el ahorro y la eficiencia, en ningún caso el término de potencia podrá representar más del 25% de la parte de la factura destinada a cubrir los costes regulados.\n - Se creará una empresa pública de energía que incluya la gestión de las centrales hidroeléctricas, propiedad del Estado, según vayan finalizando las concesiones, estableciendo los mecanismos adecuados que permitan a las zonas afectadas por la instalación de estas centrales un mayor beneficio económico, como fórmula de compensación por la servidumbre soportada durante décadas.\n - Se reformará el bono social eléctrico y térmico para que la solicitud y la renovación sean automática, hasta que sea sustituido por la tarifa social."
+   },
+   {
+    "id": "sumar-0072",
+    "partido": "sumar",
+    "titular": "Impedir cortes de agua y energía a hogares vulnerables y crear una tarifa social",
+    "marca_actual": [],
+    "texto": "2. **Acceso garantizado a los suministros básicos de agua, energía y calefacción a todos los hogares.** Se impedirá el corte de estos suministros a las familias y personas en situación de vulnerabilidad. Se implantará un nuevo sistema tarifario para el consumidor doméstico que sea progresivo en relación con el consumo, incluyendo las características de la unidad familiar. En especial, se establecerá una tarificación social que asegure el acceso a un consumo mínimo vital de agua y energía (gas y electricidad). También se facilitará el cambio a sistemas de climatización y agua caliente con energías renovables, así como la rehabilitación energética de viviendas para reducir las necesidades de suministro."
+   },
+   {
+    "id": "sumar-0180",
+    "partido": "sumar",
+    "titular": "Asegurar a todas las personas un suministro energético básico, limpio y barato",
+    "marca_actual": [],
+    "texto": "1. **Una transición al alcance de todas las personas.** La lucha contra la pobreza energética en todas sus dimensiones es una prioridad para Sumar. Se establecerán los mecanismos necesarios para que todas las personas puedan beneficiarse del acceso a una energía limpia y barata, asegurando un suministro básico energético, así como facilitando las inversiones necesarias a los grupos sociales que más lo necesiten."
+   },
+   {
+    "id": "sumar-0181",
+    "partido": "sumar",
+    "titular": "Crear una tarifa social energética y automatizar el bono social y el térmico",
+    "marca_actual": [],
+    "texto": "- **1.1. Una tarifa social que permita garantizar el suministro básico a todos los hogares,** cuya tramitación no dependa de los operadores de la red. Además de la automatización del bono social y el bono térmico, reduciendo significativamente los errores de inclusión y exclusión del sistema actual, en línea con un nuevo sistema tarifario para el consumidor doméstico desarrollado en la sección IV.4.1."
+   },
+   {
+    "id": "sumar-0183",
+    "partido": "sumar",
+    "titular": "Financiar autoconsumos colectivos para rentas bajas e impulsar comunidades energéticas",
+    "marca_actual": [],
+    "texto": "- **1.3. Mecanismos específicos de financiación para la instalación de autoconsumos colectivos destinados a los hogares de rentas bajas,** así como el impulso a las comunidades energéticas con participación pública y de hogares en situación de pobreza energética."
+   },
+   {
+    "id": "sumar-0185",
+    "partido": "sumar",
+    "titular": "Devolver el suministro eléctrico a la Cañada Real hasta una solución pactada",
+    "marca_actual": [],
+    "texto": "- **1.5. Garantizar el cumplimiento de los derechos humanos en la Cañada Real,** apostando por la devolución del suministro eléctrico hasta que, en virtud de las competencias autonómicas del Pacto Regional por la Cañada Real, haya una solución definitiva y pactada con los habitantes de la Cañada Real."
+   },
+   {
+    "id": "sumar-0196",
+    "partido": "sumar",
+    "titular": "Ley de transparencia sobre origen, gestión, precios y beneficios de energía y agua",
+    "marca_actual": [],
+    "texto": "- **4.3. Ley de transparencia de los sectores estratégicos** que permita conocer el origen de la energía y el agua que consumimos, quién la gestiona, qué precios, tasas e impuestos se aplican y qué beneficios genera a sus proveedores."
+   },
+   {
+    "id": "sumar-0230",
+    "partido": "sumar",
+    "titular": "Atraer industria a zonas de la España vaciada productoras de energía renovable",
+    "marca_actual": [],
+    "texto": "2. **Atracción de industria a zonas de producción renovable.** Favorecer la instalación de industrias en las regiones de la España vaciada que acogen importantes desarrollos de energías renovables. Para ello se estudiarán reformas en el mercado eléctrico que rebajen el precio de la electricidad en las cercanías a las zonas productoras de energía renovable y fomentaremos las subastas de contratos renovables a largo plazo que garanticen precios estables para pequeñas y medianas empresas."
+   },
+   {
+    "id": "sumar-0237",
+    "partido": "sumar",
+    "titular": "Tarifa eléctrica progresiva: consumo mínimo garantizado e IVA del 4 al 21 %",
+    "marca_actual": [],
+    "texto": "1. **Acceso universal a la energía en un sistema tarifario progresivo.** Proponemos un sistema tarifario para el consumidor doméstico, que sea progresivo y tenga en cuenta las características de la unidad familiar. Este sistema asegurará un consumo mínimo vital garantizado para los primeros 1.500 kWh/año (*), con un IVA superreducido del 4% y reducción de cargos regulados y peajes, convirtiéndose automáticamente en tarifa social a coste cero para consumidores vulnerables. El sistema irá incrementando el IVA y los costes regulados de modo proporcional al consumo en tres tramos: Consumo normalizado, que es el hogar promedio español (entre 1.500 kWh/año hasta los 4.000 kWh/año) con un IVA del 10%, pero eliminando las asimetrías por las que el sector residencial subvenciona a la industria. Sobreconsumo, con IVA del 10% pero mayor participación en costes regulados. Y Sobreconsumo excesivo (más de 7.500 kWh/año), que incrementará el coeficiente de cargos y con el IVA al 21%."
+   },
+   {
+    "id": "sumar-0243",
+    "partido": "sumar",
+    "titular": "Reformar el mercado eléctrico para abaratar la energía cerca de las plantas",
+    "marca_actual": [],
+    "texto": "- **2.5. Reforma del mercado eléctrico para abaratar la energía en la proximidad de las plantas de generación**, contribuyendo al ahorro económico de los habitantes de la zona y potenciando la instalación de nuevas industrias."
+   },
+   {
+    "id": "sumar-0254",
+    "partido": "sumar",
+    "titular": "Reformar la Ley del Sector Eléctrico para recuperar la electricidad como utilidad pública",
+    "marca_actual": [],
+    "texto": "6. **Reforma de la Ley del Sector Eléctrico**\n- **6.1. Recuperación de utilidad pública de la electricidad**, incorporando como derecho el acceso universal y la disponibilidad de una señal precio que refleje con transparencia los costes reales que se originan, así como el pago por uso. Este objetivo se cumplirá a través de las siguientes medidas: normas de estabilidad en el funcionamiento del mercado mayorista, la modificación del marco retributivo de Renovables, Cogeneración y Residuos (RECORE), la aprobación del Fondo Nacional para la Sostenibilidad del Sistema Eléctrico (FNSSE) y la gestión y el reparto de los ingresos por CO2."
+   },
+   {
+    "id": "sumar-0255",
+    "partido": "sumar",
+    "titular": "Auditar los costes de generación eléctrica y retribuir cada tecnología según su coste",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- **6.2. Potenciar el papel y la intervención del Estado en el sector de la energía para poder garantizar las necesidades básicas** de la ciudadanía en este ámbito y llevar a cabo una auditoría pública sobre los costes reales de cada una de las tecnologías con las que se genera electricidad en España. Así, retribuiremos a cada una en función de dichos costes con el objetivo de no pagar toda la energía al precio que pertenece a la más costosa."
+   },
+   {
+    "id": "sumar-0256",
+    "partido": "sumar",
+    "titular": "Impedir que un mismo grupo integre generación, distribución y comercialización eléctrica",
+    "marca_actual": [],
+    "texto": "- **6.3. Impedir definitivamente la integración vertical de actividades de generación, distribución y comercialización en empresas del mismo grupo.** La existencia de monopolios naturales, como es el caso de las redes eléctricas, requiere de palancas regulatorias para que exista competencia. En la práctica, la separación entre actividades reguladas y no reguladas no es efectiva. En particular, impondremos una separación estricta de la actividad de distribución, del mismo modo que sucede en transporte."
+   },
+   {
+    "id": "sumar-0257",
+    "partido": "sumar",
+    "titular": "Reformar el mercado eléctrico marginalista hasta eliminarlo a medio plazo",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- **6.4. Reforma del mercado marginalista** con el objetivo, a medio plazo, de eliminarlo y sacar, a corto plazo del mercado las energías inframarginales no gestionables, como la nuclear. También apostaremos por todos los mecanismos bilaterales y a plazo, tanto por PPA (Power Purchase Agreement) como por CFD (Contract for Difference). También realizaremos subastas de capacidad, incluyendo almacenamiento e inclusión de la demanda y almacenamiento en consumo."
+   },
+   {
+    "id": "sumar-0258",
+    "partido": "sumar",
+    "titular": "Crear un fondo nacional para la sostenibilidad del sistema eléctrico",
+    "marca_actual": [],
+    "texto": "- **6.5. Creación de un fondo nacional para la sostenibilidad del sistema eléctrico (FNSSE):** Recuperaremos la figura cuya tramitación se ha aparcado durante dos años, apostando por revisar tanto las exenciones como el tiempo de aplicación."
+   },
+   {
+    "id": "sumar-0259",
+    "partido": "sumar",
+    "titular": "Recuperar la titularidad y gestión pública de las hidroeléctricas al caducar sus concesiones",
+    "marca_actual": [],
+    "texto": "7. **Recuperación de la titularidad pública de los aprovechamientos hidroeléctricos según vaya caducando su concesión que será gestionada directamente por organismos públicos.**"
+   },
+   {
+    "id": "sumar-0261",
+    "partido": "sumar",
+    "titular": "Mantener el calendario de cierre nuclear y aplicar una moratoria a nuevas iniciativas",
+    "marca_actual": [],
+    "texto": "9. **Hacia un cierre nuclear seguro y socialmente justo.** Sumar se compromete a mantener el calendario de cierre del parque nuclear español, aplicando una moratoria a cualquier nueva iniciativa nuclear, exigiendo revisiones e inversiones para garantizar la seguridad del proceso y subrayando la responsabilidad de los propietarios en el mismo. Mientras tanto, se propone sacar la energía nuclear del mercado marginalista por su efecto distorsionante, incrementar la tasa de residuos radiactivos y asegurar un proceso de transición justa de los trabajadores vinculados al sector."
+   },
+   {
+    "id": "sumar-0273",
+    "partido": "sumar",
+    "titular": "Exigir el canon hidroeléctrico sin exenciones y adaptar presas a inundaciones y sequías",
+    "marca_actual": [],
+    "texto": "4. **Nueva política hidroeléctrica.** Exigiremos el canon hidroeléctrico a las centrales hidroeléctricas sin exenciones. Asimismo, las centrales hidroeléctricas deberán adaptar las presas y embalses a escenarios más frecuentes de inundaciones y sequías debido al cambio climático para poder realizar desembalses con mayor previsibilidad generando menos impactos de inundaciones aguas abajo."
+   },
+   {
+    "id": "sumar-0391",
+    "partido": "sumar",
+    "titular": "Restablecer el suministro eléctrico en la Cañada Real de Madrid",
+    "marca_actual": [],
+    "texto": "12. **Situación específica de la Cañada Real en Madrid.** Se garantizará el respeto de los derechos humanos en la Cañada Real Galiana de Madrid, restableciendo el suministro eléctrico y abriendo una mesa de seguimiento participada por sus habitantes para realizar contratos de suministro, en cumplimiento de las recomendaciones del Defensor del Pueblo."
+   },
+   {
+    "id": "sumar-0453",
+    "partido": "sumar",
+    "titular": "Reconocer el confort climático como derecho social y crear refugios climáticos",
+    "marca_actual": [],
+    "texto": "7. **Políticas de bienestar contra el cambio climático.** La calidad del medioambiente influye de forma decisiva en nuestro bienestar. El cambio climático plantea graves amenazas para la salud y el desarrollo de una vida plena, especialmente de las personas en situaciones de mayor vulnerabilidad. Proponemos convertir el «confort climático» en un derecho social básico, que la administración debe estar obligada a garantizar a través de transferencias, refugios climáticos cercanos, sombras y zonas verdes.\n Es urgente impulsar, regular y exigir la climatización sostenible de recintos que concentran a población en situaciones de vulnerabilidad, como centros educativos o residencias de mayores u hospitales, así como adaptar y ampliar los servicios públicos –bibliotecas, parques, centros deportivos…– para establecer una red suficiente de espacios seguros frente a episodios climáticos extremos, como las olas de calor o de frío. Además, pondremos en marcha programas de preparación, protección y educación de la población en riesgo, que permitan identificar a los grupos en situaciones de vulnerabilidad de cada comunidad y desarrollar sistemas de alerta temprana, planificación y coordinación ante las emergencias climáticas. Asimismo, desarrollaremos un plan de choque contra la pobreza energética para garantizar los suministros energéticos básicos en hogares con especial vulnerabilidad."
+   },
+   {
+    "id": "erc-0333",
+    "partido": "erc",
+    "titular": "Elaborar planes de choque contra la pobreza energética y las viviendas precarias",
+    "marca_actual": [],
+    "texto": "- Elaborar i implementar plans de xoc contra la pobresa energètica i els habitatges precaris, inhabitables i insalubres."
+   },
+   {
+    "id": "erc-0436",
+    "partido": "erc",
+    "titular": "Automatizar el bono eléctrico y la condonación de deudas energéticas",
+    "marca_actual": [],
+    "texto": "- Reformar la regulació del bo elèctric, establir sistemes automatitzats de condonació del deute energètic per a famílies i persones vulnerables, de tal manera que l’Administració de l’Estat agilitzi i faciliti la implementació automàtica del bo elèctric per als col·lectius que se’n puguin beneficiar i evitant així, la generació de sobre-endeutament vers les companyies subministradores."
+   },
+   {
+    "id": "erc-0542",
+    "partido": "erc",
+    "titular": "Transferir a la Generalitat los ingresos de la subasta de derechos de emisión",
+    "marca_actual": [],
+    "texto": "- Transferir a la Generalitat de Catalunya els ingressos procedents de la subhasta dels drets d’emissió perquè siguin destinats a la lluita contra el canvi climàtic."
+   },
+   {
+    "id": "erc-0805",
+    "partido": "erc",
+    "titular": "Diagnóstico: oligopolio eléctrico y falta de competencia en el sector energético",
+    "marca_actual": [],
+    "texto": "Els darrers anys han deixat en evidència, una vegada més, les debilitats de l’oligopoli elèctric de l’estat espanyol. Davant el context global d’increment exponencial del preu de l'electricitat i del gas, les implicacions en el cas espanyol s’han vist agreujades per la manca de competència dins el sector energètic.\n\nA l'estat espanyol hi ha monopolis territorials de facto, amb companyies dominants en els segments de generació, distribució i comercialització repartides per zones, cosa que permet, entre altres, fer un ús captiu de l'energia hidràulica que no contribueix a controlar el preu de l’energia en moments excepcionals com els que hem patit. A més, aquest sistema centralitzat tant de concepció, com d'operadors que redueixen el nivell de competència, també distorsionen un desplegament de renovables adequat a la realitat territorial."
+   },
+   {
+    "id": "erc-0806",
+    "partido": "erc",
+    "titular": "Diagnóstico: el sistema marginalista encarece el precio de la electricidad",
+    "marca_actual": [],
+    "texto": "A l’insostenible encariment dels preus de l’electricitat tampoc ha ajudat l’actual sistema de fixació de preus de l’electricitat, basat en un sistema marginalista. Aquest model, el mateix per a tots els estats membres de la UE, fixa el preu de l’electricitat en una subhasta, on les empreses generadores d’electricitat expressen quanta energia poden produir i a quin preu. El sistema marginalista de fixació de preus comporta que es comenci a cobrir la demanda amb les ofertes més barates i la darrera tecnologia en entrar, la més cara, marqui el preu de la resta. A la pràctica, però, ni la competència és perfecte, ni la tecnologia, la informació i els recursos són a l’abast de tothom. Així, les ineficiències econòmiques que pot implicar el sistema marginalista (en situacions com la de preus molt alts del gas) s'hauran de corregir per garantir que no hi ha extracció de rendes a les persones consumidores."
+   },
+   {
+    "id": "erc-0807",
+    "partido": "erc",
+    "titular": "Las eficiencias del mercado eléctrico deben llegar también a los consumidores",
+    "marca_actual": [],
+    "texto": "A més, aquesta situació s’agreuja segons l’imperfecte que sigui la competència, i així va passar en el cas del mercat oligopolista espanyol; on trobem empreses que operen amb més d’una tecnologia i poden ajustar el que produeixen amb una o altra per tal de fixar el preu que els garanteix els màxims beneficis que, en canvi, no arriba a les persones consumidores. Així, tot i que és clar que la innovació aporta disrupció tècnica que permet resoldre el sistema energètic de manera més neta i eficient, aquestes eficiències econòmiques no han de recaure només en els operadors, sinó que també han d'arribar als consumidors. Per a fer-ho possible, cal que els ciutadans i les empreses passin de ser \"només consumidors\" a poder aportar serveis al conjunt del sistema pels quals puguin tenir ingressos. D'aquesta manera es reduirà el seu cost energètic i el del conjunt del sistema."
+   },
+   {
+    "id": "erc-0808",
+    "partido": "erc",
+    "titular": "Incrementar la competencia eléctrica y facilitar el acceso al autoconsumo",
+    "marca_actual": [],
+    "texto": "Així doncs, aquesta evident falta de competència, més enllà del context geopolític, ha comportat un encariment dels preus de l’electricitat com mai s’havia vist. Per tot això, cal incrementar de manera clara la competència en tots els segments i afegir nous actors al sistema, en la línia del que estableix la Directiva de Mercat Interior de l’Electricitat. També ha de ser una prioritat màxima emprendre totes aquelles accions que tinguin com a objectiu facilitar les condicions d'accés a l'autoconsum."
+   },
+   {
+    "id": "erc-0814",
+    "partido": "erc",
+    "titular": "Democratizar el mercado energético con precios justos y sin monopolios",
+    "marca_actual": [],
+    "texto": "4. **Democratització del mercat energètic** amb uns preus justos i lliures de monopolis."
+   },
+   {
+    "id": "erc-0816",
+    "partido": "erc",
+    "titular": "Impulsar una nueva ley del sector eléctrico y otra de gases renovables",
+    "marca_actual": [],
+    "texto": "- Impulsar una nova llei del sector elèctric i una llei dels gasos renovables (en substitució de la hidrocarburs) que transposi les directives del Clean Energy package i actualitzi la realitat del sector als reptes climàtics, de seguretat energètica i econòmics que tenim plantejats durant la propera dècada."
+   },
+   {
+    "id": "erc-0820",
+    "partido": "erc",
+    "titular": "Auditar los costes del sistema eléctrico para modificar la subasta eléctrica",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- Impulsar una auditoria dels costos reals del sistema elèctric: models de producció, transport i distribució, amb l’objectiu de modificar l’actual sistema de subhasta elèctrica i situar el deute real de tarifa elèctrica."
+   },
+   {
+    "id": "erc-0822",
+    "partido": "erc",
+    "titular": "Impedir prácticas oligopolísticas e impulsar redes de distribución eléctrica de titularidad pública",
+    "marca_actual": [],
+    "texto": "- Impedir les pràctiques oligopolístiques en els sectors energètics, mitjançant la modificació de les lleis bàsiques, per:\n - a) trencar la integració vertical del sistema elèctric\n - b) impulsar que les xarxes de distribució siguin de titularitat pública"
+   },
+   {
+    "id": "erc-0823",
+    "partido": "erc",
+    "titular": "Recuperar y traspasar a las comunidades la titularidad pública de las centrales hidroeléctricas",
+    "marca_actual": [],
+    "texto": "- Recuperar i traspassar la gestió i la titularitat pública de les centrals hidroelèctriques a la Generalitat de Catalunya, la Generalitat Valenciana i al Govern de les Illes Balears."
+   },
+   {
+    "id": "erc-0824",
+    "partido": "erc",
+    "titular": "Abrir los mercados de la energía a la demanda, almacenamiento y comunidades locales",
+    "marca_actual": [],
+    "texto": "- Vetllar que, mitjançant la transposició de la Directiva 2019/944 de Mercat Intern, es contempli obrir els mercats de l’energia, com el de la regulació primària o FCR, a la participació de la demanda i emmagatzematge, amb especial atenció a la figura de l’agregador independent i les comunitats locals d’energia."
+   },
+   {
+    "id": "erc-0826",
+    "partido": "erc",
+    "titular": "Crear una plataforma de datos de recursos energéticos distribuidos con operador neutro",
+    "marca_actual": [],
+    "texto": "- Crear una plataforma de dades de recursos distribuïts, amb l’objecte de garantir una informació simètrica a tots els agents. Aquesta informació haurà de ser operada per un agent neutre, fàcilment accessible i habilitar la cessió a terceres parts que el consumidor decideixi i doni el seu coneixement expressament."
+   },
+   {
+    "id": "erc-0829",
+    "partido": "erc",
+    "titular": "Actualizar y redefinir el sistema marginalista de fijación de precios",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- Actualitzar i redefinir el sistema marginalista de fixació de preus."
+   },
+   {
+    "id": "erc-0830",
+    "partido": "erc",
+    "titular": "Trasladar las redes de 25 y 30 kV a la tarifa eléctrica 6.2",
+    "marca_actual": [],
+    "texto": "- Modificar la normativa de tal manera que les xarxes de 25 i 30 kV es traslladin al nivell de tensió 2 de la tarifa, en concret a la tarifa 6.2."
+   },
+   {
+    "id": "erc-0831",
+    "partido": "erc",
+    "titular": "Permitir cambios de potencia estacional para ajustar el precio de la energía",
+    "marca_actual": [],
+    "texto": "- Impulsar el reglament que permeti els canvis de potència estacional, amb l’objectiu que les empreses i els consumidors adaptin millor les seves necessitats d’energia i així aconseguir un preu més ajustat a la demanda real."
+   },
+   {
+    "id": "erc-0911",
+    "partido": "erc",
+    "titular": "Diagnóstico: crisis residencial, inacción del Estado y especulación con el alquiler",
+    "marca_actual": [],
+    "texto": "L’accés a l’habitatge és un principi rector a la Constitució; malgrat això, les institucions de l’Estat no han fet cap política efectiva per afrontar la greu crisi residencial que pateix la ciutadania. Ans al contrari, la inacció de les polítiques d’habitatge ha comportat que hàgim passat d’una bombolla immobiliària a una crisi en el model de lloguer que ha permès l’expansió del model de negoci especulatiu gestionat per fons d’inversió internacionals sense cap valor social afegit\n\nLa crisi de l’habitatge de lloguer i el manteniment de la precarietat laboral està expulsant desenes de famílies cada dia de casa seva davant la impossibilitat de destinar el 60% dels seus ingressos fixos al pagament d’aquest lloguer.\n\nParal·lelament, les majories polítiques dels grans partits han bloquejat sistemàticament les iniciatives encaminades a lluitar contra xacres com els desnonaments o la implementació de la dació en pagament, que havia d’impedir que una família hagués de seguir fent front al deute hipotecari pendent i quedés al carrer sense tenir garantida una alternativa residencial.\n\nAquesta situació injusta, que els tribunals europeus han denunciat repetidament, se segueix produint mentre l’estoc d’habitatge rescatat als bancs amb diners públics s’està subhastant a fonts d’inversió internacionals en lloc de destinar-los a un parc públic d’habitatge."
+   },
+   {
+    "id": "junts-0029",
+    "partido": "junts",
+    "titular": "Exigir que consumidores y contribuyentes no asuman las indemnizaciones a las eléctricas",
+    "marca_actual": [],
+    "texto": "- Indemnització a les elèctriques. Continuem exigint que ni el consumidor ni el contribuent hagin d’assumir les indemnitzacions que l’Estat ha pagat a les grans empreses elèctriques mentre aquestes han obtingut rècord de beneficis per l’escalada de preus."
+   },
+   {
+    "id": "junts-0032",
+    "partido": "junts",
+    "titular": "El TC ha suspendido medidas catalanas contra los desahucios y la pobreza energética",
+    "marca_actual": [],
+    "texto": "- Exclusió residencial i pobresa energètica. El Parlament de Catalunya ha aprovat diverses lleis per afrontar l’emergència en l’àmbit de l’habitatge i la pobresa energètica, amb mesures per solucionar situacions de sobreendeutament i evitar desnonaments. El TC ha anat suspenent, parcialment, algunes de les mesures, fet que ha complicat la gestió, per part de la Generalitat i els ajuntaments, dels nombrosos casos d’emergència social vinculats als desnonaments."
+   },
+   {
+    "id": "junts-0454",
+    "partido": "junts",
+    "titular": "Revertir las tarifas de acceso eléctrico que penalizan a pymes y fábricas",
+    "marca_actual": [],
+    "texto": "- Revertir tarifes d’accés elèctric que penalitzen les nostres pimes i les fàbriques que s’alimenten a una tensió de 25 kV i han de pagar peatges superiors que les empreses d’altres punts de l’Estat que s'alimenten a tensions superiors als 30 kV amb peatges inferiors. Aquesta situació i aquest greuge dura des de l’any 2019 i situa el nostre teixit productiu en un gran desavantatge competitiu. Acabar, per tant, amb la discriminació a l’alça en el pagament de peatges de les línies que alimenten la xarxa de mitja tensió catalana respecte d’altres xarxes de mitja tensió, ja que suposen un cost més alt per a la indústria catalana."
+   },
+   {
+    "id": "junts-0466",
+    "partido": "junts",
+    "titular": "Establecer un precio de la electricidad con tres tramos de consumo",
+    "marca_actual": [],
+    "texto": "- Establir un preu de l’electricitat no lineal amb tres trams de consum que afavoreixi el dret al subministrament elèctric bàsic a preus assequibles i penalitzi, per contra, el sobreconsum, amb un primer tram a preu molt baix que faci la funció de servei mínim universal."
+   },
+   {
+    "id": "junts-0474",
+    "partido": "junts",
+    "titular": "Potenciar autoconsumo y grandes renovables y recuperar concesiones hidráulicas de la CHE",
+    "marca_actual": [],
+    "texto": "- Potenciar la implantació renovable en tots els fonts: sistemes d’autoproducció per a autoconsum, però també grans renovables per poder donar compliment a la PROENCAT i recuperar concessions hidràuliques que gestiona la CHE per poder tornar-les a potenciar i convertir-les, a través de la gestió pública, en centrals hidroelèctriques reversibles."
+   },
+   {
+    "id": "junts-0477",
+    "partido": "junts",
+    "titular": "Regular la producción hidroeléctrica para evitar sequías posteriores",
+    "marca_actual": [],
+    "texto": "- Regular la producció d’energia hidroelèctrica per evitar sequeres posteriors."
+   },
+   {
+    "id": "junts-0478",
+    "partido": "junts",
+    "titular": "Sacar la nuclear y la gran hidráulica de la subasta eléctrica",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- Treure la nuclear i la gran hidràulica de la subhasta elèctrica i tancar contractes a llarg termini."
+   },
+   {
+    "id": "junts-0479",
+    "partido": "junts",
+    "titular": "Crear un mercado catalán de contratación de energía eléctrica a plazo",
+    "marca_actual": [],
+    "texto": "- Crear un mercat català de contractació d’energia elèctrica a termini."
+   },
+   {
+    "id": "junts-0527",
+    "partido": "junts",
+    "titular": "Impedir que el coste energético básico suba muy por encima de los salarios",
+    "marca_actual": [],
+    "texto": "- La política energètica dirigida al consumidor s’ha de modificar per impedir que el cost dels serveis energètics bàsics s’incrementi molt per sobre dels salaris."
+   },
+   {
+    "id": "junts-0528",
+    "partido": "junts",
+    "titular": "Crear un fondo de garantía contra los cortes de suministro a consumidores vulnerables",
+    "marca_actual": [],
+    "texto": "- Crear un fons de garantia per a la protecció dels consumidors vulnerables amb càrrec als pressupostos generals de l’Estat i transferirne la gestió a la Generalitat perquè pugui evitar que es produeixin talls de subministrament elèctric o de gas a les persones amb vulnerabilitat energètica."
+   },
+   {
+    "id": "junts-0623",
+    "partido": "junts",
+    "titular": "Reclamar más prestaciones para enfermos de ELA y otras enfermedades muy dependientes",
+    "marca_actual": [],
+    "texto": "- Reactivar les iniciatives legislatives destinades a reclamar més prestacions pels malalts d’ELA i altres malalties amb un alt grau de dependència, aportant més recursos des dels ministeris de Sanitat i de Drets Socials i aconseguint que se’ls consideri, en els casos de necessitat de respiradors o aparells de gran consum energètic, consumidors vulnerables d’electricitat."
+   },
+   {
+    "id": "bildu-0020",
+    "partido": "bildu",
+    "titular": "Prorrogar indefinidamente el tope al gas y la contención de precios eléctricos",
+    "marca_actual": [],
+    "texto": "- Prorrogar indefinidamente el tope al gas y la contención de precios de la generación eléctrica hasta que los precios retrocedan a los valores previos al aumento descontrolado de los últimos años."
+   },
+   {
+    "id": "bildu-0021",
+    "partido": "bildu",
+    "titular": "Hacer efectiva y accesible la tarifa TUR4 para calderas comunitarias",
+    "marca_actual": [],
+    "texto": "- Hacer efectiva y accesible la nueva tarifa TUR4 para calderas comunitarias que afecta a miles de familias vascas."
+   },
+   {
+    "id": "bildu-0030",
+    "partido": "bildu",
+    "titular": "Hacer permanente la prohibición de cortar suministros básicos a personas vulnerables",
+    "marca_actual": [],
+    "texto": "- Convertir en permanente la prohibición de cortes de suministros básicos para personas y familias vulnerables y ampliar por ley el acceso y duración del Suministro Mínimo Vital."
+   },
+   {
+    "id": "bildu-0045",
+    "partido": "bildu",
+    "titular": "Cambiar el sistema marginalista de fijación de precios energéticos europeos",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- Proponer y ejecutar desde la Presidencia de la UE el cambio y transformación del sistema marginalista de fijación de precios energéticos europeos para acabar con el injusto sistema actual y establecer precios diferenciados y acordes al coste real para cada sistema de generación."
+   },
+   {
+    "id": "bildu-0046",
+    "partido": "bildu",
+    "titular": "Facilitar la creación de empresas públicas de comercialización de electricidad",
+    "marca_actual": [],
+    "texto": "- Impulsar y facilitar mediante los cambios legislativos correspondientes la creación de empresas públicas de comercialización de electricidad en todas las escalas institucionales. El objetivo de esta medida es doble: hacer frente a la ausencia de bienestar energético de multitud de hogares y restar poder de mercado a las grandes compañías eléctricas."
+   },
+   {
+    "id": "bildu-0048",
+    "partido": "bildu",
+    "titular": "Asegurar el suministro de agua y sancionar el uso irregular de los pantanos",
+    "marca_actual": [],
+    "texto": "Esta nueva política debe permitir asegurar el suministro tanto a la población como al ámbito agrícola, impulsando mediante inversiones suficientes la innovación y las necesarias transformaciones necesarias en los sectores agrícolas más afectados.\n\nDeberán endurecerse asimismo los mecanismos de control y sanción sobre las empresas energéticas que hacen una utilización irregular de los pantanos y las reservas hídricas para la generación de energía con el objetivo de rebajar costes y ampliar beneficios mediante la manipulación del mercado y los precios."
+   },
+   {
+    "id": "pnv-0003",
+    "partido": "pnv",
+    "titular": "Balance: cupo, Ingreso Mínimo Vital, inversiones y otros logros de la legislatura",
+    "marca_actual": [],
+    "texto": "Aun en esta situación, EAJ-PNV, fiel a su concepción de la política como diálogo y pacto siempre en defensa de los intereses de la ciudadanía a la que representa, ha conseguido importantes logros. A destacar, la actualización de la Ley Quinquenal de Cupo 2021-2026 y la modificación de la ley de Concierto; y, por primera vez, se ha reconocido la capacidad de endeudamiento propio para las Diputaciones Forales; hemos conseguido la transferencia del Ingreso Mínimo Vital y su coordinación con la Renta de Garantía de Ingresos; hemos logrado para Donostia los terrenos de los cuarteles de Loiola para propiciar su desarrollo y contribuir a combatir el problema de la vivienda; hemos conseguido salvaguardar el modelo de EITB en la ley audiovisual; hemos facilitado la concertación de los nuevos impuestos y tasas; fuimos los primeros que planteamos el desacople entre el precio de la electricidad y el del gas para abaratar los recibos; hemos posibilitado el reconocimiento oficial de las selecciones de pelota y de surf; hemos logrado importantes inversiones en infraestructuras ferroviarias, hidráulicas y otros proyectos relevantes para la CAV y la CFN; inversiones en materia de energía e I+D+i, con especial seguimiento del reparto de fondos europeos, etc."
+   },
+   {
+    "id": "pnv-0103",
+    "partido": "pnv",
+    "titular": "Nuevo modelo energético con mix de energías y neutralidad climática en 2050",
+    "marca_actual": [],
+    "texto": "La crisis energética nos ha mostrado, por un lado, la necesidad de tener mayor flexibilidad del sistema eléctrico para desplazar a los combustibles fósiles y, por otro, la sensibilidad del precio de la electricidad a los precios de los combustibles fósiles, lo que ha evidenciado la obligación que tenemos de acelerar el despliegue de las renovables para contar con energía asequible y limpia que, además, actuará como palanca para la reindustrialización y la cohesión social.\n\nEl sistema energético está ante la mayor transformación de los últimos 100 años. Una transformación que debe garantizar el suministro energético, ser climáticamente neutros en 2050 y mantener la competitividad de la economía. Por eso, necesitamos un nuevo modelo energético basado en un mix de energías y nuevas tecnologías que permitan una transición sostenible, y que dé respuesta al trilema: medio ambiente, seguridad del suministro y precio asequible para la ciudadanía y para las empresas."
+   },
+   {
+    "id": "pnv-0105",
+    "partido": "pnv",
+    "titular": "Mantener el bono social eléctrico y térmico para los consumidores vulnerables",
+    "marca_actual": [],
+    "texto": "- Mantener los sistemas actuales de protección a los consumidores energéticos vulnerables y en riesgo de exclusión social, tanto con el bono social eléctrico, bono eléctrico de justicia energética y bono social térmico, así como incorporar nuevas medidas de transición justa dentro del proceso de descarbonización de los hogares más vulnerables."
+   },
+   {
+    "id": "pnv-0106",
+    "partido": "pnv",
+    "titular": "Impulsar comunidades energéticas, generación cercana y agregación de consumos",
+    "marca_actual": [],
+    "texto": "- Fomentar la participación ciudadana en la generación de energía renovable, impulsando la creación de comunidades energéticas, la generación cercana al consumo, y la agregación de consumos para favorecer su participación en el mercado eléctrico."
+   },
+   {
+    "id": "pnv-0109",
+    "partido": "pnv",
+    "titular": "Estudiar en dos años el impacto del nuevo cálculo del PVPC",
+    "marca_actual": [],
+    "texto": "- Dado que el Ejecutivo ha modificado la metodología de cálculo del Precio Voluntario para el Pequeño Consumidor (PVPC), que incorpora una cesta de precios a medio y largo plazo para evitar las fuertes oscilaciones en el precio y que EAJ-PNV ha venido impulsando en la anterior legislatura, propondremos realizar un estudio acerca de su impacto en el plazo de dos años desde su entrada en vigor."
+   },
+   {
+    "id": "pnv-0110",
+    "partido": "pnv",
+    "titular": "Abrir la tarifa PVPC a todas las comercializadoras",
+    "marca_actual": [],
+    "texto": "- Abrir la tarifa PVPC a todas las comercializadoras."
+   },
+   {
+    "id": "pnv-0112",
+    "partido": "pnv",
+    "titular": "Desarrollar contratos PPA de electricidad a medio-largo plazo con garantía del Estado",
+    "marca_actual": [],
+    "texto": "- Desarrollar reglamentariamente sistemas de contratación de energía eléctrica a medio-largo plazo para las industrias y empresas, en general, mediante fórmulas PPA con garantía del Estado, más allá de la del fondo de garantía para los consumidores electrointensivos, pudiendo habilitar además plataformas de negociación con contratos estandarizados para que de esta forma el precio sea más transparente."
+   },
+   {
+    "id": "pnv-0113",
+    "partido": "pnv",
+    "titular": "Revisar los criterios para ser consumidor electrointensivo e incluir a más empresas",
+    "marca_actual": [],
+    "texto": "- Revisar y mejorar los criterios de obtención de la condición de consumidor electrointensivo, ya que actualmente un gran número de empresas se queda fuera de esta calificación por no cumplir alguno de los requisitos requeridos. Algunos puntos de mejora del Estatuto serían: reducir la exigencia de consumo mínimo en periodo tarifario P6, considerar a las empresas de un mismo grupo empresarial por encima de un umbral de consumo eléctrico conjunto, o facilitar el cumplimiento de la obligación de contratar consumo eléctrico a plazo mediante la posibilidad de su participación en las subastas de renovables."
+   },
+   {
+    "id": "pnv-0117",
+    "partido": "pnv",
+    "titular": "Regular la figura del agregador independiente de consumidores eléctricos",
+    "marca_actual": [],
+    "texto": "- Desarrollar reglamentariamente, y con la máxima celeridad, la figura del agregador como agente efectivo del sector eléctrico. Este tema es de gran interés para las empresas industriales de cara a incorporar a las pymes en una participación más activa en los servicios de flexibilidad del sistema eléctrico (gestión de la demanda, servicios de ajuste, etc.)."
+   },
+   {
+    "id": "pnv-0121",
+    "partido": "pnv",
+    "titular": "Adecuar el calendario de tarifas de acceso al consumidor de alta tensión",
+    "marca_actual": [],
+    "texto": "- Adecuar el calendario al consumidor de alta tensión ya que la demanda por precio tendería a acomodarse a los momentos del día con mucha fotovoltaica."
+   },
+   {
+    "id": "pnv-0122",
+    "partido": "pnv",
+    "titular": "Estudiar una tarifa de acceso nocturna más competitiva para la industria",
+    "marca_actual": [],
+    "texto": "- Seguir con detenimiento la tendencia de evolución del consumo nocturno, porque actualmente se está aplanando la curva de carga diaria, y estudiar la posibilidad de implantar una tarifa de acceso nocturna más competitiva y ajustada al horario de los turnos laborales (noche para fabricación) con el objetivo de atraer demanda industrial y optimizar el uso de las redes, si la generación diurna de la fotovoltaica induce precios del mercado spot más bajos, atrayendo demanda eléctrica a ese período del día."
+   },
+   {
+    "id": "pnv-0126",
+    "partido": "pnv",
+    "titular": "Celebrar subastas de energía solo para eólica off-shore con potencia máxima anual",
+    "marca_actual": [],
+    "texto": "- El desarrollo tecnológico asociado a las instalaciones de generación eólica off-shore tiene aún un largo recorrido, siendo clave especialmente el posicionamiento en las tecnologías flotantes. Subastas de energía entre instalaciones, únicamente off-shore y con un máximo de potencia instalada por año, permitirán impulsar estos desarrollos minimizando el riesgo de inversión."
+   },
+   {
+    "id": "pnv-0127",
+    "partido": "pnv",
+    "titular": "Modernizar las redes eléctricas urbanas y las redes internas de los edificios",
+    "marca_actual": [],
+    "texto": "- La electrificación de consumos en el sector residencial (climatización con bomba de calor) y en la movilidad (vehículo eléctrico) requieren de una actualización y modernización de las redes de distribución urbanas, que deberán ir acompañadas de apoyos a la modernización de redes internas de edificios (apoyos a las comunidades de vecinos)."
+   },
+   {
+    "id": "pnv-0131",
+    "partido": "pnv",
+    "titular": "Dar liquidez al mercado eléctrico a plazo para favorecer a comercializadores independientes",
+    "marca_actual": [],
+    "texto": "- Impulsar medidas para introducir liquidez al mercado para fomentar la contratación a plazo por parte de los comercializadores independientes, mientras se mantenga un contexto de incremento de la concentración del nivel del mercado minorista y la reducida liquidez de los mercados a plazo. Así, además, se favorece la competencia de los agentes pequeños que no tienen generación propia o tienen más difícil acceder a ella y se dota a las empresas independientes de electricidad a buen precio para que su venta sea competitiva y poder ofrecer precios más económicos a las y los consumidores."
+   },
+   {
+    "id": "pnv-0132",
+    "partido": "pnv",
+    "titular": "Armonizar en la Unión Europea las medidas de intervención del mercado eléctrico",
+    "marca_actual": [],
+    "texto": "- Armonizar en la Unión Europea las medidas de intervención en el mercado que puedan ser necesarias en el futuro."
+   },
+   {
+    "id": "bng-0023",
+    "partido": "bng",
+    "titular": "Control público gallego de la energía y sectores estratégicos, con tarifa eléctrica gallega",
+    "marca_actual": [],
+    "texto": "- Asunción por parte dos poderes públicos galegos de plena capacidade para exercer o control público dos nosos recursos, dos sectores estratéxicos da economía e, especialmente, da produción de enerxía. Isto é básico para poder estabelecer unha Tarifa eléctrica galega baseada nun modelo tarifario que abarate o prezo da electricidade e permita que este ben público reverta no desenvolvemento social e económico do país e na eliminación da exclusión enerxética."
+   },
+   {
+    "id": "bng-0174",
+    "partido": "bng",
+    "titular": "Mantener de forma permanente el IVA de luz, gas y biomasa al 5 %",
+    "marca_actual": [],
+    "texto": "- Estabelecer **a permanencia da rebaixa do IVE da electricidade, gas,** biomasa para quecemento e madeira para leña no 5 %, e do resto de subministracións básicas."
+   },
+   {
+    "id": "bng-0175",
+    "partido": "bng",
+    "titular": "Mantener el Impuesto Especial sobre la Electricidad en el 0,5 %",
+    "marca_actual": [],
+    "texto": "- Estabelecer a **permanencia da rebaixa do Imposto Especial sobre a Electricidade (IEE)** do 5,1 % ao 0,5 %."
+   },
+   {
+    "id": "bng-0221",
+    "partido": "bng",
+    "titular": "Impulsar una tarifa eléctrica gallega con peajes de transporte reducidos",
+    "marca_actual": [],
+    "texto": "- Impulsar unha **tarifa eléctrica galega** que considere, a través de redución nas peaxes do transporte, o papel da Galiza de nación excedentaria na produción eléctrica, compensando o impacto ambiental e social derivado da súa produción."
+   },
+   {
+    "id": "bng-0222",
+    "partido": "bng",
+    "titular": "Reformar la factura para retribuir a las eléctricas según costes reconocidos",
+    "marca_actual": [
+     "reformar"
+    ],
+    "texto": "- **Modificar a estrutura do sistema eléctrico,** reformando a configuración da factura enerxética para pór fin á especulación das grandes eléctricas e garantindo que a súa retribución se estipule con base aos custos recoñecidos de produción."
+   },
+   {
+    "id": "bng-0227",
+    "partido": "bng",
+    "titular": "Considerar la electricidad bien básico y prohibir definitivamente los cortes de suministro",
+    "marca_actual": [],
+    "texto": "- Impulso da consideración da **electricidade como ben básico para a poboación,** garantindo o acceso da poboación cun mecanismo que supere a formulación do bono social e as súas carencias, e prohibindo definitivamente os cortes de subministro."
+   },
+   {
+    "id": "bng-0230",
+    "partido": "bng",
+    "titular": "Recuperar las concesiones de los embalses para crear una empresa energética pública gallega",
+    "marca_actual": [],
+    "texto": "- Impulso á **recuperación das concesións dos encoros** (en moitos casos outorgadas durante o franquismo) e á súa transferencia á Galiza como base para a creación dunha empresa pública galega en materia de enerxía."
+   },
+   {
+    "id": "upn-0040",
+    "partido": "upn",
+    "titular": "Mejorar el suministro eléctrico y los servicios financieros en pequeñas poblaciones",
+    "marca_actual": [],
+    "texto": "- Firma de un convenio con el Ministerio de Economía para la mejora de suministro eléctrico y acceso a servicios financieros en pequeñas poblaciones y personas vulnerables."
+   },
+   {
+    "id": "ecp-0035",
+    "partido": "ecp",
+    "titular": "Recuperar la propiedad pública del agua, el gas y la electricidad",
+    "marca_actual": [],
+    "texto": "- Reapropiació pública de sectors estratègics com l’aigua, el gas o l’electricitat. Això implica en alguns casos, com ara en l’energia, la creació d’un operador públic potent, que recuperi la propietat pública de la xarxa elèctrica i actuï atenent a necessitats i interessos socials i ecològics. En altres casos implica que la propietat i la gestió no puguin caure en mans d’interessos lucratius, com en el cas del suport a la remunicipalització de l’aigua. Aquests processos s’han de dur a terme mitjançant el diàleg social i garantint la continuïtat de les plantilles i el reconeixement dels drets laborals adquirits. Caldrà també impulsar la creació d’una teleoperadora de propietat pública."
+   },
+   {
+    "id": "ecp-0257",
+    "partido": "ecp",
+    "titular": "Apostar por un sistema eléctrico público, democrático y descentralizado frente al oligopolio",
+    "marca_actual": [],
+    "texto": "Els pròxims anys l’era dels combustibles fòssils haurà de donar pas a un model energètic sostenible i sense emissions. Volem aprofitar aquest pas per democratitzar el sector de l’energia en totes les seves vessants, començant per un sector elèctric que a l’estat espanyol està en mans d’una minoria privilegiada.\n\nEl sector elèctric està en mans d’un oligopoli que domina totes les fases del procés, des de la generació fins a la comercialització, i opera amb enormes beneficis escandalosos . Hi ha un excés de capacitat de generació elèctrica instal·lada molt per sobre dels màxims històrics de consum, un dels preus de l’electricitat més elevats d’Europa.\n\nPer això proposem apostar per un sistema elèctric públic, més democràtic i més descentralitzat:"
+   },
+   {
+    "id": "ecp-0258",
+    "partido": "ecp",
+    "titular": "Impulsar un nuevo operador público energético estatal",
+    "marca_actual": [],
+    "texto": "- Impulsar un nou **operador públic energètic estatal** seguint el model de Barcelona."
+   },
+   {
+    "id": "ecp-0259",
+    "partido": "ecp",
+    "titular": "Asumir la gestión pública directa de las hidroeléctricas al caducar la concesión",
+    "marca_actual": [],
+    "texto": "- Internalitzar mitjançant una llei, la gestió directa de les centrals hidroelèctriques quan la concessió caduqui, sigui quina sigui la seva titularitat. L’explotació serà assumida pels organismes públics corresponents."
+   },
+   {
+    "id": "ecp-0260",
+    "partido": "ecp",
+    "titular": "Reformar el mercado eléctrico para acabar con los «beneficios caídos del cielo»",
+    "marca_actual": [],
+    "texto": "- Reforma profunda del mercat elèctric, incloent-hi un càrrec a la sobre-retribució que acabi amb els «beneficis caiguts del cel» de certes centrals de generació."
+   },
+   {
+    "id": "ecp-0261",
+    "partido": "ecp",
+    "titular": "Crear una tarifa eléctrica progresiva, con coste cero para consumidoras vulnerables",
+    "marca_actual": [],
+    "texto": "- Un sistema tarifari per al consumidor domèstic, que sigui progressiu i tingui en compte les característiques de la unitat familiar. Aquest sistema assegurarà un consum mínim vital garantit per als primers 1.500 kWh/any, amb un IVA superreduït del 4% i reducció de càrrecs regulats i peatges, convertint-se automàticament a **Tarifa social a cost zero** per a consumidores vulnerables. El sistema anirà incrementant l’IVA i els costos regulats de manera proporcional al consum en tres trams: consum normalitzat, que és la llar mitjana espanyola (entre 1.500 kWh/ any fins als 4.000 kWh/any), amb un IVA del 10%, però eliminant les asimetries per les quals el sector residencial subvenciona la indústria, sobreconsum, amb IVA del 10% però més participació en costos regulats, i sobre-consum excessiu (més de 7.500 kWh/any), que incrementarà el coeficient de càrrecs i amb l’IVA a l’IVA 21%."
+   },
+   {
+    "id": "ecp-0262",
+    "partido": "ecp",
+    "titular": "Democratizar el sistema eléctrico y elevar al 100 % el capital público de REE",
+    "marca_actual": [],
+    "texto": "- Mesures de democratització del sistema elèctric, incloent-hi:\n - L’obligació que, per a nous projectes de generació renovable, s’obri part de la inversió a les persones que resideixin a les proximitats d’aquest, així com a cooperatives, petites i mitjanes empreses i municipis propers.\n - Atorgar ajuts directes a la inversió per a les instal·lacions de petita potència promogudes per entitats locals, ciutadanes o cooperatives per al consum elèctric de proximitat.\n - Obligació per part de l’Estat d’incrementar progressivament la seva participació en el capital de Xarxa Elèctrica d’Espanya fins a assolir el 100%.\n - Re-apropiar-se des de l’àmbit públic de la xarxa de transport. Impulsarem l’obligació per part de l’Estat d’incrementar progressivament la seva participació en el capital de Red.\n - Impulsar la modernització de la REE per adaptar-la al nou model energètic de generació descentralitzada, facilitant línies d’evacuació i transport amb el mínim impacte ambiental i sobre l’activitat agrària. (acceptada).\n - Posar fi al domini de l’oligopoli. Garantir la separació real i efectiva dels grups verticalment integrats del sector elèctric, de forma que les mateixes empreses no puguin tenir una posició dominant en la producció, la distribució i la comercialització d’energia."
+   },
+   {
+    "id": "ecp-0267",
+    "partido": "ecp",
+    "titular": "Crear empresas públicas estatales, catalanas y locales para instalar energías renovables",
+    "marca_actual": [],
+    "texto": "- Facilitar i promoure la creació d’empreses públiques a l’àmbit estatal, català i local per promoure la instal·lació d’energies renovables."
+   },
+   {
+    "id": "ecp-0276",
+    "partido": "ecp",
+    "titular": "Mantener el calendario de cierre nuclear y aprobar planes de transición justa",
+    "marca_actual": [],
+    "texto": "- Impulsar mesures de foment de la mobilitat elèctrica:\n - Compromís a mantenir el calendari de tancament del parc nuclear, aplicant una moratòria a qualsevol nova iniciativa nuclear, exigint revisions i inversions per garantir la seguretat del procés i subratllant-hi la responsabilitat dels propietaris. Mentrestant, es proposa treure l’energia nuclear del mercat marginalista pel seu efecte distorsionant, incrementar la taxa de residus radioactius i assegurar un procés de transició justa dels treballadors vinculats al sector.\n - Establir plans de transició justa per a les comarques afectades pels tancaments de centrals, impulsant polítiques de reindustrialització i creació de nova ocupació, especialment en el sector de les renovables i l’economia verda, i plans socials per als treballadors i treballadores de les empreses afectades."
+   },
+   {
+    "id": "ecp-0285",
+    "partido": "ecp",
+    "titular": "Rehabilitar energéticamente 500.000 hogares, con prioridad a la pobreza energética",
+    "marca_actual": [],
+    "texto": "- Posar en marxa un pla estatal de rehabilitació energètica que estableixi els recursos i les prioritats d’intervenció, i que prioritzi les actuacions destinades a reduir els consums energètics dels habitatges en situació de pobresa energètica. Actuarem en 500.000 llars prioritzant aquelles amb famílies o a barris més vulnerables. Dit pla és complementari al fons de millora de barris creat per la nostra llei de barris verds aprovada al Parlament de Catalunya."
+   },
+   {
+    "id": "ecp-0287",
+    "partido": "ecp",
+    "titular": "Obligar a las eléctricas a facilitar a los ciudadanos sus datos de consumo",
+    "marca_actual": [],
+    "texto": "- Obligar les companyies elèctriques a posar a disposició dels ciutadans les dades dels seus consums i promoure programes de reducció de la factura energètica domèstica i del petit comerç."
+   },
+   {
+    "id": "ecp-0447",
+    "partido": "ecp",
+    "titular": "Cancelar los proyectos activos de líneas de muy alta tensión",
+    "marca_actual": [],
+    "texto": "- Cancel·larem els projectes en actiu de línies de molt alta tensió (MAT) i considerar la necessitat de les que es troben en funcionament."
+   },
+   {
+    "id": "ecp-0506",
+    "partido": "ecp",
+    "titular": "Diagnóstico: los suministros básicos siguen siendo un problema para familias vulnerables",
+    "marca_actual": [],
+    "texto": "Disposar d’aigua, llum i gas a la llar és dret bàsic per tal de poder viure amb dignitat. Tanmateix, moltes persones de l’estat espanyol pateixen vulnerabilitat energètica, és a dir, tenen dificultats severes per poder pagar les factures d’aquests subministraments. Pateixen talls de subministrament fet que va causar mortalitat associada, mentre les empreses subministradores d’aquests serveis repartien milers de milions en dividends als seus accionistes.\n\nA Catalunya es va impulsar i aprovar, mitjançant una Iniciativa Legislativa Popular (ILP), la llei 24/2015, del 29 de juliol, de mesures urgents per a afrontar l’emergència en l’àmbit de l’habitatge i la pobresa energètica que mostra quin és el camí a seguir.\n\nDurant aquest mandat, el Govern d’Unidas Podemos i el PSOE van modificar el bo social elèctric millorant l’accés de les persones vulnerables. També s’han implementat diverses mesures de lluita contra la inflació que han repercutit en moderar l’alça de preus dels subministraments.\n\nMalgrat això l’accés a l’energia i els subministraments bàsics continua sent un problema per a moltes famílies vulnerables. Per això proposem:"
+   },
+   {
+    "id": "ecp-0507",
+    "partido": "ecp",
+    "titular": "Fijar un mínimo vital energético por unidad familiar a precio reducido",
+    "marca_actual": [],
+    "texto": "- Treballarem les reformes legals necessàries per a fixar un mínim vital energètic per unitat familiar, amb garantia de preu reduït adaptat a cada circumstància."
+   },
+   {
+    "id": "ecp-0508",
+    "partido": "ecp",
+    "titular": "Prohibir cortes de agua, luz o gas sin comprobar la capacidad económica",
+    "marca_actual": [],
+    "texto": "- Continuarem vetllant perquè s’apliqui el principi de precaució. Prohibint els talls de l’aigua, la llum o el gas fins que no s’hagi comprovat la capacitat econòmica de la persona deutora."
+   },
+   {
+    "id": "ecp-0509",
+    "partido": "ecp",
+    "titular": "Responsabilizar a las empresas de garantizar suministro mínimo, descuentos y bonos sociales",
+    "marca_actual": [],
+    "texto": "- Continuarem Responsabilitzant econòmicament les empreses a l’hora de garantir un subministrament mínim, descomptes en les factures i bons socials, que podran ser contractats amb qualsevol comercialitzadora, privada o municipal."
+   },
+   {
+    "id": "ecp-0510",
+    "partido": "ecp",
+    "titular": "Publicar los datos de cortes de suministro por impago en todo el Estado",
+    "marca_actual": [],
+    "texto": "- Promoure la transparència en la gestió dels impagaments. A curt termini, publicar totes les dades de talls per impagament a nivell estatal."
+   },
+   {
+    "id": "ecp-0511",
+    "partido": "ecp",
+    "titular": "Establecer tarifas progresivas que incentiven el ahorro y consideren la renta",
+    "marca_actual": [],
+    "texto": "- Establir tarifes progressives que incentivin l’estalvi i considerin criteris de renda. Tothom ha de tenir garantit l’accés a un consum vital d’aigua, llum i gas."
+   },
+   {
+    "id": "ecp-0512",
+    "partido": "ecp",
+    "titular": "Financiar a los servicios sociales para actuar contra la pobreza energética",
+    "marca_actual": [],
+    "texto": "- S’impulsarà una línia de finançament en els pressupostos generals de l’Estat per donar suport als serveis socials per a la gestió de les accions relacionades amb la pobresa energètica."
+   },
+   {
+    "id": "ecp-0513",
+    "partido": "ecp",
+    "titular": "Reglamentar la figura del consumidor electrodependiente para impedir cortes de suministro",
+    "marca_actual": [],
+    "texto": "- Es reglamentarà amb detall la consideració de persona consumidora electrodependent, per impedir talls de subministraments a persones que necessiten el subministrament elèctric per al seu tractament mèdic i/o condicions de salut."
+   },
+   {
+    "id": "compromis-0089",
+    "partido": "compromis",
+    "titular": "Prohibir por ley los cortes de agua y luz",
+    "marca_actual": [],
+    "texto": "5. Consideració de l'accés a l'aigua potable i a l'energia com a drets de la ciutadania. Prohibició dels talls d'aigua i llum per llei, i pla d'erradicació de la pobresa energètica. Control públic, transparència, accés a la informació i participació ciutadana efectiva en la gestió de l’aigua."
+   },
+   {
+    "id": "compromis-0091",
+    "partido": "compromis",
+    "titular": "Aprobar una ley de transparencia de los sectores de la energía y el agua",
+    "marca_actual": [],
+    "texto": "7. Llei de transparència dels sectors estratègics on la ciutadania puga tindre coneixement d'on ve l'energia i aigua que consumim, qui la gestiona, quins preus, taxes i impostos s'hi apliquen i quins beneficis genera als seus proveïdors."
+   }
+  ]
+ }
+]

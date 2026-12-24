@@ -1,0 +1,45 @@
+General: «Galiza» → «Galicia», también en «Xunta de Galiza» → «Xunta de Galicia» y «Banco de Galiza» → «Banco de Galicia» (glosario); «o noso País» → «nuestro País», con la mayúscula del original.
+General: «Bloque Nacionalista Galego» se deja como nombre propio del partido; «Grupo Galego», «Axenda Galega», «Policía Galega» y «Facenda Galega» se traducen.
+General: «nomeadamente» → «en particular»; «mudanza» → «cambio»; futuro de subjuntivo gallego → presente de subjuntivo.
+General: topónimos oficiales gallegos mantenidos (A Coruña, Ourense, A Mariña, O Burgo, San Cibrao); «Compostela» sin añadir «Santiago de» (0083).
+bng-0002: «imputados no haber de quen incumpre» literal («en el haber»), aunque el sentido sea «en el debe».
+bng-0003: «impulsaron o Goberno a actuar» → «impulsaron al Gobierno a actuar»: el Gobierno es el complemento.
+bng-0007: «levalas a 60 %» → «al 60 %»; igual en 0065 («más del 25 %»), 0066 («del 50 %») y 0135 («el 7 %»): el castellano pide artículo.
+bng-0010: «Se callar por iso» (lusismo) → «Quizás por eso».
+bng-0016: «no mínimo que for» → «por mínimo que sea»; «estamos para reclamar» literal.
+bng-0020: «visando blindar» → «con miras a blindar».
+bng-0022: «garda de tránsito» → «guardia de tráfico».
+bng-0024: «camiños de ferro» → «ferrocarriles».
+bng-0030: «Traspaso competencias» → «Traspaso de competencias» (errata), también en la cita. En 0027 «Traspaso AP-9» se deja sin preposición.
+bng-0032: «aquelas competencia previstas» → «aquellas competencias previstas» (errata), también en la cita.
+bng-0033: «os segundos salarios e as segundas pensións máis baixas» literal; «milleiros de persoas» → «miles de personas».
+bng-0036: «o i **nvestimento» (letra separada por la negrita) → «la **inversión».
+bng-0042: «persoas arrendadoras» → «personas arrendadoras», literal, aunque por el contexto parece querer decir arrendatarias.
+bng-0046: «aluguer accesíbel» → «alquiler asequible»; en 0047 «accesíbeis» (ayudas) → «accesibles».
+bng-0049: «a mudanza aprobada en 2021» → «el cambio aprobado en 2021»; «Estatuto do traballo» literal («Estatuto del trabajo»).
+bng-0054: «as falsas/os autónomas/os» literal.
+bng-0065: «as previsións é que» → «las previsiones son que» (concordancia); se añaden los signos de apertura de la pregunta.
+bng-0075: «xaora» → «por supuesto»; «en canto Galiza non poida» → «mientras Galicia no pueda».
+bng-0085: «ventres de alugueiro» → «vientres de alquiler»; «crianzas» → «criaturas»; «por se trataren» → «por tratarse».
+bng-0087: «puna» → «castigue»; «o proxeneta e prostituidor» con un solo artículo, como el original.
+bng-0090: «entre as que se incluirá» sin antecedente claro, literal.
+bng-0111: «Isto suporá a eliminación dos privilexios da Igrexa e a presenza da relixión» literal: la lectura literal dice que supondrá la presencia (probable errata por «da presenza»); no se corrige.
+bng-0112: «cota Hare» → «cuota Hare».
+bng-0113: «ofensas ou aldraxes» → «ofensas o ultrajes» (término del Código Penal).
+bng-0124: «así como datos dos medios humanos» → «así como dotados de los medios humanos» (errata clara de «dotados»).
+bng-0125: «no celme das políticas» → «en el corazón de las políticas» (celme = esencia); «cuns fondos alicerces» → «con unos profundos cimientos»; «todas a competencias» → «todas las competencias» (errata).
+bng-0132: «por e entre quen integra» → «por y entre quienes integran».
+bng-0133: «para estabelecer, mentres non se suprimiren, os concertos» literal, aunque el sentido es oscuro.
+bng-0136, 0143, 0158: «RD 43/2015», «Ley 15/97» y «Ley 44/2002» copiados tal cual (la de Profesiones Sanitarias es la 44/2003).
+bng-0138: «das universidade públicas» → «de las universidades públicas» (errata).
+bng-0139, 0210: «Centro Superior de Investigacións Científicas» se deja «Centro» (el nombre oficial es «Consejo»); en 0210, «científicas» en minúscula como el original.
+bng-0145: «100% público» → «100 % pública» (concuerda con «financiación»); «doentes» → «enfermos».
+bng-0155: «doenzas» → «dolencias», para distinguirlo de «enfermidades»; «afectan… nas mulleres» literal.
+bng-0156: «as competencias… para ser asumida» singular mantenido, también en la cita.
+bng-0164: «axudas de custo» → «dietas» (término del IRPF).
+bng-0174: «gas,» y «resto de subministracións básicas»: alcance ambiguo mantenido.
+bng-0181: «planeamento autocentrado» → «planificación autocentrada»; «cindir» → «escindir», literal; «descapitalición» → «descapitalización» (errata).
+bng-0185: «cadros de persoal» → «plantillas».
+bng-0189: «O BNG acredita no futuro» → «cree en el futuro».
+bng-0205: «percebeiros» se deja (palabra usada en castellano); «mergulladores» → «buceadores».
+bng-0208: «paterninadade» → «paternidad» (errata).

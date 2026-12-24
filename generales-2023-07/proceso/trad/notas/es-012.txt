@@ -1,0 +1,69 @@
+general: «ocupació» (trabajo) → «empleo»; «atur» → «paro»; «desocupació» → «desempleo»; «acomiadament» → «despido»; «nouvingudes» → «recién llegadas»; «cal» → «hay que / es necesario»; «haver de» → «tener que»; «donar suport» → «dar apoyo»; «recerca» → «investigación»; «eina» → «herramienta».
+general: femenino genérico del original («treballadores», «usuàries», «consumidores») mantenido; «estat espanyol» con la caja del original; sin punto final donde el original no lo lleva (0228, 0229, 0236, 0302, 0316, 0330, 0388).
+general: mezcla de infinitivos y futuros dentro de una misma propuesta (0255, 0354, 0378, 0366…) mantenida.
+ecp-0149: «exclouen… situant-se en risc» → «situándose», sujeto poco claro, literal.
+ecp-0155: «volcà de la Palma» → «La Palma»; añadida la coma que cierra el inciso «muy principalmente desde el Ministerio de Trabajo».
+ecp-0162: añadida la coma tras «CDC», que cierra el inciso.
+ecp-0163, 0193, 0194: frases unidas por coma, mantenidas.
+ecp-0166: «Eros» (errata de ERO) → «Eres» (ERE), con la caja del original, también en la cita.
+ecp-0176: «en l'execució d'aquestes» → «de estas», referente ambiguo mantenido.
+ecp-0181: «L'aposta… han reduït» → plural mantenido.
+ecp-0183: «canalitzar-ho» → «canalizarlo», sin antecedente claro.
+ecp-0187: «treballador/a» → «trabajador/a».
+ecp-0188: «salaris de A tramitació» → «salarios de tramitación» (errata).
+ecp-0201, 0203: «MATPSS» y «MATEPSS» copiadas tal cual.
+ecp-0202: «Tutela sanitària per l'Administració de la concessió i extinció» → literal, ambigüedad mantenida.
+ecp-0205: «incapacitat temporal comú» → «incapacidad temporal común».
+ecp-0209: «L'incompliment… donaran» → «dará» (concordancia).
+ecp-0217: «topall» → «tope»; «pluriocupació» → «pluriempleo».
+ecp-0221: «mitja europea» → «media europea».
+ecp-0222: «si descansem…, puguem assolir» → «podamos alcanzar», subjuntivo mantenido; «ley de usos del tiempo integral», ambigüedad mantenida.
+ecp-0226: «el contracte a temps parcial» repetido tres veces en el original, mantenido; «proposem» tras punto → mayúscula.
+ecp-0228: «les persones… té més risc» → «tienen» (concordancia).
+ecp-0231: «responsabilitats familiars i laboral» → singular mantenido.
+ecp-0232: «i incloure un diagnòstic… adopti» → «incluya un diagnóstico… y adopte» (verbo sin conjugar).
+ecp-0233: «l'hora punta… comencen» → «comienza» (concordancia); «retarda» sin sujeto claro, literal.
+ecp-0234: «les 19h de la nit» literal, también en la cita.
+ecp-0235: «però augmentat els extraescolars» → «aumentando» (errata); el «a.» suelto se mantiene.
+ecp-0236: «fomentar l'entrada a la ciutat durant l'hora punta» → literal (el sentido esperable sería el contrario).
+ecp-0238: «sense un posar en perill» → «sin poner en peligro» (errata); «persones expertes, en canvi, climàtic» → «personas expertas en cambio climático» (comas erróneas).
+ecp-0239: «beneficiant econòmicament la seva explotació» → «beneficiando económicamente su explotación», literal; coma añadida tras «si se cumpliesen todos».
+ecp-0240: «persones i territoris… perjudicades» → femenino mantenido.
+ecp-0242: «pla de garantia o (Pacte de transicions justes)» → paréntesis mantenido.
+ecp-0247: «per a coordinar… per realitzar» → construcción mantenida.
+ecp-0251: «límits contrets d'emissions» → «límites contraídos» (literal; quizá quiere decir «concretos»).
+ecp-0254: «adaptar espais públics per a crear refugis climàtics…, a les onades de calor» → orden mantenido.
+ecp-0257: «enormes beneficis escandalosos .» → quitado el espacio antes del punto.
+ecp-0261: «amb l'IVA a l'IVA 21%» → «con el IVA al IVA 21 %», literal.
+ecp-0262: «Xarxa Elèctrica d'Espanya» → «Red Eléctrica de España»; «en el capital de Red.» truncado y «(acceptada).» son del original y se dejan.
+ecp-0268: «compromís estratègic que el procés… es desplega» → «de que… se despliega», indicativo mantenido; «revertint-hi» → «revirtiendo en ellos».
+ecp-0271: «solar fotovoltaica geotèrmia» → sin coma, como el original.
+ecp-0276: el epígrafe (movilidad eléctrica) no casa con los puntos (nuclear); es así en el original. «mercat marginalista» → «mercado marginalista».
+ecp-0280: «reduir les emissions…, del consum energètic i fer-lo» → construcción mantenida.
+ecp-0289: «hi han de posat l'atenció» → «tienen que poner la atención» (errata).
+ecp-0290: frase partida en dos párrafos en el original, mantenida; «acords i cimeres… impulsat» → «impulsados» (concordancia).
+ecp-0291, 0346: «en el COP 27» → «en la COP 27».
+ecp-0292, 0347: «gasos hivernacle» → «gases de efecto invernadero».
+ecp-0293, 0348: «sancions administratives i… també penal, que sancionin» → concordancia mantenida.
+ecp-0298: «per tal que esdevingui un agent» → singular mantenido, referente ambiguo.
+ecp-0303: «Crearem de carrils» → «Crearemos carriles» (errata).
+ecp-0304: «i ambientalització de les flotes» → «ambientalización», literal.
+ecp-0319: «equip jurídic i tècnics» → literal.
+ecp-0321: «són competents o en aquesta matèria» → «competentes en esta materia» («o» sobrante); «l'accés… havien de ser» → plural mantenido.
+ecp-0325: «sigui menys dependents» → «sea menos dependiente» (concordancia).
+ecp-0326: «Introduirem l'actual context de sequera, el concepte…» → «en el actual contexto» (preposición que falta).
+ecp-0330: «Mesures… que restringeixi» → «restrinjan» (concordancia).
+ecp-0331: «l'augment desmesurat de les terres que a què podrien fer desaparèixer el delta» → pasaje corrupto; se quita «a què» y queda «de las tierras que podrían hacer desaparecer el delta» (falta texto, probablemente «de regadío»). La frase «Dels intents…» no tiene verbo principal, tampoco en la traducción.
+ecp-0332: «Terres de l'Ebre» se deja en catalán (comarcas).
+ecp-0340: «que l'elimini els transvasaments» → «que elimine los trasvases» (errata), también en la cita; «protegeixi… els efectes de la sequera» literal.
+ecp-0355: «diagnosi» → «diagnosis».
+ecp-0363: «d'un sòl ús» → «de un solo uso» (errata).
+ecp-0364: falta el paréntesis de cierre en el original; se deja así.
+ecp-0365: «La producció neta, la responsabilitat… i el residu zero ha esdevingut» → «se han convertido» (concordancia).
+ecp-0366: «Col·laborarem amb el món local a: - Implementarem» → construcción mantenida.
+ecp-0369: «una estructura que fiscal sigui capaç» → «una estructura fiscal que sea capaz» (orden corregido).
+ecp-0372: «fa anys que durament castigat» → «hace años que está duramente castigado» (falta el verbo).
+ecp-0373: «la defensa un nou model» → «la defensa de un nuevo modelo» (errata).
+ecp-0374: «El despoblament, l'envelliment i la masculinització… és» → singular mantenido.
+ecp-0380: «en l'àmbit rural l'ecoturisme» → coma añadida entre los dos últimos elementos de la lista.
+ecp-0384: «La sobirania alimentària és fonamental el nostre deure que…» → frase rota, literal; «Per ferho» → «Para hacerlo».

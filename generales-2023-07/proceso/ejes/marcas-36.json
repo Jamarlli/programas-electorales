@@ -1,0 +1,98 @@
+[
+ {
+  "eje": "eje-financiacion-2023",
+  "id": "mes-0002",
+  "posicion": "recaudacion-propia",
+  "cita": "Treballarem per un concert econòmic entre l’Estat i les Illes Balears"
+ },
+ {
+  "eje": "eje-descuentos-transporte",
+  "id": "mes-0030",
+  "posicion": "permanentes",
+  "cita": "mantenir la gratuïtat en els transport públic de tots els residents"
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "id": "mes-0032",
+  "posicion": "ampliar",
+  "cita": "Modificarem la llei d’habitatge per baixar els preus de lloguer"
+ },
+ {
+  "eje": "eje-smi-2023",
+  "id": "mes-0035",
+  "posicion": "propio",
+  "cita": "Implantarem un salari mínim illenc"
+ },
+ {
+  "eje": "eje-competencias-autonomicas",
+  "id": "mes-0036",
+  "posicion": "ampliar",
+  "cita": "Impulsarem la transferència de les competències d’inspecció laboral"
+ },
+ {
+  "eje": "eje-ingreso-minimo-2023",
+  "id": "mes-0040",
+  "posicion": "traspasar",
+  "cita": "Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes"
+ },
+ {
+  "eje": "eje-competencias-autonomicas",
+  "id": "mes-0044",
+  "posicion": "ampliar",
+  "cita": "amb vocació d’assumir el màxim sostre competencial"
+ },
+ {
+  "eje": "eje-competencias-autonomicas",
+  "id": "mes-0045",
+  "posicion": "ampliar",
+  "cita": "amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat"
+ },
+ {
+  "eje": "eje-puertos-aeropuertos",
+  "id": "mes-0045",
+  "posicion": "traspasar",
+  "cita": "competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports"
+ },
+ {
+  "eje": "eje-modelo-territorial",
+  "id": "mes-0046",
+  "posicion": "plurinacional",
+  "cita": "Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol"
+ },
+ {
+  "eje": "eje-referendo-autodeterminacion",
+  "id": "mes-0046",
+  "posicion": "reconocer",
+  "cita": "el dret a l’autodeterminació dels pobles"
+ },
+ {
+  "eje": "eje-monarquia",
+  "id": "mes-0046",
+  "posicion": "republica",
+  "cita": "la defensa de la república feminista com a forma de govern"
+ },
+ {
+  "eje": "eje-puertos-aeropuertos",
+  "id": "mes-0053",
+  "posicion": "traspasar",
+  "cita": "Impulsarem el traspàs de la gestió aeroportuària"
+ },
+ {
+  "eje": "eje-competencias-autonomicas",
+  "id": "mes-0053",
+  "posicion": "ampliar",
+  "cita": "Impulsarem el traspàs de la gestió aeroportuària"
+ },
+ {
+  "eje": "eje-competencias-autonomicas",
+  "id": "mes-0040",
+  "posicion": "ampliar",
+  "cita": "Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes"
+ },
+ {
+  "eje": "eje-precio-alquiler",
+  "id": "mes-0032",
+  "posicion": "aplicar",
+  "cita": "per baixar els preus de lloguer per no superar la taxa d’esforç del 30%"
+ }
+]

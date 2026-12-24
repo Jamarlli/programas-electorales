@@ -1,0 +1,44 @@
+erc-0181: «Agència Catalana de Cooperació al Desenvolupament» y «Fons Català» se dejan en catalán (nombres oficiales, regla 4).
+general: «País Valencià» → «País Valenciano» y «Països Catalans» → «Países Catalanes» (erc-0240, 0243, 0245, 0292, 0343, 0402); el glosario no lo fija para el castellano.
+general: «tràfic» de personas → «trata»; «tractants» → «tratantes».
+general: «haver de» → «tener que»; «cal» → «hay que / es necesario»; «jovent» → «la juventud»; «dret a vot» → «derecho al voto».
+general: LGBTI / LGTBI y sus derivados (LGBTIfóbicas, LGBTI-fóbicas, LGTBI-fobia, lgtbi-fobia) siguen la grafía de cada pasaje.
+erc-0192: «ocupabilitat» → «empleabilidad», literal; el original parece un error por «uso / empleo».
+erc-0193: «Unió dels Emirats Àrabs» → «Unión de los Emiratos Árabes», se mantiene el nombre del original (regla 11).
+erc-0197: errata «Reformar de la Llei» → «Reformar la Ley» (también en la cita); «intacte» → «intacta».
+erc-0201: «Urgir la comesa de transparència» → «Urgir el cometido de transparencia», literal; pasaje oscuro.
+erc-0204: «si existeix un risc que puguin usar-se» → plural sin sujeto claro, mantenido.
+erc-0221: «Tot i que es reconeixia a les víctimes, el seu dret…»: se mantiene la frase y su coma.
+erc-0223: «els treball esclau» → «el trabajo esclavo»; «nadons robats» → «bebés robados» (también 0233).
+erc-0229: «División Azul», ya en castellano; «de qui es va denegar l'extradició» → «cuya extradición se denegó».
+erc-0232: «Molt Honorable President de la Generalitat» se deja en catalán (tratamiento oficial).
+erc-0240: «ja sigui l'Arxiu Nacional com directament a particulars» → literal, construcción defectuosa en el original.
+erc-0242: «llei del Parlament de la Unió Europea de la denominada Directiva» → literal.
+erc-0253: «repercuteix negativament la cohesió» → «repercute negativamente en la cohesión».
+erc-0265, 0285, 0343: «les i els» → «las y los».
+erc-0266: «Comitè dels Drets del Nen» → «Comité de los Derechos del Niño».
+erc-0274: «transversalizar» (en castellano en el original) → igual.
+erc-0279: «Oficina de Refugi i Asil (OAR)» → nombre oficial «Oficina de Asilo y Refugio (OAR)», coherente con la sigla.
+erc-0285: «i elabori mesures» (singular sin sujeto) → «y elaboren medidas», concordando con «condiciones».
+erc-0289: «mecanismes de recerca independents de les persones desaparegudes, i efectius» → «recerca» aquí es «búsqueda»; en 0200 y 0294, «investigación».
+erc-0297: «passen… amb un contracte» → «pasan… por un contrato».
+erc-0298: «Regularització Ja!» → «¡Regularización Ya!», nombre castellano del movimiento.
+erc-0320: «ocupador» → «empleador».
+erc-0335: «sense atendre un temps mínim» → «sin atender a un tiempo mínimo».
+erc-0340: «Parlament de Catalunya» → «Parlamento de Cataluña» (glosario); «eres preparades» → «eran preparadas»; «quaranta dos» → «cuarenta y dos».
+erc-0341: «homòfob» concordado con «cultura» → «homófoba».
+erc-0342: comillas desiguales ("…”) mantenidas; «per, quan a l'hora de jutjar» → «para, a la hora de juzgar»; «l'Alt Pirineu i l'Aran» en su forma original (región administrativa).
+erc-0343: «Corts», «PSPV», «Compromís», «Podem» se dejan en su forma original.
+erc-0345: «que posi la vida al centre» → «que pongan», concordado con «cambios».
+erc-0356: «Jutjats de VIDO» → «Juzgados de VIDO», sigla copiada.
+erc-0357: «un Tribunal Superior de Justícia» → literal, aunque parece errata.
+erc-0358: «contra llibertat sexual» → «contra la libertad sexual».
+erc-0359: «del La Convenció del Consell d'Europa» → «del Convenio del Consejo de Europa» (nombre oficial en castellano).
+erc-0360: «les institucions assumeixen» → «asuman» (depende de «asegurar que», junto a «acompañen»).
+erc-0367: «arran l'aprovació» → «a raíz de la aprobación».
+erc-0376: se mantiene la dirección de la equiparación del original (a las numerosas, los derechos de las monoparentales), aunque parece invertida.
+erc-0382: «les persones i LGTBI» → «las personas LGTBI» (sobra la «i»).
+erc-0387: añadida la coma que falta tras «sexual» en la enumeración.
+erc-0395: la cita que une los apartados d) y e) conserva el « - e) » del original.
+erc-0396: «una part de la ciutadania que… sí que han de respondre» → singular («tiene que responder»).
+erc-0400: «ERO» → «ERE» (glosario); «en reforci d'altres» → «refuerce otros».

@@ -1,0 +1,601 @@
+[
+ {
+  "id": "mes-0001",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Subtítulo de portada: elecciones estatales del 23 de julio de 2023",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0002",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Trabajar por un concierto económico entre el Estado y las Islas Baleares",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "recaudacion-propia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0003",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Compensar a Baleares con carácter retroactivo los incumplimientos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0004",
+  "subtema": "terr-insular",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Vigilar que el régimen fiscal compense la insularidad, con un fondo insular suficiente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0005",
+  "subtema": "terr-insular",
+  "otros": [
+   "hac-irpf"
+  ],
+  "titular": "Incorporar un IVA propio reducido y eliminarlo en el transporte de mercancías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0006",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Calcular la deuda autonómica por infrafinanciación y que la asuma el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0007",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "trans-general",
+   "amb-general"
+  ],
+  "titular": "Asegurar en los presupuestos la movilidad, el modelo energético y la depuración terciaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0008",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-general"
+  ],
+  "titular": "Diversificar la economía balear con incentivos a empresas de sectores estratégicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0009",
+  "subtema": "soc-juventud",
+  "otros": [
+   "mig-emigracion"
+  ],
+  "titular": "Fomentar el retorno de jóvenes formados fuera de las Islas Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0010",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Crear un fondo de capital público copropietario de empresas en sectores estratégicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0011",
+  "subtema": "amb-biodiversidad",
+  "otros": [
+   "amb-costas"
+  ],
+  "titular": "Elaborar una estrategia marina para proteger el mar balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0012",
+  "subtema": "amb-biodiversidad",
+  "otros": [
+   "agri-pesca"
+  ],
+  "titular": "Crear la Reserva Marina de Tramuntana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0013",
+  "subtema": "amb-biodiversidad",
+  "otros": [
+   "ext-defensa"
+  ],
+  "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0014",
+  "subtema": "amb-costas",
+  "otros": [
+   "terr-competencias",
+   "amb-biodiversidad"
+  ],
+  "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0015",
+  "subtema": "agri-pesca",
+  "otros": [],
+  "titular": "Establecer reservas de pesca exclusivas para los pescadores isleños",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0016",
+  "subtema": "agri-pac",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Reclamar compensaciones agrarias por la insularidad, doble y triple según la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0017",
+  "subtema": "agri-pac",
+  "otros": [],
+  "titular": "Pagar a agricultores y ganaderos por los beneficios ambientales que generan",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0018",
+  "subtema": "ener-renovables",
+  "otros": [],
+  "titular": "Aprobar un régimen económico para las renovables y el almacenamiento de energía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0019",
+  "subtema": "ener-renovables",
+  "otros": [],
+  "titular": "Apoyar con presupuesto y asesoría legal que se tripliquen renovables y autoconsumo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0020",
+  "subtema": "ener-mix",
+  "otros": [
+   "ener-renovables"
+  ],
+  "titular": "Actualizar la generación eléctrica para reducir drásticamente sus emisiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0021",
+  "subtema": "ener-mercado",
+  "otros": [],
+  "titular": "Incluir una segunda interconexión eléctrica de Mallorca con Menorca y con Ibiza",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0022",
+  "subtema": "ener-renovables",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "Acabar con límites sin base técnica a conectar instalaciones de más de 500 kW",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0023",
+  "subtema": "trans-ferrocarril",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Defender el corredor mediterráneo como infraestructura clave para la industria balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0024",
+  "subtema": "trans-publico",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Dotar de presupuesto la movilidad y el transporte público del régimen especial balear",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0025",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Poner un techo al precio de los vuelos con la península",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0026",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Mejorar los vuelos de Menorca e Ibiza, con tarifas máximas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0027",
+  "subtema": "terr-insular",
+  "otros": [
+   "trans-aeropuertos"
+  ],
+  "titular": "Luchar contra el fraude de las aerolíneas con el descuento de residente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0028",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "eco-turismo"
+  ],
+  "titular": "Limitar las llegadas de cruceros a los puertos estatales de Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0029",
+  "subtema": "eco-turismo",
+  "otros": [],
+  "titular": "Evitar el alquiler de embarcaciones sin titulación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0030",
+  "subtema": "trans-publico",
+  "otros": [],
+  "titular": "Mantener la gratuidad del transporte público para todos los residentes",
+  "ejes": [
+   {
+    "eje": "eje-descuentos-transporte",
+    "posicion": "permanentes"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0031",
+  "subtema": "viv-compra",
+  "otros": [],
+  "titular": "Limitar la compra de viviendas a los no residentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0032",
+  "subtema": "viv-alquiler",
+  "otros": [],
+  "titular": "Modificar la ley de vivienda para limitar el alquiler al 30 % de esfuerzo",
+  "ejes": [
+   {
+    "eje": "eje-ley-vivienda-2023",
+    "posicion": "ampliar"
+   },
+   {
+    "eje": "eje-precio-alquiler",
+    "posicion": "aplicar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0033",
+  "subtema": "viv-general",
+  "otros": [
+   "mig-extranjeria"
+  ],
+  "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0034",
+  "subtema": "viv-publica",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Transmitir pisos de la SAREB a Baleares para vivienda social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0035",
+  "subtema": "trab-salarios",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Implantar un salario mínimo balear que compense el coste de la vida",
+  "ejes": [
+   {
+    "eje": "eje-smi-2023",
+    "posicion": "propio"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0036",
+  "subtema": "trab-legislacion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0037",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Garantizar una atención suficiente del SEPE en todas las islas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0038",
+  "subtema": "trab-activas",
+  "otros": [],
+  "titular": "Aumentar los recursos de las políticas activas de empleo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0039",
+  "subtema": "trab-pensiones",
+  "otros": [
+   "terr-insular"
+  ],
+  "titular": "Reclamar un complemento insular para las pensiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0040",
+  "subtema": "soc-pobreza",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Transferir la gestión del Ingreso Mínimo Vital a las comunidades autónomas",
+  "ejes": [
+   {
+    "eje": "eje-ingreso-minimo-2023",
+    "posicion": "traspasar"
+   },
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0041",
+  "subtema": "san-sns",
+  "otros": [
+   "san-profesionales",
+   "terr-financiacion"
+  ],
+  "titular": "Revisar la financiación sanitaria para cubrir los complementos por insularidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0042",
+  "subtema": "edu-centros",
+  "otros": [
+   "terr-financiacion"
+  ],
+  "titular": "Revisar la financiación educativa para cubrir el coste real del servicio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0043",
+  "subtema": "terr-competencias",
+  "otros": [
+   "ext-defensa"
+  ],
+  "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0044",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Avanzar en el autogobierno y asumir el máximo techo competencial",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0045",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   },
+   {
+    "eje": "eje-puertos-aeropuertos",
+    "posicion": "traspasar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0046",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "inst-organos"
+  ],
+  "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial",
+    "posicion": "plurinacional"
+   },
+   {
+    "eje": "eje-referendo-autodeterminacion",
+    "posicion": "reconocer"
+   },
+   {
+    "eje": "eje-monarquia",
+    "posicion": "republica"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0047",
+  "subtema": "terr-insular",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Impulsar un estatuto europeo de territorios insulares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0048",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Aprobar una ley que haga oficiales todas las lenguas del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0049",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0050",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Publicar en catalán los modelos de la plataforma de contratación del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0051",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [],
+  "titular": "Blindar una inversión en catalán proporcional a la destinada al castellano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0052",
+  "subtema": "cul-lenguas-oficiales",
+  "otros": [
+   "cul-medios"
+  ],
+  "titular": "Ampliar las horas de emisión en catalán de Radiotelevisión Española en Baleares",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0053",
+  "subtema": "trans-aeropuertos",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+  "ejes": [
+   {
+    "eje": "eje-puertos-aeropuertos",
+    "posicion": "traspasar"
+   },
+   {
+    "eje": "eje-competencias-autonomicas",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "mes-0054",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Acabar con los vestigios de enaltecimiento de la dictadura franquista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0055",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Devolver a los herederos los bienes requisados durante la Guerra Civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "mes-0056",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Transferir al Gobierno balear espacios emblemáticos para la memoria democrática",
+  "ejes": [],
+  "nota": ""
+ }
+]

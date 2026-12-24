@@ -1,0 +1,62 @@
+general: mismas pautas que es-011…013: «cal» → «hay que / hace falta»; «haver de» → «tener que»; «ocupació» → «empleo»; «atur» → «paro»; «donar suport» → «dar apoyo». Femeninos genéricos, minúsculas de «estado/gobierno», comillas y falta de punto final, como en el original.
+general: «gent gran / persones grans» → «personas mayores»; «gent jove» → «gente joven»; «jovent» → «juventud»; «els i les joves» → «los y las jóvenes»; «infants» → «niños»; «nens i nenes» → «niños y niñas»; «tracta» → «trata», pero «tràfic de persones» (1008) → «tráfico de personas».
+ecp-0902: «plataformes de visibilitzar» → «plataformas para visibilizar»; coma que une dos frases → punto y coma.
+ecp-0906: «subsidiariedad» repetida, como en el original.
+ecp-0907: coma tras «cultura» → punto y coma.
+ecp-0909: «Institut Ramon Llull» e «Institut d'Estudis Catalans» sin traducir.
+ecp-0915: «dels territoris que n'és llengua pròpia» → «de los territorios de los que es lengua propia».
+ecp-0920: errata «Adequació la legislació» → «Adecuación de la legislación».
+ecp-0927: errata «Reconèixer… de les altres llengües» → sin «de».
+ecp-0929: «Implicar» con mayúscula en mitad de frase, mantenida (igual «Reformar» en 1173).
+ecp-0933: erratas «tots els contractes públics tingui a clàusula» → «tengan la cláusula»; añadida la coma que cierra el inciso tras «Estado».
+ecp-0934: errata «pla igualtat» → «plan de igualdad».
+ecp-0940: «generització» → «generización» (neologismo, literal); «que pueden repercutir» en plural, como el original.
+ecp-0945 y 1055: 75 % y 70 % de las pensiones de viudedad: la diferencia está en el original.
+ecp-0948: «famílies monoparentals (FM)» copiado; en 0942 y 0952 el original dice «monomarentals».
+ecp-0953: «vestir la Llei…, en normes laborals» → «vestir», pasaje oscuro literal.
+ecp-0958: «productivo o laborales» → concordancia mantenida, sin sentido alternativo claro.
+ecp-0964: «fustigació» → «hostigamiento».
+ecp-0969: «per a totes» → «para todas», femenino mantenido.
+ecp-0976: concordancia «L'augment… fan» → «hace».
+ecp-0981: «dones, infants i adolescents» → «mujeres, niños y adolescentes»; en la primera frase el original dice «nenes» → «niñas».
+ecp-1005: errata «Actualitzat» → «Actualizar»; ecp-1043: errata «Creat» → «Crear».
+ecp-1006: «les persones que pateixen» → «las personas que sufren», sin complemento (quizá «que la pateixen»).
+ecp-1010: concordancia «Les mesures… empitjora» → «empeoran»; errata «es protegir» → «es proteger», también en la cita.
+ecp-1012: posesivo redundante «pels seus drets… de les persones» → «por los derechos… de las personas», también en la cita.
+ecp-1016: concordancia «la situació… es poden donar» → «se puede dar».
+ecp-1021: «cotització que permeti» → «cotización que permita», literal.
+ecp-1022: «Millorar la contractació de la Formació Professional» → literal.
+ecp-1033: errata de concordancia «programes… difondre-les» → «difundirlos».
+ecp-1036: orden del original mantenido («efectos reclamo… de prácticas adictivas»).
+ecp-1038: «mesures que garanteixen» → «que garanticen» (modo verbal que pide la frase).
+ecp-1052: «tan útiles y autónomas como resulten del ejercicio…», literal.
+ecp-1053: «es realitzarà:» → «se realizará:», aunque sigan infinitivos.
+ecp-1056: «Suprimir el límit del 25% autonòmic» → literal; RGC se copia.
+ecp-1065: errata «entri» → «entre».
+ecp-1067: «continua basat» → «continúa basado» (referente poco claro, mantenido).
+ecp-1075: errata «que doni veu l'emigració» → «dé voz a la emigración».
+ecp-1081: «la possibilitat del vot exterior al ser comptabilitzat» → «de ser contabilizado» (errata).
+ecp-1087: «per no col·laborar» → «por no colaborar», misma ambigüedad que el original.
+ecp-1090: errata «reclamant modificacions la derogació» sin nexo, dejada literal, también en la cita; «hacerla efectiva», referente ambiguo mantenido; «un alto porcentaje… no serían» en plural como el original.
+ecp-1103: «nen i jove nou vingut» → «niño y joven recién llegado».
+ecp-1104: «securització» → «securitización» (y «securitàries» → «securitarias», 1067).
+ecp-1105: «instar el Parlament Europeu la suspensió» → añadida la «a».
+ecp-1106: «tot donant acollida als compromisos» → «dando acogida a los compromisos», literal.
+ecp-1109: «salvació» → «salvación» (quizá «salvamento»), literal.
+ecp-1120: punto suelto antes del segundo paréntesis y frase con «e impulsar» sin nexo claro, como en el original.
+ecp-1141: añadida la coma que cierra «a la vez».
+ecp-1146: frase truncada «A pesar de las modificaciones… en la normativa», como en el original.
+ecp-1149: «quocients de reducció» → «cocientes de reducción», literal (el término legal es «coeficientes»).
+ecp-1150: «centre especial de treball, centre especial d'ocupació» → «centro especial de trabajo, centro especial de empleo», los dos como en el original.
+ecp-1157: quitado el espacio antes de la coma.
+ecp-1161, 1162, 1164: «els Comuns» → «los Comuns» (nombre propio); «Unides Podem» → «Unidas Podemos» (nombre oficial de la coalición en castellano, como en los otros lotes). «Més» puede ser Més per Mallorca o Más: copiado. «el ideario… refrendados… han reconocido»: concordancia mantenida.
+ecp-1162: «fer possibles propostes» → «hacer posibles propuestas», ambigüedad mantenida; «es van negar» → «se negaron».
+ecp-1164: «tant al Parlament català i al Congrés» → «tanto… y» literal; frase sin nexo «la derecha y la extrema derecha el único proyecto…», literal; «Parlament català» → «Parlamento catalán».
+ecp-1163: «com pitjor millor» → «cuanto peor mejor».
+ecp-1165: frase sin verbo principal y con sentido dudoso («y sean una excusa para que Cataluña avance»), literal.
+ecp-1166: errata «cal tots els espais… tinguin» → «hace falta que todos… tengan».
+ecp-1168, 1171: «tant sí com no» → «sí o sí».
+ecp-1169: «traspàs de Rodalies» → «Rodalies» (servicio con nombre propio).
+ecp-1170: «terra fiscal» → «suelo fiscal».
+ecp-1172: «es corresponsabilitza… i utilitzin» → «se corresponsabilice… y utilicen» (modo verbal unificado).
+ecp-1173: «Consell de Garanties» → «Consejo de Garantías», literal (el organismo real es el Consejo de Transparencia y Buen Gobierno).

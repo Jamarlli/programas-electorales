@@ -1,0 +1,32 @@
+# erc-0631: «els corresponents» concierta con «ajuts» (masculino en catalán); en castellano, «ayudas y subvenciones» pide femenino
+@@@ erc-0631
+@t
+- Reclamar las competencias propias en materia de fomento y en consecuencia la transferencia de la totalidad de las dotaciones presupuestarias destinadas a ayudas y subvenciones en el ámbito de comercio, incluidas las correspondientes al Plan Next Generation que correspondan a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+# erc-0635: «malmetin» es «dañen»; «malograr» dice otra cosa
+@@@ erc-0635
+@t
+El monocultivo del turismo en los Países Catalanes arrastra graves problemas estructurales de estacionalidad, precarización laboral y masificación, además de cuestiones ambientales de gran relevancia como por ejemplo los grandes cruceros o los viajes en avión de corta distancia. Se trata de un modelo turístico caduco que, debido a la pandemia, hemos tenido la ocasión de replantear.
+
+El Estado español se ha caracterizado por un turismo de sol y playa, de bajo valor añadido y con profesionales de baja cualificación. Por eso hay que dar la vuelta al modelo, buscando un turismo de calidad, duradero a lo largo del año, con condiciones laborales dignas y que no dañen el medio ambiente.
+
+Las políticas públicas de turismo son competencia exclusiva de las comunidades autónomas y, como en muchas otras cuestiones, hay que seguir luchando contra la centralización y la invasión competencial tan habituales en el Estado español. De esta manera, se podrá poner en marcha un nuevo modelo de futuro.
+# erc-0643: «Islas Baleares» con mayúscula, como fija el glosario (texto y citas)
+@@@ erc-0643
+@t
+- Disolver la empresa estatal Paradores SA y traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las Islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes.
+@q
+traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las Islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes
+@q
+Disolver la empresa estatal Paradores SA y traspasar al gobierno de Cataluña, a la Generalitat Valenciana y al gobierno de las Islas Baleares la titularidad y todas las competencias sobre los paradores situados en los Países Catalanes
+# erc-0771: regla 11: el nombre de la ley se copia como lo escribe el original («sòls contaminants»), aunque sea erróneo
+@@@ erc-0771
+@t
+El Estado español también aprobó la ley 7/2022, de residuos y suelos contaminantes, que comportaba avances significativos en materia de economía circular, como la introducción del sistema de Responsabilidad Ampliada del Productor, bajo el principio de “quien contamina paga”, o el impuesto a los plásticos no reutilizables. No obstante, el Estado español ocupa las primeras posiciones del ranking europeo en cuanto a incumplimiento de objetivos y dista mucho de un desarrollo adecuado de medidas técnicas y económicas que permitan avanzar hacia el residuo cero.
+
+Por eso, ante la evidente crisis ambiental, climática y de biodiversidad actual, es imprescindible continuar trabajando por una transformación profunda de los actuales modelos energéticos y productivos y avanzar hacia una sociedad de residuo cero.
+# erc-0784: calco: «davant» comparativo es «frente a», no «ante» (texto y cita)
+@@@ erc-0784
+@t
+- Priorizar el transporte por tren frente al avión, tanto de personas como de mercancías, imponiendo limitaciones a los vuelos cuando hay alternativa en tren.
+@q
+Priorizar el transporte por tren frente al avión, tanto de personas como de mercancías, imponiendo limitaciones a los vuelos cuando hay alternativa en tren

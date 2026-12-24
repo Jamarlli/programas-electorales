@@ -1,0 +1,5857 @@
+[
+ {
+  "eje": "eje-competencias-autonomicas",
+  "pregunta": "¿Qué hacer con las competencias de las comunidades autónomas?",
+  "posiciones": [
+   {
+    "id": "devolver",
+    "nombre": "Devolver competencias al Estado, como educación, sanidad, seguridad o justicia",
+    "apoyos": [
+     {
+      "id": "vox-0003",
+      "cita": "la devolución inmediata al Estado de las competencias en Educación, Sanidad, Seguridad y Justicia"
+     }
+    ]
+   },
+   {
+    "id": "delimitar",
+    "nombre": "Delimitarlas con más precisión",
+    "apoyos": [
+     {
+      "id": "pp-0308",
+      "cita": "DELIMITAREMOS CON MAYOR PRECISIÓN EL MARCO COMPETENCIAL"
+     }
+    ]
+   },
+   {
+    "id": "defender",
+    "nombre": "Respetar y defender las que ya tienen",
+    "apoyos": [
+     {
+      "id": "upn-0003",
+      "cita": "Defensa de las competencias de Navarra ante ataques y leyes estatales que pueden invadir su capacidad competencial"
+     },
+     {
+      "id": "sumar-0594",
+      "cita": "es necesario el pleno respeto de las competencias autonómicas"
+     },
+     {
+      "id": "bildu-0076",
+      "cita": "defenderemos nuestro autogobierno y todas sus capacidades de cualquier invasión o intento de recentralización de nuestros instrumentos propios"
+     },
+     {
+      "id": "eif-0002",
+      "cita": "les competències autonòmiques s'havien ampliat i afermat, oferint benestar a la nostra població, ara toca més que mai defensar-les"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Traspasarles más y ampliar el autogobierno",
+    "apoyos": [
+     {
+      "id": "bildu-0075",
+      "cita": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro"
+     },
+     {
+      "id": "eif-0087",
+      "cita": "Acceleració del traspàs de competències a la comunitat autònoma de les illes Balears"
+     },
+     {
+      "id": "compromis-0041",
+      "cita": "Transferència a la Generalitat Valenciana de les competències de costes i litoral, ports i aeroports i policia"
+     },
+     {
+      "id": "bng-0021",
+      "cita": "Transferencia das competencias en materia de Seguranza Social e pensións"
+     },
+     {
+      "id": "junts-0575",
+      "cita": "Transferir les competències de la Seguretat Social al Govern de Catalunya"
+     },
+     {
+      "id": "pnv-0010",
+      "cita": "la bilateralidad en relación con el Estado a través de un ejercicio compartido de la soberanía"
+     },
+     {
+      "id": "cc-0007",
+      "cita": "una Canarias más fuerte y con el máximo nivel de autogobierno"
+     }
+    ]
+   }
+  ],
+  "n": 10,
+  "palabras": 316,
+  "candidatos": [
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   },
+   {
+    "id": "mes-0034",
+    "partido": "mes",
+    "titular": "Transmitir pisos de la SAREB a Baleares para vivienda social",
+    "marca_actual": [],
+    "texto": "33. Farem la transmissió dels pisos de la SAREB, almenys la part proporcional de la participació estatal en aquesta i altres entitats, perquè els gestioni la Comunitat Autònoma de les Illes Balears i els pugui dedicar a habitatge social."
+   },
+   {
+    "id": "mes-0036",
+    "partido": "mes",
+    "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+    "marca_actual": [
+     "ampliar"
+    ],
+    "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+   },
+   {
+    "id": "mes-0040",
+    "partido": "mes",
+    "titular": "Transferir la gestión del Ingreso Mínimo Vital a las comunidades autónomas",
+    "marca_actual": [],
+    "texto": "39. Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes."
+   },
+   {
+    "id": "mes-0041",
+    "partido": "mes",
+    "titular": "Revisar la financiación sanitaria para cubrir los complementos por insularidad",
+    "marca_actual": [],
+    "texto": "40. Revisarem els imports corresponents a les transferència de la competència de sanitat, per tal que també cobreixi els increments dels complements salarials per insularitat esmentats, així com totes les mesures necessàries per fidelitzar el personal sanitari a les Illes Balears."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   },
+   {
+    "id": "mes-0044",
+    "partido": "mes",
+    "titular": "Avanzar en el autogobierno y asumir el máximo techo competencial",
+    "marca_actual": [
+     "ampliar"
+    ],
+    "texto": "43. Avançarem en l’autogovern, amb la gestió del repartiment competencial des d’una perspectiva insular i amb vocació d’assumir el màxim sostre competencial."
+   },
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [
+     "ampliar"
+    ],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   },
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   },
+   {
+    "id": "mes-0053",
+    "partido": "mes",
+    "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+    "marca_actual": [
+     "ampliar"
+    ],
+    "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+   }
+  ]
+ },
+ {
+  "eje": "eje-accion-exterior-autonomica",
+  "pregunta": "¿Qué hacer con la acción exterior de las comunidades autónomas?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirla y reservarla al Estado",
+    "apoyos": [
+     {
+      "id": "vox-0194",
+      "cita": "la eliminación de todos los organismos autonómicos y locales de acción exterior"
+     },
+     {
+      "id": "vox-0328",
+      "cita": "suprimiendo toda representación política exterior de regiones o municipios"
+     }
+    ]
+   },
+   {
+    "id": "coordinar",
+    "nombre": "Facilitarla en la Unión Europea bajo la coordinación del Estado",
+    "apoyos": [
+     {
+      "id": "pp-0307",
+      "cita": "FACILITAREMOS LA ACCIÓN EXTERIOR DE LAS COMUNIDADES AUTÓNOMAS"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Mantener y reforzar sus delegaciones y su presencia exterior",
+    "apoyos": [
+     {
+      "id": "junts-0110",
+      "cita": "Continuarem defensant el reconeixement de la delegació de la Generalitat davant la UE"
+     }
+    ]
+   }
+  ],
+  "n": 10,
+  "palabras": 295,
+  "candidatos": [
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   },
+   {
+    "id": "mes-0034",
+    "partido": "mes",
+    "titular": "Transmitir pisos de la SAREB a Baleares para vivienda social",
+    "marca_actual": [],
+    "texto": "33. Farem la transmissió dels pisos de la SAREB, almenys la part proporcional de la participació estatal en aquesta i altres entitats, perquè els gestioni la Comunitat Autònoma de les Illes Balears i els pugui dedicar a habitatge social."
+   },
+   {
+    "id": "mes-0036",
+    "partido": "mes",
+    "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+    "marca_actual": [],
+    "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+   },
+   {
+    "id": "mes-0040",
+    "partido": "mes",
+    "titular": "Transferir la gestión del Ingreso Mínimo Vital a las comunidades autónomas",
+    "marca_actual": [],
+    "texto": "39. Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   },
+   {
+    "id": "mes-0044",
+    "partido": "mes",
+    "titular": "Avanzar en el autogobierno y asumir el máximo techo competencial",
+    "marca_actual": [],
+    "texto": "43. Avançarem en l’autogovern, amb la gestió del repartiment competencial des d’una perspectiva insular i amb vocació d’assumir el màxim sostre competencial."
+   },
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   },
+   {
+    "id": "mes-0047",
+    "partido": "mes",
+    "titular": "Impulsar un estatuto europeo de territorios insulares",
+    "marca_actual": [],
+    "texto": "46. Impulsarem en el si de la Unió Europea l’aprovació d’un Estatut de territoris insulars que prevegi les especificitats del nostre arxipèlag i que ofereixi marge a les nostres institucions per aplicar polítiques que afectin el transport, la fiscalitat, el règim de propietat, la política comercial, el territori i el medi ambient, entre d’altres."
+   },
+   {
+    "id": "mes-0049",
+    "partido": "mes",
+    "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+    "marca_actual": [],
+    "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+   },
+   {
+    "id": "mes-0053",
+    "partido": "mes",
+    "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+    "marca_actual": [],
+    "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+   }
+  ]
+ },
+ {
+  "eje": "eje-financiacion-2023",
+  "pregunta": "¿Qué hacer con la financiación de las comunidades de régimen común?",
+  "posiciones": [
+   {
+    "id": "reformar",
+    "nombre": "Reformar el modelo común para repartir los recursos",
+    "apoyos": [
+     {
+      "id": "pp-0309",
+      "cita": "ACORDAREMOS UNA REFORMA DEL SISTEMA DE FINANCIACIÓN AUTONÓMICA"
+     },
+     {
+      "id": "psoe-1334",
+      "cita": "Impulsaremos la aprobación en el plazo máximo de un año de un nuevo sistema de financiación autonómica"
+     },
+     {
+      "id": "compromis-0097",
+      "cita": "Reforma immediata del sistema de finançament autonòmic que atenga a criteris poblacionals"
+     },
+     {
+      "id": "cc-0015",
+      "cita": "un nuevo modelo de financiación autonómica que garantice la suficiencia financiera para los servicios públicos básicos"
+     }
+    ]
+   },
+   {
+    "id": "recaudacion-propia",
+    "nombre": "Pasar a que la comunidad recaude todos sus impuestos",
+    "apoyos": [
+     {
+      "id": "bng-0018",
+      "cita": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado"
+     },
+     {
+      "id": "junts-0248",
+      "cita": "L’Agència Tributària de Catalunya ha de poder recaptar, gestionar, liquidar i inspeccionar tots els tributs generats a Catalunya"
+     },
+     {
+      "id": "erc-0540",
+      "cita": "recaptar i gestionar tots els tributs que es paguen a Catalunya"
+     }
+    ]
+   },
+   {
+    "id": "gestion-estatal",
+    "nombre": "Centralizar la gestión de todos los tributos en el Estado",
+    "apoyos": [
+     {
+      "id": "vox-0173",
+      "cita": "la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT"
+     }
+    ]
+   }
+  ],
+  "n": 8,
+  "palabras": 284,
+  "candidatos": [
+   {
+    "id": "mes-0002",
+    "partido": "mes",
+    "titular": "Trabajar por un concierto económico entre el Estado y las Islas Baleares",
+    "marca_actual": [
+     "recaudacion-propia"
+    ],
+    "texto": "1. Treballarem per un concert econòmic entre l’Estat i les Illes Balears que ens permeti tenir un major control sobre els nostres recursos públics."
+   },
+   {
+    "id": "mes-0003",
+    "partido": "mes",
+    "titular": "Compensar a Baleares con carácter retroactivo los incumplimientos del Estado desde 2007",
+    "marca_actual": [],
+    "texto": "2. Farem que l’Administració general de l’Estat compensi retroactivament els incompliments en les seves obligacions amb la Comunitat Autònoma de les Illes Balears, especialment pels conceptes estatutaris aprovats des de 2007."
+   },
+   {
+    "id": "mes-0004",
+    "partido": "mes",
+    "titular": "Vigilar que el régimen fiscal compense la insularidad, con un fondo insular suficiente",
+    "marca_actual": [],
+    "texto": "3. Vetlarem i negociarem el compliment efectiu de tots els aspectes del règim econòmic i fiscal com a veritable eina de compensació de la insularitat i no de simple igualació amb les comunitats peninsulars o de desviació d’altres inversions territorialitzades, de manera que s’estableixi un suport suficient al transport, tant de mercaderies com de persones, un fons insular suficient per compensar els costos d’insularitat i les necessàries mesures fiscals."
+   },
+   {
+    "id": "mes-0006",
+    "partido": "mes",
+    "titular": "Calcular la deuda autonómica por infrafinanciación y que la asuma el Estado",
+    "marca_actual": [],
+    "texto": "5. Calcularem el deute autonòmic ocasionat per un finançament insuficient dels serveis públics transferits i farem que l’assumeixi l’Estat."
+   },
+   {
+    "id": "mes-0007",
+    "partido": "mes",
+    "titular": "Asegurar en los presupuestos la movilidad, el modelo energético y la depuración terciaria",
+    "marca_actual": [],
+    "texto": "6. Els pressupostos generals de l’Estat asseguraran el desenvolupament del Pla de mobilitat, la implantació d’un nou model energètic a les Illes Balears i la depuració terciària de totes les aigües, entre d’altres."
+   },
+   {
+    "id": "mes-0041",
+    "partido": "mes",
+    "titular": "Revisar la financiación sanitaria para cubrir los complementos por insularidad",
+    "marca_actual": [],
+    "texto": "40. Revisarem els imports corresponents a les transferència de la competència de sanitat, per tal que també cobreixi els increments dels complements salarials per insularitat esmentats, així com totes les mesures necessàries per fidelitzar el personal sanitari a les Illes Balears."
+   },
+   {
+    "id": "mes-0042",
+    "partido": "mes",
+    "titular": "Revisar la financiación educativa para cubrir el coste real del servicio",
+    "marca_actual": [],
+    "texto": "41. De manera anàloga, revisarem els imports de les transferències en matèria d’educació, per tal de garantir que cobreixen el cost real de la prestació del servei."
+   },
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   }
+  ]
+ },
+ {
+  "eje": "eje-modelo-territorial",
+  "pregunta": "¿Qué hacer con el modelo territorial del Estado?",
+  "posiciones": [
+   {
+    "id": "unitario",
+    "nombre": "Pasar a un Estado unitario descentralizado administrativamente",
+    "apoyos": [
+     {
+      "id": "vox-0002",
+      "cita": "Promoveremos un estado unitario administrativamente descentralizado"
+     }
+    ]
+   },
+   {
+    "id": "autonomico",
+    "nombre": "Conservar el Estado autonómico y reforzar la cooperación entre gobiernos",
+    "apoyos": [
+     {
+      "id": "psoe-1317",
+      "cita": "reforzar y extender la cogobernanza y, así, mejorar el funcionamiento del Estado autonómico"
+     }
+    ]
+   },
+   {
+    "id": "plurinacional",
+    "nombre": "Avanzar hacia un Estado plurinacional o federal",
+    "apoyos": [
+     {
+      "id": "ecp-1161",
+      "cita": "avançar cap a la construcció d’una Espanya plurinacional"
+     },
+     {
+      "id": "bildu-0065",
+      "cita": "avanzar hacia el reconocimiento del carácter plurinacional del Estado"
+     },
+     {
+      "id": "eif-0094",
+      "cita": "Reconeixement de la plurinacionalitat de l’estat espanyol"
+     },
+     {
+      "id": "sumar-0598",
+      "cita": "España debe avanzar hacia el pleno reconocimiento de su carácter plurinacional"
+     }
+    ]
+   },
+   {
+    "id": "estado-propio",
+    "nombre": "Constituir un Estado propio, independiente o soberano",
+    "apoyos": [
+     {
+      "id": "erc-0004",
+      "cita": "treballem per la independència de Catalunya"
+     },
+     {
+      "id": "junts-0015",
+      "cita": "la plena efectivitat de la independència de Catalunya"
+     },
+     {
+      "id": "bng-0015",
+      "cita": "creación dun estado galego soberano, a República da Galiza"
+     }
+    ]
+   }
+  ],
+  "n": 9,
+  "palabras": 275,
+  "candidatos": [
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   },
+   {
+    "id": "mes-0034",
+    "partido": "mes",
+    "titular": "Transmitir pisos de la SAREB a Baleares para vivienda social",
+    "marca_actual": [],
+    "texto": "33. Farem la transmissió dels pisos de la SAREB, almenys la part proporcional de la participació estatal en aquesta i altres entitats, perquè els gestioni la Comunitat Autònoma de les Illes Balears i els pugui dedicar a habitatge social."
+   },
+   {
+    "id": "mes-0036",
+    "partido": "mes",
+    "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+    "marca_actual": [],
+    "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+   },
+   {
+    "id": "mes-0040",
+    "partido": "mes",
+    "titular": "Transferir la gestión del Ingreso Mínimo Vital a las comunidades autónomas",
+    "marca_actual": [],
+    "texto": "39. Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   },
+   {
+    "id": "mes-0044",
+    "partido": "mes",
+    "titular": "Avanzar en el autogobierno y asumir el máximo techo competencial",
+    "marca_actual": [],
+    "texto": "43. Avançarem en l’autogovern, amb la gestió del repartiment competencial des d’una perspectiva insular i amb vocació d’assumir el màxim sostre competencial."
+   },
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   },
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [
+     "plurinacional"
+    ],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   },
+   {
+    "id": "mes-0053",
+    "partido": "mes",
+    "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+    "marca_actual": [],
+    "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+   }
+  ]
+ },
+ {
+  "eje": "eje-puertos-aeropuertos",
+  "pregunta": "¿Qué hacer con la gestión de los puertos y aeropuertos del Estado?",
+  "posiciones": [
+   {
+    "id": "traspasar",
+    "nombre": "Traspasarla a las comunidades autónomas",
+    "apoyos": [
+     {
+      "id": "erc-0883",
+      "cita": "Traspassar la titularitat, els recursos i la gestió dels aeroports i ports dels Països Catalans"
+     },
+     {
+      "id": "pnv-0307",
+      "cita": "La transferencia de la gestión de los tres aeropuertos de Hondarribia, Loiu y Foronda"
+     },
+     {
+      "id": "bng-0256",
+      "cita": "transferir ao Goberno galego os portos de interese xeral na Galiza"
+     }
+    ]
+   },
+   {
+    "id": "compartir",
+    "nombre": "Compartirla con las administraciones de cada territorio",
+    "apoyos": [
+     {
+      "id": "eif-0086",
+      "cita": "Reclamar la cogestió dels ports i aeroports per part de la comunitat autònoma, el Consell i els municipis"
+     },
+     {
+      "id": "cc-0048",
+      "cita": "estableciendo un régimen especial de funcionamiento de los aeropuertos canarios"
+     }
+    ]
+   }
+  ],
+  "n": 6,
+  "palabras": 191,
+  "candidatos": [
+   {
+    "id": "mes-0025",
+    "partido": "mes",
+    "titular": "Poner un techo al precio de los vuelos con la península",
+    "marca_actual": [],
+    "texto": "24. Establirem un sostre en el preu de les connexions aèries amb la península, a més d’exigir un ferri control administratiu que garanteixi la correcta aplicació del descompte de resident per part de les línies aèries."
+   },
+   {
+    "id": "mes-0026",
+    "partido": "mes",
+    "titular": "Mejorar los vuelos de Menorca e Ibiza, con tarifas máximas",
+    "marca_actual": [],
+    "texto": "25. Millorarem la connectivitat aèria de Menorca i Eivissa amb Mallorca, Madrid, Barcelona i València, tot millorant les freqüències i establint tarifes màximes. En aquest sentit, donarem màxima prioritat a l’OSP entre Menorca i Barcelona, que estarà regulada per una tarifa màxima de quinze euros per a residents. L’acompanyament de menors en les rutes regulades per OSP serà gratuït."
+   },
+   {
+    "id": "mes-0027",
+    "partido": "mes",
+    "titular": "Luchar contra el fraude de las aerolíneas con el descuento de residente",
+    "marca_actual": [],
+    "texto": "26. Lluitarem contra el frau de les companyies aèries amb el descompte de resident."
+   },
+   {
+    "id": "mes-0028",
+    "partido": "mes",
+    "titular": "Limitar las llegadas de cruceros a los puertos estatales de Baleares",
+    "marca_actual": [],
+    "texto": "27. Limitarem les arribades de creuers a tots els ports de les Illes Balears de titularitat estatal."
+   },
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [
+     "traspasar"
+    ],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   },
+   {
+    "id": "mes-0053",
+    "partido": "mes",
+    "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+    "marca_actual": [
+     "traspasar"
+    ],
+    "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+   }
+  ]
+ },
+ {
+  "eje": "eje-motor-combustion",
+  "pregunta": "¿Qué hacer con los vehículos con motor de combustión?",
+  "posiciones": [
+   {
+    "id": "permitir",
+    "nombre": "Permitir que se fabriquen después de 2035",
+    "apoyos": [
+     {
+      "id": "vox-0333",
+      "cita": "Exigiremos el fin de la prohibición de fabricar coches de combustión a partir de 2035"
+     }
+    ]
+   },
+   {
+    "id": "retirar",
+    "nombre": "Fijar 2040 como fecha para que dejen de circular",
+    "apoyos": [
+     {
+      "id": "sumar-0021",
+      "cita": "en 2040 no circulen en España vehículos con motores de combustión interna"
+     }
+    ]
+   }
+  ],
+  "n": 5,
+  "palabras": 164,
+  "candidatos": [
+   {
+    "id": "mes-0008",
+    "partido": "mes",
+    "titular": "Diversificar la economía balear con incentivos a empresas de sectores estratégicos",
+    "marca_actual": [],
+    "texto": "7. Impulsarem la diversificació econòmica de les Illes Balears, per mitjà de l’incentiu a l’establiment d’empreses en sectors estratègics, com les noves tecnologies, les energies renovables, la cultura, la indústria o el sector agroalimentari."
+   },
+   {
+    "id": "mes-0010",
+    "partido": "mes",
+    "titular": "Crear un fondo de capital público copropietario de empresas en sectores estratégicos",
+    "marca_actual": [],
+    "texto": "9. Establirem un Fons de Capital Públic amb finançament estatal a través del qual el sector public cofinançarà i serà copropietari d’empreses, amb la finalitat de fer costat als emprenedors en els sectors estratègics per la diversificació econòmica: noves tecnologies, industrial, cultural i primari."
+   },
+   {
+    "id": "mes-0023",
+    "partido": "mes",
+    "titular": "Defender el corredor mediterráneo como infraestructura clave para la industria balear",
+    "marca_actual": [],
+    "texto": "22. Defensarem el corredor mediterrani com a àmbit d’intercanvi econòmic principal i com una infraestructura clau per millorar la competitivitat de la indústria de les Illes Balears."
+   },
+   {
+    "id": "mes-0024",
+    "partido": "mes",
+    "titular": "Dotar de presupuesto la movilidad y el transporte público del régimen especial balear",
+    "marca_actual": [],
+    "texto": "23. Dotarem pressupostàriament els serveis essencials que ja inclou el Règim Especial de les Illes Balears (REIB) en matèria de mobilitat, amb especial cura de les connexions intrainsulars i el transport públic, per permetre una cohesió territorial efectiva i una mobilitat sostenible."
+   },
+   {
+    "id": "mes-0030",
+    "partido": "mes",
+    "titular": "Mantener la gratuidad del transporte público para todos los residentes",
+    "marca_actual": [],
+    "texto": "29. Mantindrem els fons econòmic per mantenir la gratuïtat en els transport públic de tots els residents."
+   }
+  ]
+ },
+ {
+  "eje": "eje-vuelos-cortos",
+  "pregunta": "¿Qué hacer con los vuelos cortos que tienen alternativa en tren?",
+  "posiciones": [
+   {
+    "id": "limitar",
+    "nombre": "Limitarlos",
+    "apoyos": [
+     {
+      "id": "sumar-0207",
+      "cita": "limitando los vuelos en distancias que pueden ser fácilmente sustituibles por tren"
+     },
+     {
+      "id": "erc-0784",
+      "cita": "imposant limitacions als vols quan hi ha alternativa en tren"
+     }
+    ]
+   },
+   {
+    "id": "prohibir",
+    "nombre": "Prohibirlos",
+    "apoyos": [
+     {
+      "id": "ecp-0436",
+      "cita": "Inclourem la prohibició de vols de curta distància amb alternativa ferroviària"
+     },
+     {
+      "id": "compromis-0094",
+      "cita": "Eliminació dels vols curts que comptem amb una alternativa en tren"
+     }
+    ]
+   }
+  ],
+  "n": 5,
+  "palabras": 151,
+  "candidatos": [
+   {
+    "id": "mes-0025",
+    "partido": "mes",
+    "titular": "Poner un techo al precio de los vuelos con la península",
+    "marca_actual": [],
+    "texto": "24. Establirem un sostre en el preu de les connexions aèries amb la península, a més d’exigir un ferri control administratiu que garanteixi la correcta aplicació del descompte de resident per part de les línies aèries."
+   },
+   {
+    "id": "mes-0026",
+    "partido": "mes",
+    "titular": "Mejorar los vuelos de Menorca e Ibiza, con tarifas máximas",
+    "marca_actual": [],
+    "texto": "25. Millorarem la connectivitat aèria de Menorca i Eivissa amb Mallorca, Madrid, Barcelona i València, tot millorant les freqüències i establint tarifes màximes. En aquest sentit, donarem màxima prioritat a l’OSP entre Menorca i Barcelona, que estarà regulada per una tarifa màxima de quinze euros per a residents. L’acompanyament de menors en les rutes regulades per OSP serà gratuït."
+   },
+   {
+    "id": "mes-0027",
+    "partido": "mes",
+    "titular": "Luchar contra el fraude de las aerolíneas con el descuento de residente",
+    "marca_actual": [],
+    "texto": "26. Lluitarem contra el frau de les companyies aèries amb el descompte de resident."
+   },
+   {
+    "id": "mes-0028",
+    "partido": "mes",
+    "titular": "Limitar las llegadas de cruceros a los puertos estatales de Baleares",
+    "marca_actual": [],
+    "texto": "27. Limitarem les arribades de creuers a tots els ports de les Illes Balears de titularitat estatal."
+   },
+   {
+    "id": "mes-0053",
+    "partido": "mes",
+    "titular": "Impulsar el traspaso de la gestión de los aeropuertos",
+    "marca_actual": [],
+    "texto": "52. Impulsarem el traspàs de la gestió aeroportuària, amb l’objectiu de millorar les connexions pels residents i reduir el nombre de vols turístics i privats"
+   }
+  ]
+ },
+ {
+  "eje": "eje-requisito-linguistico",
+  "pregunta": "¿Qué hacer con el requisito de la lengua cooficial en el empleo público?",
+  "posiciones": [
+   {
+    "id": "exigir",
+    "nombre": "Exigirla al personal del Estado en esos territorios",
+    "apoyos": [
+     {
+      "id": "erc-0151",
+      "cita": "Exigència del coneixement del català per a tot el personal al servei de l’Administració General de l’Estat en el territori de Catalunya"
+     },
+     {
+      "id": "junts-0757",
+      "cita": "establir el català com a requisit per treballar en la justícia"
+     }
+    ]
+   },
+   {
+    "id": "no-exigir",
+    "nombre": "Impedir que no saberla excluya del acceso a una plaza",
+    "apoyos": [
+     {
+      "id": "vox-0122",
+      "cita": "el desconocimiento de las lenguas regionales no sea en ningún caso un impedimento para el acceso por oposición a plazas de personal sanitario"
+     }
+    ]
+   }
+  ],
+  "n": 5,
+  "palabras": 138,
+  "candidatos": [
+   {
+    "id": "mes-0048",
+    "partido": "mes",
+    "titular": "Aprobar una ley que haga oficiales todas las lenguas del Estado",
+    "marca_actual": [],
+    "texto": "47. Aprovarem una llei de llengües que reconegui com a llengües oficials totes les llengües de l’Estat espanyol, admetent així la realitat plurilingüe de l’Estat."
+   },
+   {
+    "id": "mes-0049",
+    "partido": "mes",
+    "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+    "marca_actual": [],
+    "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+   },
+   {
+    "id": "mes-0050",
+    "partido": "mes",
+    "titular": "Publicar en catalán los modelos de la plataforma de contratación del Estado",
+    "marca_actual": [],
+    "texto": "49. Adaptarem la Plataforma de contractació de l’Estat per tal que publiqui els models en català i, així, afavorir-ne l’ús en la contractació."
+   },
+   {
+    "id": "mes-0051",
+    "partido": "mes",
+    "titular": "Blindar una inversión en catalán proporcional a la destinada al castellano",
+    "marca_actual": [],
+    "texto": "50. Blindarem una inversió pressupostària relacionada amb la llengua catalana que, sobre la base del nombre de parlants de cada llengua dins les fronteres de l’Estat, sigui proporcional a la destinada a la llengua castellana i les seves institucions"
+   },
+   {
+    "id": "mes-0052",
+    "partido": "mes",
+    "titular": "Ampliar las horas de emisión en catalán de Radiotelevisión Española en Baleares",
+    "marca_actual": [],
+    "texto": "51. Farem que Radiotelevisió Espanyola, com a entitat pública i juntament amb agències de propietat estatal com EFE, enforteixin el seu compromís amb la normalització lingüística mitjançant l’ampliació d’hores d’emissió en català en desconnexió a les Illes Balears i amb actituds lingüísticament responsables."
+   }
+  ]
+ },
+ {
+  "eje": "eje-eolica-marina",
+  "pregunta": "¿Qué hacer con los parques eólicos marinos?",
+  "posiciones": [
+   {
+    "id": "impulsar",
+    "nombre": "Impulsarlos con subastas propias",
+    "apoyos": [
+     {
+      "id": "pnv-0126",
+      "cita": "Subastas de energía entre instalaciones, únicamente off-shore y con un máximo de potencia instalada por año, permitirán impulsar estos desarrollos"
+     }
+    ]
+   },
+   {
+    "id": "excluir",
+    "nombre": "Declarar el litoral no apto para instalarlos",
+    "apoyos": [
+     {
+      "id": "bng-0224",
+      "cita": "declaración do litoral galego como espazo non apto para a instalación de parques eólicos mariños offshore"
+     }
+    ]
+   }
+  ],
+  "n": 4,
+  "palabras": 134,
+  "candidatos": [
+   {
+    "id": "mes-0018",
+    "partido": "mes",
+    "titular": "Aprobar un régimen económico para las renovables y el almacenamiento de energía",
+    "marca_actual": [],
+    "texto": "17. Aprovarem un règim econòmic per a les energies renovables i l’emmagatzematge d’energia que permeti el desenvolupament d’una transició energètica a les Illes Balears."
+   },
+   {
+    "id": "mes-0019",
+    "partido": "mes",
+    "titular": "Apoyar con presupuesto y asesoría legal que se tripliquen renovables y autoconsumo",
+    "marca_actual": [],
+    "texto": "18. Augmentarem el suport pressupostari i d’assessorament legal per triplicar la producció i l’autoconsum d’energies renovables."
+   },
+   {
+    "id": "mes-0020",
+    "partido": "mes",
+    "titular": "Actualizar la generación eléctrica para reducir drásticamente sus emisiones",
+    "marca_actual": [],
+    "texto": "19. Llançarem procediments de concurrència competitiva que permetin actualitzar els sistemes de generació elèctrica, amb vocació de reduir dràsticament les seves emissions, per mitjà de la substitució dels combustibles o la hibridació amb emmagatzematge o sistemes renovables, particularment en les centrals en nuclis urbans, com les de Maó o Eivissa."
+   },
+   {
+    "id": "mes-0022",
+    "partido": "mes",
+    "titular": "Acabar con los límites sin base técnica a la conexión de grandes instalaciones",
+    "marca_actual": [],
+    "texto": "21. Assegurarem que la normativa en matèria de seguretat de subministrament elèctric no és un fre a la transició energètica. En aquest sentit, acabarem amb les mesures sense fonament tècnic, com les que limiten la connexió d’instal·lacions majors de 500 kW en sistemes insulars."
+   }
+  ]
+ },
+ {
+  "eje": "eje-lobo-2023",
+  "pregunta": "¿Qué hacer con la protección legal del lobo?",
+  "posiciones": [
+   {
+    "id": "excluir",
+    "nombre": "Sacarlo de la lista de protección especial en todo el territorio",
+    "apoyos": [
+     {
+      "id": "vox-0364",
+      "cita": "Exclusión del lobo del Listado de Especies Silvestres de Régimen de Protección Especial en todo el territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "norte-duero",
+    "nombre": "Sacar de la lista solo a las poblaciones al norte del Duero",
+    "apoyos": [
+     {
+      "id": "pp-0098",
+      "cita": "extraer las poblaciones al norte del Duero del Listado de Especies Silvestres"
+     }
+    ]
+   },
+   {
+    "id": "catalogar",
+    "nombre": "Incluirlo en el catálogo de especies amenazadas",
+    "apoyos": [
+     {
+      "id": "sumar-0289",
+      "cita": "Revisión del Catálogo Español de Especies Amenazadas con la inclusión del lobo ibérico"
+     }
+    ]
+   }
+  ],
+  "n": 4,
+  "palabras": 101,
+  "candidatos": [
+   {
+    "id": "mes-0011",
+    "partido": "mes",
+    "titular": "Elaborar una estrategia marina para proteger el mar balear",
+    "marca_actual": [],
+    "texto": "10. Engegarem l’elaboració d’una Estratègia marina per a la mar balear que en permeti la protecció de forma transversal i multisectorial."
+   },
+   {
+    "id": "mes-0012",
+    "partido": "mes",
+    "titular": "Crear la Reserva Marina de Tramuntana",
+    "marca_actual": [],
+    "texto": "11. Crearem la Reserva Marina de Tramuntana."
+   },
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mar-menor",
+  "pregunta": "¿Qué hacer con la ley que da personalidad jurídica al Mar Menor?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla y sustituirla por otra ley de protección",
+    "apoyos": [
+     {
+      "id": "vox-0257",
+      "cita": "Se procederá a la derogación de la ley para el reconocimiento de personalidad jurídica del Mar Menor"
+     }
+    ]
+   },
+   {
+    "id": "extender",
+    "nombre": "Extender esa defensa judicial a otros ecosistemas",
+    "apoyos": [
+     {
+      "id": "psoe-1349",
+      "cita": "para que cualquier persona pueda defender los intereses del ecosistema ante los tribunales, como ya hemos hecho con el Mar Menor"
+     }
+    ]
+   }
+  ],
+  "n": 4,
+  "palabras": 101,
+  "candidatos": [
+   {
+    "id": "mes-0011",
+    "partido": "mes",
+    "titular": "Elaborar una estrategia marina para proteger el mar balear",
+    "marca_actual": [],
+    "texto": "10. Engegarem l’elaboració d’una Estratègia marina per a la mar balear que en permeti la protecció de forma transversal i multisectorial."
+   },
+   {
+    "id": "mes-0012",
+    "partido": "mes",
+    "titular": "Crear la Reserva Marina de Tramuntana",
+    "marca_actual": [],
+    "texto": "11. Crearem la Reserva Marina de Tramuntana."
+   },
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   }
+  ]
+ },
+ {
+  "eje": "eje-regadio-2023",
+  "pregunta": "¿Qué hacer con la superficie de regadío?",
+  "posiciones": [
+   {
+    "id": "ampliar",
+    "nombre": "Ampliarla",
+    "apoyos": [
+     {
+      "id": "vox-0359",
+      "cita": "Fomento del aumento de la superficie de riego"
+     },
+     {
+      "id": "vox-0258",
+      "cita": "Impulsaremos la modernización y extensión de los regadíos"
+     }
+    ]
+   },
+   {
+    "id": "sostenibles",
+    "nombre": "Permitir nuevos regadíos si son sostenibles",
+    "apoyos": [
+     {
+      "id": "pp-0090",
+      "cita": "En el caso de las transformaciones de nuevos regadíos, se impulsarán aquellos proyectos que sean sostenibles"
+     }
+    ]
+   },
+   {
+    "id": "moratoria",
+    "nombre": "Aplicar una moratoria",
+    "apoyos": [
+     {
+      "id": "sumar-0268",
+      "cita": "Moratoria del regadío intensivo y reducción progresiva del regadío superintensivo"
+     },
+     {
+      "id": "ecp-0339",
+      "cita": "Estudiarem una moratoria en la creació de nous regadius"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 100,
+  "candidatos": [
+   {
+    "id": "mes-0016",
+    "partido": "mes",
+    "titular": "Reclamar compensaciones agrarias por la insularidad, doble y triple según la isla",
+    "marca_actual": [],
+    "texto": "15. Reclamarem, per la via del Règim especial de les Illes Balears i de la nova política agraria comuna (PAC), la compensació dels costs de la insularitat en relació amb el conjunt de les Illes Balears, a Menorca i Eivissa la doble insularitat, i a Formentera la triple."
+   },
+   {
+    "id": "mes-0017",
+    "partido": "mes",
+    "titular": "Pagar a agricultores y ganaderos por los beneficios ambientales que generan",
+    "marca_actual": [],
+    "texto": "16. Aplicarem fórmules de contraprestació als pagesos i ramaders pels beneficis ambientals que generen per al conjunt de la societat, com les ajudes de Manteniment del Paisatge o les ajudes a Zones Desfavorides, fins aconseguir una renda adequada que garanteixi la pervivència de les explotacions i la igualtat d’oportunitats respecte del continent."
+   }
+  ]
+ },
+ {
+  "eje": "eje-nacionalidad-2023",
+  "pregunta": "¿Qué hacer con los requisitos para obtener la nacionalidad española?",
+  "posiciones": [
+   {
+    "id": "endurecer",
+    "nombre": "Aumentarlos y revisar la nacionalidad por nacimiento",
+    "apoyos": [
+     {
+      "id": "vox-0245",
+      "cita": "La adquisición de la nacionalidad debe estar sometida en cualquier caso a una integración real y comprobable"
+     },
+     {
+      "id": "vox-0246",
+      "cita": "Revisaremos el derecho a la nacionalidad vinculada únicamente al hecho de haber nacido en territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "reducir",
+    "nombre": "Reducir los plazos y eliminar el examen y las tasas",
+    "apoyos": [
+     {
+      "id": "ecp-1093",
+      "cita": "Escurçar els terminis requerits per adquirir la nacionalitat per la via de la residència"
+     },
+     {
+      "id": "ecp-1100",
+      "cita": "Eliminar el test de nacionalitat espanyola i les taxes"
+     }
+    ]
+   }
+  ],
+  "n": 3,
+  "palabras": 97,
+  "candidatos": [
+   {
+    "id": "mes-0009",
+    "partido": "mes",
+    "titular": "Fomentar el retorno de jóvenes formados fuera de las Islas Baleares",
+    "marca_actual": [],
+    "texto": "8. Fomentarem el retorn del jovent format fora de les Illes Balears, amb programes de retorn específics, particularment en el cas de les illes de Menorca, Eivissa i Formentera."
+   },
+   {
+    "id": "mes-0033",
+    "partido": "mes",
+    "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+    "marca_actual": [],
+    "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+   },
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   }
+  ]
+ },
+ {
+  "eje": "eje-referendo-autodeterminacion",
+  "pregunta": "¿Qué hacer con los referendos de autodeterminación (derecho a decidir)?",
+  "posiciones": [
+   {
+    "id": "reconocer",
+    "nombre": "Reconocer ese derecho y poder ejercerlo en las urnas",
+    "apoyos": [
+     {
+      "id": "erc-0034",
+      "cita": "Negociar la convocatòria d’un referèndum d’autodeterminació a Catalunya amb acompanyament internacional"
+     },
+     {
+      "id": "junts-0075",
+      "cita": "reconèixer el dret a l’autodeterminació de Catalunya i la seva voluntat d’esdevenir un estat independent"
+     },
+     {
+      "id": "bng-0015",
+      "cita": "a Galiza non só debe ver recoñecido o dereito de autodeterminación"
+     },
+     {
+      "id": "bildu-0068",
+      "cita": "El reconocimiento del derecho a decidir como mecanismo democrático para dicha solución"
+     },
+     {
+      "id": "ecp-1161",
+      "cita": "sempre han reconegut el dret de Catalunya a poder fer un referèndum per poder decidir el seu futur polític"
+     }
+    ]
+   },
+   {
+    "id": "castigar",
+    "nombre": "Castigar penalmente su convocatoria sin autorización",
+    "apoyos": [
+     {
+      "id": "pp-0265",
+      "cita": "Regularemos también otras conductas de deslealtad de las instituciones dirigidas a poner en peligro la paz y el orden constitucional, ya sea mediante la convocatoria de referendos o consultas no autorizadas"
+     },
+     {
+      "id": "vox-0021",
+      "cita": "Reintroduciremos los delitos de referéndum ilegal, sedición, traición y malversación de caudales públicos"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 82,
+  "candidatos": [
+   {
+    "id": "mes-0045",
+    "partido": "mes",
+    "titular": "Proponer una relación bilateral con el Estado, con soberanía fiscal y competencias exclusivas",
+    "marca_actual": [],
+    "texto": "44. Proposarem un nou marc de relacions amb l’Estat des de la bilateralitat i la sobirania fiscal amb competències exclusives en el control de les àrees clau de la nostra economia: ports i aeroports, mercat laboral, energia, transport i seguretat."
+   },
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   }
+  ]
+ },
+ {
+  "eje": "eje-costas-2023",
+  "pregunta": "¿Qué hacer con la Ley de Costas?",
+  "posiciones": [
+   {
+    "id": "actividades",
+    "nombre": "Reformarla para mantener los usos y actividades existentes",
+    "apoyos": [
+     {
+      "id": "vox-0266",
+      "cita": "Impulsaremos las necesarias reformas para asegurar la continuidad de estas actividades y el mantenimiento del empleo"
+     },
+     {
+      "id": "pp-0093",
+      "cita": "con el mantenimiento de usos y actividades socioeconómicas que se desarrollan de forma sostenible y tradicional"
+     },
+     {
+      "id": "junts-0752",
+      "cita": "Modificar la Llei de costes actual per evitar que molts clubs de vela catalans hagin de deixar de desenvolupar les seves activitats"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliar la zona de servidumbre de protección",
+    "apoyos": [
+     {
+      "id": "sumar-0284",
+      "cita": "Reformaremos la Ley de Costas para ampliar de 20 metros a 100 metros la zona de servidumbre de protección"
+     },
+     {
+      "id": "ecp-0470",
+      "cita": "Reformarem la llei de costes ampliant la zona de servitud de protecció"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla y completar el deslinde",
+    "apoyos": [
+     {
+      "id": "eif-0069",
+      "cita": "Defensa de la Llei de Costes i impuls de la delimitació de la zona"
+     }
+    ]
+   },
+   {
+    "id": "competencias",
+    "nombre": "Reformarla para dar más competencias a las comunidades",
+    "apoyos": [
+     {
+      "id": "erc-0799",
+      "cita": "Modificar la Llei costes per un model més respectuós amb la distribució competencial"
+     },
+     {
+      "id": "bng-0261",
+      "cita": "reforma de normas que invaden competencias de noso como son a Lei de Costas"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 79,
+  "candidatos": [
+   {
+    "id": "mes-0011",
+    "partido": "mes",
+    "titular": "Elaborar una estrategia marina para proteger el mar balear",
+    "marca_actual": [],
+    "texto": "10. Engegarem l’elaboració d’una Estratègia marina per a la mar balear que en permeti la protecció de forma transversal i multisectorial."
+   },
+   {
+    "id": "mes-0014",
+    "partido": "mes",
+    "titular": "Proponer un pacto por el mar entre el Estado y el Gobierno balear",
+    "marca_actual": [],
+    "texto": "13. Proposarem un Pacte per la Mar entre l’Estat i el Govern de les Illes Balears, per definir les competències en la gestió de l’àmbit marí. Reclamarem el finançament necessari per invertir en la protecció del medi marí i proposarem que s’hi destini, almenys, tot allò recaptat a través del cànon d’ocupació i aprofitament del domini públic maritimoterrestre."
+   }
+  ]
+ },
+ {
+  "eje": "eje-smi-2023",
+  "pregunta": "¿Qué hacer con el salario mínimo interprofesional (SMI)?",
+  "posiciones": [
+   {
+    "id": "dialogo",
+    "nombre": "Actualizarlo en el marco del diálogo social",
+    "apoyos": [
+     {
+      "id": "pp-0037",
+      "cita": "ACTUALIZAREMOS EL SALARIO MÍNIMO INTERPROFESIONAL EN EL MARCO DEL DIÁLOGO SOCIAL"
+     }
+    ]
+   },
+   {
+    "id": "subir",
+    "nombre": "Subirlo",
+    "apoyos": [
+     {
+      "id": "sumar-0005",
+      "cita": "Subiremos el salario mínimo interprofesional por encima del IPC anual"
+     },
+     {
+      "id": "eif-0015",
+      "cita": "Continuar amb l’increment progressiu del salari mínim interprofessional"
+     },
+     {
+      "id": "ecp-0172",
+      "cita": "Seguir incrementant el salari mínim"
+     },
+     {
+      "id": "erc-0707",
+      "cita": "l’increment del salari mínim interprofessional a 1.250 euros"
+     }
+    ]
+   },
+   {
+    "id": "salario-medio",
+    "nombre": "Ligarlo al 60 % del salario medio",
+    "apoyos": [
+     {
+      "id": "psoe-0043",
+      "cita": "Garantizaremos en el Estatuto de los trabajadores que el SMI se acompase al 60% del salario medio"
+     },
+     {
+      "id": "bng-0051",
+      "cita": "Incremento do Salario Mínimo Interprofesional até o situar no 60 % do salario medio"
+     },
+     {
+      "id": "compromis-0061",
+      "cita": "com a mínim fins a arribar al 60% del salari mitjà espanyol"
+     }
+    ]
+   },
+   {
+    "id": "propio",
+    "nombre": "Permitir que cada comunidad fije el suyo",
+    "apoyos": [
+     {
+      "id": "bildu-0006",
+      "cita": "la capacidad para establecer un SMI propio acorde a nuestra realidad socio-económica"
+     },
+     {
+      "id": "erc-0724",
+      "cita": "per establir Salaris Mínims Interprofessionals propis que superin el Salari Mínim estatal"
+     },
+     {
+      "id": "junts-0484",
+      "cita": "La Generalitat ha de poder-lo fixar per a Catalunya"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 74,
+  "candidatos": [
+   {
+    "id": "mes-0035",
+    "partido": "mes",
+    "titular": "Implantar un salario mínimo balear que compense el coste de la vida",
+    "marca_actual": [
+     "propio"
+    ],
+    "texto": "34. Implantarem un salari mínim illenc que permeti compensar les diferències existents entre el cost de vida de les Balears i el d’altres comunitats autònomes."
+   },
+   {
+    "id": "mes-0039",
+    "partido": "mes",
+    "titular": "Reclamar un complemento insular para las pensiones",
+    "marca_actual": [],
+    "texto": "38. Reclamarem que s’aprovi un complement especial insular per a les pensions, de tal manera que les que es cobren a les Illes Balears mai no puguin estar per davall de les pensions mitjanes que es cobren a les comunitats peninsulars de l’Estat ni, tampoc, del salari mínim interprofessional"
+   }
+  ]
+ },
+ {
+  "eje": "eje-lengua-escuela",
+  "pregunta": "¿Qué hacer con la lengua de enseñanza en las comunidades bilingües?",
+  "posiciones": [
+   {
+    "id": "espanol",
+    "nombre": "Garantizar la enseñanza en español en todo el territorio",
+    "apoyos": [
+     {
+      "id": "vox-0057",
+      "cita": "Aseguraremos de forma clara e inmediata el derecho a ser educado en español en todo el territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "ambas",
+    "nombre": "Usar las dos lenguas oficiales como vehiculares, con equilibrio",
+    "apoyos": [
+     {
+      "id": "pp-0184",
+      "cita": "ambas tendrán la consideración de vehiculares de acuerdo con el patrón de equilibrio lingüístico"
+     }
+    ]
+   },
+   {
+    "id": "inmersion",
+    "nombre": "Mantener la inmersión lingüística",
+    "apoyos": [
+     {
+      "id": "junts-0647",
+      "cita": "Ens comprometem a defensar la immersió lingüística com a eina de cohesió social"
+     },
+     {
+      "id": "erc-1023",
+      "cita": "Defensar el model d'immersió lingüística i el respecte al marc competencial"
+     },
+     {
+      "id": "ecp-1168",
+      "cita": "una llei de plurilingüisme que blindi la immersió lingüística i la unitat de la llengua"
+     },
+     {
+      "id": "compromis-0003",
+      "cita": "la protecció dels sistemes d'immersió lingüística"
+     }
+    ]
+   },
+   {
+    "id": "familias",
+    "nombre": "Dejar la elección de lengua a las familias",
+    "apoyos": [
+     {
+      "id": "upn-0012",
+      "cita": "Amparar el derecho y libertad de los padres a elegir la educación que quieran para sus hijos y la no imposición del euskera"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 66,
+  "candidatos": [
+   {
+    "id": "mes-0050",
+    "partido": "mes",
+    "titular": "Publicar en catalán los modelos de la plataforma de contratación del Estado",
+    "marca_actual": [],
+    "texto": "49. Adaptarem la Plataforma de contractació de l’Estat per tal que publiqui els models en català i, així, afavorir-ne l’ús en la contractació."
+   },
+   {
+    "id": "mes-0052",
+    "partido": "mes",
+    "titular": "Ampliar las horas de emisión en catalán de Radiotelevisión Española en Baleares",
+    "marca_actual": [],
+    "texto": "51. Farem que Radiotelevisió Espanyola, com a entitat pública i juntament amb agències de propietat estatal com EFE, enforteixin el seu compromís amb la normalització lingüística mitjançant l’ampliació d’hores d’emissió en català en desconnexió a les Illes Balears i amb actituds lingüísticament responsables."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mercado-electrico",
+  "pregunta": "¿Qué hacer con la fijación de precios en el mercado mayorista eléctrico?",
+  "posiciones": [
+   {
+    "id": "reformar",
+    "nombre": "Cambiar el sistema marginalista",
+    "apoyos": [
+     {
+      "id": "vox-0289",
+      "cita": "Exigiremos una modificación del mecanismo marginalista de fijación del precio de mercado de la electricidad"
+     },
+     {
+      "id": "sumar-0030",
+      "cita": "Reforma del mercado eléctrico mayorista para sustituir el actual mecanismo marginalista"
+     },
+     {
+      "id": "erc-0829",
+      "cita": "Actualitzar i redefinir el sistema marginalista de fixació de preus"
+     },
+     {
+      "id": "bildu-0045",
+      "cita": "el cambio y transformación del sistema marginalista de fijación de precios energéticos europeos"
+     }
+    ]
+   },
+   {
+    "id": "no-intervenir",
+    "nombre": "Eliminar las medidas excepcionales de intervención",
+    "apoyos": [
+     {
+      "id": "pp-0140",
+      "cita": "EVITAREMOS LAS MEDIDAS EXCEPCIONALES (Y ELIMINAREMOS LAS EXISTENTES) DE INTERVENCIÓN DEL MERCADO MAYORISTA ELÉCTRICO"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 66,
+  "candidatos": [
+   {
+    "id": "mes-0021",
+    "partido": "mes",
+    "titular": "Incluir una segunda interconexión eléctrica de Mallorca con Menorca y con Ibiza",
+    "marca_actual": [],
+    "texto": "20. Impulsarem una revisió de la Planificació energètica, per tal d’incloure-hi una segona interconnexió entre Mallorca i Menorca, i Mallorca i Eivissa."
+   },
+   {
+    "id": "mes-0022",
+    "partido": "mes",
+    "titular": "Acabar con los límites sin base técnica a la conexión de grandes instalaciones",
+    "marca_actual": [],
+    "texto": "21. Assegurarem que la normativa en matèria de seguretat de subministrament elèctric no és un fre a la transició energètica. En aquest sentit, acabarem amb les mesures sense fonament tècnic, com les que limiten la connexió d’instal·lacions majors de 500 kW en sistemes insulars."
+   }
+  ]
+ },
+ {
+  "eje": "eje-hidroelectricas",
+  "pregunta": "¿Qué hacer con la gestión de las centrales hidroeléctricas?",
+  "posiciones": [
+   {
+    "id": "estatal",
+    "nombre": "Recuperarlas para que las gestionen organismos públicos",
+    "apoyos": [
+     {
+      "id": "sumar-0259",
+      "cita": "Recuperación de la titularidad pública de los aprovechamientos hidroeléctricos según vaya caducando su concesión"
+     },
+     {
+      "id": "ecp-0259",
+      "cita": "la gestió directa de les centrals hidroelèctriques quan la concessió caduqui"
+     }
+    ]
+   },
+   {
+    "id": "comunidades",
+    "nombre": "Traspasarlas a las comunidades autónomas",
+    "apoyos": [
+     {
+      "id": "erc-0823",
+      "cita": "Recuperar i traspassar la gestió i la titularitat pública de les centrals hidroelèctriques a la Generalitat"
+     },
+     {
+      "id": "bng-0230",
+      "cita": "recuperación das concesións dos encoros"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 66,
+  "candidatos": [
+   {
+    "id": "mes-0021",
+    "partido": "mes",
+    "titular": "Incluir una segunda interconexión eléctrica de Mallorca con Menorca y con Ibiza",
+    "marca_actual": [],
+    "texto": "20. Impulsarem una revisió de la Planificació energètica, per tal d’incloure-hi una segona interconnexió entre Mallorca i Menorca, i Mallorca i Eivissa."
+   },
+   {
+    "id": "mes-0022",
+    "partido": "mes",
+    "titular": "Acabar con los límites sin base técnica a la conexión de grandes instalaciones",
+    "marca_actual": [],
+    "texto": "21. Assegurarem que la normativa en matèria de seguretat de subministrament elèctric no és un fre a la transició energètica. En aquest sentit, acabarem amb les mesures sense fonament tècnic, com les que limiten la connexió d’instal·lacions majors de 500 kW en sistemes insulars."
+   }
+  ]
+ },
+ {
+  "eje": "eje-memoria-2023",
+  "pregunta": "¿Qué hacer con la Ley de Memoria Democrática (memoria histórica)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla y, en su caso, aprobar otra norma",
+    "apoyos": [
+     {
+      "id": "pp-0268",
+      "cita": "DEROGANDO LA MAL LLAMADA LEY DE MEMORIA DEMOCRÁTICA, una nueva norma consensuada"
+     },
+     {
+      "id": "vox-0385",
+      "cita": "Derogación de toda legislación de “memoria histórica” o “democrática”"
+     },
+     {
+      "id": "upn-0017",
+      "cita": "Derogación de la Ley de Memoria Democrática"
+     }
+    ]
+   },
+   {
+    "id": "desarrollar",
+    "nombre": "Desarrollarla y aplicarla",
+    "apoyos": [
+     {
+      "id": "psoe-1499",
+      "cita": "Desarrollaremos en su integridad la Ley de Memoria Democrática"
+     },
+     {
+      "id": "sumar-0639",
+      "cita": "el desarrollo reglamentario de la Ley de Memoria Democrática de 2022"
+     },
+     {
+      "id": "pnv-0033",
+      "cita": "Plena aplicación de la Ley de la Memoria Histórica y de la Ley de Memoria Democrática"
+     },
+     {
+      "id": "erc-0231",
+      "cita": "Garantir el compliment de la Llei de Memòria Democràtica encara que no sigui la que nosaltres hauríem volgut"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliarla a más víctimas y periodos",
+    "apoyos": [
+     {
+      "id": "bildu-0062",
+      "cita": "Ampliar la Ley de Memoria Democrática para incluir en la misma garantías de reconocimiento, justicia y reparación para todas las víctimas"
+     }
+    ]
+   }
+  ],
+  "n": 3,
+  "palabras": 65,
+  "candidatos": [
+   {
+    "id": "mes-0054",
+    "partido": "mes",
+    "titular": "Acabar con los vestigios de enaltecimiento de la dictadura franquista",
+    "marca_actual": [],
+    "texto": "53. Acabarem amb tots aquells vestigis d’enaltiment de la dictadura franquista, com el monolit feixista de s’Esplanada de Maó o el de la Feixina a Palma."
+   },
+   {
+    "id": "mes-0055",
+    "partido": "mes",
+    "titular": "Devolver a los herederos los bienes requisados durante la Guerra Civil",
+    "marca_actual": [],
+    "texto": "54. Retornarem els béns requisats per l’Estat durant la guerra civil als hereus, com la casa d’Emili Darder a Palma."
+   },
+   {
+    "id": "mes-0056",
+    "partido": "mes",
+    "titular": "Transferir al Gobierno balear espacios emblemáticos para la memoria democrática",
+    "marca_actual": [],
+    "texto": "55. Transferirem al Govern de les Illes Balears espais emblemàtics per a la memòria democràtica, com el fortí d’Illetes."
+   }
+  ]
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "pregunta": "¿Qué hacer con la regla de la unanimidad en la Unión Europea?",
+  "posiciones": [
+   {
+    "id": "recuperar",
+    "nombre": "Recuperarla donde ya no se aplica",
+    "apoyos": [
+     {
+      "id": "vox-0334",
+      "cita": "recuperando la regla de la unanimidad allí donde sea precisa"
+     }
+    ]
+   },
+   {
+    "id": "mayoria",
+    "nombre": "Sustituirla por mayorías cualificadas en más materias",
+    "apoyos": [
+     {
+      "id": "psoe-1539",
+      "cita": "Impulsaremos la toma de decisiones en política exterior y de seguridad común por mayoría cualificada"
+     },
+     {
+      "id": "sumar-0672",
+      "cita": "Apostaremos por abandonar el requisito de la unanimidad en materia de política exterior y de seguridad común"
+     },
+     {
+      "id": "ecp-1394",
+      "cita": "Passar de la unanimitat a les majories qualificades en els processos decisionals referents a Política Exterior i fiscalitat"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 62,
+  "candidatos": [
+   {
+    "id": "mes-0047",
+    "partido": "mes",
+    "titular": "Impulsar un estatuto europeo de territorios insulares",
+    "marca_actual": [],
+    "texto": "46. Impulsarem en el si de la Unió Europea l’aprovació d’un Estatut de territoris insulars que prevegi les especificitats del nostre arxipèlag i que ofereixi marge a les nostres institucions per aplicar polítiques que afectin el transport, la fiscalitat, el règim de propietat, la política comercial, el territori i el medi ambient, entre d’altres."
+   },
+   {
+    "id": "mes-0049",
+    "partido": "mes",
+    "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+    "marca_actual": [],
+    "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+   }
+  ]
+ },
+ {
+  "eje": "eje-modelo-ue",
+  "pregunta": "¿Qué hacer con el modelo de integración de la Unión Europea?",
+  "posiciones": [
+   {
+    "id": "estados",
+    "nombre": "Dar más protagonismo a los Estados miembros",
+    "apoyos": [
+     {
+      "id": "vox-0319",
+      "cita": "Impulsaremos un nuevo tratado europeo que devuelva a los Estados miembros el protagonismo"
+     }
+    ]
+   },
+   {
+    "id": "instituciones",
+    "nombre": "Dar más poder al Parlamento y a las demás instituciones comunes",
+    "apoyos": [
+     {
+      "id": "sumar-0738",
+      "cita": "Apoyaremos que se otorgue un mayor poder al Parlamento Europeo"
+     },
+     {
+      "id": "ecp-1393",
+      "cita": "que reforci la legitimitat i poders de les institucions comunitàries"
+     }
+    ]
+   },
+   {
+    "id": "federal",
+    "nombre": "Avanzar hacia una Unión federal",
+    "apoyos": [
+     {
+      "id": "erc-0048",
+      "cita": "Apostar per una Europa federal que superi l’actual model de club d’estats"
+     },
+     {
+      "id": "junts-0076",
+      "cita": "un model d’Europa dels pobles i dels ciutadans, que avanci en el model federal"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 62,
+  "candidatos": [
+   {
+    "id": "mes-0047",
+    "partido": "mes",
+    "titular": "Impulsar un estatuto europeo de territorios insulares",
+    "marca_actual": [],
+    "texto": "46. Impulsarem en el si de la Unió Europea l’aprovació d’un Estatut de territoris insulars que prevegi les especificitats del nostre arxipèlag i que ofereixi marge a les nostres institucions per aplicar polítiques que afectin el transport, la fiscalitat, el règim de propietat, la política comercial, el territori i el medi ambient, entre d’altres."
+   },
+   {
+    "id": "mes-0049",
+    "partido": "mes",
+    "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+    "marca_actual": [],
+    "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+   }
+  ]
+ },
+ {
+  "eje": "eje-primacia-derecho-ue",
+  "pregunta": "¿Qué hacer con la primacía del Derecho de la Unión Europea?",
+  "posiciones": [
+   {
+    "id": "nacional",
+    "nombre": "Anteponer la Constitución y el Derecho nacional",
+    "apoyos": [
+     {
+      "id": "vox-0320",
+      "cita": "Defenderemos la primacía de la Constitución sobre el Derecho europeo"
+     }
+    ]
+   },
+   {
+    "id": "respetar",
+    "nombre": "Respetarla en todos los niveles de la Administración",
+    "apoyos": [
+     {
+      "id": "junts-0086",
+      "cita": "Promourem que tots els nivells de l’administració respectin el principi de primacia del dret de la Unió"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 62,
+  "candidatos": [
+   {
+    "id": "mes-0047",
+    "partido": "mes",
+    "titular": "Impulsar un estatuto europeo de territorios insulares",
+    "marca_actual": [],
+    "texto": "46. Impulsarem en el si de la Unió Europea l’aprovació d’un Estatut de territoris insulars que prevegi les especificitats del nostre arxipèlag i que ofereixi marge a les nostres institucions per aplicar polítiques que afectin el transport, la fiscalitat, el règim de propietat, la política comercial, el territori i el medi ambient, entre d’altres."
+   },
+   {
+    "id": "mes-0049",
+    "partido": "mes",
+    "titular": "Impulsar la oficialidad del catalán en el Parlamento Europeo",
+    "marca_actual": [],
+    "texto": "48. Impulsarem l’oficialitat del català al Parlament Europeu."
+   }
+  ]
+ },
+ {
+  "eje": "eje-zonas-bajas-emisiones",
+  "pregunta": "¿Qué hacer con las zonas de bajas emisiones?",
+  "posiciones": [
+   {
+    "id": "extender",
+    "nombre": "Implantarlas o extenderlas",
+    "apoyos": [
+     {
+      "id": "psoe-0490",
+      "cita": "Favoreceremos la extensión de las zonas de bajas emisiones"
+     },
+     {
+      "id": "ecp-0300",
+      "cita": "implementació de ZBE a tots els municipis de Catalunya de més de 20.000 habitants"
+     },
+     {
+      "id": "compromis-0086",
+      "cita": "Implantació de les Zones de Baixes Emissions en les ciutats de més de 50.000 habitants"
+     }
+    ]
+   },
+   {
+    "id": "sin-restringir",
+    "nombre": "Reducir el tráfico sin restringir por tipo o antigüedad del vehículo",
+    "apoyos": [
+     {
+      "id": "bng-0267",
+      "cita": "frente a restricións relacionadas co tipo e coa antigüidade dos vehículos"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 59,
+  "candidatos": [
+   {
+    "id": "mes-0024",
+    "partido": "mes",
+    "titular": "Dotar de presupuesto la movilidad y el transporte público del régimen especial balear",
+    "marca_actual": [],
+    "texto": "23. Dotarem pressupostàriament els serveis essencials que ja inclou el Règim Especial de les Illes Balears (REIB) en matèria de mobilitat, amb especial cura de les connexions intrainsulars i el transport públic, per permetre una cohesió territorial efectiva i una mobilitat sostenible."
+   },
+   {
+    "id": "mes-0030",
+    "partido": "mes",
+    "titular": "Mantener la gratuidad del transporte público para todos los residentes",
+    "marca_actual": [],
+    "texto": "29. Mantindrem els fons econòmic per mantenir la gratuïtat en els transport públic de tots els residents."
+   }
+  ]
+ },
+ {
+  "eje": "eje-descuentos-transporte",
+  "pregunta": "¿Qué hacer con los descuentos y la gratuidad del transporte público?",
+  "posiciones": [
+   {
+    "id": "permanentes",
+    "nombre": "Prorrogarlos o hacerlos permanentes",
+    "apoyos": [
+     {
+      "id": "sumar-0014",
+      "cita": "Transformaremos en una política de transporte permanente la reducción del precio de los abonos de transporte"
+     },
+     {
+      "id": "bildu-0027",
+      "cita": "Establecer por ley la gratuidad y los descuentos al transporte público actualmente en vigor de forma permanente"
+     },
+     {
+      "id": "ecp-0404",
+      "cita": "Prorrogar de manera indefinida l’actual bonificació dels bons de transport"
+     },
+     {
+      "id": "sumar-0430",
+      "cita": "se garantizará la prórroga de las bonificaciones de los bonos de transporte"
+     },
+     {
+      "id": "cc-0016",
+      "cita": "la ampliación del 100% de la bonificación para las guaguas y los tranvías, sin limitaciones, más allá del 31 de diciembre de 2023"
+     }
+    ]
+   },
+   {
+    "id": "edad",
+    "nombre": "Ampliarlos para niños, estudiantes o jóvenes",
+    "apoyos": [
+     {
+      "id": "psoe-0746",
+      "cita": "la gratuidad total del transporte público urbano para niños y estudiantes hasta los 24 años"
+     },
+     {
+      "id": "bng-0294",
+      "cita": "Promover o transporte colectivo entre a mocidade menor de 30 anos a través de bonificacións"
+     }
+    ]
+   },
+   {
+    "id": "renta",
+    "nombre": "Asociar el precio a la renta",
+    "apoyos": [
+     {
+      "id": "sumar-0432",
+      "cita": "Implantaremos modalidades de pago asociadas a la renta"
+     },
+     {
+      "id": "ecp-0407",
+      "cita": "un sistema de tarifació social obligatori que garanteixi l’accés universal"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 59,
+  "candidatos": [
+   {
+    "id": "mes-0024",
+    "partido": "mes",
+    "titular": "Dotar de presupuesto la movilidad y el transporte público del régimen especial balear",
+    "marca_actual": [],
+    "texto": "23. Dotarem pressupostàriament els serveis essencials que ja inclou el Règim Especial de les Illes Balears (REIB) en matèria de mobilitat, amb especial cura de les connexions intrainsulars i el transport públic, per permetre una cohesió territorial efectiva i una mobilitat sostenible."
+   },
+   {
+    "id": "mes-0030",
+    "partido": "mes",
+    "titular": "Mantener la gratuidad del transporte público para todos los residentes",
+    "marca_actual": [
+     "permanentes"
+    ],
+    "texto": "29. Mantindrem els fons econòmic per mantenir la gratuïtat en els transport públic de tots els residents."
+   }
+  ]
+ },
+ {
+  "eje": "eje-nuclear-2023",
+  "pregunta": "¿Qué hacer con las centrales nucleares?",
+  "posiciones": [
+   {
+    "id": "prorrogar",
+    "nombre": "Alargar su vida útil",
+    "apoyos": [
+     {
+      "id": "pp-0138",
+      "cita": "LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES"
+     },
+     {
+      "id": "vox-0276",
+      "cita": "promoveremos la extensión de la vida útil de las centrales nucleares existentes"
+     }
+    ]
+   },
+   {
+    "id": "cerrar",
+    "nombre": "Cerrarlas según el calendario previsto",
+    "apoyos": [
+     {
+      "id": "sumar-0261",
+      "cita": "mantener el calendario de cierre del parque nuclear español"
+     },
+     {
+      "id": "ecp-0276",
+      "cita": "Compromís a mantenir el calendari de tancament del parc nuclear"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 50,
+  "candidatos": [
+   {
+    "id": "mes-0020",
+    "partido": "mes",
+    "titular": "Actualizar la generación eléctrica para reducir drásticamente sus emisiones",
+    "marca_actual": [],
+    "texto": "19. Llançarem procediments de concurrència competitiva que permetin actualitzar els sistemes de generació elèctrica, amb vocació de reduir dràsticament les seves emissions, per mitjà de la substitució dels combustibles o la hibridació amb emmagatzematge o sistemes renovables, particularment en les centrals en nuclis urbans, com les de Maó o Eivissa."
+   }
+  ]
+ },
+ {
+  "eje": "eje-clima-2023",
+  "pregunta": "¿Qué hacer con los compromisos climáticos de España?",
+  "posiciones": [
+   {
+    "id": "abandonar",
+    "nombre": "Derogar la ley de cambio climático y salir del Acuerdo de París",
+    "apoyos": [
+     {
+      "id": "vox-0251",
+      "cita": "Derogación de la Ley de cambio climático que impide que exploremos nuestros recursos"
+     },
+     {
+      "id": "vox-0285",
+      "cita": "Abandonaremos todos los acuerdos lesivos para la soberanía energética de España y en detrimento del interés nacional, como el Acuerdo de París"
+     }
+    ]
+   },
+   {
+    "id": "reforzar",
+    "nombre": "Aumentar los objetivos de reducción de emisiones",
+    "apoyos": [
+     {
+      "id": "psoe-0452",
+      "cita": "a revisar periódicamente, siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética"
+     },
+     {
+      "id": "ecp-0244",
+      "cita": "Incrementar l’ambició de la Llei de canvi climàtic i transició energètica"
+     },
+     {
+      "id": "erc-0780",
+      "cita": "Incrementar els objectius de descarbonització previstos a la Llei 7/2021 fins al 55% l’any 2030"
+     },
+     {
+      "id": "bildu-0043",
+      "cita": "ampliando y aumentando los objetivos de descarbonización y reducción de emisiones para 2030"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 50,
+  "candidatos": [
+   {
+    "id": "mes-0020",
+    "partido": "mes",
+    "titular": "Actualizar la generación eléctrica para reducir drásticamente sus emisiones",
+    "marca_actual": [],
+    "texto": "19. Llançarem procediments de concurrència competitiva que permetin actualitzar els sistemes de generació elèctrica, amb vocació de reduir dràsticament les seves emissions, per mitjà de la substitució dels combustibles o la hibridació amb emmagatzematge o sistemes renovables, particularment en les centrals en nuclis urbans, com les de Maó o Eivissa."
+   }
+  ]
+ },
+ {
+  "eje": "eje-fracking",
+  "pregunta": "¿Qué hacer con la explotación de nuevos yacimientos de petróleo, gas o minerales?",
+  "posiciones": [
+   {
+    "id": "prohibir",
+    "nombre": "Prohibir nuevos yacimientos, prospecciones o el fracking",
+    "apoyos": [
+     {
+      "id": "ecp-0446",
+      "cita": "Prohibir legalment la fracturació hidràulica (fracking) i les prospeccions petrolíferes al litoral"
+     },
+     {
+      "id": "bng-0236",
+      "cita": "Compromiso de mantemento da prohibición da fractura hidráulica (fracking)"
+     }
+    ]
+   },
+   {
+    "id": "condiciones",
+    "nombre": "Permitirla con condiciones ambientales",
+    "apoyos": [
+     {
+      "id": "sumar-0297",
+      "cita": "Propondremos una nueva Ley de Protección del Subsuelo y los Recursos Geológicos que sustituya la de Minas de 1973, para impulsar una minería con los más altos estándares ambientales"
+     }
+    ]
+   },
+   {
+    "id": "permitir",
+    "nombre": "Permitirla",
+    "apoyos": [
+     {
+      "id": "vox-0291",
+      "cita": "Derogación inmediata de la ley de cambio climático y transición energética a fin de poder explorar e investigar y explotar los recursos naturales y yacimientos minerales existentes en el territorio nacional, con pleno respeto a la protección del patrimonio natural"
+     },
+     {
+      "id": "vox-0249",
+      "cita": "Impulsaremos la exploración, investigación y explotación de los recursos minerales en territorio nacional"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 50,
+  "candidatos": [
+   {
+    "id": "mes-0020",
+    "partido": "mes",
+    "titular": "Actualizar la generación eléctrica para reducir drásticamente sus emisiones",
+    "marca_actual": [],
+    "texto": "19. Llançarem procediments de concurrència competitiva que permetin actualitzar els sistemes de generació elèctrica, amb vocació de reduir dràsticament les seves emissions, per mitjà de la substitució dels combustibles o la hibridació amb emmagatzematge o sistemes renovables, particularment en les centrals en nuclis urbans, com les de Maó o Eivissa."
+   }
+  ]
+ },
+ {
+  "eje": "eje-planes-pensiones",
+  "pregunta": "¿Qué hacer con los planes de pensiones que complementan la pensión pública?",
+  "posiciones": [
+   {
+    "id": "empleo",
+    "nombre": "Impulsar los planes de empleo acordados en las empresas",
+    "apoyos": [
+     {
+      "id": "psoe-0041",
+      "cita": "Profundizaremos en la creación de fondos de pensiones de empleo"
+     },
+     {
+      "id": "pnv-0174",
+      "cita": "desarrollar e impulsar el llamado segundo pilar o de sistemas de empleo, basados en la negociación colectiva"
+     },
+     {
+      "id": "junts-0556",
+      "cita": "el dret de tots els treballadors assalariats i autònoms a una pensió complementària de capitalització"
+     }
+    ]
+   },
+   {
+    "id": "publicos",
+    "nombre": "Crear planes públicos y retirar los incentivos a los privados",
+    "apoyos": [
+     {
+      "id": "ecp-0219",
+      "cita": "suprimint els incentius fiscals als plans de pensions privats"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 49,
+  "candidatos": [
+   {
+    "id": "mes-0039",
+    "partido": "mes",
+    "titular": "Reclamar un complemento insular para las pensiones",
+    "marca_actual": [],
+    "texto": "38. Reclamarem que s’aprovi un complement especial insular per a les pensions, de tal manera que les que es cobren a les Illes Balears mai no puguin estar per davall de les pensions mitjanes que es cobren a les comunitats peninsulars de l’Estat ni, tampoc, del salari mínim interprofessional"
+   }
+  ]
+ },
+ {
+  "eje": "eje-irpf-2023",
+  "pregunta": "¿Qué hacer con la tarifa del IRPF?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Bajar los tipos",
+    "apoyos": [
+     {
+      "id": "vox-0169",
+      "cita": "simplificación progresiva y continuada del IRPF a un tipo único reducido del 15%"
+     }
+    ]
+   },
+   {
+    "id": "deflactar",
+    "nombre": "Ajustarla a la inflación (deflactarla)",
+    "apoyos": [
+     {
+      "id": "pp-0059",
+      "cita": "Corregiremos los efectos de la inflación en la tarifa del IRPF"
+     },
+     {
+      "id": "junts-0253",
+      "cita": "Compromís de deflactar les escales impositives de tots els impostos a la inflació"
+     },
+     {
+      "id": "bng-0161",
+      "cita": "Deflactar as tarifas do IRPF en función da taxa de inflación na Galiza"
+     },
+     {
+      "id": "upn-0009",
+      "cita": "Deflactar la tarifa del IRPF."
+     }
+    ]
+   },
+   {
+    "id": "subir-altas",
+    "nombre": "Subir los tipos a las rentas más altas",
+    "apoyos": [
+     {
+      "id": "sumar-0053",
+      "cita": "del 45% marginal actual se subirá por tramos hasta llegar al 52% para rentas a partir de 300.000€"
+     },
+     {
+      "id": "ecp-0062",
+      "cita": "un nou tram en l’IRPF amb un tipus marginal del 50% per a rendes superiors a 100.000 €"
+     },
+     {
+      "id": "erc-0532",
+      "cita": "crear nous trams addicionals per a les rendes més altes"
+     },
+     {
+      "id": "bng-0160",
+      "cita": "que pague máis quen máis renda obtén"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 46,
+  "candidatos": [
+   {
+    "id": "mes-0005",
+    "partido": "mes",
+    "titular": "Incorporar un IVA propio reducido y eliminarlo en el transporte de mercancías",
+    "marca_actual": [],
+    "texto": "4. Revisarem el règim especial per incorporar un IVA propi reduït, fora de l’IVA general, que compensi la situació d’insularitat i plurinsularitat de les Illes Balears i que ens iguali a d’altres territoris extrapeninsulars de l’Estat. I proposarem l’eliminació de l’IVA en el transport de mercaderies."
+   }
+  ]
+ },
+ {
+  "eje": "eje-iva-alimentos",
+  "pregunta": "¿Qué hacer con el IVA de los alimentos?",
+  "posiciones": [
+   {
+    "id": "temporal",
+    "nombre": "Bajarlo de forma temporal en algunos productos",
+    "apoyos": [
+     {
+      "id": "pp-0059",
+      "cita": "Reduciremos el IVA a la carne, pescados y conservas con carácter temporal"
+     }
+    ]
+   },
+   {
+    "id": "permanente",
+    "nombre": "Bajarlo de forma permanente o en todos los productos",
+    "apoyos": [
+     {
+      "id": "bng-0173",
+      "cita": "rebaixa permanente do IVE de produtos de alimentación básica"
+     },
+     {
+      "id": "junts-0399",
+      "cita": "Reduir l'IVA del 10 % al 4 % en tots els productes alimentaris"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 46,
+  "candidatos": [
+   {
+    "id": "mes-0005",
+    "partido": "mes",
+    "titular": "Incorporar un IVA propio reducido y eliminarlo en el transporte de mercancías",
+    "marca_actual": [],
+    "texto": "4. Revisarem el règim especial per incorporar un IVA propi reduït, fora de l’IVA general, que compensi la situació d’insularitat i plurinsularitat de les Illes Balears i que ens iguali a d’altres territoris extrapeninsulars de l’Estat. I proposarem l’eliminació de l’IVA en el transport de mercaderies."
+   }
+  ]
+ },
+ {
+  "eje": "eje-unidad-mercado",
+  "pregunta": "¿Qué hacer con la garantía de la unidad de mercado?",
+  "posiciones": [
+   {
+    "id": "reforzar",
+    "nombre": "Reforzarla",
+    "apoyos": [
+     {
+      "id": "pp-0015",
+      "cita": "RELANZAREMOS MEDIDAS PARA GARANTIZAR LA COMPETENCIA CON LA UNIDAD DE MERCADO"
+     },
+     {
+      "id": "vox-0200",
+      "cita": "Recuperaremos la unidad de mercado interior"
+     }
+    ]
+   },
+   {
+    "id": "derogar",
+    "nombre": "Derogar su ley, toda o en parte",
+    "apoyos": [
+     {
+      "id": "junts-0228",
+      "cita": "Derogar la Llei d’unitat de mercat"
+     },
+     {
+      "id": "erc-0548",
+      "cita": "Derogarem la Llei d’Unitat de mercat"
+     },
+     {
+      "id": "ecp-0042",
+      "cita": "derogant els aspectes de la Llei 20/2013 de garantia de la unitat de mercat que ho impedeixen"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 44,
+  "candidatos": [
+   {
+    "id": "mes-0010",
+    "partido": "mes",
+    "titular": "Crear un fondo de capital público copropietario de empresas en sectores estratégicos",
+    "marca_actual": [],
+    "texto": "9. Establirem un Fons de Capital Públic amb finançament estatal a través del qual el sector public cofinançarà i serà copropietari d’empreses, amb la finalitat de fer costat als emprenedors en els sectors estratègics per la diversificació econòmica: noves tecnologies, industrial, cultural i primari."
+   }
+  ]
+ },
+ {
+  "eje": "eje-dinero-efectivo",
+  "pregunta": "¿Qué hacer con el pago en efectivo?",
+  "posiciones": [
+   {
+    "id": "garantizar",
+    "nombre": "Garantizar que se pueda seguir usando",
+    "apoyos": [
+     {
+      "id": "vox-0199",
+      "cita": "oponiéndonos a la eliminación del dinero en efectivo"
+     },
+     {
+      "id": "psoe-0099",
+      "cita": "la prestación de servicios financieros físicos el uso del dinero en efectivo en el cien por cien del territorio"
+     }
+    ]
+   },
+   {
+    "id": "reducir",
+    "nombre": "Reducirlo al máximo en favor del pago electrónico",
+    "apoyos": [
+     {
+      "id": "ecp-0051",
+      "cita": "Reduir al màxim els pagaments en efectiu, avançar cap a un model de transaccions electròniques"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 44,
+  "candidatos": [
+   {
+    "id": "mes-0010",
+    "partido": "mes",
+    "titular": "Crear un fondo de capital público copropietario de empresas en sectores estratégicos",
+    "marca_actual": [],
+    "texto": "9. Establirem un Fons de Capital Públic amb finançament estatal a través del qual el sector public cofinançarà i serà copropietari d’empreses, amb la finalitat de fer costat als emprenedors en els sectors estratègics per la diversificació econòmica: noves tecnologies, industrial, cultural i primari."
+   }
+  ]
+ },
+ {
+  "eje": "eje-banca-publica",
+  "pregunta": "¿Qué hacer con la banca pública?",
+  "posiciones": [
+   {
+    "id": "estatal",
+    "nombre": "Crear un banco público estatal",
+    "apoyos": [
+     {
+      "id": "sumar-0423",
+      "cita": "Crearemos un banco público para que contrarreste el oligopolio bancario"
+     },
+     {
+      "id": "ecp-0015",
+      "cita": "La creació d’una banca pública constitueix un instrument de poder en mans de l’Estat"
+     },
+     {
+      "id": "compromis-0108",
+      "cita": "Creació d’una Banca Pública que oferisca especialment crèdit a les PIMES"
+     }
+    ]
+   },
+   {
+    "id": "autonomica",
+    "nombre": "Reconocer plenamente la banca pública de las comunidades",
+    "apoyos": [
+     {
+      "id": "erc-0547",
+      "cita": "Reclamarem el ple reconeixement de la banca pública de Catalunya"
+     },
+     {
+      "id": "junts-0272",
+      "cita": "l’Institut Català de Finances disposi de la llicència bancària"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 44,
+  "candidatos": [
+   {
+    "id": "mes-0010",
+    "partido": "mes",
+    "titular": "Crear un fondo de capital público copropietario de empresas en sectores estratégicos",
+    "marca_actual": [],
+    "texto": "9. Establirem un Fons de Capital Públic amb finançament estatal a través del qual el sector public cofinançarà i serà copropietari d’empreses, amb la finalitat de fer costat als emprenedors en els sectors estratègics per la diversificació econòmica: noves tecnologies, industrial, cultural i primari."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ucrania-armas",
+  "pregunta": "¿Qué hacer con el apoyo a Ucrania?",
+  "posiciones": [
+   {
+    "id": "militar",
+    "nombre": "Mantenerlo, también con ayuda militar",
+    "apoyos": [
+     {
+      "id": "pp-0397",
+      "cita": "Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario"
+     }
+    ]
+   },
+   {
+    "id": "apoyar",
+    "nombre": "Mantenerlo, sin precisar si con ayuda militar",
+    "apoyos": [
+     {
+      "id": "junts-0098",
+      "cita": "Declarem el nostre suport a Ucraïna enfront de la invasió il·legal russa"
+     },
+     {
+      "id": "erc-0068",
+      "cita": "Seguir mostrant suport i solidaritat amb el poble d’Ucraïna davant de la invasió il·legal perpretada per la Federació russa"
+     },
+     {
+      "id": "pnv-0185",
+      "cita": "Resulta imprescindible que la UE siga adoptando, asegurando y preservando la unidad de acción, las medidas y las actuaciones necesarias para proteger y ayudar al pueblo ucraniano"
+     }
+    ]
+   },
+   {
+    "id": "fin-guerra",
+    "nombre": "Mantenerlo y buscar el fin de la guerra",
+    "apoyos": [
+     {
+      "id": "psoe-1529",
+      "cita": "Seguiremos apoyando a Ucrania en su defensa de la paz, la libertad, su soberanía e integridad territorial y trabajaremos para lograr la paz"
+     },
+     {
+      "id": "sumar-0695",
+      "cita": "Continuaremos con la solidaridad integral con Ucrania y fortaleceremos la vía diplomática"
+     },
+     {
+      "id": "ecp-1415",
+      "cita": "Continuació de la solidaritat integral amb Ucraïna i acompanyament quan es donin les circumstàncies d’una via diplomàtica"
+     }
+    ]
+   },
+   {
+    "id": "condicionar",
+    "nombre": "Impedir la venta de armas si hay riesgo para los derechos humanos",
+    "apoyos": [
+     {
+      "id": "erc-0204",
+      "cita": "Impedir l'exportació armamentística a Ucraïna si existeix un risc"
+     }
+    ]
+   },
+   {
+    "id": "cesar",
+    "nombre": "Dejar de enviar armas y reforzar la ayuda humanitaria",
+    "apoyos": [
+     {
+      "id": "bng-0307",
+      "cita": "Cesar decontado o envío de armamento a Ucraína"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 43,
+  "candidatos": [
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   }
+  ]
+ },
+ {
+  "eje": "eje-otan-2023",
+  "pregunta": "¿Qué hacer con la pertenencia de España a la OTAN?",
+  "posiciones": [
+   {
+    "id": "salir",
+    "nombre": "Salir de la alianza",
+    "apoyos": [
+     {
+      "id": "bng-0315",
+      "cita": "Defender a saída da OTAN e a disolución desta alianza militar"
+     }
+    ]
+   },
+   {
+    "id": "reducir-dependencia",
+    "nombre": "Depender menos de ella con una defensa europea propia",
+    "apoyos": [
+     {
+      "id": "sumar-0671",
+      "cita": "el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral"
+     },
+     {
+      "id": "ecp-1404",
+      "cita": "fer-la menys dependent de l’OTAN o dels Estats Units"
+     }
+    ]
+   },
+   {
+    "id": "seguir",
+    "nombre": "Seguir en ella y cumplir los compromisos",
+    "apoyos": [
+     {
+      "id": "psoe-1572",
+      "cita": "Continuaremos trabajando en el seno de la OTAN por la defensa de la paz y la seguridad"
+     },
+     {
+      "id": "pp-0407",
+      "cita": "ASUMIREMOS UN PAPEL ACTIVO DE ESPAÑA EN LA ALIANZA ATLÁNTICA"
+     },
+     {
+      "id": "junts-0098",
+      "cita": "exigim a l’Estat espanyol que compleixi els seus compromisos com a membre de l’OTAN"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 43,
+  "candidatos": [
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   }
+  ]
+ },
+ {
+  "eje": "eje-gasto-defensa",
+  "pregunta": "¿Qué hacer con el gasto en defensa?",
+  "posiciones": [
+   {
+    "id": "aumentar",
+    "nombre": "Aumentarlo",
+    "apoyos": [
+     {
+      "id": "pp-0407",
+      "cita": "Cumpliremos el compromiso adquirido por los aliados de destinar un 2% del PIB nacional en seguridad y defensa"
+     },
+     {
+      "id": "psoe-1619",
+      "cita": "Reforzaremos el presupuesto específico de Defensa"
+     },
+     {
+      "id": "vox-0219",
+      "cita": "Aumentaremos la inversión en Defensa y aseguraremos sueldos dignos"
+     }
+    ]
+   },
+   {
+    "id": "reducir",
+    "nombre": "Reducirlo o anular su aumento",
+    "apoyos": [
+     {
+      "id": "bng-0308",
+      "cita": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal"
+     },
+     {
+      "id": "erc-0189",
+      "cita": "Reduir la despesa militar espanyola, tant en efectius com en capacitat armamentística"
+     },
+     {
+      "id": "compromis-0119",
+      "cita": "missions humanitàries. Reducció de la inversió en armament"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 43,
+  "candidatos": [
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   }
+  ]
+ },
+ {
+  "eje": "eje-exportacion-armas",
+  "pregunta": "¿Qué hacer con la exportación de armas?",
+  "posiciones": [
+   {
+    "id": "suspender",
+    "nombre": "Suspenderla a cualquier Estado",
+    "apoyos": [
+     {
+      "id": "erc-0192",
+      "cita": "Suspendre immediatament les llicències d'exportació d'armament i material de defensa"
+     }
+    ]
+   },
+   {
+    "id": "derechos-humanos",
+    "nombre": "Prohibirla a los países que vulneren los derechos humanos",
+    "apoyos": [
+     {
+      "id": "sumar-0663",
+      "cita": "prohibir la venta de armas a países que vulneren los derechos humanos"
+     },
+     {
+      "id": "erc-0193",
+      "cita": "Detenir les transaccions comercials armamentístiques a països que vulneren els Drets Humans"
+     },
+     {
+      "id": "bng-0309",
+      "cita": "Eliminar a política de venda de armamento a réximes ditatoriais e autoritarios"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 43,
+  "candidatos": [
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   }
+  ]
+ },
+ {
+  "eje": "eje-idi-militar",
+  "pregunta": "¿Qué hacer con la inversión pública en investigación militar (I+D+i)?",
+  "posiciones": [
+   {
+    "id": "impulsar",
+    "nombre": "Impulsarla con nuevos proyectos y centros",
+    "apoyos": [
+     {
+      "id": "psoe-1621",
+      "cita": "Nos comprometemos con la investigación, el desarrollo y la innovación (I+D+i) aplicadas a la Defensa y Seguridad"
+     }
+    ]
+   },
+   {
+    "id": "reducir",
+    "nombre": "Reducirla en favor de la investigación civil",
+    "apoyos": [
+     {
+      "id": "ecp-0803",
+      "cita": "l’objectiu de reduir, fins a la seva eliminació, la recerca militar"
+     },
+     {
+      "id": "erc-0654",
+      "cita": "fa anys que defensa que es prioritzi l’R+D+I civil"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 43,
+  "candidatos": [
+   {
+    "id": "mes-0013",
+    "partido": "mes",
+    "titular": "Transferir a Baleares los terrenos de Defensa de interés ambiental",
+    "marca_actual": [],
+    "texto": "12. Transferirem a la Comunitat Autònoma els terrenys propietat del Ministeri de Defensa d’interès ambiental."
+   },
+   {
+    "id": "mes-0043",
+    "partido": "mes",
+    "titular": "Transferir a Baleares propiedades en desuso y residencias vacacionales de Defensa",
+    "marca_actual": [],
+    "texto": "42. Transferirem les propietats en desús i les residències destinades a usos vacacionals del Ministeri de Defensa a la Comunitat Autònoma per decidir-ne l’ús social que es necessiti."
+   }
+  ]
+ },
+ {
+  "eje": "eje-monarquia",
+  "pregunta": "¿Qué hacer con la monarquía?",
+  "posiciones": [
+   {
+    "id": "republica",
+    "nombre": "Sustituirla por una república o someterla a referéndum",
+    "apoyos": [
+     {
+      "id": "erc-0043",
+      "cita": "Donar suport a la convocatòria d’un referèndum sobre monarquia o república"
+     },
+     {
+      "id": "erc-0022",
+      "cita": "apostem per l’abolició de la monarquia i l’establiment de la República"
+     },
+     {
+      "id": "ecp-1161",
+      "cita": "El nostre horitzó polític és una República federal plurinacional"
+     }
+    ]
+   },
+   {
+    "id": "limitar",
+    "nombre": "Limitar la inviolabilidad del Rey",
+    "apoyos": [
+     {
+      "id": "pnv-0062",
+      "cita": "la eliminación de la inviolabilidad del Rey en actos no institucionales"
+     }
+    ]
+   },
+   {
+    "id": "proteger",
+    "nombre": "Reforzar la protección jurídica de la Corona",
+    "apoyos": [
+     {
+      "id": "vox-0025",
+      "cita": "Dotaremos de la máxima protección jurídica a los símbolos de la nación, especialmente la Bandera, el Himno y la Corona"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 42,
+  "candidatos": [
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [
+     "republica"
+    ],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   }
+  ]
+ },
+ {
+  "eje": "eje-senado",
+  "pregunta": "¿Qué hacer con el Senado?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlo",
+    "apoyos": [
+     {
+      "id": "erc-0038",
+      "cita": "Suprimir el Senat en tant que no compleix les funcions de cambra territorial"
+     },
+     {
+      "id": "compromis-0048",
+      "cita": "Supressió del Senat i delegació de les seues funcions de representació territorial"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Reformarlo como cámara de representación territorial",
+    "apoyos": [
+     {
+      "id": "psoe-1325",
+      "cita": "el PSOE ha defendido la reforma del Senado"
+     },
+     {
+      "id": "ecp-1238",
+      "cita": "Convertir el Senat en una veritable cambra de representació territorial"
+     },
+     {
+      "id": "eif-0095",
+      "cita": "La reforma del Senat ha de convertir-lo en una autèntica cambra de representació territorial"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 42,
+  "candidatos": [
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   }
+  ]
+ },
+ {
+  "eje": "eje-aforamientos",
+  "pregunta": "¿Qué hacer con los aforamientos de los cargos públicos?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos por completo",
+    "apoyos": [
+     {
+      "id": "pnv-0062",
+      "cita": "entendemos que deberían ser eliminados en su totalidad"
+     }
+    ]
+   },
+   {
+    "id": "limitar",
+    "nombre": "Limitarlos a los actos propios del cargo",
+    "apoyos": [
+     {
+      "id": "psoe-1429",
+      "cita": "la supresión de los aforamientos de los cargos públicos en los casos ajenos al ejercicio de la actividad propia de su cargo"
+     },
+     {
+      "id": "ecp-1180",
+      "cita": "limitant-lo a qüestions relacionades amb les actuacions en els òrgans de representació política"
+     },
+     {
+      "id": "compromis-0046",
+      "cita": "Reducció de l’aforament parlamentari a qüestions vinculades exclusivament al periode i tasca parlamentària"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 42,
+  "candidatos": [
+   {
+    "id": "mes-0046",
+    "partido": "mes",
+    "titular": "Reconocer la plurinacionalidad confederal, la autodeterminación y la república feminista",
+    "marca_actual": [],
+    "texto": "45. Treballarem per el reconeixement de la plurinacionalitat confederal de l’Estat espanyol, el dret a l’autodeterminació dels pobles i la defensa de la república feminista com a forma de govern. Aquesta és clau per assolir els drets bàsics per a la ciutadania."
+   }
+  ]
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "pregunta": "¿Qué hacer con la gestión privada de la sanidad pública?",
+  "posiciones": [
+   {
+    "id": "revertir",
+    "nombre": "Revertirla o impedirla por ley",
+    "apoyos": [
+     {
+      "id": "sumar-0458",
+      "cita": "Se blindará el carácter público del Sistema Nacional de Salud, impidiendo las formas de gestión privatizadas"
+     },
+     {
+      "id": "ecp-0589",
+      "cita": "Executarem un pla de reversió dels serveis totalment privatitzats"
+     },
+     {
+      "id": "bng-0143",
+      "cita": "a xestión e a provisión de servizos sanitarios se fará con entidades exclusivamente públicas"
+     },
+     {
+      "id": "bildu-0023",
+      "cita": "Derogar la Ley 15/1997 de Gestión del Sistema de Salud aprobada por el PP"
+     },
+     {
+      "id": "compromis-0073",
+      "cita": "Blindatge de la gestió pública de la sanitat i eliminació per llei de les possibilitats de mercantilitzar la salut"
+     }
+    ]
+   },
+   {
+    "id": "conciertos",
+    "nombre": "Reforzar los conciertos con la sanidad privada",
+    "apoyos": [
+     {
+      "id": "vox-0125",
+      "cita": "reforzando los conciertos con la sanidad privada"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 41,
+  "candidatos": [
+   {
+    "id": "mes-0041",
+    "partido": "mes",
+    "titular": "Revisar la financiación sanitaria para cubrir los complementos por insularidad",
+    "marca_actual": [],
+    "texto": "40. Revisarem els imports corresponents a les transferència de la competència de sanitat, per tal que també cobreixi els increments dels complements salarials per insularitat esmentats, així com totes les mesures necessàries per fidelitzar el personal sanitari a les Illes Balears."
+   }
+  ]
+ },
+ {
+  "eje": "eje-concertada-2023",
+  "pregunta": "¿Qué hacer con los conciertos educativos (enseñanza concertada)?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Sustituirlos progresivamente por plazas públicas",
+    "apoyos": [
+     {
+      "id": "ecp-0679",
+      "cita": "Les places públiques de proximitat creixeran de forma progressiva fins a substituir les places concertades"
+     },
+     {
+      "id": "bng-0133",
+      "cita": "No camiño da supresión dos concertos en todos os niveis educativos"
+     }
+    ]
+   },
+   {
+    "id": "subsidiaria",
+    "nombre": "Limitarlos para que sean subsidiarios de la red pública",
+    "apoyos": [
+     {
+      "id": "sumar-0797",
+      "cita": "revisar la normativa de conciertos educativos para que la red concertada sea realmente subsidiaria de la pública"
+     },
+     {
+      "id": "compromis-0004",
+      "cita": "Modificació de la normativa de concerts educatius perquè la xarxa concertada siga realment subsidiària de la pública"
+     }
+    ]
+   },
+   {
+    "id": "actualizar",
+    "nombre": "Mantenerlos y actualizar su financiación",
+    "apoyos": [
+     {
+      "id": "junts-0649",
+      "cita": "Actualització dels mòduls de l’ensenyament concertat, i adequarlos als costos reals"
+     },
+     {
+      "id": "psoe-0574",
+      "cita": "actualización de los módulos y de otros costes de funcionamiento de los centros concertados"
+     }
+    ]
+   },
+   {
+    "id": "libre-eleccion",
+    "nombre": "Garantizar la libre elección de centro, también concertado",
+    "apoyos": [
+     {
+      "id": "pp-0182",
+      "cita": "ya sean éstos centros públicos, privados o concertados, ordinarios o de educación especial"
+     },
+     {
+      "id": "vox-0060",
+      "cita": "Blindaremos la libre elección de centro educativo en todos los niveles a través de un cheque escolar"
+     },
+     {
+      "id": "upn-0027",
+      "cita": "Garantizar la libertad de los padres para elegir la educación que quieren para sus hijos, ya sea en centros públicos como concertados"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 27,
+  "candidatos": [
+   {
+    "id": "mes-0042",
+    "partido": "mes",
+    "titular": "Revisar la financiación educativa para cubrir el coste real del servicio",
+    "marca_actual": [],
+    "texto": "41. De manera anàloga, revisarem els imports de les transferències en matèria d’educació, per tal de garantir que cobreixen el cost real de la prestació del servei."
+   }
+  ]
+ },
+ {
+  "eje": "eje-regularizacion-2023",
+  "pregunta": "¿Qué hacer con los extranjeros en situación administrativa irregular?",
+  "posiciones": [
+   {
+    "id": "expulsar",
+    "nombre": "Expulsarlos y suprimir el arraigo",
+    "apoyos": [
+     {
+      "id": "vox-0228",
+      "cita": "Inmediata expulsión de todos los inmigrantes que accedan ilegalmente a nuestro país"
+     },
+     {
+      "id": "vox-0244",
+      "cita": "Supresión de la institución del arraigo como forma de regular la inmigración ilegal"
+     }
+    ]
+   },
+   {
+    "id": "por-trabajo",
+    "nombre": "Dar permiso a quien tenga contrato, sin pasar por el arraigo",
+    "apoyos": [
+     {
+      "id": "pnv-0182",
+      "cita": "aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente"
+     }
+    ]
+   },
+   {
+    "id": "regularizar",
+    "nombre": "Regularizarlos con un proceso extraordinario o permanente",
+    "apoyos": [
+     {
+      "id": "sumar-0529",
+      "cita": "que introduzca un procedimiento de regularización permanente"
+     },
+     {
+      "id": "erc-0298",
+      "cita": "Regularitzar a les persones en situació administrativa irregular, incloses les persones inexpulsables"
+     },
+     {
+      "id": "ecp-1090",
+      "cita": "afavorir la regularització de les persones migrades en situació administrativa irregular"
+     },
+     {
+      "id": "bng-0070",
+      "cita": "favorecer e facilitar os procesos de regularización administrativa"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 26,
+  "candidatos": [
+   {
+    "id": "mes-0033",
+    "partido": "mes",
+    "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+    "marca_actual": [],
+    "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-devoluciones-frontera",
+  "pregunta": "¿Qué hacer con las devoluciones de migrantes en la frontera?",
+  "posiciones": [
+   {
+    "id": "eliminar",
+    "nombre": "Ponerles fin",
+    "apoyos": [
+     {
+      "id": "bildu-0055",
+      "cita": "Exigiremos el fin de las devoluciones en caliente ya sean por vía terrestre o marítima"
+     },
+     {
+      "id": "erc-0258",
+      "cita": "Posar fi a la pràctica il·legal de les devolucions en calent"
+     },
+     {
+      "id": "junts-0608",
+      "cita": "L’eliminació de les devolucions en calent"
+     },
+     {
+      "id": "ecp-1114",
+      "cita": "Eliminar les devolucions en calent i els convenis de devolució amb el Marroc"
+     },
+     {
+      "id": "sumar-0772",
+      "cita": "Tipificaremos el delito de devolución sumaria en frontera"
+     },
+     {
+      "id": "bng-0102",
+      "cita": "prohibirse o uso de pelotas de goma, as devolucións en quente"
+     }
+    ]
+   },
+   {
+    "id": "garantias",
+    "nombre": "Regularlas para que cumplan los tratados internacionales",
+    "apoyos": [
+     {
+      "id": "pnv-0044",
+      "cita": "establecer procedimientos que permitan la trazabilidad del cumplimiento de esos tratados internacionales durante el llamado rechazo en frontera"
+     }
+    ]
+   },
+   {
+    "id": "devolver",
+    "nombre": "Devolver de inmediato a quien llegue de forma irregular",
+    "apoyos": [
+     {
+      "id": "vox-0235",
+      "cita": "asegurando su devolución inmediata a los puertos cercanos más seguros en los países de origen y tránsito"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 26,
+  "candidatos": [
+   {
+    "id": "mes-0033",
+    "partido": "mes",
+    "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+    "marca_actual": [],
+    "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-cie-2023",
+  "pregunta": "¿Qué hacer con los Centros de Internamiento de Extranjeros (CIE)?",
+  "posiciones": [
+   {
+    "id": "cerrar",
+    "nombre": "Cerrarlos",
+    "apoyos": [
+     {
+      "id": "sumar-0535",
+      "cita": "Cierre de los Centros de Internamiento para Extranjeros (CIEs) en todo el territorio nacional"
+     },
+     {
+      "id": "erc-0288",
+      "cita": "Tancament dels Centres d’Internament d’Estrangers (CIE)"
+     },
+     {
+      "id": "bng-0074",
+      "cita": "Peche dos Centros de Internamento para Estranxeiros (CIEs)"
+     },
+     {
+      "id": "ecp-1123",
+      "cita": "Eliminar definitivament, els Centres d’Internament d’Estrangers"
+     },
+     {
+      "id": "compromis-0142",
+      "cita": "Tancament immediat dels Centres d’Internament d’Estrangers (CIE)"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Reformar su reglamento y buscar alternativas al internamiento",
+    "apoyos": [
+     {
+      "id": "pnv-0046",
+      "cita": "por la reforma del Reglamento de los CIE para una mejor garantía de los derechos de las personas migrantes"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 26,
+  "candidatos": [
+   {
+    "id": "mes-0033",
+    "partido": "mes",
+    "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+    "marca_actual": [],
+    "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ley-extranjeria",
+  "pregunta": "¿Qué hacer con la Ley de Extranjería?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla y sustituirla por otra ley",
+    "apoyos": [
+     {
+      "id": "erc-0253",
+      "cita": "Derogar la llei d’estrangeria i promoure la llei de mobilitat humana"
+     },
+     {
+      "id": "bildu-0053",
+      "cita": "Exigiremos la derogación de la Ley de Extranjería, sustituyéndola por una nueva legislación"
+     },
+     {
+      "id": "compromis-0142",
+      "cita": "Derogació de la Llei d’Estrangeria i aprovació"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Reformarla en parte",
+    "apoyos": [
+     {
+      "id": "sumar-0528",
+      "cita": "Reforma y actualización de la ley y del reglamento de extranjería"
+     },
+     {
+      "id": "pnv-0044",
+      "cita": "se volverá a plantear la reforma de la legislación de extranjería"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 26,
+  "candidatos": [
+   {
+    "id": "mes-0033",
+    "partido": "mes",
+    "titular": "Suprimir los «visados dorados» por comprar viviendas de más de medio millón",
+    "marca_actual": [],
+    "texto": "32. Suprimirem els anomenats “visats daurats” que atorguen la nacionalitat als estrangers rics que compren habitatges de més de mig milió d’euros i que fomenten l’especulació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-paradores",
+  "pregunta": "¿Qué hacer con la red estatal de Paradores?",
+  "posiciones": [
+   {
+    "id": "mantener",
+    "nombre": "Mantener la empresa y seguir modernizando sus establecimientos",
+    "apoyos": [
+     {
+      "id": "psoe-0168",
+      "cita": "La empresa debe continuar siendo referente por su compromiso con el empleo de calidad y la mejora de la eficiencia energética de sus establecimientos"
+     }
+    ]
+   },
+   {
+    "id": "traspasar",
+    "nombre": "Traspasar sus establecimientos a las comunidades autónomas",
+    "apoyos": [
+     {
+      "id": "erc-0643",
+      "cita": "Dissoldre l’empresa estatal Paradores SA i traspassar al govern de Catalunya"
+     },
+     {
+      "id": "junts-0412",
+      "cita": "Transferir a la Generalitat els establiments existents a Catalunya de paradors nacionals"
+     }
+    ]
+   }
+  ],
+  "n": 2,
+  "palabras": 24,
+  "candidatos": [
+   {
+    "id": "mes-0028",
+    "partido": "mes",
+    "titular": "Limitar las llegadas de cruceros a los puertos estatales de Baleares",
+    "marca_actual": [],
+    "texto": "27. Limitarem les arribades de creuers a tots els ports de les Illes Balears de titularitat estatal."
+   },
+   {
+    "id": "mes-0029",
+    "partido": "mes",
+    "titular": "Evitar el alquiler de embarcaciones sin titulación",
+    "marca_actual": [],
+    "texto": "28. Evitarem el lloguer d’embarcacions sense titulació."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ley-vivienda-2023",
+  "pregunta": "¿Qué hacer con la ley estatal de vivienda de 2023?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "pp-0112",
+      "cita": "Derogaremos la ley de vivienda, que ha generado inseguridad jurídica"
+     },
+     {
+      "id": "vox-0088",
+      "cita": "Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez"
+     },
+     {
+      "id": "upn-0054",
+      "cita": "Derogación de la Ley de Vivienda y respeto a las competencias que en la materia tiene la Comunidad Foral de Navarra"
+     }
+    ]
+   },
+   {
+    "id": "desarrollar",
+    "nombre": "Desarrollarla y aplicarla",
+    "apoyos": [
+     {
+      "id": "psoe-0740",
+      "cita": "Desplegaremos todas las medidas de la ley de vivienda"
+     },
+     {
+      "id": "eif-0025",
+      "cita": "Implementació per part de l’estat de la normativa que desenvolupa la Llei estatal d’habitatge"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliarla con más obligaciones y control del alquiler",
+    "apoyos": [
+     {
+      "id": "sumar-0411",
+      "cita": "el alquiler social obligatorio para grandes tenedores, la dación en pago"
+     },
+     {
+      "id": "ecp-0652",
+      "cita": "Modificar la Llei 12/2023 d’Habitatge per incloure: el lloguer social obligatori per a grans tenidors"
+     }
+    ]
+   },
+   {
+    "id": "autonomicas",
+    "nombre": "Dejar la regulación del alquiler a las comunidades",
+    "apoyos": [
+     {
+      "id": "erc-0918",
+      "cita": "puguin regular íntegrament els contractes d’arrendaments urbans, incloent la regulació dels preus de lloguer"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 19,
+  "candidatos": [
+   {
+    "id": "mes-0032",
+    "partido": "mes",
+    "titular": "Modificar la ley de vivienda para que el alquiler no supere el 30 % de esfuerzo",
+    "marca_actual": [
+     "ampliar"
+    ],
+    "texto": "31. Modificarem la llei d’habitatge per baixar els preus de lloguer per no superar la taxa d’esforç del 30%."
+   }
+  ]
+ },
+ {
+  "eje": "eje-precio-alquiler",
+  "pregunta": "¿Qué hacer con el control de los precios del alquiler de vivienda?",
+  "posiciones": [
+   {
+    "id": "acabar",
+    "nombre": "Acabar con él",
+    "apoyos": [
+     {
+      "id": "vox-0083",
+      "cita": "Acabaremos con la expropiación temporal de inmuebles y con el control de rentas en el contrato de arrendamiento"
+     }
+    ]
+   },
+   {
+    "id": "aplicar",
+    "nombre": "Aplicarlo con precios de referencia, topes o límites a las subidas",
+    "apoyos": [
+     {
+      "id": "sumar-0012",
+      "cita": "establecer unos precios de referencia para las zonas tensionadas equivalentes al 30% de la renta de los hogares que alquilan"
+     },
+     {
+      "id": "erc-0399",
+      "cita": "Defensar la limitació i impulsar la reducció dels preus del lloguer"
+     },
+     {
+      "id": "ecp-0666",
+      "cita": "regular els preus del lloguer per a impedir lloguers abusius"
+     }
+    ]
+   },
+   {
+    "id": "incentivar",
+    "nombre": "Dar ventajas fiscales a quien alquile por debajo del índice",
+    "apoyos": [
+     {
+      "id": "junts-0520",
+      "cita": "bonificar fiscalment els rendiments obtinguts per societats a partir de lloguers que es trobin per sota de l’índex de referència"
+     },
+     {
+      "id": "sumar-0412",
+      "cita": "beneficiando fiscalmente solo a los propietarios que alquilen sus viviendas al precio igual o por debajo del índice de referencia"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 19,
+  "candidatos": [
+   {
+    "id": "mes-0032",
+    "partido": "mes",
+    "titular": "Modificar la ley de vivienda para que el alquiler no supere el 30 % de esfuerzo",
+    "marca_actual": [],
+    "texto": "31. Modificarem la llei d’habitatge per baixar els preus de lloguer per no superar la taxa d’esforç del 30%."
+   }
+  ]
+ },
+ {
+  "eje": "eje-ingreso-minimo-2023",
+  "pregunta": "¿Qué hacer con el Ingreso Mínimo Vital?",
+  "posiciones": [
+   {
+    "id": "condicionar",
+    "nombre": "Condicionarlo a itinerarios de inserción laboral",
+    "apoyos": [
+     {
+      "id": "pp-0038",
+      "cita": "condicionaremos la percepción a la participación en itinerarios de inserción laboral"
+     }
+    ]
+   },
+   {
+    "id": "facilitar",
+    "nombre": "Consolidarlo y facilitar el acceso",
+    "apoyos": [
+     {
+      "id": "psoe-1074",
+      "cita": "con la intención de eliminar las posibles barreras de acceso de las y los potenciales beneficiarios"
+     },
+     {
+      "id": "psoe-0946",
+      "cita": "Mejoraremos el acceso al Ingreso Mínimo Vital"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliar quién puede cobrarlo",
+    "apoyos": [
+     {
+      "id": "sumar-0447",
+      "cita": "incluir a las personas jóvenes de entre 18 y 23 años como potenciales beneficiarios"
+     },
+     {
+      "id": "ecp-0501",
+      "cita": "Baixarem l’edat mínima per a tenir accés dels 23 als 18 anys"
+     }
+    ]
+   },
+   {
+    "id": "traspasar",
+    "nombre": "Traspasar su gestión a las comunidades",
+    "apoyos": [
+     {
+      "id": "ecp-0502",
+      "cita": "Traspassarem la gestió íntegra de l’Ingrés Mínim Vital a les comunitats autònomes"
+     },
+     {
+      "id": "erc-0428",
+      "cita": "Fer efectiu el traspàs de la gestió íntegra de l’Ingrés Mínim Vital"
+     },
+     {
+      "id": "junts-0492",
+      "cita": "aconseguir la gestió de l’IMV per part de la Generalitat de Catalunya"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 12,
+  "candidatos": [
+   {
+    "id": "mes-0040",
+    "partido": "mes",
+    "titular": "Transferir la gestión del Ingreso Mínimo Vital a las comunidades autónomas",
+    "marca_actual": [
+     "traspasar"
+    ],
+    "texto": "39. Transferirem la gestió de l’Ingres Mínim Vital a les comunitats autònomes."
+   }
+  ]
+ },
+ {
+  "eje": "eje-reforma-laboral-2021",
+  "pregunta": "¿Qué hacer con la reforma laboral de 2021?",
+  "posiciones": [
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla y desarrollarla",
+    "apoyos": [
+     {
+      "id": "psoe-0042",
+      "cita": "La reforma laboral, pactada con la UE y con los agentes sociales, proporciona la mejor base para seguir traduciendo el impulso inversor en creación de empleo de calidad"
+     }
+    ]
+   },
+   {
+    "id": "derogar",
+    "nombre": "Derogarla y hacer otra distinta",
+    "apoyos": [
+     {
+      "id": "vox-0043",
+      "cita": "Derogaremos la reforma laboral de Yolanda Díaz"
+     }
+    ]
+   },
+   {
+    "id": "revertir-anteriores",
+    "nombre": "Revertir lo que mantiene de las reformas de 2010 y 2012",
+    "apoyos": [
+     {
+      "id": "bng-0049",
+      "cita": "Derrogación íntegra das contrarreformas laborais que consolidaron a mudanza aprobada en 2021"
+     },
+     {
+      "id": "erc-0714",
+      "cita": "Derogar les reformes laborals impulsades pels governs del PP i del PSOE els anys 2010 i 2012"
+     },
+     {
+      "id": "bildu-0005",
+      "cita": "la recuperación de las medidas laborales más importantes para los y las trabajadoras que quedaron excluidas de la última Reforma Laboral"
+     },
+     {
+      "id": "ecp-0188",
+      "cita": "les quanties de les indemnitzacions per acomiadament que hi havia abans de la reforma laboral de l’any 2012"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 9,
+  "candidatos": [
+   {
+    "id": "mes-0036",
+    "partido": "mes",
+    "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+    "marca_actual": [],
+    "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+   }
+  ]
+ },
+ {
+  "eje": "eje-despido-2023",
+  "pregunta": "¿Qué hacer con la indemnización por despido?",
+  "posiciones": [
+   {
+    "id": "aumentar",
+    "nombre": "Aumentarla",
+    "apoyos": [
+     {
+      "id": "erc-0714",
+      "cita": "Recuperació d’una indemnització mínima de 45 dies de salari per any treballat"
+     },
+     {
+      "id": "bildu-0005",
+      "cita": "Indemnización por despido de 45 días."
+     },
+     {
+      "id": "bng-0049",
+      "cita": "Os 45 días de indemnización por despedimento improcedente"
+     },
+     {
+      "id": "ecp-0188",
+      "cita": "les quanties de les indemnitzacions per acomiadament que hi havia abans de la reforma laboral de l’any 2012"
+     },
+     {
+      "id": "compromis-0062",
+      "cita": "augmenten la indemnització per acomiadament"
+     },
+     {
+      "id": "sumar-0113",
+      "cita": "se reconocerá el derecho a una indemnización adicional que compense efectivamente el daño causado"
+     }
+    ]
+   },
+   {
+    "id": "cuenta-individual",
+    "nombre": "Crear cuentas individuales de cada trabajador con aportación mensual",
+    "apoyos": [
+     {
+      "id": "junts-0289",
+      "cita": "La constitució d’un fons de capitalització per als treballadors que estigui nodrit d’aportacions empresarials mensuals"
+     },
+     {
+      "id": "pp-0041",
+      "cita": "Introduciremos cuentas individuales para los trabajadores, portables, que puedan usar ante diversas contingencias de su vida laboral"
+     }
+    ]
+   }
+  ],
+  "n": 1,
+  "palabras": 9,
+  "candidatos": [
+   {
+    "id": "mes-0036",
+    "partido": "mes",
+    "titular": "Impulsar la transferencia de las competencias de inspección laboral",
+    "marca_actual": [],
+    "texto": "35. Impulsarem la transferència de les competències d’inspecció laboral."
+   }
+  ]
+ },
+ {
+  "eje": "eje-mercosur-2023",
+  "pregunta": "¿Qué hacer con el acuerdo comercial entre la Unión Europea y Mercosur?",
+  "posiciones": [
+   {
+    "id": "firmar",
+    "nombre": "Firmarlo y ratificarlo",
+    "apoyos": [
+     {
+      "id": "pp-0392",
+      "cita": "LIDERAREMOS LOS ESFUERZOS EUROPEOS PARA LA FIRMA DEL ACUERDO UE-MERCOSUR"
+     },
+     {
+      "id": "psoe-1569",
+      "cita": "Avanzaremos hacia la ratificación de los acuerdos de la Unión Europea con Chile, con México y con Mercosur"
+     }
+    ]
+   },
+   {
+    "id": "renegociar",
+    "nombre": "Renegociarlo",
+    "apoyos": [
+     {
+      "id": "sumar-0683",
+      "cita": "En ese sentido, renegociaremos el Acuerdo UE-Mercosur"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-grandes-fortunas",
+  "pregunta": "¿Qué hacer con el impuesto temporal a las grandes fortunas?",
+  "posiciones": [
+   {
+    "id": "eliminar",
+    "nombre": "Eliminarlo",
+    "apoyos": [
+     {
+      "id": "pp-0060",
+      "cita": "Eliminaremos el impuesto a las grandes fortunas"
+     }
+    ]
+   },
+   {
+    "id": "evaluar",
+    "nombre": "Evaluarlo antes de decidir sobre su futuro",
+    "apoyos": [
+     {
+      "id": "psoe-0135",
+      "cita": "Evaluaremos los resultados del Impuesto Temporal de Solidaridad de las Grandes Fortunas"
+     }
+    ]
+   },
+   {
+    "id": "permanente",
+    "nombre": "Hacerlo permanente o crear un impuesto a la riqueza",
+    "apoyos": [
+     {
+      "id": "sumar-0049",
+      "cita": "Implementaremos un impuesto a las grandes fortunas de forma permanente"
+     },
+     {
+      "id": "compromis-0103",
+      "cita": "Impost permanent a les grans fortunes per tal d’aprofundir en la redistribució de la riquesa"
+     },
+     {
+      "id": "bng-0176",
+      "cita": "a permanencia dos impostos específicos aos beneficios da banca, das grandes enerxéticas e ás grandes fortunas"
+     },
+     {
+      "id": "bildu-0035",
+      "cita": "convertir en permanentes los impuestos a la banca, energéticas y grandes fortunas"
+     },
+     {
+      "id": "erc-0405",
+      "cita": "Cal crear impostos sobre les grans fortunes, les transaccions financeres o les emissions de CO2"
+     },
+     {
+      "id": "ecp-0063",
+      "cita": "Crear un impost que superi l’antic impost de Patrimoni, amb el nou Impost sobre la Riquesa"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-patrimonio-sucesiones",
+  "pregunta": "¿Qué hacer con los impuestos de Patrimonio y de Sucesiones y Donaciones?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos en todo el territorio",
+    "apoyos": [
+     {
+      "id": "vox-0172",
+      "cita": "Suprimiremos el Impuesto sobre el Patrimonio, el Impuesto sobre Sucesiones y Donaciones y Plusvalías municipales en todo el territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "minimo",
+    "nombre": "Fijar un mínimo común que las comunidades no puedan rebajar",
+    "apoyos": [
+     {
+      "id": "sumar-0049",
+      "cita": "se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar"
+     },
+     {
+      "id": "compromis-0102",
+      "cita": "un mínim del tipus impositiu de l’Impost de Successions i Donacions per a tot l’Estat"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-gravamenes-banca-energeticas",
+  "pregunta": "¿Qué hacer con los gravámenes temporales a la banca y a las energéticas?",
+  "posiciones": [
+   {
+    "id": "permanentes",
+    "nombre": "Hacerlos permanentes",
+    "apoyos": [
+     {
+      "id": "bng-0176",
+      "cita": "a permanencia dos impostos específicos aos beneficios da banca, das grandes enerxéticas"
+     },
+     {
+      "id": "compromis-0103",
+      "cita": "Fer permanent l’impost als beneficis extraordinaris de la banca i les empreses energètiques"
+     },
+     {
+      "id": "erc-0533",
+      "cita": "convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents"
+     },
+     {
+      "id": "bildu-0035",
+      "cita": "convertir en permanentes los impuestos a la banca, energéticas y grandes fortunas"
+     }
+    ]
+   },
+   {
+    "id": "transitorios",
+    "nombre": "Mantenerlos hasta que se reforme el impuesto de sociedades",
+    "apoyos": [
+     {
+      "id": "sumar-0051",
+      "cita": "Mantendremos los impuestos extraordinarios sobre las empresas energéticas y financieras mientras se aprueba"
+     }
+    ]
+   },
+   {
+    "id": "evaluar",
+    "nombre": "Evaluar su prórroga y sus ajustes",
+    "apoyos": [
+     {
+      "id": "psoe-0134",
+      "cita": "Evaluaremos la prórroga y ajustes de los gravámenes temporales sobre la banca y energéticas"
+     }
+    ]
+   },
+   {
+    "id": "concertar",
+    "nombre": "Convertirlos en impuestos concertables con los territorios forales",
+    "apoyos": [
+     {
+      "id": "pnv-0084",
+      "cita": "deberían incluirse en una reforma tributaria y tramitarse como impuestos"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-sociedades-2023",
+  "pregunta": "¿Qué hacer con el Impuesto sobre Sociedades?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Bajar el tipo general",
+    "apoyos": [
+     {
+      "id": "vox-0171",
+      "cita": "reducción del tipo progresiva y continuada en la legislatura hasta alcanzar el 15%"
+     }
+    ]
+   },
+   {
+    "id": "bajar-pymes",
+    "nombre": "Bajar el tipo a las pymes",
+    "apoyos": [
+     {
+      "id": "junts-0257",
+      "cita": "ha de baixar del 25 % al 20 %"
+     }
+    ]
+   },
+   {
+    "id": "minimo",
+    "nombre": "Asegurar un tipo mínimo efectivo a las grandes empresas",
+    "apoyos": [
+     {
+      "id": "sumar-0050",
+      "cita": "hacer efectivo el tipo del 15% sobre los beneficios de la empresa"
+     },
+     {
+      "id": "erc-0538",
+      "cita": "garantir un tipus mínim sobre beneficis del 15% per a grans empreses"
+     },
+     {
+      "id": "psoe-0133",
+      "cita": "el establecimiento de una tributación mínima suficiente en el Impuesto sobre Sociedades"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-jornada-2023",
+  "pregunta": "¿Qué hacer con la jornada laboral máxima?",
+  "posiciones": [
+   {
+    "id": "reducir-ley",
+    "nombre": "Reducirla por ley sin bajar el salario",
+    "apoyos": [
+     {
+      "id": "sumar-0003",
+      "cita": "En 2024 se establecerá por ley una jornada laboral máxima de 37,5 horas"
+     },
+     {
+      "id": "ecp-0225",
+      "cita": "proposem reduir gradualment la jornada setmanal màxima per assolir les 37,5 hores el 2024 i les 32 hores setmanals el 2030"
+     },
+     {
+      "id": "bng-0050",
+      "cita": "implantación da xornada laboral de 35 horas semanais sen redución salarial"
+     },
+     {
+      "id": "compromis-0062",
+      "cita": "Avanç en la reducció de la jornada laboral a 32 hores setmanals amb el mateix salari"
+     }
+    ]
+   },
+   {
+    "id": "incentivar",
+    "nombre": "Incentivar a las empresas que la reduzcan o la concentren",
+    "apoyos": [
+     {
+      "id": "psoe-0206",
+      "cita": "Continuaremos impulsando el proyecto piloto de reducción de jornada laboral para empresas industriales"
+     },
+     {
+      "id": "psoe-0814",
+      "cita": "reformas legales y de incentivos a empresas para que ofrezcan a sus trabajadores una mejor conciliación"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-jubilacion-2023",
+  "pregunta": "¿Qué hacer con la edad ordinaria de jubilación?",
+  "posiciones": [
+   {
+    "id": "rebajar",
+    "nombre": "Rebajarla a los 65 años",
+    "apoyos": [
+     {
+      "id": "ecp-0214",
+      "cita": "Recuperació dels 65 anys com a edat de jubilació."
+     },
+     {
+      "id": "bng-0060",
+      "cita": "Recuperar a xubilación ordinaria aos 65 anos"
+     },
+     {
+      "id": "erc-0757",
+      "cita": "Rebaixa de l’edat ordinària de jubilació als 65 anys"
+     }
+    ]
+   },
+   {
+    "id": "no-aumentar",
+    "nombre": "Mantenerla sin ningún aumento",
+    "apoyos": [
+     {
+      "id": "bildu-0015",
+      "cita": "Rechazo a cualquier aumento de la edad de jubilación"
+     }
+    ]
+   },
+   {
+    "id": "esperanza-vida",
+    "nombre": "Vincular sus cambios a la esperanza de vida",
+    "apoyos": [
+     {
+      "id": "junts-0553",
+      "cita": "un factor de sostenibilitat que vinculi qualsevol retard en l’edat legal de jubilació a l’augment de l’esperança de vida"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-gestacion-2023",
+  "pregunta": "¿Qué hacer con la gestación subrogada (gestación por sustitución)?",
+  "posiciones": [
+   {
+    "id": "prohibir",
+    "nombre": "Impedirla",
+    "apoyos": [
+     {
+      "id": "vox-0427",
+      "cita": "Rechazaremos prácticas como los vientres de alquiler"
+     },
+     {
+      "id": "psoe-0914",
+      "cita": "Seguiremos apoyando a nivel europeo no solo la consideración como delito de la gestación subrogada"
+     },
+     {
+      "id": "bng-0085",
+      "cita": "Impulsar as mudanzas legais necesarias para impedir esta práctica a través de terceiros países"
+     }
+    ]
+   },
+   {
+    "id": "regular",
+    "nombre": "Abrir el debate sobre su posible regulación",
+    "apoyos": [
+     {
+      "id": "junts-0506",
+      "cita": "Avançar en el debat sobre la possibilitat de regulació de la maternitat subrogada"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "pregunta": "¿Qué hacer con la regulación de la interrupción voluntaria del embarazo (aborto)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogar la ley de interrupción voluntaria del embarazo (aborto)",
+    "apoyos": [
+     {
+      "id": "vox-0407",
+      "cita": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre"
+     }
+    ]
+   },
+   {
+    "id": "consentimiento",
+    "nombre": "Exigir consentimiento paterno a las menores de edad",
+    "apoyos": [
+     {
+      "id": "pp-0161",
+      "cita": "los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad"
+     }
+    ]
+   },
+   {
+    "id": "garantizar",
+    "nombre": "Garantizarla en la sanidad pública de todo el territorio",
+    "apoyos": [
+     {
+      "id": "psoe-0918",
+      "cita": "Debemos garantizar la IVE en igualdad de condiciones en todas las Comunidades"
+     },
+     {
+      "id": "sumar-0554",
+      "cita": "garantizar el acceso efectivo al derecho al aborto desde los servicios públicos de salud en todo el territorio"
+     },
+     {
+      "id": "compromis-0079",
+      "cita": "Garantia del dret efectiu de les dones a la interrupció voluntària de l'embaràs en hospitals públics"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Despenalizarla por completo, sin plazos",
+    "apoyos": [
+     {
+      "id": "ecp-0961",
+      "cita": "Despenalització total de la interrupció voluntària de l’embaràs"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "pregunta": "¿Qué hacer con la ley de eutanasia (ayuda para morir)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "vox-0416",
+      "cita": "Derogaremos la Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia"
+     }
+    ]
+   },
+   {
+    "id": "revisar",
+    "nombre": "Revisarla con el criterio del Comité de Bioética",
+    "apoyos": [
+     {
+      "id": "pp-0170",
+      "cita": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla y garantizar su aplicación",
+    "apoyos": [
+     {
+      "id": "psoe-1115",
+      "cita": "Ante una derecha que quiere derogar esta ley, su defensa está garantizada por nosotras y nosotros"
+     },
+     {
+      "id": "ecp-0603",
+      "cita": "Defensarem cures pal·liatives i l’eutanàsia assistida"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-lomloe-2023",
+  "pregunta": "¿Qué hacer con la ley de educación de 2020 (LOMLOE)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "upn-0027",
+      "cita": "en función de su modelo educativo. Derogación de la LOMLOE"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Reformarla con un acuerdo social",
+    "apoyos": [
+     {
+      "id": "pp-0178",
+      "cita": "REFORMAREMOS LA LOMLOE (conocida como ley Celaá) e impulsaremos un Acuerdo Social"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerla y aplicarla",
+    "apoyos": [
+     {
+      "id": "psoe-1094",
+      "cita": "La LOMLOE, alineada con la Convención Internacional de los Derechos de las Personas con Discapacidad, impulsa la educación inclusiva de calidad en colaboración con los centros de educación especial"
+     }
+    ]
+   },
+   {
+    "id": "ley-propia",
+    "nombre": "Sustituirla por leyes educativas de cada comunidad",
+    "apoyos": [
+     {
+      "id": "bng-0128",
+      "cita": "que a Galiza poida organizar e ordenar o sistema educativo mediante unha Lei Galega de Educación"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ebau-2023",
+  "pregunta": "¿Qué hacer con la prueba de acceso a la universidad (EBAU)?",
+  "posiciones": [
+   {
+    "id": "comun",
+    "nombre": "Implantar una prueba común en toda España",
+    "apoyos": [
+     {
+      "id": "pp-0191",
+      "cita": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (EBAU) COMÚN"
+     },
+     {
+      "id": "vox-0056",
+      "cita": "Implantación de una prueba única de acceso a la Universidad en todo el territorio nacional"
+     }
+    ]
+   },
+   {
+    "id": "propia",
+    "nombre": "Respetar el modelo de cada comunidad",
+    "apoyos": [
+     {
+      "id": "pnv-0290",
+      "cita": "se respete nuestro modelo de EBAU"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-selecciones-2023",
+  "pregunta": "¿Qué hacer con las selecciones deportivas autonómicas?",
+  "posiciones": [
+   {
+    "id": "reconocer",
+    "nombre": "Permitir que compitan oficialmente en el ámbito internacional",
+    "apoyos": [
+     {
+      "id": "ecp-0856",
+      "cita": "Promoure el reconeixement de les seleccions catalanes"
+     },
+     {
+      "id": "junts-0741",
+      "cita": "la participació oficial internacional de les seleccions i dels esportistes catalans"
+     },
+     {
+      "id": "pnv-0028",
+      "cita": "todos los pasos necesarios para que la presencia internacional de Euskadi en el deporte sea realidad"
+     },
+     {
+      "id": "erc-0488",
+      "cita": "Lluitar pel reconeixement de les seleccions esportives catalanes a nivell internacional"
+     },
+     {
+      "id": "bng-0300",
+      "cita": "Garantir a participación das seleccións galegas con pleno dereito"
+     }
+    ]
+   },
+   {
+    "id": "impedir",
+    "nombre": "Suprimir esa posibilidad de la Ley del Deporte",
+    "apoyos": [
+     {
+      "id": "upn-0065",
+      "cita": "Derogación del apartado de participación en competiciones internacionales de selecciones autonómicas recogida en la Ley del Deporte"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-tauromaquia-2023",
+  "pregunta": "¿Qué hacer con la tauromaquia?",
+  "posiciones": [
+   {
+    "id": "apoyar",
+    "nombre": "Apoyarla y defenderla",
+    "apoyos": [
+     {
+      "id": "vox-0368",
+      "cita": "Apoyaremos con medidas fiscales y crediticias la tauromaquia y los espectáculos taurinos"
+     },
+     {
+      "id": "upn-0045",
+      "cita": "Decidida defensa del mundo rural, tanto de las actividades agrícolas y ganaderas como de la caza y la pesca, así como la tauromaquia"
+     }
+    ]
+   },
+   {
+    "id": "retirar-apoyo",
+    "nombre": "Retirarle la protección cultural y la financiación pública",
+    "apoyos": [
+     {
+      "id": "sumar-0318",
+      "cita": "Derogación de la Ley 18/2013 de protección cultural y patrimonial de la tauromaquia"
+     },
+     {
+      "id": "ecp-0489",
+      "cita": "Treballarem per la derogació de la Llei 18/2013 que regula la tauromàquia com a patrimoni cultural"
+     },
+     {
+      "id": "junts-0817",
+      "cita": "Proposarem la derogació de la declaració de la tauromàquia com a patrimoni cultural"
+     },
+     {
+      "id": "compromis-0096",
+      "cita": "Supressió del finançament públic dels espectacles taurins amb mort de l'animal"
+     }
+    ]
+   },
+   {
+    "id": "abolir",
+    "nombre": "Abolir las corridas de toros",
+    "apoyos": [
+     {
+      "id": "erc-0850",
+      "cita": "Insistirem en l’abolició de les curses de braus"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-trasvases",
+  "pregunta": "¿Qué hacer con los trasvases de agua entre cuencas?",
+  "posiciones": [
+   {
+    "id": "ampliar",
+    "nombre": "Interconectar todas las cuencas",
+    "apoyos": [
+     {
+      "id": "vox-0254",
+      "cita": "Dicho plan impulsará la interconexión de todas las cuencas"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Garantizar los existentes y buscar alternativas",
+    "apoyos": [
+     {
+      "id": "compromis-0088",
+      "cita": "Garantia dels recursos hídrics necessaris vinculats al transvasament Tajo-Segura i avançament en alternatives"
+     }
+    ]
+   },
+   {
+    "id": "eliminar",
+    "nombre": "Eliminarlos",
+    "apoyos": [
+     {
+      "id": "ecp-0340",
+      "cita": "una nova llei d’Aigües que l’elimini els transvasaments"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-peajes",
+  "pregunta": "¿Qué hacer con los peajes de las autopistas?",
+  "posiciones": [
+   {
+    "id": "pago-por-uso",
+    "nombre": "Implantar el pago por uso o una viñeta",
+    "apoyos": [
+     {
+      "id": "junts-0181",
+      "cita": "Implementar el sistema de pagament per ús a totes les vies"
+     },
+     {
+      "id": "ecp-0417",
+      "cita": "Avançar cap a un sistema de vinyeta i no de gratuïtat"
+     },
+     {
+      "id": "erc-0891",
+      "cita": "Illes Balears amb l’objectiu d’implementar l’eurovinyeta"
+     }
+    ]
+   },
+   {
+    "id": "gratuidad",
+    "nombre": "Mantener o ampliar la gratuidad",
+    "apoyos": [
+     {
+      "id": "upn-0026",
+      "cita": "Prolongar la gratuidad del peaje de la AP-15 Autopista de Navarra"
+     },
+     {
+      "id": "bng-0248",
+      "cita": "para lograr a gratuidade da principal vía de comunicación do Eixo Atlántico"
+     },
+     {
+      "id": "vox-0355",
+      "cita": "se debe frenar la imposición de peajes en las autopistas"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "pregunta": "¿Qué hacer con los menores extranjeros no acompañados?",
+  "posiciones": [
+   {
+    "id": "repatriar",
+    "nombre": "Repatriarlos con sus familias",
+    "apoyos": [
+     {
+      "id": "vox-0233",
+      "cita": "Todos los menores extranjeros no acompañados deben ser repatriados con sus padres a sus países de origen"
+     }
+    ]
+   },
+   {
+    "id": "repartir",
+    "nombre": "Repartir su acogida entre todas las comunidades",
+    "apoyos": [
+     {
+      "id": "cc-0055",
+      "cita": "todas las comunidades autónomas se impliquen en la acogida"
+     },
+     {
+      "id": "pnv-0043",
+      "cita": "equitativa distribución de menores migrantes no acompañados"
+     }
+    ]
+   },
+   {
+    "id": "integrar",
+    "nombre": "Acogerlos y facilitarles permisos e integración",
+    "apoyos": [
+     {
+      "id": "compromis-0052",
+      "cita": "que impulse l'accés al permís de residència i de treball una vegada hagen assolit 18 d'edat"
+     },
+     {
+      "id": "erc-0254",
+      "cita": "millorar la inserció social i laboral dels joves migrats sols atesos pel sistema de protecció"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-prestaciones-extranjeros",
+  "pregunta": "¿Qué hacer con el acceso de los extranjeros a las ayudas y a la sanidad?",
+  "posiciones": [
+   {
+    "id": "preferencia",
+    "nombre": "Dar preferencia a los españoles y exigir residencia legal",
+    "apoyos": [
+     {
+      "id": "vox-0143",
+      "cita": "Estableceremos la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda"
+     },
+     {
+      "id": "vox-0230",
+      "cita": "Exigiremos que las ayudas sociales estén vinculadas a la residencia legal y no al mero empadronamiento"
+     }
+    ]
+   },
+   {
+    "id": "universal",
+    "nombre": "Garantizar el acceso sin distinción de origen o situación",
+    "apoyos": [
+     {
+      "id": "sumar-0447",
+      "cita": "La cobertura del IMV se debe ampliar a personas migrantes en situación irregular"
+     },
+     {
+      "id": "ecp-0573",
+      "cita": "Cap persona pot ser exclosa per qüestions d’origen, edat, gènere o orientació sexual"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-cgpj-2023",
+  "pregunta": "¿Quién debe elegir a los vocales del Consejo General del Poder Judicial?",
+  "posiciones": [
+   {
+    "id": "jueces-todos",
+    "nombre": "Atribuir a los jueces la elección de todos los vocales",
+    "apoyos": [
+     {
+      "id": "vox-0304",
+      "cita": "todos los miembros del CGPJ sean designados o propuestos por los propios jueces y magistrados"
+     }
+    ]
+   },
+   {
+    "id": "jueces-doce",
+    "nombre": "Atribuir a los jueces la elección de los 12 de procedencia judicial",
+    "apoyos": [
+     {
+      "id": "pp-0285",
+      "cita": "sean los jueces y magistrados los que elijan a los 12 vocales de procedencia judicial"
+     }
+    ]
+   },
+   {
+    "id": "parlamento",
+    "nombre": "Mantener la elección por las Cortes",
+    "apoyos": [
+     {
+      "id": "psoe-1447",
+      "cita": "la inmediata renovación del Consejo General del Poder Judicial con el sistema actual de doble legitimación en su elección"
+     },
+     {
+      "id": "sumar-0620",
+      "cita": "En cuanto a los vocales del CGPJ de procedencia judicial, mantenemos el modelo de elección parlamentaria"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-instruccion-penal",
+  "pregunta": "¿Quién debe dirigir la instrucción de los procesos penales?",
+  "posiciones": [
+   {
+    "id": "fiscal",
+    "nombre": "Atribuirla al Ministerio Fiscal, con un juez de garantías",
+    "apoyos": [
+     {
+      "id": "sumar-0617",
+      "cita": "se atribuya la instrucción al Ministerio Fiscal, creando la figura del juez de garantías"
+     }
+    ]
+   },
+   {
+    "id": "juez",
+    "nombre": "Rechazar que pase al Ministerio Fiscal",
+    "apoyos": [
+     {
+      "id": "vox-0306",
+      "cita": "Rechazaremos cualquier intento de atribuir la instrucción del proceso penal al Ministerio Fiscal"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-prision-permanente",
+  "pregunta": "¿Qué hacer con la prisión permanente revisable?",
+  "posiciones": [
+   {
+    "id": "ampliar",
+    "nombre": "Mantenerla y ampliarla a más delitos",
+    "apoyos": [
+     {
+      "id": "pp-0324",
+      "cita": "AMPLIAREMOS LA PRISIÓN PERMANENTE REVISABLE para los condenados por un delito de asesinato con ocultación de cadáver"
+     },
+     {
+      "id": "vox-0423",
+      "cita": "una ley que aumente las penas a todos los violadores, incluyendo la prisión permanente"
+     }
+    ]
+   },
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "sumar-0635",
+      "cita": "Se eliminará la prisión permanente revisable"
+     },
+     {
+      "id": "ecp-1299",
+      "cita": "suprimir la presó permanent revisable, que de facto suposa una cadena perpètua revisable"
+     },
+     {
+      "id": "pnv-0039",
+      "cita": "EAJ-PNV rechaza la denominada prisión permanente revisable"
+     },
+     {
+      "id": "bng-0103",
+      "cita": "Derrogación da prisión permanente revisábel, por ser unha forma encuberta de manter a cadea perpetua"
+     },
+     {
+      "id": "erc-0107",
+      "cita": "Derogació de la cadena perpètua (presó permanent revisable)"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-policias-autonomicas",
+  "pregunta": "¿Qué hacer con las policías autonómicas?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlas e integrar a sus miembros en los cuerpos nacionales",
+    "apoyos": [
+     {
+      "id": "vox-0010",
+      "cita": "de las policías autonómicas e incorporación de sus miembros a los cuerpos nacionales"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Darles las competencias de los cuerpos estatales en su territorio",
+    "apoyos": [
+     {
+      "id": "junts-0712",
+      "cita": "el cos de Mossos d’Esquadra esdevingui de forma efectiva la policia integral de Catalunya"
+     },
+     {
+      "id": "bng-0022",
+      "cita": "Traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito"
+     },
+     {
+      "id": "erc-0165",
+      "cita": "substituint el SEPRONA de la Guàrdia Civil pel Cos de Mossos d’Esquadra"
+     },
+     {
+      "id": "pnv-0029",
+      "cita": "la Ertzaintza sería, en todos los casos, la Policía judicial en el ámbito vasco"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-paridad-2023",
+  "pregunta": "¿Qué hacer con las cuotas y la paridad entre mujeres y hombres?",
+  "posiciones": [
+   {
+    "id": "eliminar",
+    "nombre": "Eliminar las cuotas",
+    "apoyos": [
+     {
+      "id": "vox-0012",
+      "cita": "diferencias laborales entre españoles atendiendo a su sexo, raza u orientación o identidad sexual, tales como cuotas, preferencia en la contratación"
+     }
+    ]
+   },
+   {
+    "id": "fomentar",
+    "nombre": "Fomentar la presencia equilibrada con planes y otras medidas",
+    "apoyos": [
+     {
+      "id": "pp-0046",
+      "cita": "avanzar hacia una presencia equilibrada en puestos directivos"
+     },
+     {
+      "id": "psoe-0797",
+      "cita": "Fomentaremos la presencia equilibrada de mujeres y hombres en todos los órganos de decisión"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Exigir la paridad en más órganos",
+    "apoyos": [
+     {
+      "id": "psoe-0828",
+      "cita": "Impulsaremos la aprobación de la Ley Orgánica de Representación Paritaria de Mujeres y Hombres en los Órganos de Decisión"
+     },
+     {
+      "id": "sumar-0612",
+      "cita": "Se garantizará la paridad de hombres y mujeres en el Tribunal Constitucional, el Tribunal Supremo"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-violencia-genero-2023",
+  "pregunta": "¿Qué hacer con la ley y el Pacto contra la violencia de género (violencia machista)?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogar la ley y proteger a toda víctima de violencia en el hogar",
+    "apoyos": [
+     {
+      "id": "vox-0011",
+      "cita": "Derogaremos la Ley Integral de Violencia de Género, que consagra la asimetría penal"
+     },
+     {
+      "id": "vox-0311",
+      "cita": "Derogaremos la Ley de violencia de género y de toda norma que derive de la teoría de género"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlos y seguir desarrollándolos",
+    "apoyos": [
+     {
+      "id": "cc-0032",
+      "cita": "Nos opondremos a cualquier intento de retroceso o de desmontar las políticas y leyes contra la Violencia de Género"
+     },
+     {
+      "id": "pp-0240",
+      "cita": "Asumimos la tarea de seguir profundizando en su cumplimiento y de actualizar sus fines"
+     },
+     {
+      "id": "psoe-0865",
+      "cita": "Defender el Pacto de Estado contra la violencia de género es urgente"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliar la ley a todas las formas de violencia contra las mujeres",
+    "apoyos": [
+     {
+      "id": "erc-0352",
+      "cita": "Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género"
+     },
+     {
+      "id": "ecp-0981",
+      "cita": "introduir totes les violències masclistes contra les dones, nenes i adolescents"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-libertad-sexual",
+  "pregunta": "¿Qué hacer con la ley de libertad sexual de 2022?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "vox-0423",
+      "cita": "Derogaremos la ley del solo sí es sí"
+     }
+    ]
+   },
+   {
+    "id": "revisar",
+    "nombre": "Corregirla en una revisión del Código Penal",
+    "apoyos": [
+     {
+      "id": "pp-0267",
+      "cita": "tras las defectuosas reformas parciales acometidas en la última legislatura, como la Ley de garantía integral de la libertad sexual"
+     }
+    ]
+   },
+   {
+    "id": "aplicar",
+    "nombre": "Aplicarla y garantizar sus recursos",
+    "apoyos": [
+     {
+      "id": "sumar-0547",
+      "cita": "Se garantizará el funcionamiento de los centros de crisis y la calidad de los servicios ofrecidos, de conformidad con la Ley Orgánica 10/2022"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-prostitucion-2023",
+  "pregunta": "¿Qué hacer con la prostitución?",
+  "posiciones": [
+   {
+    "id": "abolir",
+    "nombre": "Abolirla y perseguir a quien se lucra con ella",
+    "apoyos": [
+     {
+      "id": "psoe-0905",
+      "cita": "Aboliremos la prostitución. Desarrollaremos una ley para prohibir el proxenetismo en todas sus formas"
+     },
+     {
+      "id": "bng-0087",
+      "cita": "medidas estratéxicas conducentes á abolición da prostitución"
+     }
+    ]
+   },
+   {
+    "id": "derechos",
+    "nombre": "Dejar de penalizar a quien la ejerce y reconocerle derechos",
+    "apoyos": [
+     {
+      "id": "ecp-1012",
+      "cita": "eliminar totes aquelles lleis i normatives que penalitzen les persones que exerceixen la prostitució"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ley-trans-2023",
+  "pregunta": "¿Qué hacer con la Ley 4/2023, de personas trans y derechos LGTBI?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "vox-0422",
+      "cita": "Derogaremos la ley Trans, Ley 4/2023, de 28 de febrero"
+     }
+    ]
+   },
+   {
+    "id": "sustituir",
+    "nombre": "Aprobar una nueva ley con más diálogo y consenso",
+    "apoyos": [
+     {
+      "id": "pp-0250",
+      "cita": "una ley que nacerá del diálogo con todos los sectores sociales y profesionales, buscando el consenso"
+     }
+    ]
+   },
+   {
+    "id": "desarrollar",
+    "nombre": "Desarrollarla y aplicarla",
+    "apoyos": [
+     {
+      "id": "sumar-0563",
+      "cita": "dar cumplimiento efectivo a las disposiciones contenidas en la Ley 4/2023"
+     },
+     {
+      "id": "psoe-1224",
+      "cita": "implementar todas las medidas incluidas en la Ley LGTBI"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliarla a menores de 12 años y personas no binarias",
+    "apoyos": [
+     {
+      "id": "erc-0395",
+      "cita": "per a què es vegin reflectides totes les reivindicacions del col·lectiu que han quedat fora"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ley-seguridad-ciudadana",
+  "pregunta": "¿Qué hacer con la Ley de Protección de la Seguridad Ciudadana de 2015?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogarla",
+    "apoyos": [
+     {
+      "id": "ecp-1271",
+      "cita": "proposem derogar-la immediatament, substituint-la per una llei de seguretat ciutadana respectuosa amb els drets fonamentals"
+     },
+     {
+      "id": "bildu-0057",
+      "cita": "Volveremos a plantear la derogación de la Ley Mordaza"
+     },
+     {
+      "id": "erc-0078",
+      "cita": "Derogació de la llei mordassa i revisió del marc normatiu que restringeix drets fonamentals"
+     },
+     {
+      "id": "compromis-0039",
+      "cita": "Derogació de la Llei de Protecció de la Seguretat Ciutadana"
+     },
+     {
+      "id": "bng-0102",
+      "cita": "Derrogación íntegra da Lei Mordaza por favorecer a discrecionalidade policial"
+     },
+     {
+      "id": "junts-0709",
+      "cita": "El PSOE es va comprometre a derogar-la, però no ho ha fet. En el futur immediat, cal fer-ho"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Modificarla o derogarla solo en parte",
+    "apoyos": [
+     {
+      "id": "sumar-0582",
+      "cita": "modificar o, en su caso, derogar parcialmente la ley de seguridad ciudadana"
+     },
+     {
+      "id": "pnv-0016",
+      "cita": "ha sido autor de iniciativas para su modificación en la pasada legislatura"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-simbolos-corona",
+  "pregunta": "¿Qué hacer con los delitos de ultraje a los símbolos y de injurias a la Corona?",
+  "posiciones": [
+   {
+    "id": "agravar",
+    "nombre": "Agravar sus penas",
+    "apoyos": [
+     {
+      "id": "vox-0025",
+      "cita": "Las penas por las ofensas y ultrajes a España y sus símbolos o emblemas deben agravarse"
+     }
+    ]
+   },
+   {
+    "id": "derogar",
+    "nombre": "Derogarlos",
+    "apoyos": [
+     {
+      "id": "bng-0113",
+      "cita": "Derrogación do delito de “ofensas ou aldraxes” aos chamados “símbolos ou emblemas” nacionais"
+     },
+     {
+      "id": "erc-0041",
+      "cita": "Despenalitzar les injúries a la corona"
+     }
+    ]
+   },
+   {
+    "id": "reformar",
+    "nombre": "Reformarlos para proteger la libertad de expresión",
+    "apoyos": [
+     {
+      "id": "pnv-0020",
+      "cita": "Reforma del Código Penal en lo relativo a diversos tipos penales que constriñen la libertad de expresión"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-sedicion-2023",
+  "pregunta": "¿Qué hacer con la reforma penal de 2022 sobre sedición y malversación?",
+  "posiciones": [
+   {
+    "id": "revertir",
+    "nombre": "Revertirla y recuperar el delito de sedición",
+    "apoyos": [
+     {
+      "id": "pp-0265",
+      "cita": "Recuperaremos el delito de sedición en el Código Penal, mejorando y actualizando su tipificación"
+     },
+     {
+      "id": "vox-0021",
+      "cita": "Reintroduciremos los delitos de referéndum ilegal, sedición, traición y malversación de caudales públicos"
+     }
+    ]
+   },
+   {
+    "id": "ajustar",
+    "nombre": "Reformar de nuevo malversación y desórdenes según la norma europea",
+    "apoyos": [
+     {
+      "id": "junts-0059",
+      "cita": "Cal proposar una reforma d’aquests delictes d’acord amb els estàndards europeus en matèria de corrupció"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-amnistia-proces",
+  "pregunta": "¿Qué hacer con las condenas y causas penales del proceso independentista?",
+  "posiciones": [
+   {
+    "id": "amnistia",
+    "nombre": "Aprobar una ley de amnistía",
+    "apoyos": [
+     {
+      "id": "junts-0063",
+      "cita": "implica aconseguir l’amnistia per a tots els represaliats i represaliades"
+     },
+     {
+      "id": "erc-0077",
+      "cita": "Impuls d’una llei d’Amnistia, per acabar amb tota la repressió política contra l’independentisme"
+     }
+    ]
+   },
+   {
+    "id": "sin-indultos",
+    "nombre": "Impedir los indultos por delitos contra la integridad territorial",
+    "apoyos": [
+     {
+      "id": "vox-0302",
+      "cita": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-regimenes-forales",
+  "pregunta": "¿Qué hacer con los regímenes fiscales forales (Concierto y Convenio)?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos",
+    "apoyos": [
+     {
+      "id": "vox-0005",
+      "cita": "Suprimiremos todos los privilegios legales y fiscales amparados en supuestos “derechos históricos”"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlos y defenderlos",
+    "apoyos": [
+     {
+      "id": "pnv-0011",
+      "cita": "una defensa férrea del Estatuto y el Amejoramiento, así como del Concierto y Convenio Económico"
+     },
+     {
+      "id": "upn-0004",
+      "cita": "la solidaridad del Convenio Económico mediante el cual Navarra aporta a las cargas generales del Estado"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-diputaciones-2023",
+  "pregunta": "¿Qué hacer con las diputaciones provinciales?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlas",
+    "apoyos": [
+     {
+      "id": "bng-0122",
+      "cita": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos"
+     },
+     {
+      "id": "compromis-0040",
+      "cita": "Supressió de les diputacions provincials"
+     },
+     {
+      "id": "erc-0146",
+      "cita": "Supressió de les diputacions i de les províncies"
+     },
+     {
+      "id": "ecp-1391",
+      "cita": "proposem l’eliminació de les diputacions provincials"
+     }
+    ]
+   },
+   {
+    "id": "reforzar",
+    "nombre": "Reforzar su capacidad administrativa y técnica",
+    "apoyos": [
+     {
+      "id": "sumar-0390",
+      "cita": "reforzar la capacidad administrativa y técnica de los ayuntamientos y de las diputaciones provinciales"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-acuerdos-santa-sede",
+  "pregunta": "¿Qué hacer con los acuerdos entre el Estado y la Santa Sede?",
+  "posiciones": [
+   {
+    "id": "denunciar",
+    "nombre": "Denunciarlos o anularlos",
+    "apoyos": [
+     {
+      "id": "ecp-1358",
+      "cita": "Denunciar els Acords Estat Espanyol- Santa Seu del 1976 i 1979"
+     },
+     {
+      "id": "bng-0111",
+      "cita": "Denuncia e revogación do Concordato coa Igrexa Católica"
+     },
+     {
+      "id": "erc-0214",
+      "cita": "Anul·lar els acords entre la Santa Seu i l’Estat espanyol del 1979"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantener la relación con la Iglesia católica en ese marco",
+    "apoyos": [
+     {
+      "id": "psoe-1508",
+      "cita": "Seguiremos trabajando con la Iglesia Católica en el marco del Acuerdo de Asuntos económicos"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-sahara",
+  "pregunta": "¿Qué hacer respecto al Sáhara Occidental?",
+  "posiciones": [
+   {
+    "id": "via-onu",
+    "nombre": "Apoyar una solución aceptada por las partes en la ONU",
+    "apoyos": [
+     {
+      "id": "psoe-1581",
+      "cita": "seguiremos apoyando al Enviado Personal del Secretario General de Naciones Unidas para alcanzar una solución mutuamente aceptable"
+     },
+     {
+      "id": "pp-0399",
+      "cita": "Apoyaremos los esfuerzos de Naciones Unidas en el Sáhara Occidental para alcanzar una solución política justa, duradera y aceptable para las partes"
+     }
+    ]
+   },
+   {
+    "id": "libre-determinacion",
+    "nombre": "Defender la libre determinación del pueblo saharaui",
+    "apoyos": [
+     {
+      "id": "sumar-0689",
+      "cita": "apoyar plenamente el derecho a la libre determinación del pueblo del Sáhara Occidental"
+     },
+     {
+      "id": "ecp-1413",
+      "cita": "Compromís amb el dret a l’autodeterminació del Sàhara i amb una solució basada en un referèndum"
+     },
+     {
+      "id": "bng-0311",
+      "cita": "Anular o cambio de posición do goberno español a respecto do dereito á autodeterminación do pobo saharauí"
+     },
+     {
+      "id": "compromis-0138",
+      "cita": "Reconeixement del dret a l’autodeterminació del poble sahrauí"
+     },
+     {
+      "id": "erc-0183",
+      "cita": "Defensar el dret a l’autodeterminació del Sàhara Occidental"
+     },
+     {
+      "id": "junts-0088",
+      "cita": "sentències del TJUE amb relació al Sàhara, que estableixen el respecte pel dret a l’autodeterminació"
+     },
+     {
+      "id": "pnv-0053",
+      "cita": "su compromiso político con el pueblo saharaui en la defensa del reconocimiento y ejercicio de su derecho"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ministerio-igualdad",
+  "pregunta": "¿Qué hacer con el Ministerio de Igualdad?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlo",
+    "apoyos": [
+     {
+      "id": "vox-0016",
+      "cita": "Suprimiremos el Ministerio de Igualdad"
+     },
+     {
+      "id": "vox-0389",
+      "cita": "Suprimiremos el Ministerio de Igualdad y en su lugar crearemos un Ministerio de Familia"
+     }
+    ]
+   },
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlo y reforzarlo",
+    "apoyos": [
+     {
+      "id": "sumar-0558",
+      "cita": "Es imprescindible fortalecer el Ministerio de Igualdad para continuar con la labor emprendida hasta la fecha"
+     },
+     {
+      "id": "ecp-0931",
+      "cita": "Consolidar i ampliar el Ministeri d’Igualtat amb un pressupost suficient"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-agenda-2030",
+  "pregunta": "¿Qué hacer con la Agenda 2030 de Naciones Unidas?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimir sus oficinas y el gasto público para aplicarla",
+    "apoyos": [
+     {
+      "id": "vox-0189",
+      "cita": "eliminaremos todo el gasto público relacionado con los Objetivos de Desarrollo Sostenible (ODS) y la Agenda 2030"
+     },
+     {
+      "id": "vox-0190",
+      "cita": "Suprimiremos todas las oficinas de implantación de la Agenda 2030"
+     }
+    ]
+   },
+   {
+    "id": "cumplir",
+    "nombre": "Cumplirla y dedicar políticas públicas a sus objetivos",
+    "apoyos": [
+     {
+      "id": "psoe-1560",
+      "cita": "Seguiremos trabajando por el cumplimiento de la Agenda 2030 y los Objetivos de Desarrollo Sostenible"
+     },
+     {
+      "id": "pp-0414",
+      "cita": "IMPULSAREMOS EL CUMPLIMIENTO DE LOS OBJETIVOS DEL DESARROLLO SOSTENIBLE"
+     },
+     {
+      "id": "erc-0779",
+      "cita": "Impulsar accions per garantir el compliment de l'Agenda 2030"
+     },
+     {
+      "id": "ecp-0452",
+      "cita": "Comprometre’s amb l’Agenda 2030 i les mesures per al compliment efectiu de l’Agenda Urbana"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-pacto-verde",
+  "pregunta": "¿Qué hacer con el Pacto Verde Europeo?",
+  "posiciones": [
+   {
+    "id": "suspender",
+    "nombre": "Suspenderlo y revisarlo entero",
+    "apoyos": [
+     {
+      "id": "vox-0336",
+      "cita": "la suspensión inmediata y revisión de todo el Pacto Verde Europeo"
+     }
+    ]
+   },
+   {
+    "id": "flexibilizar",
+    "nombre": "Flexibilizar sus objetivos y su calendario",
+    "apoyos": [
+     {
+      "id": "pp-0079",
+      "cita": "racionalizar los objetivos y flexibilizar el calendario de aplicación del Pacto Verde Europeo"
+     }
+    ]
+   },
+   {
+    "id": "reforzar",
+    "nombre": "Cumplir sus objetivos o reforzar sus instrumentos",
+    "apoyos": [
+     {
+      "id": "sumar-0702",
+      "cita": "Reforzaremos decididamente los instrumentos del Pacto Verde Europeo"
+     },
+     {
+      "id": "ecp-1395",
+      "cita": "Assegurar i blindar els objectius del Pacte Verd Europeu"
+     },
+     {
+      "id": "pnv-0299",
+      "cita": "avanzar hacia la descarbonización del transporte para cumplir el Pacto Verde Europeo"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-deficit-deuda",
+  "pregunta": "¿Qué hacer con los límites legales al déficit y a la deuda pública?",
+  "posiciones": [
+   {
+    "id": "cumplir",
+    "nombre": "Cumplirlos y reducir el déficit y la deuda",
+    "apoyos": [
+     {
+      "id": "psoe-0034",
+      "cita": "una política fiscal responsable de reducción de las ratios de déficit y deuda en línea con las reglas europeas"
+     }
+    ]
+   },
+   {
+    "id": "flexibilizar",
+    "nombre": "Flexibilizarlos para permitir más inversión pública",
+    "apoyos": [
+     {
+      "id": "sumar-0720",
+      "cita": "Impulsaremos una superación del Pacto de Estabilidad y Crecimiento para fomentar y no penalizar las inversiones públicas"
+     },
+     {
+      "id": "erc-0546",
+      "cita": "Modificarem la Llei 2/2012, d’estabilitat pressupostària, per a garantir les inversions necessàries"
+     },
+     {
+      "id": "ecp-1400",
+      "cita": "Reformar en profunditat el Pacte d’Estabilitat i Creixement, per tal de dotar-lo de major flexibilitat"
+     }
+    ]
+   },
+   {
+    "id": "derogar",
+    "nombre": "Rechazarlos y derogar la prioridad del pago de la deuda",
+    "apoyos": [
+     {
+      "id": "bildu-0039",
+      "cita": "Derogar la modificación del artículo 135 de la Constitución española"
+     },
+     {
+      "id": "compromis-0042",
+      "cita": "suprimir la prioritat absoluta al pagament del deute públic"
+     }
+    ]
+   },
+   {
+    "id": "diferenciar",
+    "nombre": "Fijar límites distintos para cada comunidad autónoma",
+    "apoyos": [
+     {
+      "id": "pnv-0087",
+      "cita": "que permita sendas diferenciadas e individualizadas"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-desalojo-viviendas",
+  "pregunta": "¿Qué hacer con el plazo para desalojar una vivienda ocupada ilegalmente?",
+  "posiciones": [
+   {
+    "id": "24-horas",
+    "nombre": "Fijarlo en un máximo de 24 horas",
+    "apoyos": [
+     {
+      "id": "pp-0332",
+      "cita": "permitir que los desalojos se produzcan en un plazo máximo de 24 horas"
+     }
+    ]
+   },
+   {
+    "id": "48-horas",
+    "nombre": "Fijarlo en un máximo de 48 horas",
+    "apoyos": [
+     {
+      "id": "psoe-1482",
+      "cita": "garantizar el desalojo de los ocupas ilegales en un plazo máximo de 48 horas"
+     },
+     {
+      "id": "junts-0697",
+      "cita": "mesures de tipus processal com el desallotjament cautelar en 48 hores"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-educacion-especial",
+  "pregunta": "¿Qué hacer con los centros de educación especial?",
+  "posiciones": [
+   {
+    "id": "mantener",
+    "nombre": "Mantenerlos como opción que puedan elegir las familias",
+    "apoyos": [
+     {
+      "id": "pp-0230",
+      "cita": "Los padres tendrán derecho a elegir entre distintos modelos de centros educativos para sus hijos"
+     },
+     {
+      "id": "psoe-0556",
+      "cita": "respetando siempre la decisión familiar cuando consideren que es mejor la opción de un centro de educación especial"
+     }
+    ]
+   },
+   {
+    "id": "integrar",
+    "nombre": "Integrarlos en la red ordinaria",
+    "apoyos": [
+     {
+      "id": "ecp-0687",
+      "cita": "Integrar els centres d’educació especial i el seu personal a la Xarxa Ordinària"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-educacion-sexual",
+  "pregunta": "¿Qué hacer con la educación afectivo-sexual en los centros educativos?",
+  "posiciones": [
+   {
+    "id": "autorizacion",
+    "nombre": "Exigir que las familias conozcan y acepten sus contenidos",
+    "apoyos": [
+     {
+      "id": "vox-0059",
+      "cita": "garantizar el conocimiento previo y aceptación de los padres de cualquier contenido afectivo-sexual o ideológico"
+     }
+    ]
+   },
+   {
+    "id": "impartir",
+    "nombre": "Impartirla o reforzarla",
+    "apoyos": [
+     {
+      "id": "sumar-0804",
+      "cita": "El fomento de la educación sexual adaptada en todas las etapas educativas es fundamental"
+     },
+     {
+      "id": "psoe-0750",
+      "cita": "Fortaleceremos los programas para la promoción de la salud afectivo-sexual en todos los niveles educativos"
+     },
+     {
+      "id": "compromis-0002",
+      "cita": "Foment de l'educació sexual adaptada a totes les etapes educatives"
+     },
+     {
+      "id": "ecp-0990",
+      "cita": "Educació sexual i de promoció de relacions sexo afectives lliures de violències masclistes en totes les etapes"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-copago-farmaceutico",
+  "pregunta": "¿Qué hacer con el copago farmacéutico?",
+  "posiciones": [
+   {
+    "id": "progresivo",
+    "nombre": "Reducirlo para las rentas más bajas",
+    "apoyos": [
+     {
+      "id": "psoe-1166",
+      "cita": "reformaremos la aportación del usuario al pago de medicamentos para beneficiar a las rentas menores de 18.000 euros"
+     },
+     {
+      "id": "compromis-0077",
+      "cita": "regulació de les aportacions de la resta amb millor progressivitat"
+     }
+    ]
+   },
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlo",
+    "apoyos": [
+     {
+      "id": "sumar-0464",
+      "cita": "Se avanzará en la eliminación progresiva del copago farmacéutico"
+     },
+     {
+      "id": "bng-0146",
+      "cita": "pór fin ao modelo actual de copagamentos e repagamentos"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-palestina",
+  "pregunta": "¿Qué hacer respecto al Estado palestino?",
+  "posiciones": [
+   {
+    "id": "reconocer",
+    "nombre": "Reconocerlo",
+    "apoyos": [
+     {
+      "id": "bng-0312",
+      "cita": "colonialismo nos territorios ocupados da Palestina. Recoñecemento do Estado palestino"
+     },
+     {
+      "id": "ecp-1416",
+      "cita": "Reconeixement de l’Estat de Palestina, suport a les investigacions internacionals"
+     },
+     {
+      "id": "sumar-0694",
+      "cita": "avanzar hacia el reconocimiento del Estado palestino"
+     }
+    ]
+   },
+   {
+    "id": "dos-estados",
+    "nombre": "Apoyar la negociación de una solución de dos Estados",
+    "apoyos": [
+     {
+      "id": "psoe-1582",
+      "cita": "apoyando los esfuerzos dirigidos a retomar las conversaciones de paz, necesarias para avanzar en la solución de los dos Estados"
+     },
+     {
+      "id": "pp-0400",
+      "cita": "por medio de la solución de dos Estados"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-fiscal-general",
+  "pregunta": "¿Qué hacer con el nombramiento y el mandato del fiscal general del Estado?",
+  "posiciones": [
+   {
+    "id": "mandato",
+    "nombre": "Fijar un mandato de cinco años, desvinculado del Gobierno",
+    "apoyos": [
+     {
+      "id": "pp-0289",
+      "cita": "para desvincularlo del Poder Ejecutivo y que fije su mandato por un plazo de 5 años"
+     }
+    ]
+   },
+   {
+    "id": "parlamento",
+    "nombre": "Encargar su designación al Parlamento",
+    "apoyos": [
+     {
+      "id": "ecp-1309",
+      "cita": "introduint la designació parlamentària de la persona fiscal general de l’Estat"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ley-familias",
+  "pregunta": "¿Qué hacer con el proyecto de Ley de Familias?",
+  "posiciones": [
+   {
+    "id": "paralizar",
+    "nombre": "Paralizar su tramitación",
+    "apoyos": [
+     {
+      "id": "vox-0394",
+      "cita": "Paralizaremos la tramitación de la Ley de Familias"
+     }
+    ]
+   },
+   {
+    "id": "aprobar",
+    "nombre": "Aprobar una ley que reconozca los distintos tipos de familia",
+    "apoyos": [
+     {
+      "id": "psoe-0976",
+      "cita": "mediante el impulso de la Ley de Familias"
+     },
+     {
+      "id": "sumar-0491",
+      "cita": "Ley estatal de familias que reconozca las diferentes modalidades de familias"
+     },
+     {
+      "id": "compromis-0054",
+      "cita": "Llei estatal de famílies que reconega les diferents modalitats de famílies"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-presas",
+  "pregunta": "¿Qué hacer con las presas, los azudes y otras obras fluviales?",
+  "posiciones": [
+   {
+    "id": "conservar",
+    "nombre": "Conservar las existentes y construir más",
+    "apoyos": [
+     {
+      "id": "vox-0255",
+      "cita": "Acabaremos con la destrucción de presas y embalses"
+     }
+    ]
+   },
+   {
+    "id": "retirar",
+    "nombre": "Retirar las que estén obsoletas",
+    "apoyos": [
+     {
+      "id": "sumar-0272",
+      "cita": "se realizará un inventario de infraestructuras obsoletas, como azudes, canales o escolleras que impidan la adecuada regeneración del ecosistema fluvial"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-permisos-nacimiento",
+  "pregunta": "¿Qué hacer con la duración de los permisos por nacimiento y cuidado?",
+  "posiciones": [
+   {
+    "id": "20-semanas",
+    "nombre": "Ampliarlos a 20 semanas",
+    "apoyos": [
+     {
+      "id": "psoe-0810",
+      "cita": "Extenderemos la prestación por nacimiento y cuidado (antes paternidad y maternidad) hasta las 20 semanas"
+     }
+    ]
+   },
+   {
+    "id": "seis-meses",
+    "nombre": "Ampliarlos a seis meses",
+    "apoyos": [
+     {
+      "id": "ecp-0951",
+      "cita": "Ampliant-los progressivament fins als 6 mesos"
+     },
+     {
+      "id": "compromis-0055",
+      "cita": "Increment dels permisos per naixement, acolliment i adopció fins als 6 mesos per a cada persona progenitora"
+     },
+     {
+      "id": "erc-0430",
+      "cita": "Ampliar el permís per maternitat fins als sis mesos"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-cannabis-2023",
+  "pregunta": "¿Qué hacer con la regulación del cannabis?",
+  "posiciones": [
+   {
+    "id": "medicinal",
+    "nombre": "Autorizar y regular su uso medicinal",
+    "apoyos": [
+     {
+      "id": "psoe-1168",
+      "cita": "Promoveremos el uso terapéutico del Cánnabis"
+     },
+     {
+      "id": "pnv-0280",
+      "cita": "insistiremos en que se cumpla el mandato de la Cámara de adaptar la normativa vigente"
+     }
+    ]
+   },
+   {
+    "id": "integral",
+    "nombre": "Regularlo íntegramente, también el autoconsumo",
+    "apoyos": [
+     {
+      "id": "sumar-0471",
+      "cita": "despenalizando la producción y el consumo propio y sin ánimo de lucro"
+     },
+     {
+      "id": "ecp-1306",
+      "cita": "despenalitzant la producció i el consum propi i sense ànim de lucre"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-horarios-comerciales",
+  "pregunta": "¿Qué hacer con la regulación de los horarios comerciales?",
+  "posiciones": [
+   {
+    "id": "autonomica",
+    "nombre": "Devolverla a la competencia de las comunidades autónomas",
+    "apoyos": [
+     {
+      "id": "junts-0391",
+      "cita": "Recuperar, per a la Generalitat, les competències exclusives en matèria de comerç interior, equipaments comercials i horaris comercials"
+     },
+     {
+      "id": "erc-0629",
+      "cita": "defensar les competències en matèria d’horaris comercials"
+     }
+    ]
+   },
+   {
+    "id": "limitar",
+    "nombre": "Limitar por ley la libertad de horarios y la apertura en festivos",
+    "apoyos": [
+     {
+      "id": "compromis-0072",
+      "cita": "Llei de regulació dels horaris i calendaris comercials que acabe amb les obertures de les grans superfícies en dies festius"
+     },
+     {
+      "id": "ecp-0047",
+      "cita": "derogant els aspectes del RD 20/2012 que ho impedeixen, com la llibertat d’horaris"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-fiscalidad-confesiones",
+  "pregunta": "¿Qué hacer con la financiación y los beneficios fiscales de las confesiones religiosas?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos",
+    "apoyos": [
+     {
+      "id": "ecp-1363",
+      "cita": "Suprimir tota mena de finançament públic i privilegi fiscal per a les confessions religioses"
+     },
+     {
+      "id": "compromis-0118",
+      "cita": "Supressió dels beneficis fiscals especials de què gaudeix l’Església Catòlica"
+     }
+    ]
+   },
+   {
+    "id": "igualar",
+    "nombre": "Aplicarles el régimen de las entidades sin ánimo de lucro",
+    "apoyos": [
+     {
+      "id": "psoe-1507",
+      "cita": "El régimen fiscal de las confesiones religiosas será el mismo que el de las entidades sin ánimo de lucro"
+     }
+    ]
+   },
+   {
+    "id": "extender",
+    "nombre": "Extender los beneficios fiscales a más confesiones",
+    "apoyos": [
+     {
+      "id": "pp-0269",
+      "cita": "Se extenderán los beneficios fiscales a las confesiones religiosas con notorio arraigo"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-ley-administracion-local",
+  "pregunta": "¿Qué hacer con las leyes estatales de régimen local (Ley de Bases y LRSAL)?",
+  "posiciones": [
+   {
+    "id": "derogar-lrsal",
+    "nombre": "Derogar la ley de reforma local de 2013 (LRSAL)",
+    "apoyos": [
+     {
+      "id": "erc-0528",
+      "cita": "Llei de Racionalització i Sostenibilitat de l’Administració Local"
+     },
+     {
+      "id": "junts-0666",
+      "cita": "Derogar la Llei de reforma i sostenibilitat de l’Administració local (LRSAL)"
+     },
+     {
+      "id": "bng-0123",
+      "cita": "derrogación da reforma local que limita a autonomía neste ámbito"
+     },
+     {
+      "id": "ecp-1375",
+      "cita": "Substituir de manera immediata i urgent la Llei 27/2013"
+     }
+    ]
+   },
+   {
+    "id": "reformar-bases",
+    "nombre": "Reformar en profundidad la Ley de Bases del Régimen Local",
+    "apoyos": [
+     {
+      "id": "psoe-1327",
+      "cita": "Una reforma en profundidad de la Ley de Bases de Régimen Local"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-prestacion-hijo",
+  "pregunta": "¿Qué hacer con la prestación económica por hijo a cargo?",
+  "posiciones": [
+   {
+    "id": "universal",
+    "nombre": "Darla a todas las familias, sin límite de renta",
+    "apoyos": [
+     {
+      "id": "sumar-0476",
+      "cita": "Una prestación universal por hijo e hija de 200€ al mes"
+     },
+     {
+      "id": "erc-0429",
+      "cita": "Establir una prestació universal per a la criança de fills"
+     },
+     {
+      "id": "ecp-0503",
+      "cita": "Crearem una Prestació universal per fill o filla a càrrec"
+     }
+    ]
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Aumentar la cuantía y el alcance de la actual",
+    "apoyos": [
+     {
+      "id": "pp-0194",
+      "cita": "Aumentaremos la cuantía y ampliaremos el alcance de la prestación por hijo a cargo"
+     },
+     {
+      "id": "junts-0498",
+      "cita": "ha de fer un salt significatiu per ser un veritable ajut per a la criança dels fills"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ },
+ {
+  "eje": "eje-secretos-oficiales",
+  "pregunta": "¿Qué hacer con la Ley de Secretos Oficiales de 1968?",
+  "posiciones": [
+   {
+    "id": "transparencia",
+    "nombre": "Cambiarla para dar más acceso y plazos de desclasificación",
+    "apoyos": [
+     {
+      "id": "pnv-0057",
+      "cita": "Nueva Ley de Secretos Oficiales que acabe con la actual opacidad"
+     },
+     {
+      "id": "junts-0061",
+      "cita": "Cal exigir una nova legislació que doni transparència"
+     },
+     {
+      "id": "bng-0109",
+      "cita": "Impulsar reformas que aporten maior transparencia e control público na Lei de Segredos Oficiais"
+     }
+    ]
+   },
+   {
+    "id": "proteccion",
+    "nombre": "Cambiarla para proteger mejor los intereses nacionales",
+    "apoyos": [
+     {
+      "id": "pp-0263",
+      "cita": "que garantice la protección de los intereses nacionales de una forma eficaz"
+     }
+    ]
+   }
+  ],
+  "n": 0,
+  "palabras": 0,
+  "candidatos": []
+ }
+]

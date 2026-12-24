@@ -111,7 +111,7 @@
 
   {"siglas": "PP", "id": "pp", "programas": [{"programa": "pp", "papel": "base", "relacion": "propio"}]},
   {"siglas": "UPN-PP", "id": "upn-pp", "socios_boe": ["UPN", "PP"],
-   "sin_programa": {"estado": "anunciado", "nota": "Su pacto anuncia un programa conjunto con una parte navarra; no publicado a 17-11-2026.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «UPN-PP: su pacto anuncia un programa conjunto con parte navarra; no publicado a 17-11»"}},
+   "programas": [{"programa": "upn-pp", "papel": "base", "relacion": "propio"}]},
   {"siglas": "SA UNIÓ", "id": "sa-unio", "socios_boe": ["PP", "COMPROMÍS"],
    "sin_programa": {"estado": "no-encontrado", "nota": "No se encontró programa.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Sa Unió de Formentera: nada»"}},
 
@@ -132,7 +132,7 @@
   {"siglas": "FRENTE AMPLIO-FRONTE ZABALA", "id": "fa-fronte-zabala", "socios_boe": ["FRENTE AMPLIO"],
    "sin_programa": {"estado": "no-encontrado", "nota": "Nada propio. Lo probable es que use el estatal del Frente Amplio, pero ningún documento lo dice.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Frente Amplio-Fronte Zabala (Navarra, Álava) | Nada propio; probablemente el estatal»"}},
   {"siglas": "ARAMÉS-EU-MS", "id": "arames", "socios_boe": ["ARAMÉS", "EU", "MS", "FRONT AMPLI"],
-   "sin_programa": {"estado": "anunciado", "nota": "Anuncia programa propio, pero no lo ha publicado.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Aramés-Front Ampli (Baleares) | No publicado; parece propio»"}},
+   "programas": [{"programa": "arames", "papel": "base", "relacion": "propio"}]},
   {"siglas": "NC-BC, PODEMOS, IU, SUMAR", "id": "upc", "socios_boe": ["NC-BC", "PODEMOS", "IU", "SUMAR"],
    "sin_programa": {"estado": "sin-copia-oficial", "nota": "Solo hay un manifiesto de 6 páginas, sin copia oficial.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Unidad del Pueblo Canario (NC-BC, Podemos, IU, Sumar) | Solo un manifiesto de 6 p., sin copia oficial»"}},
 
@@ -204,14 +204,14 @@
   {"siglas": "D.R.G", "id": "drago",
    "sin_programa": {"estado": "anunciado", "nota": "Presentó «70 medidas» en rueda de prensa; no las ha publicado.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Drago Canarias | No publicado: «70 medidas» presentadas en rueda de prensa»"}},
   {"siglas": "CCa-1.ºCAN", "id": "cca", "socios_boe": ["CCa", "1.ºCAN"],
-   "sin_programa": {"estado": "pdf-sin-procesar", "nota": "Tiene «Bases del programa», 23 páginas, el mismo documento en las dos provincias; aún sin procesar en Programas 29N.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Coalición Canaria-Primero Canarias | Propio: «Bases del programa», 23 p.; mismo documento en las dos provincias»"}},
+   "programas": [{"programa": "cca", "papel": "base", "relacion": "propio"}]},
   {"siglas": "PCPC", "id": "pcpc",
    "sin_programa": {"estado": "no-encontrado", "nota": "No se encontró programa.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «PCPC | Nada»"}},
   {"siglas": "IxLG", "id": "ixlg", "programas": [{"programa": "ixlg", "papel": "base", "relacion": "propio"}]},
   {"siglas": "ASG", "id": "asg",
-   "sin_programa": {"estado": "papel", "nota": "Lo ha repartido en papel; no está en internet.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Agrupación Socialista Gomera | No publicado: repartido en papel»"}},
+   "sin_programa": {"estado": "papel", "nota": "Lo repartió en papel por la isla y no está en internet: su web solo resume los diez ejes. Si tienes una copia, puedes aportarla con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales.", "fuente": "Nota de ASG del 13-11-2026, https://www.agrupacionsocialistagomera.es/asg-inicia-la-campana-electoral-con-un-programa-abierto-a-las-aportaciones-de-todos-los-gomeros-y-gomeras/; Programas 29N, candidaturas/programas-29N.md: «Agrupación Socialista Gomera | No publicado: repartido en papel»"}},
   {"siglas": "A.H.I.", "id": "ahi",
-   "sin_programa": {"estado": "no-encontrado", "nota": "No se encontró programa.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Agrupación Herreña Independiente | Nada»"}},
+   "programas": [{"programa": "ahi", "papel": "base", "relacion": "propio"}]},
   {"siglas": "ASAMBLEA HERREÑA", "id": "asamblea-herrena",
    "sin_programa": {"estado": "no-encontrado", "nota": "No se encontró programa.", "fuente": "Programas 29N, candidaturas/programas-29N.md: «Asamblea Herreña | Nada»"}},
   {"siglas": "VLC", "id": "vlc",
@@ -274,6 +274,18 @@
   {"programa": "ixlg", "aviso": "Programa al Senado.",
    "fuente": "Programas 29N, exportar/generales-2026-11/partidos.json, tipo_fuente"},
   {"programa": "psc-manifest", "aviso": "Sin copia oficial; solo circula en Scribd.",
-   "fuente": "Programas 29N, candidaturas/programas-29N.md, «PSOE: un solo programa»"}
+   "fuente": "Programas 29N, candidaturas/programas-29N.md, «PSOE: un solo programa»"},
+  {"programa": "cca", "aviso": "El documento se presenta como «bases del programa electoral»; en la web del partido no hay otro para estas elecciones.",
+   "fuente": "generales-2026-11/programas-buscados.json"},
+  {"programa": "cca", "aviso": "La acción 11 está cortada en el propio PDF: acaba en «desplazamientos interinsulares por».",
+   "fuente": "El propio documento, p. 8 y 9"},
+  {"programa": "arames", "aviso": "Es la versión corregida, del 17-11-2026; la web de la candidatura enlaza también la del día anterior.",
+   "fuente": "generales-2026-11/programas-buscados.json"},
+  {"programa": "upn-pp", "aviso": "Son los «Compromisos» de su web de campaña, un resumen. El programa conjunto que anunciaba el pacto no se ha encontrado publicado.",
+   "fuente": "generales-2026-11/programas-buscados.json"},
+  {"programa": "upn-pp", "aviso": "Se publicó como página web: las páginas son las de un PDF generado a partir de ella.",
+   "fuente": "generales-2026-11/programas-buscados.json"},
+  {"programa": "ahi", "aviso": "Son los «compromisos» que publicó en tres páginas web (Defender, Conseguir y Trabajar): las páginas son las de un PDF generado a partir de ellas.",
+   "fuente": "generales-2026-11/programas-buscados.json"}
  ]
 }

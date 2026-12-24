@@ -1,0 +1,1019 @@
+[
+ {
+  "eje": "eje-aforamientos",
+  "pregunta": "¿Qué hacer con los aforamientos de los cargos públicos?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlos por completo",
+    "apoyos": [
+     {
+      "id": "pnv-0062",
+      "cita": "entendemos que deberían ser eliminados en su totalidad"
+     }
+    ]
+   },
+   {
+    "id": "limitar",
+    "nombre": "Limitarlos a los actos propios del cargo",
+    "apoyos": [
+     {
+      "id": "psoe-1429",
+      "cita": "la supresión de los aforamientos de los cargos públicos en los casos ajenos al ejercicio de la actividad propia de su cargo"
+     },
+     {
+      "id": "ecp-1180",
+      "cita": "limitant-lo a qüestions relacionades amb les actuacions en els òrgans de representació política"
+     },
+     {
+      "id": "compromis-0046",
+      "cita": "Reducció de l’aforament parlamentari a qüestions vinculades exclusivament al periode i tasca parlamentària"
+     }
+    ]
+   }
+  ],
+  "n": 94,
+  "palabras": 5847,
+  "candidatos": [
+   {
+    "id": "pp-0029",
+    "partido": "pp",
+    "titular": "Reforzar la CNMC y asegurar la independencia de los reguladores",
+    "marca_actual": [],
+    "texto": "15. **IMPULSAREMOS UNA POLÍTICA DE COMPETENCIA** que potencie el crecimiento económico y beneficie a los ciudadanos. Aseguraremos la independencia de los reguladores con nombramientos transparentes y basados en mérito y capacidad. Reforzaremos las capacidades de la CNMC a fin de asegurar el correcto cumplimiento de sus labores de vigilancia."
+   },
+   {
+    "id": "pp-0228",
+    "partido": "pp",
+    "titular": "Recuperar en el Congreso la Comisión de Políticas Integrales de la Discapacidad",
+    "marca_actual": [],
+    "texto": "191. **RECUPERAREMOS LA COMISIÓN DE POLÍTICAS INTEGRALES DE LA DISCAPACIDAD** en el Congreso de los Diputados."
+   },
+   {
+    "id": "pp-0257",
+    "partido": "pp",
+    "titular": "Garantizar la independencia de las instituciones reguladoras con el Plan de Calidad Institucional",
+    "marca_actual": [],
+    "texto": "_El adecuado funcionamiento del Estado de Derecho depende de las neutralidad de instituciones reguladoras que aseguran el equilibrio de poder y el buen servicio de la Administración. En estos años, el Gobierno ha colonizado todos esos organismos para someterlos a su control partidista. El Partido Popular presentó a comienzos de 2023 un gran Plan de Calidad institucional que garantiza la independencia y profesionalidad de esas instituciones._"
+   },
+   {
+    "id": "pp-0259",
+    "partido": "pp",
+    "titular": "Fortalecer el Consejo de Estado y reformar su sistema de nombramientos",
+    "marca_actual": [],
+    "texto": "214. **FORTALECEREMOS LA LEY DEL CONSEJO DE ESTADO** para potenciar su papel como máximo órgano consultivo, garantizando su intervención asesora. Se articulará reglamentariamente el mecanismo para la solicitud de informes al Consejo de Estado sobre proyectos de ley que se remitan al Congreso sin que el Gobierno haya recabado su dictamen. Dotaremos de mayor transparencia y publicidad a sus decisiones y reformaremos el sistema de nombramientos para garantizar el prestigio profesional, el mérito y la capacidad jurídica de todos sus miembros."
+   },
+   {
+    "id": "pp-0260",
+    "partido": "pp",
+    "titular": "Exigir cinco años sin cargo político para dirigir organismos independientes",
+    "marca_actual": [],
+    "texto": "215. **GARANTIZAREMOS QUE LOS PRESIDENTES, DIRECTORES Y RESPONSABLES DE ORGANISMOS INDEPENDIENTES DEL ESTADO** (Airef, INE, CIS, Tribunal de Cuentas…) no hayan ocupado puestos políticos como cargo electo, miembro del Gobierno del Estado o de las Comunidades Autónomas o cargo orgánico en un partido político u organización sindical o empresarial en los últimos cinco años. Con independencia del control parlamentario ordinario, deberán comparecer en el Congreso con carácter previo a su nombramiento."
+   },
+   {
+    "id": "pp-0262",
+    "partido": "pp",
+    "titular": "Establecer información institucionalizada entre el presidente y el líder de la oposición",
+    "marca_actual": [],
+    "texto": "217. **ESTABLECEREMOS UN RÉGIMEN DE INFORMACIÓN INSTITUCIONALIZADO** y frecuente entre el presidente del Gobierno y el líder de la oposición."
+   },
+   {
+    "id": "pp-0270",
+    "partido": "pp",
+    "titular": "Recuperar el protagonismo del Parlamento y las garantías de la tramitación legislativa",
+    "marca_actual": [],
+    "texto": "_Queremos recuperar el protagonismo y la integridad del Parlamento como centro de la vida política española, tras cinco años de degradación constante por parte del Gobierno. Queremos recuperar el valor de la tramitación legislativa con todas sus garantías, limitar las normas extraordinarias a los casos expresamente previstos y garantizar los derechos de los diputados y senadores en el ejercicio de sus funciones. Se trata de un aspecto fundamental de nuestro programa de fortalecimiento del Estado de Derecho y de la calidad democrática._"
+   },
+   {
+    "id": "pp-0271",
+    "partido": "pp",
+    "titular": "Limitar el uso del real decreto ley",
+    "marca_actual": [],
+    "texto": "224. **LIMITAREMOS EL USO DEL REAL DECRETO LEY,** asumiendo la voluntad de no incorporar al mismo medidas que no van a entrar en vigor de forma inmediata y justificando siempre debidamente su urgente y extraordinaria necesidad."
+   },
+   {
+    "id": "pp-0272",
+    "partido": "pp",
+    "titular": "Evitar el bloqueo de proyectos de ley derivados de un decreto ley",
+    "marca_actual": [],
+    "texto": "225. **NOS COMPROMETEMOS A GARANTIZAR QUE NO SE BLOQUEE LA TRAMITACIÓN DE LOS PROYECTOS DE LEY** derivados de un decreto ley, haciendo obligatoria la motivación de las prórrogas de enmienda."
+   },
+   {
+    "id": "pp-0273",
+    "partido": "pp",
+    "titular": "Reforzar las mayorías de la Mesa del Congreso para ampliar plazos de enmiendas",
+    "marca_actual": [],
+    "texto": "226. **REFORZAREMOS LAS MAYORÍAS NECESARIAS PARA LA APROBACIÓN POR LA MESA DEL CONGRESO** de las sucesivas ampliaciones del plazo de presentación de enmiendas."
+   },
+   {
+    "id": "pp-0274",
+    "partido": "pp",
+    "titular": "Tasar el uso del procedimiento legislativo de urgencia",
+    "marca_actual": [],
+    "texto": "227. **TASAREMOS LA UTILIZACIÓN DEL PROCEDIMIENTO LEGISLATIVO DE URGENCIA** para evitar que el Gobierno lo emplee de forma arbitraria."
+   },
+   {
+    "id": "pp-0275",
+    "partido": "pp",
+    "titular": "Reformar la Ley del Gobierno para mejorar la planificación y tramitación normativa",
+    "marca_actual": [],
+    "texto": "228. **PLANTEAREMOS UNA REFORMA DE LA LEY DEL GOBIERNO,** con el fin de mejorar la planificación y tramitación normativa, así como la rendición de cuentas ante el Congreso. De forma concreta, el ministro de la Presidencia informará sobre el Plan Anual Normativo compareciendo en la Comisión Constitucional del Congreso. También se limitarán los supuestos de eliminación del trámite de audiencia pública en la tramitación de proyectos de ley; y se establecerán medidas para planificar y controlar adecuadamente la transposición en plazo de directivas europeas."
+   },
+   {
+    "id": "pp-0276",
+    "partido": "pp",
+    "titular": "Incluir en las leyes el coste estimado que generan a los ciudadanos",
+    "marca_actual": [],
+    "texto": "229. **EN ARAS DE LA MAYOR TRANSPARENCIA Y SIGUIENDO EL EJEMPLO DE OTROS PAÍSES, SE INCLUIRÁ EN LAS MEMORIAS ECONÓMICAS DE LAS LEYES** el coste estimado que la nueva normativa genera a los ciudadanos, más allá del impacto presupuestario."
+   },
+   {
+    "id": "pp-0277",
+    "partido": "pp",
+    "titular": "Crear una Oficina de Calidad Legislativa",
+    "marca_actual": [],
+    "texto": "230. **SE CREARÁ UNA OFICINA DE CALIDAD LEGISLATIVA,** cuya función principal será asegurar la calidad normativa en todas las fases de tramitación."
+   },
+   {
+    "id": "pp-0278",
+    "partido": "pp",
+    "titular": "Exigir informes técnicos también en las proposiciones de ley",
+    "marca_actual": [],
+    "texto": "231. **SE ESTABLECERÁ EN LOS REGLAMENTOS DE LAS CORTES GENERALES LA NECESIDAD DE INFORMES TÉCNICOS** también en el caso de las proposiciones de ley. Así, una vez tomadas en consideración, se solicitarán los informes del Consejo General del Poder Judicial, Consejo Fiscal y/o de otros organismos del Estado que hubieran sido preceptivos o aconsejables en el caso de tratarse de un proyecto de ley."
+   },
+   {
+    "id": "pp-0279",
+    "partido": "pp",
+    "titular": "Excluir las enmiendas «intrusas» en los reglamentos de las Cortes Generales",
+    "marca_actual": [],
+    "texto": "232. **MODIFICAREMOS LOS REGLAMENTOS DE LAS CORTES GENERALES** a efectos de excluir expresa y claramente la posibilidad de introducir enmiendas “intrusas”, como ha señalado recientemente el Tribunal Constitucional. Por enmiendas intrusas, y de acuerdo con la jurisprudencia del Tribunal Constitucional, se entenderán aquellas que no guarden una conexión de homogeneidad con el objeto material de la norma en tramitación."
+   },
+   {
+    "id": "pp-0280",
+    "partido": "pp",
+    "titular": "Abrir cauces telemáticos de participación ciudadana en la elaboración de las leyes",
+    "marca_actual": [],
+    "texto": "233. **PARA INCREMENTAR LA TRANSPARENCIA Y FACILITAR LA PARTICIPACIÓN DE LA CIUDADANÍA** en la elaboración de las leyes, abriremos cauces de participación telemática en las cámaras legislativas que posibiliten la presentación de propuestas relativas al contenido de las proposiciones y proyectos de ley que se estén tramitando por parte de todas aquellas personas y asociaciones que estén interesadas en hacerlo. Las propuestas serán de conocimiento de todos los grupos parlamentarios antes de que se cierre el correspondiente plazo de enmiendas."
+   },
+   {
+    "id": "pp-0281",
+    "partido": "pp",
+    "titular": "Regular la participación de expertos e interesados en las comisiones parlamentarias",
+    "marca_actual": [],
+    "texto": "234. **SE REGULARÁ LA PARTICIPACIÓN DE EXPERTOS E INTERESADOS** a través de audiencias en Comisión para proyectos o proposiciones de ley, que estarán debidamente fundamentadas."
+   },
+   {
+    "id": "pp-0282",
+    "partido": "pp",
+    "titular": "Promover que el Senado delibere y apruebe las decisiones de carácter territorial",
+    "marca_actual": [],
+    "texto": "235. **PROMOVEREMOS QUE DECISIONES DE CARÁCTER CLARAMENTE TERRITORIAL SEAN OBJETO DE DELIBERACIÓN Y APROBACIÓN POR PARTE DEL SENADO.**"
+   },
+   {
+    "id": "pp-0297",
+    "partido": "pp",
+    "titular": "Reducir el número de ministerios y de cargos de confianza",
+    "marca_actual": [],
+    "texto": "_La política está para servir al ciudadano, no al poder. Es preciso que el Gobierno vuelva a ser fiable, eficiente y riguroso en el uso de los recursos públicos. Reduciremos el desproporcionado número de ministerios y cargos de confianza, que se ha multiplicado injustificadamente durante los últimos años y haremos un uso riguroso de los recursos públicos._"
+   },
+   {
+    "id": "pp-0299",
+    "partido": "pp",
+    "titular": "Regular el debate sobre el estado de la nación y garantizar su periodicidad",
+    "marca_actual": [],
+    "texto": "250. **REGULAREMOS EL DEBATE SOBRE EL ESTADO DE LA NACIÓN,** garantizando su periodicidad y facilitando el seguimiento de sus resoluciones."
+   },
+   {
+    "id": "pp-0300",
+    "partido": "pp",
+    "titular": "Garantizar información precisa sobre las cuentas públicas en el traspaso de poderes",
+    "marca_actual": [],
+    "texto": "251. **EL TRASPASO DE PODERES DEBERÁ CONTAR CON LA MEJOR Y MÁS PRECISA INFORMACIÓN** sobre el estado real de las cuentas públicas, la acción de cada área y los asuntos pendientes de la misma."
+   },
+   {
+    "id": "pp-0301",
+    "partido": "pp",
+    "titular": "Acelerar el cumplimiento de las obligaciones legislativas comunitarias",
+    "marca_actual": [],
+    "texto": "252. **ACELERAREMOS EL CUMPLIMIENTO DE LAS OBLIGACIONES LEGISLATIVAS COMUNITARIAS** y potenciaremos el papel de las comisiones legislativas permanentes desde las primeras etapas del proceso."
+   },
+   {
+    "id": "pp-0342",
+    "partido": "pp",
+    "titular": "Reducir ministerios, altos cargos y asesores y bajar el gasto burocrático",
+    "marca_actual": [],
+    "texto": "En esta legislatura, la Administración pública ha sufrido presiones indebidas por parte del Ejecutivo. Además, su estructura se ha tenido que adaptar a las necesidades políticas del Gobierno más costoso de la democracia, que no solo ha incrementado innecesariamente el número de ministerios para dar cabida a los socios de la coalición, sino que ha multiplicado funciones y gastos.\n\nDesde el Partido Popular nos comprometemos a revertirlo recuperando el principio de Buena Administración, afrontando una reducción del número de ministerios, altos cargos y asesores, y una bajada del gasto burocrático e improductivo."
+   },
+   {
+    "id": "pp-0372",
+    "partido": "pp",
+    "titular": "Aprobar el Estatuto del directivo público y criterios objetivables de nombramiento",
+    "marca_actual": [],
+    "texto": "311. **PONDREMOS EN MARCHA NUEVOS PROCEDIMIENTOS DE NOMBRAMIENTO DE DIRECTIVOS PÚBLICOS,** que incorporen criterios objetivables de selección en base a la experiencia y cualificación necesarias para el puesto, con el fin de garantizar su profesionalidad. Se establecerá la obligación de audiencias de nombramiento, plazos mínimos del ejercicio del cargo y motivos tasados de cese, así como mecanismos de rendición anual de cuentas en el Congreso, para los casos en los que aún no esté establecido. Aprobaremos el Estatuto del directivo público profesional."
+   },
+   {
+    "id": "psoe-1325",
+    "partido": "psoe",
+    "titular": "Reformar el Senado como cámara de representación territorial",
+    "marca_actual": [],
+    "texto": "Durante todos estos años, el PSOE ha defendido la **reforma del Senado**, que continúa hoy resultando necesaria para convertirlo en una verdadera cámara de representación territorial. El Senado debe ser una cámara que represente la diversidad y singularidades de los territorios de España, ofreciendo respuestas adecuadas desde un enfoque integrador, constructivo y eficiente. En tanto no se produzca la reforma constitucional necesaria, las y los socialistas impulsaremos el papel del Senado como espacio de diálogo y colaboración entre los diferentes niveles de gobierno e intensificaremos sus relaciones con los parlamentos autonómicos."
+   },
+   {
+    "id": "psoe-1429",
+    "partido": "psoe",
+    "titular": "Suprimir los aforamientos en casos ajenos al ejercicio del cargo",
+    "marca_actual": [],
+    "texto": "- **Defenderemos la supresión de los aforamientos de los cargos públicos** en los casos ajenos al ejercicio de la actividad propia de su cargo."
+   },
+   {
+    "id": "psoe-1442",
+    "partido": "psoe",
+    "titular": "Reformar los Reglamentos de las Cortes para incorporar la huella legislativa",
+    "marca_actual": [],
+    "texto": "- **Contribuiremos a la reforma del Reglamento del Congreso de los Diputados y del Senado**, así como de los mecanismos internos de la Administración General del Estado, para asegurar la transparencia y publicidad de las relaciones con los grupos de interés y la incorporación de sistemas de huella legislativa para que la sociedad pueda conocer la influencia de cada entidad en las iniciativas normativas."
+   },
+   {
+    "id": "vox-0016",
+    "partido": "vox",
+    "titular": "Suprimir el Ministerio de Igualdad y destinar su gasto a servicios públicos",
+    "marca_actual": [],
+    "texto": "15. Suprimiremos el Ministerio de Igualdad, que es innecesario en sus funciones, injusto e ideológico en los medios políticos que acomete al servicio de aquellas y oneroso en su estructura, así como dedicaremos ese gasto a la mejora de servicios públicos esenciales como la sanidad, la justicia, la seguridad o el sistema educativo."
+   },
+   {
+    "id": "vox-0017",
+    "partido": "vox",
+    "titular": "Suprimir organismos ideológicos y subvenciones a partidos, sindicatos y patronales",
+    "marca_actual": [],
+    "texto": "16. El estado de las autonomías ha traído consigo una consolidación del estado de bienestar de los políticos y de todos los entes y organismos que lo han sustentado durante las últimas décadas. Así, al mismo tiempo que los servicios públicos iban deteriorándose y los españoles se hacían más desiguales entre sí, los partidos políticos, sindicatos, patronal y demás entes políticos recibían toda suerte de privilegios acompañados de una financiación totalmente desproporcionada pagada por todos los españoles con el único fin de consolidar su estatus privilegiado.\n - Suprimiremos todos los organismos ideológicos y subvenciones a partidos, sindicatos, patronales y otros entes políticos. No habrá igualdad real entre españoles mientras una casta privilegiada viva del esfuerzo del español de a pie."
+   },
+   {
+    "id": "vox-0047",
+    "partido": "vox",
+    "titular": "Asegurar las pensiones desmontando el sistema autonómico y reduciendo el gasto político",
+    "marca_actual": [],
+    "texto": "42. A nuestros mayores se les ha chantajeado con sus pensiones, y se sigue haciendo, con fines partidistas mientras sentencian el futuro de nuestros hijos. La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico que asola nuestra nación.\n - Aseguraremos la sostenibilidad del sistema de pensiones desmontando el sistema autonómico, poniendo fin a las duplicidades administrativas, reduciendo el número de ministerios, consejerías, diputados y parlamentos y terminando con el despilfarro político."
+   },
+   {
+    "id": "vox-0103",
+    "partido": "vox",
+    "titular": "Retirar ayudas públicas a organizaciones ecologistas radicales que ataquen al sector primario",
+    "marca_actual": [],
+    "texto": "89. Dejaremos sin acceso a cualquier tipo de ayuda y subvención pública a aquellas asociaciones y organizaciones ecologistas radicales que ataquen a nuestro sector primario, sus productos y el modo de vida tradicional."
+   },
+   {
+    "id": "vox-0141",
+    "partido": "vox",
+    "titular": "Aumentar el gasto en Sanidad, Educación y Dependencia desmontando el sistema autonómico",
+    "marca_actual": [],
+    "texto": "123. Incrementaremos el gasto público en Sanidad, Educación, Dependencia e Infraestructuras. Para poder lograrlo es necesario desmontar el sistema autonómico, poner fin a las duplicidades administrativas, reducir el número de ministerios, consejerías, diputados y parlamentos y terminar con el despilfarro político. Los impuestos han de ir destinados a mejorar las condiciones materiales de vida de los españoles."
+   },
+   {
+    "id": "vox-0188",
+    "partido": "vox",
+    "titular": "Reducir el gasto político improductivo, duplicado o ideológico para bajar impuestos",
+    "marca_actual": [],
+    "texto": "167. Para poder llevar a cabo la rebaja radical de impuestos que alivie a las familias españolas, las Administraciones Públicas deben acometer un plan de reducción del gasto político que se fije en la eliminación de las partidas de carácter improductivo, duplicado o meramente ideológico, que en nada benefician al bienestar socioeconómico de las familias españolas."
+   },
+   {
+    "id": "vox-0189",
+    "partido": "vox",
+    "titular": "Suprimir organismos innecesarios y el gasto vinculado a la Agenda 2030",
+    "marca_actual": [],
+    "texto": "168. Acometeremos una revisión sistemática y minuciosa de las Administraciones Públicas, dirigida a racionalizar su estructura y funciones, así como la de los diferentes organismos y entidades pertenecientes al sector público español, enumerando y suprimiendo todos aquellos organismos innecesarios o meramente ideológicos. A su vez, auditaremos y eliminaremos todo el gasto público relacionado con los Objetivos de Desarrollo Sostenible (ODS) y la Agenda 2030."
+   },
+   {
+    "id": "vox-0190",
+    "partido": "vox",
+    "titular": "Sustituir las oficinas de la Agenda 2030 por una del Interés Nacional",
+    "marca_actual": [],
+    "texto": "169. Suprimiremos todas las oficinas de implantación de la Agenda 2030 y crearemos una Oficina Estratégica para el Interés Nacional que vele por los intereses de los españoles en el ámbito económico, defendiendo los intereses de las empresas españolas en el exterior y atrayendo inversiones productivas."
+   },
+   {
+    "id": "vox-0191",
+    "partido": "vox",
+    "titular": "Reestructurar la Administración, integrar servicios esenciales en el Estado y cerrar ministerios",
+    "marca_actual": [],
+    "texto": "170. Procederemos a la reestructuración de la Administración, impulsada tanto desde las Cortes Generales como desde los parlamentos regionales, integrando los servicios públicos esenciales en la estructura central del Estado (Sanidad, Educación, Justicia…). A su vez, cerraremos aquellos ministerios, secretarías de estado y direcciones generales que hayan demostrado su inutilidad y sean simples herramientas de propaganda ideológica del Gobierno, como el Ministerio de Igualdad."
+   },
+   {
+    "id": "vox-0193",
+    "partido": "vox",
+    "titular": "Cerrar los «chiringuitos» públicos ideológicos y retirar subvenciones a entidades privadas",
+    "marca_actual": [],
+    "texto": "172. Cerraremos todos los chiringuitos públicos ideológicos regados con dinero público como los chiringuitos LGTB, de memoria histórica, ecologistas radicales o separatistas o vinculados a la implementación de la Agenda 2030 y pondremos fin a las subvenciones y ayudas cuando se trate de entidades privadas."
+   },
+   {
+    "id": "vox-0195",
+    "partido": "vox",
+    "titular": "Cerrar consejos consultivos, defensores del pueblo y otros organismos autonómicos paralelos",
+    "marca_actual": [],
+    "texto": "174. Cerraremos todos los organismos destinados a crear estructuras paralelas del estado (consejos de juventud, defensores del pueblo, consejos consultivos, agencias meteorológicas, cartográficas…), que suponen un gasto político ineficaz pagado por todos y que se han convertido en voceros del gobierno autonómico de turno."
+   },
+   {
+    "id": "vox-0202",
+    "partido": "vox",
+    "titular": "Despolitizar el Tribunal de Cuentas, el Banco de España y la CNMC",
+    "marca_actual": [],
+    "texto": "181. Despolitizaremos los órganos del Estado que Sánchez ha tratado de patrimonializar con fines partidistas como el Tribunal de Cuentas, el Banco de España o la Comisión Nacional de los Mercados y la Competencia (CNMC)."
+   },
+   {
+    "id": "vox-0205",
+    "partido": "vox",
+    "titular": "Iniciativa para auditar y racionalizar el gasto del sector público institucional",
+    "marca_actual": [],
+    "texto": "Proposición no de Ley exigiendo la auditoría y racionalización del gasto de las entidades pertenecientes al sector público institucional de la Administración General del Estado para identificar duplicidades y eliminarlas (mayo 2022)."
+   },
+   {
+    "id": "vox-0211",
+    "partido": "vox",
+    "titular": "Crear un Mando Integrado de Fronteras y desplegar militares en Ceuta, Melilla y Canarias",
+    "marca_actual": [],
+    "texto": "187. Un Mando Integrado de Gestión de las Fronteras salvaguardará la inviolabilidad del territorio nacional mediante la vigilancia, control e inspección de personas y mercancías extranjeras en el acceso a España por vía terrestre, marítima y aérea. Despliegue militar en las fronteras de Ceuta, Melilla y Canarias para garantizar la protección de esos territorios ante invasiones promocionadas desde estados vecinos u organizaciones internacionales."
+   },
+   {
+    "id": "vox-0303",
+    "partido": "vox",
+    "titular": "Poner fin al abuso del Real Decreto Ley y simplificar las normas",
+    "marca_actual": [],
+    "texto": "270. Pondremos sentido común a la nefasta técnica legislativa de los últimos gobiernos, que han abusado del Real Decreto Ley, y de la voracidad normativa, derogando normas para simplificar las leyes y reglamentos."
+   },
+   {
+    "id": "vox-0365",
+    "partido": "vox",
+    "titular": "Suprimir la Dirección General de Derechos de los Animales",
+    "marca_actual": [],
+    "texto": "324. Suprimiremos la Dirección General de Derechos de los Animales, por ser un organismo que responde a intereses exclusivamente ideológicos y que trata de humanizar al animal, atentando simultáneamente contra la posición central del hombre en la naturaleza."
+   },
+   {
+    "id": "sumar-0028",
+    "partido": "sumar",
+    "titular": "Limitar los oligopolios y recuperar reguladores especializados de telecomunicaciones y energía",
+    "marca_actual": [],
+    "texto": "1. **Limitaremos el poder de los oligopolios, combatiremos la concentración excesiva y promover la competencia en los mercados con una regulación y supervisión adecuadas.** El abuso de poder de algunas grandes empresas perjudica a la democracia, al funcionamiento de la economía y a los intereses de la mayoría de la sociedad. Las ventajas tecnológicas, productivas, comerciales o financieras que reciben no se traducen muchas veces en menores precios para sus clientes (otras empresas y consumidores), sino en beneficios extraordinarios para ellas. Además, tienen, en la mayoría de los casos, una capacidad de influencia política que deteriora la democracia. Para evitarlo, son necesarias reglas claras e instituciones destinadas a asegurar el cumplimiento de las mismas. En este sentido, se revisarán la Ley de Defensa de la Competencia de 2007 y la de Ley de creación de la CNMC de 2013 para hacerlas más efectivas y con la firme voluntad de acabar con la impunidad de los abusos. Respecto a los organismos reguladores, se distinguirá entre una autoridad transversal de competencia, con funciones sobre todos los sectores además de una mayor capacidad sancionadora y autoridades reguladoras especializadas en mercados concretos. Todos sus miembros serán nombrados por el Congreso. Esto implica recuperar la Comisión Nacional de las Telecomunicaciones, la Comisión Nacional de la Energía y crear una Comisión Nacional de otros sectores con actividades en red. La especialización y capacitación técnica es fundamental para dotar al Estado de soberanía real sobre la regulación."
+   },
+   {
+    "id": "sumar-0204",
+    "partido": "sumar",
+    "titular": "Mantener una Vicepresidencia del Gobierno de Transición Ecológica",
+    "marca_actual": [],
+    "texto": "6. **Una transición ecológica coordinada políticamente**\n- **6.1. Mantenimiento de una Vicepresidencia del Gobierno de Transición Ecológica** para coordinar, con la necesaria autoridad ante el resto de los ministerios, y realizar una verdadera política transversal de lucha contra la emergencia climática. La Vicepresidencia de Transición Ecológica debe preservar las competencias directas en mitigación del cambio climático y adaptación a este."
+   },
+   {
+    "id": "sumar-0205",
+    "partido": "sumar",
+    "titular": "Crear una agencia y un observatorio de la transición ecológica justa",
+    "marca_actual": [],
+    "texto": "- **6.2. Creación de una agencia especial para la TEJ y de un observatorio del avance de la TEJ** que incluyan mecanismos de evaluación de políticas públicas y herramientas de devolución a la ciudadanía (2024). Dependerá de la presidencia del Gobierno y de la Conferencia de Presidentas y Presidentes. Tendrá seguimiento parlamentario y una comisaría al frente que disponga de recursos y competencias para marcar prioridades y objetivos en todas las áreas de gobierno. El observatorio deberá verificar avances, proporcionar información para consolidar o corregir tendencias y rendir cuentas sobre el avance de la TEJ."
+   },
+   {
+    "id": "sumar-0578",
+    "partido": "sumar",
+    "titular": "Valorar una ley de participación, revisar la ILP y actualizar la LOREG",
+    "marca_actual": [],
+    "texto": "1. **Democratización de las instituciones públicas: refuerzo de la cultura del diálogo.** Nuestras instituciones responden a un diseño democrático heredado del siglo pasado, de manera que hemos de adaptarlas a los requisitos del nuevo milenio. En este sentido, en primer lugar, valoraremos la oportunidad de impulsar algunas iniciativas normativas —como una ley de participación ciudadana, la revisión de la ILP, la actualización de la LOREG o la ampliación del número de diputados y diputadas para mejorar su capacidad de representación—, siempre contando con una comisión que valore sus contenidos y anclaje constitucional.\n Con todo, el centro de atención lo situaremos en la incorporación del diálogo en nuestras instituciones públicas. Abogamos por una democracia deliberativa, basada en la cultura del diálogo y que, a nivel institucional, implique acciones como la celebración de debates parlamentarios sobre retos a medio y largo plazo o la apertura de las instituciones a las propuestas de la ciudadanía."
+   },
+   {
+    "id": "erc-0018",
+    "partido": "erc",
+    "titular": "Crítica a la monarquía por sus privilegios y su falta de legitimidad democrática",
+    "marca_actual": [],
+    "texto": "La dinastia de Borbó és hereva de Felip V, el rei que va ocupar els territoris dels Països Catalans per dret de conquesta i va suprimir les seves llibertats i institucions. Felip VI, en el seu discurs del 3 d’octubre del 2017, es va mostrar hereu d’aquesta tradició autoritària legitimant la repressió violenta contra la ciutadania durant el referèndum de l’1 d’octubre.\n\nLa Constitució espanyola consagra els privilegis de la figura del cap d’estat establint una discriminació per raó de naixença en atorgar a una família l’exclusivitat d’ocupar la més alta institució de l’Estat, al marge que tingui o no la capacitat d’assumir aquesta responsabilitat. Un privilegi que, a més, és un precepte masclista, ja que posa l’home al davant de la dona. Pròximament, a més, el jurament previst de la princesa hereva Leonor al Congrés de Diputats, pretén perpetuar la institució monàrquica altre cop sense cap mena de legitimitat democràtica."
+   },
+   {
+    "id": "erc-0019",
+    "partido": "erc",
+    "titular": "Denuncia de la inviolabilidad del rey y de la falta de control",
+    "marca_actual": [],
+    "texto": "En la mateixa Constitució es declara que la persona del rei és inviolable i que no està subjecte a cap tipus de responsabilitat, de manera que s’avala la seva absoluta impunitat davant de qualsevol delicte que pugui cometre. La figura del rei i la institució monàrquica són, a més, intocables, un clar límit a la llibertat d’expressió. Així, cremar una foto del rei, fer una cançó ofensiva contra la seva figura o fer-ne sàtira en una revista d’humor desencadena una immediata i contundent resposta repressiva per part de l’Estat.\n\nAixí mateix, la monarquia està exempta de la plena transparència econòmica i del preceptiu control i fiscalització a qualsevol institució democràtica, de manera que no té cap tipus d’obligació de comparèixer davant del Congrés dels Diputats per retre comptes per la seva actuació, posant en entredit el mateix concepte de monarquia parlamentària."
+   },
+   {
+    "id": "erc-0020",
+    "partido": "erc",
+    "titular": "Coste de la monarquía: casi 8,5 millones de euros al año",
+    "marca_actual": [],
+    "texto": "El rei cobra gairebé 8’5 milions d’euros a l’any, la qual cosa significa que cobra més de 23.000 euros al dia, és a dir, cobra en un dia més que un mileurista en tot l’any i en cinc dies més que el mateix president del govern espanyol (90.010 euros anuals). El règim intenta confondre la ciutadania fent veure que aquesta despesa és per sostenir totes les responsabilitats del cap d’estat i tota la casa reial. Això no és cert, ja que s’incorporen altres partides pressupostàries a altres ministeris dedicades a sostenir l’activitat i les funcions del cap d’estat i al manteniment de la seva infraestructura. Sigui com sigui, entre l’assignació constitucional i altres possibles negocis opacs, la revista Forbes situa Joan Carles de Borbó com una de les més grans fortunes mundials, una fortuna que xifra en uns 2.000 milions d’euros. Durant la darrera legislatura, el Govern PSOE-UP han incrementat el salari del rei en més de mig milió d’euros."
+   },
+   {
+    "id": "erc-0021",
+    "partido": "erc",
+    "titular": "La monarquía como perpetuación de privilegios señoriales",
+    "marca_actual": [],
+    "texto": "Així, la monarquia acaba significant la perpetuació d’uns privilegis senyorials, hereus del sistema feudal, en què una classe social privilegiada manté extensos latifundis i títols nobiliaris en una Espanya que pateix la manca d’una reforma agrària, condemnant els treballadors jornalers del sud peninsular a la seva submissió, com bé denuncien els companys del Sindicato Andaluz de Trabajadores. Si bé és cert que avui dia els títols nobiliaris no comporten privilegis ni beneficis econòmics directament, aquesta distinció facilita l’accés a unes relacions econòmiques i socials i a un prestigi social que els permet tenir informació, influència i poder.\n\nEsquerra Republicana hem denunciat reiteradament aquest règim monàrquic i militar, estendard del nacionalisme uniformitzador espanyol, que perpetua una situació de privilegi, opacitat, discriminació i impunitat que no hauria de tenir cabuda en una societat democràtica. De fet, la mesa del Congrés dels Diputats ha rebutjat sistemàticament totes les preguntes i Comissions d’investigació que hem presentat per investigar els privilegis i draps bruts de la monarquia. Així mateix, la majoria parlamentària monàrquica ha rebutjat totes les propostes d’Esquerra Republicana tendents a la fiscalització de la monarquia i a la rebaixa del seu salari."
+   },
+   {
+    "id": "erc-0022",
+    "partido": "erc",
+    "titular": "Abolición de la monarquía y repúblicas en los Países Catalanes",
+    "marca_actual": [],
+    "texto": "En definitiva, Esquerra Republicana apostem per l’abolició de la monarquia i l’establiment de la República, en solidaritat amb totes les repúbliques ibèriques que es vulguin constituir lliurement. I evidentment, per la constitució de repúbliques a Catalunya, al País Valencià i a les Illes Balears, amb la construcció d'uns Països Catalans lliures i independents amb drets per a tothom.\n\nLa monarquia no és només, doncs, el paradigma del règim del 78, sinó que n’és l’essència. El règim del 78 és l’adaptació constitucionalitzada de la monarquia espanyola a un sistema de baixa qualitat democràtica sustentat per una oligarquia hereva del franquisme que ocupa els poders fàctics de l’Estat.\n\nUn Estat que ha demostrat estar disposat a tot, des de les clavegueres, fins la violència policial passant per la repressió activa i persistent contra la dissidència política i en especial l’independentisme.\n\nNo ens cansarem de defensar Catalunya i els Països Catalans davant d’aquest règim del 78 i dels seus privilegis, com no ens cansarem de reivindicar una resolució democràtica del conflicte polític que existeix entre Catalunya i l’Estat espanyol a través de l’exercici del dret a l’autodeterminació, a través de la democràcia, a través de les urnes."
+   },
+   {
+    "id": "erc-0029",
+    "partido": "erc",
+    "titular": "Avanzar hacia un sistema de repúblicas en la península Ibérica",
+    "marca_actual": [],
+    "texto": "Lluny de l’Espanya centralista, autoritària i uniformitzadora que se’ns ha volgut imposar, la República Catalana és també i sobretot una oportunitat de canvi perquè la resta de nacions de l’Estat, així com la societat espanyola progressista i republicana, posi en qüestió el règim monàrquic del 78 i avanci cap a la instauració d’un sistema de repúbliques a la península Ibèrica amb un model de fraternitat i respecte mutu que enforteixi les seves relacions entre si amb un nou model de cooperació entre iguals que respecti la sobirania de cadascuna.\n\nPer avançar cap aquest model, cal treballar:"
+   },
+   {
+    "id": "erc-0030",
+    "partido": "erc",
+    "titular": "La República Catalana como revulsivo para instaurar repúblicas ibéricas",
+    "marca_actual": [],
+    "texto": "- **La República Catalana com a oportunitat**. El republicanisme català ha estat l’únic moviment que ha estat capaç de posar en entredit les estructures del règim monàrquic. La consecució de la República Catalana pot esdevenir un revulsiu que ajudi a crear les circumstàncies favorables que posin en qüestió la monarquia i afavoreixin la instauració de repúbliques ibèriques."
+   },
+   {
+    "id": "erc-0031",
+    "partido": "erc",
+    "titular": "Desmontar el régimen del 78 y establecer una cooperación ibérica republicana",
+    "marca_actual": [],
+    "texto": "- **Desmuntar el règim del 78**. Posar en entredit el Règim del 78 és el pas previ per a la consecució de les repúbliques ibèriques. Un sistema republicà, que permeti establir un model de relació institucional i de cooperació d’abast ibèric en tots els àmbits que són d’interès comú, que responen a intensos lligams històrics i humans, i establint una col·laboració estable en matèria econòmica, social, cultural i territorial."
+   },
+   {
+    "id": "erc-0038",
+    "partido": "erc",
+    "titular": "Suprimir el Senado y, mientras tanto, mantener una coalición independentista",
+    "marca_actual": [],
+    "texto": "- Suprimir el Senat en tant que no compleix les funcions de cambra territorial, i mentrestant, configuració d’una coalició electoral al Senat d’Esquerres per la Independència, per continuar i ampliar el treball iniciat en la millora de les vides de la ciutadania i l’avenç cap al futur en llibertat per a Euskal Herria i els Països Catalans."
+   },
+   {
+    "id": "erc-0039",
+    "partido": "erc",
+    "titular": "Suprimir los ministerios cuyas competencias exclusivas recaen en las autonomías",
+    "marca_actual": [],
+    "texto": "- Suprimir els ministeris les competències exclusives dels quals recauen en les autonomies."
+   },
+   {
+    "id": "erc-0040",
+    "partido": "erc",
+    "titular": "Crear un mecanismo que fiscalice el cumplimiento gubernamental de leyes y mandatos parlamentarios",
+    "marca_actual": [],
+    "texto": "- Exigir al govern el compliment de les lleis i dels mandats parlamentaris, tot impulsant les mesures legals adients per crear un mecanisme que fiscalitzi el govern i l’obligui a obeir la voluntat popular i que hagi de ser responsable davant la justícia de l’incompliment de les lleis."
+   },
+   {
+    "id": "erc-0042",
+    "partido": "erc",
+    "titular": "Aprobar una ley orgánica de fiscalización parlamentaria y económica de la monarquía",
+    "marca_actual": [],
+    "texto": "- Aprovar una llei orgànica de fiscalització parlamentària i econòmica de la monarquia de les seves activitats i del compliment de les seves obligacions fiscals."
+   },
+   {
+    "id": "erc-0043",
+    "partido": "erc",
+    "titular": "Apoyar la convocatoria de un referéndum sobre monarquía o república",
+    "marca_actual": [],
+    "texto": "- Donar suport a la convocatòria d’un referèndum sobre monarquia o república."
+   },
+   {
+    "id": "erc-0044",
+    "partido": "erc",
+    "titular": "Derogar la monarquía, limitar sus privilegios y exigir transparencia del gasto",
+    "marca_actual": [],
+    "texto": "- Donar suport a totes les propostes encaminades a derogar la Monarquia, limitar els seus privilegis i impunitats, i exigir la total transparència del diner públic gastat en la Casa Reial, la Família Reial i la Família del Rei."
+   },
+   {
+    "id": "erc-0147",
+    "partido": "erc",
+    "titular": "Suprimir ministerios con competencias autonómicas, como Sanidad o Cultura y Deportes",
+    "marca_actual": [],
+    "texto": "- Suprimir els ministeris les competències exclusives dels quals recauen en les autonomies, com per exemple Sanitat o Cultura i Esports."
+   },
+   {
+    "id": "erc-0200",
+    "partido": "erc",
+    "titular": "Investigar los vínculos de la Casa Real con la exportación de armas",
+    "marca_actual": [],
+    "texto": "- Impulsar la recerca sobre les múltiples informacions que vinculen la Casa Reial de l'Estat espanyol amb l'exportació armamentística, especialment, aquella exportació relacionada amb països que vulneren els drets humans."
+   },
+   {
+    "id": "erc-0492",
+    "partido": "erc",
+    "titular": "Disolver el Ministerio de Deportes y transferir sus competencias y recursos",
+    "marca_actual": [],
+    "texto": "- Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears."
+   },
+   {
+    "id": "erc-0523",
+    "partido": "erc",
+    "titular": "Blindar el gasto social y reducir gasto superfluo, militar y de la casa real",
+    "marca_actual": [],
+    "texto": "L’any 2008 la primera resposta a la crisi va ser una resposta expansiva. En canvi, l’any 2010 les institucions europees van forçar un canvi de rumb propiciat per una diagnosi errònia que va provocar un cicle d’austeritat i retallades.\n\nEl nostre compromís és evitar els mateixos errors. Per aquest motiu, considerem imprescindible blindar la despesa i la inversió en educació, sanitat, seguretat social i acció social.\n\nQualsevol ruta de consolidació fiscal ha de passar per fer que els que més tenen, contribueixin més a la solidaritat comuna i per la reducció de despesa supèrflua, com pot ser la estructura administrativa de ministeris que tenen les competències transferides, l’elevat i injustificat cost de la diplomàcia de l’Estat, la despesa militar o la despesa associada a al casa real que es realitza pràcticament sense justificació, ni fiscalització.\n\nUn compromís que protegeixi Catalunya, garantint la inversió imprescindible per a la transició ecològica i la cohesió social.\n\nLa represa del pacte d’estabilitat torna en un moment clau per a la transformació econòmica cap a un model d’emissions zero, circular i sostenible. Les mateixes institucions Europees són conscients d’aquest moment i volen conjugar la consolidació pressupostària amb l’aposta inversora que representen els fons Next Generation."
+   },
+   {
+    "id": "erc-0970",
+    "partido": "erc",
+    "titular": "Reformar el Reglamento del Congreso para usar catalán, vasco, gallego y otras lenguas",
+    "marca_actual": [],
+    "texto": "- Modificar el Reglament del Congrés dels Diputats per tal que el català, el basc, el gallec, l’aragonès, l’asturlleonès, l’occità i les llengües de signes siguin llengües d’ús i de treball de la seva activitat."
+   },
+   {
+    "id": "junts-0065",
+    "partido": "junts",
+    "titular": "Eliminar las funciones judiciales del Tribunal de Cuentas",
+    "marca_actual": [],
+    "texto": "- Tribunal de Comptes. Junts ja va presentar la passada legislatura una proposició de llei per eliminar les funcions judicials d’aquest òrgan de caràcter administratiu, extern al poder judicial, les sentències del qual ni tan sols són susceptibles de recurs substantiu davant la justícia ordinària. La configuració i les funcions del Tribunal de Comptes són contraris als requisits bàsics del dret internacional i de la Unió Europea; concretament, suposen una vulneració de l’article 6 del Conveni Europeu de Drets Humans en la seva vessant d’accés a una jurisdicció independent. Cal tornar a posar la reforma del Tribunal de Comptes sobre la taula i, davant la previsible negativa, portar la posició de l’Estat espanyol davant dels organismes internacionals i europeus. Així mateix, cal continuar exigint que el Govern incorpori, en l'informe del Ministeri de Justícia sobre l'activitat judicial a l'Estat espanyol, que, anualment, tramet les dades sobre l'activitat judicial del Tribunal de Comptes al grup GRECO; per tal que les institucions europees tinguin coneixement de l’existència d’aquest òrgan i de la seva activitat."
+   },
+   {
+    "id": "junts-0070",
+    "partido": "junts",
+    "titular": "Reformar el Reglamento del Congreso para limitar el veto de la Mesa",
+    "marca_actual": [],
+    "texto": "- Mesa del Congrés dels Diputats . Aquest òrgan s’ha erigit, basant-se en una excessiva intervenció dels serveis lletrats i en un abandonament de funcions de la presidència de la cambra, com un òrgan que aplica preventivament judicis de constitucionalitat i que impedeix debats perfectament legítims (per exemple, els que estan relacionats amb l’autodeterminació, l’amnistia o la monarquia espanyola). Cal plantejar la reforma del reglament del Congrés per posar en evidència aquesta disfunció de la cambra, que limita els drets polítics dels diputats i de les diputades."
+   },
+   {
+    "id": "junts-0692",
+    "partido": "junts",
+    "titular": "Informar al GRECO de la actividad judicial del Tribunal de Cuentas",
+    "marca_actual": [],
+    "texto": "- Tribunal de Comptes. Requerir que el Govern incorpori a l'informe del Ministeri de Justícia sobre l'activitat judicial a l'Estat espanyol que, anualment, tramet al grup GRECO, les dades sobre l'activitat judicial del Tribunal de Comptes. D'aquesta manera, les institucions europees podran tenir coneixement de l’existència d'un òrgan que exerceix una activitat plenament judicial sense formar part del Poder Judicial, sense ni tan sols estar format per juristes i, el que és més greu, sense possibilitat de recurs substantiu davant un veritable òrgan judicial, en clara vulneració de l’article 6 del Conveni Europeu de Drets Humans en la seva vessant d’accés a una jurisdicció independent."
+   },
+   {
+    "id": "junts-0762",
+    "partido": "junts",
+    "titular": "Permitir las lenguas oficiales distintas del castellano en plenos y comisiones del Congreso",
+    "marca_actual": [],
+    "texto": "- Modificar el reglament intern del Congrés per permetre l'ús de les llengües oficials diferents del castellà en les sessions plenàries i a les comissions."
+   },
+   {
+    "id": "pnv-0062",
+    "partido": "pnv",
+    "titular": "Suprimir todos los aforamientos y la inviolabilidad del Rey en actos no institucionales",
+    "marca_actual": [],
+    "texto": "- **Supresión de los aforamientos y de la inviolabilidad del Rey.** En cuanto a la eliminación de aforamientos, y en línea con la mayoría de los países de nuestro entorno, entendemos que deberían ser eliminados en su totalidad, tanto respecto a cargos públicos como al resto de servidores públicos, volviendo a insistir, como en la pasada legislatura, en la eliminación de la inviolabilidad del Rey en actos no institucionales."
+   },
+   {
+    "id": "bng-0121",
+    "partido": "bng",
+    "titular": "Suprimir la administración periférica del Estado y ministerios con competencias transferidas",
+    "marca_actual": [],
+    "texto": "- Reestruturación administrativa e adelgazamento do aparello do Estado. Supresión da administración periférica do Estado e tamén dos departamentos ministeriais con competencias transferidas."
+   },
+   {
+    "id": "ecp-0247",
+    "partido": "ecp",
+    "titular": "Mantener una Vicepresidencia del Gobierno de transición ecológica",
+    "marca_actual": [],
+    "texto": "- Manteniment d’una Vicepresidència del Govern de transició ecològica per a coordinar, amb la necessària autoritat davant de la resta de ministeris, per realitzar una veritable política transversal de lluita contra l’emergència climàtica."
+   },
+   {
+    "id": "ecp-0798",
+    "partido": "ecp",
+    "titular": "Reforzar los órganos de coordinación científica y unir ciencia y universidades en un ministerio",
+    "marca_actual": [],
+    "texto": "Per tot això s’ha de donar major pes polític i competències als òrgans de coordinació existents, com són el Consell Assessor de Ciència i Tecnologia, el Consell Estatal de Ciència i Tecnologia i la Comissió Interministerial de Ciència i Tecnologia. En la mateixa línia, les competències de ciència i universitats estaran en un sol Ministeri."
+   },
+   {
+    "id": "ecp-1161",
+    "partido": "ecp",
+    "titular": "Avanzar hacia una república federal plurinacional y un nuevo pacto territorial",
+    "marca_actual": [],
+    "texto": "En Comú Podem defensa avançar cap a la construcció d’una Espanya plurinacional, que es reconeix a si mateixa i creu en la seva diversitat com a part de la seva fortalesa. L’acord del moviment ciutadà Sumar amb més de 15 formacions polítiques de tot l’Estat expressa aquesta voluntat de construir un projecte compartit respectant les diferents realitats territorials i els seus projectes polítics. Així és un orgull poder compartir espai polític amb formacions com Compromís, Més o la CHA.\n\nEl nostre horitzó polític és una República federal plurinacional, i l’ideari dels Comuns i de Podem, referendats en les seves assemblees nacionals i ciutadanes sempre han reconegut el dret de Catalunya a poder fer un referèndum per poder decidir el seu futur polític i la seva relació amb Espanya.\n\nAvui, en ple segle XXI, és evident que Espanya necessita un nou pacte territorial. I en el cas de Catalunya és encara més evident després de la sentència del Tribunal Constitucional sobre l’Estatut de Catalunya. Avui Catalunya és l’únic territori on la seva ciutadania va votar un text en referèndum que després va ser retallat pel Tribunal Constitucional. És evident que totes les tensions viscudes entre Catalunya i l’Estat aquests darrers 10 anys emanen d’aquella sentència i d’aquest conflicte que encara no ha estat superat del tot."
+   },
+   {
+    "id": "ecp-1180",
+    "partido": "ecp",
+    "titular": "Limitar el aforamiento de diputados y senadores a su actuación representativa",
+    "marca_actual": [],
+    "texto": "- **Reforma del règim d’aforament** de persones diputades i senadores, limitant-lo a qüestions relacionades amb les actuacions en els òrgans de representació política i eliminant-lo per als delictes relacionats amb l’activitat pública o privada."
+   },
+   {
+    "id": "ecp-1188",
+    "partido": "ecp",
+    "titular": "Limitar los mandatos a dos en las Cortes y tres en el Gobierno",
+    "marca_actual": [],
+    "texto": "- **Limitar els mandats a dos** en el cas de les Corts Generals i a tres en el cas del Govern."
+   },
+   {
+    "id": "ecp-1190",
+    "partido": "ecp",
+    "titular": "Fijar el sueldo máximo de los cargos públicos en tres veces el SMI",
+    "marca_actual": [],
+    "texto": "- **Establir un sou màxim per a tot càrrec públic** en funció de la responsabilitat, que no serà mai més de tres vegades el sou mínim interprofessional. Impedir la duplicació de sous i l’acumulació de dietes o d’indemnitzacions."
+   },
+   {
+    "id": "ecp-1236",
+    "partido": "ecp",
+    "titular": "Abrir y democratizar el Congreso y el Senado y reforzar su control",
+    "marca_actual": [],
+    "texto": "El Parlament funciona actualment amb una lògica delegativa. No només interactua poc amb la ciutadania i la pluralitat d’opinions de la nostra societat sinó que es mostra tancat envers qualsevol iniciativa ciutadana. Contràriament a això, defensem una obertura i una democratització tant del Congrés com del Senat, que s’hauria de convertir en una veritable cambra de representació territorial.\n\nEntenem, al mateix temps, que cal reforçar les funcions de les cambres legislatives per tal que, de forma efectiva, puguin exercir les funcions de control de l’acció de govern i donar veu a la pluralitat de visions polítiques que componen la nostra societat. Per això proposem les següents mesures:"
+   },
+   {
+    "id": "ecp-1237",
+    "partido": "ecp",
+    "titular": "Permitir la participación de ciudadanía y organizaciones sociales en la actividad parlamentaria",
+    "marca_actual": [],
+    "texto": "- Permetre i promoure la participació de la ciutadania i les organitzacions socials en l’activitat parlamentària a través de mesures innovadores: proposta i defensa de mesures per part d’organitzacions socials, intervenció en sessions de debat o plens monogràfics, audiències públiques, processos de deliberació ciutadana paral·lels a l’acció parlamentària, ús de mecanismes de participació electrònica, i altres."
+   },
+   {
+    "id": "ecp-1238",
+    "partido": "ecp",
+    "titular": "Convertir el Senado en una verdadera cámara de representación territorial",
+    "marca_actual": [],
+    "texto": "- Convertir el Senat en una veritable cambra de representació territorial que tingui capacitat per incidir en l’aprovació i la implementació de les polítiques públiques."
+   },
+   {
+    "id": "ecp-1239",
+    "partido": "ecp",
+    "titular": "Reforzar el control parlamentario del Gobierno y las comisiones de investigación",
+    "marca_actual": [],
+    "texto": "- Reforçar les funcions de control de l’acció de govern per part del Congrés i del Senat, així com les comissions d’investigació."
+   },
+   {
+    "id": "ecp-1240",
+    "partido": "ecp",
+    "titular": "Hacer obligatorio el debate parlamentario antes de ciertas decisiones",
+    "marca_actual": [],
+    "texto": "- Introduir l’obligatorietat del debat parlamentari abans de la presa de certes decisions."
+   },
+   {
+    "id": "ecp-1245",
+    "partido": "ecp",
+    "titular": "Diagnóstico: Congreso y Gobierno, ciegos al género y a la participación femenina",
+    "marca_actual": [],
+    "texto": "El funcionament del Congrés i el Govern s’ha mostrat històricament impermeable a la participació de les dones i als canvis positius per a tothom que haurien pogut provocar. La cultura política i organitzativa en aquests òrgans segueix estant profundament esbiaixada i aquests espais són cecs al gènere: no tenen en compte una multiplicitat d’elements que dificulten la plena participació de les dones ni les diferents experiències d’unes i altres a l’hora de funcionar. Per aquesta raó proposem:"
+   },
+   {
+    "id": "ecp-1246",
+    "partido": "ecp",
+    "titular": "Realizar una auditoría de impacto de género del Congreso y el Gobierno",
+    "marca_actual": [],
+    "texto": "- Realitzar una auditoria de l’impacte de gènere del Congrés i les diverses organitzacions del govern, per conèixer si l’activitat parlamentària i de govern es realitza sense desigualtats ni exclusions de les dones."
+   },
+   {
+    "id": "ecp-1247",
+    "partido": "ecp",
+    "titular": "Garantizar permisos de maternidad y paternidad a diputados, con mecanismo de sustitución",
+    "marca_actual": [],
+    "texto": "- Garantir el permís de maternitat i de paternitat a les diputades i els diputats, que inclogui un mecanisme de substitució de les persones afectades."
+   },
+   {
+    "id": "ecp-1262",
+    "partido": "ecp",
+    "titular": "Usar herramientas de democracia digital en la actividad parlamentaria propia",
+    "marca_actual": [],
+    "texto": "- Utilitzar mecanismes de democràcia digital per fer participar la ciutadania en la nostra activitat parlamentària. Utilitzar eines com AgoraVoting (democràcia directa) o DemocracyOS (democràcia deliberativa) per fer participar la ciutadania en els debats, les votacions o la presentació d’iniciatives parlamentàries."
+   },
+   {
+    "id": "compromis-0046",
+    "partido": "compromis",
+    "titular": "Limitar el aforamiento parlamentario y exigir rendición de cuentas anual a los ministros",
+    "marca_actual": [],
+    "texto": "10. Rendició de comptes anual dels titulars de totes les carteres ministerials, de la Intervenció General i de les institucions públiques davant el Congrés. Reducció de l’aforament parlamentari a qüestions vinculades exclusivament al periode i tasca parlamentària, perquè no supose un impediment per a l’acció de la justícia."
+   },
+   {
+    "id": "compromis-0048",
+    "partido": "compromis",
+    "titular": "Suprimir el Senado y crear un órgano de coordinación interterritorial",
+    "marca_actual": [],
+    "texto": "12. Supressió del Senat i delegació de les seues funcions de representació territorial en una órgan de coordinació interterritorial estable amb menys recursos i duplicitats amb el Congrés."
+   },
+   {
+    "id": "eif-0010",
+    "partido": "eif",
+    "titular": "Votar a favor de la lucha contra la corrupción y las comisiones de investigación",
+    "marca_actual": [],
+    "texto": "3. Els candidats es comprometen a votar a favor de qualsevol projecte que impliqui la dignificació i la democratització de la vida pública i la lluita contra la corrupció. Votarà a favor de la creació de comissions d’investigació i de les compareixences d’alts càrrecs en tots els casos en els quals ho sol.licitin. almenys, dos grups polítics dels que formen part d’aquest acord."
+   },
+   {
+    "id": "eif-0084",
+    "partido": "eif",
+    "titular": "Crear una comisión del Senado sobre la insularidad de Baleares y Canarias",
+    "marca_actual": [],
+    "texto": "- Impulsarem una Comissió específica al Senat sobre la insularitat de les Illes Balears i les Illes Canàries"
+   },
+   {
+    "id": "eif-0095",
+    "partido": "eif",
+    "titular": "Reformar el Senado como cámara de representación territorial",
+    "marca_actual": [],
+    "texto": "- REFORMA DEL SENAT: l'esforç conjunt, la cooperació i la participació mútua en les decisions de cada entitat són objectius l'abast dels quals seria més fàcil si Espanya comptés amb una autèntica cambra de representació autonòmica. La reforma del Senat ha de convertir-lo en una autèntica cambra de representació territorial."
+   },
+   {
+    "id": "eif-0097",
+    "partido": "eif",
+    "titular": "Reformar la Constitución para que Formentera elija un senador propio",
+    "marca_actual": [],
+    "texto": "- Modificar l’article 69.3 de la Constitució espanyola per possibilitar a l’illa de Formentera l’elecció d’un senador propi."
+   }
+  ]
+ },
+ {
+  "eje": "eje-selecciones-2023",
+  "pregunta": "¿Qué hacer con las selecciones deportivas autonómicas?",
+  "posiciones": [
+   {
+    "id": "reconocer",
+    "nombre": "Permitir que compitan oficialmente en el ámbito internacional",
+    "apoyos": [
+     {
+      "id": "ecp-0856",
+      "cita": "Promoure el reconeixement de les seleccions catalanes"
+     },
+     {
+      "id": "junts-0741",
+      "cita": "la participació oficial internacional de les seleccions i dels esportistes catalans"
+     },
+     {
+      "id": "pnv-0028",
+      "cita": "todos los pasos necesarios para que la presencia internacional de Euskadi en el deporte sea realidad"
+     },
+     {
+      "id": "erc-0488",
+      "cita": "Lluitar pel reconeixement de les seleccions esportives catalanes a nivell internacional"
+     },
+     {
+      "id": "bng-0300",
+      "cita": "Garantir a participación das seleccións galegas con pleno dereito"
+     }
+    ]
+   },
+   {
+    "id": "impedir",
+    "nombre": "Suprimir esa posibilidad de la Ley del Deporte",
+    "apoyos": [
+     {
+      "id": "upn-0065",
+      "cita": "Derogación del apartado de participación en competiciones internacionales de selecciones autonómicas recogida en la Ley del Deporte"
+     }
+    ]
+   }
+  ],
+  "n": 37,
+  "palabras": 3611,
+  "candidatos": [
+   {
+    "id": "pp-0380",
+    "partido": "pp",
+    "titular": "Equilibrio entre el deporte de élite y el deporte de base",
+    "marca_actual": [],
+    "texto": "También el deporte se ha configurado en las últimas décadas como un elemento clave de la identidad global de nuestro país. Pero el peso de los grandes eventos, las selecciones absolutas y los clubs líderes no deben hacernos perder de vista la dimensión social del deporte, que comienza por la base. Debemos encontrar un equilibrio entre ambos enfoques y hacerlos complementarios."
+   },
+   {
+    "id": "psoe-1253",
+    "partido": "psoe",
+    "titular": "El deporte como derecho esencial y balance de la nueva Ley del Deporte",
+    "marca_actual": [],
+    "texto": "El deporte se ha convertido en España en los últimos años en un motor de transformación social, de promoción de la salud física y mental, así como en una palanca para la construcción de un modelo de sociedad más sostenible. Los y las socialistas entendemos el deporte y la actividad física como un derecho esencial de toda la ciudadanía y así lo hemos explicitado con la nueva Ley del Deporte, aprobada en diciembre de 2022 después de 32 años de vigencia de la anterior.\n\nLos y las socialistas concebimos un modelo de sociedad sostenible, y éste sólo es viable a través de una ciudadanía activa que incorpore en su agenda vital la práctica deportiva como una actividad esencial.\n\nDurante esta legislatura, el deporte ha reforzado su posición como una parte importante de la vida cotidiana de las personas, demostrando su utilidad durante la gestión y la recuperación de los efectos de la pandemia.\n\nLas políticas socialistas en esta legislatura han expandido la transversalidad del deporte a través del impulso del turismo deportivo y de la internacionalización del deporte español, así como el impulso a la Liga Profesional de Fútbol femenino. El deporte, en definitiva, es un sector que, a través de la constante innovación, constituye un gran yacimiento de empleo, especialmente joven, y un vector de continuo crecimiento económico."
+   },
+   {
+    "id": "psoe-1255",
+    "partido": "psoe",
+    "titular": "Desarrollar reglamentariamente la nueva Ley del Deporte",
+    "marca_actual": [],
+    "texto": "- Desarrollaremos reglamentariamente la nueva Ley del Deporte, con el objetivo de afianzar los principios rectores a partir de los cuales se ha aprobado esta normativa, poniendo el foco en el acceso de las mujeres a la práctica deportiva, la presencia de las mismas en puestos de gestión, el fomento del deporte practicado por personas con discapacidad, y la consecución de entornos seguros en el deporte libres de violencia, racismo, xenofobia e intolerancia."
+   },
+   {
+    "id": "psoe-1257",
+    "partido": "psoe",
+    "titular": "Liderar una estrategia contra la violencia, el odio y el racismo en el deporte",
+    "marca_actual": [],
+    "texto": "- Lideraremos, junto a las federaciones deportivas, ligas y otras instituciones del deporte, una estrategia conjunta para la erradicación de la violencia, el odio, el racismo y la xenofobia en el deporte."
+   },
+   {
+    "id": "psoe-1259",
+    "partido": "psoe",
+    "titular": "Consolidar la digitalización del deporte español con las federaciones",
+    "marca_actual": [],
+    "texto": "- Lideraremos la consolidación del modelo de digitalización del deporte español a través de las federaciones deportivas, así como de otros agentes públicos o privados del sector deportivo."
+   },
+   {
+    "id": "psoe-1262",
+    "partido": "psoe",
+    "titular": "Impulsar la igualdad de hombres y mujeres en el deporte",
+    "marca_actual": [],
+    "texto": "- Desarrollaremos iniciativas sustentadas en la nueva Ley del Deporte que contribuyan a alcanzar la igualdad real y efectiva de hombres y mujeres en el deporte."
+   },
+   {
+    "id": "psoe-1264",
+    "partido": "psoe",
+    "titular": "Integrar los deportes de personas con discapacidad en las federaciones deportivas",
+    "marca_actual": [],
+    "texto": "- Impulsaremos la integración de las Federaciones de deportes practicados por personas con discapacidad en las federaciones deportivas, así como ella promoción d deporte inclusivo como elemento integrador."
+   },
+   {
+    "id": "psoe-1268",
+    "partido": "psoe",
+    "titular": "Poner en marcha el primer Plan Estratégico del Deporte Español",
+    "marca_actual": [],
+    "texto": "- Pondremos en marcha del primer Plan Estratégico del Deporte Español, enmarcado en la nueva Ley del Deporte."
+   },
+   {
+    "id": "sumar-0881",
+    "partido": "sumar",
+    "titular": "Garantizar la salud y el bienestar a través del deporte y su prescripción médica",
+    "marca_actual": [],
+    "texto": "1. **Garantizaremos la salud, la calidad de vida y el bienestar a través del deporte.**\n - El deporte es, y debe ser, sinónimo de salud y de bienestar personal y social. Por ello hay que promover «ecosistemas saludables» que favorezcan el trabajo multidisciplinar y ofrezcan calidad, seguridad y control para las personas practicantes, garantizando la profesionalidad de las personas que trabajen en el sector.\n - Es fundamental realizar campañas en los medios de comunicación públicos y privados, y en redes sociales, de promoción de hábitos de vida sana, combatir el sedentarismo, luchar contra la obesidad infantil y juvenil e impulsar la vida activa. También son importantes las campañas de información y prevención del consumo de fármacos y sustancias de especial peligrosidad, sin prescripción médica ni control sanitario, en gimnasios y centros deportivos, así como en clubes y federaciones deportivas.\n - Asimismo, deberíamos incrementar la incorporación de «espacios de salud» (con equipamientos de ejercitación física) en los entornos deportivos al aire libre en parques y espacios lúdicos, jardines y áreas periurbanas.\n - La prescripción médica de la práctica deportiva y del ejercicio físico saludable en el sistema sanitario podría incorporar a profesionales de las ciencias del deporte en los centros de salud.\n - Garantizaremos que los Centros Deportivos cuenten con programas médicos y servicio de fisioterapia deportiva para que se adapte la práctica deportiva a las posibles patologías, y se mejoren las lesiones o traumatismos de los deportistas, evitando así dolencias que les impidan la práctica del ejercicio físico.\n - Promoveremos cursos de formación y el diseño de protocolos en federaciones, clubes deportivos y en servicios municipales de deporte dirigidos a luchar contra los abusos y la violencia sexual en el deporte, y garanticen la protección de menores.\n - Hay que buscar fórmulas para fijar precios reducidos de los servicios deportivos en gimnasios e instalaciones deportivas para personas mayores y en situación de vulnerabilidad.\n - Garantizar la salud, la calidad de vida y el bienestar es también conservar a través del deporte el medio ambiente que nos rodea.\n - Estableceremos un programa marco de financiación para la receta deportiva o prescripción de ejercicio físico en los centros de salud."
+   },
+   {
+    "id": "sumar-0882",
+    "partido": "sumar",
+    "titular": "Nuevo modelo deportivo inclusivo contra la violencia, el racismo y la xenofobia",
+    "marca_actual": [],
+    "texto": "2. **Apuesta por un nuevo modelo deportivo inclusivo, transversal y vertebrador y contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte.** Debemos tener la ambición de apostar por un nuevo marco deportivo. En esta dirección, se ha de aplicar el concepto de «inclusión social» como elemento transversal y vertebrador de una sociedad cohesionada, también a través del deporte, implicando para ello a todas las instituciones y entidades que trabajen en este ámbito (por ejemplo, el tercer sector: asociaciones de mujeres, inmigrantes, personas desempleadas, cooperación al desarrollo, personas con discapacidad, centros penitenciarios, entre otros) y desarrollar acciones dirigidas a promocionar el deporte entre las personas en situación de vulnerabilidad; en especial, entre personas con discapacidad. Conviene sumar a ello la realización de campañas de promoción y cursos de formación en federaciones deportivas dirigidas a promover valores inclusivos en el deporte. También deben llevarse a cabo campañas de prevención del racismo y la xenofobia en el deporte, y revisar la Ley 19/2007, de 11 de julio, contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte en esta misma dirección. Finalmente, se debe cuidar el aspecto internacional del deporte apoyando al máximo políticas que contribuyan a nuestros éxitos deportivos y aprovechar estos éxitos para fomentar la cooperación internacional."
+   },
+   {
+    "id": "sumar-0883",
+    "partido": "sumar",
+    "titular": "Promover el deporte intergeneracional y crear un «cheque deporte» anual para jóvenes",
+    "marca_actual": [],
+    "texto": "3. **Promoción del deporte en la comunidad y en el ámbito personal, la práctica intergeneracional y la vida activa.** Es necesario:\n - Promover la creación de ludotecas en las instalaciones deportivas multidisciplinares, bien de nueva construcción bien aprovechando sinergias de equipamientos públicos cercanos (polideportivos, colegios, bibliotecas, centros culturales…) para crear una red de actividades dirigidas al bienestar y la salud.\n - Construir espacios lúdicos infantiles en las proximidades de los espacios, instalaciones y equipamientos deportivos al aire libre, contribuyendo con ello a la conciliación del disfrute del tiempo libre activo en grupo y en familia.\n - Apoyar programas de escuelas deportivas intergeneracionales para desarrollar los lazos sociales entre personas de diferentes edades.\n - Realizar campañas de promoción del deporte en común en los servicios deportivos municipales, los centros deportivos privados y las actividades de clubes y federaciones deportivas.\n - Fortalecer la oferta de programas deportivos municipales dirigidos a personas mayores para mejorar su salud, bienestar y autoestima, además de las relaciones sociales.\n - Promover actividades deportivas nocturnas dirigidas a población joven, con eventos deportivos novedosos que resulten en un ocio saludable. Prevención del abuso de pantallas y del juego entre adolescentes y jóvenes.\n - Crear un «cheque deporte» anual para niños, niñas y jóvenes a emplear en la contratación de servicios deportivos."
+   },
+   {
+    "id": "sumar-0884",
+    "partido": "sumar",
+    "titular": "Ampliar la oferta deportiva pública para el estudiantado en todas las etapas",
+    "marca_actual": [],
+    "texto": "4. **Un modelo deportivo para niños, niñas y jóvenes.** Resulta necesario proponer un modelo deportivo en edad escolar que incremente los niveles de participación de los niños y niñas y jóvenes. El deporte en edades escolares no puede depender exclusivamente de las propuestas que se organizan desde las federaciones deportivas. Desde las Administraciones públicas hay que ofrecer una oferta deportiva que movilice al estudiantado en las etapas de infantil, primaria, secundaria y universitaria.\n El talento deportivo de los niños, niñas y jóvenes no puede ser la única condición para la práctica deportiva. Se trata de promover el deporte y la actividad física para todos y todas, donde la diversión y la educación a través del movimiento faciliten la adherencia durante toda la vida a unos hábitos saludables y a una práctica deportiva continuada. Resulta especialmente importante atender a la transición desde la infancia hacia la adolescencia, ya que en ese momento se produce mayoritariamente el abandono de la práctica deportiva. Especialmente preocupante es la situación del deporte universitario para el que habrá que crear una mesa de trabajo con todas las partes implicadas."
+   },
+   {
+    "id": "sumar-0885",
+    "partido": "sumar",
+    "titular": "Lograr la igualdad de género efectiva en el deporte",
+    "marca_actual": [],
+    "texto": "5. **Lograr la igualdad de género efectiva en el deporte.** Para lograrlo debemos:\n - Garantizar la presencia del deporte femenino en la carta de servicios de la radio y televisión públicas y el adecuado tratamiento informativo (sin estereotipos de género) en los medios de comunicación.\n - Promover la presencia de mujeres en los cargos federativos y ámbitos técnicos del deporte reglado.\n - Aumentar y garantizar el derecho de constitución de ligas profesionales y convenios colectivos profesionales en el deporte femenino.\n - Promover medidas de ayuda a la conciliación de las mujeres deportistas profesionales y a otros niveles.\n - Desarrollar programas de formación en prevención de acoso y abusos sexuales en clubes y federaciones deportivas.\n - Promover la implantación de planes de igualdad en el seno de todas las federaciones deportivas.\n - Modificar el Real Decreto 1006/1985 de 26 de junio, por el que se regula la relación laboral especial de los deportistas profesionales, para adaptarla a los tiempos presentes y que las mujeres puedan mejorar su relación laboral en el mundo del deporte.\n - Crear campañas de difusión y programas específicos para potenciar la práctica del deporte femenino en edad escolar y prevenir el abandono anticipado por parte de las niñas y adolescentes.\n - Asegurar que el deporte masculino y el femenino tengan los mismos derechos, también en aspectos como la cesión de espacios y horarios de las instalaciones deportivas. Así como aplicar medidas de acción positiva, como podría ser la reducción en el precio de la inscripción de equipos femeninos en las competiciones municipales o regionales."
+   },
+   {
+    "id": "sumar-0886",
+    "partido": "sumar",
+    "titular": "Garantizar tres horas semanales de educación física en la enseñanza obligatoria",
+    "marca_actual": [],
+    "texto": "6. **Hacer de la educación física y el deporte una política de transformación social.**\n - Garantizar un mínimo de tres horas semanales de educación física en la enseñanza educativa obligatoria para generar hábitos de vida contra el sedentarismo, la obesidad y el sobrepeso en niños, niñas y jóvenes.\n - Diversificar los equipamientos deportivos en los centros educativos, con una oferta variada de actividades físicas y deportivas.\n - Promover el uso abierto de tardes y fines de semana de las instalaciones deportivas en los centros de enseñanza obligatoria y universitaria a través de la colaboración con los ayuntamientos, los clubes, las federaciones deportivas y el tercer sector.\n - Promocionar programas para favorecer específicamente la preparación de deportistas de élite, compatibilizando la actividad dentro de la Universidad.\n - Implementar experiencias de programas de conciliación y mentoría de estudios en centros educativos y universitarios entre jóvenes deportistas de alto rendimiento.\n - Incorporar la práctica deportiva como actividad docente complementaria, y promover la creación de becas de estudio para deportistas de alto rendimiento dotando de mayor peso e importancia al deporte en el ámbito universitario y haciendo compatible el talento deportivo con el talento académico, así como avanzar en la transformación de los Centros de Tecnificación y de Alto Rendimiento como lugares integrales de formación.\n - Revisar y ordenar los planes de estudio de los grados de ciencias de la actividad física y deporte con el propósito de adaptarlos a las nuevas realidades del deporte, a las demandas sociales y a los estilos de vida de la sociedad actual."
+   },
+   {
+    "id": "sumar-0889",
+    "partido": "sumar",
+    "titular": "Apoyar la modernización, digitalización y transparencia de federaciones y clubes deportivos",
+    "marca_actual": [],
+    "texto": "9. **Apoyo y acompañamiento la puesta al día de federaciones y clubes deportivos.** Es necesario dotar de los medios necesarios para la modernización de las federaciones y los clubes deportivos en nuestro país, con el propósito de convertirlas en entidades más eficientes y solventes. Se deben diseñar herramientas de asistencia técnica a clubes y federaciones deportivas para la búsqueda de financiación del deporte reglado y de competición, respaldar el fortalecimiento y la democratización de sus organizaciones, así como favorecer la captación de fondos adicionales.\n Hay que potenciar la digitalización de los procedimientos administrativos y del funcionamiento interno; implantar un código de buen gobierno y una página de transparencia en todas las federaciones deportivas, en tanto son entidades privadas con competencias públicas delegadas."
+   },
+   {
+    "id": "sumar-0892",
+    "partido": "sumar",
+    "titular": "Crear un Observatorio Nacional del Deporte y promover la investigación deportiva",
+    "marca_actual": [],
+    "texto": "12. **Apuesta por la investigación, la formación y el desarrollo normativo ante una sociedad cambiante.** Será necesario:\n - Crear un Observatorio Nacional del Deporte, dirigido a la realización estable de investigación relacionada con la realidad deportiva, que proporcione datos periódicos a las Administraciones públicas, contribuyendo con ello a mejorar la política deportiva.\n - Promover la innovación legislativa en torno a ámbitos de prioridad política en materia deportiva, tales como la regulación de nuevas disciplinas deportivas, mecenazgo y patrocinio deportivo, regulación deportiva en la Administración local, educación física, nuevos espacios deportivos, deporte universitario, protección de menores deportistas, uso de la tecnología en el ámbito del deporte, entre otras.\n - Promover la formación especializada en nuevos ámbitos del deporte, a través de las universidades, los centros de formación profesional y las federaciones deportivas, tales como el deporte adaptado; la intervención social; la perspectiva de género en el deporte; la I+D+I; el deporte para todos y todas; el deporte de alto nivel; la búsqueda de financiación y patrocinio; la digitalización; la planificación y organización deportivas; la sostenibilidad, por ejemplo.\n - Abordar la investigación de temas de importancia estratégica, no ya solo para el sistema deportivo, sino también para el interés general, como la incidencia del deporte en la salud y el bienestar; hábitos y comportamientos sociales en torno al deporte; impacto económico del deporte; tecnología y materiales; perspectiva de género en el deporte y deporte adaptado, entre otros.\n - Potenciar el trabajo que desarrollan las instituciones científicas y académicas, dar a conocer sus resultados de investigación y apostar por el trabajo multidisciplinar para obtener resultados que puedan tener un impacto real en el sistema deportivo español."
+   },
+   {
+    "id": "erc-0478",
+    "partido": "erc",
+    "titular": "Crítica al uso estatal del deporte y al veto a las selecciones catalanas",
+    "marca_actual": [],
+    "texto": "L’esport i l’activitat física és una competència exclusiva de les comunitats autònomes. Malgrat això, l’Estat sempre ha instrumentalitzat la projecció de l’esport per a imposar la seva visió del nacionalisme espanyol, coaccionat les federacions i esportistes a participar en les seleccions espanyoles en detriment d’altres, especialment basques i catalanes, o boicotejant directament els intents de les seleccions catalanes a ser reconegudes internacionalment. Una espanyolització que també s’aplica a competicions i esdeveniments esportius de projecció internacional.\n\nA Catalunya, la política esportiva la decideix i l’executa el Govern de la Generalitat d’acord amb el que estableix l’article 134 de l’EAC i en els darrers anys, la nostra acció de govern ha posat l’esport en valor, liderant la transformació cap al país esportiu que volem, amb igualtat d’oportunitats de pràctica per a tothom, reforçant el protagonisme de l’esport femení i donant suport a tots els agents del sistema esportiu."
+   },
+   {
+    "id": "erc-0488",
+    "partido": "erc",
+    "titular": "Luchar por el reconocimiento internacional de las selecciones deportivas catalanas",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- Lluitar pel reconeixement de les seleccions esportives catalanes a nivell internacional."
+   },
+   {
+    "id": "erc-0489",
+    "partido": "erc",
+    "titular": "Libertad de elección ante las convocatorias de selecciones deportivas estatales",
+    "marca_actual": [],
+    "texto": "- Llibertat d’elecció pel que fa convocatòries de seleccions esportives estatals."
+   },
+   {
+    "id": "erc-0492",
+    "partido": "erc",
+    "titular": "Disolver el Ministerio de Deportes y transferir sus competencias y recursos",
+    "marca_actual": [],
+    "texto": "- Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears."
+   },
+   {
+    "id": "erc-0493",
+    "partido": "erc",
+    "titular": "Defender las competencias deportivas exclusivas de los gobiernos autonómicos",
+    "marca_actual": [],
+    "texto": "- Defensar les competències pròpies i exclusives de la Generalitat de Catalunya, Generalitat Valenciana i el Govern de les Illes Balears."
+   },
+   {
+    "id": "junts-0047",
+    "partido": "junts",
+    "titular": "Impedimentos al reconocimiento internacional de las selecciones deportivas catalanas",
+    "marca_actual": [],
+    "texto": "- Esport. Impediments per al reconeixement de les seleccions esportives catalanes i el veto a participar en competicions esportives internacionals."
+   },
+   {
+    "id": "junts-0738",
+    "partido": "junts",
+    "titular": "Balance: Cataluña como potencia deportiva y trato preferente al deporte base",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "Catalunya és una potència esportiva que, si fos un estat independent, podria excel·lir en alguns esports i competir a un bon nivell en altres. Dins de l’Estat espanyol ha estat, històricament, la comunitat amb més llicències en l’esport federat i amb més practicants en l’esport recreatiu (més orientat a l’activitat física i al lleure). L’esport representa més del 2 % del PIB català. Per tant, és una activitat d’èxit en l’àmbit social i econòmic, que afavoreix la integració i la solidaritat, que manté en forma als ciutadans i que genera riquesa.\n\nDes de l’esport de base fins al de competició i al d’elit, hi ha milers de practicants, sovint agrupats en clubs i associacions que, conjuntament, constitueixen un gran teixit d’entitats que aporta una gran cohesió social al país.\n\nL’esport de base ha de tenir un tracte preferencial, ja que, sovint, l’utilitzem com eina integradora, de tolerància, educativa i saludable.\n\nAl mateix temps, hem de continuar defensant la participació de l’esport català internacional en l’àmbit individual o de les seleccions."
+   },
+   {
+    "id": "junts-0739",
+    "partido": "junts",
+    "titular": "Diagnóstico: la Ley del Deporte mantiene el veto a las selecciones catalanas",
+    "marca_actual": [],
+    "texto": "Malauradament, la Llei espanyola de l’esport, aprovada durant la passada legislatura, ha mantingut el veto a la participació oficial internacional de les nostres seleccions. Només s’ha obert la porta perquè ho puguin fer els esports «amb arrelament històric en el territori» o de federacions catalanes que haguessin format part de la federació internacional abans que la federació espanyola; però, i aquí hi ha el joc brut, sempre serà necessària l’autorització expressa del Consell Superior d’Esports, al marge del de la federació internacional que, evidentment, no voldrà tensar les seves relacions amb el màxim organisme de l’esport estatal.\n\nA més, tampoc queden clars els paràmetres per determinar què és un esport amb «arrelament històric». Per tant, continuarem tenint l’àrbitre en contra i ens continuaran limitant el concurs dels equips que representen la nostra nació.\n\nDe fet, i es bo recordar-ho, la llei espanyola de l’esport va estar a punt d’impedir, fins i tot, que les federacions autonòmiques poguessin decidir i organitzar lliurement competicions internacionals dins de Catalunya, malgrat que l’Estatut ens confereix competències plenes en l’esport. Junts ho va poder aturar, però res no ens garanteix que no intentin laminar, de nou, les nostres competències tan bon punt en tinguin ocasió. I això ens pot passar sigui quin sigui el color de qui governi a Madrid."
+   },
+   {
+    "id": "junts-0741",
+    "partido": "junts",
+    "titular": "Participación oficial internacional de las selecciones catalanas sin autorización del CSD",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- Continuarem impulsant la participació oficial internacional de les seleccions i dels esportistes catalans sense haver de comptar amb l’autorització del CSD. I promourem, alhora, el reconeixement i la integració de les federacions catalanes en les respectives federacions internacionals."
+   },
+   {
+    "id": "junts-0742",
+    "partido": "junts",
+    "titular": "Integrar el Comité Olímpico de Cataluña en el Comité Olímpico Internacional",
+    "marca_actual": [],
+    "texto": "- Impulsar el reconeixement i la integració del Comitè Olímpic de Catalunya com a membre de ple dret en el Comitè Olímpic Internacional"
+   },
+   {
+    "id": "junts-0744",
+    "partido": "junts",
+    "titular": "Reconocer que las federaciones catalanas puedan firmar convenios con otras federaciones autonómicas",
+    "marca_actual": [],
+    "texto": "- Reconèixer la competència de les federacions esportives catalanes per signar convenis amb altres federacions autonòmiques per competir dins de l’Estat, ja que la Llei espanyola obliga que la llicència sigui de la federació espanyola en les competicions d’àmbit estatal."
+   },
+   {
+    "id": "junts-0745",
+    "partido": "junts",
+    "titular": "Ajustar la representación catalana en federaciones españolas al peso de sus licencias",
+    "marca_actual": [],
+    "texto": "- Modificar la representació de l’esport català dins de les federacions espanyoles tenint en compte el pes de les llicències aportades des de Catalunya."
+   },
+   {
+    "id": "pnv-0003",
+    "partido": "pnv",
+    "titular": "Balance: cupo, Ingreso Mínimo Vital, inversiones y otros logros de la legislatura",
+    "marca_actual": [],
+    "texto": "Aun en esta situación, EAJ-PNV, fiel a su concepción de la política como diálogo y pacto siempre en defensa de los intereses de la ciudadanía a la que representa, ha conseguido importantes logros. A destacar, la actualización de la Ley Quinquenal de Cupo 2021-2026 y la modificación de la ley de Concierto; y, por primera vez, se ha reconocido la capacidad de endeudamiento propio para las Diputaciones Forales; hemos conseguido la transferencia del Ingreso Mínimo Vital y su coordinación con la Renta de Garantía de Ingresos; hemos logrado para Donostia los terrenos de los cuarteles de Loiola para propiciar su desarrollo y contribuir a combatir el problema de la vivienda; hemos conseguido salvaguardar el modelo de EITB en la ley audiovisual; hemos facilitado la concertación de los nuevos impuestos y tasas; fuimos los primeros que planteamos el desacople entre el precio de la electricidad y el del gas para abaratar los recibos; hemos posibilitado el reconocimiento oficial de las selecciones de pelota y de surf; hemos logrado importantes inversiones en infraestructuras ferroviarias, hidráulicas y otros proyectos relevantes para la CAV y la CFN; inversiones en materia de energía e I+D+i, con especial seguimiento del reparto de fondos europeos, etc."
+   },
+   {
+    "id": "pnv-0028",
+    "partido": "pnv",
+    "titular": "Exigir la presencia internacional de Euskadi en el deporte",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- **Selecciones vascas.** Seguiremos exigiendo que se den todos los pasos necesarios para que la presencia internacional de Euskadi en el deporte sea realidad."
+   },
+   {
+    "id": "bng-0030",
+    "partido": "bng",
+    "titular": "Traspasar las competencias deportivas y participar Galicia en competiciones internacionales oficiales",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- Traspaso competencias en materia deportiva do Consello Superior de Deportes e das federacións deportivas. Galiza participará, con pleno dereito, en todas as disciplinas, nas competicións deportivas internacionais oficiais."
+   },
+   {
+    "id": "bng-0299",
+    "partido": "bng",
+    "titular": "Traspasar las competencias deportivas del Consejo Superior de Deportes y las federaciones",
+    "marca_actual": [],
+    "texto": "- **Traspasar as competencias en materia deportiva** do Consello Superior de Deportes e das federacións deportivas."
+   },
+   {
+    "id": "bng-0300",
+    "partido": "bng",
+    "titular": "Garantizar la participación de las selecciones gallegas en competiciones internacionales oficiales",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- Garantir a participación das **seleccións galegas con pleno dereito,** en todas as disciplinas, nas competicións deportivas internacionais oficiais."
+   },
+   {
+    "id": "bng-0301",
+    "partido": "bng",
+    "titular": "Convertir las federaciones gallegas en última instancia organizativa de cada deporte",
+    "marca_actual": [],
+    "texto": "- Acometer as accións necesarias para que as **federacións galegas** de cada disciplina deportiva sexan as últimas instancias organizativas de cada un dos deportes no noso país."
+   },
+   {
+    "id": "cc-0036",
+    "partido": "cc",
+    "titular": "Recuperar las ayudas a la movilidad de artistas y deportistas canarios",
+    "marca_actual": [],
+    "texto": "31. Exigiremos la recuperación de los recursos que desde el año 2004 destinaba el Gobierno de España para facilitar la movilidad cultural de los artistas y proyectos culturales de los territorios extrapeninsulares y promoveremos que se remuevan los obstáculos de la Agencia Tributaria estatal a la exposición de la obra plástica de los artistas canarios en la Península. Garantizaremos la suficiencia financiera que permita la movilidad de deportistas y clubes en el interior de las islas, así como los que participan en competiciones estatales e internacionales. Y lucharemos y reivindicaremos, concretamente ante el Consejo Superior de Deportes, el cumplimiento exhaustivo del artículo 4.3 de la Ley del deporte español, garantizando la financiación de los deportistas canarios en sus desplazamientos a otras Comunidades Autónomas."
+   },
+   {
+    "id": "upn-0065",
+    "partido": "upn",
+    "titular": "Derogar la participación internacional de selecciones autonómicas en la Ley del Deporte",
+    "marca_actual": [
+     "impedir"
+    ],
+    "texto": "- Derogación del apartado de participación en competiciones internacionales de selecciones autonómicas recogida en la Ley del Deporte."
+   },
+   {
+    "id": "ecp-0856",
+    "partido": "ecp",
+    "titular": "Promover el reconocimiento de las selecciones catalanas y revisar la exclusividad estatal",
+    "marca_actual": [
+     "reconocer"
+    ],
+    "texto": "- Promoure el reconeixement de les seleccions catalanes, i revisar el concepte d’exclusivitat a favor de l’Estat espanyol en la participació en competicions esportives oficials de caràcter internacional i, per tant, l’exclusivitat de les federacions espanyoles pel que fa a la gestió de programes coherents i globals d’esport d’elit."
+   }
+  ]
+ }
+]

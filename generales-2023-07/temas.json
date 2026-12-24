@@ -1,0 +1,2581 @@
+{
+ "bloques": [
+  {
+   "id": "presentacion",
+   "nombre": "Presentación de los programas",
+   "subtemas": [
+    {
+     "id": "pres-diagnostico",
+     "nombre": "Diagnóstico y propósito del programa",
+     "incluye": "Textos introductorios, cartas de candidatos, balance de la legislatura, diagnóstico general, presentación de la coalición o candidatura, llamadas al voto y entradillas que no tratan una política concreta."
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía, empresa y sociedad digital",
+   "subtemas": [
+    {
+     "id": "eco-general",
+     "nombre": "Política económica en general",
+     "incluye": "Modelo económico y productivo, crecimiento, productividad, papel del Estado en la economía, propiedad pública de sectores estratégicos, coyuntura e inflación en general, transformación digital en general y entradillas de los capítulos económico y digital."
+    },
+    {
+     "id": "eco-industria",
+     "nombre": "Política industrial y fondos europeos Next Generation",
+     "incluye": "Ley de Industria, reindustrialización, autonomía estratégica, automoción, construcción naval, deslocalizaciones, ayudas a la industria. Plan de Recuperación, fondos Next Generation EU y PERTE: reparto, cogobernanza con las comunidades y control. La industria digital va en dig-industria; la transición justa y la industria electrointensiva, en ener-mix."
+    },
+    {
+     "id": "eco-pymes",
+     "nombre": "Pymes, competencia, unidad de mercado y banca",
+     "incluye": "Pymes y emergentes, financiación, simplificación de trámites, morosidad, ley concursal. Competencia, CNMC, oligopolios, Ley de Garantía de la Unidad de Mercado, sedes sociales. Banca pública y privada, cajas, crédito, comisiones, exclusión financiera, dinero en efectivo, mercados financieros y finanzas sostenibles. Los autónomos van en trab-autonomos; las hipotecas, en viv-compra."
+    },
+    {
+     "id": "eco-economia-social",
+     "nombre": "Economía social y cooperativas",
+     "incluye": "Cooperativas, sociedades laborales, empresas de inserción, economía social y solidaria, mercado social, empresas recuperadas por sus trabajadores, PERTE de economía social."
+    },
+    {
+     "id": "eco-comercio",
+     "nombre": "Comercio, consumo y precios",
+     "incluye": "Comercio de proximidad, horarios comerciales y apertura en festivos, grandes superficies, venta ambulante, comercio electrónico, competencias en comercio. Derechos de las personas consumidoras, arbitraje, atención a la clientela, cesta de la compra, márgenes empresariales y ayudas a las familias por la subida de precios."
+    },
+    {
+     "id": "eco-turismo",
+     "nombre": "Turismo",
+     "incluye": "Modelo turístico, turismo sostenible, masificación, desestacionalización, tasas turísticas, Paradores y Turespaña, empleo en hostelería, promoción turística, turismo rural. Las viviendas de uso turístico van en viv-alquiler."
+    },
+    {
+     "id": "eco-comercio-exterior",
+     "nombre": "Comercio exterior, tratados comerciales e inversión extranjera",
+     "incluye": "Acuerdos comerciales de la UE (Mercosur, CETA, TTIP), OMC, aranceles, preferencia comunitaria, controles a productos importados y protección del producto nacional, cláusulas sociales y ambientales. Exportación, ICEX, internacionalización de empresas, atracción de inversiones y talento extranjeros, visados para inversores."
+    },
+    {
+     "id": "dig-telecom",
+     "nombre": "Telecomunicaciones, conectividad y brecha digital",
+     "incluye": "Ley General de Telecomunicaciones, banda ancha, fibra, 5G, conectividad rural, servicio universal, neutralidad de la red, competencias en telecomunicaciones. Brecha digital, competencias y alfabetización digitales, bonos sociales digitales, colectivos vulnerables ante la digitalización."
+    },
+    {
+     "id": "dig-industria",
+     "nombre": "Industria digital, inteligencia artificial, datos y ciberseguridad",
+     "incluye": "Industria TIC, videojuegos, semiconductores, computación cuántica, economía de plataformas. Inteligencia artificial, algoritmos y su supervisión. Protección de datos, soberanía digital, ciberseguridad, derechos digitales, grandes tecnológicas. Software libre y estándares abiertos. Los menores en internet van en soc-infancia; la Administración digital, en inst-administracion."
+    }
+   ]
+  },
+  {
+   "id": "hacienda",
+   "nombre": "Hacienda pública e impuestos",
+   "subtemas": [
+    {
+     "id": "hac-general",
+     "nombre": "Sistema tributario en general",
+     "incluye": "Modelo fiscal, reforma fiscal, progresividad, presión fiscal, Agencia Tributaria estatal, derechos del contribuyente, impuestos locales e IBI cuando no se refieren a la vivienda, medidas que mezclan varios impuestos, entradillas. La fiscalidad de la vivienda va en viv-compra; la ambiental, en amb-clima; las agencias tributarias propias de las comunidades, en terr-financiacion."
+    },
+    {
+     "id": "hac-presupuesto",
+     "nombre": "Presupuestos, déficit, deuda y reglas fiscales",
+     "incluye": "Presupuestos Generales, déficit, deuda pública, Ley de Estabilidad Presupuestaria, artículo 135 de la Constitución, regla y suelos de gasto, revisión del gasto, AIReF. Reglas fiscales y Pacto de Estabilidad europeos, Banco Central Europeo y tipos de interés, unión bancaria, deuda común, presupuesto y recursos propios de la UE."
+    },
+    {
+     "id": "hac-irpf",
+     "nombre": "IRPF e IVA",
+     "incluye": "IRPF: tramos y tipos, tipo único, deflactación o ajuste a la inflación, rentas del trabajo y del ahorro, mínimos y deducciones, módulos. IVA: tipos general, reducido y superreducido, IVA de los alimentos y bajadas generales. El IVA de un sector va con ese sector (cul-industrias, cul-deporte, amb-animales, ener-mercado) y el de la vivienda, en viv-compra; Patrimonio y Sucesiones, en hac-riqueza."
+    },
+    {
+     "id": "hac-riqueza",
+     "nombre": "Impuestos sobre la riqueza y gravámenes a banca y energéticas",
+     "incluye": "Impuesto sobre el Patrimonio, Impuesto sobre Sucesiones y Donaciones, impuesto a las grandes fortunas, SICAV y SOCIMI, gravámenes temporales o permanentes a la banca, las energéticas y las grandes distribuidoras, impuesto o tasa a las transacciones financieras (Tasa Tobin)."
+    },
+    {
+     "id": "hac-sociedades",
+     "nombre": "Impuesto sobre Sociedades, multinacionales y fraude fiscal",
+     "incluye": "Sociedades: tipo general y de pymes, tipo mínimo, deducciones, beneficios reinvertidos. Tributación de multinacionales, BEPS, tasa Google, armonización y unanimidad fiscal en la UE. Fraude, economía sumergida, amnistía fiscal, paraísos fiscales, blanqueo, inspección tributaria. Los gravámenes a banca y energéticas van en hac-riqueza."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo, empleo y pensiones",
+   "subtemas": [
+    {
+     "id": "trab-general",
+     "nombre": "Empleo y mercado de trabajo en general",
+     "incluye": "Diagnóstico del paro y del mercado de trabajo, precariedad en general, objetivos de empleo, productividad y salarios en general, entradillas del capítulo de empleo."
+    },
+    {
+     "id": "trab-legislacion",
+     "nombre": "Legislación laboral: reforma laboral, despido y salud laboral",
+     "incluye": "Reforma laboral, Estatuto de los Trabajadores, contratación indefinida y temporal, despido, indemnizaciones, salarios de tramitación, cuentas individuales o mochila austriaca, subcontratación, plataformas y riders, Inspección de Trabajo. Prevención de riesgos, siniestralidad, enfermedades profesionales, acoso laboral, mutuas e incapacidad temporal."
+    },
+    {
+     "id": "trab-salarios",
+     "nombre": "Salario mínimo, salarios y negociación colectiva",
+     "incluye": "Cuantía, subida y forma de fijar el SMI, SMI propio de una comunidad, revalorización salarial, FOGASA. Convenios colectivos y su prelación, marcos propios de relaciones laborales, representación y libertad sindical, participación de los trabajadores en la empresa, huelga."
+    },
+    {
+     "id": "trab-jornada",
+     "nombre": "Jornada laboral, horarios y usos del tiempo",
+     "incluye": "Reducción de la jornada (37,5, 35 o 32 horas, semana de cuatro días), horas extraordinarias, teletrabajo, racionalización horaria, ley de usos del tiempo, huso horario y cambio de hora, trabajo nocturno y a turnos."
+    },
+    {
+     "id": "trab-activas",
+     "nombre": "Políticas activas de empleo y protección por desempleo",
+     "incluye": "Servicios públicos de empleo (SEPE), planes de empleo, orientación e intermediación, agencias de colocación y ETT, traspaso de políticas activas y pasivas, prestaciones y subsidios por desempleo, fijos discontinuos, trabajadores mayores y discriminación por edad. El empleo juvenil va en soc-juventud; el de personas con discapacidad, en soc-discapacidad."
+    },
+    {
+     "id": "trab-autonomos",
+     "nombre": "Trabajo autónomo",
+     "incluye": "Régimen de autónomos (RETA), cotización por ingresos reales, tarifa plana o cero, cese de actividad, falsos autónomos, TRADE, fiscalidad y cargas administrativas de los autónomos."
+    },
+    {
+     "id": "trab-pensiones",
+     "nombre": "Sistema público de pensiones: revalorización y sostenibilidad",
+     "incluye": "Revalorización de las pensiones con el IPC, pensiones mínimas, no contributivas y de viudedad, sostenibilidad y financiación de la Seguridad Social, Pacto de Toledo, brecha de género en las pensiones, planes de pensiones, traspaso de la gestión de la Seguridad Social. Afiliación, cotización y recaudación de la Seguridad Social."
+    },
+    {
+     "id": "trab-jubilacion",
+     "nombre": "Edad y modalidades de jubilación",
+     "incluye": "Edad de jubilación, jubilación anticipada, parcial, activa y flexible, coeficientes reductores, compatibilidad entre pensión y trabajo, jubilación anticipada de las personas con discapacidad."
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "nombre": "Protección social, familias y cuidados",
+   "subtemas": [
+    {
+     "id": "soc-general",
+     "nombre": "Políticas sociales en general",
+     "incluye": "Estado del bienestar en general, entradillas del capítulo social. La gestión autonómica de las prestaciones va en soc-pobreza; los servicios sociales, en soc-servicios."
+    },
+    {
+     "id": "soc-pobreza",
+     "nombre": "Pobreza, ingreso mínimo vital y sinhogarismo",
+     "incluye": "Pobreza y desigualdad, exclusión, redistribución, renta básica, herencia universal, ayudas de urgencia. Ingreso Mínimo Vital: acceso, cuantía, condiciones, gestión y traspaso; rentas mínimas autonómicas, requisitos de la condición de persona vulnerable, IPREM, itinerarios de inclusión. Personas sin hogar, Housing First, aporofobia, chabolismo. La pobreza infantil va en soc-infancia."
+    },
+    {
+     "id": "soc-servicios",
+     "nombre": "Servicios sociales, tercer sector y voluntariado",
+     "incluye": "Ley estatal de servicios sociales, cartera común, servicios sociales comunitarios, Plan Concertado, externalización. Leyes del tercer sector, del voluntariado y de asociaciones, asociacionismo e innovación social, casilla del IRPF para fines sociales, régimen fiscal de las entidades sociales. El mecenazgo cultural va en cul-industrias."
+    },
+    {
+     "id": "soc-dependencia",
+     "nombre": "Dependencia, residencias y personas mayores",
+     "incluye": "Ley de Dependencia (SAAD), financiación entre Estado y comunidades, listas de espera, ayuda a domicilio, teleasistencia, residencias, coordinación sociosanitaria. Derechos de las personas mayores, envejecimiento activo, edadismo, maltrato, soledad no deseada, brecha digital de los mayores."
+    },
+    {
+     "id": "soc-discapacidad",
+     "nombre": "Personas con discapacidad: derechos, accesibilidad y empleo",
+     "incluye": "Reforma del artículo 49 de la Constitución, vida independiente, asistencia personal, accesibilidad universal y cognitiva, atención temprana, valoración de la discapacidad. Inserción laboral, centros especiales de empleo, cuota de reserva, empleo con apoyo. El derecho de voto va en inst-electoral."
+    },
+    {
+     "id": "soc-familias",
+     "nombre": "Familias, natalidad, permisos y conciliación",
+     "incluye": "Ley de Familias, natalidad, familias numerosas y monoparentales, prestación por hijo o por crianza, custodia, adopción, gestación subrogada (gestación por sustitución, vientres de alquiler). Permisos por nacimiento, parentales y de cuidado, conciliación, corresponsabilidad, sistema público de cuidados y valor del trabajo de cuidados."
+    },
+    {
+     "id": "soc-infancia",
+     "nombre": "Infancia y adolescencia, también en internet",
+     "incluye": "Pobreza infantil, Garantía Infantil Europea, protección frente a la violencia, acogimiento, participación infantil. Menores en internet: acceso a la pornografía, verificación de edad, redes sociales, adicciones tecnológicas, explotación sexual en línea. Los menores extranjeros no acompañados van en mig-menores; el juego, en san-salud-publica."
+    },
+    {
+     "id": "soc-juventud",
+     "nombre": "Juventud: empleo juvenil, prácticas y participación",
+     "incluye": "Ley o pacto de juventud, emancipación en general, consejos de juventud, asociacionismo, INJUVE, educación no formal. Paro y precariedad juvenil, Garantía Juvenil, contratos en prácticas y de formación, Estatuto del Becario, retorno de talento joven. La vivienda de los jóvenes va en viv-compra; las becas, en edu-becas."
+    }
+   ]
+  },
+  {
+   "id": "sanidad",
+   "nombre": "Sanidad",
+   "subtemas": [
+    {
+     "id": "san-general",
+     "nombre": "Sanidad en general",
+     "incluye": "Entradillas del capítulo, salud de las mujeres y sesgos de género en medicina (también la medicalización de su salud mental), productos de higiene menstrual, y asuntos sanitarios que no llegan a subtema propio."
+    },
+    {
+     "id": "san-sns",
+     "nombre": "Sistema Nacional de Salud: gestión, financiación y listas de espera",
+     "incluye": "Sanidad pública y universal, financiación, cartera común, copagos, gestión pública y conciertos con la privada, MUFACE, competencias y traspasos sanitarios, historia clínica digital. Atención primaria, centros de salud rurales, listas y tiempos de espera, salud bucodental y visual. El copago farmacéutico va en san-medicamentos."
+    },
+    {
+     "id": "san-profesionales",
+     "nombre": "Profesionales sanitarios y formación sanitaria",
+     "incluye": "Plazas MIR, EIR y PIR, déficit de médicos, Estatuto Marco, temporalidad, guardias, condiciones laborales, especialidades, ordenación de las profesiones sanitarias, agresiones a sanitarios."
+    },
+    {
+     "id": "san-mental",
+     "nombre": "Salud mental y prevención del suicidio",
+     "incluye": "Estrategia y pacto de Estado de salud mental, psicólogos en la sanidad pública, salud mental infantojuvenil, prevención del suicidio, línea 024. Efectos de las redes sociales en la salud mental de jóvenes y adultos; lo propio de los menores en internet va en soc-infancia."
+    },
+    {
+     "id": "san-medicamentos",
+     "nombre": "Medicamentos, cáncer, enfermedades raras y crónicas",
+     "incluye": "Financiación y precio de los medicamentos, copago farmacéutico, genéricos, farmacias, industria farmacéutica pública o nacional, ensayos clínicos, investigación biosanitaria. Cáncer y cribados, enfermedades raras, crónicas y neurodegenerativas, ELA, prestaciones para enfermedades concretas, derecho al olvido oncológico."
+    },
+    {
+     "id": "san-salud-publica",
+     "nombre": "Salud pública, alimentación, adicciones y juego",
+     "incluye": "Agencia Estatal de Salud Pública, pandemias, OMS, prevención, VIH, pseudoterapias. Alimentación saludable, ultraprocesados, impuesto a bebidas azucaradas, etiquetado nutricional, AESAN. Juego y casas de apuestas, publicidad del juego, tabaco y vapeadores, alcohol, drogodependencias, regulación del cannabis y cannabis medicinal."
+    },
+    {
+     "id": "san-ive",
+     "nombre": "Interrupción voluntaria del embarazo (aborto) y salud reproductiva",
+     "incluye": "Ley del aborto, acceso a la IVE en la sanidad pública, objeción de conciencia, información a embarazadas, zonas de seguridad en clínicas, anticoncepción, reproducción asistida, embarazo y parto, salud sexual y reproductiva."
+    },
+    {
+     "id": "san-eutanasia",
+     "nombre": "Eutanasia (ayuda para morir) y cuidados paliativos",
+     "incluye": "Ley de regulación de la eutanasia, muerte digna, cuidados paliativos, documento de voluntades anticipadas y final de la vida."
+    }
+   ]
+  },
+  {
+   "id": "educacion",
+   "nombre": "Educación, universidad y ciencia",
+   "subtemas": [
+    {
+     "id": "edu-general",
+     "nombre": "Educación en general",
+     "incluye": "Entradillas del capítulo, derecho a la educación, entornos escolares y asuntos educativos que no llegan a subtema propio."
+    },
+    {
+     "id": "edu-sistema",
+     "nombre": "Ley educativa, currículo, competencias y profesorado",
+     "incluye": "LOMLOE y leyes educativas, currículo y contenidos comunes, pruebas de evaluación, competencias del Estado y de las comunidades, modelo educativo propio, lenguas extranjeras. Acceso a la docencia, formación, carrera y estatuto docente, interinidad, autoridad del profesorado, ratios. La lengua vehicular va en cul-lengua-ensenanza."
+    },
+    {
+     "id": "edu-centros",
+     "nombre": "Red de centros, conciertos, financiación y etapa de 0 a 3 años",
+     "incluye": "Inversión educativa sobre el PIB, red pública, enseñanza concertada y conciertos, libertad de elección de centro, centros que separan por sexo, planificación escolar e infraestructuras, plazas y gratuidad de 0 a 3 años."
+    },
+    {
+     "id": "edu-becas",
+     "nombre": "Becas, tasas y gratuidad de la enseñanza",
+     "incluye": "Becas y ayudas al estudio en todas las etapas, becas salario, tasas y precios universitarios, gratuidad de libros y material, comedores escolares, transporte escolar, traspaso de las becas."
+    },
+    {
+     "id": "edu-convivencia",
+     "nombre": "Inclusión, convivencia, valores y religión en los centros",
+     "incluye": "Educación inclusiva y especial, abandono y fracaso escolar, repetición, refuerzo, escuela rural. Acoso escolar, bienestar emocional, educación en valores y cívica, coeducación, educación afectivo-sexual, autorización de las familias sobre contenidos, asignatura de religión y laicidad en la escuela, gobierno de los centros."
+    },
+    {
+     "id": "edu-fp",
+     "nombre": "Formación profesional y formación para el empleo",
+     "incluye": "FP inicial, FP dual, nueva ley de FP, oferta y centros de FP, profesorado de FP, formación para el empleo y continua, acreditación de competencias, orientación profesional, educación de personas adultas, enseñanzas de idiomas y deportivas de régimen especial, formación a lo largo de la vida. La formación permanente universitaria y las enseñanzas artísticas van en edu-universidad."
+    },
+    {
+     "id": "edu-universidad",
+     "nombre": "Universidad y carrera investigadora",
+     "incluye": "LOSU, financiación y autonomía universitarias, personal docente y de gestión, tasa de reposición, acreditación, acceso y EBAU, UNED, homologación de títulos extranjeros, enseñanzas artísticas. Contratos predoctorales y postdoctorales, estabilidad y estatuto del personal investigador, movilidad y retorno. Las becas y tasas van en edu-becas; la igualdad en la ciencia, en der-igualdad-laboral."
+    },
+    {
+     "id": "edu-idi",
+     "nombre": "Investigación, innovación (I+D+i) y ciencia abierta",
+     "incluye": "Inversión en I+D+i, Ley de la Ciencia, OPI y centros de investigación, transferencia de conocimiento, innovación empresarial, compra pública innovadora, patentes, política espacial. Datos y publicaciones abiertas, ciencia ciudadana, divulgación, asesoramiento científico. El personal investigador va en edu-universidad."
+    }
+   ]
+  },
+  {
+   "id": "cultura",
+   "nombre": "Cultura, lenguas, medios de comunicación y deporte",
+   "subtemas": [
+    {
+     "id": "cul-general",
+     "nombre": "Política cultural en general",
+     "incluye": "Derechos culturales, pacto de Estado por la cultura, Ministerio de Cultura, presupuesto cultural, acceso a la cultura, bono cultural, lectura y bibliotecas, artes escénicas, movilidad de artistas y exposiciones entre territorios, cultura en el territorio, tradiciones populares y festejos. La igualdad en la cultura va en der-igualdad-laboral; la tauromaquia, en amb-animales."
+    },
+    {
+     "id": "cul-industrias",
+     "nombre": "Artistas, industrias culturales, mecenazgo y patrimonio",
+     "incluye": "Industrias culturales, IVA cultural, ley de mecenazgo, subvenciones culturales. Estatuto del Artista, protección social de los artistas, propiedad intelectual, copia privada. Ley de Patrimonio Histórico, conservación de monumentos, museos y archivos estatales, patrimonio reclamado por las comunidades (Papeles de Salamanca)."
+    },
+    {
+     "id": "cul-medios",
+     "nombre": "Medios de comunicación, cine y audiovisual",
+     "incluye": "RTVE y radiotelevisiones autonómicas, independencia de los medios públicos, pluralismo y concentración, licencias, publicidad institucional, medios comunitarios, desinformación, periodistas. Ley del cine, ICAA, ayudas a la producción, plataformas, incentivos al rodaje. Las lenguas cooficiales en los medios van en cul-lenguas-oficiales."
+    },
+    {
+     "id": "cul-deporte",
+     "nombre": "Deporte",
+     "incluye": "Ley del Deporte, deporte base y escolar, actividad física y salud, deporte femenino e igualdad, fiscalidad y financiación de clubes, instalaciones, alto rendimiento, violencia en el deporte."
+    },
+    {
+     "id": "cul-selecciones",
+     "nombre": "Selecciones deportivas autonómicas y federaciones",
+     "incluye": "Reconocimiento internacional de las selecciones catalanas, vascas o gallegas, federaciones y comités olímpicos propios, competencias deportivas de las comunidades."
+    },
+    {
+     "id": "cul-lenguas-oficiales",
+     "nombre": "Lenguas oficiales: uso institucional, promoción y medios",
+     "incluye": "Uso y oficialidad del catalán, valenciano, gallego, euskera y castellano en el Estado, el Congreso, la justicia, la Administración y la UE, ley de lenguas, requisitos lingüísticos, lenguas de signos. Lenguas cooficiales en RTVE y plataformas, reciprocidad entre televisiones autonómicas. La enseñanza va en cul-lengua-ensenanza."
+    },
+    {
+     "id": "cul-lengua-ensenanza",
+     "nombre": "Lenguas en la enseñanza: lengua vehicular e inmersión lingüística",
+     "incluye": "Lengua vehicular, inmersión lingüística, modelos lingüísticos escolares, cuotas de castellano, derecho a ser educado en español o en la lengua cooficial, sentencias sobre la lengua en la escuela."
+    }
+   ]
+  },
+  {
+   "id": "ambiente",
+   "nombre": "Energía, clima, agua y medio ambiente",
+   "subtemas": [
+    {
+     "id": "amb-general",
+     "nombre": "Política energética y ambiental en general",
+     "incluye": "Transición energética y ecológica en general, modelo energético, electrificación, derecho al medio ambiente, justicia ambiental, delitos ambientales, competencias en energía y medio ambiente, evaluación ambiental de planes y proyectos, entradillas de los capítulos de energía y medio ambiente."
+    },
+    {
+     "id": "ener-renovables",
+     "nombre": "Energías renovables, hidrógeno y autoconsumo",
+     "incluye": "Despliegue de renovables, eólica marina y terrestre, fotovoltaica, macroplantas y su ubicación, evaluación ambiental de los parques, acceso a la red, almacenamiento, hidrógeno, combustibles sintéticos. Autoconsumo individual y compartido, comunidades energéticas, operadores y redes municipales, ahorro y eficiencia energética en hogares y empresas."
+    },
+    {
+     "id": "ener-mercado",
+     "nombre": "Mercado eléctrico, precios, empresa pública y pobreza energética",
+     "incluye": "Sistema marginalista, reforma o no intervención del mercado eléctrico, tope al gas, PVPC, tarifas, oligopolio, centrales hidroeléctricas, empresa pública de energía, redes e interconexiones eléctricas, Red Eléctrica. Bono social eléctrico, prohibición de cortes de suministro, tarifas sociales, consumidores vulnerables, IVA de los suministros."
+    },
+    {
+     "id": "ener-mix",
+     "nombre": "Energía nuclear, combustibles fósiles, minería y transición justa",
+     "incluye": "Soberanía energética y mezcla de fuentes, energía nuclear (cierre o prórroga de las centrales, residuos), gas, fracking y prospecciones, minería. Cierre de centrales térmicas, convenios de transición justa, comarcas afectadas, industria electrointensiva y sus costes energéticos."
+    },
+    {
+     "id": "amb-clima",
+     "nombre": "Cambio climático, emisiones y fiscalidad ambiental",
+     "incluye": "Ley de Cambio Climático, Acuerdo de París, Pacto Verde Europeo, objetivos de emisiones, neutralidad climática, derechos de emisión, PNIEC, justicia climática. Impuestos y deducciones ambientales: emisiones, combustibles, vehículos, residuos, aviación y jets privados. La adaptación al clima va en amb-costas."
+    },
+    {
+     "id": "amb-costas",
+     "nombre": "Costas, inundaciones y adaptación al cambio climático",
+     "incluye": "Ley de Costas, dominio público marítimo-terrestre, deslinde, servidumbre de protección, regresión de playas, actividades y construcciones en la costa, competencias sobre el litoral. Calor extremo, refugios climáticos, mapas de vulnerabilidad, inundaciones y otras medidas de adaptación."
+    },
+    {
+     "id": "amb-biodiversidad",
+     "nombre": "Biodiversidad, espacios naturales, montes e incendios",
+     "incluye": "Espacios protegidos, Red Natura 2000, restauración de ecosistemas, especies amenazadas e invasoras, humedales (Doñana, Mar Menor, Delta del Ebro, Albufera), personalidad jurídica del Mar Menor, ríos y océanos. Incendios forestales, bomberos forestales, gestión de montes, eucalipto. El lobo va en agri-rural."
+    },
+    {
+     "id": "amb-residuos",
+     "nombre": "Residuos, economía circular, calidad del aire y ruido",
+     "incluye": "Ley de residuos, reciclaje, envases y sistemas de depósito, plásticos, incineración, ecodiseño, obsolescencia programada y derecho a la reparación, bioeconomía. Contaminación atmosférica, zonas de bajas emisiones, etiquetas ambientales, ruido, contaminación lumínica. El impuesto a los residuos va en amb-clima."
+    },
+    {
+     "id": "amb-animales",
+     "nombre": "Protección y bienestar de los animales",
+     "incluye": "Ley de bienestar animal (Ley 7/2023), maltrato animal, animales de compañía, granjas y macrogranjas, transporte de animales, experimentación, zoológicos y circos, pirotecnia, tauromaquia y su protección o financiación. La caza va en agri-rural."
+    },
+    {
+     "id": "amb-agua-planificacion",
+     "nombre": "Planificación hidrológica, cuencas, trasvases, regadío y sequía",
+     "incluye": "Planes hidrológicos, confederaciones, caudales ecológicos, cuenca del Ebro y su Delta, trasvases (Tajo-Segura) e interconexión de cuencas, embalses y presas, regadíos, Plan Nacional del Agua, sequía e inundaciones y planes de sequía. El abastecimiento va en amb-agua-abastecimiento."
+    },
+    {
+     "id": "amb-agua-abastecimiento",
+     "nombre": "Abastecimiento, gestión pública y derecho al agua",
+     "incluye": "Derecho humano al agua, gestión pública o remunicipalización del abastecimiento, tarifas, depuración, desalación, reutilización, acuíferos, desertificación."
+    }
+   ]
+  },
+  {
+   "id": "agro",
+   "nombre": "Agricultura, pesca y medio rural",
+   "subtemas": [
+    {
+     "id": "agri-general",
+     "nombre": "Sector primario en general",
+     "incluye": "Sector primario en general, entradillas del capítulo."
+    },
+    {
+     "id": "agri-pac",
+     "nombre": "Agricultura, ganadería, PAC y cadena alimentaria",
+     "incluye": "PAC y ayudas agrarias, sector agroalimentario, relevo generacional, ganadería y sanidad animal, POSEI, viticultura, paisaje agrario, seguros agrarios, normativa europea. Ley de la Cadena Alimentaria, precios justos, venta a pérdidas, circuitos cortos, importaciones agroalimentarias. Agricultura ecológica, soberanía alimentaria, ganadería extensiva, desperdicio alimentario."
+    },
+    {
+     "id": "agri-pesca",
+     "nombre": "Pesca y acuicultura",
+     "incluye": "Política Pesquera Común, cuotas, pesca artesanal, cofradías, flota, acuicultura, marisqueo, FEMPA, acuerdos pesqueros, competencias pesqueras."
+    },
+    {
+     "id": "agri-rural",
+     "nombre": "Despoblación, medio rural, caza y lobo",
+     "incluye": "Despoblación y reto demográfico, servicios en el medio rural, desarrollo rural, fiscalidad y costes laborales en zonas despobladas, conectividad rural en general. Actividad cinegética, licencia de caza, régimen de protección del lobo y control de poblaciones. Las mujeres rurales van en der-igualdad-laboral."
+    }
+   ]
+  },
+  {
+   "id": "transporte",
+   "nombre": "Transporte e infraestructuras",
+   "subtemas": [
+    {
+     "id": "trans-general",
+     "nombre": "Infraestructuras y transporte en general",
+     "incluye": "Modelo de infraestructuras, planificación radial o en red, grandes proyectos, intermodalidad y nodos logísticos, infraestructuras de un territorio concreto que mezclan varios modos, entradillas del capítulo. Un proyecto de un solo modo de transporte va en el subtema de ese modo."
+    },
+    {
+     "id": "trans-ferrocarril",
+     "nombre": "Ferrocarril: Cercanías y Rodalies, alta velocidad y corredores",
+     "incluye": "Servicio, inversión y traspaso de Cercanías y Rodalies, retrasos e indemnizaciones. Alta velocidad (AVE), red convencional, frecuencias, trenes nocturnos, liberalización de operadores, conexiones con Francia y Portugal. Corredor Mediterráneo, Corredor Atlántico, ancho internacional, mercancías por tren, soterramientos y estaciones, accesos ferroviarios a los puertos."
+    },
+    {
+     "id": "trans-carreteras",
+     "nombre": "Carreteras, peajes y seguridad vial",
+     "incluye": "Red de carreteras del Estado, autovías pendientes, peajes: gratuidad, pago por uso o viñeta, traspaso de autopistas (AP-9). Siniestralidad, estrategia de seguridad vial, usuarios vulnerables, vehículos de movilidad personal, exámenes de conducir, competencias de tráfico."
+    },
+    {
+     "id": "trans-aeropuertos",
+     "nombre": "Aeropuertos y puertos",
+     "incluye": "Aena, gestión individualizada, cogestión o traspaso de aeropuertos, ampliación de El Prat, tasas aeroportuarias, vuelos cortos, sostenibilidad de la aviación, control aéreo. Puertos del Estado, traspaso y ampliación de puertos (València), transporte marítimo, cruceros, salvamento marítimo. El descuento de residente va en terr-insular."
+    },
+    {
+     "id": "trans-publico",
+     "nombre": "Transporte público, movilidad sostenible y vehículo eléctrico",
+     "incluye": "Ley de Movilidad Sostenible, financiación del transporte urbano y metropolitano, bonificaciones y gratuidad de abonos, taxi y VTC, bicicleta, movilidad rural. Ayudas al vehículo eléctrico (MOVES), puntos de recarga, prohibición o mantenimiento del motor de combustión, restricciones de circulación por tipo de vehículo."
+    }
+   ]
+  },
+  {
+   "id": "vivienda",
+   "nombre": "Vivienda y urbanismo",
+   "subtemas": [
+    {
+     "id": "viv-general",
+     "nombre": "Política de vivienda en general",
+     "incluye": "Derecho a la vivienda, pactos de Estado de vivienda, discriminación y acoso en el acceso a la vivienda, infravivienda, visados por inversión inmobiliaria, entradillas del capítulo."
+    },
+    {
+     "id": "viv-alquiler",
+     "nombre": "Ley de vivienda y regulación del alquiler",
+     "incluye": "Ley 12/2023 por el derecho a la vivienda, Ley de Arrendamientos Urbanos, duración y prórroga de contratos, control o contención de rentas, zonas tensionadas, índices de referencia, ayudas al alquiler, alquiler de temporada, viviendas de uso turístico."
+    },
+    {
+     "id": "viv-publica",
+     "nombre": "Vivienda pública, protegida y social",
+     "incluye": "Parque público de alquiler, vivienda protegida y social, alquiler asequible, SAREB, reservas de suelo para vivienda protegida, cooperativas de vivienda y de cesión de uso, cohousing, vivienda para colectivos vulnerables y en el medio rural, inversión pública en vivienda."
+    },
+    {
+     "id": "viv-compra",
+     "nombre": "Compra, hipotecas, desahucios, fiscalidad y jóvenes",
+     "incluye": "IVA e ITP de la compra, deducción por vivienda habitual, avales y ayudas a jóvenes, Bono Alquiler Joven, residencias de estudiantes. Hipotecas, tipos de interés, Código de Buenas Prácticas, dación en pago, cláusulas abusivas, desahucios y alquiler social obligatorio, grandes tenedores y fondos, tanteo y retracto, segunda oportunidad. IBI y recargos a viviendas vacías, SOCIMI."
+    },
+    {
+     "id": "viv-okupacion",
+     "nombre": "Ocupación ilegal de viviendas (okupación, usurpación) y desalojos",
+     "incluye": "Ocupación de viviendas sin título, desalojo rápido o cautelar, reforma penal y procesal, mafias de la ocupación, empadronamiento de ocupantes, atención social a ocupantes vulnerables."
+    },
+    {
+     "id": "viv-suelo",
+     "nombre": "Suelo, urbanismo, barrios y rehabilitación de edificios",
+     "incluye": "Ley del Suelo, liberalización o protección del suelo, licencias, planeamiento, plusvalías urbanísticas, barrios vulnerables y regeneración, paisaje. Rehabilitación de viviendas y edificios, eficiencia energética en la edificación, accesibilidad, industrialización de la construcción."
+    }
+   ]
+  },
+  {
+   "id": "migracion",
+   "nombre": "Migraciones y extranjería",
+   "subtemas": [
+    {
+     "id": "mig-general",
+     "nombre": "Política migratoria en general",
+     "incluye": "Enfoque general de la política migratoria, migración climática, entradillas del capítulo."
+    },
+    {
+     "id": "mig-extranjeria",
+     "nombre": "Ley de extranjería, regularización, integración y nacionalidad",
+     "incluye": "Ley de Extranjería y su reglamento, arraigo, regularización extraordinaria o permanente, permisos de residencia y trabajo, migración legal y circular, empadronamiento, integración, traspaso de políticas migratorias. Requisitos, plazos, examen y tasas para la nacionalidad española, nacionalidad por nacimiento (ius soli), pérdida."
+    },
+    {
+     "id": "mig-fronteras",
+     "nombre": "Control de fronteras e inmigración irregular",
+     "incluye": "Inmigración irregular o migración irregular, mafias, expulsiones y retornos, devoluciones en caliente o en frontera, Frontex, rescate en el mar, Centros de Internamiento de Extranjeros (CIE), Pacto Europeo de Migración y Asilo en lo fronterizo."
+    },
+    {
+     "id": "mig-asilo",
+     "nombre": "Asilo, refugio y protección internacional",
+     "incluye": "Derecho de asilo, protección internacional y temporal, vías legales y seguras, visados humanitarios, reasentamiento, sistema de acogida, ACNUR."
+    },
+    {
+     "id": "mig-menores",
+     "nombre": "Menores extranjeros no acompañados",
+     "incluye": "Determinación de la edad, acogida, reparto entre comunidades, permiso de residencia y repatriación de menores migrantes no acompañados."
+    },
+    {
+     "id": "mig-prestaciones",
+     "nombre": "Acceso de extranjeros a prestaciones y servicios",
+     "incluye": "Acceso de extranjeros a prestaciones (prioridad nacional o preferencia nacional frente a acceso universal), atención sanitaria según situación administrativa, ayudas sociales, padrón como requisito."
+    },
+    {
+     "id": "mig-emigracion",
+     "nombre": "Españoles en el exterior, emigración y retorno",
+     "incluye": "Españoles residentes en el extranjero, servicio consular, planes de retorno, nacionalidad de descendientes de emigrantes. El voto exterior va en inst-electoral."
+    }
+   ]
+  },
+  {
+   "id": "justicia",
+   "nombre": "Justicia, seguridad y emergencias",
+   "subtemas": [
+    {
+     "id": "jus-general",
+     "nombre": "Justicia en general",
+     "incluye": "Profesiones jurídicas, colegios profesionales, entradillas del capítulo. La jurisdicción militar y la Audiencia Nacional van en jus-administracion; el indulto, en jus-penal."
+    },
+    {
+     "id": "jus-cgpj",
+     "nombre": "Gobierno del Poder Judicial, Tribunal Constitucional y Fiscalía",
+     "incluye": "Elección y renovación del CGPJ, Tribunal Constitucional, Fiscal General y Ministerio Fiscal, instrucción por el fiscal, acceso a la carrera judicial y fiscal, independencia judicial."
+    },
+    {
+     "id": "jus-administracion",
+     "nombre": "Administración de Justicia: medios, justicia gratuita y competencias",
+     "incluye": "Número de jueces, oficina judicial, digitalización, dilaciones, mediación, planta judicial, Audiencia Nacional, jurisdicción militar. Justicia gratuita, turno de oficio, tasas y costas, derecho de defensa. Consejos de justicia autonómicos, tribunales superiores como última instancia, traspaso de medios, jueces de paz, Registro Civil."
+    },
+    {
+     "id": "jus-penal",
+     "nombre": "Código Penal, proceso penal y sistema penitenciario",
+     "incluye": "Reforma del Código Penal, prisión permanente revisable, multirreincidencia, edad penal y ley del menor, legítima defensa, Ley de Enjuiciamiento Criminal, ley del indulto, prisiones, beneficios penitenciarios, reinserción, funcionarios y sanidad penitenciaria. La ley de libertad sexual va en der-violencia-genero."
+    },
+    {
+     "id": "jus-policia",
+     "nombre": "Policía, seguridad ciudadana y emergencias",
+     "incluye": "Policía Nacional y Guardia Civil, policías autonómicas (Mossos, Ertzaintza, Policía Canaria), competencias, equiparación salarial, efectivos, control de la actuación policial. Criminalidad, bandas, drogas, ciberdelincuencia, seguridad privada. Protección civil, bomberos, catástrofes. La Ley de Seguridad Ciudadana va en der-libertades."
+    },
+    {
+     "id": "jus-terrorismo",
+     "nombre": "Terrorismo y víctimas del terrorismo",
+     "incluye": "Terrorismo de ETA y víctimas, homenajes, crímenes sin resolver, terrorismo yihadista y radicalización, cooperación antiterrorista internacional."
+    }
+   ]
+  },
+  {
+   "id": "derechos",
+   "nombre": "Igualdad, derechos y libertades",
+   "subtemas": [
+    {
+     "id": "der-general",
+     "nombre": "Derechos fundamentales en general",
+     "incluye": "Garantía constitucional de derechos, planes de derechos humanos, derechos sociales como fundamentales, entradillas del capítulo. La prevención de la tortura va en ext-ddhh."
+    },
+    {
+     "id": "der-igualdad-genero",
+     "nombre": "Políticas de igualdad entre mujeres y hombres",
+     "incluye": "Feminismo, transversalidad de género, Ministerio de Igualdad e Instituto de las Mujeres, planes y cuotas de igualdad, paridad en órganos y listas, publicidad sexista, igualdad de género en la UE. La igualdad en la ciencia, la cultura, el deporte y el medio rural va en der-igualdad-laboral."
+    },
+    {
+     "id": "der-igualdad-laboral",
+     "nombre": "Igualdad de género en el empleo, la ciencia, la cultura y lo rural",
+     "incluye": "Brecha salarial, transparencia retributiva, planes de igualdad en las empresas, mujeres en consejos de administración, trabajadoras del hogar y sectores feminizados. Mujeres en la ciencia y carreras STEM, en la universidad y en la cultura, mujeres rurales y titularidad compartida, sesgos de género en los algoritmos. El deporte femenino va en cul-deporte."
+    },
+    {
+     "id": "der-violencia-genero",
+     "nombre": "Violencia de género (violencia machista) y violencia sexual",
+     "incluye": "Ley integral de violencia de género, violencia doméstica o intrafamiliar, Pacto de Estado, juzgados especializados, Convenio de Estambul, feminicidios, violencia vicaria, violencia sexual y consentimiento, ley de libertad sexual (Ley 10/2022, «solo sí es sí»), violencia digital, huérfanos."
+    },
+    {
+     "id": "der-trata",
+     "nombre": "Trata de seres humanos y prostitución",
+     "incluye": "Ley integral contra la trata, explotación sexual y laboral, protección de las víctimas, prostitución (abolición o derechos de quienes la ejercen), proxenetismo y tercería locativa."
+    },
+    {
+     "id": "der-lgtbi",
+     "nombre": "Derechos de las personas LGTBI",
+     "incluye": "Ley trans (Ley 4/2023) y leyes LGTBI, su desarrollo o derogación, personas trans y no binarias, menores trans, terapias de conversión, LGTBIfobia, salud de las personas trans."
+    },
+    {
+     "id": "der-racismo",
+     "nombre": "Igualdad de trato, racismo y delitos de odio",
+     "incluye": "Ley de igualdad de trato (Ley Zerolo), Autoridad Independiente para la Igualdad de Trato, ley contra el racismo, antigitanismo y pueblo gitano, antisemitismo e islamofobia, discursos y delitos de odio, grupos violentos que los promueven."
+    },
+    {
+     "id": "der-libertades",
+     "nombre": "Libertades públicas, ley de seguridad ciudadana y secretos oficiales",
+     "incluye": "Ley Orgánica 4/2015 de Protección de la Seguridad Ciudadana: derogación, reforma o mantenimiento; pelotas de goma, manifestación y protesta, delitos de opinión, ultrajes, injurias a la Corona, libertad de expresión e información. Ley de Secretos Oficiales, espionaje a cargos políticos (Pegasus), control del CNI."
+    },
+    {
+     "id": "der-memoria",
+     "nombre": "Memoria democrática (memoria histórica)",
+     "incluye": "Ley de Memoria Democrática, su desarrollo o derogación, ley de concordia, víctimas del franquismo, exhumaciones y fosas, Cuelgamuros, Ley de Amnistía de 1977, bienes del franquismo, bebés robados."
+    }
+   ]
+  },
+  {
+   "id": "territorio",
+   "nombre": "Modelo territorial y autogobierno",
+   "subtemas": [
+    {
+     "id": "terr-general",
+     "nombre": "Modelo territorial en general",
+     "incluye": "Modelo de Estado en general, gobernanza multinivel, entradillas del capítulo. La plurinacionalidad va en terr-autodeterminacion."
+    },
+    {
+     "id": "terr-autodeterminacion",
+     "nombre": "Autodeterminación, derecho a decidir y relación con el Estado",
+     "incluye": "Derecho de autodeterminación, derecho a decidir, independencia y secesión, referéndum pactado, reconocimiento nacional y plurinacionalidad, mesa de diálogo entre la Generalitat y el Gobierno, conflicto político, unidad y convivencia territorial."
+    },
+    {
+     "id": "terr-proces-penal",
+     "nombre": "Proceso independentista: amnistía, sedición y causas judiciales",
+     "incluye": "Ley de amnistía, indultos, delitos de sedición, malversación y desórdenes públicos, referéndum no autorizado, artículo 155, suspensión de autonomías, causas judiciales contra el independentismo, lawfare o uso político de la justicia, inelegibilidad de cargos."
+    },
+    {
+     "id": "terr-competencias",
+     "nombre": "Competencias autonómicas, cooperación y acción exterior propia",
+     "incluye": "Desarrollo de los Estatutos y del autogobierno, traspasos pendientes, devolución de competencias al Estado, conflictos ante el Tribunal Constitucional, bilateralidad y comisiones bilaterales, derecho civil propio. Conferencia de Presidentes, cogobernanza, lealtad institucional. Delegaciones exteriores y presencia de las comunidades en la UE. El traspaso de un servicio concreto va con ese servicio."
+    },
+    {
+     "id": "terr-financiacion",
+     "nombre": "Financiación autonómica e inversión del Estado en las comunidades",
+     "incluye": "Sistema de financiación, déficit fiscal, ordinalidad, infrafinanciación, deuda autonómica y FLA, agencias tributarias propias, concierto económico para otras comunidades. Inversión territorializada de los Presupuestos y su ejecución, disposición adicional tercera del Estatuto. El Concierto vasco y el Convenio navarro van en terr-foral."
+    },
+    {
+     "id": "terr-foral",
+     "nombre": "Regímenes forales: Concierto, Convenio y derechos históricos",
+     "incluye": "Concierto Económico vasco, Convenio Económico de Navarra, Disposición Transitoria Cuarta, derechos históricos y fueros, Amejoramiento."
+    },
+    {
+     "id": "terr-insular",
+     "nombre": "Insularidad y regímenes de Canarias y Baleares",
+     "incluye": "Régimen Económico y Fiscal de Canarias (REF), Régimen Especial de Baleares, insularidad, descuento de residente en el transporte, compensación del transporte de mercancías, regiones ultraperiféricas, recuperación de La Palma."
+    },
+    {
+     "id": "terr-local",
+     "nombre": "Ayuntamientos, diputaciones y organización territorial",
+     "incluye": "Ley de Racionalización y Sostenibilidad de la Administración Local, ley de gobiernos locales, haciendas locales, participación en tributos del Estado, pequeños municipios, habilitados nacionales. Supresión o refuerzo de las diputaciones, provincias, veguerías, Administración periférica del Estado, organización territorial propia."
+    }
+   ]
+  },
+  {
+   "id": "instituciones",
+   "nombre": "Instituciones y Administración pública",
+   "subtemas": [
+    {
+     "id": "inst-general",
+     "nombre": "Instituciones en general",
+     "incluye": "Calidad democrática e institucional en general, símbolos nacionales (Bandera, Himno), entradillas del capítulo. La Jefatura del Estado y la estructura del Gobierno van en inst-organos."
+    },
+    {
+     "id": "inst-organos",
+     "nombre": "Jefatura del Estado, Cortes Generales, Gobierno y otros órganos",
+     "incluye": "Monarquía o república, inviolabilidad del Rey, Casa Real, aforamientos, Congreso y Senado, decreto-ley y procedimiento legislativo, Tribunal de Cuentas, independencia de los reguladores. Número de ministerios y altos cargos, gasto político, supresión o creación de organismos, subvenciones a entidades en general. El CGPJ va en jus-cgpj."
+    },
+    {
+     "id": "inst-corrupcion",
+     "nombre": "Transparencia, corrupción e integridad pública",
+     "incluye": "Ley de transparencia, acceso a la información, lucha contra la corrupción, protección de denunciantes o informantes, puertas giratorias, conflictos de intereses, registro de grupos de interés (lobbies), financiación pública de partidos, sindicatos y patronales, códigos éticos. Los aforamientos van en inst-organos."
+    },
+    {
+     "id": "inst-electoral",
+     "nombre": "Sistema electoral, derecho de voto y participación ciudadana",
+     "incluye": "Ley electoral (LOREG), proporcionalidad, circunscripción, listas cremallera, voto a los 16 años, voto exterior, voto de las personas extranjeras, accesibilidad electoral, transfuguismo, debates. Democracia participativa, presupuestos participativos, ley de referendos y consultas, Iniciativa Legislativa Popular."
+    },
+    {
+     "id": "inst-administracion",
+     "nombre": "Administración, función pública y contratación pública",
+     "incluye": "Atención presencial, cita previa, simplificación, evaluación de políticas, sedes en el territorio, Correos, Administración digital. Estatuto del Empleado Público, temporalidad, oposiciones, directivos públicos. Ley de contratos, cláusulas sociales y ambientales, revisión de precios, gestión directa o externalización de servicios."
+    },
+    {
+     "id": "inst-laicidad",
+     "nombre": "Laicidad, libertad religiosa y relaciones con las confesiones",
+     "incluye": "Acuerdos con la Santa Sede, financiación y fiscalidad de las confesiones, inmatriculaciones, neutralidad religiosa de los actos públicos, libertad religiosa, delito contra los sentimientos religiosos. La intolerancia contra creyentes va en der-racismo. La asignatura de religión va en edu-convivencia."
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "nombre": "Política exterior, Unión Europea y defensa",
+   "subtemas": [
+    {
+     "id": "ext-general",
+     "nombre": "Política exterior en general",
+     "incluye": "Principios y prioridades de la acción exterior, servicio exterior, Gibraltar, Ceuta y Melilla, relaciones con Asia, entradillas del capítulo. La OTAN y Estados Unidos van en ext-defensa; África, en ext-magreb."
+    },
+    {
+     "id": "ext-ue",
+     "nombre": "Unión Europea: modelo, reforma e instituciones",
+     "incluye": "Modelo de Europa (federal o de soberanías nacionales), reforma de los tratados, unanimidad, primacía del derecho, Presidencia española del Consejo, Europa social, democracia en la UE, Schengen. La gobernanza económica va en hac-presupuesto; el Pacto Verde, en amb-clima; la defensa europea, en ext-defensa."
+    },
+    {
+     "id": "ext-latam",
+     "nombre": "América Latina (Iberoamérica) y promoción exterior del español",
+     "incluye": "Cumbres Iberoamericanas, UE-CELAC, Venezuela, Cuba y Nicaragua, cooperación con Iberoamérica, legado histórico compartido. Instituto Cervantes, economía de la lengua española y PERTE de la lengua, cooperación entre países hispanohablantes. Los tratados comerciales van en eco-comercio-exterior."
+    },
+    {
+     "id": "ext-magreb",
+     "nombre": "Magreb, Sáhara Occidental, Mediterráneo y África",
+     "incluye": "Relaciones con Marruecos y Argelia, Sáhara Occidental y autodeterminación del pueblo saharaui, cambio de posición del Gobierno en 2022, Unión por el Mediterráneo, Plan África, Sahel y África Occidental, Casa África."
+    },
+    {
+     "id": "ext-ddhh",
+     "nombre": "Conflictos internacionales, derechos humanos y Naciones Unidas",
+     "incluye": "Guerra de Ucrania, Israel y Palestina, Kosovo, mediación. Crímenes de guerra y de lesa humanidad. Reforma de la ONU, multilateralismo o soberanía frente a organismos internacionales. Derechos humanos en la acción exterior, política exterior feminista, diligencia debida. Jurisdicción universal, Corte Penal Internacional, prevención de la tortura. El Sáhara Occidental va en ext-magreb."
+    },
+    {
+     "id": "ext-cooperacion",
+     "nombre": "Cooperación al desarrollo y acción humanitaria",
+     "incluye": "Ayuda oficial al desarrollo y el 0,7 %, Ley de Cooperación, AECID, acción humanitaria, cooperación descentralizada, condicionalidad migratoria de la ayuda, condonación de deuda."
+    },
+    {
+     "id": "ext-defensa",
+     "nombre": "Fuerzas Armadas, gasto en defensa, OTAN y comercio de armas",
+     "incluye": "Gasto en defensa y objetivo del 2 % del PIB, programas e industria de defensa, carrera militar, reserva voluntaria, cuarteles en desuso. Pertenencia a la OTAN, relación con Estados Unidos, defensa europea, misiones internacionales. Exportación de armas, Tratado sobre la Prohibición de las Armas Nucleares, desarme."
+    }
+   ]
+  }
+ ],
+ "ejes": [
+  {
+   "id": "eje-unidad-mercado",
+   "subtema": "eco-pymes",
+   "pregunta": "¿Qué hacer con la garantía de la unidad de mercado?",
+   "posiciones": [
+    {
+     "id": "reforzar",
+     "nombre": "Reforzarla"
+    },
+    {
+     "id": "derogar",
+     "nombre": "Derogar su ley, toda o en parte"
+    }
+   ]
+  },
+  {
+   "id": "eje-mercosur-2023",
+   "subtema": "eco-comercio-exterior",
+   "pregunta": "¿Qué hacer con el acuerdo comercial entre la Unión Europea y Mercosur?",
+   "posiciones": [
+    {
+     "id": "firmar",
+     "nombre": "Firmarlo y ratificarlo"
+    },
+    {
+     "id": "renegociar",
+     "nombre": "Renegociarlo"
+    }
+   ]
+  },
+  {
+   "id": "eje-irpf-2023",
+   "subtema": "hac-irpf",
+   "pregunta": "¿Qué hacer con la tarifa del IRPF?",
+   "posiciones": [
+    {
+     "id": "bajar",
+     "nombre": "Bajar los tipos"
+    },
+    {
+     "id": "deflactar",
+     "nombre": "Ajustarla a la inflación (deflactarla)"
+    },
+    {
+     "id": "subir-altas",
+     "nombre": "Subir los tipos a las rentas más altas"
+    }
+   ]
+  },
+  {
+   "id": "eje-grandes-fortunas",
+   "subtema": "hac-riqueza",
+   "pregunta": "¿Qué hacer con el impuesto temporal a las grandes fortunas?",
+   "posiciones": [
+    {
+     "id": "eliminar",
+     "nombre": "Eliminarlo"
+    },
+    {
+     "id": "evaluar",
+     "nombre": "Evaluarlo antes de decidir sobre su futuro"
+    },
+    {
+     "id": "permanente",
+     "nombre": "Hacerlo permanente o crear un impuesto a la riqueza"
+    }
+   ]
+  },
+  {
+   "id": "eje-patrimonio-sucesiones",
+   "subtema": "hac-riqueza",
+   "pregunta": "¿Qué hacer con los impuestos de Patrimonio y de Sucesiones y Donaciones?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlos en todo el territorio"
+    },
+    {
+     "id": "minimo",
+     "nombre": "Fijar un mínimo común que las comunidades no puedan rebajar"
+    }
+   ]
+  },
+  {
+   "id": "eje-gravamenes-banca-energeticas",
+   "subtema": "hac-riqueza",
+   "pregunta": "¿Qué hacer con los gravámenes temporales a la banca y a las energéticas?",
+   "posiciones": [
+    {
+     "id": "permanentes",
+     "nombre": "Hacerlos permanentes"
+    },
+    {
+     "id": "transitorios",
+     "nombre": "Mantenerlos hasta que se reforme el impuesto de sociedades"
+    },
+    {
+     "id": "evaluar",
+     "nombre": "Evaluar su prórroga y sus ajustes"
+    },
+    {
+     "id": "concertar",
+     "nombre": "Convertirlos en impuestos concertables con los territorios forales"
+    }
+   ]
+  },
+  {
+   "id": "eje-sociedades-2023",
+   "subtema": "hac-sociedades",
+   "pregunta": "¿Qué hacer con el Impuesto sobre Sociedades?",
+   "posiciones": [
+    {
+     "id": "bajar",
+     "nombre": "Bajar el tipo general"
+    },
+    {
+     "id": "bajar-pymes",
+     "nombre": "Bajar el tipo a las pymes"
+    },
+    {
+     "id": "minimo",
+     "nombre": "Asegurar un tipo mínimo efectivo a las grandes empresas"
+    }
+   ]
+  },
+  {
+   "id": "eje-reforma-laboral-2021",
+   "subtema": "trab-legislacion",
+   "pregunta": "¿Qué hacer con la reforma laboral de 2021?",
+   "posiciones": [
+    {
+     "id": "mantener",
+     "nombre": "Mantenerla y desarrollarla"
+    },
+    {
+     "id": "derogar",
+     "nombre": "Derogarla y hacer otra distinta"
+    },
+    {
+     "id": "revertir-anteriores",
+     "nombre": "Revertir lo que mantiene de las reformas de 2010 y 2012"
+    }
+   ]
+  },
+  {
+   "id": "eje-despido-2023",
+   "subtema": "trab-legislacion",
+   "pregunta": "¿Qué hacer con la indemnización por despido?",
+   "posiciones": [
+    {
+     "id": "aumentar",
+     "nombre": "Aumentarla"
+    },
+    {
+     "id": "cuenta-individual",
+     "nombre": "Crear cuentas individuales de cada trabajador con aportación mensual"
+    }
+   ]
+  },
+  {
+   "id": "eje-smi-2023",
+   "subtema": "trab-salarios",
+   "pregunta": "¿Qué hacer con el salario mínimo interprofesional (SMI)?",
+   "posiciones": [
+    {
+     "id": "dialogo",
+     "nombre": "Actualizarlo en el marco del diálogo social"
+    },
+    {
+     "id": "subir",
+     "nombre": "Subirlo"
+    },
+    {
+     "id": "salario-medio",
+     "nombre": "Ligarlo al 60 % del salario medio"
+    },
+    {
+     "id": "propio",
+     "nombre": "Permitir que cada comunidad fije el suyo"
+    }
+   ]
+  },
+  {
+   "id": "eje-jornada-2023",
+   "subtema": "trab-jornada",
+   "pregunta": "¿Qué hacer con la jornada laboral máxima?",
+   "posiciones": [
+    {
+     "id": "reducir-ley",
+     "nombre": "Reducirla por ley sin bajar el salario"
+    },
+    {
+     "id": "incentivar",
+     "nombre": "Incentivar a las empresas que la reduzcan o la concentren"
+    }
+   ]
+  },
+  {
+   "id": "eje-jubilacion-2023",
+   "subtema": "trab-jubilacion",
+   "pregunta": "¿Qué hacer con la edad ordinaria de jubilación?",
+   "posiciones": [
+    {
+     "id": "rebajar",
+     "nombre": "Rebajarla a los 65 años"
+    },
+    {
+     "id": "no-aumentar",
+     "nombre": "Mantenerla sin ningún aumento"
+    },
+    {
+     "id": "esperanza-vida",
+     "nombre": "Vincular sus cambios a la esperanza de vida"
+    }
+   ]
+  },
+  {
+   "id": "eje-ingreso-minimo-2023",
+   "subtema": "soc-pobreza",
+   "pregunta": "¿Qué hacer con el Ingreso Mínimo Vital?",
+   "posiciones": [
+    {
+     "id": "condicionar",
+     "nombre": "Condicionarlo a itinerarios de inserción laboral"
+    },
+    {
+     "id": "facilitar",
+     "nombre": "Consolidarlo y facilitar el acceso"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliar quién puede cobrarlo"
+    },
+    {
+     "id": "traspasar",
+     "nombre": "Traspasar su gestión a las comunidades"
+    }
+   ]
+  },
+  {
+   "id": "eje-gestacion-2023",
+   "subtema": "soc-familias",
+   "pregunta": "¿Qué hacer con la gestación subrogada (gestación por sustitución)?",
+   "posiciones": [
+    {
+     "id": "prohibir",
+     "nombre": "Impedirla"
+    },
+    {
+     "id": "regular",
+     "nombre": "Abrir el debate sobre su posible regulación"
+    }
+   ]
+  },
+  {
+   "id": "eje-gestion-sanidad",
+   "subtema": "san-sns",
+   "pregunta": "¿Qué hacer con la gestión privada de la sanidad pública?",
+   "posiciones": [
+    {
+     "id": "revertir",
+     "nombre": "Revertirla o impedirla por ley"
+    },
+    {
+     "id": "conciertos",
+     "nombre": "Reforzar los conciertos con la sanidad privada"
+    }
+   ]
+  },
+  {
+   "id": "eje-aborto-2023",
+   "subtema": "san-ive",
+   "pregunta": "¿Qué hacer con la regulación de la interrupción voluntaria del embarazo (aborto)?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogar la ley de interrupción voluntaria del embarazo (aborto)"
+    },
+    {
+     "id": "consentimiento",
+     "nombre": "Exigir consentimiento paterno a las menores de edad"
+    },
+    {
+     "id": "garantizar",
+     "nombre": "Garantizarla en la sanidad pública de todo el territorio"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Despenalizarla por completo, sin plazos"
+    }
+   ]
+  },
+  {
+   "id": "eje-eutanasia-2023",
+   "subtema": "san-eutanasia",
+   "pregunta": "¿Qué hacer con la ley de eutanasia (ayuda para morir)?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "revisar",
+     "nombre": "Revisarla con el criterio del Comité de Bioética"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerla y garantizar su aplicación"
+    }
+   ]
+  },
+  {
+   "id": "eje-lomloe-2023",
+   "subtema": "edu-sistema",
+   "pregunta": "¿Qué hacer con la ley de educación de 2020 (LOMLOE)?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Reformarla con un acuerdo social"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerla y aplicarla"
+    },
+    {
+     "id": "ley-propia",
+     "nombre": "Sustituirla por leyes educativas de cada comunidad"
+    }
+   ]
+  },
+  {
+   "id": "eje-concertada-2023",
+   "subtema": "edu-centros",
+   "pregunta": "¿Qué hacer con los conciertos educativos (enseñanza concertada)?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Sustituirlos progresivamente por plazas públicas"
+    },
+    {
+     "id": "subsidiaria",
+     "nombre": "Limitarlos para que sean subsidiarios de la red pública"
+    },
+    {
+     "id": "actualizar",
+     "nombre": "Mantenerlos y actualizar su financiación"
+    },
+    {
+     "id": "libre-eleccion",
+     "nombre": "Garantizar la libre elección de centro, también concertado"
+    }
+   ]
+  },
+  {
+   "id": "eje-ebau-2023",
+   "subtema": "edu-universidad",
+   "pregunta": "¿Qué hacer con la prueba de acceso a la universidad (EBAU)?",
+   "posiciones": [
+    {
+     "id": "comun",
+     "nombre": "Implantar una prueba común en toda España"
+    },
+    {
+     "id": "propia",
+     "nombre": "Respetar el modelo de cada comunidad"
+    }
+   ]
+  },
+  {
+   "id": "eje-selecciones-2023",
+   "subtema": "cul-selecciones",
+   "pregunta": "¿Qué hacer con las selecciones deportivas autonómicas?",
+   "posiciones": [
+    {
+     "id": "reconocer",
+     "nombre": "Permitir que compitan oficialmente en el ámbito internacional"
+    },
+    {
+     "id": "impedir",
+     "nombre": "Suprimir esa posibilidad de la Ley del Deporte"
+    }
+   ]
+  },
+  {
+   "id": "eje-requisito-linguistico",
+   "subtema": "cul-lenguas-oficiales",
+   "pregunta": "¿Qué hacer con el requisito de la lengua cooficial en el empleo público?",
+   "posiciones": [
+    {
+     "id": "exigir",
+     "nombre": "Exigirla al personal del Estado en esos territorios"
+    },
+    {
+     "id": "no-exigir",
+     "nombre": "Impedir que no saberla excluya del acceso a una plaza"
+    }
+   ]
+  },
+  {
+   "id": "eje-lengua-escuela",
+   "subtema": "cul-lengua-ensenanza",
+   "pregunta": "¿Qué hacer con la lengua de enseñanza en las comunidades bilingües?",
+   "posiciones": [
+    {
+     "id": "espanol",
+     "nombre": "Garantizar la enseñanza en español en todo el territorio"
+    },
+    {
+     "id": "ambas",
+     "nombre": "Usar las dos lenguas oficiales como vehiculares, con equilibrio"
+    },
+    {
+     "id": "inmersion",
+     "nombre": "Mantener la inmersión lingüística"
+    },
+    {
+     "id": "familias",
+     "nombre": "Dejar la elección de lengua a las familias"
+    }
+   ]
+  },
+  {
+   "id": "eje-eolica-marina",
+   "subtema": "ener-renovables",
+   "pregunta": "¿Qué hacer con los parques eólicos marinos?",
+   "posiciones": [
+    {
+     "id": "impulsar",
+     "nombre": "Impulsarlos con subastas propias"
+    },
+    {
+     "id": "excluir",
+     "nombre": "Declarar el litoral no apto para instalarlos"
+    }
+   ]
+  },
+  {
+   "id": "eje-mercado-electrico",
+   "subtema": "ener-mercado",
+   "pregunta": "¿Qué hacer con la fijación de precios en el mercado mayorista eléctrico?",
+   "posiciones": [
+    {
+     "id": "reformar",
+     "nombre": "Cambiar el sistema marginalista"
+    },
+    {
+     "id": "no-intervenir",
+     "nombre": "Eliminar las medidas excepcionales de intervención"
+    }
+   ]
+  },
+  {
+   "id": "eje-nuclear-2023",
+   "subtema": "ener-mix",
+   "pregunta": "¿Qué hacer con las centrales nucleares?",
+   "posiciones": [
+    {
+     "id": "prorrogar",
+     "nombre": "Alargar su vida útil"
+    },
+    {
+     "id": "cerrar",
+     "nombre": "Cerrarlas según el calendario previsto"
+    }
+   ]
+  },
+  {
+   "id": "eje-clima-2023",
+   "subtema": "amb-clima",
+   "pregunta": "¿Qué hacer con los compromisos climáticos de España?",
+   "posiciones": [
+    {
+     "id": "abandonar",
+     "nombre": "Derogar la ley de cambio climático y salir del Acuerdo de París"
+    },
+    {
+     "id": "reforzar",
+     "nombre": "Aumentar los objetivos de reducción de emisiones"
+    }
+   ]
+  },
+  {
+   "id": "eje-costas-2023",
+   "subtema": "amb-costas",
+   "pregunta": "¿Qué hacer con la Ley de Costas?",
+   "posiciones": [
+    {
+     "id": "actividades",
+     "nombre": "Reformarla para mantener los usos y actividades existentes"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliar la zona de servidumbre de protección"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerla y completar el deslinde"
+    },
+    {
+     "id": "competencias",
+     "nombre": "Reformarla para dar más competencias a las comunidades"
+    }
+   ]
+  },
+  {
+   "id": "eje-zonas-bajas-emisiones",
+   "subtema": "amb-residuos",
+   "pregunta": "¿Qué hacer con las zonas de bajas emisiones?",
+   "posiciones": [
+    {
+     "id": "extender",
+     "nombre": "Implantarlas o extenderlas"
+    },
+    {
+     "id": "sin-restringir",
+     "nombre": "Reducir el tráfico sin restringir por tipo o antigüedad del vehículo"
+    }
+   ]
+  },
+  {
+   "id": "eje-tauromaquia-2023",
+   "subtema": "amb-animales",
+   "pregunta": "¿Qué hacer con la tauromaquia?",
+   "posiciones": [
+    {
+     "id": "apoyar",
+     "nombre": "Apoyarla y defenderla"
+    },
+    {
+     "id": "retirar-apoyo",
+     "nombre": "Retirarle la protección cultural y la financiación pública"
+    },
+    {
+     "id": "abolir",
+     "nombre": "Abolir las corridas de toros"
+    }
+   ]
+  },
+  {
+   "id": "eje-trasvases",
+   "subtema": "amb-agua-planificacion",
+   "pregunta": "¿Qué hacer con los trasvases de agua entre cuencas?",
+   "posiciones": [
+    {
+     "id": "ampliar",
+     "nombre": "Interconectar todas las cuencas"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Garantizar los existentes y buscar alternativas"
+    },
+    {
+     "id": "eliminar",
+     "nombre": "Eliminarlos"
+    }
+   ]
+  },
+  {
+   "id": "eje-regadio-2023",
+   "subtema": "amb-agua-planificacion",
+   "pregunta": "¿Qué hacer con la superficie de regadío?",
+   "posiciones": [
+    {
+     "id": "ampliar",
+     "nombre": "Ampliarla"
+    },
+    {
+     "id": "sostenibles",
+     "nombre": "Permitir nuevos regadíos si son sostenibles"
+    },
+    {
+     "id": "moratoria",
+     "nombre": "Aplicar una moratoria"
+    }
+   ]
+  },
+  {
+   "id": "eje-lobo-2023",
+   "subtema": "agri-rural",
+   "pregunta": "¿Qué hacer con la protección legal del lobo?",
+   "posiciones": [
+    {
+     "id": "excluir",
+     "nombre": "Sacarlo de la lista de protección especial en todo el territorio"
+    },
+    {
+     "id": "norte-duero",
+     "nombre": "Sacar de la lista solo a las poblaciones al norte del Duero"
+    },
+    {
+     "id": "catalogar",
+     "nombre": "Incluirlo en el catálogo de especies amenazadas"
+    }
+   ]
+  },
+  {
+   "id": "eje-peajes",
+   "subtema": "trans-carreteras",
+   "pregunta": "¿Qué hacer con los peajes de las autopistas?",
+   "posiciones": [
+    {
+     "id": "pago-por-uso",
+     "nombre": "Implantar el pago por uso o una viñeta"
+    },
+    {
+     "id": "gratuidad",
+     "nombre": "Mantener o ampliar la gratuidad"
+    }
+   ]
+  },
+  {
+   "id": "eje-motor-combustion",
+   "subtema": "trans-publico",
+   "pregunta": "¿Qué hacer con los vehículos con motor de combustión?",
+   "posiciones": [
+    {
+     "id": "permitir",
+     "nombre": "Permitir que se fabriquen después de 2035"
+    },
+    {
+     "id": "retirar",
+     "nombre": "Fijar 2040 como fecha para que dejen de circular"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-vivienda-2023",
+   "subtema": "viv-alquiler",
+   "pregunta": "¿Qué hacer con la ley estatal de vivienda de 2023?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "desarrollar",
+     "nombre": "Desarrollarla y aplicarla"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliarla con más obligaciones y control del alquiler"
+    },
+    {
+     "id": "autonomicas",
+     "nombre": "Dejar la regulación del alquiler a las comunidades"
+    }
+   ]
+  },
+  {
+   "id": "eje-regularizacion-2023",
+   "subtema": "mig-extranjeria",
+   "pregunta": "¿Qué hacer con los extranjeros en situación administrativa irregular?",
+   "posiciones": [
+    {
+     "id": "expulsar",
+     "nombre": "Expulsarlos y suprimir el arraigo"
+    },
+    {
+     "id": "por-trabajo",
+     "nombre": "Dar permiso a quien tenga contrato, sin pasar por el arraigo"
+    },
+    {
+     "id": "regularizar",
+     "nombre": "Regularizarlos con un proceso extraordinario o permanente"
+    }
+   ]
+  },
+  {
+   "id": "eje-nacionalidad-2023",
+   "subtema": "mig-extranjeria",
+   "pregunta": "¿Qué hacer con los requisitos para obtener la nacionalidad española?",
+   "posiciones": [
+    {
+     "id": "endurecer",
+     "nombre": "Aumentarlos y revisar la nacionalidad por nacimiento"
+    },
+    {
+     "id": "reducir",
+     "nombre": "Reducir los plazos y eliminar el examen y las tasas"
+    }
+   ]
+  },
+  {
+   "id": "eje-devoluciones-frontera",
+   "subtema": "mig-fronteras",
+   "pregunta": "¿Qué hacer con las devoluciones de migrantes en la frontera?",
+   "posiciones": [
+    {
+     "id": "eliminar",
+     "nombre": "Ponerles fin"
+    },
+    {
+     "id": "garantias",
+     "nombre": "Regularlas para que cumplan los tratados internacionales"
+    },
+    {
+     "id": "devolver",
+     "nombre": "Devolver de inmediato a quien llegue de forma irregular"
+    }
+   ]
+  },
+  {
+   "id": "eje-cie-2023",
+   "subtema": "mig-fronteras",
+   "pregunta": "¿Qué hacer con los Centros de Internamiento de Extranjeros (CIE)?",
+   "posiciones": [
+    {
+     "id": "cerrar",
+     "nombre": "Cerrarlos"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Reformar su reglamento y buscar alternativas al internamiento"
+    }
+   ]
+  },
+  {
+   "id": "eje-menores-migrantes",
+   "subtema": "mig-menores",
+   "pregunta": "¿Qué hacer con los menores extranjeros no acompañados?",
+   "posiciones": [
+    {
+     "id": "repatriar",
+     "nombre": "Repatriarlos con sus familias"
+    },
+    {
+     "id": "repartir",
+     "nombre": "Repartir su acogida entre todas las comunidades"
+    },
+    {
+     "id": "integrar",
+     "nombre": "Acogerlos y facilitarles permisos e integración"
+    }
+   ]
+  },
+  {
+   "id": "eje-prestaciones-extranjeros",
+   "subtema": "mig-prestaciones",
+   "pregunta": "¿Qué hacer con el acceso de los extranjeros a las ayudas y a la sanidad?",
+   "posiciones": [
+    {
+     "id": "preferencia",
+     "nombre": "Dar preferencia a los españoles y exigir residencia legal"
+    },
+    {
+     "id": "universal",
+     "nombre": "Garantizar el acceso sin distinción de origen o situación"
+    }
+   ]
+  },
+  {
+   "id": "eje-cgpj-2023",
+   "subtema": "jus-cgpj",
+   "pregunta": "¿Quién debe elegir a los vocales del Consejo General del Poder Judicial?",
+   "posiciones": [
+    {
+     "id": "jueces-todos",
+     "nombre": "Atribuir a los jueces la elección de todos los vocales"
+    },
+    {
+     "id": "jueces-doce",
+     "nombre": "Atribuir a los jueces la elección de los 12 de procedencia judicial"
+    },
+    {
+     "id": "parlamento",
+     "nombre": "Mantener la elección por las Cortes"
+    }
+   ]
+  },
+  {
+   "id": "eje-instruccion-penal",
+   "subtema": "jus-cgpj",
+   "pregunta": "¿Quién debe dirigir la instrucción de los procesos penales?",
+   "posiciones": [
+    {
+     "id": "fiscal",
+     "nombre": "Atribuirla al Ministerio Fiscal, con un juez de garantías"
+    },
+    {
+     "id": "juez",
+     "nombre": "Rechazar que pase al Ministerio Fiscal"
+    }
+   ]
+  },
+  {
+   "id": "eje-prision-permanente",
+   "subtema": "jus-penal",
+   "pregunta": "¿Qué hacer con la prisión permanente revisable?",
+   "posiciones": [
+    {
+     "id": "ampliar",
+     "nombre": "Mantenerla y ampliarla a más delitos"
+    },
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    }
+   ]
+  },
+  {
+   "id": "eje-policias-autonomicas",
+   "subtema": "jus-policia",
+   "pregunta": "¿Qué hacer con las policías autonómicas?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlas e integrar a sus miembros en los cuerpos nacionales"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Darles las competencias de los cuerpos estatales en su territorio"
+    }
+   ]
+  },
+  {
+   "id": "eje-paridad-2023",
+   "subtema": "der-igualdad-genero",
+   "pregunta": "¿Qué hacer con las cuotas y la paridad entre mujeres y hombres?",
+   "posiciones": [
+    {
+     "id": "eliminar",
+     "nombre": "Eliminar las cuotas"
+    },
+    {
+     "id": "fomentar",
+     "nombre": "Fomentar la presencia equilibrada con planes y otras medidas"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Exigir la paridad en más órganos"
+    }
+   ]
+  },
+  {
+   "id": "eje-violencia-genero-2023",
+   "subtema": "der-violencia-genero",
+   "pregunta": "¿Qué hacer con la ley y el Pacto contra la violencia de género (violencia machista)?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogar la ley y proteger a toda víctima de violencia en el hogar"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerlos y seguir desarrollándolos"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliar la ley a todas las formas de violencia contra las mujeres"
+    }
+   ]
+  },
+  {
+   "id": "eje-libertad-sexual",
+   "subtema": "der-violencia-genero",
+   "pregunta": "¿Qué hacer con la ley de libertad sexual de 2022?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "revisar",
+     "nombre": "Corregirla en una revisión del Código Penal"
+    },
+    {
+     "id": "aplicar",
+     "nombre": "Aplicarla y garantizar sus recursos"
+    }
+   ]
+  },
+  {
+   "id": "eje-prostitucion-2023",
+   "subtema": "der-trata",
+   "pregunta": "¿Qué hacer con la prostitución?",
+   "posiciones": [
+    {
+     "id": "abolir",
+     "nombre": "Abolirla y perseguir a quien se lucra con ella"
+    },
+    {
+     "id": "derechos",
+     "nombre": "Dejar de penalizar a quien la ejerce y reconocerle derechos"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-trans-2023",
+   "subtema": "der-lgtbi",
+   "pregunta": "¿Qué hacer con la Ley 4/2023, de personas trans y derechos LGTBI?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "sustituir",
+     "nombre": "Aprobar una nueva ley con más diálogo y consenso"
+    },
+    {
+     "id": "desarrollar",
+     "nombre": "Desarrollarla y aplicarla"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliarla a menores de 12 años y personas no binarias"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-seguridad-ciudadana",
+   "subtema": "der-libertades",
+   "pregunta": "¿Qué hacer con la Ley de Protección de la Seguridad Ciudadana de 2015?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Modificarla o derogarla solo en parte"
+    }
+   ]
+  },
+  {
+   "id": "eje-simbolos-corona",
+   "subtema": "der-libertades",
+   "pregunta": "¿Qué hacer con los delitos de ultraje a los símbolos y de injurias a la Corona?",
+   "posiciones": [
+    {
+     "id": "agravar",
+     "nombre": "Agravar sus penas"
+    },
+    {
+     "id": "derogar",
+     "nombre": "Derogarlos"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Reformarlos para proteger la libertad de expresión"
+    }
+   ]
+  },
+  {
+   "id": "eje-memoria-2023",
+   "subtema": "der-memoria",
+   "pregunta": "¿Qué hacer con la Ley de Memoria Democrática (memoria histórica)?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla y, en su caso, aprobar otra norma"
+    },
+    {
+     "id": "desarrollar",
+     "nombre": "Desarrollarla y aplicarla"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Ampliarla a más víctimas y periodos"
+    }
+   ]
+  },
+  {
+   "id": "eje-referendo-autodeterminacion",
+   "subtema": "terr-autodeterminacion",
+   "pregunta": "¿Qué hacer con los referendos de autodeterminación (derecho a decidir)?",
+   "posiciones": [
+    {
+     "id": "reconocer",
+     "nombre": "Reconocer ese derecho y poder ejercerlo en las urnas"
+    },
+    {
+     "id": "castigar",
+     "nombre": "Castigar penalmente su convocatoria sin autorización"
+    }
+   ]
+  },
+  {
+   "id": "eje-sedicion-2023",
+   "subtema": "terr-proces-penal",
+   "pregunta": "¿Qué hacer con la reforma penal de 2022 sobre sedición y malversación?",
+   "posiciones": [
+    {
+     "id": "revertir",
+     "nombre": "Revertirla y recuperar el delito de sedición"
+    },
+    {
+     "id": "ajustar",
+     "nombre": "Reformar de nuevo malversación y desórdenes según la norma europea"
+    }
+   ]
+  },
+  {
+   "id": "eje-amnistia-proces",
+   "subtema": "terr-proces-penal",
+   "pregunta": "¿Qué hacer con las condenas y causas penales del proceso independentista?",
+   "posiciones": [
+    {
+     "id": "amnistia",
+     "nombre": "Aprobar una ley de amnistía"
+    },
+    {
+     "id": "sin-indultos",
+     "nombre": "Impedir los indultos por delitos contra la integridad territorial"
+    }
+   ]
+  },
+  {
+   "id": "eje-competencias-autonomicas",
+   "subtema": "terr-competencias",
+   "pregunta": "¿Qué hacer con las competencias de las comunidades autónomas?",
+   "posiciones": [
+    {
+     "id": "devolver",
+     "nombre": "Devolver competencias al Estado, como educación, sanidad, seguridad o justicia"
+    },
+    {
+     "id": "delimitar",
+     "nombre": "Delimitarlas con más precisión"
+    },
+    {
+     "id": "defender",
+     "nombre": "Respetar y defender las que ya tienen"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Traspasarles más y ampliar el autogobierno"
+    }
+   ]
+  },
+  {
+   "id": "eje-financiacion-2023",
+   "subtema": "terr-financiacion",
+   "pregunta": "¿Qué hacer con la financiación de las comunidades de régimen común?",
+   "posiciones": [
+    {
+     "id": "reformar",
+     "nombre": "Reformar el modelo común para repartir los recursos"
+    },
+    {
+     "id": "recaudacion-propia",
+     "nombre": "Pasar a que la comunidad recaude todos sus impuestos"
+    },
+    {
+     "id": "gestion-estatal",
+     "nombre": "Centralizar la gestión de todos los tributos en el Estado"
+    }
+   ]
+  },
+  {
+   "id": "eje-regimenes-forales",
+   "subtema": "terr-foral",
+   "pregunta": "¿Qué hacer con los regímenes fiscales forales (Concierto y Convenio)?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlos"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerlos y defenderlos"
+    }
+   ]
+  },
+  {
+   "id": "eje-diputaciones-2023",
+   "subtema": "terr-local",
+   "pregunta": "¿Qué hacer con las diputaciones provinciales?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlas"
+    },
+    {
+     "id": "reforzar",
+     "nombre": "Reforzar su capacidad administrativa y técnica"
+    }
+   ]
+  },
+  {
+   "id": "eje-monarquia",
+   "subtema": "inst-organos",
+   "pregunta": "¿Qué hacer con la monarquía?",
+   "posiciones": [
+    {
+     "id": "republica",
+     "nombre": "Sustituirla por una república o someterla a referéndum"
+    },
+    {
+     "id": "limitar",
+     "nombre": "Limitar la inviolabilidad del Rey"
+    },
+    {
+     "id": "proteger",
+     "nombre": "Reforzar la protección jurídica de la Corona"
+    }
+   ]
+  },
+  {
+   "id": "eje-senado",
+   "subtema": "inst-organos",
+   "pregunta": "¿Qué hacer con el Senado?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlo"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Reformarlo como cámara de representación territorial"
+    }
+   ]
+  },
+  {
+   "id": "eje-acuerdos-santa-sede",
+   "subtema": "inst-laicidad",
+   "pregunta": "¿Qué hacer con los acuerdos entre el Estado y la Santa Sede?",
+   "posiciones": [
+    {
+     "id": "denunciar",
+     "nombre": "Denunciarlos o anularlos"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantener la relación con la Iglesia católica en ese marco"
+    }
+   ]
+  },
+  {
+   "id": "eje-unanimidad-ue",
+   "subtema": "ext-ue",
+   "pregunta": "¿Qué hacer con la regla de la unanimidad en la Unión Europea?",
+   "posiciones": [
+    {
+     "id": "recuperar",
+     "nombre": "Recuperarla donde ya no se aplica"
+    },
+    {
+     "id": "mayoria",
+     "nombre": "Sustituirla por mayorías cualificadas en más materias"
+    }
+   ]
+  },
+  {
+   "id": "eje-sahara",
+   "subtema": "ext-magreb",
+   "pregunta": "¿Qué hacer respecto al Sáhara Occidental?",
+   "posiciones": [
+    {
+     "id": "via-onu",
+     "nombre": "Apoyar una solución aceptada por las partes en la ONU"
+    },
+    {
+     "id": "libre-determinacion",
+     "nombre": "Defender la libre determinación del pueblo saharaui"
+    }
+   ]
+  },
+  {
+   "id": "eje-ucrania-armas",
+   "subtema": "ext-ddhh",
+   "pregunta": "¿Qué hacer con el apoyo a Ucrania?",
+   "posiciones": [
+    {
+     "id": "militar",
+     "nombre": "Mantenerlo, también con ayuda militar"
+    },
+    {
+     "id": "apoyar",
+     "nombre": "Mantenerlo, sin precisar si con ayuda militar"
+    },
+    {
+     "id": "fin-guerra",
+     "nombre": "Mantenerlo y buscar el fin de la guerra"
+    },
+    {
+     "id": "condicionar",
+     "nombre": "Impedir la venta de armas si hay riesgo para los derechos humanos"
+    },
+    {
+     "id": "cesar",
+     "nombre": "Dejar de enviar armas y reforzar la ayuda humanitaria"
+    }
+   ]
+  },
+  {
+   "id": "eje-otan-2023",
+   "subtema": "ext-defensa",
+   "pregunta": "¿Qué hacer con la pertenencia de España a la OTAN?",
+   "posiciones": [
+    {
+     "id": "salir",
+     "nombre": "Salir de la alianza"
+    },
+    {
+     "id": "reducir-dependencia",
+     "nombre": "Depender menos de ella con una defensa europea propia"
+    },
+    {
+     "id": "seguir",
+     "nombre": "Seguir en ella y cumplir los compromisos"
+    }
+   ]
+  },
+  {
+   "id": "eje-gasto-defensa",
+   "subtema": "ext-defensa",
+   "pregunta": "¿Qué hacer con el gasto en defensa?",
+   "posiciones": [
+    {
+     "id": "aumentar",
+     "nombre": "Aumentarlo"
+    },
+    {
+     "id": "reducir",
+     "nombre": "Reducirlo o anular su aumento"
+    }
+   ]
+  },
+  {
+   "id": "eje-ministerio-igualdad",
+   "subtema": "der-igualdad-genero",
+   "pregunta": "¿Qué hacer con el Ministerio de Igualdad?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlo"
+    },
+    {
+     "id": "mantener",
+     "nombre": "Mantenerlo y reforzarlo"
+    }
+   ]
+  },
+  {
+   "id": "eje-accion-exterior-autonomica",
+   "subtema": "terr-competencias",
+   "pregunta": "¿Qué hacer con la acción exterior de las comunidades autónomas?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirla y reservarla al Estado"
+    },
+    {
+     "id": "coordinar",
+     "nombre": "Facilitarla en la Unión Europea bajo la coordinación del Estado"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Mantener y reforzar sus delegaciones y su presencia exterior"
+    }
+   ]
+  },
+  {
+   "id": "eje-agenda-2030",
+   "subtema": "ext-cooperacion",
+   "pregunta": "¿Qué hacer con la Agenda 2030 de Naciones Unidas?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimir sus oficinas y el gasto público para aplicarla"
+    },
+    {
+     "id": "cumplir",
+     "nombre": "Cumplirla y dedicar políticas públicas a sus objetivos"
+    }
+   ]
+  },
+  {
+   "id": "eje-pacto-verde",
+   "subtema": "amb-clima",
+   "pregunta": "¿Qué hacer con el Pacto Verde Europeo?",
+   "posiciones": [
+    {
+     "id": "suspender",
+     "nombre": "Suspenderlo y revisarlo entero"
+    },
+    {
+     "id": "flexibilizar",
+     "nombre": "Flexibilizar sus objetivos y su calendario"
+    },
+    {
+     "id": "reforzar",
+     "nombre": "Cumplir sus objetivos o reforzar sus instrumentos"
+    }
+   ]
+  },
+  {
+   "id": "eje-modelo-ue",
+   "subtema": "ext-ue",
+   "pregunta": "¿Qué hacer con el modelo de integración de la Unión Europea?",
+   "posiciones": [
+    {
+     "id": "estados",
+     "nombre": "Dar más protagonismo a los Estados miembros"
+    },
+    {
+     "id": "instituciones",
+     "nombre": "Dar más poder al Parlamento y a las demás instituciones comunes"
+    },
+    {
+     "id": "federal",
+     "nombre": "Avanzar hacia una Unión federal"
+    }
+   ]
+  },
+  {
+   "id": "eje-primacia-derecho-ue",
+   "subtema": "ext-ue",
+   "pregunta": "¿Qué hacer con la primacía del Derecho de la Unión Europea?",
+   "posiciones": [
+    {
+     "id": "nacional",
+     "nombre": "Anteponer la Constitución y el Derecho nacional"
+    },
+    {
+     "id": "respetar",
+     "nombre": "Respetarla en todos los niveles de la Administración"
+    }
+   ]
+  },
+  {
+   "id": "eje-deficit-deuda",
+   "subtema": "hac-presupuesto",
+   "pregunta": "¿Qué hacer con los límites legales al déficit y a la deuda pública?",
+   "posiciones": [
+    {
+     "id": "cumplir",
+     "nombre": "Cumplirlos y reducir el déficit y la deuda"
+    },
+    {
+     "id": "flexibilizar",
+     "nombre": "Flexibilizarlos para permitir más inversión pública"
+    },
+    {
+     "id": "derogar",
+     "nombre": "Rechazarlos y derogar la prioridad del pago de la deuda"
+    },
+    {
+     "id": "diferenciar",
+     "nombre": "Fijar límites distintos para cada comunidad autónoma"
+    }
+   ]
+  },
+  {
+   "id": "eje-desalojo-viviendas",
+   "subtema": "viv-okupacion",
+   "pregunta": "¿Qué hacer con el plazo para desalojar una vivienda ocupada ilegalmente?",
+   "posiciones": [
+    {
+     "id": "24-horas",
+     "nombre": "Fijarlo en un máximo de 24 horas"
+    },
+    {
+     "id": "48-horas",
+     "nombre": "Fijarlo en un máximo de 48 horas"
+    }
+   ]
+  },
+  {
+   "id": "eje-educacion-especial",
+   "subtema": "edu-convivencia",
+   "pregunta": "¿Qué hacer con los centros de educación especial?",
+   "posiciones": [
+    {
+     "id": "mantener",
+     "nombre": "Mantenerlos como opción que puedan elegir las familias"
+    },
+    {
+     "id": "integrar",
+     "nombre": "Integrarlos en la red ordinaria"
+    }
+   ]
+  },
+  {
+   "id": "eje-educacion-sexual",
+   "subtema": "edu-convivencia",
+   "pregunta": "¿Qué hacer con la educación afectivo-sexual en los centros educativos?",
+   "posiciones": [
+    {
+     "id": "autorizacion",
+     "nombre": "Exigir que las familias conozcan y acepten sus contenidos"
+    },
+    {
+     "id": "impartir",
+     "nombre": "Impartirla o reforzarla"
+    }
+   ]
+  },
+  {
+   "id": "eje-aforamientos",
+   "subtema": "inst-organos",
+   "pregunta": "¿Qué hacer con los aforamientos de los cargos públicos?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlos por completo"
+    },
+    {
+     "id": "limitar",
+     "nombre": "Limitarlos a los actos propios del cargo"
+    }
+   ]
+  },
+  {
+   "id": "eje-copago-farmaceutico",
+   "subtema": "san-medicamentos",
+   "pregunta": "¿Qué hacer con el copago farmacéutico?",
+   "posiciones": [
+    {
+     "id": "progresivo",
+     "nombre": "Reducirlo para las rentas más bajas"
+    },
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlo"
+    }
+   ]
+  },
+  {
+   "id": "eje-palestina",
+   "subtema": "ext-ddhh",
+   "pregunta": "¿Qué hacer respecto al Estado palestino?",
+   "posiciones": [
+    {
+     "id": "reconocer",
+     "nombre": "Reconocerlo"
+    },
+    {
+     "id": "dos-estados",
+     "nombre": "Apoyar la negociación de una solución de dos Estados"
+    }
+   ]
+  },
+  {
+   "id": "eje-fiscal-general",
+   "subtema": "jus-cgpj",
+   "pregunta": "¿Qué hacer con el nombramiento y el mandato del fiscal general del Estado?",
+   "posiciones": [
+    {
+     "id": "mandato",
+     "nombre": "Fijar un mandato de cinco años, desvinculado del Gobierno"
+    },
+    {
+     "id": "parlamento",
+     "nombre": "Encargar su designación al Parlamento"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-familias",
+   "subtema": "soc-familias",
+   "pregunta": "¿Qué hacer con el proyecto de Ley de Familias?",
+   "posiciones": [
+    {
+     "id": "paralizar",
+     "nombre": "Paralizar su tramitación"
+    },
+    {
+     "id": "aprobar",
+     "nombre": "Aprobar una ley que reconozca los distintos tipos de familia"
+    }
+   ]
+  },
+  {
+   "id": "eje-mar-menor",
+   "subtema": "amb-biodiversidad",
+   "pregunta": "¿Qué hacer con la ley que da personalidad jurídica al Mar Menor?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla y sustituirla por otra ley de protección"
+    },
+    {
+     "id": "extender",
+     "nombre": "Extender esa defensa judicial a otros ecosistemas"
+    }
+   ]
+  },
+  {
+   "id": "eje-presas",
+   "subtema": "amb-agua-planificacion",
+   "pregunta": "¿Qué hacer con las presas, los azudes y otras obras fluviales?",
+   "posiciones": [
+    {
+     "id": "conservar",
+     "nombre": "Conservar las existentes y construir más"
+    },
+    {
+     "id": "retirar",
+     "nombre": "Retirar las que estén obsoletas"
+    }
+   ]
+  },
+  {
+   "id": "eje-paradores",
+   "subtema": "eco-turismo",
+   "pregunta": "¿Qué hacer con la red estatal de Paradores?",
+   "posiciones": [
+    {
+     "id": "mantener",
+     "nombre": "Mantener la empresa y seguir modernizando sus establecimientos"
+    },
+    {
+     "id": "traspasar",
+     "nombre": "Traspasar sus establecimientos a las comunidades autónomas"
+    }
+   ]
+  },
+  {
+   "id": "eje-dinero-efectivo",
+   "subtema": "eco-pymes",
+   "pregunta": "¿Qué hacer con el pago en efectivo?",
+   "posiciones": [
+    {
+     "id": "garantizar",
+     "nombre": "Garantizar que se pueda seguir usando"
+    },
+    {
+     "id": "reducir",
+     "nombre": "Reducirlo al máximo en favor del pago electrónico"
+    }
+   ]
+  },
+  {
+   "id": "eje-banca-publica",
+   "subtema": "eco-pymes",
+   "pregunta": "¿Qué hacer con la banca pública?",
+   "posiciones": [
+    {
+     "id": "estatal",
+     "nombre": "Crear un banco público estatal"
+    },
+    {
+     "id": "autonomica",
+     "nombre": "Reconocer plenamente la banca pública de las comunidades"
+    }
+   ]
+  },
+  {
+   "id": "eje-puertos-aeropuertos",
+   "subtema": "trans-aeropuertos",
+   "pregunta": "¿Qué hacer con la gestión de los puertos y aeropuertos del Estado?",
+   "posiciones": [
+    {
+     "id": "traspasar",
+     "nombre": "Traspasarla a las comunidades autónomas"
+    },
+    {
+     "id": "compartir",
+     "nombre": "Compartirla con las administraciones de cada territorio"
+    }
+   ]
+  },
+  {
+   "id": "eje-permisos-nacimiento",
+   "subtema": "soc-familias",
+   "pregunta": "¿Qué hacer con la duración de los permisos por nacimiento y cuidado?",
+   "posiciones": [
+    {
+     "id": "20-semanas",
+     "nombre": "Ampliarlos a 20 semanas"
+    },
+    {
+     "id": "seis-meses",
+     "nombre": "Ampliarlos a seis meses"
+    }
+   ]
+  },
+  {
+   "id": "eje-descuentos-transporte",
+   "subtema": "trans-publico",
+   "pregunta": "¿Qué hacer con los descuentos y la gratuidad del transporte público?",
+   "posiciones": [
+    {
+     "id": "permanentes",
+     "nombre": "Prorrogarlos o hacerlos permanentes"
+    },
+    {
+     "id": "edad",
+     "nombre": "Ampliarlos para niños, estudiantes o jóvenes"
+    },
+    {
+     "id": "renta",
+     "nombre": "Asociar el precio a la renta"
+    }
+   ]
+  },
+  {
+   "id": "eje-modelo-territorial",
+   "subtema": "terr-general",
+   "pregunta": "¿Qué hacer con el modelo territorial del Estado?",
+   "posiciones": [
+    {
+     "id": "unitario",
+     "nombre": "Pasar a un Estado unitario descentralizado administrativamente"
+    },
+    {
+     "id": "autonomico",
+     "nombre": "Conservar el Estado autonómico y reforzar la cooperación entre gobiernos"
+    },
+    {
+     "id": "plurinacional",
+     "nombre": "Avanzar hacia un Estado plurinacional o federal"
+    },
+    {
+     "id": "estado-propio",
+     "nombre": "Constituir un Estado propio, independiente o soberano"
+    }
+   ]
+  },
+  {
+   "id": "eje-cannabis-2023",
+   "subtema": "san-salud-publica",
+   "pregunta": "¿Qué hacer con la regulación del cannabis?",
+   "posiciones": [
+    {
+     "id": "medicinal",
+     "nombre": "Autorizar y regular su uso medicinal"
+    },
+    {
+     "id": "integral",
+     "nombre": "Regularlo íntegramente, también el autoconsumo"
+    }
+   ]
+  },
+  {
+   "id": "eje-horarios-comerciales",
+   "subtema": "eco-comercio",
+   "pregunta": "¿Qué hacer con la regulación de los horarios comerciales?",
+   "posiciones": [
+    {
+     "id": "autonomica",
+     "nombre": "Devolverla a la competencia de las comunidades autónomas"
+    },
+    {
+     "id": "limitar",
+     "nombre": "Limitar por ley la libertad de horarios y la apertura en festivos"
+    }
+   ]
+  },
+  {
+   "id": "eje-fiscalidad-confesiones",
+   "subtema": "inst-laicidad",
+   "pregunta": "¿Qué hacer con la financiación y los beneficios fiscales de las confesiones religiosas?",
+   "posiciones": [
+    {
+     "id": "suprimir",
+     "nombre": "Suprimirlos"
+    },
+    {
+     "id": "igualar",
+     "nombre": "Aplicarles el régimen de las entidades sin ánimo de lucro"
+    },
+    {
+     "id": "extender",
+     "nombre": "Extender los beneficios fiscales a más confesiones"
+    }
+   ]
+  },
+  {
+   "id": "eje-exportacion-armas",
+   "subtema": "ext-defensa",
+   "pregunta": "¿Qué hacer con la exportación de armas?",
+   "posiciones": [
+    {
+     "id": "suspender",
+     "nombre": "Suspenderla a cualquier Estado"
+    },
+    {
+     "id": "derechos-humanos",
+     "nombre": "Prohibirla a los países que vulneren los derechos humanos"
+    }
+   ]
+  },
+  {
+   "id": "eje-idi-militar",
+   "subtema": "ext-defensa",
+   "pregunta": "¿Qué hacer con la inversión pública en investigación militar (I+D+i)?",
+   "posiciones": [
+    {
+     "id": "impulsar",
+     "nombre": "Impulsarla con nuevos proyectos y centros"
+    },
+    {
+     "id": "reducir",
+     "nombre": "Reducirla en favor de la investigación civil"
+    }
+   ]
+  },
+  {
+   "id": "eje-iva-alimentos",
+   "subtema": "hac-irpf",
+   "pregunta": "¿Qué hacer con el IVA de los alimentos?",
+   "posiciones": [
+    {
+     "id": "temporal",
+     "nombre": "Bajarlo de forma temporal en algunos productos"
+    },
+    {
+     "id": "permanente",
+     "nombre": "Bajarlo de forma permanente o en todos los productos"
+    }
+   ]
+  },
+  {
+   "id": "eje-planes-pensiones",
+   "subtema": "trab-pensiones",
+   "pregunta": "¿Qué hacer con los planes de pensiones que complementan la pensión pública?",
+   "posiciones": [
+    {
+     "id": "empleo",
+     "nombre": "Impulsar los planes de empleo acordados en las empresas"
+    },
+    {
+     "id": "publicos",
+     "nombre": "Crear planes públicos y retirar los incentivos a los privados"
+    }
+   ]
+  },
+  {
+   "id": "eje-hidroelectricas",
+   "subtema": "ener-mercado",
+   "pregunta": "¿Qué hacer con la gestión de las centrales hidroeléctricas?",
+   "posiciones": [
+    {
+     "id": "estatal",
+     "nombre": "Recuperarlas para que las gestionen organismos públicos"
+    },
+    {
+     "id": "comunidades",
+     "nombre": "Traspasarlas a las comunidades autónomas"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-administracion-local",
+   "subtema": "terr-local",
+   "pregunta": "¿Qué hacer con las leyes estatales de régimen local (Ley de Bases y LRSAL)?",
+   "posiciones": [
+    {
+     "id": "derogar-lrsal",
+     "nombre": "Derogar la ley de reforma local de 2013 (LRSAL)"
+    },
+    {
+     "id": "reformar-bases",
+     "nombre": "Reformar en profundidad la Ley de Bases del Régimen Local"
+    }
+   ]
+  },
+  {
+   "id": "eje-ley-extranjeria",
+   "subtema": "mig-extranjeria",
+   "pregunta": "¿Qué hacer con la Ley de Extranjería?",
+   "posiciones": [
+    {
+     "id": "derogar",
+     "nombre": "Derogarla y sustituirla por otra ley"
+    },
+    {
+     "id": "reformar",
+     "nombre": "Reformarla en parte"
+    }
+   ]
+  },
+  {
+   "id": "eje-prestacion-hijo",
+   "subtema": "soc-familias",
+   "pregunta": "¿Qué hacer con la prestación económica por hijo a cargo?",
+   "posiciones": [
+    {
+     "id": "universal",
+     "nombre": "Darla a todas las familias, sin límite de renta"
+    },
+    {
+     "id": "ampliar",
+     "nombre": "Aumentar la cuantía y el alcance de la actual"
+    }
+   ]
+  },
+  {
+   "id": "eje-secretos-oficiales",
+   "subtema": "der-libertades",
+   "pregunta": "¿Qué hacer con la Ley de Secretos Oficiales de 1968?",
+   "posiciones": [
+    {
+     "id": "transparencia",
+     "nombre": "Cambiarla para dar más acceso y plazos de desclasificación"
+    },
+    {
+     "id": "proteccion",
+     "nombre": "Cambiarla para proteger mejor los intereses nacionales"
+    }
+   ]
+  },
+  {
+   "id": "eje-precio-alquiler",
+   "subtema": "viv-alquiler",
+   "pregunta": "¿Qué hacer con el control de los precios del alquiler de vivienda?",
+   "posiciones": [
+    {
+     "id": "acabar",
+     "nombre": "Acabar con él"
+    },
+    {
+     "id": "aplicar",
+     "nombre": "Aplicarlo con precios de referencia, topes o límites a las subidas"
+    },
+    {
+     "id": "incentivar",
+     "nombre": "Dar ventajas fiscales a quien alquile por debajo del índice"
+    }
+   ]
+  },
+  {
+   "id": "eje-vuelos-cortos",
+   "subtema": "trans-aeropuertos",
+   "pregunta": "¿Qué hacer con los vuelos cortos que tienen alternativa en tren?",
+   "posiciones": [
+    {
+     "id": "limitar",
+     "nombre": "Limitarlos"
+    },
+    {
+     "id": "prohibir",
+     "nombre": "Prohibirlos"
+    }
+   ]
+  },
+  {
+   "id": "eje-fracking",
+   "subtema": "ener-mix",
+   "pregunta": "¿Qué hacer con la explotación de nuevos yacimientos de petróleo, gas o minerales?",
+   "posiciones": [
+    {
+     "id": "prohibir",
+     "nombre": "Prohibir nuevos yacimientos, prospecciones o el fracking"
+    },
+    {
+     "id": "condiciones",
+     "nombre": "Permitirla con condiciones ambientales"
+    },
+    {
+     "id": "permitir",
+     "nombre": "Permitirla"
+    }
+   ]
+  }
+ ]
+}

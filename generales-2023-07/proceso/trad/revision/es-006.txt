@@ -1,0 +1,8 @@
+# junts-0034: término técnico y sigla: «centres especials de treball (CET)» son los «centros especiales de empleo (CEE)» (glosario, siglas de términos comunes; es-008 ya dice «empleo»)
+@@@ junts-0034
+@t
+- Centros especiales de empleo (CEE). Las políticas activas de los CEE se financian a través del Estado, pero su ejecución corresponde a la Generalitat. La subvención destinada a contratar personas por los centros no cubre la demanda necesaria para cubrir el 50 % del salario mínimo interprofesional (SMI), hecho que se ha agravado recientemente por el incremento del SMI. Eso ha provocado que la Generalitat haya tenido que sufragar con recursos propios la cobertura de la demanda existente.
+# junts-0079: «als que el vulneren» es indicativo en catalán (el subjuntivo sería «vulnerin»)
+@@@ junts-0079
+@t
+- Continuaremos defendiendo el respeto por el espacio Schengen, para impedir el cierre de pasos fronterizos que vulneran la libre circulación de personas y para exigir responsabilidades a los que lo vulneran.

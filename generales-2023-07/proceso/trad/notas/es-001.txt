@@ -1,0 +1,38 @@
+general: «País Valencià» → «País Valenciano» y «Països Catalans» → «Países Catalanes», como en los texto_es de generales-2026-11; «Catalunya Nord» → «Cataluña Norte»; «vegueria» → «veguería»; «Euskal Herria» sin traducir.
+general: «donar suport» → «dar apoyo»; «esdevenir» → «convertirse en»; «govern espanyol», «estat», «república» en minúscula o mayúscula según el original.
+general: se dejan en catalán «Generalitat de Catalunya», «Mossos d'Esquadra», «Rodalies», «Govern de les Illes» (0149), «Institut Català Internacional per la Pau» (0172), «Centre Delàs d'Estudis per la Pau» (0173).
+erc-0001: «l'amenaça… en el que Esquerra Republicana hi farem front»: relativo corregido («a la que… haremos frente»); se mantiene la concordancia «Esquerra Republicana haremos» (también en 0004, 0021, 0022).
+erc-0002: lema y título del programa «Defensa Catalunya!» → «¡Defiende Cataluña!» (leído como imperativo; «defensa» también podría ser nombre). Tiene que coincidir con titulo:erc en es-rutas.
+erc-0002: «maldar per» → «esforzarnos por».
+erc-0006: «empenyent el govern espanyol a limitar» → «empujando al gobierno español a limitar».
+erc-0008: «per tornar-hi i tornar més forts» → «para volver a hacerlo y volver más fuertes».
+erc-0020: «8'5 milions» → «8,5 millones» (formato decimal castellano); «el Govern PSOE-UP han incrementat» → «ha incrementado» (concordancia).
+erc-0025: frase inicial sin verbo y con sintaxis suelta: se deja literal, con los dos puntos.
+erc-0037: «real decrets» → «reales decretos».
+erc-0038: «Esquerres per la Independència» se deja en catalán por ser nombre de la coalición electoral.
+erc-0042: «de la monarquia de les seves activitats» (falta un nexo): se deja literal.
+erc-0045: «article 1 del Tractat Europeu» se copia tal cual.
+erc-0050: «decisions i acords efectius… basades»: se mantiene el femenino, que solo concuerda con «decisiones».
+erc-0054: «expertesa» → «experiencia».
+erc-0057: «països dels balcans occidental» → «países de los Balcanes occidentales» (concordancia y mayúscula de nombre propio).
+erc-0058: «contrària» puede referirse a la posición o al reconocimiento de la soberanía: en castellano queda igual de abierto.
+erc-0068: «perpretada» (errata) → «perpetrada».
+erc-0074: «Assemblea de Parlamentaris del Consell d'Europa» → literal, «Asamblea de Parlamentarios del Consejo de Europa» (el nombre oficial es Asamblea Parlamentaria).
+erc-0075, 0155, 0174: quitada una coma entre sujeto y verbo del original.
+erc-0076: «per la qual es deixen de multar» → «por la que se dejan de multar a» (literal); «la Constitución… y la legislación consiguiente debe», en singular como el original.
+erc-0079, 0170: «lleis… en la que» → «en las que» (concordancia).
+erc-0083: añadida la coma que falta en «el racisme la xenofòbia».
+erc-0095: «_extrapetitum_» se copia; el guion largo de apertura queda sin cerrar, como en el original.
+erc-0099: «rovell de l'ou» → «meollo»; «que van ser acusats de terrorisme»: antecedente ambiguo en el original, se mantiene; «Altsasu» → «Alsasua».
+erc-0109: «tan judicials com» → «tanto judiciales como»; erc-0119: «complerta» → «completa» (erratas).
+erc-0110: «Creació del dret de les persones víctimes…» sin decir de qué derecho: se deja literal.
+erc-0117: «Legislació de l'ingrés de les taxes» literal.
+erc-0122: se mantienen los dos puntos finales («Cortes..»).
+erc-0136: «havien estat aprovades destinar» → «habían sido aprobadas para destinar» (nexo añadido).
+erc-0152: «absoluta desproporcionada agressivitat» se deja literal; «No debades» → «No en vano».
+erc-0155: «continua permetent… perpetuava»: se mantiene el cambio de tiempo del original.
+erc-0156: «Luís Bárcenas» y «partido Popular» se copian como en el original.
+erc-0162: «complementària» (femenino, no concuerda con «servicio») se deja: puede referirse a «protección civil».
+erc-0171: «el suport d'R+D… van augmentar» → «aumentó» (concordancia); «per acabar-ho d'adobar» → «para acabarlo de arreglar».
+erc-0172: «va preguntar 2022» (falta la preposición) se deja literal: «preguntó 2022».
+erc-0173: «les reexporta», «no posen en risc»: se mantiene la concordancia irregular del original.

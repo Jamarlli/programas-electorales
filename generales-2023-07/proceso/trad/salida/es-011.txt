@@ -1,0 +1,903 @@
+@@@ bng-0221
+@t
+- Impulsar una **tarifa eléctrica gallega** que considere, a través de reducción en los peajes del transporte, el papel de Galicia de nación excedentaria en la producción eléctrica, compensando el impacto ambiental y social derivado de su producción.
+@@@ bng-0222
+@t
+- **Modificar la estructura del sistema eléctrico,** reformando la configuración de la factura energética para poner fin a la especulación de las grandes eléctricas y garantizando que su retribución se estipule con base en los costes reconocidos de producción.
+@q
+poner fin a la especulación de las grandes eléctricas y garantizando que su retribución se estipule con base en los costes reconocidos de producción
+@@@ bng-0223
+@t
+- **Transferir las competencias en materia energética,** de manera que se corrija la anomalía democrática de que, a pesar de estar especializada en la producción, Galicia tenga impedimentos para diseñar su propio modelo energético y de descarbonización de manera acorde a sus necesidades energéticas, sociales, económicas y medioambientales, garantizando el control público gallego de este sector estratégico. Singularmente, es necesario:
+ - Transferir las competencias en materia energética **(planificación, ordenación, redes de transporte y distribución, gestión oferta/demanda, impulso modelo descentralizado y de proximidad)** y alcanzar el compromiso del Estado para que sea preceptivo el acuerdo con las comunidades autónomas en los planes de ámbito estatal y en las negociaciones de ámbito supraestatal.
+ - Reformar la ley del sector eléctrico, de forma que Galicia pueda decidir sobre las **instalaciones energéticas de más de 50MW** y desarrollar plenamente el artículo 27.13 del actual Estatuto de Autonomía.
+@q
+Transferir las competencias en materia energética, de manera que se corrija la anomalía democrática de que, a pesar de estar especializada en la producción, Galicia tenga impedimentos para diseñar su propio modelo energético
+@@@ bng-0224
+@t
+- **Retirada de los POEM y declaración del litoral gallego como espacio no apto para la instalación de parques eólicos marinos offshore,** tanto en aguas interiores como en el mar territorial, por entenderse incompatibles esas instalaciones con las actividades pesqueras y marisqueras, con la protección medioambiental o con la ejecución de competencias en salvamento marítimo, que se consideran preferentes desde el punto de vista de los intereses nacionales gallegos, económicos, sociales y ambientales.
+@q
+Retirada de los POEM y declaración del litoral gallego como espacio no apto para la instalación de parques eólicos marinos offshore
+@@@ bng-0225
+@t
+- **Recuperar las garantías ambientales y la participación ciudadana en la implantación de proyectos eólicos,** rectificando las medidas incorporadas en el RDL 20/2022 que permiten a las grandes energéticas decidir dónde instalar parques o macroparques eólicos sin control, sin necesidad de Declaración de Impacto Ambiental y sin participación ciudadana, lo que fomentó un boom eólico depredador con proyectos que no están calibrados para el desarrollo social y económico de nuestro país y que chocan con la preservación de la biodiversidad y de los usos económicos y sociales del territorio. En el mismo sentido, es necesario someter a revisión aquellos ya aprobados para paralizar los más lesivos.
+@@@ bng-0226
+@t
+- **Colaborar con Galicia en la planificación de las tecnologías precisas para la transición energética** y de su zonificación, sometiendo esta planificación a una evaluación ambiental estratégica y a la colaboración en un desarrollo integrado y complementario de todo el mix energético (eólica, hidráulica, solar térmica y fotovoltaica), biomasa, biocombustibles, geotermia, gases de vertedero, gases de EDAR, undimotriz y mareomotriz) frente al monopolio de unas tecnologías sobre las otras.
+@@@ bng-0227
+@t
+- Impulso de la consideración de la **electricidad como bien básico para la población,** garantizando el acceso de la población con un mecanismo que supere el planteamiento del bono social y sus carencias, y prohibiendo definitivamente los cortes de suministro.
+@@@ bng-0228
+@t
+- **Impulso del ahorro energético,** del descenso del impacto medioambiental y de la soberanía energética, así como la apuesta por una política decidida de fomento de las energías renovables y de la reducción del consumo de combustibles fósiles en todos los sectores consumidores.
+@@@ bng-0229
+@t
+- Impulso de una verdadera **Agenda para el desarrollo del autoconsumo energético** sostenible en colaboración con los territorios, que avance en la corrección de las carencias en cuanto a conexión a la red, a la cadena productiva, al aprovechamiento de los excedentes, a la formación de consumidores y de prosumidores, a los trámites administrativos y de las distribuidoras, etc., así como el fomento de las iniciativas compartidas y de las ayudas a los sectores con más dificultades económicas para garantizar su democratización.
+@@@ bng-0230
+@t
+- Impulso a la **recuperación de las concesiones de los embalses** (en muchos casos otorgadas durante el franquismo) y a su transferencia a Galicia como base para la creación de una empresa pública gallega en materia de energía.
+@q
+Impulso a la recuperación de las concesiones de los embalses (en muchos casos otorgadas durante el franquismo) y a su transferencia a Galicia
+@q
+recuperación de las concesiones de los embalses (en muchos casos otorgadas durante el franquismo) y a su transferencia a Galicia como base para la creación de una empresa pública gallega
+@@@ bng-0231
+@t
+- **Estatuto especial para las empresas electrointensivas** y mantenimiento de los puestos de trabajo.
+@@@ bng-0232
+@t
+- Impulso de **concursos de transición justa para Galicia** respecto de los megavatios liberados en el cierre de las centrales, de forma que se incentiven proyectos industriales con inversión y creación de empleo en los ayuntamientos afectados, mediante un proceso con bases de concurrencia y supervisado a través de la empresa pública REDEIA.
+@@@ bng-0233
+@t
+- Impulso y colaboración en la creación de un gran **centro para el almacenamiento energético** y la investigación e innovación.
+@@@ bng-0234
+@t
+- Garantía de seguimiento, diálogo y concreción de las medidas de transición energética a través de la **convocatoria regular de las mesas de transición** y de la aprobación de los correspondientes Convenios de Transición Justa.
+@@@ bng-0235
+@t
+- Compensación de la deuda histórica del Estado con las comarcas mineras gallegas por el incumplimiento y por la exclusión de los sucesivos **Planes del Carbón.**
+@@@ bng-0236
+@t
+- Compromiso de mantenimiento de la **prohibición de la fractura hidráulica (fracking)** y de otras técnicas semejantes por su peligrosidad para el medio y para la salud.
+@q
+Compromiso de mantenimiento de la prohibición de la fractura hidráulica (fracking) y de otras técnicas semejantes por su peligrosidad para el medio y para la salud
+@@@ bng-0237
+@t
+Galicia padece un déficit histórico en materia de infraestructuras. Por eso, el BNG se compromete a exigir al Gobierno del Estado acometer las inversiones necesarias para reducir la brecha en materia de transportes y movilidad. Asimismo, es preciso reclamar las competencias plenas en materia de transporte, acompañadas de la financiación necesaria, que permitan que el Gobierno gallego pueda desarrollar una política de transportes pensada para garantizar la movilidad interna, la conexión entre las villas y ciudades del País, y lograr así vertebrar el territorio gallego.
+@@@ bng-0238
+@t
+Las políticas de transporte del futuro pasan, necesariamente, por una apuesta decidida por el transporte ferroviario, pues este permite una movilidad sostenible, eficaz y eficiente al tiempo que facilita una transición climática que garantiza la cohesión social. Por todo esto, es preciso dotar a Galicia de unas infraestructuras y servicios ferroviarios adecuados que pasen por:
+@@@ bng-0239
+@t
+- Implantar un servicio de cercanías ferroviarias en las principales ciudades gallegas, aprovechando las infraestructuras existentes o creando aquellas nuevas que sean necesarias, así como recuperando apeaderos y estaciones ahora en desuso y además dotándolo de las conexiones, frecuencias, horarios y tarifas necesarias para fomentar su uso.
+@@@ bng-0240
+@t
+- Actualizar la red interior ferroviaria gallega en una intervención que debe incluir, cuando menos, actuaciones en los tramos A Coruña–Ferrol (incluyendo las obras del bypass de Betanzos), A Coruña–Lugo y Vigo–Frontera Portuguesa, la modernización de la línea de ancho métrico Ferrol–Ribadeo, la aceleración de los trabajos de la Salida Sur de Vigo y el inicio de los trámites para la construcción de la conexión ferroviaria directa entre Santiago de Compostela y Lugo.
+@@@ bng-0241
+@t
+- Completar las obras del Corredor Atlántico de Mercancías en Galicia, para lo que deben abordarse, como mínimo, las obras del eje Ourense–Monforte–Lugo, así como el tramo León–Monforte y la electrificación y las mejoras precisas en los tramos convencionales del Eje Atlántico.
+@@@ bng-0242
+@t
+- Solucionar la integración y la humanización de las líneas de ferrocarril a su paso por villas y ciudades, asegurando, en cada caso, la adopción de los proyectos que mejor se adapten (paso elevado en Oza-Cesuras, variante ferroviaria de Parga, pasos a nivel en el barrio de Os Praceres, soterramiento en O Porriño, pasos soterrados en Ourense..., entre otros).
+@@@ bng-0243
+@t
+- Incrementar las frecuencias y mejorar los horarios de las conexiones ferroviarias en Galicia, especialmente en la línea del AVANT, así como rebajar los precios y establecer bonificaciones para las personas usuarias frecuentes.
+@@@ bng-0244
+@t
+- Terminar las obras pendientes de ejecución en el AVE, particularmente la finalización de las obras en la variante de Ourense, y las provisiones de los trenes Avril.
+@@@ bng-0245
+@t
+- Transferir a Galicia las líneas interiores para ser gestionadas a través de una empresa pública gallega de transporte ferroviario (GALTRÉN)
+@q
+Transferir a Galicia las líneas interiores para ser gestionadas a través de una empresa pública gallega de transporte ferroviario (GALTRÉN)
+@@@ bng-0246
+@t
+- Promover las medidas pendientes para la seguridad ferroviaria, como la implantación del Plan de Seguridad Ferroviaria o la creación de la Autoridad Independiente de Investigación de Accidentes.
+@@@ bng-0247
+@t
+También en las carreteras que son titularidad del Estado en Galicia se aprecia un retraso histórico en las inversiones, por lo que precisan de atención urgente para garantizar una adecuada conexión entre las principales villas y ciudades gallegas, humanización, integración en los núcleos de población por los que discurren e implantación de medidas de seguridad vial. Sin embargo, el BNG seguirá defendiendo que se transfieran a Galicia las carreteras pertenecientes a la Red de carreteras del Estado que transcurren íntegramente por territorio gallego, lo que permitirá articular desde el Gobierno gallego una política integral de transportes:
+@q
+el BNG seguirá defendiendo que se transfieran a Galicia las carreteras pertenecientes a la Red de carreteras del Estado que transcurren íntegramente por territorio gallego
+@@@ bng-0248
+@t
+- **AP-9 gallega, pública y libre de peajes.** El BNG reclamará, una vez más, la transferencia de la autopista a la Xunta de Galicia y la finalización de la concesión de la infraestructura para lograr la gratuidad de la principal vía de comunicación del Eje Atlántico.
+@q
+la finalización de la concesión de la infraestructura para lograr la gratuidad de la principal vía de comunicación del Eje Atlántico
+@q
+El BNG reclamará, una vez más, la transferencia de la autopista a la Xunta de Galicia
+@@@ bng-0249
+@t
+- **Transferencia a Galicia y liberalización de la AP-53** para conseguir que esta autopista quede finalmente libre de peajes.
+@q
+Transferencia a Galicia y liberalización de la AP-53 para conseguir que esta autopista quede finalmente libre de peajes
+@q
+Transferencia a Galicia y liberalización de la AP-53 para conseguir que esta autopista quede finalmente libre de peajes.
+@@@ bng-0250
+@t
+- **Finalización de los tramos pendientes de ejecución de la A-54, Arzúa-Melide y Melide-Palas de Rei,** que acumulan años de retraso y que son fundamentales para la conexión entre Santiago de Compostela y Lugo.
+@@@ bng-0251
+@t
+- **Licitación de las obras e inicio de los trabajos de la A-74 en A Mariña,** única infraestructura viaria alternativa a la N-642 en la comarca y que lleva años en proyecto y sin ejecución.
+@@@ bng-0252
+@t
+- **Ejecución de los tramos pendientes en Galicia de la A-76** que permitirán conectar más ágilmente las comarcas del sur de Lugo y la ciudad de Ourense entre sí y facilitar la salida hacia la comarca de El Bierzo.
+@@@ bng-0253
+@t
+- **Solución urgente y rápida para el viaducto de O Castro en la A-6,** agilizando las obras de los puentes en los dos sentidos de la circulación, asegurar la inspección y reparación con la misma técnica constructiva del resto de viaductos en que ya se detectaron fallos de construcción, así como la depuración y reclamación de responsabilidades por el derrumbe.
+@@@ bng-0254
+@t
+- **Mejora de las infraestructuras viarias para garantizar mayor seguridad y reducir el número de accidentes.** Especial atención, por su vulnerabilidad, deben tener las motocicletas y las bicicletas, particularmente en lo que atañe a los sistemas de protección (espacios delimitados, guardarraíles seguros, pintura antideslizante...). El objetivo de la circulación con seguridad debe ser abordado también en el ámbito de la formación y de la regulación del tráfico.
+@@@ bng-0255
+@t
+- **Reclamar la transferencia a Galicia de la competencia sobre los aeropuertos gallegos,** para su gestión integral con el fin de articular un sistema aeroportuario integral gallego, basado en la especialización y en la complementariedad de los tres aeropuertos, así como demandar la mejora y la modernización de sus instalaciones y **asegurar el control y la gestión pública de las torres de control para garantizar la seguridad aérea.**
+@q
+Reclamar la transferencia a Galicia de la competencia sobre los aeropuertos gallegos, para su gestión integral
+@@@ bng-0256
+@t
+- Instar a **transferir al Gobierno gallego los puertos de interés general en Galicia,** como son los de Vigo, Marín, Vilagarcía de Arousa, A Coruña y Ferrol-San Cibrao. En este último es preciso asimismo lograr la liberalización del Puerto de Morás y abrirlo al tráfico y al transporte de mercancías.
+@q
+Instar a transferir al Gobierno gallego los puertos de interés general en Galicia, como son los de Vigo, Marín, Vilagarcía de Arousa, A Coruña y Ferrol-San Cibrao
+@q
+Instar a transferir al Gobierno gallego los puertos de interés general en Galicia
+@@@ bng-0257
+@t
+- Para lograr un transporte de mercancías moderno es preciso dotar a los distintos puertos gallegos de **intermodalidad y de conexión al transporte ferroviario y de autopistas ferroviarias.**
+@@@ bng-0258
+@t
+- Demandar la incorporación de los puertos gallegos de interés estatal actualmente excluidos de la Red Básica Transeuropea de Transporte.
+@@@ bng-0259
+@t
+El BNG apuesta por una Galicia con plena capacidad para decidir en materia ambiental, que pueda aplicar políticas avanzadas y transformadoras en este ámbito. No obstante, somos conscientes de que en el actual escenario político el Estado mantiene el control de decisiones políticas y normas legales que afectan de manera muy directa al medio.
+
+El BNG defenderá en todos los ámbitos, y en especial en las Cortes, la superación de un modelo dependiente y extractivo que convirtió a Galicia en suministradora de materias primas y energía, con altísimos costes sociales y ambientales. Asimismo, combatirá un sistema económico y social basado en el expolio de los recursos naturales, en el hiperconsumismo, en la cultura de “usar y tirar”, en el descontrol y derroche de recursos como el agua o la energía, y en la generación excesiva de residuos.
+
+Tomaremos parte activa en la defensa de medidas de respuesta a la emergencia ambiental y a la crisis climática, a la pérdida de biodiversidad, a la degradación y a la fragmentación de hábitats, al riesgo de grandes incendios, a la contaminación de los suelos y del medio urbano o a los problemas derivados de la escasez de agua, tanto para el consumo humano como para las actividades económicas.
+@@@ bng-0260
+@t
+Como criterios generales, defenderemos la aplicación rigurosa del principio de precaución en todas aquellas actuaciones que puedan generar daños en el medio y pérdidas de biodiversidad, la prevención contra el cambio climático, la gestión circular y de proximidad, la corresponsabilidad y la obligación de internalizar los costes ambientales en las actividades contaminantes.
+
+En consecuencia, defenderemos las siguientes líneas de actuación
+@@@ bng-0261
+@t
+- **En materia competencial,** traspaso a Galicia de todas las competencias en materia de medio ambiente; en especial las siguientes: Costas, Ordenación y Gestión del Litoral y del Medio Marino, Salvamento Marítimo y lucha contra la contaminación, meteorología, centros de investigación, puertos de interés general y cuencas hidrográficas; y reforma de normas que invaden competencias nuestras como son la Ley de Costas, la Ley de Cambio Climático, la Ley de Evaluación Ambiental, Ley de Patrimonio Natural y la Ley de Parques Nacionales.
+@q
+traspaso a Galicia de todas las competencias en materia de medio ambiente; en especial las siguientes: Costas, Ordenación y Gestión del Litoral y del Medio Marino, Salvamento Marítimo y lucha contra la contaminación, meteorología, centros de investigación, puertos de interés general
+@q
+traspaso a Galicia de todas las competencias en materia de medio ambiente
+@q
+reforma de normas que invaden competencias nuestras como son la Ley de Costas, la Ley de Cambio Climático
+@@@ bng-0262
+@t
+- **En materia de tramitación ambiental de planes y proyectos,** garantizar la participación social, la información pública y el procedimiento de evaluación ambiental, en especial en la tramitación de proyectos industriales de implantación de energías renovables.
+@@@ bng-0263
+@t
+- **En materia de patrimonio natural y biodiversidad:**
+ - Garantizar la aplicación de los acuerdos internacionales, los Convenios sobre Diversidad Biológica y los acuerdos de la COP 15 (2022) en lo relativo a la protección del 30 % de las tierras y de las aguas consideradas importantes para la biodiversidad de aquí a 2030.
+ - Transferencia a Galicia de los recursos financieros destinados a la protección de la biodiversidad, especies amenazadas, espacios naturales y regeneración de espacios degradados.
+ - Desarrollo de planes de protección y preservación de las especies marinas protegidas, procurando su compatibilidad con las actividades económicas y sociales tradicionales.
+ - Limitación y control estricto de la importación de especies foráneas, semillas de moluscos, etc., para la repoblación, y potenciación de los ciclos cerrados para la producción de especies autóctonas y la repoblación como método de recuperación de recursos.
+ - Puesta en marcha de forma efectiva de una red de alerta temprana ante especies invasoras.
+ - Desarrollo de labores de seguimiento para las capturas accidentales de las especies marinas amenazadas, así como medidas paliativas, en consonancia con la legislación vigente y con las directivas europeas.
+@@@ bng-0264
+@t
+- **En materia de ordenación, gestión y protección del litoral y del medio marino:**
+ - Puesta en marcha de medidas establecidas en la Estrategia del Medio Marino, con el fin de avanzar en la recuperación del estado del medio, así como de la conservación de las especies y de los recursos naturales.
+ - Impulso del saneamiento integral y de la regeneración de las rías gallegas, transfiriendo a Galicia los recursos necesarios, así como la capacidad para la aprobación y la ejecución de las infraestructuras hidráulicas que actualmente tiene atribuidas el gobierno central.
+ - Creación de una red equipada de bases de lucha contra la contaminación del medio marino a lo largo de todo el corredor marítimo frente a la costa gallega.
+ - Revisión y derogación de la prórroga concedida a ENCE en la ría de Pontevedra por contravenir la normativa de Costas, la directiva europea de servicios y el Plan de Ordenación del Litoral (POL), e impulso de la regeneración de la ría de Pontevedra y del dominio público marítimo terrestre. Recuperación y regeneración de los terrenos en dominio público marítimo terrestre ocupados por la Xunta y el estado en el ENIL de A Xunqueira do Alba (Pontevedra).
+ - Demanda de un programa permanente de inspección y seguimiento del estado y seguridad del vertedero de 140.000 toneladas de residuos nucleares en la Fosa Atlántica, a 600 km de la costa gallega.
+ - Desafectación del uso militar de espacios costeros, castillos y de la isla de Tambo, y transferencia de su titularidad a Galicia.
+@q
+transfiriendo a Galicia los recursos necesarios, así como la capacidad para la aprobación y la ejecución de las infraestructuras hidráulicas que actualmente tiene atribuidas el gobierno central
+@@@ bng-0265
+@t
+- **En relación con el monte y con la política forestal:**
+ - Reconocimiento jurídico de la propiedad comunal del monte y aprobación de medidas fiscales que incentiven el uso y aprovechamiento multifuncional.
+ - Consideración de las diferentes variedades de eucalipto como especie exótica invasora e inclusión en el correspondiente catálogo, con la consiguiente limitación de su cultivo para garantizar la protección del suelo y de las reservas de agua, la conservación de la biodiversidad y la protección frente a los incendios forestales.
+@@@ bng-0266
+@t
+- **En materia de residuos y contaminación de los suelos,** impulso de políticas de reducción, recuperación y reciclaje de residuos y priorización del compostaje de los biorresiduos (primando los tratamientos de proximidad) con la correspondiente transferencia de recursos a las entidades locales. Desarrollo de planes de recuperación de suelos contaminados, en especial los contaminados por lindano y por otros materiales tóxicos procedentes de actividades industriales.
+@@@ bng-0267
+@t
+- **En materia de prevención de la contaminación y de mejora de la calidad del aire** en zonas urbanas (zonas de bajas emisiones), defensa de medidas de reducción del tráfico motorizado y de fomento de la movilidad amable (modelo Pontevedra) frente a restricciones relacionadas con el tipo y con la antigüedad de los vehículos, que generan discriminaciones de acceso por nivel de renta.
+@q
+defensa de medidas de reducción del tráfico motorizado y de fomento de la movilidad amable (modelo Pontevedra) frente a restricciones relacionadas con el tipo y con la antigüedad de los vehículos
+@@@ bng-0268
+@t
+La plena normalización de nuestra lengua es un objetivo prioritario y que debe ser asumido como tal por todas las administraciones públicas y por el conjunto de nuestra sociedad.
+
+Sin embargo, la administración del Estado es una fuente permanente de trabas y de obstáculos para el uso del gallego con normalidad y para el respeto de los derechos lingüísticos de gallegas y de los gallegos.
+
+En ese sentido, mientras Galicia no tenga la plena capacidad de decidir sobre la política lingüística necesaria para garantizar la normalización, el BNG trabajará por:
+@@@ bng-0269
+@t
+- Garantizar la presencia normalizada de la lengua y de las producciones culturales gallegas en RTVE, así como el incremento de las horas de desconexión territorial en lengua gallega y la recuperación de Radio 4, emisora exclusivamente en gallego.
+@@@ bng-0270
+@t
+- Garantizar e incrementar la línea de ayudas dirigida específicamente a largometrajes, cortometrajes y producciones audiovisuales en gallego por parte del Ministerio de Cultura.
+@@@ bng-0271
+@t
+- Exigir el cumplimiento de los acuerdos parlamentarios para la recepción de los medios públicos audiovisuales de Portugal en Galicia, así como de la RTVG en Portugal, en el marco de la cooperación con los países de la Lusofonía para las relaciones recíprocamente beneficiosas entre nuestras culturas.
+@@@ bng-0272
+@t
+- Reforma de la Ley del Audiovisual para garantizar la plena igualdad de todas las lenguas oficiales del Estado. Exigir a las plataformas la disponibilidad de las producciones de su catálogo con doblaje y subtitulado en gallego, especialmente en los contenidos dirigidos al público infantil, además de mejorar la definición y regulación de las productoras independientes y la promoción y normalización de las mujeres en el mundo audiovisual.
+@@@ bng-0273
+@t
+- Impulsar los convenios para la enseñanza del gallego como segundo idioma en la educación secundaria y en las Escuelas Oficiales de Idiomas en otros territorios del Estado. De forma especial, garantizar la firma de convenios para enseñanza del gallego en toda la etapa educativa en los territorios gallegohablantes de comunidades limítrofes.
+@@@ bng-0274
+@t
+- Exigir el aumento de la cofinanciación de las principales instituciones lingüísticas y culturales de nuestro país.
+@@@ bng-0275
+@t
+- Demandar la catalogación y digitalización del patrimonio documental gallego depositado en archivos institucionales de fuera de Galicia para favorecer el conocimiento, la divulgación y la investigación.
+@@@ bng-0276
+@t
+- Impulsar el conocimiento, la divulgación y la convivencia de las diferentes expresiones culturales en gallego, en pie de igualdad con las restantes del Estado, y contribuir a posicionarlas a nivel internacional.
+@@@ bng-0277
+@t
+- Asegurar la plena normalización del uso de la lengua gallega por parte de la administración central, empezando por el conocimiento del gallego entre el funcionariado para así garantizar los derechos lingüísticos en la relación entre esta y las empresas que trabajan para ella.
+@@@ bng-0278
+@t
+- Garantizar el estricto respeto de nuestra toponimia por parte de todos los organismos de la administración del Estado, así como exigir el respeto por la legalidad por parte de las apps de geolocalización que siguen utilizando nomenclatura deturpada.
+@@@ bng-0279
+@t
+- Acometer la normalización en el ámbito de la administración de la Justicia, convirtiendo el gallego en lengua de uso preferente en las resoluciones, así como en las comunicaciones y notificaciones de oficio de los órganos administrativos.
+@@@ bng-0280
+@t
+- Garantizar el derecho a estudiar y realizar los exámenes de la UNED en gallego, en especial en los centros situados en Galicia.
+@@@ bng-0281
+@t
+El diseño profundamente centralizador del Estado español, que relega a Galicia a un papel completamente secundario en materia económica y social, repercute negativamente en el pueblo gallego y en la juventud en particular. En los últimos años, la compleja situación en que vive la gente joven se ha visto agravada por la situación de crisis sanitaria derivada de la COVID-19, así como por la crisis económica y social de la llamada subida de precios y de la gestión que se hizo de estas desde el Estado.
+
+Se han incrementado la falta de oportunidades en nuestro país, la ya precaria situación de la juventud gallega y las nulas perspectivas de futuro para la gente joven, haciendo casi imposible desarrollar una vida independiente en condiciones dignas.
+
+Aspiramos a que Galicia pueda gestionar la totalidad de políticas públicas para la juventud, como mejor mecanismo para actuar sobre las problemáticas concretas de la juventud que se revelan diferentes, en múltiples cuestiones, a las del resto del Estado. Proponemos:
+@@@ bng-0282
+@t
+- Diseñar políticas de fomento del empleo juvenil con la finalidad de crear empleo estable y unas condiciones laborales dignas, teniendo como objetivo prioritario la igualdad de condiciones y oportunidades de las jóvenes y de los jóvenes gallegos.
+@@@ bng-0283
+@t
+- Equiparar los derechos laborales y la remuneración de los contratos de formación como en cualquier actividad laboral.
+@@@ bng-0284
+@t
+- Transferencia plena de las competencias de enseñanza a Galicia para poder contar con una enseñanza pública y de calidad adaptada a nuestras características nacionales y en especial a la realidad sociolaboral de la juventud gallega.
+@q
+Transferencia plena de las competencias de enseñanza a Galicia
+@@@ bng-0285
+@t
+- Transferencias de las competencias de las becas universitarias a la Xunta de Galicia, superando el actual modelo de distribución entre la población y garantizando así el acceso a la enseñanza superior.
+@@@ bng-0286
+@t
+- Supresión de las tasas de reposición para garantizar estabilidad al nuevo profesorado investigador y asegurar el relevo generacional.
+@@@ bng-0287
+@t
+- Revertir los aspectos lesivos mantenidos o introducidos por la nueva legislación en materia de enseñanza en la LOMLOE, LOSU y Ley de FP.
+@@@ bng-0288
+@t
+- Desarrollar un plan de choque para el retorno de las personas jóvenes emigradas, garantizando una inserción laboral y un acceso a la vivienda dignos.
+@@@ bng-0289
+@t
+- Reconocer el derecho de las jóvenes y de los jóvenes de 16 y 17 años a poder votar en las diferentes convocatorias electorales.
+@@@ bng-0290
+@t
+- Transferencia a Galicia de los programas juveniles europeos como Erasmus o Interraíl.
+@q
+Transferencia a Galicia de los programas juveniles europeos como Erasmus o Interraíl.
+@@@ bng-0291
+@t
+- Destinar el 1 % de los Presupuestos Generales del Estado (PGE) a políticas para la juventud, transfiriendo los fondos a las comunidades autónomas para que estas puedan diseñar políticas adaptadas a los intereses de su juventud.
+@@@ bng-0292
+@t
+- Garantizar el acceso de la juventud como uno de los actores prioritarios al parque de vivienda pública.
+@@@ bng-0293
+@t
+- Fomentar ayudas directas para la incorporación de la juventud en el sector primario y medidas complementarias para las que continúan su actividad, así como un apoyo eficaz y un refuerzo en las ayudas y en el asesoramiento para tomar el relevo en las explotaciones.
+@@@ bng-0294
+@t
+- Promover el transporte colectivo entre la juventud menor de 30 años a través de bonificaciones en los viajes en transporte por carretera y por ferrocarril.
+@q
+Promover el transporte colectivo entre la juventud menor de 30 años a través de bonificaciones en los viajes en transporte por carretera y por ferrocarril
+@@@ bng-0295
+@t
+- Garantizar la remuneración de las prácticas, asegurando que sean una experiencia formativa y de aprendizaje para las estudiantes y no una sustitución de un trabajador o trabajadora, evitando la precarización de la juventud en el ámbito laboral.
+@@@ bng-0296
+@t
+- Elaboración de planes de prevención y de choque para combatir la ludopatía, así como la restricción de los anuncios y de las promociones de las casas de apuestas.
+@@@ bng-0297
+@t
+- Elaboración de un protocolo estatal para la prevención, detección y tratamiento del acoso escolar y el ciberacoso.
+@@@ bng-0298
+@t
+- **Impulso de un plan de prevención y actuación para la salud mental** dirigido a la juventud, destinando recursos económicos y materiales suficientes para su tratamiento.
+@@@ bng-0299
+@t
+- **Traspasar las competencias en materia deportiva** del Consejo Superior de Deportes y de las federaciones deportivas.
+@q
+Traspasar las competencias en materia deportiva del Consejo Superior de Deportes y de las federaciones deportivas.
+@@@ bng-0300
+@t
+- Garantizar la participación de las **selecciones gallegas con pleno derecho,** en todas las disciplinas, en las competiciones deportivas internacionales oficiales.
+@q
+Garantizar la participación de las selecciones gallegas con pleno derecho, en todas las disciplinas, en las competiciones deportivas internacionales oficiales
+@@@ bng-0301
+@t
+- Acometer las acciones necesarias para que las **federaciones gallegas** de cada disciplina deportiva sean las últimas instancias organizativas de cada uno de los deportes en nuestro país.
+@@@ bng-0302
+@t
+- Modificación de las **infracciones y sanciones recogidas en la Ley Estatal del Deporte,** que actualmente están penalizando conductas como la exhibición de pancartas o banderas y que atentan contra los derechos fundamentales.
+@@@ bng-0303
+@t
+- Impulsar acciones y políticas decididas para promover la **igualdad en el deporte** y la participación de las mujeres en todas las disciplinas deportivas, tanto en el deporte base como en el profesional.
+@@@ bng-0304
+@t
+- Aportar más recursos económicos para impulsar **instalaciones deportivas accesibles,** dirigidas especialmente a personas con discapacidad y con movilidad reducida.
+@@@ bng-0305
+@t
+El BNG, como fuerza pacifista y antiimperialista, que apuesta por el respeto a la soberanía nacional de los pueblos y por la resolución pacífica de los conflictos, rechaza de manera rotunda la política injerencista que está manteniendo el Estado español en los conflictos internacionales, al revelarse simplemente como un peón de los Estados Unidos, cuyo objetivo es recuperar un enfrentamiento entre bloques que le permita demorar su pérdida de la hegemonía mundial en los campos político y económico.
+
+Nuestra lucha política también trabaja para cambiar la globalización en favor de una relación en pie de igualdad entre naciones, además de para convertir nuestro país en un actor que a nivel internacional ayude a construir un modelo alternativo al actual capitalismo transnacional con los demás pueblos. Al defender la soberanía del pueblo gallego, reivindicamos también la necesidad de recuperar el respeto por el principio de soberanía y la no injerencia también para los demás.
+
+Abogamos, por tanto, en favor de que el Estado respete sus compromisos como signatario de la Carta de la ONU y de los pactos y acuerdos posteriores que recogen el derecho de los pueblos a la autodeterminación —empezando por las naciones que todavía formamos parte de él— y se aleje de las estrategias belicistas e intervencionistas. En ese sentido, condenamos todas las agresiones y defendemos:
+@q
+en favor de que el Estado respete sus compromisos como signatario de la Carta de la ONU y de los pactos y acuerdos posteriores que recogen el derecho de los pueblos a la autodeterminación —empezando por las naciones que todavía formamos parte de él—
+@@@ bng-0306
+@t
+- Una neutralidad activa del Estado español en la guerra de Ucrania y el apoyo decidido a las iniciativas que busquen la paz mediante una salida diplomática y negociada para este conflicto.
+@@@ bng-0307
+@t
+- Cesar de inmediato el envío de armamento a Ucrania (que no puede más que ayudar a prolongar este conflicto) y reforzar el envío de material humanitario.
+@q
+Cesar de inmediato el envío de armamento a Ucrania (que no puede más que ayudar a prolongar este conflicto) y reforzar el envío de material humanitario
+@@@ bng-0308
+@t
+- Anular el compromiso del gobierno español de aumentar el gasto militar hasta llegar al 2 % del PIB estatal, de manera que se destinen dichos fondos al incremento de diferentes partidas de gasto social.
+@q
+Anular el compromiso del gobierno español de aumentar el gasto militar hasta llegar al 2 % del PIB estatal
+@@@ bng-0309
+@t
+- Eliminar la política de venta de armamento a regímenes dictatoriales y autoritarios, así como a países con intereses neocoloniales, que lo emplean para agredir a otros pueblos; y reforzar el control parlamentario de los datos de las exportaciones en materia de defensa.
+@q
+Eliminar la política de venta de armamento a regímenes dictatoriales y autoritarios, así como a países con intereses neocoloniales, que lo emplean para agredir a otros pueblos
+@@@ bng-0310
+@t
+- Retirar las tropas del Estado español en misiones exteriores que comporten la ocupación o la agresión militar.
+@@@ bng-0311
+@t
+- Anular el cambio de posición del gobierno español respecto del derecho a la autodeterminación del pueblo saharaui, condenando enérgicamente la ocupación marroquí del Sáhara Occidental, e instando a que el Estado español impulse un referéndum de autodeterminación con garantías democráticas.
+@q
+instando a que el Estado español impulse un referéndum de autodeterminación con garantías democráticas
+@@@ bng-0312
+@t
+- Condenar enérgicamente al Estado de Israel por la ocupación y colonialismo en los territorios ocupados de Palestina. Reconocimiento del Estado palestino.
+@q
+ocupación y colonialismo en los territorios ocupados de Palestina. Reconocimiento del Estado palestino
+@@@ bng-0313
+@t
+- Llamar al fin de las agresiones imperialistas, particularmente en Oriente Medio y en el Norte de África. Defender una salida decidida por los pueblos respectivos y no por el capitalismo internacional.
+@@@ bng-0314
+@t
+- Rechazar la política injerencista de los Estados Unidos, que busca desestabilizar los gobiernos progresistas de América Latina, y que mantiene la agresión a Venezuela y el bloqueo a Cuba.
+@@@ bng-0315
+@t
+- Defender la salida de la OTAN y la disolución de esta alianza militar del imperialismo.
+@q
+Defender la salida de la OTAN y la disolución de esta alianza militar del imperialismo
+@@@ bng-0316
+@t
+- Oponerse a cualquier tipo de tratado comercial internacional que vulnere la soberanía de los pueblos y los derechos sociales, laborales, ambientales y los relativos a una vida digna y saludable.
+@@@ bng-0317
+@t
+- Combatir las causas radicales de las migraciones en masa, en especial las políticas neocoloniales e imperialistas en el continente africano o en Oriente Medio, las guerras, el saqueo de los recursos naturales...; en definitiva, injerencia externa.
+@@@ bng-0318
+@t
+- Defender en el seno de la Unión Europea una política de migraciones respetuosa con el derecho de asilo político, con los derechos sociales y laborales y con el desarrollo de los pueblos.
+@@@ bng-0319
+@t
+- Renegociar los acuerdos Schengen en favor de una acción decidida en pro de políticas nuevas de migraciones internacionales y de desarrollo. Del mismo modo, oponerse de pleno a cualquier reforma regresiva en materia de derechos y de libertades individuales y civiles con la excusa de amenazas antiterroristas.
+@@@ ecp-0001
+@t
+Pese al impulso de las políticas públicas que supuso la pandemia, el miedo a la inflación y el incremento del gasto militar están haciendo volver las ideas neoliberales que creemos agotadas. La lucha contra la inflación no se orienta a un control de precios que impida promoverla a los actores económicos que tienen el poder para hacerlo, sino que se vuelve a la idea de causar recesiones. Además, la subida de tipos de interés afecta a las economías familiares más vulnerables, ya que los bancos aprovechan para hacer caja subiéndoles las hipotecas. Por otro lado, las consecuencias en términos de gasto público de la guerra de Ucrania podrían crear un horizonte de limitación del gasto social para equilibrar los presupuestos.
+
+En este contexto, las políticas progresistas deben ir orientadas a ayudar a las personas a beneficiarse de la bonanza de las variables macroeconómicas y a consolidar esta bonanza haciendo crecer el poder adquisitivo de las clases populares mediante el crecimiento del empleo, de las pensiones y del salario mínimo tal como ha estado haciendo en gobierno de coalición.
+@q
+consolidar esta bonanza haciendo crecer el poder adquisitivo de las clases populares mediante el crecimiento del empleo, de las pensiones y del salario mínimo tal como ha estado haciendo en gobierno de coalición
+@@@ ecp-0002
+@t
+Queremos una economía que a la vez que recupere el equilibrio ecológico garantice la eliminación de la pobreza, el paro y la reducción de las desigualdades. Queremos una economía ecológica, basada en la suficiencia y en la justicia, que tenga en cuenta las limitaciones físicas del planeta, la huella ecológica y la distribución equitativa de los recursos naturales no renovables entre toda la población. Queremos una economía en la que el crecimiento económico y el consumismo dejen paso a las cosas que realmente importan a la gente, como la salud y el bienestar psicológico, la seguridad en el trabajo y la estabilidad económica, el acceso a una vivienda digna, a la formación en todas las etapas de la vida, a la cultura y al disfrute del tiempo libre, a la participación en los asuntos comunes y fortalecer las relaciones de colaboración y cooperación para conseguir una sociedad más cohesionada, solidaria y resiliente. No queremos que vuelvan las políticas regresivas de reducción de impuestos a los más ricos con la consiguiente destrucción del estado del bienestar y el abandono de las políticas de lucha contra la desigualdad. La vivienda debe tener el mismo tratamiento de derecho exigible que tienen la salud, la educación y las pensiones y, por tanto, el estado tiene la obligación de garantizarla para todas las personas.
+@@@ ecp-0003
+@t
+- **Escala sostenible.** La dimensión de la economía se adapta a la capacidad de los ecosistemas de proveer de recursos y absorber residuos.
+@@@ ecp-0004
+@t
+- **Distribución justa.** Los trabajos deben garantizar una vida digna, añadiendo los mecanismos que aseguren una renta mínima. Conseguir una distribución de los recursos que sea justa socialmente y que respete los criterios ecológicos y económicos.
+@@@ ecp-0005
+@t
+- **Mejorar la calidad de vida para todo el mundo.** El crecimiento económico deja paso a aquello que realmente importa a la gente, como la salud, el bienestar, el empleo seguro, el tiempo libre, la fortaleza comunitaria y la estabilidad económica.
+@@@ ecp-0006
+@t
+- **Cambio en la forma de consumir.** El fomento del uso por delante de la posesión. El fomento de la provisión de servicios en lugar de productos. La implantación de las 4 R (reutilizar, reducir, reciclar y recuperar) y el fomento de la economía circular y de residuo cero.
+@@@ ecp-0007
+@t
+- **Economía baja en carbono,** transición energética hacia las renovables, la eficiencia y el ahorro. Aumento de los puestos de trabajo de los sectores del estado del bienestar e I+D.
+@@@ ecp-0008
+@t
+- **Apostar por la diversificación sectorial** progresiva del modelo productivo para superar la excesiva dependencia de determinados sectores, fomentando la industria y la actividad económica innovadora y socialmente útil.
+@@@ ecp-0009
+@t
+- **Fortalecer las relaciones de colaboración y cooperación** para conseguir una sociedad más cohesionada, solidaria y resiliente.
+@@@ ecp-0010
+@t
+- **Definir y calcular sistemáticamente nuevos indicadores complementarios al PIB** para medir el bienestar social, la calidad de vida y la buena salud medioambiental con criterios de sostenibilidad.
+@@@ ecp-0011
+@t
+Desde los años 80 se ha estado intensificando el proceso de financiarización de la economía y se ha fomentado la libertad de movimientos de capitales, y se ha permitido a los bancos eludir el control legislativo de los estados. La crisis financiera de 2008 puso en evidencia que se requiere una regulación adecuada y firme del sector financiero. La ausencia de esta regulación y las relaciones incestuosas que se han producido entre el poder financiero y el poder político han derivado en un rescate bancario monumental. Todas estas ayudas, no obstante, no han mejorado el acceso al crédito, y los bancos han priorizado las inversiones especulativas y han ahogado la economía. Frente a esta situación hay que impulsar un nuevo modelo financiero que tenga como prioridad el interés social frente a los beneficios privados de los accionistas.
+
+Esto pasa por:
+@@@ ecp-0012
+@t
+- Constituir una banca pública para dar una orientación del crédito de acuerdo con las necesidades sociales y que fomente una economía sostenible, canalizar el ahorro de las clases populares hacia inversiones éticas dando una nueva orientación social al crédito, y facilitar la creación de una banca pública.
+ - Priorizar, reforzar y promover el uso del sistema de finanzas éticas y cooperativas.
+ - Recuperar el papel de las cajas de ahorros limitando su actividad a un ámbito de proximidad y asegurando una gestión democrática y ciudadana de ellas y controles también democráticos y ciudadanos.
+ - Comprometer a las entidades financieras, especialmente las que recibieron dinero público durante el rescate, a permitir la portabilidad de las hipotecas de variables a fijas.
+@q
+Constituir una banca pública para dar una orientación del crédito de acuerdo con las necesidades sociales
+@@@ ecp-0013
+@t
+- Regulación de las hipotecas variables limitando la cantidad de hipotecas variables a ofrecer
+@@@ ecp-0014
+@t
+- Crear una moratoria (moratorias en situaciones de vulnerabilidad), especialmente los bancos que han sido rescatados.
+ - Someter a los bancos privados a una estricta regulación para evitar que excedan un cierto volumen, limitando sus actividades especulativas y separando la banca comercial de la banca de inversión.
+ - Reinstaurar las limitaciones tradicionales de la actividad bancaria, como son la separación entre banca comercial y banca de inversión, la prohibición de dar crédito a la bolsa y la obligación de consolidar en el balance todas las sociedades satélites (SIV).
+ - Prohibir en la bolsa las prácticas que de siempre se sabe que son nocivas (venta a crédito, compra a crédito, etc.) y las inventadas recientemente, como los productos derivados y los sintéticos.
+ - Establecer tasas que graven fuertemente las operaciones sin periodo de maduración y especialmente las relacionadas con el mercado intradía en la bolsa.
+ - Impulsar la existencia de muchas licencias bancarias en manos de bancos pequeños que compitan entre ellos y que en caso de incumplimiento normativo puedan ser cerrados sin causar riesgo sistémico.
+@@@ ecp-0015
+@t
+La concentración del sistema financiero en unas pocas entidades financieras, así como el deficiente diseño del sistema monetario en la zona euro, permiten a los bancos someter a los estados a un chantaje permanente. Durante muchos años se ha hecho creer que la gestión pública era inherentemente ineficiente; no obstante, la crisis financiera ha demostrado la falsedad de esta premisa. Frente a esta situación hay que impulsar un nuevo modelo financiero que tenga como prioridad el interés social frente a los beneficios privados de los accionistas.
+
+La creación de una banca pública constituye un instrumento de poder en manos del Estado que le permite superar la presión de los mercados financieros privados sobre la economía nacional y permite impulsar políticas de carácter social y estratégico.
+
+La dirección de un banco público debe gozar de unos estatutos que reflejen el equilibrio entre la gestión técnica y eficaz y la vocación de servicio público que debe tener esta entidad.
+@q
+La creación de una banca pública constituye un instrumento de poder en manos del Estado que le permite superar la presión de los mercados financieros privados
+@@@ ecp-0016
+@t
+- Impulsar el crédito teniendo como prioridad el interés social y las inversiones a largo plazo de carácter estratégico y controlar los flujos financieros para reducir los capitales que se esconden en los paraísos fiscales.
+@@@ ecp-0017
+@t
+- Utilizar el tipo de interés de forma progresiva, rebajando los costes financieros a las familias con dificultades y a las pequeñas empresas y autónomos.
+@@@ ecp-0018
+@t
+- Acceder a las líneas de crédito del BCE a tipo de interés preferente, sin necesidad de ayudarse de los mercados privados de deuda.
+@@@ ecp-0019
+@t
+- Movilizar los recursos financieros suficientes para recuperar el control de los sectores estratégicos de la economía e incentivar el desarrollo de actividades productivas sostenibles, apostando por una renovación del sistema energético.
+@@@ ecp-0020
+@t
+Las mal llamadas “políticas de austeridad” supusieron recortes de los servicios más esenciales. La pandemia hizo que algunos de estos recortes empezasen a corregirse, pero parece que este impulso se está perdiendo. No podemos permitir pasos atrás en servicios básicos, al contrario: hay que avanzar hacia unos servicios públicos más fuertes y universales. Proponemos:
+@@@ ecp-0021
+@t
+- Establecer por ley que, independientemente de las reglas de gasto y equilibrio financiero y respetando las competencias de todas las administraciones, se prohíba reducir el importe total anual del gasto en salud, en cuidados y en servicios sociales.
+@@@ ecp-0022
+@t
+- Aprobar una ley estatal básica de convergencia con la media de la UE-15 en los niveles de servicios sociales, educación, salud y dependencia. Si hay incremento del PIB a nivel estatal, garantizar una equiparación progresiva del gasto en salud y servicios sociales per cápita con el nivel medio de la UE, como máximo en dos legislaturas. Se trata de revertir la situación actual por la que se condiciona el estado del bienestar a los menguantes recursos fiscales
+@@@ ecp-0023
+@t
+Hay que recuperar la vocación industrial, que en los últimos años ha sido ignorada y sustituida por proyectos de la economía especulativa, que han generado puestos de trabajo sin valor añadido y con salarios bajos.
+@@@ ecp-0024
+@t
+- Realizar las inversiones en infraestructuras pendientes necesarias para favorecer el desarrollo industrial y la exportación: el corredor mediterráneo, el tercer hilo en Tarragona, el transporte de mercancías por ferrocarril, la adecuación de los polígonos industriales.
+@@@ ecp-0025
+@t
+- Impulsar sectores industriales emergentes (biomédica, renovables, tecnologías de la información y la comunicación, videojuegos...), apostando por la innovación y la investigación y por la transferencia de conocimientos entre la universidad y la industria de acuerdo con la Estrategia Europea 2020, por las energías renovables, por la electrificación del transporte, etc.
+@@@ ecp-0026
+@t
+- Impulsar la creación de cooperativas y empresas de economía social y solidaria como herramienta para los procesos de reconversión empresarial, velando por la participación de las personas trabajadoras en los procesos, y de reindustrialización.
+@@@ ecp-0027
+@t
+- Aprovechar las posibilidades de los nuevos fondos estructurales y sociales de la Unión Europea para consolidar y potenciar proyectos industriales que favorezcan la implantación de una economía verde, así como los Fondos Next Generation para acelerar el proceso de transición ecológica y digital, reforzar la cohesión social y territorial e impulsar las políticas de igualdad.
+@@@ ecp-0028
+@t
+- Promover la creación de clústeres que vinculen industrias tradicionales con industrias emergentes relacionadas, con el fin de fomentar la innovación y la transformación industrial en el conjunto de la economía, aprovechando la aplicación de tecnologías de propósito general vinculadas a las industrias emergentes.
+@@@ ecp-0029
+@t
+- Fomentar proyectos de investigación conjunta entre universidades, PYMES y organizaciones con capacidad para adaptar la investigación universitaria a las necesidades empresariales (la red de centros Eurecat, empresas de servicios intensivos en conocimiento). Estos proyectos deberían fomentar la innovación en industrias emergentes, pero también en industrias tradicionales, con el fin de fomentar su transformación y adaptación a los cambios económicos.
+@@@ ecp-0030
+@t
+- Incrementar los recursos destinados a la red de centros Eurecat, con la finalidad de fomentar su capacidad de investigación, y su capacidad de aportar servicios a las empresas, en particular a las PYMES de industrias emergentes y tradicionales. El objetivo es incrementar la capacidad de los centros Eurecat para ayudar a la innovación en Pymes de industrias emergentes y tradicionales.“
+@@@ ecp-0031
+@t
+- Aumentar la carga impositiva sobre la venta de productos industriales para cuya fabricación no se pueda demostrar la utilización de un porcentaje por determinar de materias primas recuperadas en su proceso de fabricación.
+@@@ ecp-0032
+@t
+- Paralelamente, fomentar la industria de la recuperación y la reutilización.
+@@@ ecp-0033
+@t
+- Fomentar el consumo de productos de Km0 con políticas que faciliten unos precios competitivos y publiciten y garanticen más calidad fitosanitaria que los productos de importación lejana.
+@@@ ecp-0034
+@t
+En los últimos años hemos notado los efectos de la falta de regulación, control y participación ciudadana sobre sectores estratégicos de la sociedad, que tienen un papel esencial en la garantía de los derechos fundamentales y también en el funcionamiento del conjunto de la economía de un estado. Esto es producto de la ola privatizadora y desreguladora que ha dejado cuestiones clave como la electricidad, el gas o el agua en manos de grandes empresas privadas que solo buscan obtener el máximo beneficio. Es necesario que la ciudadanía vuelva a poder actuar sobre estos sectores clave para ponerlos al servicio de la gente, en un doble sentido:
+@@@ ecp-0035
+@t
+- Reapropiación pública de sectores estratégicos como el agua, el gas o la electricidad. Esto implica en algunos casos, como en la energía, la creación de un operador público potente, que recupere la propiedad pública de la red eléctrica y actúe atendiendo a necesidades e intereses sociales y ecológicos. En otros casos implica que la propiedad y la gestión no puedan caer en manos de intereses lucrativos, como en el caso del apoyo a la remunicipalización del agua. Estos procesos se deben llevar a cabo mediante el diálogo social y garantizando la continuidad de las plantillas y el reconocimiento de los derechos laborales adquiridos. Será necesario también impulsar la creación de una teleoperadora de propiedad pública.
+@@@ ecp-0036
+@t
+- Participación del tejido social y de economía social: para una gestión conveniente de estos servicios queremos que no solo participen en ella las instituciones públicas sino también el tejido social y ciudadano, los agentes sociales, así como las empresas de la economía social y colaborativa, que incorporen las necesidades de la mayoría de la ciudadanía en las decisiones sobre su gestión.
+@@@ ecp-0037
+@t
+- Proteger los comercios de proximidad en las zonas tensionadas por el turismo mediante un incremento de los impuestos a los propietarios de locales que aumenten el precio de los alquileres de los locales comerciales por encima del IPC.
+@@@ ecp-0038
+@t
+- Establecer un nuevo sistema de epígrafes que permita a los municipios un mayor control de nuevas actividades comerciales que puedan contribuir al monocultivo turístico.
+@@@ ecp-0039
+@t
+- Luchar contra la competencia desleal con la hostelería de proximidad.
+@@@ ecp-0040
+@t
+- Detener el modelo actual de turismo crecentista, especulativo y basado en la masificación turística, que representan infraestructuras como los Juegos Olímpicos de invierno en el Pirineo, la ampliación del aeropuerto de El Prat y el Hard Rock.
+@@@ ecp-0041
+@t
+- Mejorarlo para hacerlo más justo, sostenible y competitivo, frenando la implantación desmesurada de grandes cadenas, centros comerciales alejados de la trama urbana consolidada, creando servicios que den valor añadido al comercio local y de proximidad, garantizando el acceso a la financiación, al asociacionismo comercial y a la formación continuada, y facilitando el relevo generacional.
+@@@ ecp-0042
+@t
+- Garantizar la capacidad de decisión del Gobierno Catalán sobre las condiciones de acceso y de ejercicio de la actividad económica, derogando los aspectos de la Ley 20/2013 de garantía de la unidad de mercado que lo impiden y que imponen la “licencia comercial única”.
+@q
+derogando los aspectos de la Ley 20/2013 de garantía de la unidad de mercado que lo impiden y que imponen la “licencia comercial única”
+@@@ ecp-0043
+@t
+- Mantener las limitaciones a la instalación de equipamientos comerciales fuera de la trama urbana consolidada (TUC) y controlar las operaciones urbanísticas de gran magnitud que llevan aparejadas actuaciones comerciales siguiendo este modelo.
+@@@ ecp-0044
+@t
+- Detener las prácticas abusivas de contratación de plantillas, mediante el incremento de las inspecciones laborales, la agilización de los procedimientos sancionadores y el incremento del importe de las sanciones.
+@@@ ecp-0045
+@t
+- Modificar la legislación laboral pertinente con el fin de mejorar las condiciones laborales de las personas trabajadoras del sector, especialmente las autónomas y las que trabajan en la gran distribución.
+@@@ ecp-0046
+@t
+- Territorializar todos los recursos que el Estado destina a políticas de comercio con el fin de que las gestione directamente la Generalitat de Catalunya a partir de la realidad y las necesidades del sector.
+@@@ ecp-0047
+@t
+- Favorecer el modelo comercial propio integrado en la ciudad, de proximidad y de calidad, que respete los derechos de las personas consumidoras y trabajadoras, derogando los aspectos del RD 20/2012 que lo impiden, como la libertad de horarios, los periodos de rebajas, etc.
+@q
+derogando los aspectos del RD 20/2012 que lo impiden, como la libertad de horarios, los periodos de rebajas, etc.
+@@@ ecp-0048
+@t
+Reformar el sistema y la administración fiscales con el fin de alcanzar la suficiencia financiera de las administraciones públicas y el equilibrio presupuestario y llegar a una fiscalidad más justa, igualitaria y progresiva, aumentando el peso de los impuestos directos, luchando de forma efectiva contra el fraude y la evasión fiscales, y modernizando el sistema tributario en su conjunto dentro del marco europeo y estatal debidamente armonizados. Hoy, la causa principal del déficit público es el nivel elevado de fraude fiscal que realizan, principalmente, las grandes fortunas y los grandes grupos empresariales, y una economía sumergida equivalente al 23 % del PIB.
+
+Por eso nos comprometemos a:
+@@@ ecp-0049
+@t
+- Crear censos obligatorios de bienes y derechos radicados en el Estado y fuera.
+@@@ ecp-0050
+@t
+- Luchar decididamente contra los paraísos fiscales. Priorizar decididamente las entidades financieras y empresas que no operen en paraísos fiscales. No reconocer personalidad jurídica a las sociedades constituidas en paraísos fiscales para intervenir en el tráfico mercantil español.
+@@@ ecp-0051
+@t
+- Reducir al máximo los pagos en efectivo, avanzar hacia un modelo de transacciones electrónicas 100 % teniendo en cuenta las medidas necesarias para evitar la generación de desigualdades a causa de la brecha digital.
+@q
+Reducir al máximo los pagos en efectivo, avanzar hacia un modelo de transacciones electrónicas 100 % teniendo en cuenta las medidas necesarias para evitar la generación de desigualdades a causa de la brecha digital
+@@@ ecp-0052
+@t
+- Hacer las reformas legales necesarias para poder investigar el fraude fiscal internacional, sea cual sea el origen de la información que sirve de base a la denuncia, y evitar la impunidad de que grandes defraudadores queden sin pena por formalismos jurídicos y cuestiones formales.
+@@@ ecp-0053
+@t
+- Introducir mecanismos para impedir la ingeniería fiscal.
+@@@ ecp-0054
+@t
+- Proceder con carácter inmediato a HACER la inspección fiscal inmediata de los patrimonios y las rentas que se beneficiaron de la amnistía fiscal decretada por parte del PP. Declarar a los amnistiados fiscales del PP.
+@@@ ecp-0055
+@t
+- Crear una oficina antifraude (OAF) a nivel estatal adscrita y dependiente de la Dirección General de la AEAT. Sería un organismo multidisciplinar con competencias de investigación del fraude fiscal organizado y del contrabando y el blanqueo de capitales asociado, encargado del auxilio judicial, dotado con una plantilla con funcionarios/as propios y al que se asignarán miembros del Ministerio fiscal.
+@@@ ecp-0056
+@t
+- Incrementar fuertemente los efectivos humanos y los recursos técnicos y legales de la Agencia Estatal de Administración Tributaria y de los órganos autonómicos equivalentes con el fin de perseguir el fraude fiscal y la economía sumergida. Las agencias y las inspecciones tributarias autonómicas deberán trabajar coordinadamente con la Agencia Estatal de Administración Tributaria y otros organismos de fuera de España para cooperar en la lucha contra el fraude fiscal y luchar contra la evasión fiscal. Con el objetivo de reducir un 30 % el fraude fiscal, cuya consecución permitiría obtener alrededor de 27.000 millones de euros si consideramos el fraude fiscal de 90.000 millones de euros estimado en España para 2013.
+@@@ ecp-0057
+@t
+- Aprobar un nuevo estatuto orgánico para la AEAT de manera que se convierta en una administración tributaria al servicio del estado pero independiente políticamente, y al servicio de todos los niveles de administraciones públicas.
+@@@ ecp-0058
+@t
+Disponer de un estado del bienestar al nivel de los estándares europeos requiere una fiscalidad que tenga capacidad de suministrar los recursos necesarios y que cumpla con el principio de progresividad (quien más tiene y gana más contribuye), que recupere la capacidad recaudatoria perdida y la aumente, y que incorpore también a la reforma fiscal la perspectiva de género. Hay que aumentar los ingresos con el fin de financiar y consolidar el estado del bienestar que es fruto de las luchas de todos y todas.
+@@@ ecp-0059
+@t
+- Eliminar los beneficios fiscales de todo el sistema tributario español que no correspondan a finalidades de carácter exclusivamente de interés y contenido sociales o ecológicos. Especialmente, hay que eliminar el régimen de las Empresas de Tenencia de Valores Extranjeros (ETVE), que supone un vehículo societario offshore para la elusión fiscal internacional; y el régimen de exenciones en el IRPF, que permite a las personas que se desplazan a trabajar a España y tienen rentas de hasta 600.000€ anuales pagar un tipo marginal máximo del 24 % y no tributar en España por las rentas generadas en otros países.
+@@@ ecp-0060
+@t
+- Para eliminar la discriminación que sufren las rentas del trabajo en relación con las del capital en el IRPF proponemos converger entre los tipos impositivos de ambos tipos de rendimientos.
+@@@ ecp-0061
+@t
+- Garantizar un trato igualitario en el impuesto de Sociedades para las sociedades productivas y las de inversión, y que estas tributen al mismo tipo que las productivas. En este sentido, estaríamos hablando de eliminar los privilegios fiscales de las Sociedades de Inversión de Capital Variable (SICAV, tipo de gravamen 1 %) y de las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario (SOCIMI, tipo del 0 %) respecto a otras figuras societarias que se gravan al 18 %.
+@@@ ecp-0062
+@t
+- Gravar en mayor grado los niveles más altos de renta en el IRPF. En este sentido, proponemos un nuevo tramo en el IRPF con un tipo marginal del 50 % para rentas superiores a 100.000 € anuales, en convergencia con los países nórdicos.
+@q
+proponemos un nuevo tramo en el IRPF con un tipo marginal del 50 % para rentas superiores a 100.000 € anuales
+@@@ ecp-0063
+@t
+- Crear un impuesto que supere el antiguo impuesto de Patrimonio, con el nuevo Impuesto sobre la Riqueza (IR) cedido al 100 % a las comunidades autónomas.
+@q
+Crear un impuesto que supere el antiguo impuesto de Patrimonio, con el nuevo Impuesto sobre la Riqueza (IR) cedido al 100 % a las comunidades autónomas.
+@@@ ecp-0064
+@t
+- Crear un impuesto que grave las entidades financieras y las entidades propietarias de viviendas adquiridas mediante procesos de ejecución hipotecaria, desahucios o daciones en pago, vinculadas por la posesión sin ocupar o por las plusvalías obtenidas con la venta de viviendas situadas en el estado español, adquiridas en ambos casos mediante procesos hipotecarios, desahucios o daciones en pago de deudas.
+@@@ ecp-0065
+@t
+- Incrementar el recargo actualmente situado en el 50 % de la cuota líquida del IBI hasta el 150 %, con el objetivo de que tenga un efecto mayor en la optimización del uso del parque edificatorio residencial y refuerce el instrumento de los Ayuntamientos para hacer frente a situaciones de vivienda desocupada a través de la fiscalidad.
+@@@ ecp-0066
+@t
+- El impuesto tendrá dos hechos imponibles:
+ - Por la propiedad de las viviendas descritas anteriormente que al cabo de seis meses de la adquisición no se hayan vendido o no estén alquiladas a precios sociales (hasta 500 euros/mes) se gravará la propiedad de la vivienda con un impuesto creciente en función del tiempo que quede vacía.
+ - Por el incremento de valor obtenido por el propietario o propietaria con la venta de las viviendas descritas antes, que será calculado como diferencia entre el valor registral de adquisición por parte de la entidad financiera o de la entidad vinculada y el valor real de mercado en la venta a un tercero o tercera, se gravará este beneficio al tipo único del 99 % de la plusvalía obtenida.
+@@@ ecp-0067
+@t
+- Incorporar una modificación al actual impuesto estatal sobre los depósitos de la banca consistente en: cederlo a las comunidades autónomas de acuerdo con el criterio del lugar de residencia del titular de los depósitos.
+@@@ ecp-0068
+@t
+- Establecer dos tramos impositivos de acuerdo con el dinero que en forma de depósitos de terceros gestionan las entidades: hasta 600 millones, del 0,4 %, y más de 600 millones, del 0,5 %.
+@@@ ecp-0069
+@t
+- En la medida en que rechazamos el incremento del IVA impuesto por el PP y proponemos la derogación del RD 20/2012, porque consideramos que es un incremento fiscal injusto e indiscriminado que está afectando mayoritariamente a las clases populares, restituir el tipo de IVA reducido y superreducido para todos los bienes que han cambiado de clasificación, como los servicios culturales, el material escolar y las gafas.
+@@@ ecp-0070
+@t
+- Trabajar para impulsar las reformas legales necesarias en el Estado y en la UE para establecer un impuesto sobre los bienes de lujo con un tipo más elevado que el tipo normal.
+@@@ ecp-0071
+@t
+- Para avanzar en la equidad y hacer un IBI progresivo, establecer una escala de gravamen creciente en función del valor del inmueble, así como la potestad de establecer bonificaciones en función de las circunstancias económicas, personales y/o familiares.
+@@@ ecp-0072
+@t
+- Imponer de forma inmediata una Tasa Tobin sobre las Transacciones Financieras que además de garantizar ingresos también es una tasa para luchar contra la especulación financiera. Auditar los acuerdos bilaterales de doble imposición.
+@@@ ecp-0073
+@t
+- Evitar el dumping fiscal en los impuestos en los que las comunidades autónomas tengan capacidad normativa mediante el establecimiento de mínimos en los tipos efectivos.
+@@@ ecp-0074
+@t
+- Establecer un impuesto específico sobre las ventas realizadas por Internet o mediante otros mecanismos de facturación desde sedes internacionales, que se pague en proporción de estas ventas en el mismo país.
+@@@ ecp-0075
+@t
+Hay que introducir medidas nuevas de fiscalidad ambiental que promuevan los cambios en el comportamiento de las personas y las empresas hacia un consumo más responsable y que facilite la transición hacia una sociedad sostenible y hacia una reducción de la huella ecológica. La propuesta va en una doble vertiente, con modificaciones de algunos impuestos ya existentes y la inclusión de nuevas figuras impositivas.
+
+Por eso nos comprometemos a:
+@@@ ecp-0076
+@t
+- Aprobar un plan de incentivos fiscales específicos para fomentar la adquisición de vehículos eléctricos y a los vehículos adscritos a un régimen de carsharing reconocido por la autoridad municipal competente y la introducción de la euroviñeta con criterios de fiscalidad ambiental.
+@q
+la introducción de la euroviñeta con criterios de fiscalidad ambiental
+@@@ ecp-0077
+@t
+- Modificar los actuales impuestos: IRPF: introducir una deducción por adquisición de abonos de transporte público. Ampliar los supuestos de desgravación fiscal del IRPF por actuaciones e inversiones en fincas en custodia y espacios naturales protegidos.
+ - IVA: aplicar el tipo normal en vez del reducido a los servicios como la fumigación de plantaciones o el transporte aéreo, y aplicar, en cambio, el reducido a las rehabilitaciones y las viviendas protegidas.
+ - Impuesto sobre determinados medios de transporte (matriculación): eliminar la exención de la que gozaban hasta ahora todas las embarcaciones de recreo y las aeronaves, y vehículos y motocicletas, y reforzar el vínculo entre el tipo impositivo y las emisiones de CO₂ aumentando el número de categorías.
+@@@ ecp-0078
+@t
+- Modificar los impuestos locales con el fin de bonificar las inversiones en instalaciones de ahorro, de eficiencia y que introduzcan las renovables.
+@@@ ecp-0079
+@t
+- Tender progresivamente a nivelar el impuesto sobre el petróleo y el gasóleo con la media europea, en función de las emisiones contaminantes, y crear un impuesto sobre la energía nuclear y el almacenamiento de residuos radiactivos, cuya recaudación se destinaría en parte a un fondo, gestionado por las comunidades autónomas, para el desarrollo alternativo de las zonas donde se sitúan las centrales, para mejorar su tejido económico.
+@@@ ecp-0080
+@t
+- Aprobar un impuesto por el vertido y la incineración de residuos, cuyos ingresos se cederían a las comunidades autónomas si no lo tienen ya establecido.
+@@@ ecp-0081
+@t
+- Crear un impuesto sobre sustancias de elevado nivel de preocupación, como las clasificadas por la normativa como carcinógenas, mutágenas o tóxicas para la reproducción.
+@@@ ecp-0082
+@t
+- Crear un gravamen sobre las actividades que se benefician directa o indirectamente del patrimonio natural para financiar la creación de un fondo público de conservación. Esta propuesta ya se lleva a cabo en países como Austria.
+@@@ ecp-0083
+@t
+La economía social, solidaria y colaborativa constituye una realidad empresarial transformadora basada en la autogestión y la cogestión, en la toma democrática de decisiones, en la propiedad en manos de los trabajadores y trabajadoras y cooperativistas que adquieren la capacidad de decisión sobre la empresa y la manera de organizarse.
+
+Promueve, por tanto, la primacía de la persona y del objeto social por encima del capital, la adhesión voluntaria y abierta, el control democrático por sus integrantes, la conjunción de los intereses de las personas usuarias y del interés general, la defensa y aplicación de los principios de solidaridad y responsabilidad, autonomía de gestión e independencia respecto de los poderes públicos y el destino de los excedentes a la consecución de los objetivos a favor del desarrollo sostenible, del interés de sus integrantes y del interés general.
+@@@ ecp-0084
+@t
+La economía social y solidaria tiene un peso importante en la economía del país. Representa como mínimo el 12 % del PIB en facturación y 2.210.000 puestos de empleo. Pero aspiramos a hacer que esta realidad represente como mínimo el 30 % del PIB a partes iguales con la economía pública y con una economía convencional mucho más responsable.
+
+Proponemos hacerlo mediante las siguientes medidas:
+@@@ ecp-0085
+@t
+- Impulsar políticas específicas de financiación para el sector por medio de la aplicación de deducciones en el impuesto de la Renta de las Personas Físicas para la inversión tanto en capital social como en préstamo en cualquiera de sus modalidades a cooperativas, sociedades laborales, empresas de inserción y centros especiales de empleo, equiparables a las deducciones por inversión en empresas nuevas o de reciente creación.
+@@@ ecp-0086
+@t
+- Potenciar la puesta en marcha de fondos de inversión sociales por medio de una normativa propia y de estímulos fiscales.
+@@@ ecp-0087
+@t
+- Diseñar políticas que faciliten que empresas en crisis puedan ser recuperadas por personas trabajadoras por medio de cooperativas de trabajo asociado.
+@@@ ecp-0088
+@t
+- Establecer programas de ayudas a entidades representativas de la economía social para la creación de plataformas empresariales que posibiliten la intercooperación, creando sinergias que mejoren la capacidad competitiva de las empresas de economía social.
+@@@ ecp-0089
+@t
+Del mismo modo que es necesario un cambio político, es necesario un cambio económico. La política económica no solo “no funciona” sino que refuerza un modelo productivo que tiene graves problemas estructurales que lo hacen insostenible (especialización en sectores de escaso valor añadido, productividad débil, dependencia energética, debilidad externa) y caduco, ya que no aprovecha las ventajas comparativas de la sociedad catalana hacia la creatividad social y la innovación económica. Pese a la retórica de las reformas económicas, el Gobierno no ha abordado estos problemas.
+@@@ ecp-0090
+@t
+Mientras tanto crece la producción colaborativa basada en el conocimiento abierto. Las posibilidades de comunicación que han abierto las nuevas tecnologías han tenido como resultado un aumento de dinámicas de agrupación y colaboración alrededor de objetivos o intereses comunes, lo que se ha traducido en un nuevo modelo productivo y de distribución en torno a la construcción colaborativa de recursos. El modelo de producción procomún entre iguales se refiere a la producción y compartición de recursos comunes a partir de la colaboración (a veces a gran escala) de individuos a través de plataformas en línea. Hay varias tendencias: la producción colaborativa de recursos de conocimiento abierto, la economía colaborativa basada en un modelo de consumo que favorece la compartición de recursos, la financiación colectiva o las monedas sociales. Ahora bien, hay que desenmascarar y rechazar la falsa economía colaborativa de aquellas corporaciones sustentadas por grandes firmas de capital riesgo que operan a escala global desafiando las leyes fiscales y laborales y precarizando las condiciones laborales de trabajadores y trabajadoras. En este sentido, creemos que es un excelente fundamento la Declaración impulsada por el Ayuntamiento de Barcelona sobre los Principios y Compromisos de las Ciudades Colaborativas, que busca proteger los derechos de los vecinos y vecinas y los trabajadores y trabajadoras.
+@@@ ecp-0091
+@t
+Las nuevas modalidades de producción requieren, por un lado, una regulación adecuada de las actividades. Sobre todo respecto a la regulación de la actividad de las empresas transnacionales que ofrecen infraestructura y servicios a la economía en Cataluña. Cataluña ha sido una región clave en Europa en el desarrollo de este modelo, con un gran capital creativo y de innovación, y ha contado con un gran potencial para la consolidación de un sector productivo robusto y para consolidarse como región de referencia en el mundo. El sector puede ser un motor de internacionalización y de aumento de las exportaciones catalanas.
+
+Por todo ello proponemos una nueva ley de promoción de la economía colaborativa que contemple:
+@@@ ecp-0092
+@t
+- Potenciar las ciudades colaborativas. Dotar a las ciudades y poblaciones de protocolos que permitan tener iniciativas de cuidados y cubrir necesidades en el espacio común.
+@@@ ecp-0093
+@t
+- Favorecer la creación de nuevos sistemas de distribución colaborativos y basados en la inteligencia colectiva para promover redes colaborativas globales en favor de la producción y el consumo locales, y las pymes (frente a grandes conglomerados económicos deslocalizados).
+@@@ ecp-0094
+@t
+- Desarrollar un plan de economía colaborativa basada en el conocimiento abierto. Este plan debe desarrollar un modelo productivo integral y sostenible basado en el conocimiento colaborativo y libre (que garantice los derechos de uso, copia, modificación y redistribución).
+@@@ ecp-0095
+@t
+- Se dará apoyo y se impulsará el emprendimiento colectivo en el sector de la economía colaborativa procomún, mediante el impulso de hubs (centros, comunidades) de innovación.
+@@@ ecp-0096
+@t
+- Favorecer el acceso a espacios de trabajo y de coworking (lugares de trabajo compartidos) en las incubadoras de emprendedores/as y empresas start-up, de manera que se llegue a crear una red de espacios de colaboración (Fab Labs, makerspaces, etcétera) que permitan a pequeños y pequeñas emprendedoras la mutualización de recursos, ofrecer servicios compartidos y facilitar la innovación de forma descentralizada, de manera que la ciudadanía y el tejido productivo se beneficien de ello. Impulsaremos los fondos públicos de inversión en estos sectores y la colaboración público-privada en la generación de aplicaciones digitales de interés general.
+@@@ ecp-0097
+@t
+- Se promoverá la integración, la colaboración sectorial y la escalabilidad del sector (que permitan la mutualización de recursos, la oferta de servicios compartidos y la facilitación de la innovación de forma descentralizada). Promocionar Cataluña como una región favorable al procomún.
+@@@ ecp-0098
+@t
+- Se creará un clúster de innovación.
+@@@ ecp-0099
+@t
+- Se definirá un marco de desarrollo sectorial integrado basado en la integración de multitud de pequeños y pequeñas proveedoras de servicios para la creación conjunta de grandes industrias competitivas internacionalmente.
+@@@ ecp-0100
+@t
+- Se favorecerán sinergias entre la economía digital y la economía social y solidaria en Cataluña.
+@@@ ecp-0101
+@t
+La adopción de las nuevas tecnologías de la información ha comportado una posibilidad mayor de acceso y distribución de recursos inmateriales, como información, cultura o conocimiento. También se ha producido un cambio cualitativo en el número de personas con acceso a instrumentos (de grabación, mezcla, diseño, entre otros) para la creación cultural o de conocimiento, ampliando mucho la disposición a “crear”, intervenir creativamente y cuestionar decisiones y fuentes de autoridad.
+
+En otras palabras, ha crecido el número de personas que se consideran hoy creativas o que desarrollan actividades creativas. Las generaciones digitales desarrollan identidades interactivas o creativas (frente a la identidad de “consumo” de espectáculos); crean y adaptan contenidos y alimentan sus propias audiencias; están más (y mejor) informadas; y tienen una disposición mayor a crear su propia opinión y cuestionar la autoridad basada en posiciones de “saber”. Hay que facilitar desde las administraciones la transición de las industrias ligadas a la cultura y al conocimiento por adaptación de los modelos de negocio al nuevo entorno de Internet y poner énfasis en el advenimiento de nuevos modelos de sostenibilidad para las nuevas prácticas creativas.
+
+Por eso proponemos:
+@@@ ecp-0102
+@t
+- Garantizar el derecho de acceso, uso y copia privada a los conocimientos y culturas (en contenido, formato e infraestructuras), reforzando las cláusulas de uso legítimo que todavía permitan los tratados internacionales firmados.
+@@@ ecp-0103
+@t
+- Derecho a la copia privada.
+@@@ ecp-0104
+@t
+- Adopción de licencias libres copyleft para los contenidos de las administraciones.
+@@@ ecp-0105
+@t
+- Introducir cláusulas que aseguren que las inversiones de carácter público en la producción, promoción y difusión de obras culturales, educativas, científicas, de software, diseño o de cualquier otro tipo potencialmente sujetas a propiedad intelectual, sean públicas de verdad y que se publiquen en formatos y con licencias libres (GPL, CC-by-sa o equivalentes).
+@@@ ecp-0106
+@t
+- De acuerdo con los marcos normativos existentes, las instituciones públicas deben utilizar exclusivamente estándares abiertos y hay que velar por que así sea, en todos los contratos de la administración.
+@@@ ecp-0107
+@t
+- Redefinir la hoja de ruta de implantación del software libre en las administraciones e impulsar un compromiso para ejecutarla. Es necesario un apoyo firme al despliegue del software libre en el ámbito de la escuela.
+@@@ ecp-0108
+@t
+- Todos los contenidos creados desde las administraciones deben pasar al dominio público y ser publicados en licencias libres (copyleft). Hay que crear repositorios y espacios documentales para facilitar el acceso a estos contenidos y hacer actuaciones de promoción y divulgación sobre los usos y beneficios de las licencias libres. De acuerdo con esto, también haremos una evaluación de todos los contratos de externalización de los servicios informáticos, potenciando el uso de software libre. Establecer políticas que favorezcan el uso social y cooperativo y el desarrollo de software libre y de código abierto en todo el estado, para fomentar la adopción y la creación de estándares abiertos de software y promover la generación de soluciones que solo existen en forma de software propietario en el caso de aplicaciones de uso ciudadano.
+@@@ ecp-0109
+@t
+- Promover la creación por parte de los organismos del Estado (CENATIC) de una base de datos, donde toda la ciudadanía pueda consultar y acceder a las aplicaciones y herramientas de software libre disponibles y actualizadas.
+@@@ ecp-0110
+@t
+- Fomentar desde los medios de comunicación públicos la información y difusión del software libre, con campañas para la alfabetización digital y las opciones disponibles frente al software privativo.
+@@@ ecp-0111
+@t
+- Incluir en los planes de formación de toda la Administración del Estado, dirigidos al personal o a la ciudadanía, una formación orientada a la utilización de software libre, que nos acerque en conocimientos a los países de nuestro entorno.
+@@@ ecp-0112
+@t
+Internet tiene un potencial democratizador enorme. Sin embargo, han sido numerosos los intentos por parte de grandes corporaciones de controlar y limitar su acceso y sus contenidos. Para que la red esté al servicio de todo el mundo, hay que garantizar que sea neutral, y por eso proponemos:
+@@@ ecp-0113
+@t
+- Potenciar la neutralidad de la red para garantizar que se limita el papel de las empresas que proveen el soporte a la comunicación y preservar que el servicio ofrecido por parte de los prestadores de los servicios no distinga ni priorice de manera arbitraria los contenidos, servicios, aplicaciones u otros con criterios de propiedad, marca, fuente de origen o preferencia.
+@@@ ecp-0114
+@t
+- No se puede imponer ninguna restricción a los derechos y las libertades fundamentales sin una resolución judicial. La ley debe garantizar la protección de datos, la neutralidad en la red y la definición de Internet como un servicio universal gratuito para el conjunto de la ciudadanía. La normativa legal debe consolidar la ampliación del actual servicio para hacerlo universal y debe asegurar una velocidad mínima suficiente y ampliable en función de los avances tecnológicos.
+@@@ ecp-0115
+@t
+- Garantizar que en el uso de las TIC se proteja el derecho a la intimidad y el derecho a saber quién tiene nuestros datos personales, cómo se ha accedido a ellos, por qué se utilizan y posibilitar su control y cancelación.
+@@@ ecp-0116
+@t
+- La gestión del tratamiento de datos masivos (conocido en el entorno profesional como big data) obtenidos por los servicios de las administraciones públicas, en especial los referidos a la salud de las personas, debe estar bajo el liderazgo exclusivo de la administración pública y siempre para proyectos de investigación encargados por esta y con claros objetivos de interés público.
+@@@ ecp-0117
+@t
+- Garantizar que la velocidad de las conexiones a Internet sea al menos equiparable a la de los países más avanzados en este ámbito.
+@@@ ecp-0118
+@t
+Consideramos el despliegue de infraestructuras de telecomunicaciones desde el sector público para la ciudadanía, las empresas y las propias administraciones, como la mejor garantía para poder disponer de nuevos servicios, de calidad, a precios competitivos y en todo el país. Es la garantía de que estas infraestructuras sean de propiedad pública y ofrezcan un servicio público.
+
+Por tanto:
+@@@ ecp-0119
+@t
+- Hay que favorecer la compartición de infraestructuras entre operadoras, estableciendo sistemas de contraprestación y exigiendo inversiones reales a los operadores que quieran actuar en el mercado de las telecomunicaciones.
+@@@ ecp-0120
+@t
+- Entendemos los nuevos modelos de despliegue de redes de fibra óptica que propone la Xarxa Oberta de Catalunya como una experiencia de modelo que debe permitir acelerar la extensión territorial. Pedimos que el Gobierno sea transparente al explicar los acuerdos y contratos y que estos aporten plena competencia en servicios y calidad.
+@@@ ecp-0121
+@t
+- Se debe garantizar el derecho al acceso a Internet con la potenciación de las redes abiertas como Guifi.net
+@@@ ecp-0122
+@t
+- Tenemos que desarrollar leyes destinadas a impedir los monopolios en los medios de comunicación con la limitación del porcentaje de un mismo ámbito comunicacional (o en todos), que puede tener un mismo grupo o empresa (de radio, televisión, Internet. ).
+@@@ ecp-0123
+@t
+Ante el fracaso del modelo basado en la desregulación, la precariedad y los bajos costes laborales, que la nueva reforma laboral del gobierno de coalición combate de manera exitosa y a pesar de las limitaciones derivadas del contexto económico y la falta de colaboración de importantes sectores empresariales, seguimos apostando por crear trabajo digno, estable, seguro, de calidad y con derechos, un componente esencial para una sociedad más justa e igualitaria, también en el plano laboral. Hay que reducir el paro y crear puestos de trabajo de calidad, que favorezcan la conciliación personal y faciliten la desmercantilización de la vida, en el horizonte del pleno empleo, en sectores de transición energética y ecológica y del estado del bienestar, a partir de un Plan de creación de empleo y de atención a la igualdad de oportunidades.
+@@@ ecp-0124
+@t
+Favorecer la conciliación personal y facilitar la desmercantilización de la vida, en el horizonte del pleno empleo, en sectores de transición energética y ecológica y del estado del bienestar es uno de los compromisos de nuestro espacio político.
+
+Hay que combatir esta opción política de reparto insolidario del empleo con el objetivo, en primer lugar, de promover el derecho al trabajo, tal como regula el art. 35 de la CE.
+
+Un objetivo que no depende solo de reformas legales, que no obstante son absolutamente necesarias, sino también de tener la oportunidad de profundizar la línea política iniciada por el Ministerio de trabajo del Gobierno del Estado, poniendo a las personas y sus necesidades en el centro de la acción de gobierno, por eso nos comprometemos a:
+@@@ ecp-0125
+@t
+- Repartir el trabajo mediante la reducción generalizada de la jornada laboral, por ley, sin reducción de sueldos. Penalizar a las empresas que realicen horas extra. Trabajar para combatir el trabajo involuntario a tiempo parcial, evitando su feminización.
+@q
+Repartir el trabajo mediante la reducción generalizada de la jornada laboral, por ley, sin reducción de sueldos
+@@@ ecp-0126
+@t
+- Crear empleo en sectores clave como la economía verde (combate cambio climático, impulso energías renovables, movilidad sostenible, rehabilitación estructural y energética de viviendas), servicios públicos básicos (cuidado de las personas, autonomía personal, educación, salud, cultura, políticas laborales activas), investigación, innovación y cultura financiadas con un avance en la convergencia en presión fiscal con la UE–15.
+@@@ ecp-0127
+@t
+- Comprometer a la administración para que, mediante la contratación directa e indirecta (compra pública de bienes y servicios), garantice el empleo de aquellos colectivos con más riesgo de exclusión social o menor empleabilidad.
+@@@ ecp-0128
+@t
+- Regular el derecho a la jubilación adelantada y a la jubilación parcial como mecanismo de creación de empleo.
+@@@ ecp-0129
+@t
+El Gobierno de Coalición, con el Ministerio de Trabajo al frente, ha iniciado reformas legales que han permitido reequilibrar las relaciones laborales, la capacidad de imposición unilateral de las empresas, y fortalecer el sistema de negociación colectiva. Pero hay que seguir profundizando este cambio en el modelo de relaciones laborales en el estado español. Con el fin de hacerlo posible proponemos:
+@q
+Pero hay que seguir profundizando este cambio en el modelo de relaciones laborales en el estado español
+@@@ ecp-0130
+@t
+- Impulsar nuevas reformas laborales que definan un sistema de relaciones laborales, garantista del derecho a un trabajo digno, en las siguientes materias: Igualdad en el acceso al empleo, Relaciones Laborales, salarios, formación profesional, contratación, organización del trabajo, despido, negociación colectiva y mutuas colaboradoras de la Seguridad Social.
+@@@ ecp-0131
+@t
+- Seguir profundizando el camino emprendido por la última reforma del sistema de pensiones para garantizar pensiones dignas para todo el mundo. Incremento de la pensión mínima contributiva hasta el SMI.
+@@@ ecp-0132
+@t
+- Seguir avanzando en una nueva regulación de las prestaciones y subsidios de desempleo, superadora de las reformas impulsadas desde el Gobierno por el PP.
+@@@ ecp-0133
+@t
+Garantizar el empleo como un derecho fundamental, sin discriminación en el acceso a los servicios públicos de intermediación, se ha vuelto imposible a partir del momento en que se autorizó el papel de intermediación de las agencias de colocación privadas con finalidades lucrativas. Esto, junto con el papel preponderante de las ETT y el recorte de los recursos destinados a este servicio público, ha llevado a una situación de grave discriminación en el acceso a los sistemas públicos de empleo en el estado español. Para revertir esta situación proponemos:
+@@@ ecp-0134
+@t
+- Garantizar el carácter público de las actividades de los servicios públicos de empleo y las agencias de colocación con finalidades lucrativas.
+@@@ ecp-0135
+@t
+- Prohibir que las empresas de trabajo temporal puedan actuar en funciones de agencias de colocación o intermediación.
+@@@ ecp-0136
+@t
+- Potenciar los servicios públicos de empleo como instrumento básico de las políticas activas de empleo.
+@@@ ecp-0137
+@t
+- Dotar al Servicio Público de Empleo Estatal y a los Servicios Públicos de las comunidades autónomas de los recursos humanos, materiales y económicos necesarios para la eficacia en el cumplimiento de sus funciones.
+@@@ ecp-0138
+@t
+En Comú Podem queremos un mercado de trabajo con igualdad de oportunidades y de condiciones entre hombres y mujeres, jóvenes, personas migradas, personas con diversidad funcional y personas de edad avanzada. Hay que garantizar los derechos laborales como un primer paso para alcanzar la igualdad, pero también tenemos que hacer políticas que la estimulen. Para hacerlo posible nos comprometemos a:
+@@@ ecp-0139
+@t
+- Garantizar que la juventud dispone de los mismos derechos laborales que el resto de la población activa: cobertura en caso de paro, contratación con los mismos salarios y jornadas; plan integral para el retorno de los y las jóvenes, potenciación de la FP para mejorar su empleabilidad.
+@@@ ecp-0140
+@t
+- Poner fin a la discriminación laboral de las mujeres. Impulsar políticas de igualdad laboral de género, particularmente en materia salarial. Nuevos derechos laborales asociados a la igualdad y corresponsabilidad en el trabajo de cuidados.
+@@@ ecp-0141
+@t
+- Cumplir la cuota de reserva de la LISMI, con el fin de hacer posible el acceso al mercado de trabajo de las personas con diversidad funcional.
+@@@ ecp-0142
+@t
+- Introducir una dimensión laboral en un Pacto Nacional para la Inmigración, como instrumento útil para la integración de las personas migradas. Reconocer, a nivel estatal, las competencias profesionales de la población recién llegada, ateniéndonos a su trayectoria laboral en origen.
+@@@ ecp-0143
+@t
+- Dotar a la Inspección Laboral de aún más medios humanos y materiales necesarios para la lucha contra la explotación y la discriminación laboral.
+@@@ ecp-0144
+@t
+Sumar En Comú Podem queremos un mercado de trabajo con igualdad de oportunidades y de condiciones entre hombres y mujeres, jóvenes, personas recién llegadas, personas con diversidad funcional y personas de edad avanzada. Hay que garantizar los derechos laborales como un primer paso para alcanzar la igualdad, pero también tenemos que hacer políticas que la estimulen.
+
+Para hacerlo posible nos comprometemos a:
+@@@ ecp-0145
+@t
+- Garantizar que los y las jóvenes en prácticas en empresas gozan de los derechos laborales que les reconoce la normativa vigente en materia de contratos de formación y en prácticas. Reducción de la edad máxima de acceso a estos contratos a los 23 años.
+@@@ ecp-0146
+@t
+- Reformar la situación de las personas becarias y del personal de investigación de las universidades e instituciones de investigación, para garantizar que realizan tareas esencialmente ligadas a su formación en investigación.
+@@@ ecp-0147
+@t
+- Crear un plan integral que facilite el retorno con trabajo de los y las jóvenes. Superar el desamparo social, político y económico de los y las jóvenes que han emigrado por causas económicas, garantizando el derecho al acompañamiento y el derecho al retorno.
+@@@ ecp-0148
+@t
+- Aplicar de forma completa y estructural el Programa de Garantía Juvenil para que ningún menor de 26 años pase más de 4 meses sin una oferta formativa, laboral, de prácticas o de aprendizaje.

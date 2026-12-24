@@ -1,0 +1,326 @@
+[
+ {
+  "eje": "eje-clima-2023",
+  "id": "vox-0251",
+  "posicion": "abandonar",
+  "cita": "Derogación de la Ley de cambio climático que impide que exploremos nuestros recursos"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "vox-0285",
+  "posicion": "abandonar",
+  "cita": "Abandonaremos todos los acuerdos lesivos para la soberanía energética de España y en detrimento del interés nacional, como el Acuerdo de París"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "vox-0291",
+  "posicion": "abandonar",
+  "cita": "Derogación inmediata de la ley de cambio climático y transición energética"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "psoe-0452",
+  "posicion": "reforzar",
+  "cita": "nos comprometemos a revisar periódicamente, siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "sumar-0206",
+  "posicion": "reforzar",
+  "cita": "Modificar la Ley de Cambio Climático y Transición Energética para aumentar su ambición marcándose estos objetivos"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "erc-0780",
+  "posicion": "reforzar",
+  "cita": "Incrementar els objectius de descarbonització previstos a la Llei 7/2021 fins al 55% l’any 2030"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "bildu-0043",
+  "posicion": "reforzar",
+  "cita": "ampliando y aumentando los objetivos de descarbonización y reducción de emisiones para 2030 para alcanzar la neutralidad climática en 2040"
+ },
+ {
+  "eje": "eje-clima-2023",
+  "id": "ecp-0244",
+  "posicion": "reforzar",
+  "cita": "Incrementar l’ambició de la Llei de canvi climàtic i transició energètica"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "sumar-0458",
+  "posicion": "revertir",
+  "cita": "Se blindará el carácter público del Sistema Nacional de Salud, impidiendo las formas de gestión privatizadas. Promoveremos un plan de desprivatización"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "bildu-0023",
+  "posicion": "revertir",
+  "cita": "Derogar la Ley 15/1997 de Gestión del Sistema de Salud aprobada por el PP, que permite la privatización y externalización de los servicios sanitarios"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "bng-0143",
+  "posicion": "revertir",
+  "cita": "que asegure que a titularidade, o financiamento, a xestión e a provisión de servizos sanitarios se fará con entidades exclusivamente públicas"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "ecp-0570",
+  "posicion": "revertir",
+  "cita": "Garantirem un Sistema Nacional de Salut integral i integrat que estableixi els serveis públics, en titularitat i gestió"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "ecp-0587",
+  "posicion": "revertir",
+  "cita": "Proposem la recuperació de la gestió pública de serveis"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "ecp-0589",
+  "posicion": "revertir",
+  "cita": "Executarem un pla de reversió dels serveis totalment privatitzats, així com dels de titularitat pública i gestió privatitzada"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "ecp-0608",
+  "posicion": "revertir",
+  "cita": "s’han de regular els contractes de concertació de serveis prestats per centres privats mentre es produeixi la transició cap a la gestió pública directa"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "compromis-0073",
+  "posicion": "revertir",
+  "cita": "Blindatge de la gestió pública de la sanitat i eliminació per llei de les possibilitats de mercantilitzar la salut i privatitzar la gestió"
+ },
+ {
+  "eje": "eje-gestion-sanidad",
+  "id": "vox-0125",
+  "posicion": "conciertos",
+  "cita": "Reduciremos el volumen y tiempo de las listas de espera en todos los ámbitos, incentivando a los centros públicos para su reducción, y reforzando los conciertos con la sanidad privada"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "vox-0129",
+  "posicion": "derogar",
+  "cita": "la derogación de las leyes de eutanasia y del aborto"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "vox-0407",
+  "posicion": "derogar",
+  "cita": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "vox-0408",
+  "posicion": "derogar",
+  "cita": "Eliminaremos el falso “derecho al aborto”"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "pp-0161",
+  "posicion": "consentimiento",
+  "cita": "INTRODUCIREMOS EN LA LEGISLACIÓN EN MATERIA DE INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO EL CONSENTIMIENTO de los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "psoe-0918",
+  "posicion": "garantizar",
+  "cita": "Debemos garantizar la IVE en igualdad de condiciones en todas las Comunidades"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "psoe-0919",
+  "posicion": "garantizar",
+  "cita": "Es imprescindible garantizar el acceso a esta prestación en las zonas rurales"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "sumar-0466",
+  "posicion": "garantizar",
+  "cita": "se garantizará que en todas las comunidades autónomas se respete el derecho de las mujeres a llevar a cabo las interrupciones voluntarias del embarazo dentro de la red sanitaria pública"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "sumar-0554",
+  "posicion": "garantizar",
+  "cita": "garantizar el acceso efectivo al derecho al aborto desde los servicios públicos de salud en todo el territorio y en condiciones de igualdad"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "erc-0337",
+  "posicion": "garantizar",
+  "cita": "Garantir l'aplicació efectiva i generalitzada de la legislació sobre l'avortament (Llei orgànica 1/2023) a través d'un augment dels serveis a nivell local, preservant l'accés universal a l'atenció"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "erc-0350",
+  "posicion": "garantizar",
+  "cita": "Garantia dels drets sexuals i reproductius, a partir de l’aprofundiment en els drets ja reconeguts, com el dret a l’accés a la interrupció voluntària de l’embaràs amb equitat territorial"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "ecp-0966",
+  "posicion": "garantizar",
+  "cita": "la millora i garantia de l’accés de les dones a la interrupció voluntària de l’embaràs de forma segura, gratuïta i amb la màxima qualitat"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "ecp-0969",
+  "posicion": "garantizar",
+  "cita": "garantir el dret d’accés a la targeta sanitària a totes les persones embarassades i l’atenció a l’avortament per a persones sense targeta sanitària"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "ecp-0970",
+  "posicion": "garantizar",
+  "cita": "el dret a l’atenció pública en la interrupció voluntària de l’embaràs, tant farmacològica com quirúrgica, quedi totalment garantit"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "compromis-0079",
+  "posicion": "garantizar",
+  "cita": "Garantia del dret efectiu de les dones a la interrupció voluntària de l'embaràs en hospitals públics"
+ },
+ {
+  "eje": "eje-aborto-2023",
+  "id": "ecp-0961",
+  "posicion": "ampliar",
+  "cita": "Despenalització total de la interrupció voluntària de l’embaràs, garantint el dret a decidir de forma lliure, segura i gratuïta sense terminis que limitin l’accés"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "vox-0334",
+  "posicion": "recuperar",
+  "cita": "recuperando la regla de la unanimidad allí donde sea precisa para asegurar el respeto a la soberanía nacional"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "psoe-1539",
+  "posicion": "mayoria",
+  "cita": "Impulsaremos la toma de decisiones en política exterior y de seguridad común por mayoría cualificada"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "sumar-0672",
+  "posicion": "mayoria",
+  "cita": "Apostaremos por abandonar el requisito de la unanimidad en materia de política exterior y de seguridad común"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "sumar-0732",
+  "posicion": "mayoria",
+  "cita": "Defenderemos que la regulación de los impuestos supranacionales esté en manos del Parlamento Europeo y del Consejo Europeo y que este decida a través de una mayoría cualificada"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "sumar-0733",
+  "posicion": "mayoria",
+  "cita": "Apostaremos por abandonar el requisito de la unanimidad en materia de política fiscal"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "sumar-0737",
+  "posicion": "mayoria",
+  "cita": "disminuyendo las competencias del Consejo Europeo y limitando la unanimidad en el seno del Consejo"
+ },
+ {
+  "eje": "eje-unanimidad-ue",
+  "id": "ecp-1394",
+  "posicion": "mayoria",
+  "cita": "Passar de la unanimitat a les majories qualificades en els processos decisionals referents a Política Exterior i fiscalitat"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "vox-0148",
+  "posicion": "repatriar",
+  "cita": "Los menores extranjeros deben ser repatriados con sus padres a sus países de origen"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "vox-0163",
+  "posicion": "repatriar",
+  "cita": "para asegurar el retorno de los MENA a sus países de origen"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "vox-0233",
+  "posicion": "repatriar",
+  "cita": "Todos los menores extranjeros no acompañados deben ser repatriados con sus padres a sus países de origen de forma inmediata"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "erc-0271",
+  "posicion": "repartir",
+  "cita": "Donar continuïtat al Pla de resposta davant crisis migratòries per a menors d'edat migrants 2022-2023 amb el repartiment de menors d'edat sota l'enfocament de drets d'infància"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "pnv-0043",
+  "posicion": "repartir",
+  "cita": "Adopción de medidas para una equitativa distribución de menores migrantes no acompañados y de personas demandantes de asilo"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "cc-0055",
+  "posicion": "repartir",
+  "cita": "para que todas las comunidades autónomas se impliquen en la acogida, formación e integración de los menores que llegan a Canarias"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "pp-0210",
+  "posicion": "integrar",
+  "cita": "ADOPTAREMOS UNA ESTRATEGIA NACIONAL PARA UNA PROTECCIÓN INTEGRAL E INCLUSIÓN SOCIAL DE NIÑOS Y NIÑAS MIGRANTES NO ACOMPAÑADOS"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "sumar-0489",
+  "posicion": "integrar",
+  "cita": "Promoveremos un pacto de Estado para la acogida y la atención de niños, niñas y adolescentes migrantes no acompañados, que impulse el acceso al permiso de residencia y de trabajo"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "erc-0254",
+  "posicion": "integrar",
+  "cita": "millorar la inserció social i laboral dels joves migrats sols atesos pel sistema de protecció"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "erc-0265",
+  "posicion": "integrar",
+  "cita": "perquè prevalgui la protecció de les i els menors que arriben a l’Estat espanyol sense la companyia d'una persona adulta en lloc de la devolució al seu país de procedència"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "erc-0441",
+  "posicion": "integrar",
+  "cita": "recursos per a aquells territoris que acullen amb garanties infants i joves migrats sols, per tal d’agilitzar processos i planificar l’arribada i l’atenció que garanteixi la integració d’aquests joves"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "cc-0055",
+  "posicion": "integrar",
+  "cita": "se impliquen en la acogida, formación e integración de los menores que llegan a Canarias; que se aplique la solidaridad interterritorial y que se ofrezcan las condiciones de vida más apropiadas"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "ecp-0548",
+  "posicion": "integrar",
+  "cita": "Acollir als infants i joves migrats que no tenen cap referent familiar amb mesures que identifiquin i atenguin les seves necessitats a l’arribada, ordenin la seva inserció comunitària en tot el territori"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "ecp-1103",
+  "posicion": "integrar",
+  "cita": "Reformar el procediment de concessió del permís de residència per que cap nen i jove nou vingut sense família arribi a la majoria d’edat sense la seva situació regularitzada"
+ },
+ {
+  "eje": "eje-menores-migrantes",
+  "id": "compromis-0052",
+  "posicion": "integrar",
+  "cita": "Aprovació d'un Pacte d'Estat per l'acolliment i l'atenció de xiquets, xiquetes i adolescents migrants no acompanyats, que impulse l'accés al permís de residència i de treball"
+ }
+]

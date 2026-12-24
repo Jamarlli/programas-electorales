@@ -1,0 +1,649 @@
+{
+ "descripcion": "Votaciones de ámbito estatal en España desde 1976: elecciones generales (Congreso y Senado), elecciones al Parlamento Europeo y referéndums nacionales. Quedan fuera los referéndums franquistas (1947 y 1966) y las elecciones anteriores a 1936, que no tienen programas comparables. La repetición parcial de Melilla (25-3-1990) va en las notas de generales-1989-10.",
+ "fecha_lista": "2026-12-21",
+ "elecciones": [
+  {
+   "id": "referendum-1976-12",
+   "tipo": "referendum",
+   "nombre": "Referéndum sobre el Proyecto de Ley para la Reforma Política del 15 de diciembre de 1976",
+   "fecha": "1976-12-15",
+   "legislatura": null,
+   "camaras": [],
+   "convocatoria_boe": "Real Decreto 2635/1976, de 24 de noviembre (BOE-A-1976-23788)",
+   "candidaturas_boe": null,
+   "motivo": "Referéndum de la Nación sobre el Proyecto de Ley para la Reforma Política",
+   "notas": "Anterior a la Constitución y a la LOREG. El procedimiento lo fijó el Real Decreto 2636/1976, de 19 de noviembre. No hubo programas electorales; las posturas fueron de partidos y organizaciones, muchos aún sin legalizar, que pedían el sí o la abstención.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1976-23788",
+    "https://www.boe.es/buscar/boe.php?accion=Buscar&campo%5B1%5D=TITULOS&dato%5B1%5D=referendum+Naci%C3%B3n&operador%5B1%5D=and&page_hits=100&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1977-06",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 15 de junio de 1977",
+   "fecha": "1977-06-15",
+   "legislatura": "Constituyente",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 679/1977, de 15 de abril, por el que se convocan elecciones generales a las Cortes Españolas (BOE núm. 92, de 18-04-1977) BOE-A-1977-9545",
+   "candidaturas_boe": "BOE-B-1977-30240",
+   "motivo": "Primeras elecciones democráticas tras la Ley para la Reforma Política (Ley 1/1977, BOE-A-1977-165). Se convocaron para constituir las Cortes; no hubo disolución de unas Cortes democráticas anteriores.",
+   "notas": "Se rigieron por el Real Decreto-ley 20/1977, de 18 de marzo, sobre normas electorales. El texto del RD 679/1977 fija la votación el 15-06-1977. Las candidaturas salieron en el BOE en la sección V (Otros anuncios, Juntas Electorales Provinciales), sin id BOE-A: las presentadas en el BOE núm. 113 del 12-05-1977 (BOE-B-1977-30226, pp. 10467-10526, 60 págs.) y las 'Candidaturas definitivamente admitidas (art. 33.3 del Real Decreto-ley 20/1977)' en el BOE núm. 120 del 20-05-1977 (BOE-B-1977-30240, pp. 11098-11166, 69 págs.); el certificado de la Junta de Álava dice 'ha acordado proclamar las siguientes candidaturas'. Senadores de designación real: la Ley 1/1977 (art. 2.3) permitía al Rey designar hasta la quinta parte de los elegidos (207). El Real Decreto 1352/1977, de 15 de junio (BOE núm. 143, de 16-06-1977, BOE-A-1977-13966), nombró 41 senadores (contados en el BOE). Fue la legislatura que hizo la Constitución de 1978. Muchas candidaturas eran coaliciones (UCD, Pacte Democràtic per Catalunya, Unidad Socialista PSP-US, etc.).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-9545",
+    "https://www.boe.es/buscar/doc.php?id=BOE-B-1977-30226",
+    "https://www.boe.es/buscar/doc.php?id=BOE-B-1977-30240",
+    "https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-13966",
+    "https://www.boe.es/boe/dias/1977/06/16/pdfs/A13568-13569.pdf",
+    "https://www.congreso.es/es/cem/legcons"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "referendum-1978-12",
+   "tipo": "referendum",
+   "nombre": "Referéndum sobre el proyecto de Constitución del 6 de diciembre de 1978",
+   "fecha": "1978-12-06",
+   "legislatura": null,
+   "camaras": [],
+   "convocatoria_boe": "Real Decreto 2560/1978, de 3 de noviembre (BOE-A-1978-27525)",
+   "candidaturas_boe": null,
+   "motivo": "Referéndum de la Nación para ratificar el proyecto de Constitución, aprobado por las Cortes el 31 de octubre de 1978",
+   "notas": "Se votó en la Legislatura Constituyente. No hay candidaturas; las posturas de los partidos (sí, no o abstención) se publicaron en manifiestos y en campaña.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-27525"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1979-03",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 1 de marzo de 1979",
+   "fecha": "1979-03-01",
+   "legislatura": "I",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 3073/1978, de 29 de diciembre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones generales (BOE núm. 1, de 01-01-1979) BOE-A-1979-1",
+   "candidaturas_boe": "BOE-B-1979-30060",
+   "motivo": "Disolución de las Cortes Constituyentes tras aprobarse la Constitución: el Presidente del Gobierno usó la opción de la disposición transitoria octava y el art. 115 de la Constitución",
+   "notas": "Primeras elecciones con la Constitución; aún se rigieron por el Real Decreto-ley 20/1977. Corrección de erratas del decreto de convocatoria en BOE núm. 3, de 03-01-1979 (BOE-A-1979-96). Las candidaturas salieron en la sección V del BOE (Juntas Electorales Provinciales), sin id BOE-A: las presentadas ('Candidaturas para las elecciones...') en el BOE núm. 24 del 27-01-1979 (BOE-B-1979-30048, pp. 2131-2182) y las 'Candidaturas definitivamente admitidas... (art. 33.3 del Real Decreto-ley 20/1977)' en el BOE núm. 30 del 03-02-1979 (BOE-B-1979-30060, pp. 2868-2918). Fueron un mes antes de las municipales del 3-4-1979. La sesión solemne de apertura de la I Legislatura fue el 9-5-1979 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-1",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-96",
+    "https://www.boe.es/buscar/doc.php?id=BOE-B-1979-30048",
+    "https://www.boe.es/boe/dias/1979/01/27/pdfs/A02131-02182.pdf",
+    "https://www.boe.es/buscar/doc.php?id=BOE-B-1979-30060",
+    "https://www.boe.es/boe/dias/1979/02/03/pdfs/A02868-02918.pdf",
+    "https://www.congreso.es/es/cem/legcons"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1982-10",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 28 de octubre de 1982",
+   "fecha": "1982-10-28",
+   "legislatura": "II",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 2057/1982, de 27 de agosto, de disolución de las Cortes Generales y fijación de la fecha de las elecciones (BOE núm. 207, de 30-08-1982) BOE-A-1982-21846",
+   "candidaturas_boe": "BOE-A-1982-25721",
+   "motivo": "Disolución anticipada (art. 115 CE) por Calvo-Sotelo, con la UCD rota; la legislatura elegida el 1-3-1979 habría acabado en marzo de 1983",
+   "notas": "El decreto (leído en el PDF del BOE) disuelve las Cortes elegidas el 1-3-1979, fija la votación el 28-10-1982 y dice que se rigen por el Real Decreto-ley 20/1977. Normas complementarias: Real Decreto 2076/1982, de 27 de agosto (BOE núm. 208, de 31-08-1982, BOE-A-1982-21927). Candidaturas proclamadas (art. 33.3 del RDL 20/1977) en el BOE núm. 236 del 02-10-1982 (BOE-A-1982-25721, pp. 27089-27148, 60 págs.), con correcciones y retiradas en BOE posteriores de octubre (no revisadas aquí una a una). La II Legislatura se constituyó el 18-11-1982 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-21846",
+    "https://www.boe.es/boe/dias/1982/08/30/pdfs/A23337-23337.pdf",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-21927",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-25721",
+    "https://www.congreso.es/es/cem/legcons"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "referendum-1986-03",
+   "tipo": "referendum",
+   "nombre": "Referéndum sobre la permanencia de España en la Alianza Atlántica (OTAN) del 12 de marzo de 1986",
+   "fecha": "1986-03-12",
+   "legislatura": null,
+   "camaras": [],
+   "convocatoria_boe": "Real Decreto 214/1986, de 6 de febrero (BOE-A-1986-3251)",
+   "candidaturas_boe": null,
+   "motivo": "Referéndum consultivo de la Nación sobre la decisión política del Gobierno respecto a la Alianza Atlántica",
+   "notas": "Pregunta: «¿Considera conveniente para España permanecer en la Alianza Atlántica en los términos acordados por el Gobierno de la Nación?». Se votó en miércoles. Se celebró durante la II Legislatura (1982-1986).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-3251",
+    "https://es.wikipedia.org/wiki/Anexo:Legislaturas_de_Espa%C3%B1a"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1986-06",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 22 de junio de 1986",
+   "fecha": "1986-06-22",
+   "legislatura": "III",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 794/1986, de 22 de abril, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones (BOE núm. 97, de 23-04-1986) BOE-A-1986-10007",
+   "candidaturas_boe": "BOE-A-1986-12408",
+   "motivo": "Disolución anticipada (art. 115 CE); las Cámaras elegidas el 28-10-1982 habrían acabado en octubre de 1986, unos cuatro meses después",
+   "notas": "Primeras generales con la LOREG (Ley Orgánica 5/1985), que el propio decreto cita. El decreto fija la campaña del 31-5 al 20-6 y la sesión constitutiva el 15-07-1986. Normas complementarias: Real Decreto 803/1986, de 25 de abril (BOE núm. 100, de 26-04-1986, BOE-A-1986-10328). Candidaturas proclamadas en el BOE núm. 121 del 21-05-1986 (BOE-A-1986-12408, con suplemento). Fueron tres meses después del referéndum de la OTAN (12-3-1986).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-10007",
+    "https://www.boe.es/boe/dias/1986/04/23/pdfs/A14439-14439.pdf",
+    "https://www.boe.es/eli/es/rd/1986/04/25/803",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-12408",
+    "https://www.congreso.es/es/cem/legcons"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-1987-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 10 de junio de 1987",
+   "fecha": "1987-06-10",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 504/1987, de 13 de abril (BOE-A-1987-9216)",
+   "candidaturas_boe": "BOE-A-1987-11545",
+   "motivo": "Primera elección por sufragio directo de los diputados españoles tras la adhesión a las Comunidades Europeas en 1986, para el resto de la legislatura europea 1984-1989",
+   "notas": "Se votó en miércoles (lo dice el Real Decreto) y el mismo día que las municipales y autonómicas. Hay correcciones de la proclamación en BOE-A-1987-11795 y BOE-A-1987-11869, y las candidaturas presentadas en BOE-A-1987-10903.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-9216",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-11545",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-11795",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-11869",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-10903"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-1989-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 15 de junio de 1989",
+   "fecha": "1989-06-15",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 377/1989, de 14 de abril (BOE-A-1989-8597)",
+   "candidaturas_boe": "BOE-A-1989-11051",
+   "motivo": "Fin de la legislatura europea (elecciones europeas ordinarias de 1989)",
+   "notas": "Se votó en jueves (lo dice el Real Decreto). Hay correcciones de la proclamación en BOE-A-1989-11372 y BOE-A-1989-12102.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-8597",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-11051",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-11372",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-12102"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1989-10",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 29 de octubre de 1989",
+   "fecha": "1989-10-29",
+   "legislatura": "IV",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 1047/1989, de 1 de septiembre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones (BOE núm. 210, de 02-09-1989) BOE-A-1989-21483",
+   "candidaturas_boe": "BOE-A-1989-23194",
+   "motivo": "Disolución anticipada (art. 115 CE); las Cámaras elegidas el 22-06-1986 habrían acabado en junio de 1990, unos ocho meses después",
+   "notas": "El decreto fija la votación el domingo 29-10-1989 y la sesión constitutiva el 21-11-1989. Normas complementarias: Real Decreto 1087/1989, de 8 de septiembre (BOE núm. 216, de 09-09-1989). Candidaturas proclamadas en el BOE núm. 235 del 30-09-1989 (BOE-A-1989-23194, pp. 30711-30794, 84 págs.). En Melilla se repitió la votación (1 diputado y 2 senadores) el 25-03-1990 porque el TSJ de Andalucía anuló la del 29-10-1989 (sentencia de 4-12-1989, confirmada por el TC el 19-2-1990). La convocó el Real Decreto 274/1990, de 2 de marzo (BOE núm. 54, de 03-03-1990, BOE-A-1990-5426), con las mismas candidaturas, así que no hay programas nuevos.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-21483",
+    "https://www.boe.es/eli/es/rd/1989/09/08/1087",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-23194",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1990-5426",
+    "https://www.congreso.es/es/cem/legcons"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1993-06",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 6 de junio de 1993",
+   "fecha": "1993-06-06",
+   "legislatura": "V",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 534/1993, de 12 de abril (BOE núm. 88, 13-04-1993) - BOE-A-1993-9513",
+   "candidaturas_boe": "BOE-A-1993-12230",
+   "motivo": "Disolución anticipada: el decreto disuelve las Cámaras elegidas el 29 de octubre de 1989, antes de que se cumplieran los cuatro años de legislatura.",
+   "notas": "Candidaturas proclamadas: BOE núm. 112 del 11-05-1993, págs. 13981-14076 (BOE-A-1993-12230). Candidaturas presentadas: BOE núm. 107 del 05-05-1993 (BOE-A-1993-11475), solo en PDF. La V Legislatura se constituyó el 29-06-1993 (congreso.es) y sus Cámaras se disolvieron con el RD 1/1996 (BOE de 09-01-1996). En el Senado, además de los senadores elegidos en las urnas, hay senadores que designan los parlamentos autonómicos, y no se eligen con programa propio.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-9513",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-12230",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-11475",
+    "https://www.congreso.es/es/cem/vleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-1994-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 12 de junio de 1994",
+   "fecha": "1994-06-12",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 646/1994, de 15 de abril (BOE-A-1994-8750)",
+   "candidaturas_boe": "BOE-A-1994-11234",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Hay una corrección de la proclamación en BOE-A-1994-12274. Retiraron su candidatura el Partido Nacionalista Canario (BOE-A-1994-13130) y el Partido de Independientes de Lanzarote (BOE-A-1994-13362).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-8750",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-11234",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-12274",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-13130",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-13362"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-1996-03",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 3 de marzo de 1996",
+   "fecha": "1996-03-03",
+   "legislatura": "VI",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 1/1996, de 8 de enero (BOE núm. 8, 09-01-1996) - BOE-A-1996-508",
+   "candidaturas_boe": "BOE-A-1996-2526",
+   "motivo": "Disolución anticipada: disuelve las Cámaras elegidas el 6 de junio de 1993, menos de tres años después.",
+   "notas": "Candidaturas proclamadas: BOE núm. 32 del 06-02-1996, págs. 3974-4036 (BOE-A-1996-2526). Candidaturas presentadas: BOE del 31-01-1996 (BOE-A-1996-1950), con una corrección de errores el 02-02-1996. La sesión constitutiva de la VI legislatura fue el 27-03-1996 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-508",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-2526",
+    "https://www.boe.es/boe/dias/1996/01/31/",
+    "https://www.congreso.es/es/cem/vleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-1999-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 13 de junio de 1999",
+   "fecha": "1999-06-13",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 595/1999, de 19 de abril (BOE-A-1999-8716)",
+   "candidaturas_boe": "BOE-A-1999-11171",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Coincidió con las municipales y con autonómicas en varias comunidades. Hay una corrección de erratas del Real Decreto en BOE-A-1999-8857 y otra de la proclamación en BOE-A-1999-11906.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8716",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-11171",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8857",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-11906"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2000-03",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 12 de marzo de 2000",
+   "fecha": "2000-03-12",
+   "legislatura": "VII",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 64/2000, de 17 de enero (BOE núm. 15, 18-01-2000) - BOE-A-2000-1001",
+   "candidaturas_boe": "BOE-A-2000-3083",
+   "motivo": "Fin de legislatura: disuelve las Cámaras elegidas el 3 de marzo de 1996, cuando estaban a punto de cumplir sus cuatro años.",
+   "notas": "Candidaturas proclamadas: BOE núm. 39 del 15-02-2000, págs. 6975-7058 (BOE-A-2000-3083). La sesión constitutiva de la VII legislatura fue el 05-04-2000 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2000-1001",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2000-3083",
+    "https://www.congreso.es/es/cem/vleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2004-03",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 14 de marzo de 2004",
+   "fecha": "2004-03-14",
+   "legislatura": "VIII",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 100/2004, de 19 de enero (BOE núm. 17, 20-01-2004) - BOE-A-2004-1063",
+   "candidaturas_boe": "BOE-A-2004-2970",
+   "motivo": "Fin de legislatura: disuelve las Cámaras elegidas el 12 de marzo de 2000, que agotaban sus cuatro años.",
+   "notas": "Candidaturas proclamadas: BOE núm. 41 del 17-02-2004 (BOE-A-2004-2970). El BOE núm. 47 del 24-02-2004 trae una corrección de errores (BOE-A-2004-3438) y proclamaciones por sentencia de las Juntas Electorales Provinciales de Almería (BOE-A-2004-3439), Sevilla (BOE-A-2004-3440) y Teruel (BOE-A-2004-3441). El BOE del 27-02-2004 trae la rectificación de Huelva por sentencia (BOE-A-2004-3711) y una proclamación por sentencia de Granada (BOE-A-2004-3712). Se votó tres días después de los atentados del 11 de marzo en Madrid. La sesión constitutiva de la VIII legislatura fue el 02-04-2004 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-1063",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-2970",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-3438",
+    "https://www.boe.es/boe/dias/2004/02/24/",
+    "https://www.boe.es/boe/dias/2004/02/27/",
+    "https://www.congreso.es/es/cem/vleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-2004-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 13 de junio de 2004",
+   "fecha": "2004-06-13",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 561/2004, de 19 de abril (BOE-A-2004-6954)",
+   "candidaturas_boe": "BOE-A-2004-9282",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Las candidaturas presentadas están en BOE-A-2004-8896.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-6954",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-9282",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-8896"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "referendum-2005-02",
+   "tipo": "referendum",
+   "nombre": "Referéndum sobre el Tratado por el que se establece una Constitución para Europa del 20 de febrero de 2005",
+   "fecha": "2005-02-20",
+   "legislatura": null,
+   "camaras": [],
+   "convocatoria_boe": "Real Decreto 5/2005, de 14 de enero (BOE-A-2005-721)",
+   "candidaturas_boe": null,
+   "motivo": "Referéndum consultivo de la Nación sobre la decisión política de ratificar el Tratado constitucional europeo",
+   "notas": "Pregunta: «¿Aprueba usted el Tratado por el que se establece una Constitución para Europa?». La Junta Electoral Central declaró oficialmente los resultados en BOE-A-2005-5738. Se celebró durante la VIII Legislatura (2004-2008).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-721",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-5738",
+    "https://es.wikipedia.org/wiki/Anexo:Legislaturas_de_Espa%C3%B1a"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2008-03",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 9 de marzo de 2008",
+   "fecha": "2008-03-09",
+   "legislatura": "IX",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 33/2008, de 14 de enero (BOE núm. 13, 15-01-2008) - BOE-A-2008-641",
+   "candidaturas_boe": "BOE-A-2008-2481",
+   "motivo": "Fin de legislatura: disuelve las Cámaras elegidas el 14 de marzo de 2004, que agotaban sus cuatro años.",
+   "notas": "Candidaturas proclamadas: BOE núm. 37 del 12-02-2008, págs. 7549-7699 (BOE-A-2008-2481). El 16-02-2008 salieron la retirada de una candidatura en Alicante (BOE-A-2008-2931) y una corrección de errores (BOE-A-2008-2932). El 19-02-2008, la proclamación por sentencia de una candidatura en Las Palmas (BOE-A-2008-3095). El 23-02-2008, otra corrección de errores (BOE-A-2008-3507). La sesión constitutiva de la IX legislatura fue el 01-04-2008 (congreso.es).",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-641",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2481",
+    "https://www.boe.es/boe/dias/2008/02/16/",
+    "https://www.boe.es/boe/dias/2008/02/19/",
+    "https://www.boe.es/boe/dias/2008/02/23/",
+    "https://www.congreso.es/es/cem/vleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-2009-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 7 de junio de 2009",
+   "fecha": "2009-06-07",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 482/2009, de 3 de abril (BOE-A-2009-6164)",
+   "candidaturas_boe": "BOE-A-2009-7933",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Hay correcciones de la proclamación en BOE-A-2009-8051 y BOE-A-2009-8476.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-6164",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-7933",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-8051",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-8476"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2011-11",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 20 de noviembre de 2011",
+   "fecha": "2011-11-20",
+   "legislatura": "X",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 1329/2011, de 26 de septiembre (BOE núm. 232, de 27-09-2011) BOE-A-2011-15160",
+   "candidaturas_boe": "BOE-A-2011-16745",
+   "motivo": "Disolución anticipada (art. 115 CE y art. 42.1 LOREG, a propuesta del Presidente del Gobierno, J. L. Rodríguez Zapatero), unos meses antes de que acabara la legislatura elegida en 2008",
+   "notas": "Candidaturas proclamadas en el BOE núm. 257, de 25-10-2011 (289 págs.). Corrección de errores en BOE-A-2011-16922 (BOE núm. 259, de 27-10-2011). Las Cámaras se constituyeron el 13-12-2011.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-15160",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-16745",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-16922",
+    "https://www.congreso.es/es/cem/histxleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-2014-05",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 25 de mayo de 2014",
+   "fecha": "2014-05-25",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 213/2014, de 31 de marzo (BOE-A-2014-3464)",
+   "candidaturas_boe": "BOE-A-2014-4577",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "La proclamación salió por Acuerdo de la Junta Electoral Central de 28 de abril de 2014, con una corrección en BOE-A-2014-4984.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-3464",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-4577",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-4984"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2015-12",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 20 de diciembre de 2015",
+   "fecha": "2015-12-20",
+   "legislatura": "XI",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 977/2015, de 26 de octubre (BOE núm. 257, de 27-10-2015) BOE-A-2015-11505",
+   "candidaturas_boe": "BOE-A-2015-12734",
+   "motivo": "Fin de legislatura: las Cámaras elegidas el 20-11-2011 se disolvieron casi al cumplir los cuatro años (formalmente, art. 115 CE y art. 42.1 LOREG, a propuesta del Presidente del Gobierno)",
+   "notas": "Candidaturas proclamadas en el BOE núm. 281, de 24-11-2015 (325 págs.). Corrección de errores en BOE-A-2015-13053 (BOE núm. 287, de 01-12-2015). Las Cámaras se constituyeron el 13-01-2016. Primeras generales con Podemos y Ciudadanos a escala nacional, y con coaliciones territoriales de Podemos (En Comú Podem, Compromís-Podemos, En Marea). La legislatura fue muy corta y no hubo investidura.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11505",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-12734",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-13053",
+    "https://www.congreso.es/es/cem/histxileg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2016-06",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 26 de junio de 2016",
+   "fecha": "2016-06-26",
+   "legislatura": "XII",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 184/2016, de 3 de mayo (BOE núm. 107, de 03-05-2016) BOE-A-2016-4280",
+   "candidaturas_boe": "BOE-A-2016-5186",
+   "motivo": "Repetición electoral por investidura fallida: disolución automática (art. 99.5 CE y art. 167 LOREG)",
+   "notas": "Candidaturas proclamadas en el BOE núm. 131, de 31-05-2016 (264 págs.). Corrección de errores en BOE-A-2016-5626 (BOE núm. 138, de 08-06-2016). Las Cámaras se constituyeron el 19-07-2016. Como es una repetición, muchos partidos reutilizaron o actualizaron el programa de 2015. Podemos e IU se presentaron juntos como Unidos Podemos.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-4280",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-5186",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-5626",
+    "https://www.congreso.es/es/cem/histxiileg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2019-04",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 28 de abril de 2019",
+   "fecha": "2019-04-28",
+   "legislatura": "XIII",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 129/2019, de 4 de marzo (BOE núm. 55, de 05-03-2019) BOE-A-2019-3109",
+   "candidaturas_boe": "BOE-A-2019-4902",
+   "motivo": "Disolución anticipada (art. 115 CE y art. 42.1 LOREG, a propuesta del Presidente del Gobierno, Pedro Sánchez, tras rechazarse los Presupuestos)",
+   "notas": "Candidaturas proclamadas en el BOE núm. 79, de 02-04-2019 (279 págs.). Corrección de errores en BOE-A-2019-4948 (BOE núm. 80, de 03-04-2019). El RD dice que se deliberó en el Consejo de Ministros del 15-02-2019, aunque lleva fecha de 4 de marzo. Las Cámaras se constituyeron el 21-05-2019. Fueron casi a la vez que las europeas, autonómicas y municipales del 26-05-2019. Primeras generales en las que Vox sacó escaños.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-3109",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-4902",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-4948",
+    "https://www.congreso.es/es/cem/histxiiileg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-2019-05",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 26 de mayo de 2019",
+   "fecha": "2019-05-26",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 206/2019, de 1 de abril (BOE-A-2019-4820)",
+   "candidaturas_boe": "BOE-A-2019-6475",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Coincidió con las municipales y con autonómicas en varias comunidades, un mes después de las generales del 28 de abril de 2019. Hay una corrección de la proclamación en BOE-A-2019-6984, que además cumple sentencias de juzgados de lo contencioso de Madrid del 6 de mayo de 2019 sobre candidaturas.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-4820",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-6475",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-6984"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2019-11",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 10 de noviembre de 2019",
+   "fecha": "2019-11-10",
+   "legislatura": "XIV",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 551/2019, de 24 de septiembre (BOE núm. 230, de 24-09-2019) BOE-A-2019-13558",
+   "candidaturas_boe": "BOE-A-2019-14801",
+   "motivo": "Repetición electoral por investidura fallida: disolución automática (art. 99.5 CE, art. 167 y disposición adicional séptima de la LOREG)",
+   "notas": "Candidaturas proclamadas en el BOE núm. 248, de 15-10-2019 (288 págs.). Corrección de errores en BOE-A-2019-14857 (BOE núm. 249, de 16-10-2019). Las Cámaras se constituyeron el 03-12-2019. Como es una repetición, se aplicó el calendario abreviado de la disp. adic. 7.ª LOREG, y muchos programas son versiones resumidas o actualizadas de los de abril. Debutaron Más País y Teruel Existe.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-13558",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-14801",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-14857",
+    "https://www.congreso.es/es/cem/histxivleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2023-07",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 23 de julio de 2023",
+   "fecha": "2023-07-23",
+   "legislatura": "XV",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 400/2023, de 29 de mayo (BOE núm. 128, de 30-05-2023) BOE-A-2023-12663",
+   "candidaturas_boe": "BOE-A-2023-15066",
+   "motivo": "Disolución anticipada (art. 115 CE y art. 42.1 LOREG, a propuesta del Presidente del Gobierno, Pedro Sánchez, al día siguiente de las autonómicas y municipales del 28-05-2023)",
+   "notas": "Candidaturas proclamadas en el BOE núm. 152, de 27-06-2023 (256 págs.). Corrección de errores en BOE-A-2023-15548 (BOE núm. 158, de 04-07-2023). Las Cámaras se constituyeron el 17-08-2023. Elecciones en pleno verano. Sumar fue como coalición, con Podemos dentro.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15066",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15548",
+    "https://www.congreso.es/es/cem/histxvleg"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "europeas-2024-06",
+   "tipo": "europeas",
+   "nombre": "Elecciones al Parlamento Europeo del 9 de junio de 2024",
+   "fecha": "2024-06-09",
+   "legislatura": null,
+   "camaras": [
+    "parlamento-europeo"
+   ],
+   "convocatoria_boe": "Real Decreto 363/2024, de 9 de abril (BOE-A-2024-7479)",
+   "candidaturas_boe": "BOE-A-2024-9687",
+   "motivo": "Fin de la legislatura europea",
+   "notas": "Hay una corrección de la proclamación en BOE-A-2024-10569 y las candidaturas presentadas están en BOE-A-2024-9318.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-7479",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-9687",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-10569",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-9318"
+   ],
+   "confianza": "comprobado"
+  },
+  {
+   "id": "generales-2026-11",
+   "tipo": "generales",
+   "nombre": "Elecciones generales del 29 de noviembre de 2026",
+   "fecha": "2026-11-29",
+   "legislatura": "XVI",
+   "camaras": [
+    "congreso",
+    "senado"
+   ],
+   "convocatoria_boe": "Real Decreto 806/2026, de 5 de octubre (BOE núm. 248, de 06-10-2026) BOE-A-2026-20742",
+   "candidaturas_boe": "BOE-A-2026-23103",
+   "motivo": "Disolución anticipada (art. 115 CE y art. 42.1 LOREG, a propuesta del Presidente del Gobierno). El mandato de las Cámaras elegidas el 23-07-2023 acababa en 2027.",
+   "notas": "BOE-A-2026-23103 es solo el de las candidaturas proclamadas (BOE núm. 273, de 03-11-2026, 225 págs.). La convocatoria es el RD 806/2026, BOE-A-2026-20742. Hay dos correcciones de errores de las candidaturas: BOE-A-2026-23383 (BOE núm. 278, de 07-11-2026, 7 págs.) y BOE-A-2026-24503 (BOE núm. 290, de 21-11-2026, 1 pág.). Las Cámaras se constituyen el 23-12-2026. Ibiza y Formentera aparecen en el RD como circunscripciones de Senado separadas, cada una con un senador; en 2023 eran Ibiza-Formentera.",
+   "fuentes": [
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23103",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23383",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24503"
+   ],
+   "confianza": "comprobado"
+  }
+ ]
+}

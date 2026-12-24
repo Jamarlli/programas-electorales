@@ -1,0 +1,58 @@
+general: mismos criterios que es-001…003: «País Valenciano», «Países Catalanes», «Cataluña Norte»; se dejan en catalán «Generalitat de Catalunya» y «Govern de les Illes Balears»; «jovent» → «la juventud»; «haver de» → «tener que» (alguna vez «deber»); «cal» → «hay que / es necesario»; «atur» → «paro».
+general: «pagesia» → «campesinado» (0841, 0855, 0858); «éssers sentents» → «seres sintientes»; «València» (ciudad y puerto) → «Valencia»; «Girona», «Lleida», «Xàtiva-Alcoi», «Gandia-Dénia», «La Jonquera», «Figueres» en su forma oficial; «Perpinyà» → «Perpiñán», «Tolosa» → «Toulouse», «Lió» → «Lyon».
+general: «Rodalies» se deja, también para el País Valenciano y para todo el Estado, salvo el Plan de la Comunidad de Madrid (0867: «Plan de Cercanías»); en 0865 el original distingue «Rodalies y Cercanías».
+erc-0825: «redefinint els peatges d'accés proporcionals als que indueix a la xarxa» → literal; pasaje oscuro.
+erc-0826: «habilitar la cessió a terceres parts que el consumidor decideixi i doni el seu coneixement» → literal (parece «consentimiento»), construcción defectuosa.
+erc-0834: «Desenvolupar un marc pel desenvolupament» → repetición mantenida.
+erc-0835: «Aquestes lleis va néixer» → «nacieron» (concordancia).
+erc-0838: «i, que en conseqüència» → «y que, en consecuencia,»; «de d'incloure'ls» → «de incluirlos» (erratas).
+erc-0841: «sostenible socialment i ecològica» → literal, «sostenible socialmente y ecológica».
+erc-0843: «el mateix nivell de protecció de la que» → «del que» (concordancia).
+erc-0846: «persones expertes reconeguts» → «reconocidas» (concordancia).
+erc-0850, 0939: la Ley 18/2013 se traduce con la fecha y la descripción del original («para la regulación de la Tauromaquia como patrimonio cultural»).
+erc-0853: «cap un» → «hacia un»; «vedelles» → «terneras»; 0854: «pollastres d'engreix» → «pollos de engorde».
+erc-0857: «de d'indústries» → «de industrias» (errata).
+erc-0862: «Ministeri de Transportes, Movilidad y Agenda Urbana» (nombre en castellano en el original); añadida la coma tras el inciso inicial.
+erc-0863: «la presa de decisions… es decideixi» → «la toma de decisiones… se decida», redundancia mantenida.
+erc-0864: «el mitjà de transport a la feina» → «al trabajo»; «i on l'operadora» literal.
+erc-0866: «només se n'han materialitzat el 12%» → «se ha materializado» (concordancia).
+erc-0867: frase «Mentre tots els governs…» sin principal, literal; comas ajustadas en «ens trobem que, les línies»; 6.300 y 6.500 millones, como en el original.
+erc-0868: «tres vegades més» con 56 % y 15 %, como en el original.
+erc-0870: «abnegació» → «abnegación», literal; «Tornar a ser evident, que» → «Volvió a ser evidente que» (verbo sin conjugar: podría ser también «vuelve a ser»); «trinxar» → «destrozar»; «aeroport del Prat» → «aeropuerto de El Prat».
+erc-0871: «el 1988, Parlament Europeu» → «el Parlamento Europeo» (artículo que falta).
+erc-0873: «volguda» → «deliberada»; «fins i tot el ports» → «incluso los puertos».
+erc-0874: quitado el espacio antes del punto; «ha fet comprometre» → «ha hecho comprometer», literal; «ja que donat que» → «ya que dado que», redundancia mantenida.
+erc-0875: «però no repercutia» → «sin embargo, no repercutía»; «5 dels 50 dels trams» → «5 de los 50 tramos»; «Esquerra Republicana vam incorporar» → «incorporamos», misma concordancia que en otros lotes; «Comarques Gironines» → «Comarcas Gerundenses»; «l'A2», como en el original.
+erc-0885: «als ports» puede ser «en los» o «a los puertos»: se ha puesto «en los».
+erc-0889: «que s'està duent a terme» → «se están llevando» (concordancia con «privatizaciones»).
+erc-0894: «zones urbanes i/o no metropolitanes» literal.
+erc-0896: gerundio e infinitivo mezclados, literal.
+erc-0901: «compromís puntualitat» → «compromiso de puntualidad» (nexo que falta).
+erc-0911: «fonts d'inversió» → «fondos de inversión» (errata); el primer párrafo acaba sin punto, como el original; «estoc… destinar-los»: cambio de número mantenido.
+erc-0912: «ja sigui pel volum d'inversió com de modificació» literal.
+erc-0920: «altres que els propis» → «distintas de las propias».
+erc-0924: sin punto final, como el original.
+erc-0925: «Proposició de llei de per a» → «Proposición de ley para» (errata).
+erc-0927: «inversions der valor» → «de valor» (errata).
+erc-0928: «voluntat per sobre representar» → «voluntad de sobrerrepresentar»; «es queden el 50%» → literal, en plural.
+erc-0930: «el moll de l'os» → «la médula»; «L'accés de la cultura» → «El acceso de la cultura», literal (parece «a la»).
+erc-0937: «govern de les illes Balears» → «Govern de les Illes Balears», mayúsculas igualadas (nombre propio).
+erc-0944: «Catalunya Media City» se deja (marca), también en 1009.
+erc-0951: cuantía y duración «hasta los 6 meses y el 125 % del IPREM», como en el original.
+erc-0955: «del treballadors» → «de los trabajadores» (concordancia).
+erc-0958: «El no compliment» → «El no cumplimiento»; «redactat» → «redactado».
+erc-0959: las expresiones entre comillas ya están en castellano; «en defensa l'ús inevitable» → «defiende su uso inevitable», con el sujeto «el supremacismo».
+erc-0960: «Plataforma per la Llengua» sin traducir (nombre propio); «bilingüitzats» → «bilingüizados»; «basc» → «vasco» (también 0970).
+erc-0965: «planter» → «semillero»; «l'Aran» → «Arán»; «alumnat signant» / «signants» (0969) → «signante(s)».
+erc-0969: «no porta a cap altra conclusió que, entre aquestes dues» → literal.
+erc-0971: «i promoure'n l'ús» → literal, serie irregular; el referente de «su uso» queda como en el original.
+erc-0972: «Illes Balears i Pitiüses» → «Islas Baleares y Pitiusas».
+erc-0974: «Exigir a l'Estat espanyol a complir» → «Exigir al Estado español cumplir»; «informes de seguiments» → «de seguimiento».
+erc-0977: el guion «-i accessible» queda sin cerrar, como en el original.
+erc-0982: «la llengües» → «las lenguas» (errata).
+erc-0986: «Institut Ramon Llull» e «Institut d'Estudis Aranesi» sin traducir.
+erc-0992: «Corts generals» → «Cortes Generales» (glosario).
+erc-0994: «no va donar suport» → «no dio apoyo»; el guion largo sin cerrar («–del cual…»), como en el original; «i anem a ferla» → «y vamos a hacerlo» («trabajo», masculino).
+erc-0999: «per esdevenir un pol europeu… i Barcelona una capital» → literal.
+erc-1010: «Modificar la definició… que protegeixi» → literal; «acurada a la realitat» → «ajustada a la realidad».
+erc-1011: «CAC» y «CACV» con su nombre traducido y la sigla copiada; «Comitè Europeu de Serveis de Mitjans de Comunicació» → literal.

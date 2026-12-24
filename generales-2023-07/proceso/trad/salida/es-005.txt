@@ -1,0 +1,690 @@
+@@@ erc-0825
+@t
+- Adaptar el autoconsumo compartido a una potencia de 5 MW y a una distancia de 5.000 metros, 20.000 metros en áreas rurales, redefiniendo los peajes de acceso proporcionales a los que induce en la red.
+@@@ erc-0826
+@t
+- Crear una plataforma de datos de recursos distribuidos, con el objeto de garantizar una información simétrica a todos los agentes. Esta información tendrá que ser operada por un agente neutro, fácilmente accesible y habilitar la cesión a terceras partes que el consumidor decida y dé su conocimiento expresamente.
+@@@ erc-0827
+@t
+- Exigir la contribución del Estado al Fondo de Transición Nuclear de la Generalitat de Catalunya, con el mismo importe que aporta anualmente la administración catalana, mediante la recaudación finalista del impuesto sobre las instalaciones con impacto ambiental, que irá a cargo de los ingresos públicos estatales provenientes del sector de la energía nuclear.
+@@@ erc-0828
+@t
+- Implementar, de manera inmediata, las medidas compensatorias necesarias para reparar la situación de los pequeños inversores de fotovoltaica que, estimulados a invertir por el propio Estado, después fueron perjudicados por el cambio regulatorio respecto a la retribución de las renovables.
+@@@ erc-0829
+@t
+- Actualizar y redefinir el sistema marginalista de fijación de precios.
+@q
+Actualizar y redefinir el sistema marginalista de fijación de precios
+@@@ erc-0830
+@t
+- Modificar la normativa de tal manera que las redes de 25 y 30 kV se trasladen al nivel de tensión 2 de la tarifa, en concreto a la tarifa 6.2.
+@@@ erc-0831
+@t
+- Impulsar el reglamento que permita los cambios de potencia estacional, con el objetivo de que las empresas y los consumidores adapten mejor sus necesidades de energía y así conseguir un precio más ajustado a la demanda real.
+@@@ erc-0832
+@t
+- Incrementar el nivel de electrificación del sistema energético, tanto a nivel de climatización como de transporte, que permite:
+ - a) Cumplir los objetivos propuestos a nivel de eficiencia energética y reducción de emisiones de CO2.
+ - b) Garantizar una mayor independencia energética, de calidad y seguridad de suministro.
+@@@ erc-0833
+@t
+- Promover los gases renovables para descarbonizar aquellos consumos, como los industriales, difícilmente electrificables.
+@@@ erc-0834
+@t
+- Desarrollar un marco para el desarrollo de la cogeneración de alta eficiencia.
+@@@ erc-0835
+@t
+Los animales son seres sintientes merecedores de nuestro respeto y de la protección de las leyes. No deben tener la consideración de objetos propiedad de los seres humanos, sino de individuos con necesidades e intereses propios. Por eso, la protección de su bienestar debería ser una prioridad para cualquier sociedad democrática y avanzada. En el estado español, sin embargo, esta protección es absolutamente insuficiente. La ley de protección animal y la reforma del Código Penal en materia de maltrato animal aprobadas en 2023 son una muestra de la poca ambición, empatía y sensibilidad del gobierno del estado en esta materia.
+
+Estas leyes nacieron con la intención de crear un nuevo marco jurídico común en el estado, pero acabaron articulando una normativa débil y llena de vacíos. El gobierno del estado no supo o no quiso resistir a los grupos de presión que se benefician de la explotación y el maltrato de los animales, como el de los cazadores o el taurino. Así, estas leyes dejaron fuera de su ámbito de aplicación la regulación en profundidad de actividades como la caza, los toros, la zoofilia o la experimentación con animales. Excluyeron a los animales más vulnerables de su protección. Permitieron castigar el maltrato animal con una simple multa. No previeron con claridad la posibilidad de retirar definitivamente los animales a quienes los maltratan.
+@@@ erc-0836
+@t
+Esta situación demuestra que el estado español está más acostumbrado a legislar en privilegios que en derechos. Los privilegios de unos pocos que se divierten o se lucran con el sufrimiento de los animales. Los derechos de los millones de animales que sufren cada día en las granjas, en los laboratorios, en los zoos o en las calles. Se niega a escuchar el clamor de las ciudadanas y ciudadanos que exigen una legislación más justa y solidaria para los animales.
+
+Por todo ello, hay que exigir un cambio radical en la política de protección de los derechos y el bienestar de los animales en el estado español. Hay que reclamar que las leyes protejan realmente a los animales frente a prácticas crueles. Hay que prohibir todas las actividades que impliquen sufrimiento para los animales. Hay que endurecer las penas para las personas maltratadoras. Hay que establecer estructuras que garanticen la aplicación efectiva de la ley. Hay que promover una cultura de respeto y empatía hacia los animales, desde la educación y la sensibilización social. Solo así podremos construir un estado que defienda a los animales.
+@@@ erc-0837
+@t
+Estas son unas elecciones cruciales para nuestro país. También lo son para la defensa de los animales. Existe el peligro de un gobierno formado por la peor derecha enemiga de los derechos y de las libertades. Si se da este escenario, nuestro objetivo es consolidar los avances obtenidos ante las embestidas reaccionarias. En caso de un gobierno de coalición progresista, invertiremos nuestros esfuerzos en la obtención de nuevos logros para los animales.
+@@@ erc-0838
+@t
+Uno de los avances sociales más rompedores de las últimas décadas ha sido la denuncia del trato injusto que han sufrido los animales en nuestras prácticas, leyes y políticas públicas. Los animales, sin embargo, son seres sintientes, con capacidad de experimentar sufrimiento y gozo y, por lo tanto, con bienestar propio. Ante esta situación, tenemos que reconocer plenamente sus intereses como parte del bien común y que, en consecuencia, tenemos la obligación de incluirlos en nuestra actividad política.
+
+La defensa de los animales debe entenderse como parte indisociable del republicanismo y su ideal de libertad. Es una parte irrenunciable de la República catalana que deseamos construir. Asumimos la tarea de levantar un escudo institucional que garantice sus derechos y de implementar políticas justas para promover su bienestar.
+
+Esta es nuestra visión republicana para la defensa de todos los animales:
+@@@ erc-0839
+@t
+1. **Una cultura cívica respetuosa con los más vulnerables**. Hay que construir una sociedad solidaria con los animales, fundamentada en la convicción de que sus intereses forman parte del bien común.
+@@@ erc-0840
+@t
+2. **Máxima protección jurídica a los derechos y al bienestar de los animales**. Las leyes tienen que protegerlos ante cualquier maltrato o explotación y las instituciones tienen que garantizarles unas buenas condiciones de vida.
+@@@ erc-0841
+@t
+3. **Un sistema alimentario justo** para los animales, el campesinado y las generaciones futuras. Tenemos que transitar hacia un modelo de producción alimentaria compatible con el bienestar de los animales, sostenible social y ecológicamente, que dé más y mejores oportunidades al entorno rural.
+@@@ erc-0842
+@t
+4. **Una política ambiental centrada en el bienestar animal**. La gestión de los ecosistemas y de las poblaciones de animales que viven en ellos debe tener como objetivo la promoción de su bienestar, apoyándose en el avance científico y escogiendo siempre los métodos menos dañinos para ellos.
+@@@ erc-0843
+@t
+- Mismos perros, misma ley. Lucharemos por incluir en la Ley española de Protección de los Derechos y el Bienestar de los Animales a los perros de caza, de pastoreo, de rescate y los empleados por los cuerpos de seguridad y las Fuerzas Armadas. Estos animales tienen que recibir el mismo nivel de protección del que ya gozan todos los demás animales de compañía.
+@@@ erc-0844
+@t
+- Nuevo régimen para los perros potencialmente peligrosos. Trabajaremos para derogar el modelo acientífico vigente basado en la clasificación por raza, sustituyéndolo por uno basado en los tests individualizados de conducta, tal y como reclama históricamente el movimiento en defensa de los animales y no fue posible conseguir la legislatura anterior.
+@@@ erc-0845
+@t
+- El interés superior de los animales de compañía. Impulsaremos la reforma del Código Civil español para que las autoridades judiciales tengan que considerar los intereses de los animales de compañía como determinantes y prioritarios a la hora de decidir su destino en casos de nulidad, separación o divorcio.
+@@@ erc-0846
+@t
+- Crear un comité científico y técnico para la protección de los derechos de los animales, integrado por personas expertas reconocidas en la materia, incluyendo a representantes de entidades profesionales, del colectivo veterinario y de personas expertas en ética animal y derecho animal.
+@@@ erc-0847
+@t
+- Reformar los delitos de maltrato animal para suprimir la pena alternativa de multa, tipificar la zoofilia y la explotación sexual de animales incluso en los casos sin lesiones, ampliar el agravante de violencia vicaria contra los animales y privar de armas a las personas condenadas por estos delitos.
+@@@ erc-0848
+@t
+- Garantizar que los animales intervenidos o confiscados a personas condenadas por maltrato no vuelvan a su posesión después de que cumplan el periodo de inhabilitación para la tenencia de animales.
+@@@ erc-0849
+@t
+- Derechos de los grandes simios. Fiscalizaremos que el gobierno español cumpla con la obligación legal de aprobar antes de 2024 un Proyecto de Ley de Grandes Simios. Defenderemos que esta ley les atribuya derechos básicos a la vida, a su integridad y a la libertad, prohíba las prácticas que los vulneren, cree un registro de los grandes simios que hay en el estado español y establezca un refugio de titularidad pública para cuidar de aquellos en mayor situación de necesidad.
+@@@ erc-0850
+@t
+- La tortura no es cultura. Pediremos la derogación de la Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural. Insistiremos en la abolición de las corridas de toros y de cualquier otra práctica todavía legal, como el tiro al pichón, que cause sufrimiento y muerte a los animales.
+@q
+Pediremos la derogación de la Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural
+@q
+Insistiremos en la abolición de las corridas de toros y de cualquier otra práctica todavía legal, como el tiro al pichón, que cause sufrimiento y muerte a los animales
+@@@ erc-0851
+@t
+- Los animales no pueden ser objeto de espectáculo o de exposición. Trabajaremos para prohibir el uso de todo tipo de animales en los circos. Apostaremos por una nueva legislación sobre parques zoológicos y acuarios para transformarlos de meros expositores de individuos en centros de acogida y refugio de animales en situación de vulnerabilidad. Pediremos la desaparición de recintos que mantengan cetáceos en cautividad, siempre que estos puedan ser trasladados a un santuario donde se cuide de su bienestar.
+@@@ erc-0852
+@t
+- Servicios veterinarios asequibles. Impulsaremos la reducción del IVA a los servicios veterinarios del 21 % al 10 % y trabajaremos para conseguir una bonificación del coste de los cuidados de salud de los animales de compañía para las personas cuidadoras más vulnerables.
+@@@ erc-0853
+@t
+- Transitar hacia un sistema de producción alimentaria libre de jaulas, en línea con las propuestas de la Unión Europea, para todos los animales empleados en granjas: aves de corral, cerdos, terneras, codornices, patos y ocas.
+@@@ erc-0854
+@t
+- Mejorar las condiciones de bienestar en la explotación, transporte, experimentación y sacrificio de animales. En particular, reduciremos la densidad de población máxima de pollos de engorde y de gallinas ponedoras, promoveremos la selección de razas no genéticamente alteradas para proteger su bienestar, prohibiremos el corte del pico y acabaremos con el sacrificio de pollitos de un día de vida.
+@@@ erc-0855
+@t
+- Aplicar un impuesto a la carne industrial, no sostenible y contraria al bienestar animal y a la lucha contra la emergencia climática, con el objetivo de mejorar la competitividad del campesinado responsable y promover el consumo de sus productos. El dinero así recaudado tiene que ser destinado a una transición justa en el sistema alimentario.
+@@@ erc-0856
+@t
+- Promoveremos un sistema de etiquetado ético que permita distinguir entre diferentes modelos de producción alimentaria según criterios de bienestar animal, para que las personas consumidoras puedan tomar decisiones informadas.
+@@@ erc-0857
+@t
+- Luchar por la desaparición de las granjas peleteras y de foie gras, al tratarse de industrias totalmente incompatibles con un mínimo aceptable de bienestar para los animales y, en el caso de las granjas peleteras, suponer además un peligro para la biodiversidad.
+@@@ erc-0858
+@t
+- Menús sostenibles e inclusivos. Defenderemos que el bienestar animal forme parte de los criterios de compra ética de la administración. Las instituciones públicas tienen que ofrecer comida sostenible, sensible a los intereses del campesinado y respetuosa con el bienestar animal, así como más inclusiva con las ciudadanas y ciudadanos que tienen restricciones alimentarias por motivos de salud, éticos o religiosos.
+@@@ erc-0859
+@t
+- Los animales en los planes de protección civil. Propondremos modificar la ley para que estos protocolos tengan que prever la evacuación y atención sanitaria de animales vulnerables en situación de emergencia, como incendios, inundaciones u otras catástrofes naturales, ya se trate de animales terrestres o marinos.
+@@@ erc-0860
+@t
+- Refuerzo de la inspección para garantizar el cumplimiento de la ley. Defenderemos la ampliación progresiva de los servicios de inspección de salud y bienestar animal de la administración, hasta conseguir, para cada provincia, un mínimo de 10 personas inspectoras para tareas sobre el terreno y de 4 para tareas de supervisión de situaciones excepcionales.
+@@@ erc-0861
+@t
+El modelo de infraestructuras del Estado español responde únicamente a una lógica nacionalista española, que planifica y prioriza las infraestructuras para y desde Madrid en detrimento de la economía y de la ciudadanía del conjunto del Estado, principalmente de los Países Catalanes.
+@@@ erc-0862
+@t
+Desde que se puso en marcha en 1992 la primera línea de Alta Velocidad Española (AVE) que unía Madrid con Sevilla, todavía no se ha terminado la conexión ferroviaria del principal eje económico del Estado. El corredor mediterráneo sigue siendo la gran infraestructura pendiente, una infraestructura que permitiría dar salida al tránsito de mercancías del eje mediterráneo hacia Europa, así como conectar el tránsito de mercancías de los puertos de Barcelona, Tarragona y Valencia a la red ferroviaria europea.
+
+Según datos del propio Ministerio de Transportes, Movilidad y Agenda Urbana, la cuota modal del transporte ferroviario de mercancías en el Estado representa solo el 5 % (toneladas-km), mientras que la media de la UE está en el 17 %. Esta realidad demuestra la falta de voluntad política para priorizar esta inversión clave para las empresas y ciudadanía de los Países Catalanes. El corredor mediterráneo es clave, pues, para la economía de nuestro país y a la vez también para dar respuesta a la crisis climática. Una mayor cuota modal del transporte ferroviario de mercancías permitiría reducir la contaminación atmosférica, ya que reduciría el número de camiones que circulan por la ya saturada red viaria, a la vez que aumentaría la seguridad tanto de transportistas como de todos los conductores de la red viaria de Cataluña y el País Valenciano.
+@@@ erc-0863
+@t
+Sin embargo, el modelo radial e ineficiente del Estado se ha antepuesto claramente a la economía productiva y a las inversiones rentables. De esta manera, se ha desplegado una desmesurada red de alta velocidad en las capitales de provincia que ha convertido estas líneas en deficitarias por la falta de usuarios, hasta el punto de que no tan solo no es posible amortizar la inversión, sino que ni tan siquiera se puede mantener el coste de su funcionamiento.
+
+El centralismo ha comportado que la toma de decisiones sobre las infraestructuras se decida en función de determinados intereses electorales del presidente de gobierno o del ministro de Fomento de turno. Así se explica que el AVE llegara a Sevilla cuando el sevillano Felipe González era presidente del gobierno; a Málaga cuando era ministra de Fomento la malagueña Magdalena Álvarez; a Valladolid cuando era presidente el leonés José María Aznar, y a Galicia cuando eran ministros de Fomento los gallegos Pepe Blanco primero y Ana Pastor después.
+@@@ erc-0864
+@t
+Este centralismo irracional, además, perjudica especialmente a territorios no metropolitanos. Porque con la actual liberalización de la alta velocidad en el Estado, encontramos cómo Girona o Lleida vuelven a ser fuertemente perjudicadas. Olvidadas por el Estado español y por el mercado. Mientras en Barcelona hay casi una cincuentena de frecuencias diarias de trenes de alta velocidad, en Lleida o Girona se quedan en una decena, y donde la operadora low cost de la empresa pública Renfe solo ofrece una frecuencia diaria, a pesar de que la alta velocidad también se ha convertido para algunas personas trabajadoras en el medio de transporte al trabajo.
+
+Este diseño ineficiente del sistema ferroviario de alta velocidad ha provocado que no se haya tenido en cuenta, tal como ya avisaba Bruselas en el año 2012, la rentabilidad y la viabilidad económica en los más de 55.800 millones invertidos en AVE. En consecuencia, se han generado más de 24.000 millones de deuda entre ADIF y RENFE por unas infraestructuras que son claramente deficitarias y que lo seguirán siendo durante mucho tiempo. De hecho, son tan deficitarias que comprometen la viabilidad de estas mismas empresas públicas. Supuestamente, siguiendo el esquema ya conocido, si quebraran serían privatizadas a precio de saldo, eso sí, el Estado se quedaría con su deuda para que fuera asumida por toda la ciudadanía.
+@@@ erc-0865
+@t
+De hecho, todas estas inversiones en alta velocidad comportan un evidente expolio social a los trabajadores y trabajadoras, porque se están haciendo a costa de las necesarias inversiones en Rodalies. Mientras en alta velocidad, de 1990 a 2018, se han invertido estos más de 55.800 millones de euros, en la red de Rodalies y Cercanías de todo el Estado solo se han invertido 3.600 millones. Dejando unas Rodalies con un déficit inversor estructural que comporta unas infraestructuras deterioradas y un cúmulo de averías, incidencias, retrasos y cancelaciones de forma diaria. Hay que recordar que en el año 2022, de media, hubo alguna incidencia en el servicio de Rodalies 4 de cada 5 días. Aparte, en muchos casos ‒como el de la línea Barcelona-Puigcerdà‒ siguen funcionando con velocidades más propias del siglo XIX que del siglo XXI.
+@@@ erc-0866
+@t
+La falta de inversiones en Cataluña es flagrante desde hace años. De los 4.000 millones de euros de inversión previstos en el Plan de Rodalies 2008-2015, un plan vigente tanto con el Gobierno Zapatero como el Gobierno Rajoy, solo se ha materializado el 13 %, unos 500 millones de euros, según datos de la consejería de territorio. Unas cifras corroboradas por los cálculos de Comisiones Obreras. A medida que pasaban los años, y que las inversiones no se materializaban según las previsiones, en 2013, el Ministerio de Fomento y la Generalitat, esta vez liderados por Ana Pastor y Santi Vila, acordaron un plan de acciones de urgencia para Rodalies, en el que se prometieron 306 millones de euros adicionales. Y de estos, actualmente, según el Departamento de Territorio, solo se ha materializado el 12 %.
+@@@ erc-0867
+@t
+Actualmente, está vigente el Plan de Rodalies 2020-2030 para Cataluña, con una dotación de 6.300 millones de euros. Según afirma el propio Ministerio, ya se han ejecutado 1.000 millones de euros de este plan. Sin embargo, a pesar de la publicidad confusa llevada a cabo por la misma Ministra, los datos demuestran que el servicio de Rodalies de Catalunya sigue sin ser una prioridad, ya que mientras en Cataluña han ejecutado estos 1.000 millones, en Madrid ya han ejecutado más de 4.000. Incluso llegaron a ampliar la dotación inicial prevista del Plan de Cercanías de la Comunidad de Madrid en más de 1.500 millones de euros, superando así el global de los 6.500 millones para Madrid.
+
+Mientras todos los gobiernos del Estado, sean del color político que sean, priorizan el centralismo de Madrid por encima de las inversiones necesarias en los Países Catalanes. Y nos encontramos con que las líneas básicas de comunicación en el País Valenciano, como las líneas Xàtiva-Alcoi o Gandia-Dénia, siguen sin la dotación económica necesaria en los PGE, a pesar de las demandas históricas del territorio.
+@@@ erc-0868
+@t
+La visión aeroportuaria del Estado sigue siendo la de un modelo fuertemente centralizado en el que existe un aeropuerto preponderante, que es el de Madrid-Barajas, y los demás son concebidos como subsidiarios.
+
+Este modelo se justifica desde la administración del Estado afirmando que se sostiene la cohesión territorial en tanto que aquellos aeropuertos que tienen más tráfico aéreo servirán para subvencionar a aquellos de las zonas más pobres, en economía o tráfico.
+
+Paradójicamente, desde esta visión, Madrid es la que ha acumulado históricamente la inversión. De hecho, en el periodo 1992-2005, Madrid acumuló el 56 % de la inversión cuando solo tenía un 22 % del tráfico aéreo estatal total. En cambio, Barcelona, con un 15 % del tráfico, solo recibía un 15 % de la inversión. Es decir, Madrid recibía tres veces más que Barcelona, a pesar de tener un volumen de tráfico aéreo equivalente.
+@@@ erc-0869
+@t
+Paralelamente al agravio económico, se producía un agravio de concepción, AENA decidía que los vuelos intercontinentales se concentraban en Madrid y no en Barcelona, con la afectación correspondiente para el turismo y la economía catalana. De hecho, no es casualidad que el aeropuerto de Barcelona se sitúe al nivel de Madrid-Barajas cuando en el año 2005 se constituyó el Comité de Desarrollo de Rutas Aéreas de Barcelona (CDRA) con participación de la Generalitat de Catalunya, el Ayuntamiento de Barcelona y la Cámara de Comercio de Barcelona, con el objetivo de promover el desarrollo de nuevas rutas intercontinentales.
+
+Si bien es cierto que en la última década se ha invertido en la T1 de Barcelona, esta tuvo que esperar a que se hiciera la suntuosa T4 en Madrid. Tan suntuosa que hace que Barajas arrastre una deuda de más de 5.000 millones de euros ‒equiparable a su valor‒ y que se ponga en cuestión la lógica del hecho de que Barajas sea la gran beneficiada y no la gran aportadora de las subvenciones cruzadas entre aeropuertos. Contrariamente, Barcelona ha demostrado su capacidad de financiación sin necesitar las subvenciones cruzadas.
+@@@ erc-0870
+@t
+Además, de nuevo nos hemos vuelto a encontrar con los vicios propios del Estado español: planificar las infraestructuras desde Madrid y de acuerdo con sus intereses, en lugar de tener en cuenta las necesidades y realidad del territorio concreto. Este es el caso de la abnegación del PSOE y AENA por la ampliación de la tercera pista del aeropuerto de El Prat, sin escuchar ni al Gobierno de la Generalitat, ni a los Ayuntamientos afectados ni a entidades ecologistas locales. Incluso sin escuchar a la propia Unión Europea, que obliga a la protección del espacio natural de la Ricarda que la propuesta de AENA quería destrozar para ampliar, sí o sí, la pista aeroportuaria.
+
+Vuelve a ser evidente que la mejor gestión posible de las infraestructuras es la que podamos hacer desde la proximidad de las instituciones propias, sin imposiciones desde Madrid que solo responden a sus intereses y a los intereses de las empresas del IBEX-35.
+@q
+la mejor gestión posible de las infraestructuras es la que podamos hacer desde la proximidad de las instituciones propias, sin imposiciones desde Madrid
+@@@ erc-0871
+@t
+La gestión de los puertos en el Estado español había funcionado con una cierta autonomía en la gestión, especialmente en los puertos importantes como Barcelona, Valencia y Tarragona gracias a los acuerdos internacionales como el que firmaron el Estado español y el Banco Mundial en 1965. Posteriormente, en 1988, el Parlamento Europeo aprobó una resolución que recomendaba dar más autonomía a los entes portuarios para fomentar su despolitización y flexibilizar el margen de maniobra de los entes de gestión.
+
+Esto se acaba con el proyecto de ley de puertos de 1992, que iba en sentido opuesto a las recomendaciones comunitarias: recentralización y politización. El nuevo marco normativo creó un órgano de centralización, Puertos del Estado, que pasaba a nombrar a los miembros del consejo de administración de los puertos. También regulaba la designación de los presidentes vía Ministerio de Fomento. Posteriormente, los consejos de administración se ampliaron para dar cuota de poder a administraciones locales y autonomías, incrementando así el grado de politización pero reduciendo, aparentemente, el peso de Puertos del Estado.
+@@@ erc-0872
+@t
+Mediante las nuevas leyes de puertos de 2003 y 2010, aprobadas con el apoyo del PP y el PSOE, el estatus de los puertos de Barcelona, Valencia y Tarragona no cambió aparentemente, pero en la práctica se han ido reduciendo las funciones de las autoridades portuarias, que tienen que pedir permiso para cualquier inversión a Puertos del Estado. Además del control de las tasas que siguen en manos de la administración del Estado.
+
+En 2016, el Parlamento Europeo aprobó, a pesar de la oposición de los partidos PP, PSOE y Cs, el texto del nuevo reglamento europeo de puertos. El reglamento es muy parecido a la resolución de 1988, ya que permite a los puertos disponer de autonomía para fijar sus tarifas y reducir los subsidios para facilitar su competencia. Este nuevo escenario es importante para los puertos de Barcelona y Tarragona, ya que ambos generan beneficios suficientes para planificar, adjudicar y pagar obras cruciales como los accesos ferroviarios de ancho internacional, que el Estado se ha encargado de bloquear durante los últimos años. También se podrían presentar solos o juntos a competir con los grandes puertos del norte de Europa, cuando ahora van dentro del paquete de Puertos del Estado por obligación.
+@@@ erc-0873
+@t
+De nuevo, una deliberada pero irracional voluntad del Estado de controlar, incluso los puertos, desde Madrid para evitar empoderar a las instituciones propias de los Países Catalanes lleva a situaciones de falta de inversión, financiación y actualización. La realidad hoy en día es que el 90 % del transporte de mercancías internacionales en todo el mundo se realiza de forma marítima, y los de Barcelona y Valencia son dos de los tres puertos más importantes de todo el Estado gestionando mercancías internacionales. Sin embargo, estos siguen todavía sin las importantes conexiones con el corredor mediterráneo, igual que el Puerto de Tarragona, también con un fuerte potencial de especialización y crecimiento dada la industria establecida en el territorio.
+@@@ erc-0874
+@t
+Desde Madrid salen todas las vías de alta capacidad sin ningún tipo de peaje. La red viaria radial del Estado es, conjuntamente con la red ferroviaria, uno de los ejemplos más claros de la concepción del Estado que tiene el régimen. Una visión absolutamente centralista y nacionalista española en la que toda la red se concibe desde y para Madrid, sin tener presentes los demás territorios, las necesidades de la ciudadanía ni pensar en el desarrollo económico.
+
+La falta de inversión pública del Estado en los Países Catalanes ha hecho comprometer durante muchos años el desarrollo económico, obligando a la construcción de estas vías de alta capacidad por parte de privados y que la ciudadanía y las empresas hemos estado pagando durante años, incluso después de ser amortizadas. Este agravio que hemos sufrido durante décadas responde además a la coalición entre IBEX-35 y poderes del Estado, ya que dado que no existía esta inversión pública eran las grandes empresas del IBEX-35, como la de Florentino entre otras, las que se beneficiaban de ello a costa de la ciudadanía.
+@@@ erc-0875
+@t
+La falta de inversión de los diferentes gobiernos del Estado, sin embargo, no repercutía solo en nuestra economía y competitividad como país sino también en la seguridad de la red. Por ejemplo, la N-260, llamada el Eje Pirenaico, concentra 5 de los 50 tramos más peligrosos de todo el Estado, pero era una carretera absolutamente olvidada durante décadas hasta que Esquerra Republicana incorporamos sus mejoras, como condición para la aprobación de los Presupuestos Generales del Estado.
+
+Otro ejemplo es la deuda pendiente del Estado con territorios como las Comarcas Gerundenses, donde la llegada de la A2 sigue pendiente y en la N-II se hacen ciertas actuaciones puntuales pero no se solucionan de raíz los problemas que tiene la carretera.
+
+En conclusión, si queremos garantizar una red viaria segura para transportistas y conjunto de personas conductoras, una red viaria que dé respuesta a las necesidades y demandas de la ciudadanía y del tejido empresarial y productivo y que garantice el derecho a la movilidad de todas las personas, es necesario que estas infraestructuras se planifiquen y se ejecuten desde la proximidad y el conocimiento del país, no desde Madrid respondiendo solo a los intereses de Estado y del régimen.
+@@@ erc-0876
+@t
+La República Catalana es la oportunidad para rediseñar un modelo territorial más equilibrado, que haga de nuestros municipios lugares más habitables y con mejor relación con el entorno natural. Un país diverso, bien conectado, con transportes públicos eficientes y con infraestructuras al servicio de la ciudadanía y de la economía productiva. Unos pueblos, barrios y ciudades donde todo el mundo pueda vivir con bienestar.
+@@@ erc-0877
+@t
+1. **Equilibrio territorial y ecoeficiencia en el urbanismo**, con un modelo de villas y ciudades compactas, complejas en sus usos, socialmente integradoras y con una protección estructural de los espacios libres y de conexión ecológica.
+@@@ erc-0878
+@t
+2. **Movilidad de bajo impacto ambiental y de gran cohesión social**, con la apuesta por una combinación de sistemas de movilidad intermodales, que priorice el transporte público e invierta en ferrocarril tanto en lo que se refiere a pasajeros como a mercancías.
+@@@ erc-0879
+@t
+3. **Infraestructuras sostenibles al servicio de la economía productiva** y planificadas con criterios de rentabilidad socioeconómica, de evaluación del coste y de impacto social, territorial y medioambiental.
+@@@ erc-0880
+@t
+- Acabar con la deuda histórica del Estado con los sistemas de transporte público de Cataluña, el País Valenciano y de las Islas Baleares, haciendo pagar también las cantidades debidas estos años.
+@@@ erc-0881
+@t
+- Establecer por ley la aportación mínima que tiene que hacer el Estado en la financiación del transporte público para garantizar la calidad y sostenibilidad del sistema.
+@@@ erc-0882
+@t
+- Desarrollar un sistema integrado de transporte público social, eficiente, seguro, sostenible y accesible que permita la planificación y gestión de todos los modos de transporte público desde la proximidad y conocimiento del territorio.
+@@@ erc-0883
+@t
+- Traspasar la titularidad, los recursos y la gestión de los aeropuertos y puertos de los Países Catalanes a la Generalitat de Catalunya, a la Generalitat Valenciana y al Govern de les Illes Balears.
+@q
+Traspasar la titularidad, los recursos y la gestión de los aeropuertos y puertos de los Países Catalanes a la Generalitat de Catalunya, a la Generalitat Valenciana y al Govern de les Illes Balears
+@q
+Traspasar la titularidad, los recursos y la gestión de los aeropuertos y puertos de los Países Catalanes a la Generalitat de Catalunya, a la Generalitat Valenciana y al Govern de les Illes Balears.
+@@@ erc-0884
+@t
+- Constituir Autoridades Aeroportuarias de Aeropuertos en los Países Catalanes, en la línea de las autoridades portuarias, donde la gestión y planificación de los aeropuertos se lleve a cabo de forma integral desde la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears como instituciones propias y con conocimiento del territorio.
+@q
+la gestión y planificación de los aeropuertos se lleve a cabo de forma integral desde la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears
+@@@ erc-0885
+@t
+- Obligar al Estado a firmar los convenios necesarios para construir los accesos y conexiones ferroviarias a los puertos de los Países Catalanes para aumentar la competitividad y reducir las emisiones contaminantes.
+@@@ erc-0886
+@t
+- Priorizar la construcción de terminales intermodales en los puertos de los Países Catalanes para pasar del transporte de mercancías por carretera al ferroviario.
+@@@ erc-0887
+@t
+- Garantizar por ley una inversión estatal mínima obligatoria en los puertos de los Países Catalanes para garantizar la actualización de las infraestructuras y la competitividad de nuestra economía.
+@@@ erc-0888
+@t
+- Paralizar la ampliación del puerto de Valencia.
+@@@ erc-0889
+@t
+- Paralizar y revertir las privatizaciones de torres de control que se están llevando a cabo en aeropuertos como el de Son Sant Joan de Palma.
+@@@ erc-0890
+@t
+- Promover la implementación de la Obligación de Servicio Público Menorca-Barcelona.
+@@@ erc-0891
+@t
+- Traspasar la titularidad y la gestión de las vías de alta capacidad (autopistas y autovías) a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears con el objetivo de implementar la euroviñeta.
+@q
+Traspasar la titularidad y la gestión de las vías de alta capacidad (autopistas y autovías) a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears con el objetivo de implementar la euroviñeta
+@q
+Traspasar la titularidad y la gestión de las vías de alta capacidad (autopistas y autovías) a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears
+@@@ erc-0892
+@t
+- Construir más zonas de aparcamiento seguro para transportistas para garantizar su seguridad y la del conjunto de conductores.
+@@@ erc-0893
+@t
+- Establecer mecanismos para que el Estado pague su déficit inversor en la red viaria de los Países Catalanes durante décadas y que ha comportado un sobrecoste para la ciudadanía en forma de peajes, cuando estos ya estaban amortizados.
+@@@ erc-0894
+@t
+- Garantizar la igualdad de trato al sector del transporte colectivo por carretera para evitar la discriminación de las zonas urbanas y/o no metropolitanas que no disponen de transporte ferroviario.
+@@@ erc-0895
+@t
+- Anticipar la edad de jubilación de los conductores profesionales en transportes por carretera de personas y mercancías dada la peligrosidad de la actividad.
+@@@ erc-0896
+@t
+- Traspasar de forma integral el servicio de Rodalies. Traspasando los recursos económicos pertinentes y transferir la titularidad de la infraestructura ferroviaria, así como el material móvil, el personal y las estaciones en condiciones de uso a la Generalitat de Catalunya y la Generalitat Valenciana.
+@q
+Traspasar de forma integral el servicio de Rodalies.
+@@@ erc-0897
+@t
+- Establecer un convenio para que el Estado pague todo el dinero prometido y no ejecutado de los Planes de Rodalies de Cataluña y el País Valenciano, dado que de 1990 a 2018 solo han ejecutado en los Países Catalanes un 20 % de lo invertido en Rodalies en todo el Estado.
+@@@ erc-0898
+@t
+- Garantizar que las inversiones previstas en los planes de Rodalies vayan asociadas a partidas presupuestarias concretas para evitar su inaplicación.
+@@@ erc-0899
+@t
+- Garantizar la ejecución presupuestaria de las inversiones mediante encargos de gestión a la Generalitat de Catalunya y a la Generalitat Valenciana.
+@@@ erc-0900
+@t
+- Integrar de forma efectiva la gestión y planificación del servicio de Rodalies y sus infraestructuras en las autoridades del transporte público.
+@@@ erc-0901
+@t
+- Establecer un sistema de indemnizaciones por retrasos y cancelaciones a los usuarios, en la línea del compromiso de puntualidad que ya tiene Renfe en otros servicios como la Alta Velocidad.
+@@@ erc-0902
+@t
+- Eliminar los peajes ferroviarios transfronterizos de mercancías, en la línea que defiende la Unión Europea, para fomentar el transporte ferroviario de mercancías.
+@@@ erc-0903
+@t
+- Garantizar la conectividad del corredor Mediterráneo entre Alicante y La Jonquera en el tiempo previsto, garantizando la conexión por el interior de la costa de Tarragona.
+@@@ erc-0904
+@t
+- Construir una conexión con la red transeuropea del corredor mediterráneo para mercancías garantizando una doble plataforma de ancho internacional para garantizar la conexión real.
+@@@ erc-0905
+@t
+- Alcanzar el objetivo de como mínimo el 35 % de mercancías transportadas por ferrocarril en 2040.
+@@@ erc-0906
+@t
+- Implementar todos los enlaces que favorezcan la mejora en la gestión de los servicios de mercancías, como el tercer raíl entre Figueres y Portbou.
+@@@ erc-0907
+@t
+- Recuperar trenes nocturnos desde las principales ciudades de los Países Catalanes hacia ciudades europeas, fomentando así la cultura de la movilidad sostenible.
+@@@ erc-0908
+@t
+- Aumentar las frecuencias de Alta Velocidad con inicio o destino Lleida y Girona para garantizar que la ciudadanía no salga todavía más perjudicada con la liberalización del servicio.
+@@@ erc-0909
+@t
+- Recuperar la conexión ferroviaria de Alta Velocidad con la Cataluña Norte, permitiendo que los trenes que operan en el Estado español lleguen hasta Perpiñán.
+@@@ erc-0910
+@t
+- Recuperar las conexiones ferroviarias de Barcelona-Lyon y Barcelona-Marsella así como la alta velocidad directa entre Barcelona y Toulouse.
+@@@ erc-0911
+@t
+El acceso a la vivienda es un principio rector en la Constitución; a pesar de ello, las instituciones del Estado no han hecho ninguna política efectiva para afrontar la grave crisis residencial que sufre la ciudadanía. Por el contrario, la inacción de las políticas de vivienda ha comportado que hayamos pasado de una burbuja inmobiliaria a una crisis en el modelo de alquiler que ha permitido la expansión del modelo de negocio especulativo gestionado por fondos de inversión internacionales sin ningún valor social añadido
+
+La crisis de la vivienda de alquiler y el mantenimiento de la precariedad laboral está expulsando a decenas de familias cada día de su casa ante la imposibilidad de destinar el 60 % de sus ingresos fijos al pago de este alquiler.
+
+Paralelamente, las mayorías políticas de los grandes partidos han bloqueado sistemáticamente las iniciativas encaminadas a luchar contra lacras como los desahucios o la implementación de la dación en pago, que tenía que impedir que una familia tuviera que seguir haciendo frente a la deuda hipotecaria pendiente y quedara en la calle sin tener garantizada una alternativa residencial.
+
+Esta situación injusta, que los tribunales europeos han denunciado repetidamente, se sigue produciendo mientras el stock de vivienda rescatado a los bancos con dinero público se está subastando a fondos de inversión internacionales en lugar de destinarlos a un parque público de vivienda.
+@@@ erc-0912
+@t
+El incremento constante de los precios de los alquileres en los últimos años está muy por encima del incremento medio de los sueldos, lo cual va agravando la crisis de acceso a la vivienda, que requiere grandes medidas estructurales. La falta de voluntad de los diferentes gobiernos del PP y el PSOE para acordar medidas de gran calado, ya sea por el volumen de inversión como de modificación de leyes básicas, perpetúa la crisis y condena a toda una generación a la precariedad.
+
+Desde la administración central no se ponen soluciones sobre la mesa, al contrario. Incluso se llevó al Tribunal Constitucional la Ley 24/2015 de medidas urgentes para afrontar la emergencia en el ámbito de la vivienda y la pobreza energética, que permitía anteponer los intereses sociales por encima de los privilegios de las empresas suministradoras y productoras de energía.
+
+Durante el periodo de crecimiento económico se introdujeron elevados incentivos fiscales a la compra de vivienda que desincentivaron el alquiler y, en cambio, cuando estalló la crisis económica y muchas familias tenían dificultades para hacer frente a sus hipotecas, el gobierno optó por rescatar a los bancos antes que a las familias. En aquel momento se perdió una gran oportunidad para crear un gran parque de vivienda pública con un modelo mixto de propiedad y alquileres asequibles.
+@@@ erc-0913
+@t
+El derecho a acceder a la vivienda es una pieza clave del estado del bienestar. La homologación de las políticas públicas que lo hagan posible y su financiación, con los referentes europeos que puedan ser equiparables, son una necesidad y una obligación. Tenemos el reto de mejorar la actual ratio del coste de vivienda en relación con la renta disponible de las familias y de prevenir tensiones de precios derivadas de factores de demanda no derivados del uso habitual de la vivienda. La política de vivienda tiene que prever nuevas formas de tenencia y tiene que tender hacia el valor de uso de esta y no solo hacia el valor de inversión, fomentando el crecimiento del parque de alquiler y, especialmente, el parque sujeto a algún tipo de protección pública. La rehabilitación desde la mejora del actual parque de viviendas se convertirá en prioritaria en Cataluña, de manera conjunta con la regeneración de áreas urbanas al servicio de la cohesión social.
+@@@ erc-0914
+@t
+1. **Garantizar el derecho subjetivo a la vivienda** a toda la ciudadanía.
+@@@ erc-0915
+@t
+2. **Incrementar el parque de vivienda existente sometido a algún tipo de protección pública**, prioritariamente en régimen de alquiler social y derecho de superficie, para garantizar su perdurabilidad en el tiempo.
+@@@ erc-0916
+@t
+3. **Mejorar la actual ratio del coste de vivienda** en relación con la renta disponible de las familias, prevenir tensiones de precios relacionadas con factores de demanda no derivados del uso habitual de la vivienda.
+@@@ erc-0917
+@t
+4. **Garantizar la dación en pago** y la cancelación de deudas vinculadas a la adquisición de la vivienda habitual con una ley de segunda oportunidad para esta materia.
+@@@ erc-0918
+@t
+- Hacer posible que las comunidades autónomas que tengan competencias en materia de vivienda y derecho civil, foral o especial, puedan regular íntegramente los contratos de arrendamientos urbanos, incluyendo la regulación de los precios de alquiler, la duración de los contratos y sus prórrogas, en el marco del art. 150.1 de la Constitución española.
+@q
+puedan regular íntegramente los contratos de arrendamientos urbanos, incluyendo la regulación de los precios de alquiler, la duración de los contratos y sus prórrogas
+@@@ erc-0919
+@t
+- Regular los contratos de arrendamiento de viviendas de temporada para que no sean una manera de esquivar la tutela de los contratos de residencia habitual, sin perjuicio de las competencias de las comunidades autónomas con derecho civil, foral o especial. Participar en el grupo de trabajo previsto en la DA 5 de la Ley 12/2023, por el derecho a la vivienda.
+@@@ erc-0920
+@t
+- Atribuir a las administraciones competentes en materia de vivienda la facultad de pedir judicialmente la recuperación de la posesión de viviendas, distintas de las propias, con la finalidad de restablecer su función social ante la inactividad de la propiedad, modificando para ello el art. 250.1.4 LEC.
+@@@ erc-0921
+@t
+- Dotación de fondos estatales compensatorios. La nueva ley estatal 12/2023, por el derecho a la vivienda, obliga a las CCAA presupuestariamente en dos aspectos claves a los que el Estado tiene que responder:
+ - a) Para compensar a los propietarios que se han visto obligados a suspender el procedimiento de desahucio, en base al RDL 11/2020, hasta el levantamiento de la suspensión el 30/06/23. En Cataluña, puede suponer un coste de 42 M€.
+ - b) Para evitar nuevas demandas, habrá que hacer acuerdos para mantener a las personas en la vivienda habitual. En Cataluña, se prevén unos 2.000 acuerdos de intermediación, con un impacto de unos 20 M€ anuales, acumulativos año tras año.
+@@@ erc-0922
+@t
+- Garantía de la dación en pago y cancelación de deudas vinculadas a la vivienda que sea residencia habitual con una ley de segunda oportunidad de corte europeo, además de establecer la inembargabilidad de la vivienda habitual de fiadores, avalistas e hipotecantes no deudores.
+@@@ erc-0923
+@t
+- Modificación de la ley hipotecaria con topes al endeudamiento de acuerdo con la directiva de la UE y que garantice los derechos de los consumidores.
+@@@ erc-0924
+@t
+- Regulación y control de las titulizaciones, transmisiones y cesiones de los activos hipotecarios
+@@@ erc-0925
+@t
+- Proposición de ley para recuperar los pisos de la Sareb.
+@@@ erc-0926
+@t
+- Medidas de protección de las víctimas de las cláusulas suelo.
+@@@ erc-0927
+@t
+- Aspectos fiscales y de política económica:
+ - a) Restablecer la deducción en el IRPF de las rentas de alquiler de la vivienda habitual a los arrendatarios, la cual fue suprimida con efectos de 1 de enero de 2015.
+ - b) Suprimir la obtención del visado de residencia por compra de inmuebles o viviendas por inversiones de valor igual o superior a 500.000 euros, previsto en la ley 14/2013.
+@@@ erc-0928
+@t
+La construcción de la identidad nacional española se ha hecho a partir de la cultura y la lengua de una de las partes, la castellana, que se ha ido imponiendo a lo largo de la historia por encima de las demás con una clara intención de asimilación cultural.
+
+El Estado no es neutral ni imparcial en lo que se refiere a la cultura y a la identidad de su ciudadanía. En el plano cultural y lingüístico, las élites y oligarquías que controlan el aparato administrativo y el reparto de los recursos están plenamente comprometidas con seguir fomentando una única manera de entender el Estado: centralista y uniforme.
+
+Como ejemplo tenemos todo el gasto cultural que realiza el Estado en Madrid para sus grandes museos, como el Prado o el Reina Sofía. Entre estos dos museos de Madrid se quedan el 50 % de todo el presupuesto destinado a los museos de todo el Estado. Este hecho provoca una manifiesta voluntad de sobrerrepresentar a Madrid como gran capital cultural del Estado, invisibilizando otras realidades y expresiones culturales de las diferentes naciones que actualmente se encuentran en el Estado, dando por hecha una identidad nacional única de matriz castellana.
+@@@ erc-0929
+@t
+Esta sobrerrepresentación de Madrid conduce a una centralización cultural que quita oportunidades a otros territorios y naciones del Estado, también a su ciudadanía. Obligando en muchos casos a personas artistas, principalmente jóvenes, a truncar su proyecto de vida en su país para poder tener oportunidades en el sector yendo a Madrid.
+
+Todo este conjunto de políticas de fomento de la uniformidad cultural castellana se desarrollan, además, desde un Ministerio formalmente sin competencias ya que la cultura es competencia exclusiva de las Comunidades Autónomas. Así pues, queda patente, una vez más, la imposibilidad de avanzar en un modelo cultural plurilingüe, más democrático e inclusivo que permita invertir y poner a la vanguardia la cultura de los Países Catalanes mientras sigamos formando parte del Estado español.
+@@@ erc-0930
+@t
+La libertad republicana, por definición, persigue la ausencia de dominación, y, por eso, la médula de las políticas republicanas es el empoderamiento de la ciudadanía. El acceso de la cultura en el sentido más amplio, que incluye el conocimiento, la educación y la comunicación, es un pilar de este empoderamiento ciudadano. Por eso el derecho a la cultura es tan decisivo y por eso hablamos de cultura como bien esencial, como servicio público y como pilar necesario del bienestar. Son diversos los factores que condicionan el acceso y la práctica de la cultura, como el nivel educativo, de renta o el sistema comunicativo. Las condiciones específicas de cada individuo y cada colectivo acaban condicionando la posibilidad de acceder a la cultura y de desarrollar la creación artística, por lo cual la cultura tiene que ser inclusiva y adaptada a las necesidades de todo el mundo. Por lo tanto, hay que detectar talentos y crear itinerarios que favorezcan la equidad en la creación dentro de un sistema cultural integrado, accesible y sostenible desde el punto de vista económico y medioambiental.
+@@@ erc-0931
+@t
+La libre práctica cultural tiene que convertirse en la columna vertebral de los valores cívicos, tiene que quedar establecida como un derecho constitucional básico y ser considerada el cuarto pilar del estado del bienestar. Hay que garantizar el acceso libre y universal a la cultura como un derecho fundamental inalienable, que fomente el pensamiento crítico, favorezca el acceso al conocimiento, impulse la creatividad y estimule el disfrute cultural en todas sus formas de expresión. Los Países Catalanes tienen en su cultura una de las mejores cartas de presentación, y la República es una oportunidad para darla a conocer al mundo.
+@@@ erc-0932
+@t
+1. **Un país que haga de la cultura como bien esencial** el cuarto pilar del estado del bienestar, generalizando la práctica y el disfrute de la cultura en todas sus formas, fomentando la conservación, la difusión y el acceso al patrimonio cultural y garantizando el crecimiento y la calidad de la producción cultural.
+@@@ erc-0933
+@t
+2. **Un país culto, cohesionado y fuerte en su identidad**, que promueva la interculturalidad y que impulse la creación libre, el pensamiento crítico, el empoderamiento ciudadano y el disfrute estético como fundamento de la cultura entendida como tal, más allá del mero entretenimiento.
+@@@ erc-0934
+@t
+3. **Un país creativo, que promueva el talento** y en el que la excelencia de la creación catalana sea el objetivo del conjunto de las políticas culturales públicas.
+@@@ erc-0935
+@t
+- Transferir íntegramente las competencias del Ministerio de Cultura y de sus organismos, y la correspondiente dotación presupuestaria, a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@q
+Transferir íntegramente las competencias del Ministerio de Cultura y de sus organismos, y la correspondiente dotación presupuestaria, a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0936
+@t
+- Transferir todos los equipamientos y bienes culturales de los que es titular el Ministerio de Cultura a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, así como las partidas presupuestarias destinadas a su mantenimiento.
+@@@ erc-0937
+@t
+- Transferir la titularidad y gestión del 1,5 % cultural de la administración general del Estado a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@q
+Transferir la titularidad y gestión del 1,5 % cultural de la administración general del Estado a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0938
+@t
+- Reducir el IVA al 4 % a todos los productos, servicios y acontecimientos culturales, con independencia de su soporte físico o digital.
+@@@ erc-0939
+@t
+- Derogar la ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural para garantizar que no se destinan recursos públicos de cultura a la tortura animal.
+@q
+Derogar la ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural para garantizar que no se destinan recursos públicos de cultura a la tortura animal
+@@@ erc-0940
+@t
+- Suprimir el bono cultural joven y transferir el importe destinado a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, para que hagan sus propias políticas de fomento del consumo cultural entre la juventud.
+@@@ erc-0941
+@t
+- Oficialización de la representación fija y de pleno derecho de la Generalitat de Catalunya en los organismos culturales internacionales como la UNESCO.
+@q
+Oficialización de la representación fija y de pleno derecho de la Generalitat de Catalunya en los organismos culturales internacionales como la UNESCO
+@@@ erc-0942
+@t
+- Transferencia de la competencia en materia de propiedad intelectual a las comunidades autónomas.
+@q
+Transferencia de la competencia en materia de propiedad intelectual a las comunidades autónomas.
+@@@ erc-0943
+@t
+- Aumentar y blindar por ley la cantidad mínima que el Estado tendrá que aportar al fondo de ayudas y créditos para la cinematografía y el audiovisual en lengua catalana y occitana.
+@@@ erc-0944
+@t
+- Garantizar la financiación del Estado y de los Fondos Next Generation en el proyecto Catalunya Media City, con el objetivo de que Cataluña se convierta en el gran hub audiovisual del sur de Europa.
+@@@ erc-0945
+@t
+- Blindar la cuota de pantalla en el sector cinematográfico y audiovisual en todo el Estado para promover nuevas expresiones culturales y más democráticas creadas, por ejemplo, por mujeres o jóvenes, y en otras lenguas como la catalana y occitana.
+@@@ erc-0946
+@t
+- Regular la obligación de las plataformas de publicar los datos de cumplimiento de obligación de cuotas lingüísticas, tal y como la Directiva Europea de servicios de comunicación audiovisual establece. Garantizando la transparencia y el cumplimiento de la medida, así como la evaluación de la misma.
+@@@ erc-0947
+@t
+- Garantizar que las ayudas, así como otras medidas de fomento, van destinadas a creadoras, productoras, distribuidoras y exhibidoras que fomenten el cine de los Países Catalanes por delante de grandes plataformas.
+@@@ erc-0948
+@t
+- Traspasar los recursos necesarios para la actualización, mejora de la eficiencia energética y digitalización de las salas de exhibición a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, para que puedan desarrollar las políticas adecuadas a las necesidades del sector en cada uno de los territorios.
+@@@ erc-0949
+@t
+- Garantizar una mejor protección de los derechos de autor reconociendo que los derechos son en todo momento de la persona o personas creadoras de la obra, en la línea del derecho europeo frente al anglosajón.
+@@@ erc-0950
+@t
+- Mejorar la compatibilidad de la jubilación con la actividad artística para hacer compatible la jubilación anticipada y la jubilación demorada con la actividad artística y permitir la plena compatibilidad de las pensiones con complementos a mínimos.
+@@@ erc-0951
+@t
+- Aumentar la cuantía y duración de la prestación especial de paro para personas artistas hasta los 6 meses y el 125 % del IPREM, dando así más estabilidad y seguridad a las personas trabajadoras.
+@@@ erc-0952
+@t
+- Traspasar los recursos y gestión de la prestación especial de paro para personas artistas a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@q
+Traspasar los recursos y gestión de la prestación especial de paro para personas artistas a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0953
+@t
+- Garantizar la compatibilidad de la prestación especial de paro para personas artistas con las Rentas Garantizadas existentes en los diferentes territorios de los Países Catalanes.
+@@@ erc-0954
+@t
+- Mejorar la cotización a la Seguridad Social de las personas artistas autónomas con bajos ingresos, adecuando la cuota, aumentando el límite de rendimientos netos anuales permitidos y mejorando la cotización.
+@@@ erc-0955
+@t
+- Implementar las principales medidas del Estatuto del Artista que han quedado pendientes. En materia fiscal: gastos deducibles, tratamiento de los rendimientos irregulares. En materia de seguridad social de los trabajadores autónomos de la cultura: creación de una prestación por cese de actividad artística, creación de cuotas adecuadas a la realidad económica de los autónomos. En materia laboral: abordar las transiciones profesionales. En materia de salud: reconocimiento de las enfermedades profesionales de los artistas.
+@@@ erc-0956
+@t
+- Completar y mejorar la modificación de la relación laboral especial de las personas artistas regulada en el RD 1435/1985. Priorizando las mejoras respecto a accidentes laborales en los desplazamientos in itinere o las indemnizaciones por desistimiento contractual unilateral por parte del empresario.
+@@@ erc-0957
+@t
+El Estado español no es neutral ni imparcial en lo que se refiere a la cultura y a la identidad de su ciudadanía. En el plano cultural y lingüístico, las élites y oligarquías que controlan el aparato administrativo y el reparto de los recursos están plenamente comprometidas con una identidad nacional de matriz castellana. Esta intención se hace especialmente explícita en lo que se refiere a la lengua, hasta el punto de llamar a la lengua castellana, de forma premeditada e intencionada, “español”, en detrimento de las demás lenguas diferentes de la castellana.
+
+A pesar de que desde el final de la dictadura y la instauración de la monarquía parlamentaria se han dado pasos para garantizar ciertos espacios de libertad lingüística y cultural en el Estado de las autonomías, la realidad es que la naturaleza del Estado y su configuración legal sigue siendo muy adversa. El ejercicio de los derechos lingüísticos no está garantizado por las administraciones, a pesar de que algunas lenguas diferentes del castellano, no todas, sean oficiales y estén reconocidas legalmente en los respectivos territorios donde son propias.
+@@@ erc-0958
+@t
+Esta situación lleva a numerosos casos de vulneraciones de los derechos lingüísticos de la ciudadanía de lengua catalana por parte de funcionarios públicos, también en aquellos casos en los que se trata de derechos reconocidos por alguna ley. El carácter profundamente ideológico de buena parte de las instituciones y administraciones del Estado hace que estas vulneraciones sean toleradas, hecho que genera un clima de impunidad que favorece la autocensura en el uso de las lenguas propias en los hablantes del catalán y otras lenguas oficiales del Estado, y todavía más de las no oficiales.
+
+La Constitución española afirma en el artículo 3 que las lenguas oficiales del Estado serán objeto de especial respeto y protección. El no cumplimiento de este artículo, que forma parte del texto de la carta magna, es uno de los ejemplos de cómo el nacionalismo español, que se autoproclama constitucionalista y defensor absoluto del principio de legalidad, es capaz de ignorar la legalidad cuando esta no se adecua a sus posicionamientos.
+@@@ erc-0959
+@t
+Según el texto constitucional, el castellano no es de uso obligatorio. La única obligación que emana de la Constitución es la de entender el castellano, no la de utilizarlo. El uso es un derecho, pero no una obligación. Sin embargo, en la práctica, el supremacismo lingüístico y cultural común a las instituciones españolas defiende su uso inevitable con expresiones de apariencia inofensiva como “la lengua común”, “así nos entendemos todos”, “lengua de encuentro”, etc. Pero no el uso de las demás lenguas oficiales en los respectivos territorios, las cuales, en la práctica, quedan relegadas a un papel de subordinación.
+
+Insistentemente, desde Cataluña se ha reclamado establecer el catalán como requisito para trabajar en las administraciones estatales en los territorios de habla catalana. Este cambio hipotético, que nunca se ha aceptado y ha sido combatido con vehemencia y agresividad, supondría la asunción y la resolución por parte del Estado de un problema estructural como es la falta de preparación de su personal en los territorios de habla catalana, hecho que puede generar situaciones de discriminación graves. Además, la adopción del catalán como requisito permitiría avanzar hacia el cumplimiento de la Carta Europea de las Lenguas Regionales o Minoritarias, compromiso internacional adquirido por España cuando la ratificó hace más de quince años.
+@q
+la adopción del catalán como requisito permitiría avanzar hacia el cumplimiento de la Carta Europea de las Lenguas Regionales o Minoritarias
+@@@ erc-0960
+@t
+Contrariamente, no tan solo no han aceptado nunca este cambio, sino que se intenta siempre dejar sin efecto, aguar o directamente suprimir (según el partido que gobierne en cada momento) el requisito lingüístico en los diferentes ámbitos donde sí que existe, especialmente en las instituciones autonómicas y supramunicipales valencianas y baleares. Los dos principales partidos del Estado han impedido sistemáticamente que los ciudadanos inevitablemente bilingüizados de España (los hablantes de catalán, occitano, vasco, gallego, aragonés, o asturiano) puedan ejercer los derechos lingüísticos en igualdad de condiciones con los ciudadanos españoles monolingües (hablantes de castellano), que en la práctica acaban ostentando una situación de privilegio lingüístico.
+
+Los datos presentados por la ONG Plataforma per la Llengua indican que en el año 2021 las quejas relacionadas con el sector público marcaron un pico al llegar al 44,6 % del total de discriminaciones lingüísticas sufridas por los hablantes de catalán. Y, a pesar de que es posible que el aumento sea a causa de un incremento de las denuncias por una mayor conciencia de los catalanohablantes de sus derechos, es evidente que el Estado español no es en ningún caso un estado homologable a las democracias avanzadas en cuanto al respeto hacia las minorías nacionales y lingüísticas históricas.
+@@@ erc-0961
+@t
+La República Catalana tiene que velar por el respeto de los derechos individuales y colectivos de toda la ciudadanía, y la lengua es un ejemplo paradigmático de ello. En Cataluña se hablan alrededor de 300 lenguas, por lo tanto, la sociedad catalana es plurilingüe. En este contexto, el catalán, el occitano y la lengua de signos catalana (LSC), como lenguas propias de Cataluña, tienen que ser las lenguas de la nueva República, que tiene que dotarlas de las herramientas adecuadas para que se preserven en el territorio que les es propio y garantizar su futuro. El catalán tiene que ser la lengua de cohesión del conjunto de la ciudadanía: es el vehículo de expresión de una sociedad, es rasgo característico de una cultura y es patrimonio también de los habitantes no catalanohablantes del país. De la misma manera, hay que velar por el mantenimiento y el aprovechamiento de la diversidad lingüística de la República y garantizar que ninguna persona pueda ser discriminada por razón de lengua.
+@@@ erc-0962
+@t
+1. **Un marco jurídico garante de los derechos lingüísticos de toda la ciudadanía** en el que el catalán y el occitano, junto con la lengua de signos catalana, como lenguas propias, sean las lenguas de la República Catalana.
+@@@ erc-0963
+@t
+2. **Los Países Catalanes, el espacio natural de la lengua catalana** donde hay que aspirar a la plena normalización del uso de la lengua en todos los ámbitos.
+@@@ erc-0964
+@t
+3. **La pluralidad lingüística como un valor colectivo** y una oportunidad en la economía del conocimiento para que las lenguas habladas y signadas sean promovidas en todos los ámbitos.
+@@@ erc-0965
+@t
+4. **La educación, el semillero de la ciudadanía políglota** mediante un modelo lingüístico educativo que no haga diferencias por razón de lengua y que, preservando el modelo de inmersión lingüística que convierte el catalán en lengua vehicular de la enseñanza, esté orientado al plurilingüismo. La lengua de signos catalana será, junto con el catalán, la lengua vehicular de la enseñanza en el caso del alumnado signante. El occitano tiene que ser la lengua vehicular y de aprendizaje habitual en los centros educativos de Arán.
+@q
+preservando el modelo de inmersión lingüística que convierte el catalán en lengua vehicular de la enseñanza
+@@@ erc-0966
+@t
+5. **Una administración eficaz, respetuosa y modélica en la atención de la diversidad lingüística** mediante el establecimiento regulado de los usos administrativos de las lenguas que se hablan. El catalán tiene que ser la lengua de uso normal y preferente de las administraciones públicas, sin perjuicio de que la ciudadanía pueda ser atendida en otras lenguas si es necesario y bajo el criterio de disponibilidad lingüística.
+@@@ erc-0967
+@t
+6. **Un espacio catalán de comunicación** en el que habrá que regular a los operadores de servicios para que promuevan los valores de la diversidad lingüística y las políticas lingüísticas de la República Catalana.
+@@@ erc-0968
+@t
+7. **El catalán, una lengua con presencia en el mundo** con un estado catalán que velará por su uso y reconocimiento en todos los organismos internacionales.
+@@@ erc-0969
+@t
+Para abordar la situación sociolingüística actual en los Países Catalanes, sobre todo pensando en el binomio castellano-catalán, hay que partir de un análisis realista de la realidad. Y este análisis no lleva a ninguna otra conclusión que, entre estas dos, la lengua que está en inferioridad objetiva de condiciones es el catalán, y es esta la lengua que necesita defensa y fomento. Desde este punto de vista, hay que desterrar cualquier forma de discriminación lingüística para que pueda existir igualdad de condiciones para el conjunto de la ciudadanía; una igualdad real que aborde y garantice los derechos lingüísticos de los hablantes que ejercen como ciudadanos en unas situaciones concretas y que tienen que poder vivirlas con total normalidad usando el catalán, el occitano o la lengua de signos catalana en el caso de la comunidad de signantes. Por eso, proponemos:
+@@@ erc-0970
+@t
+- Modificar el Reglamento del Congreso de los Diputados para que el catalán, el vasco, el gallego, el aragonés, el asturleonés, el occitano y las lenguas de signos sean lenguas de uso y de trabajo de su actividad.
+@@@ erc-0971
+@t
+- Aprobar una Ley de lenguas que garantice plenamente los derechos lingüísticos de las personas hablantes en lenguas oficiales diferentes al castellano en el ámbito de la administración general del Estado, los servicios públicos y promover su uso en los medios de comunicación y en las relaciones comerciales. Se tiene que admitir la realidad plurilingüe del Estado y garantizar que las instituciones estatales atienden oralmente, por escrito y virtualmente en la lengua oficial que elige el ciudadano.
+@@@ erc-0972
+@t
+- Establecer como requisito que todo el funcionariado del Estado español destinado a Cataluña, al País Valenciano y a las Islas Baleares y Pitiusas entienda y hable el catalán y/o el occitano.
+@q
+Establecer como requisito que todo el funcionariado del Estado español destinado a Cataluña, al País Valenciano y a las Islas Baleares y Pitiusas entienda y hable el catalán y/o el occitano
+@@@ erc-0973
+@t
+- Instar al Estado español a hacer la petición para que el catalán, el occitano y la lengua de signos catalana sean lenguas oficiales en la Unión Europea y en el Parlamento Europeo. La Unión Europea está constituida como una unión de estados, de manera que las lenguas que se reconocen en ella son las oficiales de cada estado miembro, hecho que a menudo deja de lado las lenguas y culturas que no tienen un estado propio que las defienda. Esto queda bien patente en el caso del Estado español que, lejos de reconocer la plurinacionalidad y el plurilingüismo, se expresa únicamente en castellano, la única lengua que es reconocida como oficial de la Unión Europea. Según los Tratados de la Unión, esto no debería ser un problema, ya que cualquier estado puede pedir la oficialidad de una o más lenguas que forman parte de su territorio.
+@@@ erc-0974
+@t
+- Exigir al Estado español cumplir los preceptos de la Carta de las Lenguas Regionales o Minoritarias en todas las legislaciones. En el año 1992, el Consejo de Europa aprobó la Carta de las Lenguas Regionales o Minoritarias para promover las lenguas propias de Europa a las que no se les reconocía la oficialidad, un tratado que ha sido ratificado por la mayoría de estados, también el Estado español. Pero, en todo caso, la ratificación de la Carta no ha comportado que el catalán y el occitano sean considerados en pie de igualdad con las lenguas oficiales de la Unión ni que se las haya promocionado en el ámbito europeo. Hay que forzar al Estado español a cumplir con su compromiso con la Carta de las Lenguas Regionales o Minoritarias y que dé cumplimiento a las recomendaciones que aparezcan en los diferentes informes de seguimiento del documento.
+@@@ erc-0975
+@t
+- Promover las regulaciones necesarias para que las traducciones del BOCG y del BOE en las lenguas oficiales diferentes al castellano sean oficiales.
+@@@ erc-0976
+@t
+- Aprobar y blindar la equiparación de las denominaciones catalán y valenciano como sinónimas e intercambiables. Es necesaria una ley que recoja, junto con el nombre de valenciano, histórico y que identifica de manera más inmediata a las personas catalanohablantes del País Valenciano, la equivalencia con el nombre de catalán, denominación igualmente histórica y, además, académica, internacional y general en el resto del área lingüística.
+@@@ erc-0977
+@t
+- Instar al Estado español a que toda la publicidad institucional que hagan los ministerios sea prioritariamente en catalán y occitano -y accesible a los usuarios de la lengua de signos catalana cuando vaya dirigida a la ciudadanía de Cataluña, el País Valenciano y las Islas Baleares.
+@@@ erc-0978
+@t
+- Derogar el artículo 145 de la Constitución española para permitir una mejor cooperación bilateral entre la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, eliminando todo posible veto por parte del Estado español o las Cortes españolas.
+@@@ erc-0979
+@t
+- Promover la reciprocidad entre TV3, À Punt e IB3 en Cataluña, en el País Valenciano y en las Islas Baleares.
+@@@ erc-0980
+@t
+- Establecer un nuevo fondo de ayudas y créditos para el fomento de la edición, publicación y lectura en catalán y occitano, para garantizar que el Estado español realiza las aportaciones equivalentes a las que hagan la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears por el mismo concepto.
+@@@ erc-0981
+@t
+- Aumentar y blindar por ley la cantidad mínima que el Estado español tendrá que aportar al fondo de ayudas y créditos para la cinematografía y el audiovisual en lenguas catalana y occitana, y para que los productos sean igualmente accesibles a los usuarios de la lengua de signos catalana.
+@@@ erc-0982
+@t
+- Fomentar la cuota de pantalla en el sector cinematográfico y audiovisual para promover el uso social de las lenguas catalana y occitana y de la lengua de signos catalana.
+@@@ erc-0983
+@t
+- Regular la obligación de las plataformas de publicar los datos de cumplimiento de obligación de cuotas lingüísticas, tal como la Directiva Europea de servicios de comunicación audiovisual establece. Garantizar la transparencia, el cumplimiento y la evaluación de la medida.
+@@@ erc-0984
+@t
+- Establecer cuotas lingüísticas en las ayudas a la cinematografía y el audiovisual que desarrollen el ICAA o el Ministerio de Cultura, en la línea que el Parlamento Europeo ha defendido en múltiples ocasiones.
+@@@ erc-0985
+@t
+- Crear un nuevo fondo de ayudas y medidas de fomento de la subtitulación en lenguas catalana y occitana y en la lengua de signos catalana de las creaciones cinematográficas y audiovisuales presentes en plataformas, obligando al Estado español a corresponsabilizarse económicamente.
+@@@ erc-0986
+@t
+- Aumentar la dotación presupuestaria para el fomento e internacionalización del catalán y el occitano a través del Institut Ramon Llull y el Institut d’Estudis Aranesi.
+@@@ erc-0987
+@t
+- Traspasar el 25 % del fondo del Instituto Cervantes a los organismos correspondientes de la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0988
+@t
+- Establecer por ley la obligatoriedad del Estado español de destinar los mismos recursos para el fomento e internacionalización de la lengua catalana y occitana que para la española, con la intención de eliminar la discriminación actual de las lenguas oficiales diferentes de la castellana.
+@@@ erc-0989
+@t
+- Instar al Estado español a cooperar para el fomento y la protección de la lengua con otros países donde haya regiones en las que se hable el catalán y/o el occitano.
+@@@ erc-0990
+@t
+- Acceder a la obtención de la nacionalidad española mediante la acreditación del nivel de lengua exigido en cualquiera de las lenguas oficiales del Estado y no solo del castellano.
+@@@ erc-0991
+@t
+- Defender y preservar los departamentos de Filología Catalana en las Universidades.
+@@@ erc-0992
+@t
+A comienzos de la legislatura 2019-2023 de las Cortes Generales se abrían algunas puertas de esperanza para el audiovisual catalán, después de la situación de obstáculos sistemáticos y acoso a la que lo habían sometido los poderes político, judicial y empresarial españoles, durante casi quince años.
+
+A partir de 2005, de manera abierta y descarada pero también opaca y sigilosa, el poder central había ido acorralando al audiovisual catalán –y a las radiotelevisiones públicas de los países de habla catalana– desde todos los flancos: aumento del 100 % de la oferta de televisión privada en abierto, exclusivamente en castellano; fomento del duopolio televisivo privado, con la prohibición de la publicidad en RTVE; recorte de las leyes catalanas del audiovisual y del cine –a través de la ley española y de sentencias del Constitucional–; cierre de las emisiones de TV3 en el País Valenciano y clausura de Canal 9; concentración en Madrid del apoyo público al audiovisual...
+
+Más tarde, en 2017, el artículo 155 no llegó a afectar de manera directa a TV3 y Catalunya Ràdio, pero desde entonces las injerencias del poder judicial español en la libertad de expresión y de información fueron sistemáticas, tanto durante la aplicación del 155 como en los procesos electorales.
+@@@ erc-0993
+@t
+En 2018, la obligatoriedad de transponer la directiva europea en materia de prestación de servicios audiovisuales hizo necesaria una nueva ley española, para desplegar la norma comunitaria. Aquello era la oportunidad de dar la vuelta a la tortilla y de implementar un nuevo modelo, que tuviera en cuenta la diversidad cultural y sociolingüística de todos los territorios.
+
+El comienzo de las emisiones de À Punt en el País Valenciano añadió buenas vibraciones al momento. Además, la pandemia de 2020 tuvo como efecto secundario una inyección de legitimidad para el servicio público audiovisual, que se vio reforzado. Simultáneamente, el Oso de Oro de Berlín premiaba "Alcarràs" y la tenacidad y profesionalidad de las generaciones jóvenes del audiovisual catalán.
+
+En este escenario, Esquerra negoció que la ley obligara a los prestadores de servicios audiovisuales a respetar cuotas en las lenguas oficiales en los catálogos de productos ofrecidos y a producir contenidos en estas lenguas, y se consiguió una cofinanciación Estado-Generalitat para subtitular y doblar todo el contenido. En la ley se plasmó la obligatoriedad de incluir todos los contenidos doblados y subtitulados en las grandes plataformas.
+@@@ erc-0994
+@t
+La nueva ley también era una oportunidad para mejorar el concepto de “productor independiente”, importantísimo de cara a proteger a los pequeños productores que aportan valor añadido al sector –del cual, especialmente en Cataluña, dependen muchos puestos de trabajo. Con todo, en el último trámite parlamentario de la ley –en el Senado–, el PSOE cedió una vez más a las presiones de los grandes conglomerados audiovisuales y aceptó una enmienda del PP, que empeoraba la definición de productor independiente y dejaba desprotegidos a muchos negocios que se dedican a la producción de alto valor añadido.
+
+Es por eso que Esquerra Republicana no dio apoyo al texto surgido del Senado, pero al menos las cuotas lingüísticas acordadas se mantuvieron en la ley y ahora los contenidos en catalán han empezado a proliferar en las principales plataformas. De todos modos, para revertir los efectos de la persistente política centralista contra el audiovisual catalán queda mucho trabajo por hacer, y vamos a hacerlo.
+@@@ erc-0995
+@t
+La República Catalana tendrá que impulsar un espacio catalán de comunicación que articule y cohesione la sociedad en base a criterios de veracidad informativa, pluralismo ideológico y diversidad cultural, para construir una ciudadanía libre y crítica. La República tendrá que disponer de un servicio público audiovisual fuerte, independiente de los poderes gubernamentales, neutral y ético, con una financiación adecuada y una producción propia de calidad, que sea el punto de referencia de la industria audiovisual del país.
+@@@ erc-0996
+@t
+1. **Un espacio radioeléctrico nacional** que, a partir del principio de neutralidad de la red, garantice el acceso universal y gratuito de toda la ciudadanía al servicio público audiovisual, a través de unos medios de comunicación próximos y plurales que aseguren el uso social de la lengua catalana y la occitana, y que condicione el otorgamiento de licencias al cumplimiento de criterios de corresponsabilidad social.
+@@@ erc-0997
+@t
+2. **Una comunicación corresponsable con la sociedad**, con un papel central de los medios de comunicación públicos, que vele por la veracidad informativa, el pluralismo ideológico y la ética periodística.
+@@@ erc-0998
+@t
+3. **Vertebrar el espacio catalán de comunicación y de cultura** como expresión de la realidad cultural y lingüística propia, que fortalezca los vínculos y la conciencia colectiva e incentive la emisión de contenidos producidos en los Países Catalanes.
+@@@ erc-0999
+@t
+4. **Impulsar la industria audiovisual y cinematográfica** para convertirse en un polo europeo del sector y Barcelona una capital mediterránea de la comunicación.
+@@@ erc-1000
+@t
+5. **Invertir en el gran potencial industrial y artístico** del país y atraer las industrias creativas, cada vez más presentes en los consumos culturales y en la economía global.
+@@@ erc-1001
+@t
+6. **Apostar por los nuevos formatos audiovisuales** y por los nuevos modelos de negocio como generadores de oportunidades y de actividad para el sector audiovisual.
+@@@ erc-1002
+@t
+La comunicación audiovisual es el ámbito de proyección, desarrollo y fortalecimiento de las lenguas y culturas por excelencia y, por lo tanto, todas las políticas que tienen incidencia en la comunicación audiovisual son vitales para los países de habla catalana y occitana: las políticas de comunicación y cultura, las políticas digitales, las políticas de telecomunicaciones.
+
+Este ámbito no es importante solo desde el punto de vista de las identidades y las culturas, sino que también es fundamental para el buen funcionamiento de la democracia, las libertades y la cohesión social. Por eso, Esquerra Republicana desplegará políticas y propuestas en todos los frentes que nos permitan avanzar como sociedad plural, diversa y culta, desde la firmeza y la catalanidad.
+
+Así, el programa electoral de Esquerra propone medidas realistas para la promoción del catalán y el occitano en las plataformas audiovisuales, aprovechando al máximo las posibilidades de la reciente ley general de la comunicación audiovisual, que son limitadas, pero también promoviendo nuevas iniciativas y reformas que permitan desplegar actuaciones y políticas más ambiciosas y eficaces.
+@@@ erc-1003
+@t
+Entre estas propuestas está la defensa del espacio radioeléctrico para la reciprocidad de las emisiones entre las radiotelevisiones públicas de los Países Catalanes, una reivindicación permanente que ahora, además, implica defender la continuidad de la TDT (gratuita, neutral, eficiente y universal), frente a los intereses de las grandes compañías de telecomunicaciones y de internet, que quieren eliminar las emisiones de la TDT a partir de 2030 y dedicar todo el espacio disponible al negocio de la telefonía móvil.
+
+Otro punto clave es la defensa del servicio público audiovisual como garantía del ejercicio de las libertades de opinión y de expresión, del derecho a recibir y el derecho a comunicar información, de la igualdad de oportunidades, del pluralismo y de la veracidad. Por eso, hay que fortalecer las radiotelevisiones públicas y las autoridades reguladoras independientes también en todos los frentes.
+
+Finalmente, pero no menos importante, hay que desarrollar, fortalecer y proyectar las industrias culturales y los sectores digital, audiovisual y de los videojuegos, sin los cuales ni la creación sería fecunda ni la producción respondería a las capacidades, necesidades y ambiciones de la sociedad catalana. Una sociedad con un talante innovador, creativo, capaz de absorber influencias diversas, y con los valores de convivencia y tolerancia que han forjado la cultura catalana, nacional, europea y mediterránea.
+
+Así, desde el Congreso y el Senado, Esquerra Republicana trabajará para:
+@@@ erc-1004
+@t
+- Hacer efectiva la promoción de las lenguas oficiales de las comunidades autónomas prevista en la ley general de comunicación audiovisual. Por eso, hay que impulsar la aprobación inmediata del acuerdo de autorregulación para fomentar la incorporación a los catálogos de las plataformas audiovisuales de contenidos doblados o subtitulados en las lenguas oficiales de las comunidades autónomas. La aprobación de este acuerdo, imprescindible para la promoción del catalán y el occitano, lleva medio año de retraso.
+@@@ erc-1005
+@t
+- Reservar el espacio radioeléctrico para la reciprocidad de emisiones, en alta definición, de las radiotelevisiones públicas de Cataluña, el País Valenciano y las Islas Baleares, mediante la modificación del “Plan Técnico Nacional” de la TDT. Al mismo tiempo, hay que adjudicar a todas las radiotelevisiones públicas autonómicas un máximo del 25 % del espacio disponible para el servicio de televisión y un máximo del 35 % del espacio disponible para el servicio radiofónico, para equipararlas a RTVE.
+@@@ erc-1006
+@t
+- Limitar la concentración empresarial y establecer cuotas de contenidos en las lenguas oficiales de las comunidades autónomas, tanto en las emisiones de ámbito estatal y desconexiones territoriales como en los catálogos a petición, como condiciones para la renovación de licencias de TDT en abierto de ámbito estatal a partir de 2025, a través de un concurso público. Para el cumplimiento de las cuotas lingüísticas, se podrán computar las versiones dobladas, subtituladas o en versión original de los contenidos que se incluyan en las emisiones, con sistema dual, y en los catálogos a petición.
+@@@ erc-1007
+@t
+- Garantizar las emisiones de la TDT más allá de 2030, como opción gratuita, universal, neutral y eficiente, ante las presiones de las grandes compañías de telecomunicaciones y de internet, a través de una propuesta de la presidencia española del Consejo de la Unión Europea en la próxima Conferencia Mundial de Radiocomunicaciones de Dubái (noviembre de 2023). En cualquier caso, hace falta un calendario a largo plazo de la disponibilidad del espectro radioeléctrico para la TDT, que dé seguridad jurídica a los prestadores del servicio de comunicación audiovisual.
+@@@ erc-1008
+@t
+- Garantizar que los canales de las televisiones públicas forman parte de la oferta prioritaria y básica de los servicios de televisión por cable y de las plataformas audiovisuales de pago, de acuerdo con los principios de prominencia y “must carry” de las directivas europeas.
+@@@ erc-1009
+@t
+- Dotar al proyecto Catalunya Media City con los fondos públicos necesarios para su viabilidad a medio plazo, con cargo a los presupuestos del Plan de Impulso al Sector Audiovisual (Spain Audiovisual Hub).
+@@@ erc-1010
+@t
+- Modificar la definición oficial de productor independiente que proteja y permita a las pequeñas productoras no dependientes de conglomerados corporativos sobrevivir en un mercado dominado por las grandes empresas. Demasiado a menudo, estos grandes lobbies de la comunicación tienden a anteponer la cantidad a la calidad en los productos audiovisuales. Asimismo las pequeñas productoras suelen aportar un valor añadido, creación de nuevos formatos, oportunidades a nuevos talentos, etc. Hay que recordar que durante el trámite parlamentario de la Ley 13/2022 el PSOE acabó pactando con el PP una definición de productor independiente que desvirtuaba completamente el espíritu inicial de la propuesta. En este sentido, el Grupo Republicano se opuso a esta norma. Es necesario, pues, repensar esta definición y hacerla ajustada a la realidad del sector.
+@@@ erc-1011
+@t
+- El Consejo del Audiovisual de Cataluña (CAC) y el Consejo del Audiovisual de la Comunidad Valenciana (CACV), así como las demás autoridades independientes del Grupo de Autoridades de Supervisión para los Servicios de Comunicación Audiovisual, representarán al estado español en el futuro Comité Europeo de Servicios de Medios de Comunicación por turno rotatorio semestral. Las comunidades autónomas que no tengan una autoridad u organismo regulador independiente no podrán ejercer esta representación.
+@q
+representarán al estado español en el futuro Comité Europeo de Servicios de Medios de Comunicación por turno rotatorio semestral
+@@@ erc-1012
+@t
+- Luchar contra la desinformación, impulsando la aplicación del Código europeo de buenas prácticas sobre desinformación reforzado, y adaptar la legislación española lo antes posible a la futura "Media Freedom Act" (Ley Europea de Libertad de los Medios de Comunicación).

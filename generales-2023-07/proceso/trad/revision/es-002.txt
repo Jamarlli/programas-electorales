@@ -1,0 +1,20 @@
+# erc-0240: construcción agramatical del original calcada; el sentido (a quién se devuelve) está claro (regla 11)
+@@@ erc-0240
+@t
+- Devolución a Cataluña, País Valenciano e Islas Baleares de la documentación de ciudadanos, instituciones y personas jurídicas, ya sea al Archivo Nacional o directamente a particulares, que todavía figuran en archivos públicos y privados relacionados con las víctimas de esta ley.
+# erc-0241: preposición errónea del original calcada (regla 11)
+@@@ erc-0241
+@t
+La ley de extranjería (LOEX), aprobada en el año 1985 es la causante del racismo institucional que se refleja en acciones discriminatorias como el acceso a derechos sociales: padrón, salud, trabajo, vivienda, educación y el ejercicio de la plena ciudadanía (el derecho a votar).
+
+La misma ley permite que las personas sean tratadas como mercancía de intercambio. Un ejemplo es que con el estallido de la crisis, las personas migradas fueron las primeras en sufrir el impacto de su efecto: perdieron el trabajo, la residencia que les había costado colas y mucho dinero, consecuencia de circuitos burocráticos deficientes. Las personas que se hipotecaron, tuvieron que volver a su país con una deuda inasumible y los que habían conseguido traer a su familia tuvieron que sufrir una nueva migración de vuelta.
+# erc-0292: falta de concordancia del original calcada: el sujeto son los «agentes que promuevan» (regla 11)
+@@@ erc-0292
+@t
+- Dar apoyo al codesarrollo como vía para potenciar y reconocer la tarea de las personas migrantes en su triple dimensión: como agentes de desarrollo con sus pueblos de origen, como agentes de vigilancia que les permita velar por los derechos humanos en los países del proceso de tránsito y como agentes que promuevan la interacción social para favorecer una buena acogida y favorezcan la cohesión en los países de destino como es Cataluña, el País Valenciano y las Islas Baleares.
+# erc-0342: artículos y conjunción en catalán dentro de la frase castellana; «Arán» como en el glosario
+@@@ erc-0342
+@t
+Una evidencia reciente de esta herencia machista es la contrarreforma a la "Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual”, conocida popularmente como la “ley del sí es sí”. Bajo el amparo de un terror sexual sobre la liberación de agresores sexuales y rebajas de condenas, el PSOE cedió a las presiones de la derecha y la extrema derecha para, a la hora de juzgar violaciones y agresiones sexuales, recuperar como criterio determinante la resistencia y la reacción de la víctima. De esta manera, el consentimiento de las víctimas ha vuelto a quedar en segundo plano y los juicios se vuelven a centrar en la capacidad de la víctima de demostrar que ha sufrido violencia.
+
+Esquerra Republicana no cede a chantajes de la derecha más reaccionaria, los derechos de las mujeres no están a debate, solo pueden avanzar. Lo estamos demostrando y, desde los Departamentos de la Generalitat de Catalunya, hemos mejorado, profundizado y conquistado nuevos derechos feministas. Un claro ejemplo, hemos logrado un derecho largamente reivindicado en Cataluña: que las mujeres, vivan donde vivan, puedan ejercer con equidad territorial su derecho a escoger el método farmacológico o quirúrgico en la interrupción voluntaria del embarazo. Es decir, una mujer del Alt Pirineu y Arán, ya no tendrá que desplazarse a Lleida para interrumpir su embarazo.

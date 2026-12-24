@@ -1,0 +1,47 @@
+general: mismos criterios que es-001: «País Valenciano», «Países Catalanes»; se dejan en catalán «Generalitat de Catalunya» y «Govern de les Illes Balears»; el «Govern» de la Generalitat → «Gobierno de la Generalitat».
+general: «infants» → «niños»; «joves/infants migrats sols» → «migrados solos» (literal, no «no acompañados»); «esdeveniments» → «acontecimientos»; «equipaments» → «equipamientos»; «tothom» → «todo el mundo».
+general: «OECD» → «OCDE» (0531, 0534), sigla asentada en castellano; «MEUR», «M€», «EAC», «IBEX35»/«Ibex35»/«IBEX-35» se copian.
+erc-0405: «Cal evitar retallades… que ens portaria» → «que nos llevaría», singular como en el original.
+erc-0406: «augmentant el risc d'exclusió i l'augment de les taxes» se deja literal; «ha generat que… ha apostat… ha adoptat» → «haya apostado… haya adoptado» (subjuntivo obligado en castellano tras «ha generado que»).
+erc-0409: «el treball de la ciutadania que el capital que tinguin»: se mantiene el plural.
+erc-0410: «en situació del vulnerabilitat» (errata) → «en situación de vulnerabilidad»; «compromís… per al desplegament» → «compromiso… con el despliegue».
+erc-0411: «des que s'aprova la llei» → «desde que se aprueba», en presente como el original.
+erc-0412: «cimera de l'OTAN de juny del 2022» se copia tal cual (junto a los Gobiernos Aznar parece un error del original).
+erc-0413: «Corts Valencianes» se deja en su forma original (como «Corts» en 2026); «Parlament de les Illes» → «Parlamento de las Islas».
+erc-0426: «0,7 de l'IRPF» sin «%», como en el original.
+erc-0428: quitado el espacio antes de la coma («Catalunya , el»), también en las citas.
+erc-0434: «deute històric… corresponents… assumits… i que suposa»: concordancia arreglada solo en «correspondiente»; el resto, literal.
+erc-0435: «creant sistema» → «creando un sistema» (artículo añadido).
+erc-0445: «prestacions econòmiques cobertura necessitats bàsiques» (faltan nexos) → «prestaciones económicas de cobertura de necesidades básicas».
+erc-0446: «llei a l'oblit oncològic» → «ley del olvido oncológico».
+erc-0452: «Convenció dels Drets De l'Infant» → «Convención sobre los Derechos del Niño» (glosario).
+erc-0453: «durant en el procediment» (errata) → «durante el procedimiento».
+erc-0455: «correspon a la Generalitat… els procediments i la gestió» → «corresponen» (concordancia).
+erc-0465: «assegurar que qualsevol persona… no li resulti» → «que a cualquier persona… no le resulte» (gramática).
+erc-0469: «conegut i familiaritzat per la població» → «conocido y familiar para la población».
+erc-0478: «coaccionat les federacions» → «coaccionando a las federaciones» (verbo mal conjugado, en serie con «boicotejant»).
+erc-0502: «20.000 M€ d'euros» → «20.000 M€» (palabra repetida); «la ciutadania… acabin» → «acabe».
+erc-0506: «Diversos informes, com el…, explicita» → «explicitan» (concordancia).
+erc-0507: el título del libro «L'espoli fiscal al País Valencià» se deja en catalán, sin comillas como en el original; «5575» sin punto, como en el original; «carrega/benefici» → «carga/beneficio».
+erc-0520: «l'Estat càrrega» → «el Estado carga» (errata); el referente de «esta podría quedar limitada» se deja abierto.
+erc-0521: «complerta» → «completa»; «Republicanaal» → «Republicana en el».
+erc-0523: «despesa associada a al casa real» → «a la casa real» (errata).
+erc-0524: el título del informe se deja en catalán.
+erc-0525: «la immensa totalitat del marge dèficit» → «la inmensa totalidad del margen de déficit» («totalidad» literal, preposición añadida); «és la Generalitat… que gestionen» → «son… los que gestionan».
+erc-0528: «Llei 27/2023» se copia, aunque la ley ARSAL es la 27/2013.
+erc-0531: «perquè, sobre el paper,… és d'un 25%, a la pràctica…» literal, sin nexo; se mantienen los dos puntos finales «(47 %)..».
+erc-0533: «garantim que… socialitzen… comparteixen» → subjuntivo («garanticemos… socialicen… compartan»); «es transfereix» → «se transfiera» (depende de «apuesta por»); «els principals responsables» → «las principales responsables» (las comunidades).
+erc-0534: frase sin sujeto («Garantir que actua com a mecanisme…»): se deja literal.
+erc-0535: «mecanismes que impedeixen» → «que impiden», en indicativo como el original.
+erc-0537: «aquells més contaminats com iots» → «más contaminantes» (errata evidente).
+erc-0544: «grans companyies de serveis privatitzades» → «compañías de servicios privatizadas»: el participio concuerda con «compañías», como en el original.
+erc-0551: «Acabarem… i implementar» → «Acabaremos… e implementaremos» (verbo sin conjugar).
+erc-0555: «assegurar-ne la seguretat alimentària i competint» → serie irregular de infinitivo y gerundio, literal.
+erc-0557: «el respecte la gestió i l'equilibri» → coma añadida: «el respeto, la gestión y el equilibrio»; «operar un mercat» → «operar en un mercado».
+erc-0561: «La investigació, la recerca i la transferència» → «La investigación y la transferencia»: los dos primeros términos son la misma palabra en castellano.
+erc-0565: «com començarà el 2028» → «que empezará en 2028» (errata); el resto del paréntesis, literal.
+erc-0566: «fons europeus que penalitzen… i que beneficia»: se mantienen los números del original; «novell» → «nivel» (errata).
+erc-0569: «adaptar-lo… transformar-los»: se mantiene el cambio de número.
+erc-0571: «la modernització les infraestructures» → «de las infraestructuras»; «Xúquer» → «Júcar».
+erc-0579: «Una de les grans perjudicades… van ser les petites i mitjanes d'empreses» → «Unas de las grandes perjudicadas… fueron las pequeñas y medianas empresas»; «ocupació» (empleo) → «empleo».
+erc-0580: «els que més menys guanyen» → «los que menos ganan» (sobra «més»); «Ambdós» → «Ambos», referente ambiguo.

@@ -1,0 +1,61 @@
+general: «cal» → «hay que / es necesario / hace falta»; «haver de» → «tener que»; «recerca» → «investigación»; «eina» → «herramienta»; «desnonament» → «desahucio»; «esdevenir» → «convertirse en»; «assequible» → «asequible»; «estat/Estat espanyol» con la caja del original; sin punto final donde el original no lo lleva.
+general: femenino genérico del original («creadores», «petits i petites propietàries») mantenido; mezcla de infinitivos, sustantivos y futuros mantenida.
+ecp-0621: «reforma per acabar amb els desnonaments oberts implementats» → literal, pasaje oscuro; el nombre del decreto, en castellano en el original, se deja tal cual (en «Real Decreto–ley» se mantiene la raya).
+ecp-0622: «gratuït» (texto cortado) → «gratuita».
+ecp-0625: «llançament» → «lanzamiento» (término judicial).
+ecp-0627: «Les ràpides, contundents i el permanent increment» → sintaxis defectuosa, literal; «trencar el corralet hipotecades i hipotecats a cada banc» → «el corralito de hipotecadas e hipotecados en cada banco» (preposición que falta); guion inicial sin cerrar, mantenido.
+ecp-0628: sigla FHS copiada, aunque en castellano no coincida con «Fondo de Vivienda Social».
+ecp-0629: «en estoc» → «en stock».
+ecp-0633: «El conjunt… es declararan» → plural mantenido.
+ecp-0643, 0644, 0645: palabras partidas por el PDF («coope ratiu», «co operativa», «l'ha bitatge», «coo perativisme») unidas.
+ecp-0649: «crèdits tous» → «créditos blandos».
+ecp-0654: «reserva del 30% nou sostre» → «del 30 % nuevo techo», literal (parece faltar «del»); «sostre» → «techo» (edificabilidad); «que s'incrementarà», referente ambiguo mantenido.
+ecp-0656: «limitar l'ús… a àmbits de forta demanda» → «en ámbitos» (el catalán admite «en» y «a»); comprobar.
+ecp-0657: frase repetida dos veces en el original, mantenida; «reducció de mesures financeres» literal (el título oficial dice «reducción de carga financiera»).
+ecp-0662: «per un valor molt inferior al que les persones deutores haurien pogut alliberar-se» → literal; «mantenir en les mateixes persones ocupants» → literal.
+ecp-0663, 0738: quitado el espacio antes de la coma; «cuina I neteja» → «cocina y limpieza».
+ecp-0672: «basat» → «basada» (en la estrategia; concordancia).
+ecp-0673: «entre d'altres» → «entre otras cosas»; «fita» → «hito».
+ecp-0675: «gestió democràtica i equitat» → «gestión democrática y equidad».
+ecp-0692: «escoles bressol» → «escuelas infantiles» (0-3 años); «ja tenim un fill» → traducido literal; parece el nombre de un programa («Ja tenim un fill»), aquí en minúscula y sin comillas.
+ecp-0698: «Al mateix temps siguin menjadors que eduquen i fomenten en…» → literal.
+ecp-0713: «Incorporar a l'educació dels ensenyaments artístics» → literal, sentido dudoso (quizá «incorporar a la educación las enseñanzas artísticas»).
+ecp-0715, 0716: el original anuncia «treballarem per:» y sigue con futuros; mantenido.
+ecp-0718: «ha de ser caràcter reglat» → «de carácter reglado» (preposición que falta).
+ecp-0727: sigla «CFG» copiada; «assignatura pendent» → «asignatura pendiente».
+ecp-0732: «sense acreditar-ho» → «sin acreditarlo», literal.
+ecp-0737: «recolzin» → «apoyen».
+ecp-0742: «per què generaria» → «porque» (errata).
+ecp-0751: «alhora que aprofundint» → mantenido; «no permetre que cap persona no hi pugui accedir» → la doble negación tiene valor en el sentido («que ninguna persona no pueda acceder»); «formar part l'agenda» → «parte de la agenda».
+ecp-0752: acaba en «serà necessari:» sin lista; así en el original. «entomar» → «asumir».
+ecp-0754: «comptabilitzar els estudis amb petites feines» → «compatibilizar» (errata); «fa que en rendiment» → «el rendimiento» (errata); falta el punto tras «décadas», como en el original.
+ecp-0758: «Despenalitzar taxes superiors» → literal, sentido oscuro.
+ecp-0764, 0775: siglas PDI y PTGAS copiadas.
+ecp-0765: «tant a la universitat com a centres públics» → «en centros públicos»; «graella d'horaris» → «parrilla de horarios».
+ecp-0778: «associat/da» → «asociado/a».
+ecp-0782: gerundio sin verbo principal y «coordinació activitats» sin preposición, mantenidos.
+ecp-0783: «en tasca aquell àmbit» → «en aquel ámbito» (sobra «tasca»).
+ecp-0784: «transparent» → «transparentes» (concordancia).
+ecp-0791: «romoure» → «Promover» (falta la P).
+ecp-0792: «investigador/es» → «investigadores/as».
+ecp-0803, 0833: «62.4%» y «0.25%» → punto decimal del original mantenido.
+ecp-0809: el original habla de inversión pública hasta el 3 % y la desglosa en privada y pública; mantenido.
+ecp-0808: «Això fa que el progrés… i el desenvolupament… perilli» → singular mantenido.
+ecp-0813: «altre centre» → «otros centros» (concordancia).
+ecp-0815: «serveixi per divulgar» → «sirvan» (sujeto: los sectores, como «s'encarreguin»); comprobar, podría referirse a la inversión.
+ecp-0817: «un assumpte que correspon el seu foment i regulació a…» → «un asunto cuyo fomento y regulación corresponde a…»; «gent gran» → «personas mayores».
+ecp-0823: «fomenti i protegeixi als infants» → «fomente y proteja a los niños», literal.
+ecp-0848: «accedir a exercici» → «al ejercicio».
+ecp-0852: «quatre pilars» pero la lista no los numera y la sangría es la del original.
+ecp-0855: «I+D+I» copiado con la caja del original.
+ecp-0857: «polítiques culturals basades» → femenino plural mantenido.
+ecp-0859: el primer párrafo no tiene verbo principal; mantenido.
+ecp-0864: «per superar la precarietat i doni estabilitat» → construcción mantenida («y dé estabilidad»).
+ecp-0866, 0867: «Llei del Patrimoni» → «Ley del Patrimonio»; «d de les Arts» → «de las Artes» (letra sobrante).
+ecp-0873: «llei d'Autoria i Connexes» → «ley de Autoría y Conexos» (derechos conexos).
+ecp-0875: «perquè en ella si reflecteix» → «por que en ella se refleje» (errata).
+ecp-0876: «que en faciliten» → «que facilitan» (indicativo en catalán central).
+ecp-0878: «programari lliure» → «software libre».
+ecp-0882: «comunitat/a cultural» → «comunidad/a cultural», copiado tal cual (sentido oscuro).
+ecp-0885: «en prenguin el protagonisme» → «tomen su protagonismo», referente ambiguo.
+ecp-0891: «Per la seva rellevància… i compartir objectius» → construcción mantenida.

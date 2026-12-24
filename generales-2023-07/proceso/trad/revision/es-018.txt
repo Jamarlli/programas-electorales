@@ -1,0 +1,14 @@
+# mes-0026: «València» → «Valencia», la forma castellana que llevan los demás lotes al castellano (es-005, es-016), como «Ibiza» en la misma frase
+@@@ mes-0026
+@t
+25. Mejoraremos la conectividad aérea de Menorca e Ibiza con Mallorca, Madrid, Barcelona y Valencia, mejorando las frecuencias y estableciendo tarifas máximas. En este sentido, daremos máxima prioridad a la OSP entre Menorca y Barcelona, que estará regulada por una tarifa máxima de quince euros para residentes. El acompañamiento de menores en las rutas reguladas por OSP será gratuito.
+# mes-0032: porcentaje con espacio, como fija el glosario («30 %»)
+@@@ mes-0032
+@t
+31. Modificaremos la ley de vivienda para bajar los precios de alquiler para no superar la tasa de esfuerzo del 30 %.
+@q
+Modificaremos la ley de vivienda para bajar los precios de alquiler
+# mes-0056: «fortí» es un nombre común sin traducir: «fortín de Illetes»
+@@@ mes-0056
+@t
+55. Transferiremos al Govern de les Illes Balears espacios emblemáticos para la memoria democrática, como el fortín de Illetes.

@@ -1,0 +1,1077 @@
+{
+ "eleccion": {
+  "id": "generales-2023-07",
+  "tipo": "generales",
+  "camaras": [
+   "congreso",
+   "senado"
+  ],
+  "fuente_resultados": "jec",
+  "escanos": {
+   "congreso": 350,
+   "senado": 208,
+   "motivo": "Congreso: 350 diputados (LOREG, art. 162). Senado: los senadores elegidos en las circunscripciones según la relación de senadores proclamados electos de la Junta Electoral Central (BOE-A-2023-18907); no incluye los que designan las comunidades autónomas."
+  },
+  "fuente_resultados_motivo": "La web de resultados de Interior de 2023 ya no responde. Estos son los definitivos, de la Junta Electoral Central. No dan códigos de Interior, votos por lista al Senado ni % escrutado, y van a null."
+ },
+ "fuente": "Candidaturas: BOE-A-2023-15066 (candidaturas proclamadas, 27-6-2023) con sus correcciones BOE-A-2023-15548 y BOE-A-2023-15828, Agencia Estatal Boletín Oficial del Estado. Resultados: los definitivos de la Junta Electoral Central (BOE-A-2023-18907, 1-9-2023, con su corrección BOE-A-2023-19537). Programas: programas-electorales (github.com/Jamarlli/programas-electorales), a partir de los que publicó cada partido. El texto de los programas es de cada partido. La traducción al castellano de los que están en otra lengua es automática y no tiene licencia propia. Titulares, clasificación y posturas están hechos con IA, bajo CC BY 4.0.",
+ "correcciones_boe": [
+  {
+   "boe": "BOE-A-2023-15548",
+   "junta": "BALEARES",
+   "camara": "congreso",
+   "donde_dice": "6. SUMAR MÉS (MÉS PER MALLORCA-SUMAR)",
+   "debe_decir": "6. SUMAR MÉS (MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR)",
+   "motivo": "Corrección oficial de las siglas. Al Senado siguen siendo «MÉS PER MALLORCA-SUMAR» (Mallorca) y «MÉS PER MENORCA-SUMAR» (Menorca), que por la regla son otras candidaturas."
+  },
+  {
+   "boe": "BOE-A-2023-15548",
+   "junta": "BIZKAIA",
+   "camara": "congreso",
+   "donde_dice": "3. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) (PSE-EE (PSOE))",
+   "debe_decir": "3. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "motivo": "Corrección oficial: quita el paréntesis exterior de las siglas. Se lee con lectura_siglas."
+  },
+  {
+   "boe": "BOE-A-2023-15548",
+   "junta": "BIZKAIA",
+   "camara": "senado",
+   "donde_dice": "3. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) (PSE-EE (PSOE))",
+   "debe_decir": "3. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "motivo": "Corrección oficial: quita el paréntesis exterior de las siglas. Se lee con lectura_siglas."
+  },
+  {
+   "boe": "BOE-A-2023-15828",
+   "junta": "TERUEL",
+   "camara": "congreso",
+   "donde_dice": "13. PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE (PACMA)",
+   "debe_decir": "13. PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE (PACMA)",
+   "proclamada": true,
+   "motivo": "Corrección oficial: el BOE la daba como «No proclamada» y la corrección la proclama, con sus candidatos."
+  },
+  {
+   "boe": "BOE-A-2023-15828",
+   "junta": "TERUEL",
+   "camara": "senado",
+   "donde_dice": "12. PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE (PACMA)",
+   "debe_decir": "12. PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE (PACMA)",
+   "proclamada": true,
+   "motivo": "Corrección oficial: el BOE la daba como «No proclamada» y la corrección la proclama, con sus candidatos."
+  }
+ ],
+ "correcciones_no_aplicadas": [
+  {
+   "boe": "BOE-A-2023-15548",
+   "motivo": "El resto corrige nombres de candidatos (PACMA en Baleares, PP en Menorca, Vox en Bizkaia y PCTE en Cuenca): no afecta a qué candidaturas hay."
+  },
+  {
+   "boe": "BOE-A-2023-19537",
+   "motivo": "Corrige los votos de un candidato al Senado por Madrid que no salió elegido (1.007.322): aquí no se usan los votos de cada candidato."
+  }
+ ],
+ "lectura_siglas": [
+  {
+   "literal": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "motivo": "Bizkaia (tras la corrección BOE-A-2023-15548) y Gipuzkoa, Congreso y Senado: el BOE pone las siglas sin paréntesis exterior; leídas al pie de la letra quedarían en «PSOE» y las juntarían con las listas del PSOE. En Álava van entre corchetes, «[PSE-EE (PSOE)]», y se leen sin ayuda."
+  }
+ ],
+ "lectura_siglas_nota": "lectura_siglas no solo lee siglas: al fijarlas, decide también con qué listas se junta cada una.",
+ "misma_candidatura": {
+  "regla": "Dos listas del BOE son la misma candidatura si sus siglas coinciden una vez quitadas tildes, mayúsculas, espacios y signos. Las siglas son el último paréntesis de la denominación (o lo que diga lectura_siglas). Si el BOE no da siglas, cuenta el nombre. Las excepciones, abajo.",
+  "total": 81,
+  "notas": [
+   "El PP es una sola candidatura: «PARTIDO POPULAR», «PARTIDO POPULAR/PARTIT POPULAR» (Barcelona y Lleida) y «PARTIT POPULAR/PARTIDO POPULAR» (Girona y Tarragona) tienen las mismas siglas.",
+   "Sumar, Sumar Andalucía, Sumar Galicia y Sumar Canarias llevan siglas SUMAR y son una. Sumar Aragón, Sumar-En Comú Podem, Compromís-Sumar y Sumar Més tienen otras y van aparte.",
+   "Junts son dos: «JUNTS (JUNTS)» en Barcelona y «JUNTS PER CATALUNYA-JUNTS (JxCAT-JUNTS)» en las demás.",
+   "«ESCONS EN BLANC» (Lleida) y «ESCAÑOS EN BLANCO» van aparte, aunque la Junta Electoral Central sume sus votos; igual PCTE, PCTC, PCTG y PCTE/ELAK.",
+   "Las listas que el BOE da como «No proclamada» no entran. En Santa Cruz de Tenerife, Vox no fue proclamada al Congreso y ninguna corrección lo cambia."
+  ],
+  "excepciones": [
+   {
+    "literal": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDÈNCIA",
+    "con_siglas": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+    "motivo": "Barcelona, Senado: el BOE no pone siglas; es el mismo nombre (solo cambia la tilde de INDEPENDÈNCIA) que las listas de Girona, Lleida y Tarragona, «ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA (ERC-ESQUERRES PER LA INDEPENDÈNCIA)»."
+   }
+  ]
+ },
+ "casado_jec": [
+  {
+   "camara": "congreso",
+   "literal": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA (PCTC)",
+   "formacion": "Partido Comunista de los Trabajadores de España (PCTE)",
+   "motivo": "La JEC suma en la columna del PCTE los votos de su marca catalana: en las cuatro provincias catalanas no hay lista del PCTE, y la del PCTC es la única que queda sin columna."
+  },
+  {
+   "camara": "congreso",
+   "literal": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA (PCTG)",
+   "formacion": "Partido Comunista de los Trabajadores de España (PCTE)",
+   "motivo": "Igual que el PCTC, en Lugo, Ourense y Pontevedra."
+  },
+  {
+   "camara": "congreso",
+   "literal": "ESCONS EN BLANC (ESCONS EN BLANC)",
+   "formacion": "Escaños en Blanco para dejar Escaños Vacíos (ESCAÑOS EN BLANCO)",
+   "motivo": "Lleida: la JEC suma sus votos en la columna de Escaños en Blanco, el mismo nombre en castellano; es la única lista que queda sin columna."
+  },
+  {
+   "camara": "senado",
+   "literal": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE (PACMA)",
+   "circunscripciones": [
+    "Barcelona"
+   ],
+   "formacion": "PARTIT ANIMALISTA AMB EL MEDI AMBIENT",
+   "motivo": "La JEC da en catalán el nombre que el BOE pone en castellano para esta lista."
+  }
+ ],
+ "socios_boe_regla": "Solo partidos que se leen en el propio nombre o las siglas del BOE, como palabras enteras. Se nombra el partido y no la federación ni la candidatura: PSIB-PSOE, PSdeG-PSOE o PSC-PSOE cuentan como PSOE. Nada deducido.",
+ "relacion_estatal_regla": "Criterio de este repositorio (23-12-2026): el programa estatal de un partido vale para sus federaciones cuando no consta uno propio, aunque ninguna fuente de la época lo declare. Va con relacion «estatal», no «declarado», y con una nota que lo dice.",
+ "ids_programas_buscados_nota": "El id de una candidatura es el de su programa propio (el de los extractos). Aquí, el que tiene en programas-buscados.json cuando no es el mismo.",
+ "ids_programas_buscados": {
+  "bildu": "eh-bildu",
+  "pnv": "eaj-pnv",
+  "cc": "cca",
+  "ecp": "sumar-ecp",
+  "compromis": "compromis-sumar",
+  "eif": "eivissa-formentera-senat",
+  "psdeg": "psdeg-psoe",
+  "pse-ee": "pse-ee-psoe",
+  "psib": "psib-psoe",
+  "psn": "psn-psoe",
+  "mes": "sumar-mes"
+ },
+ "candidaturas": [
+  {
+   "siglas": "PP",
+   "id": "pp",
+   "programas": [
+    {
+     "programa": "pp",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PSOE",
+   "id": "psoe",
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PSC",
+   "id": "psc",
+   "socios_boe": [
+    "PSOE"
+   ],
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "ElNacional.cat, «Programes electorals a Catalunya 2023: què proposa cada partit?», Malena Ramajo, 23-07-2023 (https://www.elnacional.cat/ca/eleccions/generals-2023/programes-electorals-catalunya-2023-eleccions-generals_1064277_102.html): «El PSC no ha fet un programa electoral propi per a aquests comicis, de manera que només és possible consultar el programa electoral del PSOE»"
+    }
+   ]
+  },
+  {
+   "siglas": "PSdeG-PSOE",
+   "id": "psdeg",
+   "socios_boe": [
+    "PSOE"
+   ],
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "estatal",
+     "fuente": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ]
+  },
+  {
+   "siglas": "PSE-EE (PSOE)",
+   "id": "pse-ee",
+   "socios_boe": [
+    "PSOE"
+   ],
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Onda Vasca, «Eneko Andueza se lanza a por el voto de la juventud», 11-07-2023 (https://www.ondavasca.com/eneko-andueza-se-lanza-a-por-el-voto-de-la-juventud/): «El secretario general del PSE, Eneko Andueza, […] asegurando que numerosas medidas del programa electoral de su partido para el 23-J están destinadas a que la juventud “pueda emprender un proyecto de vida” […] Para ello, explicó que el PSOE propone, entre otras cuestiones, “habilitar 250.000 plazas en los estudios de Formación Profesional, garantizar la gratuidad en los estudios universitarios y de FP superior para aquellos estudiantes que aprueben a la primera u ofrecer transporte público gratuito para estudiantes hasta los 24 años”»"
+    }
+   ]
+  },
+  {
+   "siglas": "PSIB-PSOE",
+   "id": "psib",
+   "socios_boe": [
+    "PSOE"
+   ],
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "psib-psoe.org (web oficial), entrada del 07-07-2023 «Armengol demana el vot per al PSOE perquè “som l’instrument útil per frenar l’extrema dreta…”» (https://www.psib-psoe.org/armengol-demana-el-vot-per-al-psoe-perque-som-linstrument-util-per-frenar-lextrema-dreta-pero-tambe-per-creixer-economicament-i-garantir-drets/): «La candidata del PSIB-PSOE al Congrés, Francina Armengol ha assistit a l’acte de presentació del programa electoral del PSOE per a les pròximes eleccions generals del 23 de juliol […] A la trobada, també han assistit els números 2, 3 i 6 de la candidatura balear al Congrés […]». Lo refuerza Periódico de Ibiza, 07-07-2023, con palabras de Milena Herrera (n.º 3 de la lista del PSIB-PSOE): «el programa del PSOE “se centra en mejorar la vida de las personas de estas islas y este país”»"
+    }
+   ]
+  },
+  {
+   "siglas": "PSN-PSOE",
+   "id": "psn",
+   "socios_boe": [
+    "PSOE"
+   ],
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "estatal",
+     "fuente": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ]
+  },
+  {
+   "siglas": "VOX",
+   "id": "vox",
+   "programas": [
+    {
+     "programa": "vox",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "SUMAR",
+   "id": "sumar",
+   "programas": [
+    {
+     "programa": "sumar",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "SUMAR-ECP",
+   "id": "ecp",
+   "socios_boe": [
+    "SUMAR",
+    "EN COMÚ PODEM"
+   ],
+   "programas": [
+    {
+     "programa": "ecp",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "SUMAR-COMPROMÍS",
+   "id": "compromis",
+   "socios_boe": [
+    "SUMAR",
+    "COMPROMÍS"
+   ],
+   "programas": [
+    {
+     "programa": "compromis",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "SUMAR ARAGÓN",
+   "id": "sumar-aragon",
+   "socios_boe": [
+    "SUMAR"
+   ],
+   "programas": [
+    {
+     "programa": "sumar",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Chunta Aragonesista, «Sumar Aragón apuesta por terminar con las hipotecas militares» (08-07-2023), https://www.chunta.org/sumar-aragon-apuesta-por-terminar-con-las-hipotecas-militares/: «Respecto a las propuestas que se recogen en el programa estatal de SUMAR, Laura Vergara [nº 2 por Zaragoza] ha explicado...». También en «Sumar es el voto que defiende a las personas trabajadoras» (20-07-2023), https://www.chunta.org/sumar-es-el-voto-que-defiende-a-las-personas-trabajadoras/: «Entre las propuestas más importantes del programa electoral de Sumar destacan...»"
+    }
+   ]
+  },
+  {
+   "siglas": "MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR",
+   "id": "mes",
+   "socios_boe": [
+    "MÉS PER MALLORCA",
+    "MÉS PER MENORCA",
+    "SUMAR"
+   ],
+   "programas": [
+    {
+     "programa": "mes",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "ERC",
+   "id": "erc",
+   "programas": [
+    {
+     "programa": "erc",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+   "id": "erc-esquerres-independencia",
+   "socios_boe": [
+    "ERC"
+   ],
+   "programas": [
+    {
+     "programa": "erc",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "El propio documento. p. 6: «Us presentem el programa electoral d’Esquerra Republicana a les eleccions al Congrés i al Senat del 23 de juliol» y «El programa Defensa Catalunya! és el compromís de les dones i els homes que formen part de les candidatures d’Esquerra Republicana al Congrés i al Senat»; p. 8: «Aquest 23-J, fem un pas més i ens presentem en coalició amb EH-Bildu al Senat»; p. 12: «configuració d’una coalició electoral al Senat d’Esquerres per la Independència»."
+    },
+    {
+     "programa": "bildu",
+     "papel": "socio",
+     "relacion": "socio",
+     "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC: nota de prensa conjunta del 8-6-2023, https://web.archive.org/web/20230726064811id_/https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf",
+     "nota": "Programa de EH Bildu, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de EH Bildu, no de la coalición."
+    }
+   ]
+  },
+  {
+   "siglas": "JxCAT-JUNTS",
+   "id": "junts",
+   "programas": [
+    {
+     "programa": "junts",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "JUNTS",
+   "id": "junts-barcelona",
+   "programas": [
+    {
+     "programa": "junts",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "El propio documento. p. 5: «En aquestes eleccions del 23 de juliol, Junts, Demòcrates de Catalunya i Més Esquerres de Catalunya es presenten en coalició»; p. 6: «Encapçalada per Miriam Nogueras, comptarà amb els caps de llista: Josep Maria Cruset, des de Tarragona; Marta Madrenas, des de Girona, i Isidre Gavín, des de Lleida»; p. 8: «Al Senat, la llista del Ja n’hi ha prou té els següents caps de llista: Toni Castellà (Barcelona), Josep Andreu (Tarragona), Joan Bagué (Girona) i Maite Rivero (Lleida)». En el BOE-A-2023-15066, Miriam Nogueras i Camero encabeza «10. JUNTS (JUNTS)» al Congreso por Barcelona (p. 90033) y Antoni Castellà i Clavé, «8. JUNTS (JUNTS)» al Senado por Barcelona (p. 90039)."
+    }
+   ]
+  },
+  {
+   "siglas": "EH Bildu",
+   "id": "bildu",
+   "programas": [
+    {
+     "programa": "bildu",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "EH BILDU-INDEPENDENTZIA EZKERRETIK",
+   "id": "eh-bildu-independentzia-ezkerretik",
+   "socios_boe": [
+    "EH BILDU"
+   ],
+   "programas": [
+    {
+     "programa": "bildu",
+     "papel": "socio",
+     "relacion": "socio",
+     "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC: nota de prensa conjunta del 8-6-2023, https://web.archive.org/web/20230726064811id_/https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf",
+     "nota": "Programa de EH Bildu, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de EH Bildu, no de la coalición."
+    },
+    {
+     "programa": "erc",
+     "papel": "socio",
+     "relacion": "socio",
+     "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC: nota de prensa conjunta del 8-6-2023, https://web.archive.org/web/20230726064811id_/https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf",
+     "nota": "Programa de ERC, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de ERC, no de la coalición."
+    }
+   ],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "Lista al Senado de la coalición de EH Bildu y ERC en el País Vasco y Navarra. Se buscó un programa común y no se encontró. Cada socio tenía el suyo: aquí van los dos, como programas de los socios.",
+    "fuente": "Nota de prensa conjunta de ERC y EH Bildu del 8-6-2023, https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (hoy da 404; leída en Wayback: https://web.archive.org/web/20230726064811id_/https://ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf); NacióDigital, 08-06-2023, https://naciodigital.cat/politica/erc-i-bildu-es-presentaran-conjuntament-al-senat-el-23j.html; Infobae, 08-06-2023, https://www.infobae.com/espana/2023/06/08/erc-y-bildu-iran-juntos-el-23j-al-senado-con-el-nombre-de-izquierdas-por-la-independencia/"
+   }
+  },
+  {
+   "siglas": "EAJ-PNV",
+   "id": "pnv",
+   "programas": [
+    {
+     "programa": "pnv",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "BNG",
+   "id": "bng",
+   "programas": [
+    {
+     "programa": "bng",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "CCa",
+   "id": "cc",
+   "programas": [
+    {
+     "programa": "cc",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "UPN",
+   "id": "upn",
+   "programas": [
+    {
+     "programa": "upn",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "ASG",
+   "id": "asg",
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "No hemos encontrado su programa de estas elecciones. En campaña, ASG dijo que tenía «un programa realista» y que lo acercaría a todos los municipios de La Gomera, pero no consta que lo publicara. Si lo tienes, puedes aportarlo con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales.",
+    "fuente": "https://www.agrupacionsocialistagomera.es/curbelo-fabian-chinea-debe-llevar-nuevamente-la-voz-de-la-gomera-al-senado/ (20-07-2023) y https://www.agrupacionsocialistagomera.es/asg-aspira-a-revalidar-su-escano-en-el-senado-para-defender-los-intereses-de-la-gomera/ (07-07-2023). Buscado también, el 24-12-2026, en la Wayback Machine (web de ASG, 13.528 direcciones), en la prensa de La Gomera (gomeranoticias.com, gomeratoday.com, eltambor.es) y en sus redes, hasta donde se ven sin cuenta."
+   }
+  },
+  {
+   "siglas": "A.H.I.",
+   "id": "ahi",
+   "programas": [
+    {
+     "programa": "cc",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Coalición Canaria, «CC firma con otras 10 fuerzas políticas el manifiesto “Un objetivo común, la defensa de Canarias”», 26-6-2023 (https://coalicioncanaria.org/cc-firma-con-otras-10-fuerzas-politicas-el-manifiesto-un-objetivo-comun-la-defensa-de-canarias/): «Coalición Canaria (CC), Unidos por Gran Canaria, Agrupación Herreña Independiente (AHI), […] trabajarán en sus respectivos espacios de acción política». AHI lo firma (p. 14 del manifiesto)"
+    }
+   ]
+  },
+  {
+   "siglas": "PSOE-SUMAR-EUIB-ARA EIVISSA",
+   "id": "eif",
+   "socios_boe": [
+    "PSOE",
+    "SUMAR",
+    "EUIB",
+    "ARA EIVISSA"
+   ],
+   "programas": [
+    {
+     "programa": "eif",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "MÉS PER MALLORCA-SUMAR",
+   "id": "sumar-mes-mallorca",
+   "socios_boe": [
+    "MÉS PER MALLORCA",
+    "SUMAR"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "MÉS PER MENORCA-SUMAR",
+   "id": "sumar-mes-menorca",
+   "socios_boe": [
+    "MÉS PER MENORCA",
+    "SUMAR"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PACMA",
+   "id": "pacma",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "CUP-PR",
+   "id": "cup-pr",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "FO",
+   "id": "fo",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "NC-bc",
+   "id": "nc-bc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PDeCAT-E-CiU",
+   "id": "pdecat-espai-ciu",
+   "socios_boe": [
+    "PDeCAT",
+    "ESPAI CIU"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "RECORTES CERO",
+   "id": "recortes-cero",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PUM+J",
+   "id": "mundo",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "U.P.L.",
+   "id": "upl",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "EXISTE",
+   "id": "existe",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PCTE",
+   "id": "pcte",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PCTC",
+   "id": "pctc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PCTG",
+   "id": "pctg",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PCTE/ELAK",
+   "id": "pcte-elak",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "GBAI",
+   "id": "gbai",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "SY",
+   "id": "soria",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ADELANTE ANDALUCÍA",
+   "id": "adelante",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ESCAÑOS EN BLANCO",
+   "id": "escanos-en-blanco",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ESCONS EN BLANC",
+   "id": "escons-en-blanc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "JM+",
+   "id": "jaen-merece-mas",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "XAV",
+   "id": "por-avila",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "BQEX",
+   "id": "bloque-extremeno",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "CJ",
+   "id": "caminando-juntos",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ESPAÑA VACIADA",
+   "id": "espana-vaciada",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ASTURIAS EXISTE EV",
+   "id": "asturias-existe-ev",
+   "socios_boe": [
+    "ASTURIAS EXISTE",
+    "ESPAÑA VACIADA"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "EV-PCAS-TC",
+   "id": "ev-pcas-tc",
+   "socios_boe": [
+    "EV",
+    "PCAS-TC"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "FE de las JONS",
+   "id": "fe",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PAR",
+   "id": "par",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PH",
+   "id": "ph",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "XH",
+   "id": "por-huelva",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "VP",
+   "id": "vamos-palencia",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "Zsi",
+   "id": "zamora-si",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "VB",
+   "id": "via-burgalesa",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "POR MI REGIÓN",
+   "id": "por-mi-region",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "AHORA CANARIAS-PCPC",
+   "id": "ahora-canarias-pcpc",
+   "socios_boe": [
+    "AHORA CANARIAS",
+    "PCPC"
+   ],
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PARTIDO AUTÓNOMOS",
+   "id": "autonomos",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "EVB",
+   "id": "evb",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "CpM",
+   "id": "cpm",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "JxG",
+   "id": "juntos-por-granada",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PREPAL",
+   "id": "prepal",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "Somos Cc",
+   "id": "somos-caceres",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ALM",
+   "id": "almerienses",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "F.I.A.",
+   "id": "fia",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "3e",
+   "id": "tercera-edad-en-accion",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "Ud.Ca",
+   "id": "unidad-castellana",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "GITV",
+   "id": "gitv",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "PUEDE",
+   "id": "puede",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "EVR",
+   "id": "entre-veins",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "LB",
+   "id": "libres",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "UNIDOS SI",
+   "id": "unidos-si",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "+RDS+",
+   "id": "rds",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "CCD",
+   "id": "ccd",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "FUERZA CÍVICA",
+   "id": "fuerza-civica",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  },
+  {
+   "siglas": "ASAMBLEA HERREÑA",
+   "id": "asamblea-herrena",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "nota": "No sacó escaño. De esta elección solo se han buscado, de momento, los programas de las candidaturas con escaño: no se sabe si publicó uno.",
+    "fuente": "programas-electorales, reglas.json (corpus) y generales-2023-07/programas-buscados.json"
+   }
+  }
+ ],
+ "programas_sin_texto": [],
+ "publicacion_programas": {
+  "regla": "Para los programas con texto, publicacion sale de tipo_fuente en partidos.json de la exportación: «publicado» si la copia es de la web oficial del partido o de su copia en archive.org (tipo_fuente empieza por «oficial»), «sin-copia-oficial» si es una copia de terceros. Las excepciones, abajo.",
+  "excepciones": [
+   {
+    "programa": "junts",
+    "publicacion": "publicado",
+    "fuente": "La copia de ABC es el mismo fichero (sha256 48e3eedd…) que el que Junts tiene en junts.cat/transparencia-i-compliance («Programa electoral – 23J 2023»): generales-2023-07/programas-buscados.json"
+   }
+  ]
+ },
+ "avisos_programas": [
+  {
+   "programa": "psoe",
+   "aviso": "Copia de archive.org del 9-7-2023 del PDF oficial: la web del PSOE bloquea la descarga.",
+   "fuente": "generales-2023-07/proceso/exportar/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "junts",
+   "aviso": "La copia es la que publicó ABC. Es el mismo fichero que Junts tiene en su web de transparencia.",
+   "fuente": "generales-2023-07/programas-buscados.json"
+  },
+  {
+   "programa": "erc",
+   "aviso": "El PDF se creó el 11-7-2023, pero la copia que hay en la web de ERC se subió en septiembre de 2023, después de la elección.",
+   "fuente": "generales-2023-07/programas-buscados.json"
+  },
+  {
+   "programa": "cc",
+   "aviso": "Es un manifiesto conjunto de Coalición Canaria y otras 10 fuerzas canarias, entre ellas AHI, no un programa solo de CC. No consta otro de CC para estas elecciones.",
+   "fuente": "generales-2023-07/programas-buscados.json"
+  },
+  {
+   "programa": "ecp",
+   "aviso": "Es la segunda versión del programa, del 17-7-2023; la copia es de archive.org del 25-7-2023, dos días después de la elección.",
+   "fuente": "generales-2023-07/proceso/exportar/partidos.json, tipo_fuente; generales-2023-07/programas-buscados.json"
+  },
+  {
+   "programa": "compromis",
+   "aviso": "Programa corto: «12 ministeris, 12 propostes». Copia de archive.org del 29-6-2024 de su web de campaña, que ya no lo da. Hay también versión en castellano; esta es la valenciana.",
+   "fuente": "generales-2023-07/proceso/exportar/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "eif",
+   "aviso": "El PDF está en Google Drive; lo enlazaba la web de la coalición, que ya no responde (visto en su copia de archive.org del 2-3-2024).",
+   "fuente": "generales-2023-07/proceso/exportar/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "mes",
+   "aviso": "El PDF se creó el 12-7-2023, antes de la elección, pero este archivo se subió a la web de Més per Mallorca el 20-10-2023.",
+   "fuente": "generales-2023-07/programas-buscados.json"
+  }
+ ]
+}

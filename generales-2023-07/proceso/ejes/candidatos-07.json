@@ -1,0 +1,1287 @@
+[
+ {
+  "eje": "eje-cannabis-2023",
+  "pregunta": "¿Qué hacer con la regulación del cannabis?",
+  "posiciones": [
+   {
+    "id": "medicinal",
+    "nombre": "Autorizar y regular su uso medicinal",
+    "apoyos": [
+     {
+      "id": "psoe-1168",
+      "cita": "Promoveremos el uso terapéutico del Cánnabis"
+     },
+     {
+      "id": "pnv-0280",
+      "cita": "insistiremos en que se cumpla el mandato de la Cámara de adaptar la normativa vigente"
+     }
+    ]
+   },
+   {
+    "id": "integral",
+    "nombre": "Regularlo íntegramente, también el autoconsumo",
+    "apoyos": [
+     {
+      "id": "sumar-0471",
+      "cita": "despenalizando la producción y el consumo propio y sin ánimo de lucro"
+     },
+     {
+      "id": "ecp-1306",
+      "cita": "despenalitzant la producció i el consum propi i sense ànim de lucre"
+     }
+    ]
+   }
+  ],
+  "n": 118,
+  "palabras": 8289,
+  "candidatos": [
+   {
+    "id": "pp-0156",
+    "partido": "pp",
+    "titular": "Aprobar una nueva Ley General de Sanidad",
+    "marca_actual": [],
+    "texto": "124. **APROBAREMOS UNA NUEVA LEY GENERAL DE SANIDAD** que incorpore las mejores prácticas, elimine regulaciones obsoletas, actualice la gobernanza del SNS y aborde la integración entre los sistemas sanitario y sociosanitario. Esta nueva legislación integrará la necesaria modernización del marco normativo sobre amenazas de salud pública, con el fin de dotar a España de mecanismos garantistas para la toma de medidas de control de las enfermedades transmisibles, siguiendo las recomendaciones de los órganos consultivos y judiciales."
+   },
+   {
+    "id": "pp-0158",
+    "partido": "pp",
+    "titular": "Desarrollar el enfoque «One Health» de salud humana, animal y vegetal",
+    "marca_actual": [],
+    "texto": "126. **DESARROLLAREMOS EL ENFOQUE ‘ONE HEALTH’** con el objetivo de mejorar la preservación integral de la salud humana y la salud animal y vegetal, considerando factores medioambientales y materializando acciones multidisciplinares que favorezcan la inocuidad de los alimentos, el control adecuado de zoonosis y mayores avances frente a la resistencia a los antibióticos."
+   },
+   {
+    "id": "pp-0162",
+    "partido": "pp",
+    "titular": "Crear la Agencia Estatal de Salud Pública y una Ley de Pandemias",
+    "marca_actual": [],
+    "texto": "130. **RETOMAREMOS LA CREACIÓN DE LA AGENCIA ESTATAL DE SALUD PÚBLICA,** garantizando la participación de las Comunidades Autónomas en la gobernanza de la misma y la fijación de sus prioridades. Desplegaremos de forma efectiva la Red Estatal de Vigilancia en Salud Pública y todos los sistemas de vigilancia derivados de la misma, en el marco de una nueva Ley de Pandemias. Priorizaremos en nuestra política sanitaria la coordinación con Europa para la respuesta ante crisis sanitarias."
+   },
+   {
+    "id": "pp-0163",
+    "partido": "pp",
+    "titular": "Crear una reserva estratégica de medicamentos y una Estrategia Nacional de Vacunación",
+    "marca_actual": [],
+    "texto": "131. **IMPULSAREMOS LA CREACIÓN DE UNA RESERVA ESTRATÉGICA DE MEDICAMENTOS** y productos sanitarios y desarrollaremos una Estrategia Nacional de Vacunación para definir y reforzar los mecanismos de coordinación entre administraciones ante una posible nueva necesidad de vacunación masiva, agilizando los tiempos para su evaluación, autorización y fijación de precio."
+   },
+   {
+    "id": "pp-0205",
+    "partido": "pp",
+    "titular": "Plan contra las adicciones en la infancia y la adolescencia",
+    "marca_actual": [],
+    "texto": "170. **APROBAREMOS UN PLAN DE LUCHA CONTRA LAS ADICCIONES EN LA INFANCIA Y LA ADOLESCENCIA.** Trabajaremos en una red de lucha contra las adicciones tecnológicas, la ludopatía, el consumo de alcohol y tabaco, prestando especial atención a la salud mental, promoviendo los hábitos saludables y protegiendo a los menores de contenidos pornográficos o violentos."
+   },
+   {
+    "id": "pp-0206",
+    "partido": "pp",
+    "titular": "Impulsar el plan nacional para reducir la obesidad infantil 2022-2030",
+    "marca_actual": [],
+    "texto": "171. **IMPULSAREMOS EL CUMPLIMIENTO DE LAS ACCIONES** que permitan llevar a la realidad las medidas que se proponen en el Plan Estratégico Nacional para la Reducción de la Obesidad Infantil 2022-2030."
+   },
+   {
+    "id": "pp-0436",
+    "partido": "pp",
+    "titular": "Generalizar la receta deportiva como instrumento de salud pública",
+    "marca_actual": [],
+    "texto": "360. **IMPULSAREMOS LA GENERALIZACIÓN DE LA RECETA DEPORTIVA** para que la actividad física orientada a la salud consolide su papel determinante en la salud pública y sea factor de igualdad entre los españoles."
+   },
+   {
+    "id": "psoe-0305",
+    "partido": "psoe",
+    "titular": "Promover la formación sobre la Dieta Mediterránea a edades tempranas",
+    "marca_actual": [],
+    "texto": "- Promoveremos la formación sobre los beneficios de la Dieta Mediterránea y los productos emblemáticos de nuestro país a edades tempranas."
+   },
+   {
+    "id": "psoe-0570",
+    "partido": "psoe",
+    "titular": "Impulsar la educación para la salud: higiene, alimentación, ejercicio y salud mental",
+    "marca_actual": [],
+    "texto": "- **Educación para la salud en todas sus dimensiones;** hábitos de higiene y alimentación, programas contra el sedentarismo y la obesidad, y por el cuidado de la salud mental son clave para el bienestar del alumnado."
+   },
+   {
+    "id": "psoe-0751",
+    "partido": "psoe",
+    "titular": "Regular los vapeadores y avanzar en los espacios libres de humo",
+    "marca_actual": [],
+    "texto": "- Apostando por una generación libre de humos:\n - Regularemos el uso de los vapeadores y productos dulcificados derivados del tabaco.\n - Evaluaremos de la ley vigente para avanzar para avanzar hacia la promoción de espacios libres de humo en la línea propuesta por la Unión Europea.\n - Continuaremos desincentivando el consumo de tabaco con en todas las herramientas para reducir la adicción."
+   },
+   {
+    "id": "psoe-0754",
+    "partido": "psoe",
+    "titular": "Modernizar los programas de lucha contra las adicciones entre los jóvenes",
+    "marca_actual": [],
+    "texto": "- Modernizaremos los programas de lucha contra las adicciones para hacerlos más efectivos y adaptarlos a los nuevos canales y realidades juveniles."
+   },
+   {
+    "id": "psoe-1023",
+    "partido": "psoe",
+    "titular": "Plan Nacional Anticaídas para prevenir 250.000 caídas de mayores al año",
+    "marca_actual": [],
+    "texto": "- Pondremos en marcha **un Plan Nacional Anticaídas para prevenir las más de 250.000 caídas al año de personas mayores, generalmente en el propio domicilio.** Estas caídas afectan enormemente a la calidad de vida, con graves consecuencias de salud de forma irreversible en muchos casos. Con este plan lograríamos mantener su calidad de vida, al tiempo que se posibilita un ahorro significativo en la atención hospitalaria, en sintonía con lo recogido en el documento de consenso sobre prevención de la fragilidad en la persona mayor del Ministerio de Sanidad en 2022."
+   },
+   {
+    "id": "psoe-1045",
+    "partido": "psoe",
+    "titular": "Desarrollar el Plan Estratégico para la Reducción de la Obesidad Infantil",
+    "marca_actual": [],
+    "texto": "- Desarrollar el Plan Estratégico Nacional para la Reducción de la Obesidad infantil."
+   },
+   {
+    "id": "psoe-1046",
+    "partido": "psoe",
+    "titular": "Expandir el programa «Patios Abiertos» contra la obesidad infantil",
+    "marca_actual": [],
+    "texto": "- Expansión del programa ‘Patios Abiertos-En Plan Bien’ de promoción de estilos de vida saludables para combatir la brecha social en obesidad infantil."
+   },
+   {
+    "id": "psoe-1047",
+    "partido": "psoe",
+    "titular": "Garantizar comedores escolares y un programa de consumo de frutas y hortalizas",
+    "marca_actual": [],
+    "texto": "- Promover una alimentación saludable mediante:\n - Garantizar el acceso de todos los niños, niñas y adolescentes a comedores escolares, para asegurar al menos una comida saludable al día\n - Extender el servicio de comedor escolar a centros de educación infantil y secundaria priorizando los ámbitos territoriales con menor nivel de renta.\n - Desarrollar un programa escolar de consumo de frutas, hortalizas y leche que reduzca las desigualdades en alimentación y potencie los productores locales y los productos de kilómetro cero."
+   },
+   {
+    "id": "psoe-1113",
+    "partido": "psoe",
+    "titular": "Balance de la respuesta a la pandemia y la campaña de vacunación",
+    "marca_actual": [],
+    "texto": "Desde que la OMS declaró la situación de pandemia, desde el gobierno socialista **hemos afrontado la respuesta a la mayor crisis sanitaria en los últimos 100 años** con el objetivo de salvar vidas y proteger la salud de toda la ciudadanía. Hemos desplegado **la mayor campaña de vacunación** de la historia reciente, cumpliendo incluso con antelación a los hitos marcados por la Unión Europea. Este éxito colectivo de país nos ha situado como referente internacional, y nos ha permitido proteger a la población ante la enfermedad, priorizando a las personas más vulnerables, y recuperando la actividad económica y social del país.\n\nLa crisis sanitaria consecuencia del COVID-19 mostró tanto las fortalezas del Sistema Nacional de Salud (SNS) como la necesidad de corregir problemas estructurales que ya existían, herencia de la falta de impulso y voluntad de privatización del Partido Popular, respondiendo a los retos emergentes en salud.\n\nSiempre, pero especialmente durante la pandemia, nuestro personal sanitario ha desempeñado un papel fundamental en el sistema público de salud. Gracias a su profesionalidad y compromiso hemos podido afrontar los desafíos sanitarios. A ellas y ellos, nuestro reconocimiento y nuestra gratitud."
+   },
+   {
+    "id": "psoe-1114",
+    "partido": "psoe",
+    "titular": "Balance: más inversión sanitaria y aprobación de la Estrategia de Salud Pública",
+    "marca_actual": [],
+    "texto": "El sistema sanitario público se había resentido de las decisiones adoptadas por los gobiernos del Partido Popular, como el establecimiento de copagos sanitarios, los recortes y políticas de austeridad, y la **falta de planificación de los recursos** humanos sanitarios.\n\nHemos **aumentado exponencialmente la inversión en la política de Sanidad**, alcanzando en el año 2021 el 7,3% del PIB, un 1,4% más que en el año 2018.\n\nHemos situado el refuerzo del sistema sanitario dentro de las 10 políticas palancas del Plan de Recuperación Transformación y Resiliencia del gobierno de España, referido a la renovación y ampliación de las capacidades del SNS.\n\n**Hemos aprobado la Estrategia de Salud Pública** para estar mejor preparados ante futuras crisis sanitarias, y para dar cumplimiento a lo que en materia de vigilancia estaba previsto en la Ley General de Salud Pública de 2011 (a diferencia del PP, que no desarrolló esta importante norma.) Aprobamos también la Estrategia de Vigilancia en Salud Pública, y de cara a su implementación estamos trabajando en el desarrollo de un nuevo sistema de vigilancia en Salud Pública, más amplio y resiliente, para el que se están destinando 27,4 millones de euros de fondos europeos."
+   },
+   {
+    "id": "psoe-1121",
+    "partido": "psoe",
+    "titular": "Balance: promoción de la salud, estrategia cardiovascular y donación de órganos",
+    "marca_actual": [],
+    "texto": "También a través de fondos europeos, en una apuesta decidida por la promoción de la salud, el Ministerio de Sanidad ha articulado una subvención directa a la FEMP por valor de 18,4 millones de euros a lo largo del período 2021-23, con el propósito de impulsar la transformación de nuestros municipios en espacios saludables (mejora de equipamientos deportivos urbanos, carril bici, rutas de senderismo etc.).\n\nHemos situado la promoción de la salud y la prevención de las enfermedades cardiovasculares entre los objetivos prioritarios del SNS, aprobando la nueva Estrategia de Salud Cardiovascular desde una visión integral de la atención a las personas con enfermedades cardiovasculares.\n\nEl modelo de donación de órganos español sigue siendo un ejemplo y referente mundial. En 2022 se registraron 2.196 donantes de órganos, con lo que España alcanzó una tasa de 46,3 donantes por millón de habitantes, con un crecimiento del 15% con respecto al año anterior. Cifras que nos colocan muy por encima de la actividad registrada en el resto del mundo y de la media de la Unión Europea, situada en los 19,5 donantes por millón de habitantes. La Organización Nacional de Trasplantes lidera hoy los debates mundiales sobre la materia, y representa el altruismo de la ciudadanía española en la comunidad internacional."
+   },
+   {
+    "id": "psoe-1124",
+    "partido": "psoe",
+    "titular": "Crear la Agencia Estatal de Salud Pública",
+    "marca_actual": [],
+    "texto": "- Continuaremos impulsando la creación de la Agencia Estatal de Salud Pública, que concentrará los recursos técnicos y científicos y las capacidades del Estado para identificar, evaluar y monitorear los riesgos para la salud pública."
+   },
+   {
+    "id": "psoe-1125",
+    "partido": "psoe",
+    "titular": "Aprobar un plan estatal de respuesta frente a amenazas para la salud pública",
+    "marca_actual": [],
+    "texto": "- Aprobaremos un Plan Estatal de Preparación y Respuesta frente a amenazas para la salud pública que nos permita estar mejor preparados ante futuras crisis sanitarias. El plan establecerá las capacidades, recursos, mecanismos de coordinación y las acciones de los diferentes niveles, incluyendo a las administraciones implicadas, para una respuesta eficaz, anticipatoria y coordinada."
+   },
+   {
+    "id": "psoe-1131",
+    "partido": "psoe",
+    "titular": "Crear la Red Estatal de Vigilancia en Salud Pública, también para enfermedades no transmisibles",
+    "marca_actual": [],
+    "texto": "- Pondremos en marcha la Red Estatal de Vigilancia en Salud Pública, que ampliará la actual vigilancia de enfermedades infecciosas incorporando la de las enfermedades no transmisibles, como son el cáncer y las enfermedades cardiovasculares, permitiendo un mayor conocimiento de las patologías y priorizando las acciones necesarias para mejorar la salud de la población."
+   },
+   {
+    "id": "psoe-1168",
+    "partido": "psoe",
+    "titular": "Promover el uso terapéutico del cánnabis con atención farmacológica",
+    "marca_actual": [],
+    "texto": "- Promoveremos el uso terapéutico del Cánnabis, desarrollando un sistema de atención farmacológica que permita el acceso terapéutico a cannabinoides a los pacientes con patologías que así lo indiquen."
+   },
+   {
+    "id": "psoe-1169",
+    "partido": "psoe",
+    "titular": "Cofinanciar nutricionistas municipales y promover hábitos saludables con los ayuntamientos",
+    "marca_actual": [],
+    "texto": "- Promoveremos un plan de acción junto a la FEMP y la Red de Ciudades saludables con el objetivo de incorporar desde el municipalismo dos líneas de acción, que permitirán cofinanciar la incorporación de nutricionistas a las plantillas municipales para diseñar planes de acción local en salud, así como la promoción de hábitos saludables."
+   },
+   {
+    "id": "psoe-1170",
+    "partido": "psoe",
+    "titular": "Avanzar en programas de prevención de enfermedades cardiovasculares en el SNS",
+    "marca_actual": [],
+    "texto": "- Avanzaremos en **programas de prevención de enfermedades cardiovasculares para el conjunto del SNS, tanto prevención primaria, como secundaria.**"
+   },
+   {
+    "id": "psoe-1171",
+    "partido": "psoe",
+    "titular": "Crear una red estatal de escuelas saludables para 300.000 niños y adolescentes",
+    "marca_actual": [],
+    "texto": "- Constituiremos la primera red estatal de escuelas saludables, donde continuaremos desarrollando el programa Patios Abiertos-En plan bien para beneficiar a 300.000 niños, niñas y adolescentes desde educación infantil hasta secundaria obligatoria. El objetivo es fomentar estilos de vida saludables yel aumento de la oferta de ocio de calidad en horario no lectivo, priorizando entornos educativos vulnerables."
+   },
+   {
+    "id": "psoe-1172",
+    "partido": "psoe",
+    "titular": "Incluir la educación en salud como contenido transversal del currículo",
+    "marca_actual": [],
+    "texto": "- Promoveremos que la educación en salud forme parte trasversal del currículo educativo."
+   },
+   {
+    "id": "psoe-1173",
+    "partido": "psoe",
+    "titular": "Seguir aplicando el Pacto Social sobre el VIH y el diagnóstico temprano",
+    "marca_actual": [],
+    "texto": "- Hemos hecho nuestro el objetivo 2030 de poner fin a la pandemia del VIH, y lo cierto es que estamos más cerca que nunca de lograrlo. Durante los próximos cuatro años seguiremos implementando el Pacto Social por la no Discriminación y la Igualdad de Trato Asociada al VIH, del mismo modo seguiremos impulsando todas las medidas de diagnóstico temprano para poder llegar a los objetivos 9595-95, porque tenemos la suerte y la responsabilidad de poder crear la primera generación libre de VIH."
+   },
+   {
+    "id": "psoe-1179",
+    "partido": "psoe",
+    "titular": "Regular el uso de vapeadores y productos dulcificados derivados del tabaco",
+    "marca_actual": [],
+    "texto": "- Regularemos el **uso de los vapeadores y productos dulcificados derivados** del tabaco."
+   },
+   {
+    "id": "psoe-1180",
+    "partido": "psoe",
+    "titular": "Evaluar la ley vigente para avanzar en espacios libres de humo",
+    "marca_actual": [],
+    "texto": "- Evaluaremos la ley vigente para avanzar para avanzar hacia la promoción de espacios libres de humo, en la línea propuesta por la Unión Europea Europa."
+   },
+   {
+    "id": "psoe-1181",
+    "partido": "psoe",
+    "titular": "Continuar desincentivando el consumo de tabaco",
+    "marca_actual": [],
+    "texto": "- Continuaremos desincentivando el consumo de tabaco con en todas las herramientas para reducir la adicción."
+   },
+   {
+    "id": "psoe-1182",
+    "partido": "psoe",
+    "titular": "Apostar por una generación libre de humos",
+    "marca_actual": [],
+    "texto": "- Apostaremos por una generación libre de humos."
+   },
+   {
+    "id": "psoe-1183",
+    "partido": "psoe",
+    "titular": "Tramitar una ley que proteja a los menores del alcohol",
+    "marca_actual": [],
+    "texto": "- Tramitaremos un proyecto de ley para proteger a los y las menores de los efectos negativos del alcohol."
+   },
+   {
+    "id": "psoe-1184",
+    "partido": "psoe",
+    "titular": "Acordar la Estrategia Nacional de Adicciones 2025-2032",
+    "marca_actual": [],
+    "texto": "- Acordaremos la Estrategia Nacional de Adicciones 2025-32, tras evaluar la Estrategia 2017-24."
+   },
+   {
+    "id": "psoe-1193",
+    "partido": "psoe",
+    "titular": "Balance: registro de autoprohibidos y publicidad del juego más restringida",
+    "marca_actual": [],
+    "texto": "- En materia de políticas de juego, la interconexión de los registros de auto prohibidos en todo el Estado ha culminado un proceso paralizado desde 2017; se ha regulado de forma mucho más restrictiva la publicidad de juego, reforzando así las campañas, la vigilancia, la inspección y las subvenciones a asociaciones de jugadores en rehabilitación. Y se ha reforzado la lucha contra amaños en apuestas deportivas."
+   },
+   {
+    "id": "psoe-1194",
+    "partido": "psoe",
+    "titular": "Balance: refuerzo de la seguridad alimentaria y la alimentación saludable",
+    "marca_actual": [],
+    "texto": "- En lo referente a las políticas de seguridad alimentaria, un aspecto fundamental de la salud pública, se hace desde la Agencia de Seguridad Alimentaria y Nutrición (AESAN) y hemos seguido reforzando las garantías y la información objetiva a los consumidores y agentes económicos del sector agroalimentario .Y también se ha dado un mayor impulso al fomento de la salud a través de la nutrición mediante el desarrollo de estrategias y actuaciones orientadas a promover una alimentación saludable, la actividad física y la prevención de la obesidad. , preservando en todo momento los elementos fundamentales de la dieta mediterránea y los productos de calidad de nuestro país."
+   },
+   {
+    "id": "psoe-1195",
+    "partido": "psoe",
+    "titular": "Balance: un 21 % más de presupuesto para AESAN y políticas contra la obesidad",
+    "marca_actual": [],
+    "texto": "En línea con la importancia de estos objetivos, el presupuesto de la AESAN se ha incrementado un 21% en esta legislatura, dotando a los centros y laboratorios dependientes de mayores recursos y mejor equipamiento; se ha modernizado los sistemas de recogida de información y datos para el Control Oficial, facilitando con ello también el trabajo en las comunidades autónomas; se han reforzado las políticas públicas de nutrición saludable y sostenible necesarias para hacer frente a las elevadas cifras de obesidad y sobrepeso infantil existentes en España, y que nos sitúan a la cabeza de los países europeos en este grave problema de salud pública; se han intensificado los trabajos de la Estrategia NAOS y del Observatorio de la Obesidad, y se ha puesto en marcha el Estudio de Alimentación, Actividad física, Desarrollo Infantil y Obesidad en España (ALADINO) 2019, con el objeto de recabar datos sobre el impacto de la pandemia en la alimentación y salud de los y las menores."
+   },
+   {
+    "id": "psoe-1196",
+    "partido": "psoe",
+    "titular": "Balance: campañas sobre alimentación saludable en colegios y reciclado de plásticos",
+    "marca_actual": [],
+    "texto": "Hemos reforzado las campañas de formación, información y concienciación destinadas a señalar la importancia de desarrollar una alimentación segura, saludable y sostenible en colegios y centros educativos, así como a concienciar a la ciudadanía sobre la importancia del reciclado de materiales plásticos para su reutilización en el envasado de alimentos, explicando los controles que han de realizarse para garantizar la seguridad de estos materiales."
+   },
+   {
+    "id": "psoe-1199",
+    "partido": "psoe",
+    "titular": "Reforzar la seguridad alimentaria, la dieta mediterránea y el consumo de cercanía",
+    "marca_actual": [],
+    "texto": "- Vamos a seguir **reforzando la seguridad alimentaria y concienciando de la importancia de una alimentación saludable**. En España tenemos la ventaja de contar con una que aporta grandes beneficios, como es la dieta mediterránea. De ahí la importancia de impulsarla, así como de recuperar modelos de producción agroalimentaria y consumo que favorezcan el consumo de cercanía, potenciando las normas de calidad que se autoimponen las Denominaciones de Origen o las Indicaciones Geográficas Protegidas."
+   },
+   {
+    "id": "psoe-1207",
+    "partido": "psoe",
+    "titular": "Mejorar la seguridad alimentaria, el etiquetado nutricional y las dietas saludables",
+    "marca_actual": [],
+    "texto": "- Continuaremos reforzando la seguridad alimentaria sobre la mejor evidencia científica, como aspecto fundamental de la salud pública, para ofrecer garantías e información objetiva a las personas consumidoras y agentes económicos del sector agroalimentario español. Dotaremos de un reforzado impulso a las estrategias de promoción de la salud en el ámbito de la nutrición, la actividad física y la prevención de la obesidad. Promoveremos dietas saludables y sostenibles, especialmente la dieta mediterránea; mejoraremos el etiquetado nutricional de los productos alimenticios, y trabajaremos para recuperar modelos de producción agroalimentaria y consumo que favorezcan el consumo de cercanía."
+   },
+   {
+    "id": "psoe-1208",
+    "partido": "psoe",
+    "titular": "Aumentar el control de la publicidad del juego y proteger a los jugadores",
+    "marca_actual": [],
+    "texto": "- Seguiremos fomentando la responsabilidad y reforzando la seguridad en la oferta y consumo de juegos de azar mediante medidas dirigidas a un mayor control de la publicidad y el refuerzo de los mecanismos de protección de las personas jugadoras, con especial atención a los sectores vulnerables. Continuaremos fortaleciendo los instrumentos de prevención y la cooperación institucional en la lucha contra el fraude, así como la implicación de los operadores de juegos de azar en el desarrollo de acciones de información, prevención, sensibilización y reparación."
+   },
+   {
+    "id": "psoe-1235",
+    "partido": "psoe",
+    "titular": "Abordar el chemsex con formación específica de profesionales",
+    "marca_actual": [],
+    "texto": "- El **chemsex** se ha convertido en un problema de salud pública que abordaremos mediante la **formación específica de profesionales, con el objetivo de mejorar los resultados** de las acciones preventivas y la detección y tratamiento de los usuarios que ya hayan desarrollado problemas de adicción."
+   },
+   {
+    "id": "psoe-1237",
+    "partido": "psoe",
+    "titular": "Objetivo 2030: poner fin a la pandemia del VIH y a su estigma",
+    "marca_actual": [],
+    "texto": "Un objetivo 2030 es lograr poner fin a la pandemia del VIH, así como terminar con el estigma que aún pende sobre el virus y las personas que lo portan, y que supone una barrera crucial que dificulta la detección temprana.\n\nUna sociedad con cero discriminación hacia las personas con VIH sería una sociedad en la que habría cero infecciones nuevas. Desde el gobierno, los y las socialistas hemos derribado muchas barreras históricas que impedían a las personas con VIH acceder al empleo, porque sabemos que indetectable significa intransmisible."
+   },
+   {
+    "id": "psoe-1238",
+    "partido": "psoe",
+    "titular": "Combatir la discriminación asociada al VIH e impulsar el diagnóstico temprano",
+    "marca_actual": [],
+    "texto": "- Durante los próximos cuatro años seguiremos combatiendo la discriminación el **Pacto Social por la no Discriminación y la Igualdad de Trato Asociada al VIH**, del mismo modo seguiremos impulsando todas las medidas de diagnóstico temprano para poder llegar a los **objetivos 95-95-95**."
+   },
+   {
+    "id": "psoe-1556",
+    "partido": "psoe",
+    "titular": "Aprobar una Estrategia de Salud Global para España",
+    "marca_actual": [],
+    "texto": "- Mantendremos **el compromiso con el multilateralismo** para la provisión de bienes públicos globales y la vocación de liderazgo internacional en el ámbito de la salud global. Para ello, aprobaremos una Estrategia de Salud Global para nuestro país desde una perspectiva multidisciplinar y alineada con la estrategia de la UE, para lograr la equidad en salud. Consolidaremos en las contribuciones de España a la salud global señas de identidad como la igualdad de género y la generación y transferencia de conocimiento científico. Continuaremos los compromisos con iniciativas de impacto, como el Fondo Mundial de lucha contra el Sida, la Tuberculosis y la Malaria, o la Alianza Global para la Inmunización GAVI."
+   },
+   {
+    "id": "vox-0115",
+    "partido": "vox",
+    "titular": "Iniciativas presentadas: defensa del producto español, relocalización industrial y rechazo a Nutri-Score",
+    "marca_actual": [],
+    "texto": "PNL relativa a la defensa de la producción agraria española, protegiendo la producción agroalimentaria y hortofrutícola española frente a la competencia desleal y el uso de productos prohibidos en Europa por parte de terceros países (noviembre 2020).\n\nPNL contra las falsificaciones y fraudes en el marcado “CE”. Para la protección del consumidor y usuario, se debe impulsar el control en frontera para la prevención y sanción de las importaciones de falsificaciones y fraudes en el marcado CE (abril 2023).\n\nPNL relativa a impulsar la imagen turística de España incrementando las medidas de promoción turística de España tanto fuera como dentro de la nación (junio 2021).\n\nPNL relativa a detener la implantación en España del sistema de etiquetado nutricional frontal Nutri-Score y defender al sector agroalimentario español (marzo 2021).\n\nPNL relativa a la relocalización de la industria manufacturera en territorio español, creando un marco normativo incentivador en los ámbitos tributario, administrativo, ambiental y laboral que genere la vuelta a España de plantas productivas nacionales (febrero 2021)."
+   },
+   {
+    "id": "vox-0135",
+    "partido": "vox",
+    "titular": "Impulsar una reforma en profundidad de la OMS",
+    "marca_actual": [],
+    "texto": "119. Impulsaremos la reforma en profundidad de la OMS para que sea realmente un mecanismo de coordinación y apoyo científico a los Estados miembros y deje de actuar según las órdenes de la dictadura China, como ha ocurrido en la investigación del origen de la COVID-19."
+   },
+   {
+    "id": "vox-0136",
+    "partido": "vox",
+    "titular": "Oponerse al pasaporte verde y a un tratado de pandemias",
+    "marca_actual": [],
+    "texto": "120. Nos opondremos a la reintroducción del llamado pasaporte verde y a las pretensiones de aprobación de un tratado de pandemias que ponga en manos de organizaciones supranacionales el control de nuestros sistemas sanitarios y la toma de decisiones críticas sobre la libertad, movilidad y acceso a la sanidad de los españoles."
+   },
+   {
+    "id": "vox-0155",
+    "partido": "vox",
+    "titular": "Limitar las casas de apuestas y alejarlas de los centros de enseñanza",
+    "marca_actual": [],
+    "texto": "137. Pondremos límite a la desproporcionada proliferación de las casas de apuestas, regulando la concesión de licencias e impidiendo que estos establecimientos estén cerca de los centros de enseñanza, así como la implantación de otros límites claros que protejan a la sociedad de las graves consecuencias que el juego provoca, impulsando planes de prevención de la ludopatía. Nuestros barrios y pueblos no son casinos."
+   },
+   {
+    "id": "vox-0161",
+    "partido": "vox",
+    "titular": "Promover un estilo de vida saludable para prevenir adicciones",
+    "marca_actual": [],
+    "texto": "143. Promoveremos un estilo de vida saludable, que proporcione a los miembros de las familias las herramientas necesarias para ser libres y no caer en adicciones, cuyas consecuencias para la persona y su familia pueden ser devastadoras."
+   },
+   {
+    "id": "vox-0241",
+    "partido": "vox",
+    "titular": "Lucha contra las mafias, el terrorismo, la corrupción, las bandas y las drogas",
+    "marca_actual": [],
+    "texto": "215. Lucha sin cuartel contra todas las mafias, el terrorismo y la corrupción que amenazan nuestra seguridad y convivencia. Lucha contra la degradación sin permitir la existencia de enclaves de ilegalidad. Lucha contra las pandillas y bandas callejeras, el tráfico de drogas y la pequeña delincuencia."
+   },
+   {
+    "id": "vox-0421",
+    "partido": "vox",
+    "titular": "Promover un estilo de vida saludable y prevenir las adicciones comportamentales",
+    "marca_actual": [],
+    "texto": "374. Promoveremos un estilo de vida saludable frente a la degradación de la salud mental y espiritual de los españoles, que proporcione a los miembros de las familias las herramientas necesarias para ser libres y no caer en adicciones comportamentales que puedan generar una dependencia similar a las de las sustancias químicas, y las mismas repercusiones en el entorno familiar, social y económico."
+   },
+   {
+    "id": "sumar-0057",
+    "partido": "sumar",
+    "titular": "Implantar un impuesto a bebidas azucaradas y ultraprocesados y revisar alcohol y tabaco",
+    "marca_actual": [],
+    "texto": "10. **Desarrollo de un plan de fiscalidad saludable**, para convertir las políticas fiscales en un activo para la salud, actuando de forma preferente en la implantación de un impuesto a las bebidas azucaradas y a los alimentos ultraprocesados no saludables y la revisión de los impuestos actuales al alcohol y el tabaco."
+   },
+   {
+    "id": "sumar-0078",
+    "partido": "sumar",
+    "titular": "Regular por ley la publicidad de alimentos no saludables dirigida al público infantil",
+    "marca_actual": [],
+    "texto": "8. **Aprobación de una ley de regulación de la publicidad de alimentos no saludables dirigidos al público infantil.** Uno de los principales vectores para luchar contra la obesidad infantil es generar un entorno libre de bombardeos publicitarios de comida basura y no saludable. Ante el fracaso de los acuerdos de autorregulación de la industria relativos a los mensajes publicitarios para reducir el sobrepeso y la obesidad infantil, se abordará por ley una regulación que, siguiendo los criterios científicos internacionales de la Organización Mundial de la Salud (OMS), proteja a los menores de edad de la exposición a la publicidad de alimentos no saludables en los canales convencionales (TV, radio, prensa y revistas) y en las nuevas tecnología de la información, es decir, redes sociales, internet o _influencers._ En educación primaria se reforzará la formación sobre nutrición y alimentación saludable."
+   },
+   {
+    "id": "sumar-0079",
+    "partido": "sumar",
+    "titular": "Exigir al menos un 45 % de frutas y verduras en los comedores escolares",
+    "marca_actual": [],
+    "texto": "9. **Aprobación de una normativa estatal para la mejora de la composición y la calidad nutricional de los menús en los comedores escolares.** Una adecuada alimentación en edades tempranas es fundamental para generar hábitos alimentarios saludables, variados y sostenibles. Para ello, se deberá incorporar al menos un 45% de frutas y verduras, y la base de los menús deberá incorporar alimentos de temporada característicos de la dieta mediterránea, como hortalizas, legumbres, cereales, frutas, frutos secos y aceite de oliva. La normativa, además, regulará la oferta en las máquinas de _vending_ y puntos de venta en centros educativos para que sea saludable."
+   },
+   {
+    "id": "sumar-0080",
+    "partido": "sumar",
+    "titular": "Actualizar la Ley del Juego para impedir el acceso de menores de edad",
+    "marca_actual": [],
+    "texto": "10. **Actualización de la Ley de Regulación del Juego de 2011,** con el fin de garantizar que los menores de edad no accedan a productos de juego, que los jóvenes no incurran en prácticas de juego peligrosas y asegurar un mayor control sobre la venta de loterías instantáneas y sobre la verificación de la edad en la venta de productos de lotería."
+   },
+   {
+    "id": "sumar-0081",
+    "partido": "sumar",
+    "titular": "Aprobar una ley sobre cajas botín en videojuegos para proteger a los menores",
+    "marca_actual": [],
+    "texto": "11. **Aprobación de una ley de** **_loot boxes_ o cajas botín.** Recientemente se han incorporado en los videojuegos mecanismos aleatorios de recompensa que ofrecen mejoras, premios o alicientes para las personas jugadoras. Estas recompensas son conocidas como _loot boxes_ o cajas botín. La expansión y normalización de estos mecanismos dentro de los videojuegos requiere un abordaje integral para proteger a la población menor de edad de la posible exposición a dinámicas de apuestas y juegos de azar desde etapas tempranas de la vida."
+   },
+   {
+    "id": "sumar-0214",
+    "partido": "sumar",
+    "titular": "Incluir la alerta por ola de calor en la salud pública",
+    "marca_actual": [],
+    "texto": "- **3.3. Incluir la alerta por ola de calor en el ámbito de la salud pública**, con el consiguiente desarrollo de planes de preparación y respuesta y creación de un sistema de alerta móvil."
+   },
+   {
+    "id": "sumar-0215",
+    "partido": "sumar",
+    "titular": "Adaptar el sistema sanitario y sus protocolos a las olas de calor",
+    "marca_actual": [],
+    "texto": "- **3.4. Reforzaremos nuestro sistema sanitario y los protocolos de actuación para adaptarlos a la prevención de las olas de calor.**"
+   },
+   {
+    "id": "sumar-0315",
+    "partido": "sumar",
+    "titular": "Estrategia nacional contra la mortalidad prematura provocada por la contaminación",
+    "marca_actual": [],
+    "texto": "2. **Estrategia nacional de lucha contra la mortalidad prematura provocada por la contaminación.** Trabajaremos en la reducción drástica de las cifras de enfermedad y mortalidad prematura asociada a la exposición a agentes contaminantes, incluidas aquellas asociadas a la alimentación o a enfermedades ambientales de carácter laboral."
+   },
+   {
+    "id": "sumar-0362",
+    "partido": "sumar",
+    "titular": "Convertir la alimentación saludable en un derecho con políticas públicas",
+    "marca_actual": [],
+    "texto": "Nuestra forma de alimentarnos no solo condiciona nuestra salud individual, sino que también guarda una estrecha relación con la salud pública e incide de forma notable sobre la salud del planeta.\n\nEl tránsito hacia un nuevo modelo alimentario pasa por convertir la alimentación saludable en un derecho, de la mano de unas políticas públicas que garanticen el acceso a ella y promuevan dietas saludables y sostenibles, en las que primen la soberanía alimentaria y la agroecología a través de un modelo de producción y consumo que tenga como base la justicia social y la sostenibilidad ambiental. Dicho modelo permitirá el reequilibrio del poder de negociación entre los diferentes actores, diversificar la especialización productiva y relocalizar en gran medida producción y consumo en favor de una alimentación menos dañina y mejor adaptada al territorio.\n\nPara alcanzar estos objetivos, es necesario dotarse de políticas públicas alimentarias que impliquen responsabilidades a lo largo de toda la cadena de valor. Pero también que permeen en todas las escalas organizativas, para transitar de lo local a lo estatal y permitir el escalamiento de los sistemas alimentarios saludables y sostenibles."
+   },
+   {
+    "id": "sumar-0363",
+    "partido": "sumar",
+    "titular": "La seguridad social alimentaria como acceso universal a alimentos saludables y sostenibles",
+    "marca_actual": [],
+    "texto": "En este sentido, el concepto de seguridad social alimentaria nos resulta muy útil como marco de trabajo. Alude a la universalidad en el acceso a los alimentos saludables y sostenibles para toda la población, garantizando así un derecho básico similar al de la Seguridad Social médica.\n\nInspirada en la iniciativa francesa Securité Sociale d’Alimentation, o en otros ejemplos ya existentes, como el Programa Bolsa de Familia de Brasil, y diversas iniciativas municipales como las desarrolladas en Valencia, Valladolid o Granollers, contribuiría a dar respuesta a los problemas de acceso a una alimentación adecuada que sufren muchas familias y, a su vez, a promover la transición de los sistemas alimentarios actuales hacia la sostenibilidad si se vincula a iniciativas de producción agroecológica y a otras acciones de apoyo alimentario, como los bancos de alimentos.\n\nLos problemas de salud ligados a la mala alimentación constituyen una problemática compleja con múltiples aristas, pero existen algunos factores indiscutiblemente diferenciadores, como la accesibilidad económica y territorial a alimentos más saludables y sostenibles, el grado de información, la disponibilidad de tiempo de dedicación y la capacidad para el cocinado."
+   },
+   {
+    "id": "sumar-0364",
+    "partido": "sumar",
+    "titular": "Poner en marcha una seguridad social alimentaria mediante un proceso participativo",
+    "marca_actual": [],
+    "texto": "La puesta en marcha de una seguridad social alimentaria que garantice el derecho a una alimentación saludable y sostenible para toda la población puede alcanzarse mediante la combinación de medidas de diversa índole, como propuestas legislativas y fiscales, el apoyo económico a familias vulnerables, el fomento de la organización productiva y logística de alimentos sostenibles o la compra pública.\n\nEsta apuesta implicará un proceso participativo, dado que movilizará a un gran elenco de actores, desde la producción hasta el consumo, que estén interesados en la puesta en marcha de estas políticas."
+   },
+   {
+    "id": "sumar-0365",
+    "partido": "sumar",
+    "titular": "Reformar la Ley de Seguridad Alimentaria y fijar criterios para comedores escolares",
+    "marca_actual": [],
+    "texto": "1. **Reforma de la Ley de Seguridad Alimentaria y Nutrición para desarrollar instrumentos y políticas que garanticen el derecho a la alimentación saludable y sostenible, especialmente para la infancia y adolescencia**\n - Actualización de la Estrategia NAOS, para reducir de forma efectiva el «entorno obesogénico», especialmente en el ámbito infantil y juvenil.\n - Impulso y dotación de más competencias y medios al Observatorio de la Nutrición y de Lucha contra la Obesidad.\n - Incorporación de las recomendaciones de la OMS en las políticas sobre la mejora de la calidad nutricional de alimentos y productos.\n - Desarrollar reglamentariamente esta ley en lo relativo a la fijación de unos criterios mínimos de alimentación saludable y sostenible en los comedores escolares, garantizando la presencia en los menús de un mínimo de alimentos de temporada y propios de la dieta mediterránea, de al menos un día vegetariano a la semana para todas y todos, así como una alternativa vegetariana diaria para el alumnado que lo desee (ya sea por razones de salud, éticas, religiosas, etcétera)."
+   },
+   {
+    "id": "sumar-0366",
+    "partido": "sumar",
+    "titular": "Política fiscal que incentive los alimentos saludables y desincentive los no saludables",
+    "marca_actual": [],
+    "texto": "2. **Política fiscal para incentivar el consumo de alimentos saludables y sostenibles y reducir el de alimentos no saludables ni sostenibles**\n - El precio es el principal condicionante en la compra de alimentos para las familias con rentas menores; por eso, introduciremos beneficios fiscales o ayudas económicas a los alimentos saludables y sostenibles (frutas, hortalizas, legumbres, cereales integrales; provenientes de canales cortos, poco procesados, agroecológicos) que favorezcan un aumento de su consumo, especialmente entre la población vulnerable.\n - Complementariamente, y dadas las elevadas tasas de obesidad y sobrepeso infantil que tenemos en España, estableceremos políticas fiscales que desincentiven y reduzcan el consumo de los alimentos no saludables (ultraprocesados, batidos, refrescos…) dirigidos especialmente a la infancia, para lograr un cambio sustancial del modelo alimentario actual y, como consecuencia, mejorar la salud de la población."
+   },
+   {
+    "id": "sumar-0368",
+    "partido": "sumar",
+    "titular": "Crear espacios públicos comunitarios para el derecho a la alimentación saludable",
+    "marca_actual": [],
+    "texto": "4. **Creación de una red de espacios públicos comunitarios para facilitar el derecho a la alimentación saludable y sostenible a escala de barrio o municipal**\n - Uso de equipamientos públicos de proximidad (economatos cooperativos, centros de distribución de alimentos para redes asociativas, entre otros) en los que se pueda disponer de cocina y comedor colectivos y que pudieran vincularse a despensas comunitarias y a redes de distribución alternativa de alimentos agroecológicos.\n - Fomento de políticas municipales dirigidas al desarrollo de huertos urbanos y de mercados municipales, con el fin de que se puedan aprovechar mejor estos espacios.\n - Impulso de mercados de agricultores y de la venta directa de productos, tanto en explotaciones como en puntos de venta específicos.\n - Acciones que favorezcan el encuentro y la colaboración, la búsqueda de soluciones colectivas, la visibilización de las tareas, el intercambio de conocimientos y recursos en torno a prácticas culinarias y la mejora de conocimientos de cocina, nutrición y gestión doméstica para hacer frente a la pobreza energética."
+   },
+   {
+    "id": "sumar-0369",
+    "partido": "sumar",
+    "titular": "Evaluar la inseguridad alimentaria con indicadores del INE y un informe anual",
+    "marca_actual": [],
+    "texto": "5. **Evaluación y monitorización de la inseguridad alimentaria mediante mecanismos para que las estadísticas e indicadores determinen el grado de cumplimiento del derecho a la alimentación saludable y sostenible.**\n - Inclusión de este enfoque en las encuestas del INE a través de indicadores clave como el FIES, entre otros.\n - Desarrollo de un informe periódico anual que genere recomendaciones de mejora para todas las políticas públicas mediante datos adecuados y desagregados en función de territorio (rural/urbano; centro/periferia), renta, edad, género, origen geográfico y cultura, entre otros, como los recogidos actualmente por el Observatorio por el Derecho de la Alimentación.\n - Incorporación del enfoque de la alimentación como derecho en la negociación sobre la aprobación de la futura directiva de la UE sobre sistemas alimentarios sostenibles."
+   },
+   {
+    "id": "sumar-0370",
+    "partido": "sumar",
+    "titular": "Frenar la exposición a contaminantes químicos de origen alimentario",
+    "marca_actual": [],
+    "texto": "6. **Freno a la exposición a contaminantes químicos de origen alimentario**\n - Apoyo a la producción y el consumo de alimentos libres de productos fitosanitarios, medicamentos o residuos químicos en la preparación, procesado y embalajes; favoreciendo la producción agroecológica frente a la convencional y los productos de la ganadería y la acuicultura libres de medicamentos.\n - Refuerzo de los controles de residuos de pesticidas en alimentos y estableciendo un sistema más seguro que no abuse del «uso excepcional».\n - Establecimiento de restricciones en la determinación de los límites máximos de residuos a partir del conocimiento científico generado.\n - Promoción de la reducción del uso del embalaje alimentario innecesario y eliminando los materiales de «un solo uso»."
+   },
+   {
+    "id": "sumar-0371",
+    "partido": "sumar",
+    "titular": "Incorporar asignaturas obligatorias sobre alimentación saludable en primaria y secundaria",
+    "marca_actual": [],
+    "texto": "7. **Educación nutricional para todas las personas con objeto de incidir positivamente en la reducción de enfermedades, el ahorro de recursos sanitarios y el mayor bienestar de la población**\n - Incorporaremos en los contenidos básicos curriculares, tanto de educación primaria y secundaria como en los grados universitarias del ámbito sanitario, asignaturas obligatorias sobre alimentación saludable y sostenible. Se incorporarán en el currículo del resto de carreras y ciclos formativos medios y superiores como asignaturas optativas. Todo ello respetando el ámbito competencial y en coordinación con las comunidades autónomas.\n - Se diseñarán programas específicos de alimentación y nutrición relacionados con la salud y el bienestar para la formación del personal docente."
+   },
+   {
+    "id": "sumar-0372",
+    "partido": "sumar",
+    "titular": "Regular por ley la publicidad de alimentos dirigida al público infantil y juvenil",
+    "marca_actual": [],
+    "texto": "8. **Información y comunicación sobre la calidad y salubridad de los alimentos**\n - Se difundirán recomendaciones alimentarias para promover un patrón dietético saludable y sostenible con el medio ambiente, como las publicadas a nivel estatal por la Agencia Española de Seguridad Alimentaria y Nutrición. Se evitarán los mensajes que puedan llevar a confusión.\n - Garantizaremos el derecho de la infancia a una alimentación saludable. Se regulará por ley la publicidad en las comunicaciones comerciales de alimentos y bebidas dirigida al público infantil y juvenil.\n - Apostaremos por la progresiva retirada de alimentos no saludables en los centros educativos, incluyendo cafeterías y máquinas de _vending,_ así como aquellas situadas en otros espacios de acceso a colectivos vulnerables (hospitales o residencias de mayores, entre otros)."
+   },
+   {
+    "id": "sumar-0373",
+    "partido": "sumar",
+    "titular": "Incluir dietistas-nutricionistas en atención primaria y hospitales públicos",
+    "marca_actual": [],
+    "texto": "9. **Inclusión de dietistas-nutricionistas en los sistemas públicos de salud y formación en alimentación de los profesionales de la salud**\n - Trabajaremos para que toda la población tenga acceso a equipos multidisciplinares formados en alimentación, para la prevención temprana y tratamiento de las diferentes patologías asociadas a la mala alimentación.\n - Siempre que sea posible, se incorporará en todos los equipos de los centros de atención primaria y hospitales públicos a dietistas-nutricionistas para tal fin y se realizarán acciones formativas dirigidas a los profesionales de la salud pública comunitaria y la geriatría, por su potencial incidencia sobre el cambio de hábitos de salud entre la población.\n - Se garantizará la formación en alimentación saludable y sostenible y en todos los componentes del Sistema de Seguridad Alimentaria de estos profesionales en contacto con la ciudadanía."
+   },
+   {
+    "id": "sumar-0374",
+    "partido": "sumar",
+    "titular": "Dedicar al menos el 25 % de la compra pública a alimentos saludables",
+    "marca_actual": [],
+    "texto": "10. **Fomento de la compra pública como motor de la transición alimentaria a través de la adquisición de alimentos saludables y sostenibles destinados a los centros educativos y a otros servicios dependientes de las Administraciones públicas, como centros sanitarios, universitarios, deportivos y residencias de personas mayores**\n - Siempre que sea posible, se dedicará al menos un 25% de la compra pública a alimentos saludables y sostenibles procedentes de producción agroecológica, local y de temporada, con una provisión directa desde redes locales de producción e incluyendo otras propuestas como las del ICLEI (fincas de pequeña escala, reducción de las emisiones de GEI, condiciones de trabajo dignas, productos de comercio justo, bienestar animal, empresas de economía social, entre otros).\n - Se incorporarán criterios mínimos vinculantes relativos a la compra de alimentos saludables y sostenibles en el Plan de Contratación Pública Ecológica 2018-2025, fomentando así la compra pública de productos ecológicos, locales y de temporada.\n - Apoyaremos la planificación, la logística y la distribución de la producción para lograr el éxito de los programas.\n - Se establecerán herramientas para el seguimiento de los contratos públicos que permitan garantizar unos mínimos ambientales y sociales, capacitando al personal técnico y gestor en prácticas que favorezcan la demanda de alimentos sostenibles y saludables, especificando el precio mínimo por menú en los pliegos y, por último, desarrollando herramientas para la definición de menús saludables y sostenibles y para la gestión de los comedores, formando al personal de cocina para ello."
+   },
+   {
+    "id": "sumar-0376",
+    "partido": "sumar",
+    "titular": "Plan estatal por la alimentación sostenible y saludable",
+    "marca_actual": [],
+    "texto": "12. **Transversalización de la perspectiva de sistemas alimentarios sostenibles y saludables en las políticas de la escala estatal a través de un plan estatal por la alimentación sostenible y saludable que permita la armonización de distintas políticas en el marco del futuro reglamento de la Unión Europea sobre sistemas alimentarios sostenibles y la ley de futuro por la agricultura, la ganadería y la alimentación**\n - Trabajaremos para introducir la perspectiva alimentaria saludable y sostenible en el Plan de Contratación Pública Ecológica 2018-2025, el Plan Estratégico de la Política Agraria Común de España 2023-2027, el Fondo Europeo Marítimo, de Pesca y de Acuicultura 2021-2027, la Estrategia de Salud Pública 2022 o el Plan Nacional Integrado de Energía y Clima 2021-2030, entre otros.\n - Impulsaremos el desarrollo de departamentos específicos para la promoción de la alimentación sostenible y saludable, con personal y presupuesto propios, para el desarrollo de políticas alimentarias específicas. Asimismo, se promoverá de manera activa la coordinación entre las distintas Administraciones públicas con competencias en cuestiones alimentarias en la escala estatal."
+   },
+   {
+    "id": "sumar-0377",
+    "partido": "sumar",
+    "titular": "Crear una estructura de gobernanza alimentaria estatal con administraciones y entidades sociales",
+    "marca_actual": [],
+    "texto": "13. **Creación de una estructura de gobernanza multiactor anidada en las distintas escalas administrativas**\n - Estableceremos mecanismos para compartir e implementar acciones y prácticas que se hayan demostrado exitosas a nivel local y regional en todos los ámbitos de la Administración.\n - Crearemos una estructura de gobernanza alimentaria estatal que articule a las distintas administraciones con competencias en alimentación, en diálogo con las entidades sociales implicadas en la promoción de la alimentación sostenible y saludable."
+   },
+   {
+    "id": "sumar-0459",
+    "partido": "sumar",
+    "titular": "Ampliar prestaciones sanitarias y fijar por ley tiempos máximos de espera",
+    "marca_actual": [],
+    "texto": "3. **Más y mejores servicios de salud sin listas de espera.** Proponemos incorporar a los servicios sanitarios públicos nuevas prestaciones, como la salud bucodental, la nutrición, la salud óptica, la audioprótesis, la psicoterapia, la terapia ocupacional y la fisioterapia. Son servicios sanitarios que tienen un gran impacto en la población, pero no están incluidos en la cartera básica de servicios de salud o están presentes de forma insuficiente. Su inclusión y ampliación son una vía básica para reducir las desigualdades en el acceso a la salud.\n Además, aprobaremos una ley de listas de espera que establezca tiempos máximos de espera y garantice un registro homogéneo, transparente y fiable de las listas de espera en todo el país.\n Se impulsará la protección y vigilancia de la salud centrada en el modelo _One Health_ (una sola salud humana, animal y ambiental) y los sistemas de actuación ante emergencias sanitarias y pandemias.\n En la línea de otros países europeos se trabajará en pro de una transformación progresiva de la organización hospitalaria; se avanzará hacia unidades basadas cada vez más en necesidades y tipos de cuidado, optimizando así el trabajo interdisciplinar. De este modo, se pretende pasar de plantas basadas en aparatos y sistemas, a otras basadas en necesidades de cuidados, facilitando el trabajo de los profesionales y mejorando la experiencia de los pacientes."
+   },
+   {
+    "id": "sumar-0465",
+    "partido": "sumar",
+    "titular": "Crear un impuesto a las bebidas azucaradas y los alimentos ultraprocesados",
+    "marca_actual": [],
+    "texto": "9. **Impuestos al servicio de la salud.** Se establecerá un impuesto específico a las bebidas azucaradas y los alimentos ultraprocesados. También se crearán mecanismos para controlar la publicidad de bebidas azucaradas y, en general, de alimentos no saludables. Especialmente se prohibirá la publicidad de estos productos dirigida a un público infantil, así como las promociones como premios, regalos o concursos orientadas a apoyar esa publicidad."
+   },
+   {
+    "id": "sumar-0466",
+    "partido": "sumar",
+    "titular": "Financiar más anticonceptivos y garantizar el aborto en la sanidad pública",
+    "marca_actual": [],
+    "texto": "10. **Salud sexual y reproductiva.** Promoveremos un plan de salud sexual y reproductiva que incremente el abanico de anticonceptivos financiados por el Sistema Nacional de Salud. También se garantizará que en todas las comunidades autónomas se respete el derecho de las mujeres a llevar a cabo las interrupciones voluntarias del embarazo dentro de la red sanitaria pública. Además, se trabajará para mejorar la formación de los profesionales de la salud en la detección precoz de las violencias sexuales y el acompañamiento de sus víctimas.\n Se trazará una estrategia estatal de atención y prevención de los problemas de adicción derivados del _chemsex_, con participación activa en su diseño de los colectivos implicados. Como es deseable en el abordaje de cualquier adicción se planteará la problemática desde la perspectiva de los determinantes sociales de la salud, sin estigmatización ni punitivismo, abordando de forma respetuosa la diversidad sexoafectiva.\n Se propondrán medidas para el fomento de la salud sexual, aprovechando el mapeo de activos en salud en los distintos territorios, reforzando y apoyando la labor que realiza el tercer sector y potenciando alianzas con distintos actores a nivel sanitario, social y educativo. Se implementarán políticas de prevención para evitar nuevas infecciones por VHC, VIH y otras ITS."
+   },
+   {
+    "id": "sumar-0469",
+    "partido": "sumar",
+    "titular": "Incrementar las plazas públicas de tratamiento de adicciones en comunidades terapéuticas",
+    "marca_actual": [],
+    "texto": "13. **Atención a las adicciones.** Incrementaremos las plazas públicas en las comunidades terapéuticas de tratamiento de las drogodependencias y otros trastornos adictivos, y crearemos una específica para infancia y adolescencia **.**"
+   },
+   {
+    "id": "sumar-0471",
+    "partido": "sumar",
+    "titular": "Regular íntegramente el cannabis, las asociaciones de autoconsumo y el uso medicinal",
+    "marca_actual": [],
+    "texto": "15. **Regulación íntegra del cannabis y el modelo de asociaciones cannábicas basadas en el autoconsumo y sin ánimo de lucro**. Se legislará para acabar con el vacío legal existente, despenalizando la producción y el consumo propio y sin ánimo de lucro para no favorecer a las mafias que se enriquecen con el tráfico ilegal, y se fomentará la información sobre los efectos del consumo de drogas para un consumo responsable y libre. Legalizaremos el uso del cannabis con fines medicinales. El cannabis se regulará íntegramente en el nuevo contexto nacional e internacional, desde planteamientos respetuosos con los derechos humanos, la evidencia científica, la realidad social, la salud individual y colectiva y la necesaria protección de las personas en situación de vulnerabilidad."
+   },
+   {
+    "id": "sumar-0569",
+    "partido": "sumar",
+    "titular": "Implantar protocolos sanitarios LGTBI+ y erradicar las «terapias de conversión»",
+    "marca_actual": [],
+    "texto": "6. **Protección del derecho a la salud. Protocolos sanitarios específicos.** Es necesario asegurar en todo el territorio la implantación de protocolos sanitarios específicos dirigidos a cubrir las necesidades del colectivo LGTBI+ y garantizar su atención sociosanitaria, de forma que se evite cualquier forma de violencia y discriminación por razón de género; garantizar el pleno acceso a todas las técnicas de reproducción asistida en el sistema público, así como el acceso a tratamientos completos de atención a la identidad de género. Realizar planes estatales de prevención y tratamiento de las cuestiones de salud que puedan afectar de manera específica al colectivo como el VIH, ITS, chemsex o la salud mental de las personas LGTBI+, considerando la especificidad de un colectivo que se ha visto expuesto a décadas de estigmatización, violencias verbales, físicas, emocionales y a la exclusión social. Se apostará por la formación de los profesionales en atención a la diversidad como factor transversal en el ámbito sanitario. Debemos conseguir la completa erradicación de las mal llamadas «terapias de conversión», tal y como se establece en la Ley 4/2023, así como de los planteamientos pseudoterapéuticos que estigmatizan y clasifican como trastornos o enfermedades la atracción afectivo-sexual no normativa (por ejemplo, la bisexualidad, la asexualidad) y las identidades de género (como las personas trans y no binarias)."
+   },
+   {
+    "id": "sumar-0881",
+    "partido": "sumar",
+    "titular": "Garantizar la salud y el bienestar a través del deporte y su prescripción médica",
+    "marca_actual": [],
+    "texto": "1. **Garantizaremos la salud, la calidad de vida y el bienestar a través del deporte.**\n - El deporte es, y debe ser, sinónimo de salud y de bienestar personal y social. Por ello hay que promover «ecosistemas saludables» que favorezcan el trabajo multidisciplinar y ofrezcan calidad, seguridad y control para las personas practicantes, garantizando la profesionalidad de las personas que trabajen en el sector.\n - Es fundamental realizar campañas en los medios de comunicación públicos y privados, y en redes sociales, de promoción de hábitos de vida sana, combatir el sedentarismo, luchar contra la obesidad infantil y juvenil e impulsar la vida activa. También son importantes las campañas de información y prevención del consumo de fármacos y sustancias de especial peligrosidad, sin prescripción médica ni control sanitario, en gimnasios y centros deportivos, así como en clubes y federaciones deportivas.\n - Asimismo, deberíamos incrementar la incorporación de «espacios de salud» (con equipamientos de ejercitación física) en los entornos deportivos al aire libre en parques y espacios lúdicos, jardines y áreas periurbanas.\n - La prescripción médica de la práctica deportiva y del ejercicio físico saludable en el sistema sanitario podría incorporar a profesionales de las ciencias del deporte en los centros de salud.\n - Garantizaremos que los Centros Deportivos cuenten con programas médicos y servicio de fisioterapia deportiva para que se adapte la práctica deportiva a las posibles patologías, y se mejoren las lesiones o traumatismos de los deportistas, evitando así dolencias que les impidan la práctica del ejercicio físico.\n - Promoveremos cursos de formación y el diseño de protocolos en federaciones, clubes deportivos y en servicios municipales de deporte dirigidos a luchar contra los abusos y la violencia sexual en el deporte, y garanticen la protección de menores.\n - Hay que buscar fórmulas para fijar precios reducidos de los servicios deportivos en gimnasios e instalaciones deportivas para personas mayores y en situación de vulnerabilidad.\n - Garantizar la salud, la calidad de vida y el bienestar es también conservar a través del deporte el medio ambiente que nos rodea.\n - Estableceremos un programa marco de financiación para la receta deportiva o prescripción de ejercicio físico en los centros de salud."
+   },
+   {
+    "id": "erc-0113",
+    "partido": "erc",
+    "titular": "Adoptar un plan de formación sobre adicciones para operadores jurídicos",
+    "marca_actual": [],
+    "texto": "- Adoptar un pla específic de formació als operadors jurídics sobre addiccions i dret penal."
+   },
+   {
+    "id": "erc-0372",
+    "partido": "erc",
+    "titular": "Prohibir publicidad audiovisual que fomente trastornos alimentarios",
+    "marca_actual": [],
+    "texto": "- Realitzar les modificacions normatives i legislatives necessàries per prohibir les comunicacions comercials audiovisuals que fomentin o indueixin a les persones consumidores a tenir hàbits no saludables que puguin incitar o fomentar trastorns alimentaris com l’anorèxia o la bulímia, sent les principals afectades per aquestes les dones i les nenes."
+   },
+   {
+    "id": "erc-0465",
+    "partido": "erc",
+    "titular": "IVA reducido a alimentos para celíacos y penalización de bebidas azucaradas",
+    "marca_actual": [],
+    "texto": "- Fiscalitat saludable: IVA reduït per a tots aquells productes de salut alimentària (celíacs, etc.) i penalitzar els que afectin a la salut (begudes ensucrades, etc.). És important assegurar que qualsevol persona que tingui una malaltia crònica (hereditària o no) no li resulti més car el consum alimentari."
+   },
+   {
+    "id": "erc-0575",
+    "partido": "erc",
+    "titular": "Regular el cáñamo industrial y el cannabis no psicoactivo",
+    "marca_actual": [],
+    "texto": "- Promoure una regulació del cànem amb finalitats industrials i el cànnabis no psicoactiu que protegeixi les persones que són conreadores, comercialitzadores i usuàries. Cal avançar en la regulació integral del cànnabis amb l’objectiu de donar seguretat jurídica a les activitats de producció, comercialització i consum dels productes derivats del cànem industrial, sempre respectant les competències autonòmiques i el principi de subsidiarietat en matèria de protecció de la seguretat ciutadana, sanitat i agricultura."
+   },
+   {
+    "id": "erc-0620",
+    "partido": "erc",
+    "titular": "Subir el impuesto al juego al 30 % y eliminar privilegios fiscales",
+    "marca_actual": [],
+    "texto": "- Augmentar l'impost al joc al 30% i eliminar els privilegis fiscals de Ceuta i Melilla."
+   },
+   {
+    "id": "erc-0791",
+    "partido": "erc",
+    "titular": "Prohibir los ftalatos y el bisfenol A en los envases, especialmente alimentarios",
+    "marca_actual": [],
+    "texto": "- Implantació i control de la implantació de la prohibició d'ús de ftalats i bisfenol A als envasos, especialment alimentaris."
+   },
+   {
+    "id": "erc-0792",
+    "partido": "erc",
+    "titular": "Obligar a indicar las sustancias químicas en el etiquetado de los productos",
+    "marca_actual": [],
+    "texto": "- Obligació a productors i distribuïdors a indicar el contingut de substàncies químiques a l'etiquetatge dels productes, especialment en els productes d'higiene íntima (compreses, tampons, bolquers...) i cosmètica."
+   },
+   {
+    "id": "junts-0719",
+    "partido": "junts",
+    "titular": "Estrategia frente al bioterrorismo con inventario actualizado de medicamentos, equipos y vacunas",
+    "marca_actual": [],
+    "texto": "- En relació amb el bioterrorisme, cal articular una estratègia ambiciosa que incorpori la revisió i l’actualització de l’inventari de medicaments, equips i vacunes disponibles en el marc de la política antiterrorista."
+   },
+   {
+    "id": "junts-0818",
+    "partido": "junts",
+    "titular": "Impulsar un sistema alimentario más sostenible con sustitución por productos «plant based»",
+    "marca_actual": [],
+    "texto": "- Vetllarem per l'impuls dels plans de la UE per tal de fomentar i normalitzar un sistema alimentari més sostenible, que progressivament consolidi la substitució de la dieta per productes plant based."
+   },
+   {
+    "id": "junts-0821",
+    "partido": "junts",
+    "titular": "Mejorar el etiquetado para distinguir los productos veganos de los vegetarianos",
+    "marca_actual": [],
+    "texto": "- Millorar el sistema d'etiquetatge en matèria de consum per tal d'identificar clarament i distingir els productes vegans dels vegetarians."
+   },
+   {
+    "id": "pnv-0280",
+    "partido": "pnv",
+    "titular": "Regular el uso medicinal del cannabis",
+    "marca_actual": [],
+    "texto": "- **Regulación del uso medicinal del cannabis.** Tras liderar esta pasada legislatura la reivindicación para regular el uso terapéutico del cannabis, insistiremos en que se cumpla el mandato de la Cámara de adaptar la normativa vigente para hacer realidad esta demanda social."
+   },
+   {
+    "id": "bng-0296",
+    "partido": "bng",
+    "titular": "Prevenir la ludopatía y restringir los anuncios de las casas de apuestas",
+    "marca_actual": [],
+    "texto": "- Elaboración de plans de prevención e de choque para combater a ludomanía, así como a restrición dos anuncios e das promocións das casas de apostas."
+   },
+   {
+    "id": "ecp-0255",
+    "partido": "ecp",
+    "titular": "Incluir la alerta por ola de calor en salud pública y avisos móviles",
+    "marca_actual": [],
+    "texto": "- Inclourem l’alerta per onada de calor a l’àmbit de la salut pública, amb el consegüent desenvolupament de plans de preparació i resposta i crear un sistema d’alerta mòbil."
+   },
+   {
+    "id": "ecp-0256",
+    "partido": "ecp",
+    "titular": "Reforzar el sistema sanitario para prevenir los efectos de las olas de calor",
+    "marca_actual": [],
+    "texto": "- Reforçarem el nostre sistema sanitari per adaptar-lo a la prevenció de les onades de calor, així com als protocols d’actuació."
+   },
+   {
+    "id": "ecp-0546",
+    "partido": "ecp",
+    "titular": "Regular la publicidad para proteger a la infancia de productos insalubres",
+    "marca_actual": [],
+    "texto": "- Aprofundir en mesures de regulació de la publicitat i de la informació al consumidor per a protegir la infància del consum de productes insalubres, amb excessos de sucres i greixos."
+   },
+   {
+    "id": "ecp-0576",
+    "partido": "ecp",
+    "titular": "Los determinantes de la salud y el enfoque de salud en todas las políticas",
+    "marca_actual": [],
+    "texto": "Sabem que els principals determinants de la salut són econòmics, socials, culturals i ambientals. En el marc dels compromisos europeus de “La salut a totes les polítiques”, les propostes s’articulen en:"
+   },
+   {
+    "id": "ecp-0577",
+    "partido": "ecp",
+    "titular": "Impulsar un plan transversal contra las desigualdades y los determinantes en salud",
+    "marca_actual": [],
+    "texto": "- Impulsarem un pla transversal d’incidència en la salut i de lluita contra les desigualtats i els determinants en salut, desplegant polítiques des d’altres òrgans ministerials vinculats amb factors de salut com el gènere, l’habitatge, l’educació, la cultura, el treball, la mobilitat, el medi ambient, l’esport, el consum, l’alimentació."
+   },
+   {
+    "id": "ecp-0578",
+    "partido": "ecp",
+    "titular": "Reforzar las agencias de salud pública estatales y autonómicas",
+    "marca_actual": [],
+    "texto": "- Reforçarem i impulsarem les agències de salut pública estatals i autonòmiques."
+   },
+   {
+    "id": "ecp-0579",
+    "partido": "ecp",
+    "titular": "Coordinar las competencias en seguridad alimentaria y calidad ambiental",
+    "marca_actual": [],
+    "texto": "- Coordinarem les competències dels diversos departaments implicats en organismes de seguretat alimentària i de qualitat ambiental amb competències, participació i coordinació de les polítiques conjuntament amb els Ministeris i Departaments autonòmics corresponents (indústria, agricultura, energia, transport, etc.)."
+   },
+   {
+    "id": "ecp-0582",
+    "partido": "ecp",
+    "titular": "Impulsar programas de atención primaria sobre los determinantes territoriales de la salud",
+    "marca_actual": [],
+    "texto": "- Impulsarem programes d’atenció primària sobre determinants territorials de la salut, coordinant les accions amb treball social i les agències de salut pública."
+   },
+   {
+    "id": "ecp-0584",
+    "partido": "ecp",
+    "titular": "Impulsar la alimentación saludable en la educación y la vida cotidiana",
+    "marca_actual": [],
+    "texto": "- Impulsarem polítiques d’alimentació saludable en l’àmbit de l’educació i en la vida quotidiana."
+   },
+   {
+    "id": "ecp-0585",
+    "partido": "ecp",
+    "titular": "Reducir el consumo de productos ultraprocesados y bebidas azucaradas",
+    "marca_actual": [],
+    "texto": "- Aplicarem mesures per continuar reduint els consums de productes ultraprocessats i de begudes ensucrades."
+   },
+   {
+    "id": "ecp-0586",
+    "partido": "ecp",
+    "titular": "Revisar la normativa de etiquetado para favorecer un consumo saludable",
+    "marca_actual": [],
+    "texto": "- Revisarem la normativa d’etiquetatge per afavorir un consum saludable."
+   },
+   {
+    "id": "ecp-0602",
+    "partido": "ecp",
+    "titular": "Luchar contra la medicalización excesiva y los consumos tóxicos o que generan dependencias",
+    "marca_actual": [],
+    "texto": "- Lluitarem contra la medicalització excessiva i dels hàbits de consum tòxics o que generen dependències."
+   },
+   {
+    "id": "ecp-0606",
+    "partido": "ecp",
+    "titular": "Regular la actividad de los sanitarios que aplican terapias complementarias",
+    "marca_actual": [],
+    "texto": "- Regularem l’activitat de professionals sanitaris en l’aplicació de teràpies complementàries, per tal de garantir la seguretat de la ciutadania en la línia de la legislació europea."
+   },
+   {
+    "id": "ecp-0613",
+    "partido": "ecp",
+    "titular": "Reforzar la vigilancia epidemiológica y la reserva de productos estratégicos",
+    "marca_actual": [],
+    "texto": "- Reforçar la vigilància epidemiològica i la producció i emmagatzematge de productes estratègics en cas de pandèmies."
+   },
+   {
+    "id": "ecp-0837",
+    "partido": "ecp",
+    "titular": "Campañas de hábitos saludables contra el sedentarismo y los fármacos sin prescripción",
+    "marca_actual": [],
+    "texto": "- Campanyes en els mitjans de comunicació i en les xarxes, també en els clubs i federacions esportives; per la promoció dels hàbits saludables, combatre el sedentarisme i la prevenció del consum de fàrmacs i altres substàncies sense prescripció mèdica ni control sanitari en els centres esportius, gimnasos."
+   },
+   {
+    "id": "ecp-0976",
+    "partido": "ecp",
+    "titular": "Restablecer el Plan Nacional sobre el Sida con recursos económicos y personal suficientes",
+    "marca_actual": [],
+    "texto": "- Restablir el Pla Nacional sobre la Sida amb prou dotació de recursos econòmics i de personal, i reincorporar-ne la secretaria al Ministeri de Sanitat. Les retallades a les polítiques de salut pública en VIH/SIDA des que es va iniciar la crisi econòmica són properes al 90%, i, així, el Pla Nacional sobre la SIDA no afronta aquesta epidèmia, i no desenvolupa mesures efectives per a la prevenció, l’atenció i la lluita contra la discriminació i l’estigma de les persones seropositives. L’augment de casos fan necessari replantejar aquestes polítiques d’austeritat."
+   },
+   {
+    "id": "ecp-0977",
+    "partido": "ecp",
+    "titular": "Elaborar una estrategia integral de prevención e información sobre el VIH y otras ITS",
+    "marca_actual": [],
+    "texto": "- Elaborar una estratègia integral, entre comunitats autònomes, entitats, agents socials i la comunitat científica, de prevenció, sensibilització i informació sobre el VIH i altres infeccions de transmissió sexual (ITS), de promoció de la salut i dels drets sexuals i reproductius, per eliminar l’estigma i les discriminacions."
+   },
+   {
+    "id": "ecp-0978",
+    "partido": "ecp",
+    "titular": "Garantizar asistencia integral a las personas con VIH/sida, sea cual sea su situación administrativa",
+    "marca_actual": [],
+    "texto": "- Garantir el dret de totes les persones amb VIH/SIDA a rebre una assistència integral i un tracte respectuós a la sanitat pública, independentment de la condició laboral o la situació administrativa."
+   },
+   {
+    "id": "ecp-0979",
+    "partido": "ecp",
+    "titular": "Crear campañas contra la discriminación por VIH/sida y la serofobia laboral",
+    "marca_actual": [],
+    "texto": "- Crear campanyes institucionals sobre la discriminació en relació amb el VIH/ SIDA, lluitar contra la serofòbia a l’àmbit laboral i protegir els grups de persones més vulnerables amb suport material i programes psicosocials."
+   },
+   {
+    "id": "ecp-1036",
+    "partido": "ecp",
+    "titular": "Promover hábitos saludables entre jóvenes y perseguir reclamos de prácticas adictivas",
+    "marca_actual": [],
+    "texto": "- Promoure els hàbits saludables i la pràctica esportiva entre la gent jove en tots els àmbits. Acabar amb els efectes reclam, a través de la persecució i la sanció, de pràctiques addictives que perjudiquen els individus i la societat, lligades a la ludopatia, l’abús de substàncies que poden perjudicar la salut, l’abús de les TIC, etc."
+   },
+   {
+    "id": "ecp-1038",
+    "partido": "ecp",
+    "titular": "Penalizar las terapias y productos sin eficacia científica probada y proteger a menores",
+    "marca_actual": [],
+    "texto": "- Penalitzar la pràctica de teràpies i la venda de productes sense provada eficàcia científica sobre la salut, així com l’intrusisme en aquest sector. Alhora, impulsar mesures que garanteixen la salut i la protecció dels i les menors d’edat, independentment de les creences de les seves famílies."
+   },
+   {
+    "id": "ecp-1050",
+    "partido": "ecp",
+    "titular": "Fomentar un ocio alternativo desde el asociacionismo de barrio, no mercantilizado",
+    "marca_actual": [],
+    "texto": "- Fomentar un model d’oci alternatiu on l’activitat s’impulsi des de l’associacionisme dels barris, que no estigui mercantilitzat ni giri entorn de pràctiques insanes (ludopatia, alcoholisme, etc.)"
+   },
+   {
+    "id": "ecp-1306",
+    "partido": "ecp",
+    "titular": "Regular íntegramente el cannabis y despenalizar el autoconsumo sin ánimo de lucro",
+    "marca_actual": [],
+    "texto": "Legislar per acabar amb el buit legal existent, despenalitzant la producció i el consum propi i sense ànim de lucre per no afavorir les màfies que s’enriqueixen amb el tràfic il·legal, i fomentar la informació sobre els efectes del consum de drogues per a un consum responsable i lliure.\n\nRegular íntegrament el cànnabis en el nou context nacional i internacional, des de plantejaments respectuosos amb els drets humans, l’evidència científica, la realitat social, la salut individual i col·lectiva i la necessària protecció dels col·lectius vulnerables."
+   },
+   {
+    "id": "compromis-0082",
+    "partido": "compromis",
+    "titular": "Aumentar las plazas públicas de tratamiento de las drogodependencias y otras adicciones",
+    "marca_actual": [],
+    "texto": "10. Incrementar les places públiques en les comunitats terapèutiques de tractament de les drogodependències i altres trastorns addictius, i en crearem una específica per a infància i adolescència"
+   },
+   {
+    "id": "compromis-0083",
+    "partido": "compromis",
+    "titular": "Promover declaraciones de impacto en salud para proyectos y normativas",
+    "marca_actual": [],
+    "texto": "11. Promoure les Declaracions d'Impacte en Salut per tal que qualsevol projecte, infraestructura o normativa haja d'analitzar prèviament les conseqüències en la salut de les persones"
+   },
+   {
+    "id": "compromis-0084",
+    "partido": "compromis",
+    "titular": "Apoyar a deportistas de élite en la universidad y financiar la receta deportiva",
+    "marca_actual": [],
+    "texto": "12. Promocionar programes per afavorir específicament la preparació d'esportistes d'elit, compatibilitzant-ne l'activitat dins de la Universitat. Establir un programa marc de finançament per a la recepta esportiva o prescripció d'exercici físic als centres de salut."
+   }
+  ]
+ },
+ {
+  "eje": "eje-prostitucion-2023",
+  "pregunta": "¿Qué hacer con la prostitución?",
+  "posiciones": [
+   {
+    "id": "abolir",
+    "nombre": "Abolirla y perseguir a quien se lucra con ella",
+    "apoyos": [
+     {
+      "id": "psoe-0905",
+      "cita": "Aboliremos la prostitución. Desarrollaremos una ley para prohibir el proxenetismo en todas sus formas"
+     },
+     {
+      "id": "bng-0087",
+      "cita": "medidas estratéxicas conducentes á abolición da prostitución"
+     }
+    ]
+   },
+   {
+    "id": "derechos",
+    "nombre": "Dejar de penalizar a quien la ejerce y reconocerle derechos",
+    "apoyos": [
+     {
+      "id": "ecp-1012",
+      "cita": "eliminar totes aquelles lleis i normatives que penalitzen les persones que exerceixen la prostitució"
+     }
+    ]
+   }
+  ],
+  "n": 53,
+  "palabras": 3711,
+  "candidatos": [
+   {
+    "id": "pp-0243",
+    "partido": "pp",
+    "titular": "Ley integral contra la trata con fines de explotación sexual",
+    "marca_actual": [],
+    "texto": "205. **APROBAREMOS UNA LEY ORGÁNICA INTEGRAL DE LUCHA CONTRA LA TRATA CON FINES DE EXPLOTACIÓN SEXUAL** para que nuestro país sea una referencia en el respeto de los derechos humanos también en este gravísimo problema considerado la esclavitud del siglo XXI. Protegeremos a las mujeres y a las menores victimas con un estatuto de protección integral que permita su recuperación y que puedan retomar el control sobres sus vidas. Perseguiremos a los proxenetas y el beneficio económico extraído de esta actividad por terceras personas y haremos de nuestro país un territorio hostil a la actividad de las mafias que trafican con personas."
+   },
+   {
+    "id": "psoe-0752",
+    "partido": "psoe",
+    "titular": "Abordar la educación afectivo-sexual para alejar a los menores de la pornografía",
+    "marca_actual": [],
+    "texto": "- Nos comprometemos a abordar con urgencia el capítulo de educación afectiva y sexual y su vinculación con el mundo digital y que aleje a nuestra infancia y juventud de la pornografía, el machismo y la violencia o las esferas de pseudo prostitución (sugardaddismo, loverboy, etc..)."
+   },
+   {
+    "id": "psoe-0782",
+    "partido": "psoe",
+    "titular": "Balance de la Ley de Solo sí es sí y de su reforma",
+    "marca_actual": [],
+    "texto": "En 2022, nuestro país dio un gran paso en la lucha contra la violencia sexual con la aprobación de la Ley Orgánica 10/2022 de garantía integral de la libertad sexual, conocida como la Ley de Solo sí es sí, una ley que ofrece una respuesta integral a la violencia sexual contra las mujeres. Esta ley, aumentó los recursos a las mujeres víctimas de violencia sexual y puso en marcha la creación de los centros de crisis y atención 24 horas en todas las CCAA. Sin embargo, esta ley fue insuficiente porque no cumplió con la propuesta del PSOE al dejar fuera el abordaje de la prostitución y la explotación sexual. Por eso, impulsamos una norma para acabar con todas las formas de proxenetismo y dar así respuesta a todas las víctimas de violencia sexual, incluidas las de explotación sexual.\n\nEsta ley provocó dolorosos e indeseados efectos con las condenas por violencia sexual. Por eso llevamos a cabo la reforma conveniente para paliarlos, asumiendo la responsabilidad, e impulsándola desde el grupo parlamentario socialista, porque no actuar no era una opción."
+   },
+   {
+    "id": "psoe-0880",
+    "partido": "psoe",
+    "titular": "Incluir ciberviolencia, prostitución y vientres de alquiler en el delito europeo",
+    "marca_actual": [
+     "abolir"
+    ],
+    "texto": "- Las y los socialistas europeos hemos impulsado una iniciativa legislativa que pide a la Comisión y al Consejo que se introduzca la \"ciberviolencia” dentro del nuevo delito de “violencia de género” que se está definiendo en el ámbito europeo. Como socialistas, seguiremos trabajando para incluir en este marco la prostitución y los vientres de alquiler."
+   },
+   {
+    "id": "psoe-0903",
+    "partido": "psoe",
+    "titular": "Rechazo a la prostitución, la trata y los vientres de alquiler",
+    "marca_actual": [
+     "abolir"
+    ],
+    "texto": "La prostitución y los vientres de alquiler son el producto de **la intersección más brutal del capitalismo** –donde los ricos compran a los pobres– **y del patriarcado** –donde los hombres compran a las mujeres–. Estas dos industrias se expanden gracias a la agravación de la pobreza, a la explotación de mujeres pobres y con menos recursos.\n\nFrente a los discursos que presentan estos sistemas como innovadores e inocuos, hay que señalar el daño que estas estructuras causan para la vida y para la salud de las mujeres implicadas, y simbólicamente para todas las mujeres, ya que la prostitución se convierte en una auténtica escuela de desigualdad.\n\nEl partido socialista se posiciona claramente. Ni prostitución, ni trata, ni vientres de alquiler. Aspiramos a una sociedad de mujeres y hombres libres, una sociedad justa en la que las mujeres que se compran o se venden, en la que no se comercia con bebés."
+   },
+   {
+    "id": "psoe-0904",
+    "partido": "psoe",
+    "titular": "Declaración abolicionista de la prostitución",
+    "marca_actual": [
+     "abolir"
+    ],
+    "texto": "En el Partido Socialista nos declaramos abolicionistas de la prostitución porque defendemos un modelo social que luche por la desaparición de las causas que obligan a las mujeres a prostituirse, por ser incompatible con el modelo social que proponemos, de igualdad y de respeto a la dignidad de las personas, y de defensa de los derechos humanos de las mujeres.\n\nLos y las socialistas queremos dotar a nuestro país de mecanismos jurídicos y sociales que regulen el abolicionismo, que acaben con la prostitución y articulen una respuesta integral para las mujeres que han sido víctimas de esta esclavitud."
+   },
+   {
+    "id": "psoe-0905",
+    "partido": "psoe",
+    "titular": "Abolir la prostitución y castigar el proxenetismo y la tercería locativa",
+    "marca_actual": [
+     "abolir"
+    ],
+    "texto": "- Aboliremos la prostitución. Desarrollaremos una ley para prohibir el proxenetismo en todas sus formas, que incluya el castigo de la tercería locativa y la sanción a los proxenetas."
+   },
+   {
+    "id": "psoe-0906",
+    "partido": "psoe",
+    "titular": "Marco legal integral de salida para víctimas de trata y prostitución",
+    "marca_actual": [],
+    "texto": "- Estableceremos un marco legal integral que aborde políticas públicas para articular una salida a las víctimas de trata y en contextos de prostitución. Se reforzarán los servicios y programas de protección social y recuperación integral de las personas que han sido explotadas, con atención específica a menores."
+   },
+   {
+    "id": "psoe-0907",
+    "partido": "psoe",
+    "titular": "Asistencia sanitaria, jurídica, social y laboral a las víctimas de prostitución",
+    "marca_actual": [],
+    "texto": "- La asistencia profesional de las víctimas en los ámbitos sanitario, jurídico, social y laboral, potenciando el acompañamiento psicológico. Asimismo, impulsaremos mecanismos de coordinación efectivos con las ONG en la defensa de las personas prostituidas."
+   },
+   {
+    "id": "psoe-0908",
+    "partido": "psoe",
+    "titular": "Regular el estatuto de víctima de prostitución",
+    "marca_actual": [],
+    "texto": "- La regulación del estatuto de víctima de prostitución de manera que permita atender a los y las menores de edad de manera específica y el establecimiento de protocolos tanto de prevención como de intervención que tengan en cuenta las situaciones de especial vulnerabilidad y discriminación como las víctimas con discapacidad."
+   },
+   {
+    "id": "psoe-0909",
+    "partido": "psoe",
+    "titular": "Aprobar la ley integral contra la trata con fines de explotación sexual",
+    "marca_actual": [],
+    "texto": "- Continuaremos los trabajos para aprobar la ley integral contra la trata de seres humanos con fines de explotación sexual."
+   },
+   {
+    "id": "psoe-0910",
+    "partido": "psoe",
+    "titular": "Apoyar la reforma de la Directiva europea sobre trata de personas",
+    "marca_actual": [],
+    "texto": "- Nos comprometemos a apoyar la Reforma de la Directiva Europea sobre Trata de Personas, donde se plantea la necesidad de reforzar las capacidades de las autoridades policiales y judiciales nacionales; abordar la \"digitalización\" de la trata; introducir medidas más disuasorias contra las personas jurídicas y prestar asistencia y apoyo a las víctimas de forma más coherente; se considera que los Estados Miembros deben avanzar en la protección de las víctimas en los procedimientos penales; la asistencia a las víctimas, incluidos los grupos vulnerables; y las disposiciones relativas a la indemnización."
+   },
+   {
+    "id": "psoe-1380",
+    "partido": "psoe",
+    "titular": "Dar una respuesta ordenada a la migración irregular desde la seguridad humana",
+    "marca_actual": [],
+    "texto": "Las y los socialistas somos firmes defensores del concepto de “seguridad humana”, aquella que garantiza la libertad y los derechos sin perder de vista las condiciones materiales que son causa de la inseguridad. Por ello, confiamos en una sociedad solidaria capaz de luchar contra la lacra de la trata de personas de forma que, sin caer en el populismo o en propuestas simplistas que sólo ponen en mayor riesgo las vidas de los más vulnerables, puedan dar una repuesta ordenada, al fenómeno de la **migración irregular**. Para ello:"
+   },
+   {
+    "id": "psoe-1477",
+    "partido": "psoe",
+    "titular": "Aprobar una Ley integral contra la Trata y la Explotación de Seres Humanos",
+    "marca_actual": [],
+    "texto": "- Pondremos en marcha una Ley integral contra la Trata y la Explotación de Seres Humanos, para abordar de manera global la lucha contra todas las formas de trata y de explotación, con perspectiva de derechos humanos centrada en las víctimas y abordar nuevas tipificaciones como la esclavitud."
+   },
+   {
+    "id": "psoe-1577",
+    "partido": "psoe",
+    "titular": "Profundizar en la nueva etapa de relaciones bilaterales con Marruecos",
+    "marca_actual": [],
+    "texto": "- Seguiremos profundizando en la nueva etapa en nuestras relaciones bilaterales con Marruecos, en la que hemos firmado una veintena de acuerdos para fortalecer la cooperación en la lucha contra la trata de personas y contra el terrorismo, la cooperación migratoria, o la promoción de las empresas exportadoras y de las empresas españolas en Marruecos."
+   },
+   {
+    "id": "vox-0163",
+    "partido": "vox",
+    "titular": "Iniciativa para proteger a menores tutelados y retornar a los MENA",
+    "marca_actual": [],
+    "texto": "Proposición no de Ley para garantizar la protección y el cuidado de los menores tutelados en los centros de protección de menores de todo el territorio español frente a los abusos y la explotación sexual que puedan haber ocurrido en centros de protección de menores en España y para asegurar el retorno de los MENA a sus países de origen (febrero 2022)."
+   },
+   {
+    "id": "sumar-0547",
+    "partido": "sumar",
+    "titular": "Ampliar el marco normativo a todas las formas de violencia machista",
+    "marca_actual": [],
+    "texto": "8. **Prevención y atención para unas vidas libres de violencias machistas.**\n- **8.1. Abordaje integral de todas las formas de violencia machista y fortalecimiento de las ya reconocidas.** Es necesario ampliar el marco normativo actual para abordar todas las formas de la violencia por razón de género contra las mujeres en línea con el Convenio de Estambul. Se planteará además un abordaje integral. Para ello, se llevará a cabo una evaluación del marco jurídico para combatir violencias machistas y su aplicación, con vistas tanto a reforzar su eficacia como a abordar las formas no reguladas actualmente, con especial atención al seguimiento y el cumplimiento de la Estrategia Estatal contra las Violencias Machistas 2022-2025.\n Se tramitará una ley integral contra la trata de personas que cubra todas y cada una de las distintas formas de trata, con especial atención a las que afectan desproporcionadamente a las mujeres y que constituyen formas de violencia machista. Se buscará también consolidar el Plan de Inserción sociolaboral dirigido a mujeres víctimas de trata y de explotación sexual y a mujeres en situación de prostitución.\n Se garantizará el funcionamiento de los centros de crisis y la calidad de los servicios ofrecidos, de conformidad con la Ley Orgánica 10/2022 de Garantía de la Libertad Sexual. Se creará igualmente un protocolo de actuación a seguir en los hospitales para la custodia de la prueba y la puesta en conocimiento del juzgado de aquellos casos de mujeres que hayan podido ser víctimas de la denominada «sumisión química», especialmente ante la falta de recuerdo de lo sucedido.\n Se elaborará un plan contra la violencia institucional en casos de violencias machistas. Del mismo modo, se hará especial hincapié en la violencia económica, cuando se prive intencionadamente de recursos a la mujer y a los hijos e hijas. Especialmente, el impago de pensiones alimenticias puede considerarse como violencia económica y como tal debería estar tipificada como una modalidad más de violencia de género. Adicionalmente, se dotará de mayores recursos económicos el Fondo de Garantía del Pago de Alimentos, difundiendo su uso entre las posibles beneficiarias para evitar situaciones de pobreza real para niños y niñas."
+   },
+   {
+    "id": "sumar-0562",
+    "partido": "sumar",
+    "titular": "Reforzar la igualdad de género en la UE y reformar sus tratados",
+    "marca_actual": [],
+    "texto": "18. **Trabajar por una Europa feminista.** La Unión Europea es un actor imprescindible para avanzar hacia la igualdad tanto dentro como fuera de la Unión. Contamos con herramientas de indudable valor, pero hay que seguir trabajando para continuar por esa senda y evitar retrocesos ya visibles en algunos Estados miembros, transponiendo de manera ambiciosa las directivas actuales y apoyando las propuestas que serán negociadas próximamente durante la presidencia española, como la lucha contra la violencia contra las mujeres o la prevención y la lucha contra la trata de seres humanos y por la protección de las víctimas.\n Dado que se hace una apuesta decidida por el fortalecimiento de la perspectiva de género en el contexto de la Unión Europea, y considerando el papel del Consejo como colegislador, creemos que, entre las formaciones, ha de figurar una específica sobre igualdad de género.\n Además, entendemos que en ciertas áreas es necesaria una reforma de los tratados así como de la Carta de derechos fundamentales de la UE, con el objetivo de lograr cambios que sean sostenidos en el tiempo, especialmente para abordar todas las formas de violencia en contra de las mujeres, la protección de los derechos sexuales y reproductivos o el desarrollo de la Estrategia Europea de Cuidados.\n Apoyamos también la integración del pilar social europeo dentro de los tratados y el desarrollo de medidas para hacer efectivos los principios 2 y 3 del mismo."
+   },
+   {
+    "id": "sumar-0711",
+    "partido": "sumar",
+    "titular": "Liderar en Europa la lucha contra la violencia machista y la trata",
+    "marca_actual": [],
+    "texto": "- Lideraremos a nivel europeo la lucha contra la violencia machista y la defensa del Convenio de Estambul frente a las fuerzas reaccionarias del continente y reforzaremos los mecanismos para luchar contra la trata de personas."
+   },
+   {
+    "id": "erc-0022",
+    "partido": "erc",
+    "titular": "Abolición de la monarquía y repúblicas en los Países Catalanes",
+    "marca_actual": [],
+    "texto": "En definitiva, Esquerra Republicana apostem per l’abolició de la monarquia i l’establiment de la República, en solidaritat amb totes les repúbliques ibèriques que es vulguin constituir lliurement. I evidentment, per la constitució de repúbliques a Catalunya, al País Valencià i a les Illes Balears, amb la construcció d'uns Països Catalans lliures i independents amb drets per a tothom.\n\nLa monarquia no és només, doncs, el paradigma del règim del 78, sinó que n’és l’essència. El règim del 78 és l’adaptació constitucionalitzada de la monarquia espanyola a un sistema de baixa qualitat democràtica sustentat per una oligarquia hereva del franquisme que ocupa els poders fàctics de l’Estat.\n\nUn Estat que ha demostrat estar disposat a tot, des de les clavegueres, fins la violència policial passant per la repressió activa i persistent contra la dissidència política i en especial l’independentisme.\n\nNo ens cansarem de defensar Catalunya i els Països Catalans davant d’aquest règim del 78 i dels seus privilegis, com no ens cansarem de reivindicar una resolució democràtica del conflicte polític que existeix entre Catalunya i l’Estat espanyol a través de l’exercici del dret a l’autodeterminació, a través de la democràcia, a través de les urnes."
+   },
+   {
+    "id": "erc-0269",
+    "partido": "erc",
+    "titular": "Reforzar el apoyo psicológico a menores, especialmente a víctimas de trata",
+    "marca_actual": [],
+    "texto": "- Reforçar els recursos de suport psicològic a menors amb necessitats, especialment víctimes de tràfic, garantint la seva atenció en tots els casos (encara en aquelles situacions en les quals pugui haver-hi dificultats amb la seva documentació: sense targeta sanitària, sense documentació identificativa, apàtrides…)."
+   },
+   {
+    "id": "erc-0272",
+    "partido": "erc",
+    "titular": "Aprobar una ley integral contra la trata con enfoque de infancia y género",
+    "marca_actual": [],
+    "texto": "- Aprovar la Llei integral contra la Trata, en línia amb els estàndards internacionals en la matèria (CEDAW, Directiva Europea), amb un enfocament transversal de drets de la infància i de gènere."
+   },
+   {
+    "id": "erc-0322",
+    "partido": "erc",
+    "titular": "Aprobar la ley orgánica contra la trata y reforzar la protección a víctimas",
+    "marca_actual": [],
+    "texto": "- Aprovar el Projecte de Llei orgànica contra el tràfic i explotació d'éssers humans, reforçant l'enfocament de prevenció i protecció contra el tràfic, continuant amb l'estreta col·laboració amb la societat civil . Enfortir les polítiques públiques per a combatre el tràfic de persones i l'explotació sexual, particularment en termes de procediments d'identificació de víctimes i simplificació dels procediments d'accés a la justícia, reforçant els recursos de suport a les dones víctimes de tràfic."
+   },
+   {
+    "id": "erc-0329",
+    "partido": "erc",
+    "titular": "Combatir la trata de mujeres migrantes y las desigualdades salariales",
+    "marca_actual": [],
+    "texto": "- Prevenir i combatre el tràfic de dones migrants que es converteixen en víctimes del treball forçós, assegurant també l'aplicació del principi de no devolució per a garantir la protecció contra la violència de gènere. Mantenir i potenciar els esforços per a erradicar les desigualtats salarials, en particular pel que fa a les treballadores temporals i les treballadores migrants i garantir l'accés a la seguretat social de totes les dones, mitjançant l'aplicació efectiva del Reial decret legislatiu 2/2023."
+   },
+   {
+    "id": "erc-0359",
+    "partido": "erc",
+    "titular": "Exigir el cumplimiento del Convenio de Varsovia contra la trata",
+    "marca_actual": [],
+    "texto": "- Exigir el compliment de les obligacions adquirides al 2009 amb la ratificació per part de l’Estat Espanyol del La Convenció del Consell d'Europa sobre la lluita contra el tràfic d'éssers humans de Varsòvia al 2005. Les principals víctimes del tràfic són dones i nenes forçades a l’explotació sexual i és necessari que l’Estat deixi de mirar cap a una altra banda."
+   },
+   {
+    "id": "erc-0360",
+    "partido": "erc",
+    "titular": "Crear un fondo para indemnizar a víctimas de trata y explotación sexual",
+    "marca_actual": [],
+    "texto": "- Crear un fons per a la indemnització de les víctimes de tràfic i explotació sexual com una de les eines clau per a la reparació de les víctimes i assegurar que, en el cas de que els tractants i explotadors no facin front a la indemnització a la qual hagin estat condemnats, les institucions assumeixen la responsabilitat i acompanyin a les víctimes."
+   },
+   {
+    "id": "erc-0361",
+    "partido": "erc",
+    "titular": "Blindar la asistencia jurídica gratuita a víctimas de violencia sexual y trata",
+    "marca_actual": [],
+    "texto": "- Blindar el dret d’assistència jurídica gratuïta a totes les supervivents de violències sexuals, també a les víctimes del tràfic de persones, en especial per a les dones i nenes víctimes d’explotació sexual."
+   },
+   {
+    "id": "erc-0363",
+    "partido": "erc",
+    "titular": "Modificar la extranjería contra la trata y para proteger a trabajadoras del hogar",
+    "marca_actual": [],
+    "texto": "- Modificar les polítiques d’estrangeria estatals per:\n - a) Combatre de forma efectiva la problemàtica de la _trata_ i explotació d’éssers humans.\n - b) Garantir els drets de les dones treballadores de la llar en situació administrativa irregular que treballen fora del mercat laboral regulat i en condicions d’esclavitud."
+   },
+   {
+    "id": "erc-0847",
+    "partido": "erc",
+    "titular": "Reformar los delitos de maltrato animal y suprimir la pena alternativa de multa",
+    "marca_actual": [],
+    "texto": "- Reformar els delictes de maltractament animal per tal de suprimir la pena alternativa de multa, tipificar la zoofília i l’explotació sexual d’animals fins i tot en els casos sense lesions, ampliar l’agreujant de violència vicària contra els animals i privar d'armes a les persones condemnades per aquests delictes."
+   },
+   {
+    "id": "erc-0850",
+    "partido": "erc",
+    "titular": "Abolir las corridas de toros y derogar la ley de la tauromaquia",
+    "marca_actual": [],
+    "texto": "- La tortura no és cultura. Demanarem la derogació de la Llei 18/2013, de 12 de novembre, per a la regulació de la Tauromàquia com a patrimoni cultural. Insistirem en l’abolició de les curses de braus i de tota altra pràctica encara legal, com el tir al colomí, que causi patiment i mort als animals."
+   },
+   {
+    "id": "junts-0611",
+    "partido": "junts",
+    "titular": "Impulsar una estrategia europea sobre menores no acompañados y víctimas de tráfico de personas",
+    "marca_actual": [],
+    "texto": "- Treballar per impulsar polítiques en origen i una estratègia europea per donar resposta al repte dels menors no acompanyats i de les víctimes de les xarxes del tràfic de persones."
+   },
+   {
+    "id": "pnv-0048",
+    "partido": "pnv",
+    "titular": "Ley integral contra la trata de personas y para su protección",
+    "marca_actual": [],
+    "texto": "- **Ley integral contra la trata de personas** y para su protección."
+   },
+   {
+    "id": "pnv-0283",
+    "partido": "pnv",
+    "titular": "Erradicar la violencia y explotación sexual infantil y sus imágenes en Internet",
+    "marca_actual": [],
+    "texto": "- Trabajaremos por la **erradicación de toda violencia y explotación sexual infantil,** y haremos hincapié en la eliminación de toda imagen de abuso de niños y niñas en Internet."
+   },
+   {
+    "id": "pnv-0285",
+    "partido": "pnv",
+    "titular": "Desarrollar una ley integral de trata de seres humanos con perspectiva de género",
+    "marca_actual": [],
+    "texto": "- Exigimos que se desarrolle una **Ley Integral de trata de seres humanos** con perspectiva de género, que contemple esta problemática desde todas sus vertientes. Garantizando que en su regulación se contemple la especial vulnerabilidad de los niños y niñas víctimas de trata y explotación."
+   },
+   {
+    "id": "bng-0086",
+    "partido": "bng",
+    "titular": "Combatir la trata y proteger a las víctimas sin discriminación por nacionalidad",
+    "marca_actual": [],
+    "texto": "- Impulso do **combate á trata e á explotación de seres humanos** a través de medidas integrais e da protección das vítimas cun enfoque de dereitos e sen ningún tipo de discriminación con base á súa nacionalidade."
+   },
+   {
+    "id": "bng-0087",
+    "partido": "bng",
+    "titular": "Avanzar hacia la abolición de la prostitución persiguiendo a proxenetas y prostituidores",
+    "marca_actual": [
+     "abolir"
+    ],
+    "texto": "- Impulsar **medidas estratéxicas conducentes á abolición da prostitución** desde unha perspectiva que puna e persiga o proxeneta e prostituidor, ficando as mulleres prostituídas libres de calquera criminalización, estigmatización ou aproximación moralista. Desde o respecto ao dereito de autodeterminación das mulleres e á súa libre elección e mais desde o dereito á vida sen ningunha forma de violencia nin discriminación, impulsaranse medidas conducentes a:\n - Ofrecer unha rede de cobertura que garanta a liberdade para deixar a prostitución a todas as mulleres que así o queiran cubrindo as súas necesidades persoais básicas (ingresos, aloxamento, emprego, regularización administrativa…)\n - Persecución intensa e efectiva da prostitución forzada, con coordinación eficaz dos distintos organismos, corpos e entidades (policía, garda civil, xulgados, avogacía, inspección de traballo etc).\n - Inclusión no Pacto de Estado do impulso a unha rede pública de centros de media estadía para o desenvolvemento persoal integral das mulleres en situación de prostitución que decidan deixar de exercela."
+   },
+   {
+    "id": "cc-0032",
+    "partido": "cc",
+    "titular": "Mantener las leyes contra la violencia de género y aplicar el Convenio de Estambul",
+    "marca_actual": [],
+    "texto": "27. Nos opondremos a cualquier intento de retroceso o de desmontar las políticas y leyes contra la Violencia de Género. Pero además hemos de producir avances como la aplicación en todo el Estado español del Convenio de Estambul, incluyendo todas las formas de violencia de género en la legislación, en los presupuestos y en los servicios de atención a las víctimas, así como la aplicación de la justicia a la violencia sexual y otras formas de violencia contra las mujeres. Asimismo, exigiremos la aplicación efectiva del Pacto de Estado contra la Violencia de Género desarrollando y aplicando para ello mecanismos de prevención y protección de las mujeres y de sus hijos e hijas hoy existentes, y creando nuevas leyes, servicios y presupuestos. Impulsaremos y apoyaremos medidas legales en contra de la trata de mujeres con fines de explotación sexual y la prostitución."
+   },
+   {
+    "id": "ecp-1003",
+    "partido": "ecp",
+    "titular": "La trata con fin de prostitución forzada como esclavitud y violencia machista",
+    "marca_actual": [],
+    "texto": "La tracta amb finalitat de prostitució forçada és una vulneració dels drets humans, per ser una forma de l’esclavitud i una expressió de violència masclista. Calen polítiques per lluitar-hi des del reconeixement dels drets de les víctimes especialment en atenció integral i la protecció."
+   },
+   {
+    "id": "ecp-1004",
+    "partido": "ecp",
+    "titular": "Aprobar una ley orgánica integral de trata de seres humanos",
+    "marca_actual": [],
+    "texto": "- Aprovar i promulgar una Llei integral de tracta d’éssers humans a l’estat, amb rang de llei orgànica. Que aculli bones pràctiques com el model d’identificació, la realització de coordinació interadministrativa d’intervenció i derivació de casos, de forma àgil i ràpida, entre comunitats autònomes. Assumint que bona part dels recursos han d’anar a les ciutats, garantint que disposin d’una unitat d’atenció integral a les dones."
+   },
+   {
+    "id": "ecp-1005",
+    "partido": "ecp",
+    "titular": "Actualizar la legislación para que la prueba no recaiga solo en la víctima",
+    "marca_actual": [],
+    "texto": "- Actualitzat la legislació per resoldre els actuals problemes greus d’aplicació i de protecció de les víctimes. Serà imprescindible que el testimoni de la víctima pugui anar acompanyat de més elements probatoris i no recaigui de forma desproporcionada i il·legítima sobre ella."
+   },
+   {
+    "id": "ecp-1006",
+    "partido": "ecp",
+    "titular": "Poner fin a las multas municipales como método contra la trata",
+    "marca_actual": [],
+    "texto": "- Posar fi a les polítiques criminalitzadores i basades en multes originades en ordenances municipals. Les multes administratives són un mètode ineficaç en la lluita contra la tracta, que requereix mecanismes més complexos i especialitzats, basats en l’escolta, la proximitat i la protecció de les persones que pateixen."
+   },
+   {
+    "id": "ecp-1007",
+    "partido": "ecp",
+    "titular": "Crear un protocolo integral contra la trata, sin exigir denuncia a las víctimas",
+    "marca_actual": [],
+    "texto": "- Crear un protocol d’abordatge desplegat territorialment que actuï des de la perspectiva integral i, per tant, generi mesures de prevenció, detecció de riscos i de casos de tracta amb finalitats de prostitució forçada, en què les entitats especialitzades tinguin un paper cabdal. L’atorgament de recursos i drets a les víctimes no ha de supeditar-se en cap cas a la denúncia penal."
+   },
+   {
+    "id": "ecp-1008",
+    "partido": "ecp",
+    "titular": "Aumentar los recursos policiales y judiciales contra las redes de tráfico de personas",
+    "marca_actual": [],
+    "texto": "- Millorar i incrementar els recursos humans i financers per a l’actuació policial i judicial contra les xarxes de tràfic de persones. Millorar-ne la formació especialitzada i els protocols i els programes de testimoniatge protegit, d’adopció de mesures cautelars i assistència lletrada."
+   },
+   {
+    "id": "ecp-1010",
+    "partido": "ecp",
+    "titular": "Proteger y dar derechos a las personas que ejercen la prostitución",
+    "marca_actual": [
+     "derechos"
+    ],
+    "texto": "- Protegir les persones que exerceixen la prostitució. Un dels instruments fonamentals per lluitar contra la tracta d’éssers humans amb finalitat de prostitució forçada es protegir i donar drets a les persones que exerceixen la prostitució. Les mesures prohibicionistes contra clients i persones que exerceixen la prostitució acaben penalitzant a aquestes darreres i empitjora les seves condicions de vida, salut i treball, creant un clima d’inseguretat que augmenta la vulnerabilitat, afavoreix la figura del proxeneta i beneficia, per l’assetjament al carrer, a les persones propietàries dels bordells."
+   },
+   {
+    "id": "ecp-1011",
+    "partido": "ecp",
+    "titular": "Asegurar derechos de ciudadanía y servicios públicos a quienes ejercen la prostitución",
+    "marca_actual": [
+     "derechos"
+    ],
+    "texto": "- Cal protegir les persones que exerceixen la prostitució dels abusos i violències de proxenetes, així com de la criminalització institucional. Cal assegurar els seus drets de ciutadania i l’accés no estigmatitzat als serveis públics i a la justícia. I cal un cos normatiu que garanteixi tots els drets."
+   },
+   {
+    "id": "ecp-1012",
+    "partido": "ecp",
+    "titular": "Eliminar las leyes que penalizan a quienes ejercen la prostitución y erradicar proxenetas",
+    "marca_actual": [
+     "derechos"
+    ],
+    "texto": "- En aquest sentit, proposem eliminar totes aquelles lleis i normatives que penalitzen les persones que exerceixen la prostitució. Vetllar pels seus drets socials, laborals i de ciutadania de les persones que exerceixen la prostitució, respectant el seu treball autònom. Obstaculitzar l’existència de negocis del sexe per part de tercers, erradicant les figures de proxenetes."
+   },
+   {
+    "id": "ecp-1013",
+    "partido": "ecp",
+    "titular": "Desplegar una red de atención y reinserción laboral para quienes ejercen la prostitución",
+    "marca_actual": [],
+    "texto": "- Desplegar una xarxa d’atenció integral per a persones que exerceixen la prostitució en tots els territoris. Revisar i assegurar la disponibilitat de programes de reinserció laboral per a les persones que exerceixen o han exercit la prostitució."
+   },
+   {
+    "id": "ecp-1086",
+    "partido": "ecp",
+    "titular": "Reafirmar a las víctimas de trata como sujetos de derechos",
+    "marca_actual": [],
+    "texto": "Reafirmarem el paper central de les víctimes de tracta de persones com a subjectes de drets, i actuarem de forma coordinada amb les autoritats estatals, autonòmiques i locals per protegir i identificar casos en què s’hagi produït.\n\nPer això proposem:"
+   },
+   {
+    "id": "ecp-1087",
+    "partido": "ecp",
+    "titular": "Eliminar la responsabilidad penal de víctimas de trata irregulares que no colaboren",
+    "marca_actual": [],
+    "texto": "- Eliminar la responsabilitat penal de les víctimes de tracta de persones que es troben en situació irregular per no col·laborar amb les autoritats."
+   },
+   {
+    "id": "ecp-1088",
+    "partido": "ecp",
+    "titular": "Formar a juristas, policías e inspectores y crear atención integral a las víctimas",
+    "marca_actual": [],
+    "texto": "- Formar professionals de l’àmbit jurídic implicats en la tramitació de visats i sol·licituds d’asil, membres dels cossos i forces de seguretat de l’Estat i inspectors de treball amb una perspectiva psicosocial, i crear mecanismes d’atenció integral a les víctimes amb un enfocament integrador i transcultural, i mecanismes de protecció efectiva en casos de denúncia i més enllà del judici."
+   },
+   {
+    "id": "ecp-1089",
+    "partido": "ecp",
+    "titular": "Garantizar asilo y permisos temporales de residencia a las víctimas de trata",
+    "marca_actual": [],
+    "texto": "- Garantir el dret a l’asil a les persones que pateixin algun tipus de tracta, així com afavorir la concessió automàtica de permisos de residència temporals per a les víctimes."
+   },
+   {
+    "id": "ecp-1099",
+    "partido": "ecp",
+    "titular": "Elaborar un programa de inserción laboral para extutelados, mujeres migradas y víctimas de trata",
+    "marca_actual": [],
+    "texto": "- Elaborarem un programa específic d’inserció laboral i prelaboral per ajudar a la inserció laboral de joves extutelats, dones migrades i de persones víctimes de tracta d’éssers humans."
+   },
+   {
+    "id": "compromis-0126",
+    "partido": "compromis",
+    "titular": "Aprobar una ley integral contra la trata con fines de explotación sexual y reproductiva",
+    "marca_actual": [],
+    "texto": "6. Llei de lluita integral i multidisciplinar contra el tràfic de dones i xiquetes amb fins d’explotació sexual, així com d’explotació reproductiva que contemple mesures de persecució i prevenció d’aquests delictes."
+   }
+  ]
+ }
+]

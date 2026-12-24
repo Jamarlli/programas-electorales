@@ -1,0 +1,42 @@
+# junts-0625: concordancia con el sujeto múltiple: error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0625
+@t
+El derecho fundamental de la igualdad de mujeres y hombres constituye un valor capital para la democracia y es una necesidad esencial en una sociedad democrática moderna que quiere erradicar el sistema patriarcal androcéntrico y sexista. La violencia machista, violencia que sufren las mujeres por el solo hecho de serlo, es una lacra de nuestra sociedad, es la expresión más extrema de la desigualdad entre mujeres y hombres. Es por ello que la sensibilización, la atención y la prevención de la violencia machista tienen que ser prioritarias. El pacto de estado contra la violencia machista no es suficiente para erradicarla.
+
+El hecho de que las mujeres asuman más cargas de cuidados a lo largo de su vida; tengan trabajos más precarios y menos reconocidos; sean mayoritarias en las jornadas parciales, y cobren menos que los hombres por hacer el mismo trabajo o por trabajos de igual valor son, entre otros, algunos de los factores que explican la feminización de la pobreza. Brecha salarial, techo de cristal, suelo pegajoso son desigualdades que se tienen que erradicar para conseguir una sociedad más justa.
+# junts-0639: concordancia con el sujeto múltiple: error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0639
+@t
+En los últimos años, se ha detectado un aumento del consumo de contenidos de carácter pornográfico por parte de menores. Este hecho se produce por la generalización del consumo de plataformas de distribución de contenidos audiovisuales que facilita el acceso a determinados contenidos.
+
+Asimismo, el desarrollo y la popularización de la inteligencia artificial han fomentado contenidos llamados deep fake porno. Esta nueva modalidad de contenido comporta un doble riesgo: se ofrece contenido irreal al espectador sin previa advertencia y es una manera de violencia hacia las mujeres y chicas.
+
+Por todo ello proponemos:
+# junts-0676: concordancia con el sujeto múltiple: error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0676
+@t
+La Administración de justicia también es percibida como una organización burocrática y extraordinariamente lenta e ineficiente que, en definitiva, no cumple con la finalidad que se le supone, que no es otra que la resolución de conflictos. Es un ámbito en el que en los últimos años ha habido una enorme conflictividad, con huelgas de los diferentes cuerpos funcionariales del personal judicial que han estado motivadas por la falta de inversión del Estado. Finalmente, hay que recordar que la convocatoria anticipada de elecciones ha impedido la aprobación de las leyes de eficiencia en el ámbito de la justicia que se estaban tramitando en las Cortes Generales. Estas leyes, en algunos aspectos, introducían novedades apreciables, pero, en otros, eran regresivas, centralistas, corporativistas y, en definitiva, contrarias al objetivo pretendido de alcanzar la eficiencia en el funcionamiento de la Administración de justicia. En algunos casos, por ejemplo, en la pretensión de suprimir los juzgados de paz, laminaban las competencias estatutarias de la Generalitat de Catalunya.
+
+Es evidente que, en un futuro estado catalán, la independencia, la imparcialidad y la despolitización de la justicia y de sus instituciones serán una prioridad, así como alcanzar una justicia justa y eficiente que esté al servicio de las personas y que tenga el objetivo de resolver los conflictos que se generan en la sociedad. Hasta entonces, hay que velar por las siguientes cuestiones:
+# junts-0684: «previst a les lleis… i a la connivència» coordina dos complementos iguales: «en… y en»; «previsto… a la connivencia» no se entiende en castellano
+@@@ junts-0684
+@t
+- Juzgados de paz. Los juzgados de paz no se tocan. Junts per Catalunya se ha quedado sola en la defensa de los juzgados de paz ante la voluntad del Estado de suprimirlos, tal como estaba previsto en las leyes de eficiencia en el ámbito de la justicia y en la connivencia del actual Gobierno de la Generalitat de Catalunya. En Cataluña, los jueces de paz son un instrumento de justicia de proximidad muy arraigado en el país y han demostrado, a lo largo de la historia, su función de servicio público y su utilidad y eficacia en la resolución de los conflictos. Pero no solo eso, los juzgados de paz son, por encima de todo, órganos que pertenecen al Poder Judicial y a los que les corresponde ejercer funciones judiciales (la llamada justicia de proximidad). La existencia y funciones de los juzgados de paz está recogida en el artículo 108 del Estatuto de Cataluña. Junts per Catalunya velará por preservar esta competencia y extender la justicia de proximidad por todo el territorio catalán.
+# junts-0709: «aplicatius» (programas informáticos) es «aplicaciones»; «aplicativos» es un calco
+@@@ junts-0709
+@t
+- Hay una ley de seguridad ciudadana, la llamada Ley mordaza, que permite que en territorio catalán se disparen balas de goma, que da cobertura al uso fraudulento de aplicaciones como Pegasus o que vulnera derechos fundamentales, como en los casos de las devoluciones de inmigrantes en caliente o la prohibición de determinados derechos de reunión y manifestación. El PSOE se comprometió a derogarla, pero no lo ha hecho. En el futuro inmediato, hay que hacerlo.
+@q
+El PSOE se comprometió a derogarla, pero no lo ha hecho. En el futuro inmediato, hay que hacerlo
+@q
+como en los casos de las devoluciones de inmigrantes en caliente o la prohibición de determinados derechos de reunión y manifestación. El PSOE se comprometió a derogarla, pero no lo ha hecho. En el futuro inmediato, hay que hacerlo
+# junts-0722: concordancia con el sujeto múltiple: error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0722
+@t
+- Los continuados problemas que se han producido en los últimos años con relación al aplazamiento de exámenes para la obtención del carnet de conducir son un ejemplo bien evidente del mal funcionamiento de la Administración territorial del Estado en Cataluña.
+# junts-0781: «la necesidad de que… tiene que abordar» es agramatical en castellano: subjuntivo, con el sentido claro (regla 11)
+@@@ junts-0781
+@t
+A pesar de los avances, la red hidráulica del país presenta todavía fragilidades y necesita mejoras que requieren inversiones. Y hay aspectos de país, como la gestión de la cuenca hidrográfica del Ebro, la innovación jurídica y financiera en los modelos de gestión y concesión de servicios, la demanda de caudales en el Ter o la viabilidad del canal Segarra-Garrigues, que señalan la necesidad de que la Cataluña estado tenga que abordar con visión de largo plazo la cuestión de los recursos hídricos.
+
+Entre las medidas que hay que poner en marcha mientras continuemos formando parte del Estado español, destacamos:

@@ -1,0 +1,553 @@
+[
+ {
+  "id": "upn-pp-0001",
+  "subtema": "inst-constitucion",
+  "otros": [
+   "inst-gobierno-parlamento"
+  ],
+  "titular": "Recuperar el respeto a la Constitución y a las instituciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0002",
+  "subtema": "seg-independencia-judicial",
+  "otros": [],
+  "titular": "Garantizar la separación de poderes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0003",
+  "subtema": "inst-gobierno-parlamento",
+  "otros": [],
+  "titular": "Reforzar el papel de las Cortes Generales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0004",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Tolerancia cero con la corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0005",
+  "subtema": "inst-territorial",
+  "otros": [],
+  "titular": "Navarra seguirá siendo una Comunidad Foral",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0006",
+  "subtema": "inst-territorial",
+  "otros": [
+   "inst-financiacion-autonomica"
+  ],
+  "titular": "Defender el Fuero y el Convenio Económico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0007",
+  "subtema": "inst-territorial",
+  "otros": [
+   "inst-constitucion"
+  ],
+  "titular": "Suprimir la Transitoria Cuarta de la Constitución",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0008",
+  "subtema": "pres-diagnostico",
+  "otros": [
+   "inst-gobierno-parlamento"
+  ],
+  "titular": "Aceptar acuerdos solo con quien respete la democracia y las instituciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0009",
+  "subtema": "seg-terrorismo",
+  "otros": [],
+  "titular": "Memoria, dignidad, justicia y verdad para las víctimas del terrorismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0010",
+  "subtema": "san-modelo",
+  "otros": [],
+  "titular": "Una sanidad pública que vuelva a ser referente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0011",
+  "subtema": "san-listas-espera",
+  "otros": [],
+  "titular": "Menos listas de espera para diagnosticar antes y tratar mejor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0012",
+  "subtema": "san-publica-prevencion",
+  "otros": [],
+  "titular": "Más prevención y mejores resultados en sanidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0013",
+  "subtema": "san-profesionales",
+  "otros": [],
+  "titular": "Más plazas MIR",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0014",
+  "subtema": "fam-dependencia",
+  "otros": [],
+  "titular": "Plazos más cortos en la dependencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0015",
+  "subtema": "fam-pobreza",
+  "otros": [],
+  "titular": "Ayudas sin duplicidades ni abusos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0016",
+  "subtema": "edu-escuela",
+  "otros": [],
+  "titular": "Educación de calidad orientada a mejorar el rendimiento escolar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0017",
+  "subtema": "edu-fp",
+  "otros": [
+   "edu-becas"
+  ],
+  "titular": "FP dual conectada con las empresas y becas garantizadas para quien las necesite",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0018",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Más medios y mejor coordinación entre todas las policías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0019",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Calles seguras en cada barrio y pueblo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0020",
+  "subtema": "imp-modelo",
+  "otros": [],
+  "titular": "Un alivio fiscal para las personas y las empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0021",
+  "subtema": "imp-irpf",
+  "otros": [
+   "trab-pensiones"
+  ],
+  "titular": "Que la inflación no suba los impuestos y pensiones que mantengan su poder adquisitivo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0022",
+  "subtema": "infra-inversion-territorial",
+  "otros": [
+   "agua",
+   "infra-tren"
+  ],
+  "titular": "Calendario y financiación para Canal de Navarra, Yesa, alta velocidad y A-15",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0023",
+  "subtema": "ener-modelo",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Red eléctrica para la industria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0024",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Mejores conexiones aéreas para Navarra",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0025",
+  "subtema": "infra-digital",
+  "otros": [
+   "rural-despoblacion"
+  ],
+  "titular": "Internet y cobertura en todos los pueblos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0026",
+  "subtema": "vivienda-suelo-construccion",
+  "otros": [],
+  "titular": "Más oferta de vivienda para bajar los precios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0027",
+  "subtema": "vivienda-publica",
+  "otros": [
+   "vivienda-suelo-construccion"
+  ],
+  "titular": "Suelo público para vivienda asequible",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0028",
+  "subtema": "vivienda-publica",
+  "otros": [
+   "eco-burocracia"
+  ],
+  "titular": "Menos trámites para desbloquear 20.000 viviendas protegidas en Navarra",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0029",
+  "subtema": "vivienda-okupacion-desahucios",
+  "otros": [],
+  "titular": "Desalojar a los okupas en 48 horas",
+  "ejes": [
+   {
+    "eje": "eje-okupacion",
+    "posicion": "desalojo-rapido"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0030",
+  "subtema": "eco-industria",
+  "otros": [
+   "eco-innovacion"
+  ],
+  "titular": "Reforzar el tejido empresarial, la industria y los servicios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0031",
+  "subtema": "trab-salarios",
+  "otros": [
+   "trab-sindicatos"
+  ],
+  "titular": "Salarios dignos y respeto a la concertación social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0032",
+  "subtema": "inm-regularizacion",
+  "otros": [
+   "trab-empleo"
+  ],
+  "titular": "Contratación en origen y títulos homologados en 6 meses",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0033",
+  "subtema": "eco-autonomos-pymes",
+  "otros": [
+   "imp-iva-indirectos"
+  ],
+  "titular": "Cuota cero dos años y sin IVA hasta 85.000 euros para autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0034",
+  "subtema": "inm-regularizacion",
+  "otros": [
+   "inm-integracion"
+  ],
+  "titular": "Inmigración legal, ordenada, con derechos y obligaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0035",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Una PAC para agricultores y ganaderos profesionales, con relevo generacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "upn-pp-0036",
+  "subtema": "rural-despoblacion",
+  "otros": [],
+  "titular": "Servicios y actividad económica en todos los pueblos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0001",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación: defender la identidad, los derechos y el territorio de la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0002",
+  "subtema": "inst-territorial",
+  "otros": [
+   "infra-inversion-territorial"
+  ],
+  "titular": "Compensar los sobrecostes de la doble insularidad de El Hierro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0003",
+  "subtema": "naturaleza",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Decidir el futuro de la isla con los herreños y proteger su territorio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0004",
+  "subtema": "naturaleza",
+  "otros": [
+   "rural-agro"
+  ],
+  "titular": "Dar a El Hierro participación en la gestión del Mar de las Calmas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0005",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Proteger la agricultura, la ganadería y la pesca artesanal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0006",
+  "subtema": "rural-despoblacion",
+  "otros": [],
+  "titular": "Mantener servicios, patrimonio y condiciones de vida en los pueblos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0007",
+  "subtema": "inm-fronteras",
+  "otros": [
+   "inm-asilo"
+  ],
+  "titular": "Exigir más implicación del Estado y de Europa en la inmigración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0008",
+  "subtema": "inst-gobierno-parlamento",
+  "otros": [
+   "pres-diagnostico"
+  ],
+  "titular": "Mantener una representación propia de El Hierro en Madrid",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0009",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación: medidas concretas para mejorar la vida de los herreños",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0010",
+  "subtema": "imp-irpf",
+  "otros": [
+   "inst-territorial"
+  ],
+  "titular": "Deducción del 60 % en el IRPF para residentes en las islas verdes",
+  "ejes": [
+   {
+    "eje": "eje-irpf",
+    "posicion": "bajar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0011",
+  "subtema": "eco-autonomos-pymes",
+  "otros": [],
+  "titular": "Reducir un 50 % las cuotas de autónomos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0012",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Garantizar por OSP más vuelos con Gran Canaria y La Palma",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0013",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Retirar el AFIS y ampliar la capacidad y los horarios del aeropuerto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0014",
+  "subtema": "inst-administracion",
+  "otros": [
+   "seg-policia"
+  ],
+  "titular": "Tramitar el DNI y el pasaporte sin salir de El Hierro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0015",
+  "subtema": "fam-juventud",
+  "otros": [
+   "trab-empleo"
+  ],
+  "titular": "Favorecer el regreso de los jóvenes formados fuera de la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0016",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "eco-consumo-precios"
+  ],
+  "titular": "Reducir los sobrecostes del transporte de mercancías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0017",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Presentación: proyectos para construir el futuro de la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0018",
+  "subtema": "vivienda-suelo-construccion",
+  "otros": [
+   "vivienda-alquiler",
+   "fam-juventud"
+  ],
+  "titular": "Rehabilitar las viviendas vacías de los pueblos para alquiler residencial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0019",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Mejorar la atención de los servicios del Estado en la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0020",
+  "subtema": "seg-justicia",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Garantizar notaría, Registro de la Propiedad y médico forense en la isla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0021",
+  "subtema": "infra-corredores-puertos",
+  "otros": [],
+  "titular": "Modernizar el puerto de La Estaca",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0022",
+  "subtema": "infra-corredores-puertos",
+  "otros": [
+   "inm-fronteras",
+   "rural-agro"
+  ],
+  "titular": "Recuperar el muelle de La Restinga y reorganizar las instalaciones migratorias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0023",
+  "subtema": "rural-agro",
+  "otros": [],
+  "titular": "Buscar soluciones a las plagas de la piña tropical",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ahi-0024",
+  "subtema": "infra-inversion-territorial",
+  "otros": [
+   "inst-financiacion-autonomica"
+  ],
+  "titular": "Exigir las inversiones del REF, el POSEI y los compromisos del Estado",
+  "ejes": [],
+  "nota": ""
+ }
+]

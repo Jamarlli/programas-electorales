@@ -1,0 +1,742 @@
+@@@ erc-0404
+@t
+El modelo económico y social del Estado español está en crisis desde hace años y la pandemia de la covid-19, así como las consecuencias de la invasión rusa en Ucrania, han agravado todavía más la situación. Millones de personas sufren el paro, la pobreza, la exclusión y la vulneración de sus derechos fundamentales. Esta realidad es insostenible e inaceptable y requiere una transformación estructural urgente que garantice condiciones de vida dignas a medio y largo plazo.
+
+Para conseguir este objetivo, hacen falta cambios profundos que transformen todos los parámetros del sistema productivo, económico y social. Hay que apostar por un modelo basado en la transición ecológica, la innovación tecnológica, la cohesión territorial, la igualdad de género y la justicia social. Hay que impulsar sectores estratégicos como las energías renovables, la economía circular, la agricultura sostenible, la industria 4.0, los servicios públicos de calidad y la economía social y solidaria. Hay que proteger los derechos laborales, el salario mínimo, las pensiones, la sanidad, la educación y la cultura. Hay que garantizar el acceso a la vivienda, a la movilidad, a la participación y a la diversidad.
+@@@ erc-0405
+@t
+Pero esta transformación estructural no puede esperar. La ciudadanía necesita medidas paliativas inmediatas para hacer frente a la pérdida de bienestar social y económico que está sufriendo. Hay que reforzar los mecanismos de protección social. Hay que evitar los desahucios sin garantía habitacional, los cortes de suministros básicos o los recortes en servicios esenciales.
+
+Pero para financiar todas estas políticas hace falta una nueva concepción redistributiva y equitativa en el plano fiscal. Es necesario que quienes más tienen contribuyan más al bien común. Hay que luchar contra el fraude fiscal, la evasión de capitales y los paraísos fiscales. Hay que crear impuestos sobre las grandes fortunas, las transacciones financieras o las emisiones de CO2. Hay que evitar recortes en las políticas públicas y derechos de la ciudadanía que nos llevaría a un escenario de regresión, precarización y empobrecimiento.
+
+La crisis de inflación ha provocado una gran presión sobre los precios de los bienes y servicios, reduciendo de manera drástica la capacidad adquisitiva de las familias. El aumento de los costes de producción, las restricciones en la cadena de suministro global y la contención de la demanda han contribuido a esta situación. Esto ha afectado principalmente a las capas más vulnerables de la población, ya que los precios de los alimentos, la energía y otros productos básicos han aumentado, poniendo una carga adicional sobre las economías domésticas.
+@q
+Hay que crear impuestos sobre las grandes fortunas, las transacciones financieras o las emisiones de CO2.
+@@@ erc-0406
+@t
+Se han agudizado también los problemas preexistentes como el acceso a la vivienda entre los jóvenes. Las dificultades económicas han hecho que muchas personas no puedan afrontar los pagos del alquiler o las hipotecas, aumentando el riesgo de exclusión y el aumento de las tasas de pobreza.
+
+En cuanto a las condiciones laborales, la última reforma laboral impulsada por el Gobierno del Estado no ha provocado, ni de lejos, los efectos de reducción de la precariedad que explicaban sus promotores, sino que ha desembocado en un aumento de la precariedad del mercado de trabajo. La temporalidad y la inseguridad se han convertido en estructurales. La incertidumbre económica y las dificultades de reactivación de ciertos sectores han generado una mayor inestabilidad en el mercado laboral, afectando especialmente a los trabajadores más vulnerables.
+
+La falta de ambición social del gobierno del Estado para proteger a los más vulnerables y enfrentarse a los privilegiados que se aprovechan de esta situación de inestabilidad ha generado que, en lugar de tomar medidas contundentes para garantizar la protección de los más desfavorecidos, el Gobierno español haya apostado por proteger los intereses de las élites extractivas y haya adoptado políticas que agravan todavía más las desigualdades.
+@@@ erc-0407
+@t
+Las medidas adoptadas por el Gobierno español han sido insuficientes para abordar las necesidades básicas de la población, como el acceso a la vivienda, la asistencia sanitaria y la protección social. Esta falta de ambición social del gobierno ha dejado a muchas personas en una situación de precariedad y vulnerabilidad, sin los recursos ni el apoyo necesarios para hacer frente a esta crisis.
+@@@ erc-0408
+@t
+En lugar de buscar una distribución equitativa de la carga fiscal, el gobierno ha establecido un sistema que pesa principalmente sobre las clases medias y trabajadoras, las pymes y los autónomos. Esto significa que los que ya están luchando por sobrevivir en este contexto de crisis económica e incertidumbre tienen que hacer frente a una carga fiscal elevada, mientras que los privilegiados continúan disfrutando de beneficios fiscales y escapatorias legales que les permiten mantener y aumentar sus fortunas.
+
+Esta falta de equidad fiscal es solo una parte del problema. El Gobierno español también ha mostrado una falta de interés en enfrentarse a los privilegiados que se enriquecen a partir de esta situación de inestabilidad. No se han tomado medidas para limitar las ganancias exorbitantes de las grandes empresas y las personas más ricas, ni se han implementado políticas para asegurar que estos privilegiados contribuyan adecuadamente al bienestar de la sociedad.
+
+La fiscalidad de las grandes fortunas, que a través de figuras como las sicavs permite la elusión de buena parte de sus beneficios, convierte al Estado español en uno de los estados europeos con la presión fiscal más baja, a pesar de que los tipos impositivos están a niveles relativamente elevados desde una óptica comparada.
+@@@ erc-0409
+@t
+Las grandes empresas que generan beneficios millonarios pagan menos impuestos que las pymes. Del mismo modo, las rentas del capital y especulativas tributan mucho menos que las rentas del trabajo.
+
+El sistema fiscal continúa gravando con más intensidad el trabajo de la ciudadanía que el capital que tengan. Se bonifican los impuestos de patrimonio y sucesiones, incluso para las grandes fortunas, y se permite la ingeniería fiscal que fomenta la elusión del impuesto de sociedades.
+@@@ erc-0410
+@t
+El Estado aprobó una ley de dependencia en 2006 que tenía que garantizar una mínima cobertura para todas aquellas personas en situación de vulnerabilidad. La realidad de esta ley ha sido que el Estado no ha aportado los recursos que preveía para garantizar su despliegue y ha trasladado toda la responsabilidad a las comunidades autónomas que han sufrido una situación de asfixia financiera especialmente severa durante los últimos años de crisis económica.
+
+Coincidiendo con el décimo aniversario de la ley de dependencia, la mayoría de los grupos parlamentarios en el Congreso de los Diputados firmaron un Pacto por la Dependencia que tenía que servir para impulsar el compromiso de la administración central con el despliegue de la ley. En todos los análisis de evolución del sistema realizados se constata que la insuficiencia de financiación, agravada muy especialmente a partir del Real Decreto-ley 20/2012 aplicado por el gobierno Rajoy, es la principal causa de la desatención en la que se está incurriendo respecto a las personas en situación de dependencia.
+
+La disminución de la financiación a las autonomías desde julio de 2012 hasta diciembre de 2018 ha generado una cifra acumulada de deuda no reconocida de 3.154 millones de euros que han tenido que asumir las comunidades autónomas, entre las cuales Cataluña, el País Valenciano y las Islas Baleares han sido los territorios más castigados.
+@@@ erc-0411
+@t
+A pesar de todo, no se ha previsto ni intuido en ningún proyecto de presupuestos generales del Estado una estrategia para la reversión de los recortes ni para el cumplimiento de los compromisos de financiación 50-50 % entre Estado y comunidades autónomas, unos compromisos que no se han alcanzado en ninguno de los doce ejercicios desde que se aprueba la ley.
+@@@ erc-0412
+@t
+En el Estado español se están recortando derechos sociales para mantener el gasto militar. En primer lugar, porque están destinando recursos a armamento en lugar de destinarlos a sanidad, dependencia, educación u otros gastos sociales. No en vano, la financiación estatal para garantizar el derecho a la dependencia (que es un derecho) se cifraba en unos 800 millones de euros, que es precisamente la cantidad en la que el Estado incrementa anualmente y de manera estructural, alterando los Presupuestos del Estado, el gasto militar con la excusa de pagar los grandes proyectos armamentísticos.
+
+En segundo lugar, porque el gasto militar, disparado a raíz de los Gobiernos Aznar y la cumbre de la OTAN de junio de 2022, ha contribuido de manera importante con más de 30.000 millones de euros a la generación de la deuda con la que los gobiernos españoles han justificado los recortes sociales y la falta de inversión en políticas sociales. Y finalmente, porque siguen ampliando el gasto militar presupuestado ‒aunque no haya dinero‒ a cuenta de deuda pública, obligando a nuevos recortes en el futuro.
+@@@ erc-0413
+@t
+Los diferentes gobiernos españoles han recurrido leyes aprobadas por el Parlamento de Cataluña, las Corts Valencianes o el Parlamento de las Islas. En el caso de Cataluña, más de cuarenta leyes catalanas han sido recurridas al Tribunal Constitucional desde la aprobación del Estatuto de Autonomía de 2006. Más de la mitad de recursos que el ejecutivo del Estado ha dirigido contra el Parlamento han afectado a políticas sociales y a la recaudación de impuestos de la Generalitat. El bloqueo político de la mayoría conservadora del Congreso sobre el Parlamento ha impedido a Cataluña desarrollar políticas sociales más avanzadas. A pesar de la existencia en Cataluña de grandes consensos respecto a derechos sociales básicos, el Estado ha bloqueado sistemáticamente las iniciativas del Parlamento. Aquellas formaciones políticas que como el PP son minoritarias en Cataluña han impedido que pudiéramos avanzar socialmente. La gran mayoría de leyes tumbadas por el TC se han inspirado en leyes que son vigentes en otros países del centro y el norte de Europa. Una prueba más de que el Estado quiere evitar el cambio y la modernización para mantener los privilegios.
+
+Uno de los casos más graves fue el de la ley de medidas urgentes para afrontar la emergencia en el ámbito de la vivienda y la pobreza energética. Fruto de una ILP impulsada por entidades sociales, fue aprobada el 29 de julio de 2015 por unanimidad, en una jornada que todo el mundo consideró histórica.
+@@@ erc-0414
+@t
+La ley prohibía la ejecución de ningún desahucio sin ofrecer antes un alquiler social, recogía la posibilidad de sancionar a los grandes tenedores de vivienda y establecía la necesidad de garantizar los suministros básicos y de aplicar las ayudas necesarias para evitar cortes de suministro, entre muchos otros puntos. En mayo de 2016 muchos de los artículos que incluía quedaron suspendidos automáticamente por la admisión a trámite del recurso de inconstitucionalidad presentado por el gobierno español.
+
+Esta no era la primera vez que el Parlamento legislaba a favor de estas familias vulnerables. Dos años antes, en diciembre de 2013, se aprobó el Decreto-ley 6/2013 de modificación del código de consumo, parcialmente anulado por el TC en marzo de 2016. Unos meses después de la suspensión de la Ley 24/2015, el Parlamento aprobó la ley de medidas de protección del derecho a la vivienda de las personas en riesgo de exclusión residencial y nuevamente fue suspendida.
+
+Muchas otras leyes aprobadas por el Parlamento en los últimos años también han sido total o parcialmente tumbadas por el TC, como la ley de igualdad entre hombres y mujeres, en la que los artículos anulados hacen referencia a cuestiones como el acoso sexual, la presencia de hombres y mujeres en la negociación colectiva o la perspectiva de género en la prevención de riesgos laborales.
+@@@ erc-0415
+@t
+Casi todos los impuestos creados en los últimos años han estado en la diana del Estado. El euro por receta, el impuesto sobre los depósitos bancarios, a las centrales nucleares, a las operadoras de internet, a los pisos vacíos... Estos impuestos intentaban redistribuir rentas y gravar actividades que generan externalidades negativas. En el caso del impuesto sobre los depósitos bancarios, los magistrados del TC consideraron que era casi idéntico a un impuesto de valor 0 aprobado posteriormente por el gobierno español con el objetivo de dejarlo sin efecto por incompatibilidad. Estas impugnaciones no son solo un ataque a la soberanía de Cataluña y a las posibilidades de desarrollar su autogobierno, sino que hay una clara voluntad de protección de los poderes fácticos del régimen del 78, que en el caso del impuesto sobre los depósitos bancarios, es la banca.
+@@@ erc-0416
+@t
+La República Catalana debe nacer con el propósito de convertirse en una sociedad inclusiva y cohesionada que garantice los mismos derechos y oportunidades a toda la ciudadanía.
+
+Una República de bienestar que redistribuya la riqueza para dar una vida digna a todo el mundo, que luche contra las desigualdades para dar a todo el mundo las mismas oportunidades y que garantice los derechos sociales de toda la ciudadanía, con especial atención a las personas en situación de vulnerabilidad o en situación de riesgo de pobreza.
+
+Una República donde, a partir de los valores republicanos, la ciudadanía sea corresponsable del progreso social y avance solidariamente hacia una sociedad más justa e igualitaria. Una República Catalana que pueda convertirse en un referente en la garantía de derechos sociales y la igualdad de oportunidades.
+
+En derechos sociales, los pilares de la República son:
+@@@ erc-0417
+@t
+1. **Los valores republicanos como base de la sociedad** para una ciudadanía crítica, solidaria, comprometida y con vocación transformadora.
+@@@ erc-0418
+@t
+2. **Redistribución de la riqueza y lucha contra las desigualdades** para erradicar la pobreza y garantizar una vida digna a todo el mundo.
+@@@ erc-0419
+@t
+3. **Un envejecimiento activo y saludable** dentro de la comunidad a través de la promoción, protección y participación de las personas mayores en la vida social y comunitaria.
+@@@ erc-0420
+@t
+4. **Infancia y adolescencia con reconocimiento de derechos**, protección e igualdad de oportunidades, especialmente aquellos que se encuentran en situaciones de mayor vulnerabilidad, para garantizar su desarrollo y el respeto de sus derechos más básicos, empezando por el de vivir en familia.
+@@@ erc-0421
+@t
+5. **Derecho a vivir con la máxima autonomía personal en el entorno comunitario** de las personas con discapacidades o diversidad funcional a través de un modelo de apoyos y servicios de proximidad para la vida independiente y con la persona en el centro (atención centrada en la persona).
+@@@ erc-0422
+@t
+6. **El valor del trabajo de cuidados como red de apoyo esencial** en todas las etapas de la vida, tanto en el ámbito personal y familiar como en el profesional (mayoritariamente ejercido por mujeres).
+@@@ erc-0423
+@t
+7. **Reorganización de los usos del tiempo** para la mejora del bienestar de las personas y de las familias incentivando la corresponsabilidad entre mujeres y hombres, la conciliación vital y la crianza positiva. Impulso del derecho al tiempo.
+@@@ erc-0424
+@t
+8. **Garantía de no discriminación y lucha contra cualquier forma de violencia** que impida a las personas la libertad de vivir su propio proyecto personal, especialmente la que se ejerce contra las mujeres, los niños, las personas migradas, el colectivo LGTBI y las personas con capacidades diversas.
+@@@ erc-0425
+@t
+- Defender la implementación de una Renta Básica de ámbito europeo que garantice unos mínimos vitales suficientes para garantizar la no exclusión, fomentar la autonomía personal y erradicar la pobreza.
+@@@ erc-0426
+@t
+- Completar el traspaso de la gestión de 0,7 del IRPF a las autonomías, dando cumplimiento a las sentencias del Tribunal Constitucional.
+@q
+Completar el traspaso de la gestión de 0,7 del IRPF a las autonomías
+@@@ erc-0427
+@t
+- Garantizar que el 0,7 % del Impuesto de Sociedades para finalidades sociales se territorialice y se transfiera a las CCAA en virtud de la exclusividad de las competencias en materia social.
+@@@ erc-0428
+@t
+- Hacer efectivo el traspaso de la gestión íntegra del Ingreso Mínimo Vital a favor de Cataluña, el País Valenciano e Islas Baleares, así como el resto de prestaciones no contributivas del Estado realizando, si procede, las modificaciones legislativas oportunas y la formalización de los correspondientes Convenios entre las dos Administraciones. El objetivo es mejorar la eficiencia de cara a las personas de la gestión de estas prestaciones.
+@q
+Hacer efectivo el traspaso de la gestión íntegra del Ingreso Mínimo Vital a favor de Cataluña, el País Valenciano e Islas Baleares, así como el resto de prestaciones no contributivas del Estado
+@q
+Hacer efectivo el traspaso de la gestión íntegra del Ingreso Mínimo Vital a favor de Cataluña, el País Valenciano e Islas Baleares
+@@@ erc-0429
+@t
+- Establecer una prestación universal para la crianza de hijos, para fomentar la natalidad y que las personas puedan tener los hijos que quieran tener.
+@q
+Establecer una prestación universal para la crianza de hijos, para fomentar la natalidad
+@@@ erc-0430
+@t
+- Ampliar el permiso por maternidad hasta los seis meses, para que las madres que lo quieran puedan alargar la lactancia de los bebés y mejorar la salud de los niños y las madres, como recomienda la Organización Mundial de la Salud (OMS).
+@q
+Ampliar el permiso por maternidad hasta los seis meses, para que las madres que lo quieran puedan alargar la lactancia de los bebés
+@@@ erc-0431
+@t
+- Establecer un paquete de reformas en el sector de los cuidados con el objetivo de potenciarlo, profesionalizarlo y sacarlo de la economía sumergida en la dirección adoptada por diferentes países europeos y, concretamente, en Francia con la Ley Borloo. En este sentido hay que abordar las reformas fiscales en IRPF, IVA e Impuesto de Sociedades, simplificar el acceso a este tipo de servicios por parte de las familias y garantizar su calidad.
+@@@ erc-0432
+@t
+- Asumir la corresponsabilidad pública hacia los cuidados y garantizar la sostenibilidad y financiación plurianual de los servicios y acciones iniciadas con el Plan Corresponsables.
+@@@ erc-0433
+@t
+- Impulsar formación obligatoria en la judicatura o especialización de figuras en el ámbito de las violencias machistas así como legislación en el marco digital.
+@@@ erc-0434
+@t
+- Exigir al Estado el cumplimiento de la ley de dependencia igualando, como mínimo, la aportación que realizan las comunidades autónomas en esta materia, así como el pago de la deuda histórica de la Dependencia correspondiente a los últimos 10 años, asumidos por la Generalitat de Catalunya que correspondían al Estado y que supone 5.700 millones de euros.
+@@@ erc-0435
+@t
+- Revisar el sistema de financiación de la Dependencia para que este sea viable tanto a corto como a largo plazo. Será necesario abordar una reforma del sistema de financiación de la Ley de Dependencia para paliar el agravio en esta materia, creando un sistema de financiación finalista.
+@@@ erc-0436
+@t
+- Reformar la regulación del bono eléctrico, establecer sistemas automatizados de condonación de la deuda energética para familias y personas vulnerables, de tal manera que la Administración del Estado agilice y facilite la implementación automática del bono eléctrico para los colectivos que se puedan beneficiar de él y evitando así la generación de sobreendeudamiento hacia las compañías suministradoras.
+@@@ erc-0437
+@t
+- Cesión gratuita de los activos que la SAREB tiene en Cataluña a favor de la Generalitat y ayuntamientos para destinarlos a finalidades y necesidades sociales.
+@@@ erc-0438
+@t
+- Aumentar las transferencias a las autonomías para actuaciones inclusivas dirigidas al pueblo gitano.
+@@@ erc-0439
+@t
+- Multiplicar la aportación económica del plan concertado en Cataluña para reforzar los servicios sociales básicos, ya que son servicios públicos esenciales, y la financiación estatal mediante el Plan Concertado tan solo representa un 1 % del total que transfiere el Gobierno de la Generalitat a los entes locales mediante el Contrato programa de Servicios sociales.
+@@@ erc-0440
+@t
+- Adaptar la legislación española sobre violencia machista para adecuarla al Convenio de Estambul y al resto de normativas ratificadas por el Estado.
+@@@ erc-0441
+@t
+- Exigir al Estado transparencia, información y recursos para aquellos territorios que acogen con garantías a niños y jóvenes migrados solos, con el fin de agilizar procesos y planificar la llegada y la atención que garantice la integración de estos jóvenes.
+@q
+recursos para aquellos territorios que acogen con garantías a niños y jóvenes migrados solos, con el fin de agilizar procesos y planificar la llegada y la atención que garantice la integración de estos jóvenes
+@@@ erc-0442
+@t
+- Blindar las competencias en materia de adopción internacional (LAI) mediante la modificación del artículo tercero y la disposición adicional tercera 1 de la Ley 26/2015, de 28 de julio, de modificación del sistema de protección a la infancia y a la adolescencia, que modificaba la Ley 54/2007.
+@@@ erc-0443
+@t
+- Adecuar la realidad social de los nuevos modelos de familias después de divorcios o separaciones y elaborar una ley específica para familias monoparentales mediante la modificación de la Ley 40/2003 de familias numerosas, garantizando el respeto al marco competencial de Cataluña.
+@@@ erc-0444
+@t
+- Adaptar la normativa sobre los derechos de las personas con discapacidad a la Convención Internacional de 2006.
+@@@ erc-0445
+@t
+- Dotar de recursos y financiación para garantizar la autonomía y acompañamiento social de las personas con trastornos mentales: vivienda, apoyo social y sanitario y prestaciones económicas de cobertura de necesidades básicas.
+@@@ erc-0446
+@t
+- Aprobación de la ley del olvido oncológico: fin de la discriminación de las personas que han superado un cáncer en el acceso a productos financieros y seguros, así como en la renovación del carné de conducir.
+@@@ erc-0447
+@t
+- Exigir la gestión directa de los Fondos Sociales Europeos.
+@@@ erc-0448
+@t
+- Incorporar mecanismos para garantizar el ejercicio del derecho a sufragio con plena autonomía de las personas con discapacidad.
+@@@ erc-0449
+@t
+- Las aportaciones territoriales en políticas finalistas deben tener en cuenta el coste de la vida del territorio.
+@@@ erc-0450
+@t
+- Ampliación de los permisos por defunción de un cónyuge, pareja de hecho o parientes hasta el segundo grado de consanguinidad.
+@@@ erc-0451
+@t
+- Realizar las modificaciones normativas necesarias para asegurar la protección de los menores frente a las comunicaciones comerciales audiovisuales, asegurando que las comunicaciones comerciales no incurran en la incitación de conductas nocivas ni en la reproducción de estereotipos de carácter sexista, racista, lgtbi-fóbico... o por razones de discapacidad.
+@@@ erc-0452
+@t
+- Realización, por parte de los jueces o juezas, de juicios de proporcionalidad antes de tomar la decisión de autorizar un desahucio o entrada en un domicilio familiar en el que residan menores de edad para proceder a su desalojo. Atendiendo, de esta manera, a los derechos recogidos en la Convención sobre los Derechos del Niño, el Pacto Internacional de Derechos Económicos, Sociales y Culturales, y la Carta Social Europea Revisada.
+@@@ erc-0453
+@t
+- Promover que en los procedimientos judiciales por desahucios en los que los niños y adolescentes tengan menos de 12 años, o bien tengan capacidad para comparecer ante los tribunales, sean escuchados y se tenga en cuenta su voz durante el procedimiento.
+@@@ erc-0454
+@t
+- Incrementar de forma progresiva los recursos destinados a políticas familiares hasta llegar a un 2,5 % del PIB.
+@@@ erc-0455
+@t
+La competencia en materia sanitaria es competencia exclusiva de las comunidades autónomas, aunque sí que corresponde a la Administración General del Estado la de bases, sanidad exterior y la coordinación general de la sanidad, en caso de una situación excepcional como puede ser una catástrofe o una pandemia. Con este marco, corresponden a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears los procedimientos y la gestión de acuerdo con la realidad social y presupuestaria actual.
+
+A pesar de ello, los sucesivos gobiernos del Estado, gobernados por el régimen del 78, no han cumplido el traspaso de competencias pendientes. No solo eso, sino que han intentado invadir competencias de manera reiterada, a través de iniciativas legislativas como las que hemos visto recientemente como los proyectos de ley de modificación de diversas normas para consolidar la equidad, universalidad y cohesión del Sistema Nacional de Salud, un proyecto que no tenía en cuenta ningún aspecto del modelo sanitario catalán, o el proyecto de ley de creación de la Agencia Estatal de Salud Pública.
+
+La tarea de Esquerra Republicana en Madrid debe ser fiscalizar que todas las mejoras que se quieran introducir en el sistema sanitario cumplan con los principios de lealtad institucional y que tengan como única obligación garantizar una correcta financiación de los diferentes sistemas de salud de los Países Catalanes.
+@@@ erc-0456
+@t
+El sistema nacional de salud y social de la República Catalana estará centrado en la persona y será público, universal, equitativo e integral, garantizará la calidad, será financiado con recursos públicos y estará orientado a preservar la salud y el bienestar de la ciudadanía. Un sistema en el que la ciudadanía se haga corresponsable de su salud, disponga de la máxima información sobre el diagnóstico propio y tenga la capacidad de tomar decisiones de manera compartida sobre el tratamiento que quiere recibir.
+
+En salud, los ejes son:
+@@@ erc-0457
+@t
+1. **Una atención integral centrada en la persona** de acuerdo con los valores republicanos, con especial atención a los colectivos más vulnerables, que vele por los derechos y deberes de los pacientes y que tenga en cuenta la perspectiva de género en la práctica sanitaria.
+@@@ erc-0458
+@t
+2. **Un sistema público, universal, de calidad, sostenible y equitativo**, que sea considerado una inversión de bienestar y capaz de generar prosperidad.
+@@@ erc-0459
+@t
+3. **Una ciudadanía informada y corresponsable** de las políticas públicas, sujetos activos de su salud.
+@@@ erc-0460
+@t
+4. **Una organización territorial integrada y en red**, con participación efectiva y vinculante de los profesionales y representantes de la ciudadanía.
+@@@ erc-0461
+@t
+5. **Un modelo orientado a la excelencia**, fundamentado en la formación continua para el desarrollo profesional y en la investigación y la innovación para impulsar la transferencia del conocimiento.
+@@@ erc-0462
+@t
+Al Congreso y al Senado tenemos que ir a defender nuestro sistema público de salud y a profundizar en el despliegue del derecho a la salud para todo el mundo. Ante cualquier intento de paso atrás en el derecho a la salud para todo el mundo, nos encontrarán siempre delante. Y, en paralelo, no podemos desaprovechar ninguna ocasión para profundizar y mejorar en aspectos que son fundamentales para garantizar el derecho a la salud y a una vida digna que todavía dependen de la normativa estatal. Un ejemplo de ello es la ley para garantizar una muerte digna que se ha aprobado esta última legislatura, después de muchos años de impulso de las entidades y el Parlamento de Cataluña. Por eso hace falta:
+@@@ erc-0463
+@t
+- Resolver la insuficiencia del sistema de financiación autonómica. Hay que revertir esta situación injusta donde no se reconoce el déficit estructural del Sistema Nacional de Salud.
+@@@ erc-0464
+@t
+- Condonar la deuda histórica de la Seguridad Social, que se originó con la Ley de Presupuestos Generales del Estado en 1995, que según la Tesorería General de la Seguridad Social es de 472 M€.
+@@@ erc-0465
+@t
+- Fiscalidad saludable: IVA reducido para todos aquellos productos de salud alimentaria (celíacos, etc.) y penalizar los que afecten a la salud (bebidas azucaradas, etc.). Es importante asegurar que a cualquier persona que tenga una enfermedad crónica (hereditaria o no) no le resulte más caro el consumo alimentario.
+@@@ erc-0466
+@t
+- Promover las políticas necesarias para hacer frente al déficit de profesionales especialistas. Como por ejemplo, regular el diploma de acreditación de paliativos, flexibilizar la jubilación para todos los profesionales que prestan servicios en todas las especialidades -especialmente las más deficitarias-, poner remedio a la elección de plazas en formación sanitaria especializada o resolver las dificultades en la acreditación de las especialidades enfermeras, entre otras.
+@@@ erc-0467
+@t
+- Exigir el traspaso de los equipamientos de asistencia sanitaria que gestionan las comunidades autónomas pero que todavía forman parte del patrimonio de la Seguridad Social.
+@@@ erc-0468
+@t
+- Gestión de las especialidades sanitarias. Conseguir las transferencias en materia de formación sanitaria especializada y el reconocimiento de títulos formativos extranjeros. Funciones como la acreditación de centros y unidades docentes y la evaluación de su funcionamiento y calidad, la participación en la prueba de acceso a la Formación Sanitaria Especializada (FSE) en cuanto a su desarrollo, gestión y evaluación.
+@@@ erc-0469
+@t
+- Reclamar la gratuidad del 061, como una de las puertas de entrada al Sistema de Salud. Actualmente es un número de teléfono conocido y familiar para la población, de uso habitual para las emergencias, para el riesgo de suicidio o consultas de carácter administrativo.
+@@@ erc-0470
+@t
+- Incorporar nuevas prestaciones y fármacos a la cartera de servicios a nivel estatal, ya que posteriormente deben ser financiados por las comunidades autónomas
+@@@ erc-0471
+@t
+- Mejora de los mecanismos de compensación de la atención de población de otras comunidades autónomas.
+@@@ erc-0472
+@t
+- Garantía del olvido oncológico para las personas que hayan sido víctimas de cáncer.
+@@@ erc-0473
+@t
+- Transferencia financiera para la aplicación efectiva de los planes de salud bucodental incluidos en la cartera de servicios.
+@@@ erc-0474
+@t
+- Revisar y revertir que las personas con hipoacusia congénita dejen de estar protegidas en la financiación de las prótesis auditivas a los 26 años.
+@@@ erc-0475
+@t
+- Resolver las indemnizaciones de las víctimas de talidomida.
+@@@ erc-0476
+@t
+- Reconocimiento de la Sensibilidad Química Múltiple.
+@@@ erc-0477
+@t
+- Reconocimiento de la ELA como enfermedad grave y mortal.
+@@@ erc-0478
+@t
+El deporte y la actividad física es una competencia exclusiva de las comunidades autónomas. A pesar de ello, el Estado siempre ha instrumentalizado la proyección del deporte para imponer su visión del nacionalismo español, coaccionando a las federaciones y deportistas a participar en las selecciones españolas en detrimento de otras, especialmente vascas y catalanas, o boicoteando directamente los intentos de las selecciones catalanas de ser reconocidas internacionalmente. Una españolización que también se aplica a competiciones y acontecimientos deportivos de proyección internacional.
+
+En Cataluña, la política deportiva la decide y la ejecuta el Gobierno de la Generalitat de acuerdo con lo que establece el artículo 134 del EAC y en los últimos años, nuestra acción de gobierno ha puesto en valor el deporte, liderando la transformación hacia el país deportivo que queremos, con igualdad de oportunidades de práctica para todo el mundo, reforzando el protagonismo del deporte femenino y dando apoyo a todos los agentes del sistema deportivo.
+@@@ erc-0479
+@t
+Mientras no lleguemos al objetivo de la República Catalana, necesitamos tener la mayor capacidad negociadora en las Cortes españolas para mejorar las condiciones con las que continuamos transformando y liderando el país deportivo que queremos. Mayor financiación, defensa de nuestra lengua, defensa de nuestra representación deportiva internacional y blindaje de nuestras competencias es lo que nos permitirá continuar posicionando el deporte como uno de los fundamentos de la futura República. Solo si somos fuertes en las Cortes españolas podremos detener los intentos continuados y ya conocidos de reducir la capacidad de nuestro Gobierno de transformar el país a través del deporte; la última muestra la tuvimos en la negociación de la reciente ley española del Deporte.
+@@@ erc-0480
+@t
+La República Catalana debe apostar decididamente por el deporte como instrumento que, en base a los valores republicanos, beneficie el crecimiento personal y la vida saludable de las personas y favorezca la cohesión social y la solidaridad humana de la comunidad. Un nuevo modelo deportivo basado en la concepción del deporte como práctica universal de interés público, que favorezca la práctica deportiva a todas las personas y a lo largo de todo su proceso vital. La actividad deportiva requiere una estrecha complicidad entre una sociedad civil deportiva organizada y una administración pública que planifique, dinamice y dé apoyo al deporte como servicio público de carácter transversal en todas sus vertientes (económica, de salud, educativa, social y de ocio).
+@@@ erc-0481
+@t
+1. **Fomento de la práctica del deporte y de la actividad física para todo el mundo** a lo largo de todo el proceso vital en base a los valores republicanos para alcanzar una sociedad saludable y cohesionada.
+@@@ erc-0482
+@t
+2. **Consideración del deporte y la actividad física como bien esencial** dada su contribución a la salud y el bienestar de la población y por sus valores éticos y cohesionadores de la sociedad.
+@@@ erc-0483
+@t
+3. **Contribución del deporte a los objetivos de desarrollo sostenible** (ODS) a través de la innovación y la acción común para contribuir desde el deporte a un país de prosperidad compartida.
+@q
+Contribución del deporte a los objetivos de desarrollo sostenible (ODS) a través de la innovación y la acción común
+@@@ erc-0484
+@t
+4. **El deporte de base y el deporte femenino como sectores estratégicos** para extender la práctica deportiva de manera igualitaria a toda la sociedad.
+@@@ erc-0485
+@t
+5. Una administración deportiva que lidere y dé **apoyo al deporte como realidad educativa**, económica, de ocio, de bienestar y salud.
+@@@ erc-0486
+@t
+6. **Favorecer sinergias entre todos los agentes de la industria del deporte** para generar prosperidad y potenciar un sector estratégico para la salud y el bienestar de la ciudadanía.
+@@@ erc-0487
+@t
+7. **Internacionalización del deporte catalán** como estrategia que permita participar en los ámbitos de alto nivel del deporte mundial y que proyecte Cataluña al mundo como país deportivo.
+@@@ erc-0488
+@t
+- Luchar por el reconocimiento de las selecciones deportivas catalanas a nivel internacional.
+@q
+Luchar por el reconocimiento de las selecciones deportivas catalanas a nivel internacional
+@@@ erc-0489
+@t
+- Libertad de elección en cuanto a convocatorias de selecciones deportivas estatales.
+@@@ erc-0490
+@t
+- Uso de la lengua propia de forma prioritaria en los acontecimientos deportivos estatales e internacionales que se organicen en los territorios que tengan lengua propia.
+@@@ erc-0491
+@t
+- Promover el uso de las lenguas oficiales diferentes del castellano en todos los acontecimientos deportivos internacionales.
+@@@ erc-0492
+@t
+- Disolución del Ministerio de Deportes y transferencia de sus competencias y recursos a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@q
+Disolución del Ministerio de Deportes y transferencia de sus competencias y recursos a la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0493
+@t
+- Defender las competencias propias y exclusivas de la Generalitat de Catalunya, Generalitat Valenciana y el Govern de les Illes Balears.
+@@@ erc-0494
+@t
+- Crear un régimen especial en la seguridad social o una reducción de cuotas de la seguridad social para el personal técnico vinculado laboralmente a las entidades deportivas.
+@@@ erc-0495
+@t
+- Reducción del IVA de la actividad física y deportiva. Aplicación del tipo reducido con carácter general y superreducido o exención en los casos de actividad física prescrita facultativamente para la recuperación o prevención de patologías y/o lesiones.
+@@@ erc-0496
+@t
+- Reducción en la base imponible en el tramo estatal del IRPF de todo el gasto en actividad física y deportiva (cuotas de gimnasios, inscripciones a actividades puntuales o continuadas, fichas federativas, etc.).
+@@@ erc-0497
+@t
+- Línea de ayudas a través de las CCAA para la reducción del impacto ambiental y la sostenibilidad de las instalaciones deportivas y acontecimientos deportivos
+@@@ erc-0498
+@t
+- Compensar a entidades y clubes deportivos por los sobrecostes de la energía que han estado sufriendo.
+@@@ erc-0499
+@t
+- Compensar a entidades locales y a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears por las líneas y fondos de ayudas que activaron para compensar a clubes, entidades y equipamientos deportivos por el incremento de precios de la energía que tuvieron que afrontar.
+@@@ erc-0500
+@t
+- Instar al Estado a corresponsabilizarse y contribuir económicamente con las candidaturas olímpicas que presenten las instituciones propias de los Países Catalanes, como la de Piragüismo de Sort y La Seu de 2027.
+@@@ erc-0501
+@t
+- Obligar al Estado a hacer efectivo, presupuestariamente, el derecho a la práctica de la actividad física y deportiva, de acuerdo con la Ley 39/2022, de 30 de diciembre, del deporte.
+@@@ erc-0502
+@t
+Según las últimas estimaciones, Cataluña sufre un déficit fiscal de en torno a 20.000 M€ anuales. Aun así, son estimaciones porque el gobierno español se niega, desde el año 2017, a proporcionar a la Generalitat de Catalunya las cifras necesarias para poder calcular las balanzas fiscales entre el sector público estatal y Cataluña.
+
+Cuando menos, está claro que tiene lugar una infrafinanciación, consecuencia de un sistema de financiación opaco, arbitrario y poco redistributivo que provoca que la ciudadanía más vulnerable de Cataluña acabe pagando las rebajas fiscales a los más ricos de los territorios donde gobierna la derecha.
+
+Desde Esquerra se exigirá un nuevo sistema de financiación que acabe con la arbitrariedad del actual sistema de financiación. Y, conscientes de que Cataluña no podrá disponer plenamente de sus recursos sin un estado propio, mientras no lo consigamos, trabajaremos para revertir el déficit fiscal.
+
+El impacto del déficit fiscal se ve multiplicado por el impacto del déficit de infraestructuras, que ha supuesto un coste de hasta el 9,2 % del PIB en los últimos 14 años y para revertirlo, exigiremos un fondo específico de compensación de las infraestructuras presupuestadas y no ejecutadas en Cataluña.
+@q
+Desde Esquerra se exigirá un nuevo sistema de financiación que acabe con la arbitrariedad del actual sistema de financiación
+@@@ erc-0503
+@t
+- Exigir un nuevo sistema de financiación que acabe con la arbitrariedad del actual sistema de financiación. Y, conscientes de que Cataluña no podrá disponer plenamente de sus recursos sin un Estado Propio, mientras no lo consigamos, trabajaremos para revertir el déficit fiscal.
+@q
+Exigir un nuevo sistema de financiación que acabe con la arbitrariedad del actual sistema de financiación
+@@@ erc-0504
+@t
+- Exigir un fondo específico de compensación de las infraestructuras presupuestadas y no ejecutadas en Cataluña, que incluya el importe presupuestado y no ejecutado de 2014 hasta 2022.
+@@@ erc-0505
+@t
+- Exigir un compromiso ineludible de corrección de los agravios económicos del Estado con Cataluña. Las relaciones económicas entre el Estado y Cataluña distan mucho de ser justas. Sin embargo, algunos de los agravios que caracterizan esta relación no parten únicamente de un trato que se considera injusto, sino del incumplimiento de la normativa vigente o de los principios más básicos de lealtad institucional entre dos administraciones. Establecer un compromiso creíble de corrección de estos agravios se convierte en una obligación ineludible para cualquier gobierno del Estado.
+@@@ erc-0506
+@t
+En el caso del País Valenciano, la vergonzosa situación de la financiación ha provocado, año tras año, que la renta per cápita valenciana haya ido alejándose de la media estatal en una situación que no dudamos en calificar —y no somos los únicos— de expolio fiscal.
+
+Por si esto fuera poco, el actual sistema de financiación de las comunidades autónomas de régimen no foral, viene de 2009 y sigue caducado, esperando una reforma que muchas veces ha sido prometida, pero que nunca acaba de llegar, independientemente de cuál sea el color del Gobierno de España.
+
+Diversos informes, como el de la misma Comisión de Expertos para la Revisión del Modelo de Financiación Autonómica de 2017, encargado por el Ministerio de Hacienda de Cristóbal Montoro, explicitan que si bien la media española de financiación objetiva por habitante (debidamente ajustada a competencias homogéneas) se situaba en 2.175 euros per cápita, los valencianos y las valencianas ni siquiera llegaban a los 2.000, situándose concretamente en 1.997 euros per cápita con este sistema de financiación, lo que supone el 91,8 % de la media estatal. Una situación, sin duda, insostenible.
+@@@ erc-0507
+@t
+Los datos a los que tenemos que hacer referencia —dada la opacidad con la que el Estado ha tratado históricamente las balanzas fiscales con su reiterada negativa a publicarlas— son los que se publicaron en 2008 haciendo referencia a la situación de 2005; como indica el profesor de Economía de la Universidad Jaume I de Castellón Celestí Gimeno en su libro L’espoli fiscal al País Valencià, en esta ocasión fueron utilizadas diversas metodologías, la más conservadora de las cuales cifraba el déficit del País Valenciano en 2.838 millones de euros anuales —un 3,22 % del PIB— si se hacía uso del método de cálculo carga/beneficio. La cifra llegaba a los 5575 millones —el 6,32 % del PIB— si los cálculos se realizaban con el método del flujo monetario, el más utilizado a nivel internacional. Como vemos, con cualquiera de las dos metodologías, el País Valenciano es un aportador neto que paga como si fuera rico a pesar de ser una comunidad pobre. Hay que recordar, por si todo esto no fuera suficiente, que el PIB per cápita del País Valenciano (23.206 euros en 2019) es un 12,2 % inferior a la media española (26.430 euros en 2019) con lo que tendría que ser receptor neto de fondos y no al contrario, como viene sucediendo.
+@@@ erc-0508
+@t
+Desde el año 2002, las comunidades autónomas se han hecho cargo prácticamente de todos los servicios sociales que afectan directamente a los ciudadanos. Los valencianos, en este tiempo, lo han hecho con muchos menos recursos de los necesarios para sufragar este gasto. Esta diferencia suma desde esa fecha unos 20.000 millones de euros de lo que se ha denominado “deuda histórica”, según datos del Instituto Valenciano de Investigaciones Económicas.
+@@@ erc-0509
+@t
+- Exigiremos un nuevo sistema de financiación que sitúe al País Valenciano como receptor de fondos y no como la única Comunidad Autónoma que paga como rica mientras está por debajo de la media. Y, conscientes de que el País Valenciano no podrá disponer plenamente de sus recursos sin un Estado Propio, mientras no lo consigamos, trabajaremos para revertir el déficit fiscal.
+@q
+Exigiremos un nuevo sistema de financiación que sitúe al País Valenciano como receptor de fondos y no como la única Comunidad Autónoma que paga como rica mientras está por debajo de la media
+@@@ erc-0510
+@t
+- Exigir un fondo específico de compensación de las infraestructuras presupuestadas y no ejecutadas en el País Valenciano que incluya el importe presupuestado y no ejecutado de 2014 hasta 2022.
+@@@ erc-0511
+@t
+- Exigir la condonación de la “Deuda histórica” del País Valenciano
+@@@ erc-0512
+@t
+La República Catalana debe impulsar una economía que tenga como objetivo principal el bienestar de toda su ciudadanía y donde el estado tome un protagonismo activo en el estímulo de la innovación y el desarrollo sostenible. Un país próspero, de bienestar sostenido y de prosperidad compartida, construido sobre una fuerte base industrial y con unas instituciones eficientes e independientes de los poderes económicos. Un modelo que avance hacia una sociedad basada en la libertad y la responsabilidad personal, que consiga la ausencia de dominación de cualquier tipo, en especial de las grandes corporaciones y de los poderes económicos.
+@@@ erc-0513
+@t
+1. **Una economía para la vida**, con un nuevo modelo económico que esté al servicio de las personas, del tejido productivo de las empresas y del medio ambiente, y no al revés.
+@@@ erc-0514
+@t
+2. **Un estado emprendedor con un protagonismo activo en la economía**, que impulse los nuevos sectores productivos y que haga una apuesta sostenida por la innovación, a través de un Fondo Nacional para la Innovación vinculado a una nueva banca pública.
+@@@ erc-0515
+@t
+3. **Implantar una fiscalidad justa, verde y eficiente** que garantice el estado del bienestar y la función redistributiva de los recursos, que incentive un desarrollo económico sostenible y fomente la competitividad y la prosperidad compartida.
+@@@ erc-0516
+@t
+4. **Rescatar las finanzas de la especulación** para ponerlas al servicio de la prosperidad, la economía productiva y los derechos de las personas consumidoras, de manera que canalice el ahorro hacia el crédito y la inversión en la economía productiva.
+@@@ erc-0517
+@t
+5. **Regular los mercados al servicio del interés general** con una política de competencia que evite las situaciones de dominio del mercado (energía, telecomunicaciones, etc.) y que incorpore criterios de responsabilidad social y ambiental.
+@@@ erc-0518
+@t
+En 2020 el impacto de la covid ilustró de forma clara los dos modelos de entender la economía que había en el Estado Español. Desde Cataluña, se hizo frente a las consecuencias económicas de la covid con convicciones republicanas: apostando por un estado emprendedor que garantizara que no quedara nadie atrás, ni en el ámbito sanitario, ni en el económico. Desde Madrid, se apostó por mantener el privilegio de los más acomodados bajo la excusa de la libertad.
+
+Y las consecuencias de estas dos apuestas han sido diferentes en dos recuperaciones desiguales. Mientras Madrid lidera el modelo de las rebajas fiscales e incremento de la desigualdad, Cataluña lidera en atracción de inversiones productivas y reducción del paro.
+
+El próximo 23 de julio se volverá a dirimir este dilema entre republicanismo y la economía del privilegio del régimen del 78. En este contexto, solo una Esquerra Republicana fuerte puede garantizar una apuesta por la economía republicana. Porque ante la agenda económica del IBEX-35, la derecha y la extrema derecha, el PSOE es incapaz de dar una respuesta ambiciosa y que cuestione los privilegios de los de siempre de forma estructural.
+@@@ erc-0519
+@t
+Ante la propuesta de mantener privilegios, lo que nos hace falta es redoblar una apuesta por la redistribución de recursos, de oportunidades y de poder. Una transformación económica que nos sirva para alcanzar un modelo más equitativo, más próspero y más sostenible.
+
+Los próximos años serán claves para construir este nuevo modelo por dos motivos.
+@@@ erc-0520
+@t
+En 2024 las instituciones europeas retomarán las reglas fiscales establecidas en el Pacto de Estabilidad y Crecimiento.
+
+Lo hacen en un contexto en el que la política monetaria del Banco Central Europeo adopta posturas más restrictivas para combatir la inflación. Y en un momento en el que las economías europeas se están recuperando del impacto de la covid y movilizando recursos para liderar la transición hacia una economía más verde y más sostenible.
+
+En este contexto de recuperación del Pacto de Estabilidad, el Gobierno del Estado ha enviado a las instituciones Europeas el “Programa de Estabilidad 2023-2026”, que establece un camino del déficit que va del 4,8 % de 2022 a un 3,9 % a finales de 2023, un 3 % en 2024 y un 2,5 % en 2026.
+
+Un ajuste presupuestario que el Estado carga sobre las comunidades autónomas y ayuntamientos, pero que también es un toque de alerta sobre las intenciones de la administración del Estado. Así pues, en el momento en que es más necesario que nunca que la consolidación presupuestaria no impacte en la cohesión social y la inversión necesaria para impulsar la transición ecológica, esta podría quedar limitada por la decisión del Estado.
+@@@ erc-0521
+@t
+Las instituciones Europeas se han marcado el 2050 para convertirse en una economía con cero emisiones de carbono. Este objetivo implica una transformación completa de nuestro modelo económico. No hay transición ecológica sin transformación económica, ni sin un reparto equitativo y progresivo de sus costes y beneficios.
+
+Esta década, clave en la inversión, coincide con la recuperación económica y social de la pandemia. Así, durante el último año hemos visto como la inflación creada por los cuellos de botella poscovid se ha combinado con las consecuencias económicas de la guerra en Ucrania, para convertirse en una crisis preocupante que ha repercutido en un importante incremento del coste de la vida. Aun así, se trata de una crisis que no ha afectado a todo el mundo por igual, dado que mientras unos ven como van perdiendo capacidad adquisitiva, otros han visto como sus beneficios se van multiplicando.
+
+Ha sido gracias a la capacidad de incidencia de Esquerra Republicana en el Congreso, que la lucha contra el aumento del coste de la vida se ha hecho desde la solidaridad y el compromiso con la igualdad: impulsando los impuestos a beneficios extraordinarios, impulsando el salario mínimo y regulando el precio de la vivienda. Y se ha hecho sin los resultados catastróficos que vaticinaban los profetas de la derecha: la inflación se estabiliza.
+@@@ erc-0522
+@t
+Hay que evitar los errores de una década atrás, cuando la respuesta keynesiana inicial a la gran crisis financiera de 2008 viró hacia una década de austeridad, destrucción económica y una recuperación lenta, cargada sobre las espaldas de los más vulnerables.
+
+Es por este motivo que, en la próxima legislatura Esquerra Republicana apuesta por un compromiso por una economía justa, sostenible y de progreso.
+@@@ erc-0523
+@t
+En el año 2008 la primera respuesta a la crisis fue una respuesta expansiva. En cambio, en el año 2010 las instituciones europeas forzaron un cambio de rumbo propiciado por un diagnóstico erróneo que provocó un ciclo de austeridad y recortes.
+
+Nuestro compromiso es evitar los mismos errores. Por este motivo, consideramos imprescindible blindar el gasto y la inversión en educación, sanidad, seguridad social y acción social.
+
+Cualquier ruta de consolidación fiscal debe pasar por hacer que los que más tienen, contribuyan más a la solidaridad común y por la reducción de gasto superfluo, como puede ser la estructura administrativa de ministerios que tienen las competencias transferidas, el elevado e injustificado coste de la diplomacia del Estado, el gasto militar o el gasto asociado a la casa real que se realiza prácticamente sin justificación, ni fiscalización.
+
+Un compromiso que proteja Cataluña, garantizando la inversión imprescindible para la transición ecológica y la cohesión social.
+
+La reanudación del pacto de estabilidad vuelve en un momento clave para la transformación económica hacia un modelo de emisiones cero, circular y sostenible. Las mismas instituciones Europeas son conscientes de este momento y quieren conjugar la consolidación presupuestaria con la apuesta inversora que representan los fondos Next Generation.
+@q
+por la reducción de gasto superfluo, como puede ser la estructura administrativa de ministerios que tienen las competencias transferidas, el elevado e injustificado coste de la diplomacia del Estado, el gasto militar
+@@@ erc-0524
+@t
+No solo es imprescindible un sector público que sea la punta de lanza de una transformación hacia una economía más verde, sino que también nos hace falta asegurar la inversión para garantizar la cohesión social con acciones como ampliar y universalizar el 0 a 3 gratuito o garantizar el acceso a la vivienda.
+
+El reciente informe “El dèficit d’inversió en infraestructures a Catalunya 2009 – 2022” ilustra claramente el impacto de las políticas de austeridad post-2010 en la inversión en Cataluña, cuando el grueso del déficit inversor generado (asumiendo un objetivo inversor del 2,2 % del PIB) es post-2011 y no se empieza a recuperar hasta la suspensión de las reglas de estabilidad presupuestaria.
+
+Por este motivo, el compromiso de Esquerra Republicana es que cualquier proceso de consolidación presupuestaria debe ser compatible con un sector público activo, que no renuncie al papel estratégico de la inversión pública para movilizar recursos privados e impulse las transformaciones necesarias hacia un modelo más inclusivo y sostenible.
+@@@ erc-0525
+@t
+Una distribución justa de la capacidad inversora y de actuación financiera y trabajando por una distribución justa del margen de déficit
+
+En el Programa de Estabilidad remitido a las instituciones europeas, el Gobierno del Estado vuelve a quedarse la inmensa totalidad del margen de déficit mientras exige déficit cero a Cataluña y un superávit del 0,2 % a ayuntamientos y otros entes municipales.
+
+No obstante, son la Generalitat de Catalunya y los ayuntamientos los que gestionan el grueso del gasto corriente que sostiene el estado del bienestar: sanidad, educación y acción social. Esta centralización del margen de déficit por parte del Gobierno del Estado supone un peligro real para nuestro Estado del Bienestar.
+
+Por eso, desde Esquerra Republicana exigiremos una nueva distribución del margen de déficit que tenga en cuenta la participación en el gasto asociado al Estado del Bienestar así como la modificación de la ley de estabilidad presupuestaria para permitir a los ayuntamientos movilizar los remanentes de tesorería.
+
+Es por eso que, en la próxima legislatura, impulsaremos las siguientes medidas:
+@q
+la modificación de la ley de estabilidad presupuestaria para permitir a los ayuntamientos movilizar los remanentes de tesorería
+@@@ erc-0526
+@t
+- Impulsar una nueva distribución del margen de déficit que tenga en cuenta la participación en el gasto asociado al Estado del Bienestar.
+@@@ erc-0527
+@t
+- Modificar la ley de estabilidad presupuestaria para permitir a los ayuntamientos movilizar los remanentes de tesorería.
+@q
+Modificar la ley de estabilidad presupuestaria para permitir a los ayuntamientos movilizar los remanentes de tesorería
+@@@ erc-0528
+@t
+- Derogar la Ley 27/2023, Ley de Racionalización y Sostenibilidad de la Administración Local (ARSAL).
+@q
+Derogar la Ley 27/2023, Ley de Racionalización y Sostenibilidad de la Administración Local (ARSAL)
+@@@ erc-0529
+@t
+- Impulsar un fondo de compensación para los ayuntamientos a consecuencia de la anulación del impuesto de la plusvalía municipal.
+@@@ erc-0530
+@t
+Los ingresos del sector público en el Estado español representan un 43 % del PIB, un 4,1 % por debajo de la media de la Unión Europea (47,1 %) y sustancialmente por debajo de países de nuestro entorno como Francia (53,4 %), Bélgica (49,7 %) o Alemania (47,1 %) y de socialdemocracias avanzadas como Finlandia (48,9 %) o Noruega (65,1 %).
+
+En cambio, el gasto supone el 49,7 % del PIB, una cifra mucho más cercana a la media Europea, que se sitúa en un 50,7 %, y más próxima al gasto de otros países de nuestro entorno, como Alemania (49,7 %) y Bélgica (53,5 %).
+
+Atendiendo a estos datos, parece imprescindible la consolidación y la ampliación del margen de ingresos del sector público. Por este motivo, desde Esquerra Republicana se apuesta por:
+@@@ erc-0531
+@t
+Los informes de la OCDE apuntan que el sistema fiscal español recauda relativamente poco en cuanto a los beneficios empresariales en comparación con los países de su entorno. En gran parte porque, sobre el papel, el impuesto de sociedades es de un 25 %, en la práctica el tipo efectivo es de un 9,5 % sobre el beneficio. Y de hecho, para las empresas más grandes, acaba bajando hasta el 5,4 %. De hecho, la presión fiscal en el Estado Español es de un 39 %, según datos de Eurostat. Esto supone un 2,7 % menos que la media de la zona euro y un 8 % por debajo de los valores más elevados de países como Francia (47 %)..
+
+A pesar de ser conscientes de la necesidad de una reforma integral que apueste por aumentar la progresividad del sistema fiscal español para aumentar sus ingresos, los avances han sido mínimos.
+@@@ erc-0532
+@t
+Actualmente, el IRPF discrimina de manera muy evidente las rentas del trabajo respecto a las del ahorro. Una discriminación que supone una de las bases de concentración de la riqueza en aquellos segmentos de la sociedad más ricos. Así pues, mientras la mayoría de la ciudadanía vive gracias a las rentas obtenidas por el trabajo, el 0,01 % más rico obtiene la mayoría de sus ingresos de rentas del capital.
+
+Para corregirlo, se propone incrementar los tipos aplicados a las rentas del capital así como crear nuevos tramos adicionales para las rentas más altas.
+@q
+se propone incrementar los tipos aplicados a las rentas del capital así como crear nuevos tramos adicionales para las rentas más altas
+@@@ erc-0533
+@t
+Tanto el sector de la banca como el de la energía, son dos sectores que se han ido concentrando progresivamente y que, además, actúan como un oligopolio. Esto comporta que obtengan unos beneficios más relacionados con su poder de mercado que con el servicio que prestan a la ciudadanía.
+
+Encima, son dos sectores que, para su buen funcionamiento, dependen en última instancia del sector público. Ya sea en la confianza de un rescate por parte del Estado, como pasó en el caso del sector bancario, o bien en la explotación de bienes y recursos públicos, por el sector de la energía.
+
+Por tanto, es imprescindible que garanticemos que estos sectores oligopolísticos y con tendencia a la captura regulatoria no solo socialicen los costes, sino que compartan los beneficios. Y, además, que estos se destinen a compensar las externalidades negativas de su actividad económica.
+
+Por este motivo, Esquerra apuesta por convertir los impuestos extraordinarios a la banca y las empresas energéticas en figuras permanentes y que, consecuentemente, un 50 % de lo recaudado se transfiera directamente a las comunidades autónomas, atendiendo a que son las principales responsables del gasto social.
+@q
+Esquerra apuesta por convertir los impuestos extraordinarios a la banca y las empresas energéticas en figuras permanentes
+@@@ erc-0534
+@t
+Garantizar que actúa como mecanismo de garantía de ingresos ante lo que la OCDE define como “paraísos fiscales internos” dentro del Estado Español, recuperando las enmiendas que Esquerra Republicana presentó en el Senado para garantizar su buen funcionamiento.
+@@@ erc-0535
+@t
+El fraude fiscal y la elusión fiscal en el Estado español supera los 70.000 MEUR anuales, casi el doble del presupuesto de la Generalitat de Catalunya. Este fraude atenta contra la equidad del sistema fiscal y reduce de manera drástica la financiación del Estado de Bienestar. Por eso, desde Esquerra Republicana continuaremos impulsando medidas para acabar con estas prácticas que ejercen grandes empresas y fortunas con medidas como incrementar la dotación de recursos humanos destinados a la lucha contra el fraude y elusión fiscal, mejorar los sistemas informáticos avanzados que permitan el cruce de grandes bases de datos y mediante mecanismos que impiden la contratación pública a empresas que operan en paraísos fiscales, por ellas mismas o sus filiales.
+
+Y también impulsaremos otras medidas para garantizar una fiscalidad justa y de progreso, como:
+@@@ erc-0536
+@t
+- Modificar la estructura del Impuesto sobre Transacciones Financieras (ITF) para incluir los productos más especulativos, como los contratos de derivados y las operaciones de alta frecuencia, como productos sujetos al impuesto.
+@@@ erc-0537
+@t
+- Revisar el tipo de IVA de los bienes de lujo, especialmente aquellos más contaminantes como yates y jets privados
+@@@ erc-0538
+@t
+- Revisar el funcionamiento del impuesto de sociedades para garantizar un tipo mínimo sobre beneficios del 15 % para grandes empresas.
+@q
+Revisar el funcionamiento del impuesto de sociedades para garantizar un tipo mínimo sobre beneficios del 15 % para grandes empresas
+@@@ erc-0539
+@t
+- Implementar un impuesto sobre la utilización del transporte aéreo, para combatir sus efectos nocivos sobre el cambio climático, de carácter progresivo, con medidas para evitar que su coste recaiga sobre los viajeros de menor renta, incrementando el impuesto por cada vuelo adicional anual y estableciendo devoluciones personalizadas según nivel de renta.
+@@@ erc-0540
+@t
+- Continuar avanzando hacia la plena soberanía fiscal. Ampliar las funciones de la Agencia Tributaria de Cataluña (ATC) y hacer posibles los convenios con las entidades que conforman el sector público para recaudar y gestionar todos los tributos que se pagan en Cataluña.
+@q
+Ampliar las funciones de la Agencia Tributaria de Cataluña (ATC) y hacer posibles los convenios con las entidades que conforman el sector público para recaudar y gestionar todos los tributos que se pagan en Cataluña
+@@@ erc-0541
+@t
+- Exigir que la recaudación de la parte proporcional de los nuevos impuestos a las entidades financieras y a las empresas energéticas sea efectuada por la Generalitat de Catalunya. Se trata de una medida que ayudaría a acabar con el proceso de desequilibrio vertical de los últimos años, que ha provocado que los ingresos de la administración estatal aumenten en proporción muy superior al de las CCAA.
+@@@ erc-0542
+@t
+- Transferir a la Generalitat de Catalunya los ingresos procedentes de la subasta de los derechos de emisión para que sean destinados a la lucha contra el cambio climático.
+@@@ erc-0543
+@t
+- Modificación del Real Decreto Legislativo 1/1993 y la Ley 29/1987 para mejorar la eficiencia de los mecanismos de Gestión Tributaria que permiten asegurar que no se hace un uso fraudulento de la figura del préstamo con el único objetivo de evitar el impuesto de donaciones.
+@@@ erc-0544
+@t
+El Estado español se ha caracterizado por favorecer un modelo productivo basado en la concentración de poder en manos de unas pocas élites económicas. Esta estructura oligárquica ha sido la responsable de ejecutar un modelo económico extractivo basado en el poder de la gran banca, el dominio del mercado de las grandes compañías de servicios privatizadas y la construcción de grandes infraestructuras deficitarias del Estado.
+
+Además, como hemos visto antes, en momentos de crisis económica este modelo de concentración de mercado favorece una distribución desigual de las ganancias y costes de la crisis, dado el poder de mercado que poseen estas grandes empresas.
+
+A modo de ejemplo, los seis grandes bancos que forman parte del Ibex35 han aumentado sus ganancias un 13,9 % el primer trimestre de este año. Esto supone unas ganancias finales de 5.696 millones de euros. El Santander ha conseguido beneficios récord de 2.571 millones de euros, seguido de unos beneficios de 1.846 millones de euros del BBVA y Caixabank ha obtenido unas ganancias de 855 millones de euros.
+@@@ erc-0545
+@t
+Pero esta misma banca se encuentra a la cola de Europa a la hora de pagar a los clientes por sus ahorros. Aunque los bancos ganan más fruto de la política de incremento de tipos de interés, lo que pagan por los depósitos de sus clientes no crece a la misma velocidad. En el mes de marzo, según datos del BCE, los bancos españoles ofrecían un interés del 1,31 % (por debajo de la media europea del 2,1 % -solo en Chipre, Portugal, Irlanda y Eslovenia se paga menos-) y mientras tanto, están cobrando un interés del 3,54 % para las nuevas hipotecas.
+
+Por eso, el modelo de economía republicana que defendemos debe garantizar una política de competencia que evite situaciones de dominio de mercado. Del mismo modo, es necesario reforzar la protección y los derechos de las personas consumidoras ante los abusos de las entidades financieras.
+
+Y para hacerlo, en esta legislatura haremos posible un modelo económico más justo:
+@@@ erc-0546
+@t
+- Modificaremos la Ley 2/2012, de estabilidad presupuestaria, para garantizar las inversiones necesarias que aseguren una transición energética justa y el Estado de Bienestar.
+@q
+Modificaremos la Ley 2/2012, de estabilidad presupuestaria, para garantizar las inversiones necesarias que aseguren una transición energética justa y el Estado de Bienestar
+@@@ erc-0547
+@t
+- Reclamaremos el pleno reconocimiento de la banca pública de Cataluña.
+@q
+Reclamaremos el pleno reconocimiento de la banca pública de Cataluña
+@@@ erc-0548
+@t
+- Derogaremos la Ley de Unidad de mercado.
+@q
+Derogaremos la Ley de Unidad de mercado
+@@@ erc-0549
+@t
+- Intensificaremos las competencias de la Autoridad Catalana de la Competencia (ACCO) para que incremente su tarea de defensa y promoción de la competencia.
+@@@ erc-0550
+@t
+- Velaremos por evitar y revertir posiciones de dominio del mercado, sea de empresa o de formato, que cuestionen los intereses de las personas consumidoras.
+@@@ erc-0551
+@t
+- Acabaremos con las prácticas abusivas ejercidas por las grandes empresas constructoras del Estado e implementaremos sanciones realmente desincentivadoras para evitar los cárteles de empresas.
+@@@ erc-0552
+@t
+- Regularemos para garantizar transparencia en la cadena de producción y distribución alimentaria, publicando los precios y márgenes de beneficio de los diferentes agentes.
+@@@ erc-0553
+@t
+- Impulsaremos medidas que mejoren el acceso de las PYMES a la contratación pública.
+@@@ erc-0554
+@t
+- Aprobaremos una regulación ambiciosa de debida diligencia de las grandes empresas multinacionales en derechos humanos y medioambientales, que reconozca el papel del Centro de Derechos Humanos y Empresa –actualmente en trámite parlamentario– para desplegar esta regulación en Cataluña.
+@@@ erc-0555
+@t
+El desequilibrio territorial, que hace años que afecta al país, se debe a que las nuevas generaciones se forman en conocimientos que, en el desarrollo de su proyecto profesional, les lleva a vivir y a trabajar en la ciudad y, por tanto, a que se marchen de las zonas rurales de origen. Este hecho tiene una repercusión directa en el relevo generacional del sector primario ya que se ve afectado por esta marcha de jóvenes.
+
+Pero hay otras causas que dependen exclusivamente de la actividad del sector primario. Por un lado, la dificultad para acceder a la tierra, ya sea a causa de los precios provocados, en parte, por la aparición de capitales inversores que acaparan este recurso básico y que dificulta el dimensionamiento de las empresas familiares agrarias, arraigadas en el territorio y que forman parte de la historia del país. Un dimensionamiento que les debe permitir seguir produciendo alimentos de calidad, sanos, buenos y seguros, asegurar su seguridad alimentaria y compitiendo en un mercado global, cumpliendo, además, con todos los requerimientos que piden los diferentes niveles de la administración.
+@@@ erc-0556
+@t
+Por otro lado, el desequilibrio en la distribución del valor en la cadena agroalimentaria, que hace que el valor añadido se concentre, mayoritariamente, en la transformación y en la comercialización. Este desequilibrio hace que, con los precios que perciben las empresas familiares agrarias, se mantengan en el umbral de la rentabilidad, o incluso por debajo, lo que pone en riesgo su viabilidad y por tanto, su continuidad, además de hacerlas muy dependientes de las ayudas de la política europea y de las diferentes administraciones. Y este no era, ni es el objetivo principal de la PAC, que es el de ayudar a la renta, no ayudar a que sobrevivan gracias a las ayudas. Por tanto, se debe continuar desarrollando y mejorando la ley de medidas para mejorar el funcionamiento de la cadena alimentaria y su aplicación.
+
+Es necesario incidir en la incorporación de la tecnología disponible para la mejora de las condiciones de producción, tecnología que debe permitir hacerlo en mejores condiciones, con más seguridad y haciendo un uso racional y sostenible de los recursos que necesita la actividad primaria, porque el objetivo es producir alimentos para toda la población, pero también, y pensando en las generaciones futuras, dejarles un sector primario viable y consolidado, que pueda cubrir, de manera segura, sus necesidades.
+@@@ erc-0557
+@t
+El futuro del sector agrario pasa por ser sostenible desde el punto de vista económico, ambiental y social. La sostenibilidad desde el punto de vista económico tiene su base en la competitividad, para poder operar en un mercado globalizado y en su rentabilidad para garantizar la continuidad, en el futuro, de unas empresas, muchas de base familiar, que aseguren una producción de alimentos seguros y de calidad, con el objetivo de alcanzar el máximo nivel de soberanía alimentaria.
+
+La sostenibilidad desde el punto de vista ambiental ligada a trabajar una utilización de los recursos de manera respetuosa con el entorno y el medio, de manera que el efecto sobre estos sea lo más neutro posible, y que le debe permitir contribuir a la adaptación, de nuestro país, a la situación de cambio climático. La sostenibilidad social se basa en asegurar la base familiar de las empresas agrarias, que son las que están ligadas al territorio y aseguran el respeto, la gestión y el equilibrio territorial y la consolidación de población en el territorio.
+@@@ erc-0558
+@t
+1. **La calidad y la seguridad alimentaria como base de la confianza** del consumidor en el sector agrario, con productos agroalimentarios sanos, seguros y de calidad, con el objetivo de consolidar los mercados y de atender las demandas de los consumidores.
+@@@ erc-0559
+@t
+2. **La competitividad y la sostenibilidad como base de un sector agrario fuerte**, que oriente sus producciones a los mercados, con variedades rentables y adaptadas al medio, y acompañado de una buena regulación de la cadena alimentaria.
+@@@ erc-0560
+@t
+3. **La implementación de prácticas agrarias medioambientalmente sostenibles** con el objetivo de adaptar las condiciones de cultivo al cambio climático, de modernizar el regadío para un uso más eficiente del agua, de custodiar el territorio, de favorecer la biodiversidad, la reducción de los residuos fitosanitarios y la gestión eficiente de los fertilizantes orgánicos y minerales, así como de evitar la contaminación de las aguas, de los suelos y del aire y fomentar la ganadería extensiva con la transición de la ganadería intensiva hacia un modelo más sostenible y de mejora del bienestar animal.
+@@@ erc-0561
+@t
+4. **La investigación y la transferencia tecnológica para garantizar el futuro,** con la obtención de nuevas variedades propias orientadas a las demandas del consumidor y del mercado, la modernización de los procesos productivos y de transformación de los productos agroalimentarios.
+@@@ erc-0562
+@t
+5. **La transformación digital del sector agroalimentario**, clave y necesaria para mantener la competitividad y mejorar su sostenibilidad.
+@@@ erc-0563
+@t
+6. **El fortalecimiento de la condición de potencia marítima en el ámbito euromediterráneo**, con el establecimiento de un sistema de gobernanza marítima moderno y eficiente, que asegure una gestión sostenible de los recursos pesqueros y el pleno desarrollo de los sectores tradicionales y emergentes de la economía azul.
+@@@ erc-0564
+@t
+7. **El desarrollo de una política forestal sostenible** a partir del fomento y la creación de asociaciones y de la unión de la propiedad forestal, para aprovechar los productos del bosque y valorizarlo como un elemento clave en la lucha contra el cambio climático y la prevención de incendios, con la finalidad de buscar destinos de mayor valor añadido, impulsando la construcción de viviendas de madera y fomentando la utilización de la biomasa forestal para la generación de energía.
+@@@ erc-0565
+@t
+- Trabajar por un modelo descentralizado de aplicación de la PAC, (que tendrá que ser de cara al próximo periodo que empezará en 2028 pero que se tendrá que empezar a hablar a finales de 2025). Acercar la definición de la PAC al territorio y a las empresas para hacer la política agrícola europea más eficiente para asegurar los objetivos propuestos.
+@@@ erc-0566
+@t
+- Rehacer el sistema de distribución de los fondos europeos que penalizan a Cataluña, de manera clara, y que beneficia a territorios que no ejecutan todos los fondos que se les otorgan, hecho que con el Plan Estratégico actual, penalizará al resto de territorios que hacen los deberes y tienen un alto nivel de ejecución.
+@@@ erc-0567
+@t
+- Impulsar un reequilibrio de los fondos financieros europeos destinados a planes de desarrollo rural. Se debe prever un nuevo mecanismo de distribución de los fondos FEADER que tenga en cuenta el ritmo de ejecución, corrigiendo los criterios establecidos por los gobiernos del Partido Popular y evitando que queden fondos sin ejecutar como sucede en la actualidad.
+@@@ erc-0568
+@t
+- Modificar la ley de la cadena alimentaria en la línea de la mejora de los precios para los productores, el equilibrio y la transparencia de la cadena.
+@@@ erc-0569
+@t
+- Modificar el sistema de seguros agrarios para adaptarlo a las nuevas necesidades y requerimientos de las empresas agrarias, con el fin de transformarlos en una buena herramienta de compensación por daños a causa de inclemencias meteorológicas.
+@@@ erc-0570
+@t
+- Constituir la comisión estatal de simplificación administrativa agroalimentaria que establezca las bases para que los territorios puedan adoptar medidas de simplificación en la gestión y trámites de las empresas agroalimentarias y las explotaciones.
+@@@ erc-0571
+@t
+- Reclamar al Gobierno del Estado, en su responsabilidad hacia el sector primario, la participación presupuestaria en la modernización de las infraestructuras de regadío del país para que puedan hacer una gestión del agua más eficiente adaptada a la realidad climática de sequías y fenómenos meteorológicos extremos, especialmente en la cuenca compartida (Ebro, Júcar y Segura), pero también en las cuencas internas.
+@@@ erc-0572
+@t
+- Pedir intervenir directamente en la gestión de la cuenca del Segre, para poder tomar las decisiones necesarias. Decisiones que afecten directamente a las empresas catalanas. Esta gestión incluye la capacidad de decidir sobre el potencial excedente de agua generado con la modernización del Urgell.
+@@@ erc-0573
+@t
+- Exigir al Estado el traspaso o delegación de competencias integrales en gestión pesquera en todas las aguas territoriales del Estado contiguas a Cataluña, el País Valenciano e Islas Baleares. El Estado español ha demostrado reiteradamente su incapacidad de atender los intereses de la pesca de los Países Catalanes y ha limitado la aplicación del modelo de éxito de gestión pesquera basado en la cogestión, que goza del consenso del territorio y de los agentes sectoriales, científicos y sociales.
+@q
+Exigir al Estado el traspaso o delegación de competencias integrales en gestión pesquera en todas las aguas territoriales del Estado contiguas a Cataluña, el País Valenciano e Islas Baleares.
+@@@ erc-0574
+@t
+- Exigir al Estado que permita a los gobiernos de Cataluña, País Valenciano e Islas Baleares desarrollar la ordenación del espacio marítimo en el conjunto de las aguas costeras del país, tal y como posibilita la Directiva 2014/89/UE del Parlamento Europeo y del Consejo, de 23 de julio de 2014.
+@@@ erc-0575
+@t
+- Promover una regulación del cáñamo con finalidades industriales y el cannabis no psicoactivo que proteja a las personas que son cultivadoras, comercializadoras y usuarias. Hay que avanzar en la regulación integral del cannabis con el objetivo de dar seguridad jurídica a las actividades de producción, comercialización y consumo de los productos derivados del cáñamo industrial, siempre respetando las competencias autonómicas y el principio de subsidiariedad en materia de protección de la seguridad ciudadana, sanidad y agricultura.
+@@@ erc-0576
+@t
+- Ampliar el ámbito geográfico a todos los territorios del Estado donde se permite contratar el seguro del Mildiu, para acabar con los agravios comparativos entre productores y entre territorios.
+@@@ erc-0577
+@t
+- Creación de un centro de caracterización e identificación de variedades de viña en Cataluña.
+@@@ erc-0578
+@t
+- Modificación del mecanismo de experimentación en variedades experimentales de viña.
+@@@ erc-0579
+@t
+Unas de las grandes perjudicadas por la crisis fueron las pequeñas y medianas empresas, que fueron excluidas del acceso al crédito, tanto de la banca privada como del mismo ICO.
+
+El Estado español lejos de garantizar la competitividad de las pymes y ayudarlas a desarrollarse, ha aplicado sistemáticamente políticas que nos han llevado a un escenario de agravio comparativo de las pymes respecto a las grandes empresas del IBEX35. Especialmente grave en el caso catalán, en tanto que las pequeñas y medianas empresas son la base del tejido productivo de Cataluña, ya que suponen el 99,8 % del total de empresas y el 69,9 % del empleo.
+
+La concentración empresarial y situaciones de dominio del mercado producida en los últimos años, sin las medidas de protección y regulación necesarias, ha comportado una situación de desigualdad de condiciones a la hora de operar en el mercado entre las grandes empresas y las pymes.
+@@@ erc-0580
+@t
+Las pequeñas y medianas empresas son las grandes marginadas de una contratación pública que está diseñada para beneficiar a las grandes empresas mediante la licitación de grandes lotes. No obstante, una vez ganados estos grandes lotes, las grandes empresas subcontratan a precios de explotación a las pymes, que son las que verdaderamente acaban implementando las obras, pero sin tener una justa correlación en los beneficios. Y peor aún, las pymes son las que acaban financiando la obra, asumiendo los riesgos y sufriendo la escandalosa y legalmente aceptada morosidad en el pago de las grandes empresas.
+
+La morosidad de las grandes empresas con las pymes es un problema persistente que lastra la competitividad y dispara la asfixia financiera de las pequeñas y medianas empresas. Y por descontado, este proceso de precarización en la subcontratación de las pymes supone también un proceso de precarización de las condiciones laborales y salariales de las trabajadoras y los trabajadores. Ambos son las víctimas de un juego perverso en el que los que menos ganan son los que verdaderamente ponen el dinero y el esfuerzo productivo. Un juego en perfecta sintonía con el hecho de que la economía productiva soporte mayor carga impositiva que las grandes empresas.
+@@@ erc-0581
+@t
+Más allá de la negativa incidencia de la crisis y de las políticas subsiguientes, el proceso regresivo que están sufriendo las pequeñas y medianas empresas en el Estado español está claramente vinculado a una legislación que perjudica su competitividad y compromete su futuro.
+
+Como ejemplo ilustrativo de la situación de dominio que genera desigualdades, tenemos que destacar que si los altos directivos de las empresas del IBEX 35 cobraban hasta 23 veces más que sus trabajadores, después de la crisis ya cobran 25 veces más. Parece, pues, que aquellos que predican austeridad y reformas laborales para bajar los salarios a sus trabajadores no se las aplican a ellos mismos.
+@@@ erc-0582
+@t
+En la actualidad nos encontramos en una situación de emergencia climática y deslocalización de la industria, agravada por la subida del precio de las materias primas y de los recursos energéticos.
+
+El incremento del precio de la energía está afectando de lleno a la industria intensiva en consumo de gas, como la industria de la cerámica en el País Valenciano. La industria representa un 36 % del PIB en Castellón, donde se concentra la mayor parte de esta industria cerámica en el Estado español. Además, en un contexto de sequía, hay que tener en cuenta cómo esta afecta a la industria intensiva en consumo de agua, como la cárnica o la textil.
+
+La electrificación del sector automovilístico es también uno de los grandes retos de nuestro país para combatir la emergencia climática. La prohibición de venta de motores de combustión necesita, como respuesta, el desarrollo de una red de puntos de recarga de vehículos eléctricos, el desarrollo y producción de baterías y también la expansión de una red de hidrógeno verde para el transporte pesado y para el transporte público.
+@@@ erc-0583
+@t
+El Estado español ha desarrollado una legislación que ha frenado el desarrollo de la red de puntos de recarga de vehículos eléctricos y de hidrógeno, con una excesiva burocracia y plazos inaplicables, sumado a la falta de mano de obra cualificada. Los Países Catalanes se están quedando atrás debido a la ineficacia del Estado. Para contrarrestarlo, Esquerra Republicana impulsó la creación de una subcomisión para el despliegue de infraestructuras de recarga del vehículo eléctrico y de hidrógeno, para constatar qué falla y qué medidas se pueden llevar a cabo desde el ámbito legislativo.
+
+Por otra parte, y también a nivel legislativo, no se ha sacado adelante ni el Pacto de Estado de Industria ni la ley de industria, que se ha quedado en el cajón del ministerio en forma de anteproyecto. De este modo, la normativa que regula el sector sigue siendo la de hace 30 años, y por tanto anacrónica.
+@@@ erc-0584
+@t
+El futuro pasa por un impulso decidido hacia la electrificación del transporte y de la industria, que deje de depender de los recursos naturales del exterior. También por un aumento de la mano de obra cualificada, la formación con nuevas competencias y el reciclaje profesional adecuado a la nueva revolución industrial. Hay que poner el foco también en la digitalización y, en consecuencia, en la ciberseguridad en un mundo empresarial cada vez más interconectado. Es necesario que la nueva legislación vaya de acuerdo con los nuevos procesos industriales y que no se quede anclada en el pasado.
+@@@ erc-0585
+@t
+Los Países Catalanes tienen el reto de convertirse en uno de los motores económicos de Europa, y serlo por la única vía posible: un tejido empresarial diverso, competitivo y sostenible. Por eso tenemos que construir un modelo económico basado en la economía productiva, la digitalización de los modelos de negocio y una red logística puntera. Y para hacerlo hay que aprovechar el talento humano a partir de la formación, la investigación y la innovación, y mantener el estado del bienestar para contribuir a una mayor igualdad social y sostenibilidad ambiental.
+@@@ erc-0586
+@t
+1. **El reto de pensar en grande**. Los Países Catalanes no disponemos de grandes reservas de materias primas, por tanto solo podemos ser competitivos en capital humano, en valor añadido, en calidad del trabajo, en intangibles como nuestros valores, o en la confianza entre instituciones, administración e iniciativa privada, en la capacidad de colaboración y coordinación.
+@@@ erc-0587
+@t
+2. **La administración debe tener una visión emprendedora** y debe contribuir a impulsar proyectos estratégicos para el país. Y a la vez, cualquier proyecto que busque la complicidad de las administraciones públicas debe partir de una inequívoca responsabilidad social. Ser capaces de poner en valor la visión emprendedora de la administración y la responsabilidad social de los proyectos empresariales tiene un efecto multiplicador. Por eso, hay que sustituir la cultura de la desconfianza por la cultura de la colaboración.
+@@@ erc-0588
+@t
+3. **De la economía del volumen a la economía del valor**. La economía del volumen busca rendimientos a corto plazo, sin pensar en las consecuencias a medio y largo plazo. En cambio, lo que necesitamos es mirar hacia el futuro pensando en una economía de valor, que busca rendimientos sólidos y sostenibles y que genera un sistema económico más estable. Los modelos de negocio basados únicamente en el volumen, que no incorporan las externalidades negativas que generan, deben evolucionar hacia modelos centrados en el valor.
+@@@ erc-0589
+@t
+4. **La equidad de género aporta bienestar a las personas y rentabilidad a las empresas**. Defender la igualdad de género siempre es, simplemente, una cuestión de justicia, de derechos y de oportunidades. Pero a la vez, tenemos que saber aprovechar y reivindicar que cuando las instituciones, las organizaciones y, en general, cuando cualquier grupo humano está equilibrado desde el punto de vista de género se enriquece la inteligencia colectiva, se toman mejores decisiones y se establecen mejores relaciones interpersonales.

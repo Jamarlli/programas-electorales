@@ -1,0 +1,17 @@
+{
+ "descripcion": "Reglas de validar_taxonomia.py para esta elección: los umbrales de reglas.json (raíz) y dos límites más altos, por el retoque del 23-12-2026. posicion_max: 80, por los nombres fijados en eje-competencias-autonomicas («devolver», 78 caracteres) y eje-modelo-territorial («autonomico», 72). posiciones_max: 5, por eje-ucrania-armas.",
+ "subtema_min_programas": 1,
+ "subtema_min_por_programa": 1,
+ "subtema_solo_min_extractos": 1,
+ "subtema_solo_min_pct": 0,
+ "bloques_min": 1,
+ "bloques_max": 999,
+ "subtemas_por_bloque_min": 1,
+ "subtemas_por_bloque_max": 999,
+ "subtemas_total_aviso_min": 1,
+ "subtemas_total_aviso_max": 999,
+ "subtema_max_pct": 100,
+ "subtema_min_extractos": 1,
+ "posicion_max": 80,
+ "posiciones_max": 5
+}

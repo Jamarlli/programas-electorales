@@ -1,0 +1,2617 @@
+[
+ {
+  "id": "psoe-1323",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Planes estratégicos en Conferencias Sectoriales y plan general de la Conferencia de Presidentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1324",
+  "subtema": "inst-administracion",
+  "otros": [
+   "agri-rural"
+  ],
+  "titular": "Fortalecer «La Administración cerca de ti» en más de 3.000 municipios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1325",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Reformar el Senado como cámara de representación territorial",
+  "ejes": [
+   {
+    "eje": "eje-senado",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1326",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Promover un Pacto por la Política Local con autonomía y financiación adecuada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1327",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Reformar en profundidad la Ley de Bases de Régimen Local",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1328",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Mejorar la financiación local con tributos propios mínimos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1329",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Elaborar un Estatuto de Municipios de Menor Población",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1330",
+  "subtema": "terr-local",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Modernizar y digitalizar las administraciones locales, con atención a zonas rurales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1331",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "La financiación autonómica y local, ligada al Estado del bienestar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1332",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Lograr un consenso para actualizar el modelo de financiación autonómica caducado en 2013",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1333",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Situar a las personas en el centro del debate sobre financiación autonómica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1334",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Aprobar en un año un nuevo sistema de financiación autonómica",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1335",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "san-sns",
+   "edu-centros"
+  ],
+  "titular": "Inversión mínima del 7 % del PIB en sanidad y 5 % en educación",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1336",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Reconocer el mayor coste por población, superficie o insularidad en la financiación",
+  "ejes": [
+   {
+    "eje": "eje-financiacion-2023",
+    "posicion": "reformar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1337",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Reformar la financiación local con un nuevo marco de competencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1338",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Medidas sobre ayudas a zonas afectadas por catástrofes naturales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1339",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Agilizar las ayudas por daños de catástrofes naturales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1340",
+  "subtema": "jus-policia",
+  "otros": [
+   "agri-rural"
+  ],
+  "titular": "Ampliar las ayudas por catástrofes en el medio rural y municipios pequeños",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1341",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Incrementar los recursos dedicados a paliar las catástrofes naturales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1342",
+  "subtema": "der-general",
+  "otros": [],
+  "titular": "Desarrollar nuevos derechos ante el cambio climático y la digitalización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1343",
+  "subtema": "der-general",
+  "otros": [
+   "san-ive",
+   "san-eutanasia"
+  ],
+  "titular": "Blindar como derechos fundamentales el aborto, la muerte digna y las pensiones, entre otros",
+  "ejes": [
+   {
+    "eje": "eje-eutanasia-2023",
+    "posicion": "mantener"
+   }
+  ],
+  "nota": "EJE NUEVO: ¿Blindar la interrupción voluntaria del embarazo como derecho fundamental? → sí, para que no pueda derogarla una mayoría coyuntural"
+ },
+ {
+  "id": "psoe-1344",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Reformar el artículo 49 de la Constitución para suprimir el término «disminuidos»",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1345",
+  "subtema": "der-igualdad-genero",
+  "otros": [],
+  "titular": "Aprobar la ley de representación paritaria de mujeres y hombres",
+  "ejes": [
+   {
+    "eje": "eje-paridad-2023",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1346",
+  "subtema": "der-general",
+  "otros": [],
+  "titular": "Implementar el II Plan Nacional de Derechos Humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1347",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Poner en marcha la Autoridad Independiente para la Igualdad de Trato",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1348",
+  "subtema": "amb-general",
+  "otros": [
+   "amb-agua-abastecimiento"
+  ],
+  "titular": "Pacto de Estado por la Garantía de los Derechos Medioambientales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1349",
+  "subtema": "amb-biodiversidad",
+  "otros": [],
+  "titular": "Permitir la defensa judicial de ecosistemas amenazados, como con el Mar Menor",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1350",
+  "subtema": "amb-general",
+  "otros": [],
+  "titular": "Reforzar la Fiscalía de Medio Ambiente contra los delitos ecológicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1351",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Velar por el cumplimiento de la Carta de Derechos Digitales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1352",
+  "subtema": "trab-jornada",
+  "otros": [
+   "dig-industria"
+  ],
+  "titular": "Mejorar el derecho a la desconexión digital de los trabajadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1353",
+  "subtema": "soc-infancia",
+  "otros": [],
+  "titular": "Impulsar nuevos derechos que protejan a los menores en el ámbito tecnológico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1354",
+  "subtema": "dig-telecom",
+  "otros": [
+   "soc-dependencia"
+  ],
+  "titular": "Eliminar barreras tecnológicas para personas mayores y residentes rurales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1355",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Regular los requisitos del derecho al testamento digital",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1356",
+  "subtema": "dig-industria",
+  "otros": [],
+  "titular": "Crear un certificado de respeto a los derechos digitales en las webs",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1357",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Balance de seguridad ciudadana: más agentes, retribuciones y medios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1358",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "El Sistema Nacional de Protección Civil ante el cambio climático",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1359",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Seguir adecuando el número de efectivos para garantizar la seguridad ciudadana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1360",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Invertir en medios y formación en ciberseguridad de las Fuerzas de Seguridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1361",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Reforzar las plantillas policiales en cada comarca y pueblo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1362",
+  "subtema": "jus-policia",
+  "otros": [
+   "der-violencia-genero"
+  ],
+  "titular": "Extender fuera de zonas urbanas las especialidades de la Guardia Civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1363",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "Combatir las estructuras mafiosas que delinquen con las ocupaciones de vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1364",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Fortalecer las políticas resocializadoras del sistema penitenciario para evitar la reincidencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1365",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Balance: 14.381 plazas netas de policías y guardias civiles desde 2018",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1366",
+  "subtema": "jus-policia",
+  "otros": [
+   "viv-suelo"
+  ],
+  "titular": "Culminar la rehabilitación energética de cuarteles en 160 municipios rurales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1367",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Garantizar la seguridad en los pueblos y las explotaciones agrarias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1368",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Incrementar las plantillas de la Guardia Civil en el medio rural",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1369",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Entradilla de las medidas sobre seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1370",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Actualizar la regulación de la seguridad privada ante los avances tecnológicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1371",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Adaptar la legislación para una prestación óptima de la seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1372",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Entradilla de las medidas de emergencias frente al cambio climático",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1373",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Potenciar el Sistema Nacional de Protección Civil ante emergencias y catástrofes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1374",
+  "subtema": "jus-policia",
+  "otros": [
+   "amb-costas"
+  ],
+  "titular": "Prevenir incendios e inundaciones y coordinar la respuesta a las catástrofes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1375",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Aumentar las ayudas públicas a personas afectadas por emergencias y catástrofes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1376",
+  "subtema": "der-general",
+  "otros": [],
+  "titular": "Compromiso con la igualdad y con la erradicación de la violencia machista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1377",
+  "subtema": "der-violencia-genero",
+  "otros": [],
+  "titular": "Destinar más agentes contra la violencia de género y potenciar VioGén",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1378",
+  "subtema": "der-igualdad-laboral",
+  "otros": [
+   "jus-policia"
+  ],
+  "titular": "Avanzar en la igualdad en la Policía Nacional y la Guardia Civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1379",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Mejorar la protección de las víctimas de los delitos de odio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1380",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Dar una respuesta ordenada a la migración irregular desde la seguridad humana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1381",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Política migratoria que reduzca llegadas irregulares y salve vidas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1382",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Desmantelar en origen las mafias que trafican con seres humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1383",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Reforzar las capacidades de la Oficina de Asilo y Refugio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1384",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Objetivo de reducir un 50 % la siniestralidad vial mortal y grave",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1385",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Reforzar las medidas para alcanzar cero víctimas mortales en carretera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1386",
+  "subtema": "trans-carreteras",
+  "otros": [],
+  "titular": "Proteger a los usuarios vulnerables de las vías de comunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1387",
+  "subtema": "trans-publico",
+  "otros": [
+   "viv-suelo"
+  ],
+  "titular": "Diseñar ciudades sostenibles para las personas y no para los automóviles",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1388",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Una administración pública moderna, accesible, proactiva y disponible 24 horas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1389",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Elaborar una cartera básica de servicios públicos esenciales con lenguaje claro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1390",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Poner en marcha una agenda ciudadana individualizada con los trámites",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1391",
+  "subtema": "inst-administracion",
+  "otros": [
+   "agri-rural"
+  ],
+  "titular": "Atención presencial sin cita previa obligatoria y punto en cada municipio pequeño",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1392",
+  "subtema": "inst-administracion",
+  "otros": [
+   "trab-activas",
+   "soc-dependencia"
+  ],
+  "titular": "Limitar por ley a 30 días la recepción de las prestaciones más importantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1393",
+  "subtema": "inst-administracion",
+  "otros": [
+   "dig-telecom"
+  ],
+  "titular": "Crear un asistente personal de registro y tramitación para evitar exclusión digital",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1394",
+  "subtema": "inst-administracion",
+  "otros": [
+   "soc-dependencia"
+  ],
+  "titular": "Protocolo de atención preferente para mayores de 65 años en la Administración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1395",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Defensa de un empleo público de calidad, estable, flexible e innovador",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1396",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Garantizar la carrera profesional y la formación personalizada del personal público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1397",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Proponer un II Acuerdo Marco para una Administración del Siglo XXI",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1398",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Negociar un programa de atracción de talento y rejuvenecimiento de plantillas públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1399",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Impulsar un programa incentivado de mentorización para el nuevo personal funcionario",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1400",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Regular Ofertas de Empleo Público plurianuales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1401",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Culminar la estabilización del empleo público temporal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1402",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Aprobar la Ley de Función Pública de la Administración del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1403",
+  "subtema": "inst-administracion",
+  "otros": [
+   "trab-jornada"
+  ],
+  "titular": "Impulsar el puesto de trabajo digital y el teletrabajo de empleados públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1404",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Introducir retribución variable ligada al rendimiento en el sector público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1405",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Transformar el INAP en agencia de gestión del empleo público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1406",
+  "subtema": "der-igualdad-laboral",
+  "otros": [
+   "inst-administracion",
+   "der-lgtbi"
+  ],
+  "titular": "Nuevo Plan de Igualdad y contra el acoso sexual en la Administración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1407",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Elevar al 10 % la reserva de empleo público para personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1408",
+  "subtema": "inst-administracion",
+  "otros": [
+   "viv-alquiler"
+  ],
+  "titular": "Incentivar el alquiler al personal público donde sea difícil acceder a vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1409",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Ampliar las becas para opositores y descentralizar las pruebas de acceso",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1410",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Compromiso con la transparencia, la integridad y la rendición de cuentas administrativas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1411",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Aprobar la Ley de Lobbies con un registro público y gratuito",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1412",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Regular las incompatibilidades del personal público para evitar puertas giratorias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1413",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Aprobar el V Plan de Gobierno Abierto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1414",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Avanzar en eficiencia administrativa con una gestión basada en datos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1415",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Simplificar y agilizar los procedimientos de contratación administrativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1416",
+  "subtema": "inst-administracion",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Garantizar el pago a las empresas adjudicatarias de contratos públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1417",
+  "subtema": "inst-administracion",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Luchar contra la morosidad con las subcontratas en los contratos públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1418",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Crear una agencia de gestión de prestaciones sociales públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1419",
+  "subtema": "der-general",
+  "otros": [],
+  "titular": "Informe anual sobre el cumplimiento de los preceptos y derechos constitucionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1420",
+  "subtema": "inst-administracion",
+  "otros": [],
+  "titular": "Territorializar las ofertas de empleo público para evitar desplazamientos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1421",
+  "subtema": "inst-administracion",
+  "otros": [
+   "soc-familias"
+  ],
+  "titular": "Solicitar en el hospital la inscripción del nacimiento, prestaciones y tarjeta sanitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1422",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Balance de regeneración democrática: transparencia y lucha contra la corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1423",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Balance de transparencia: bases de la reforma legal e informe «Cumpliendo»",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1424",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Balance de gobierno abierto y participación: IV Plan 2022-2024",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1425",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Seguir avanzando en transparencia y lealtad a la Constitución y las instituciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1426",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Culminar la reforma de la Ley de Transparencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1427",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Publicar agendas, gastos de viajes y bienes completos de altos cargos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1428",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Aprobar leyes de grupos de interés y de prevención de conflictos de intereses",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1429",
+  "subtema": "inst-organos",
+  "otros": [],
+  "titular": "Suprimir los aforamientos en casos ajenos al ejercicio del cargo",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los aforamientos de los cargos públicos? → suprimirlos en los casos ajenos al ejercicio del cargo"
+ },
+ {
+  "id": "psoe-1430",
+  "subtema": "inst-corrupcion",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Reforzar la política pública de apertura de datos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1431",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Impulsar un nuevo Estatuto del Consejo de Transparencia y Buen Gobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1432",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Reforzar la Autoridad de Protección del Informante y aprobar una Estrategia Anticorrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1433",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Aprobar la Estrategia Nacional de Lucha contra las Campañas de Desinformación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1434",
+  "subtema": "inst-corrupcion",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Incorporar el programa «Cumpliendo» a la futura Ley de Transparencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1435",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Constituir una red de laboratorios de participación ciudadana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1436",
+  "subtema": "inst-electoral",
+  "otros": [
+   "inst-corrupcion"
+  ],
+  "titular": "Culminar la huella normativa para la participación ciudadana en las normas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1437",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Desarrollar procesos de democracia deliberativa en iniciativas de alto impacto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1438",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Hacer obligatoria la rendición de cuentas del Gobierno ante Cortes y ciudadanía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1439",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Promover la renovación de órganos constitucionales, especialmente el CGPJ",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1440",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Hacer obligatorios por ley los debates electorales",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Deben ser obligatorios por ley los debates electorales? → sí"
+ },
+ {
+  "id": "psoe-1441",
+  "subtema": "inst-electoral",
+  "otros": [],
+  "titular": "Reforzar el Pacto Antitransfuguismo y extenderlo a cargos no electos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1442",
+  "subtema": "inst-corrupcion",
+  "otros": [
+   "inst-organos"
+  ],
+  "titular": "Reformar los Reglamentos de las Cortes para incorporar la huella legislativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1443",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Balance de la modernización de la Justicia en los últimos cuatro años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1444",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Garantizar el acceso al servicio público de Justicia con Justicia 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1445",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Facilitar el acceso democratizador a las profesiones jurídicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1446",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Defender el modelo vigente de elección del gobierno del Poder Judicial",
+  "ejes": [
+   {
+    "eje": "eje-cgpj-2023",
+    "posicion": "parlamento"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1447",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Exigir la renovación inmediata del CGPJ con el sistema actual de elección",
+  "ejes": [
+   {
+    "eje": "eje-cgpj-2023",
+    "posicion": "parlamento"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1448",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Entradilla: garantizar el derecho de acceso al servicio público de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1449",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Continuar el desarrollo del Plan de Justicia 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1450",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Reforzar la Carta de Derechos de los ciudadanos ante la Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1451",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Intensificar la justicia gratuita y dignificar el turno de oficio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1452",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Promover la orientación jurídica y los medios de solución de controversias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1453",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Promover la aprobación inmediata de la Ley de Derecho de Defensa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1454",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Fomentar el uso de un lenguaje sencillo en la Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1455",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Impulsar la mediación y la Justicia restaurativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1456",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Incrementar el número de jueces y fiscales hacia las ratios europeas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1457",
+  "subtema": "jus-administracion",
+  "otros": [
+   "der-igualdad-laboral"
+  ],
+  "titular": "Nuevo Plan de Igualdad del Servicio Público de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1458",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Potenciar los servicios de interpretación y traducción judiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1459",
+  "subtema": "jus-cgpj",
+  "otros": [],
+  "titular": "Ampliar las becas para el acceso a las carreras jurídicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1460",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Reforzar los equipos psicosociales en la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1461",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Modernizar el Instituto de Toxicología y los Institutos Médico Legales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1462",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Promover la interoperabilidad y la digitalización de la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1463",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Aprobar las leyes de Eficiencia Organizativa, Procesal y Digital de la Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1464",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Digitalizar la Justicia con servicios más rápidos y disponibles 24/7",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1465",
+  "subtema": "jus-administracion",
+  "otros": [
+   "dig-industria"
+  ],
+  "titular": "Implantar la Carta de Derechos Digitales en el Servicio Público de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1466",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Conectar digitalmente todos los órganos judiciales antes de acabar la legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1467",
+  "subtema": "dig-industria",
+  "otros": [
+   "jus-administracion"
+  ],
+  "titular": "Regular el uso de la IA centrada en seguridad y derechos fundamentales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1468",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Poner en marcha la Carpeta Justicia para trámites y consulta de expedientes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1469",
+  "subtema": "jus-administracion",
+  "otros": [
+   "eco-pymes"
+  ],
+  "titular": "Implementar plataformas digitales para agilizar procedimientos concursales y de ejecución",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1470",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Implantar Oficinas de Justicia en los municipios a partir de los Juzgados de Paz",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1471",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Plan con ayuntamientos para conectar por videoconferencia con los tribunales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1472",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Plan de Renovación Sostenible de edificios y sedes judiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1473",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Agilizar los trámites para adquirir la nacionalidad española",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1474",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Crear el Bosque de la Justicia con zonas verdes en sedes judiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1475",
+  "subtema": "jus-administracion",
+  "otros": [
+   "trab-jornada"
+  ],
+  "titular": "Plan de conciliación en la Justicia con base en el teletrabajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1476",
+  "subtema": "jus-administracion",
+  "otros": [
+   "soc-servicios"
+  ],
+  "titular": "Conectar la Justicia y la Administración Local para proteger a personas vulnerables",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1477",
+  "subtema": "der-trata",
+  "otros": [],
+  "titular": "Aprobar una Ley integral contra la Trata y la Explotación de Seres Humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1478",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Plan contra los delitos de odio, especialmente los cometidos en Internet",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1479",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Reforma integral de la Ley de Enjuiciamiento Criminal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1480",
+  "subtema": "jus-penal",
+  "otros": [],
+  "titular": "Aprobar la ley de Equipos Conjuntos de Investigación y Agentes encubiertos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1481",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "La ocupación ilegal de viviendas, un hecho grave que debe combatirse",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1482",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "Garantizar el desalojo de ocupas ilegales en un máximo de 48 horas",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿En qué plazo debe desalojarse una vivienda ocupada ilegalmente? → en un máximo de 48 horas"
+ },
+ {
+  "id": "psoe-1483",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "Abordar la ocupación desde el derecho a la vivienda y la atención social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1484",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "Combatir las estructuras mafiosas que delinquen con las ocupaciones de vivienda",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1485",
+  "subtema": "viv-okupacion",
+  "otros": [],
+  "titular": "Defender la propiedad privada ante las ocupaciones conflictivas e ilegales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1486",
+  "subtema": "jus-administracion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Profundizar en la cogobernanza de la Justicia con las Comunidades Autónomas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1487",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Implementar nodos de interoperabilidad entre los sistemas procesales autonómicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1488",
+  "subtema": "jus-administracion",
+  "otros": [],
+  "titular": "Intensificar la cooperación para la creación de unidades judiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1489",
+  "subtema": "jus-administracion",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Dar dimensión europea e internacional a la Conferencia Sectorial de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1490",
+  "subtema": "der-violencia-genero",
+  "otros": [
+   "der-igualdad-genero"
+  ],
+  "titular": "Trabajar en la Estrategia de igualdad de género de la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1491",
+  "subtema": "jus-policia",
+  "otros": [],
+  "titular": "Mejorar los medios contra el crimen organizado y transnacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1492",
+  "subtema": "inst-corrupcion",
+  "otros": [],
+  "titular": "Poner en funcionamiento la Autoridad Independiente de protección del informante",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1493",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Implicarse en la persecución de los crímenes internacionales en Ucrania",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1494",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Potenciar la participación del Ministerio de Justicia en foros internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1495",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Incorporar a la ley nacional las pautas de verdad, justicia y reparación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1496",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Formar a los operadores jurídicos en Justicia internacional y Derechos Humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1497",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Introducir mecanismos de refuerzo para apoyar a la Corte Penal Internacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1498",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "La memoria democrática como cuestión de Estado y defensa de su ley",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1499",
+  "subtema": "der-memoria",
+  "otros": [
+   "edu-sistema"
+  ],
+  "titular": "Desarrollar la Ley de Memoria Democrática y exhumar todas las fosas localizadas",
+  "ejes": [
+   {
+    "eje": "eje-memoria-2023",
+    "posicion": "desarrollar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1500",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Reconocer el papel de las mujeres en la conquista de la democracia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1501",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Culminar la resignificación del Valle de Cuelgamuros como Lugar de Memoria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1502",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Extender el reconocimiento del exilio republicano y las víctimas de campos nazis",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1503",
+  "subtema": "der-memoria",
+  "otros": [],
+  "titular": "Crear un gran Centro de la Memoria Democrática",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1504",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Los avances en derechos como espacios de laicidad conquistados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1505",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Balance: normalización de la diversidad religiosa y neutralidad de los poderes públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1506",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Reforzar la neutralidad religiosa en los actos públicos y del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1507",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Igualar el régimen fiscal de las confesiones y las entidades sin lucro",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1508",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Avanzar en la autofinanciación de la Iglesia Católica en el Acuerdo económico",
+  "ejes": [
+   {
+    "eje": "eje-acuerdos-santa-sede",
+    "posicion": "mantener"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1509",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "Promover el ejercicio efectivo de la libertad religiosa en igualdad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1510",
+  "subtema": "inst-laicidad",
+  "otros": [],
+  "titular": "El pluralismo religioso como oportunidad frente al discurso del odio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1511",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "La movilidad humana como desafío global y balance de la acogida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1512",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Balance de la protección temporal a ucranianos y del sistema de acogida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1513",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Incrementar las capacidades del sistema de acogida y reforzar su gestión pública",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1514",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Consolidar la colaboración con ACNUR y la OIM",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1515",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Reforzar el trabajo con las instituciones europeas de asilo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1516",
+  "subtema": "mig-asilo",
+  "otros": [
+   "der-violencia-genero"
+  ],
+  "titular": "Reforzar la perspectiva de género en la política de acogida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1517",
+  "subtema": "mig-asilo",
+  "otros": [
+   "der-lgtbi"
+  ],
+  "titular": "Potenciar centros de acogida para solicitantes de protección por LGTBIfobia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1518",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Defensa de una migración regular, segura y ordenada con inclusión social",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1519",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Integración bidireccional y Ley de nacionalidad que adecúe el acceso por residencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1520",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Avanzar en la implementación de las reformas migratorias de la legislatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1521",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Habilitar mejores vías de migración regular y fomentar la migración circular",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1522",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Simplificar los procedimientos migratorios y cambiar el modelo de oficinas de extranjería",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1523",
+  "subtema": "mig-extranjeria",
+  "otros": [],
+  "titular": "Facilitar la incorporación laboral de personas extranjeras que ya están en España",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1524",
+  "subtema": "der-racismo",
+  "otros": [],
+  "titular": "Reforzar la lucha contra el racismo y la xenofobia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1525",
+  "subtema": "edu-convivencia",
+  "otros": [
+   "mig-extranjeria"
+  ],
+  "titular": "Reforzar los programas de acogida educativa para el alumnado extranjero",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1526",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Balance: mayor liderazgo internacional de España desde 2020",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1527",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Balance del liderazgo español en la UE ante la Covid-19 y Ucrania",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1528",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Ofrecer impulso político a Europa durante la Presidencia española de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1529",
+  "subtema": "ext-ddhh",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Seguir apoyando a Ucrania en su defensa y en su integración europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1530",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Reforzar las capacidades energéticas, digitales, alimentarias y sanitarias de Europa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1531",
+  "subtema": "ext-ue",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Apostar por una Europa tecnológicamente avanzada que apoye a su industria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1532",
+  "subtema": "ext-ue",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Impulsar la Autonomía Estratégica Abierta de la UE",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1533",
+  "subtema": "dig-industria",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Promover en Europa una digitalización respetuosa con los derechos humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1534",
+  "subtema": "ener-renovables",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "Desplegar renovables y completar la reforma del mercado energético europeo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1535",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Impulsar la Europa Social como objetivo transversal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1536",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Trabajar por una Europa justa, social, solidaria e inclusiva",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1537",
+  "subtema": "hac-presupuesto",
+  "otros": [],
+  "titular": "Reformar la gobernanza económica europea con normas fiscales más justas y realistas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1538",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Promover una Europa fuerte y unida ante los grandes retos globales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1539",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Impulsar la mayoría cualificada en política exterior y de seguridad común",
+  "ejes": [
+   {
+    "eje": "eje-unanimidad-ue",
+    "posicion": "mayoria"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1540",
+  "subtema": "der-igualdad-genero",
+  "otros": [
+   "der-violencia-genero"
+  ],
+  "titular": "Trabajar por una Unión más feminista y apoyar la Directiva contra la violencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1541",
+  "subtema": "mig-general",
+  "otros": [
+   "mig-asilo"
+  ],
+  "titular": "Lograr un nuevo Pacto europeo de Migración y Asilo con solidaridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1542",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Alcanzar un acuerdo sobre Gibraltar que cree una zona de prosperidad compartida",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1543",
+  "subtema": "amb-general",
+  "otros": [
+   "ener-renovables"
+  ],
+  "titular": "Acelerar la transición energética justa y reducir la dependencia energética exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1544",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Garantizar que Europa siga siendo espacio de libertad, seguridad y justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1545",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Apoyar la adhesión a la UE de los países de los Balcanes Occidentales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1546",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Balance: reconstrucción de la cooperación española y nueva Ley de Cooperación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1547",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Balance de la ayuda al desarrollo: del 0,19 % al 0,34 %",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1548",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Avanzar hacia el 0,7 % de la RNB en ayuda al desarrollo en 2030",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1549",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Completar la reforma de la AECID",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1550",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Completar la reforma normativa de la cooperación y el Estatuto de Personas Cooperantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1551",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Adoptar un nuevo Plan Director de la Cooperación Española",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1552",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Impulsar alianzas de cooperación con sociedad civil, sector privado y universidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1553",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Reforzar la acción humanitaria en recursos y capacidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1554",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Profundizar el marco de relación entre la Administración y las ONGD",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1555",
+  "subtema": "ext-cooperacion",
+  "otros": [],
+  "titular": "Proteger los derechos humanos y al personal humanitario en contextos humanitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1556",
+  "subtema": "ext-cooperacion",
+  "otros": [
+   "san-salud-publica"
+  ],
+  "titular": "Aprobar una Estrategia de Salud Global para España",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1557",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Defensa de un multilateralismo fuerte, incluyente y eficaz",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1558",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Reforzar el sistema multilateral para mantener la paz y la seguridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1559",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Seguir promoviendo los derechos humanos en el mundo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1560",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Trabajar por el cumplimiento de la Agenda 2030 y los ODS",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1561",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Más agencias de la ONU en España y más españoles en la ONU",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1562",
+  "subtema": "ext-latam",
+  "otros": [],
+  "titular": "Balance: América Latina, de nuevo en el centro de la política exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1563",
+  "subtema": "ext-latam",
+  "otros": [],
+  "titular": "Promover la enseñanza del español en el mundo con los países latinoamericanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1564",
+  "subtema": "ext-latam",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Reforzar los lazos entre la UE y América Latina con la Cumbre UE-CELAC",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1565",
+  "subtema": "ext-latam",
+  "otros": [],
+  "titular": "Impulsar las Cumbres Iberoamericanas y la Carta de Derechos Digitales iberoamericana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1566",
+  "subtema": "ext-latam",
+  "otros": [],
+  "titular": "Trabajar en el programa de Fortalecimiento de la Democracia en América Latina",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1567",
+  "subtema": "ext-latam",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Proteger a latinoamericanos privados arbitrariamente de sus derechos fundamentales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1568",
+  "subtema": "ext-latam",
+  "otros": [],
+  "titular": "Apoyar las iniciativas de paz y diálogo en América Latina",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1569",
+  "subtema": "eco-comercio-exterior",
+  "otros": [],
+  "titular": "Avanzar hacia la ratificación de los acuerdos UE-Chile, México y Mercosur",
+  "ejes": [
+   {
+    "eje": "eje-mercosur-2023",
+    "posicion": "firmar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1570",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Balance: relaciones con Estados Unidos al máximo nivel",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1571",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Fortalecer la alianza con Estados Unidos sin renunciar al europeísmo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1572",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Seguir trabajando en la OTAN por la paz y la seguridad",
+  "ejes": [
+   {
+    "eje": "eje-otan-2023",
+    "posicion": "seguir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1573",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Balance de las relaciones con los países vecinos con frontera terrestre",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1574",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Profundizar en las relaciones bilaterales con Francia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1575",
+  "subtema": "ext-general",
+  "otros": [
+   "ener-mercado"
+  ],
+  "titular": "Exportar soluciones ibéricas, como la excepción a los precios de la energía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1576",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Impulsar la firma del acuerdo de asociación UE-Andorra",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1577",
+  "subtema": "ext-magreb",
+  "otros": [
+   "mig-fronteras"
+  ],
+  "titular": "Profundizar en la nueva etapa de relaciones bilaterales con Marruecos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1578",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Balance de las relaciones con el Mediterráneo y la Vecindad Sur",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1579",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Reforzar el diálogo y la cooperación con los países del Mediterráneo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1580",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Impulsar la Unión por el Mediterráneo durante la Presidencia española",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1581",
+  "subtema": "ext-magreb",
+  "otros": [
+   "ext-cooperacion"
+  ],
+  "titular": "Apoyar una solución mutuamente aceptable para el Sáhara Occidental en la ONU",
+  "ejes": [
+   {
+    "eje": "eje-sahara",
+    "posicion": "via-onu"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1582",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Apoyar la solución de los dos Estados para israelíes y palestinos",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué postura mantener ante el conflicto entre Israel y Palestina? → solución de dos Estados mediante conversaciones de paz"
+ },
+ {
+  "id": "psoe-1583",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Balance de la nueva etapa en las relaciones con África",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1584",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Reforzar las relaciones con todos los países del continente africano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1585",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Adoptar una estrategia para la estabilidad y el desarrollo del Sahel",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1586",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Apoyar la integración regional africana, como la Unión Africana y la CEDEAO",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1587",
+  "subtema": "ext-magreb",
+  "otros": [],
+  "titular": "Impulsar la cooperación en conocimiento y formación con África",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1588",
+  "subtema": "ext-magreb",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Trabajar por un régimen democrático en Guinea Ecuatorial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1589",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "La voz de España también debe escucharse en Asia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1590",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Reforzar la presencia de España en Asia-Pacífico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1591",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Contribuir a reducir tensiones y al diálogo en Asia-Pacífico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1592",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Balance de la política exterior feminista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1593",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Seguir desarrollando la Política Exterior Feminista",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1594",
+  "subtema": "ext-ddhh",
+  "otros": [
+   "ext-cooperacion"
+  ],
+  "titular": "Desarrollar la primera Estrategia Española de Diplomacia Humanitaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1595",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Apoyar la Agenda Mujer, Paz y Seguridad en el mundo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1596",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Liderar iniciativas internacionales contra todo tipo de discriminación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1597",
+  "subtema": "ext-ddhh",
+  "otros": [],
+  "titular": "Apoyar que el uso bélico de la alimentación sea crimen de guerra",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1598",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Balance: derogación del voto rogado y nacionalidad para descendientes en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1599",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Entradilla sobre los derechos de los españoles en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1600",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Ampliar el reconocimiento de la nacionalidad española a descendientes en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1601",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Aprobar una Ley de Nacionalidad para los españoles en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1602",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Plan Estratégico de españoles en el Exterior y Personas Retornadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1603",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "san-sns"
+  ],
+  "titular": "Derogar la retirada de la tarjeta sanitaria a los 90 días",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1604",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Dotar de medios a los Consejos de Residentes Españoles en el Exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1605",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "inst-administracion"
+  ],
+  "titular": "Facilitar los trámites telemáticos a los españoles en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1606",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Establecer un Plan Estratégico de Retorno con medidas sociolaborales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1607",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "edu-universidad",
+   "soc-juventud"
+  ],
+  "titular": "Crear programas de retorno de talento investigador y profesional joven",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1608",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Entradilla sobre la mejora de los servicios consulares en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1609",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Reforzar los consulados y avanzar en la digitalización de sus servicios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1610",
+  "subtema": "mig-extranjeria",
+  "otros": [
+   "mig-emigracion"
+  ],
+  "titular": "Completar los acuerdos de doble nacionalidad con Rumanía e Italia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1611",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Diagnóstico: un contexto internacional de seguridad marcado por la incertidumbre",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1612",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Reforzar la participación española en las organizaciones de Seguridad y Defensa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1613",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Mantener el liderazgo en la Europa de la Defensa y la seguridad cooperativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1614",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Reforzar las capacidades de defensa de la UE y los proyectos PESCO",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1615",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Impulsar el Concepto Estratégico de Madrid 2022 con prioridad al flanco sur",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1616",
+  "subtema": "ext-defensa",
+  "otros": [
+   "ext-ddhh"
+  ],
+  "titular": "Mantener el apoyo a aliados afectados por Ucrania y las misiones internacionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1617",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Contribuir desde Defensa a la Agenda Mujeres, Paz y Seguridad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1618",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Balance: doblar el presupuesto de Defensa e impulsar su industria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1619",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Reforzar el presupuesto de Defensa según los compromisos internacionales",
+  "ejes": [
+   {
+    "eje": "eje-gasto-defensa",
+    "posicion": "aumentar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1620",
+  "subtema": "ext-defensa",
+  "otros": [
+   "eco-industria"
+  ],
+  "titular": "Política industrial de defensa que asegure la autonomía estratégica",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1621",
+  "subtema": "ext-defensa",
+  "otros": [
+   "edu-idi"
+  ],
+  "titular": "Invertir 220 M€ en el CETEDEX de Jaén y otros centros de defensa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "psoe-1622",
+  "subtema": "ext-defensa",
+  "otros": [
+   "agri-rural"
+  ],
+  "titular": "Desconcentrar unidades militares: base logística en Córdoba y Monte la Reina",
+  "ejes": [],
+  "nota": ""
+ }
+]

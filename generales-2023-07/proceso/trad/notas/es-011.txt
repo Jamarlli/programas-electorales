@@ -1,0 +1,62 @@
+bng (general): «Galiza» → «Galicia», «Xunta da Galiza» → «Xunta de Galicia» (glosario); «concellos» → «ayuntamientos»; «nomeadamente» → «en especial»; topónimos gallegos con su forma oficial («O Porriño», «Os Praceres», «A Mariña», «O Castro»).
+General: porcentajes con espacio («30 %»); el espacio de «50MW» y «600.000€» queda como en el original.
+bng-0224: «do punto de vista» → «desde el punto de vista»; «medio ambiental» → «medioambiental».
+bng-0226: paréntesis de cierre sobrante del original mantenido.
+bng-0238: «infraestruturas e servizos… que pase por» → singular mantenido, sin sujeto claro.
+bng-0239: «proximidades ferroviarias» → «cercanías ferroviarias»; «e mais dotándoo» → «y además dotándolo».
+bng-0244: «as provisións dos trens Avril» → «las provisiones», literal.
+bng-0249, 0256: «liberalización» (de la AP-53, del Porto de Morás) → literal, aunque en la AP-53 parece querer decir «liberación» de peajes.
+bng-0253: «axilizando… asegurar… a depuración» → mezcla de formas mantenida.
+bng-0261: «ambiente» → «medio ambiente»; «competencias de noso» → «competencias nuestras».
+bng-0264: «as infraestruturas hidráulicas que actualmente ten atribuídas o goberno central» → literal; «Desafección do uso militar» → «Desafectación» (término jurídico); «estado» en minúscula, como el original.
+bng-0268: «en canto a Galiza non tiver» → «mientras Galicia no tenga»; «de galegas e dos galegos» → artículo desigual mantenido.
+bng-0278: «deturpada» → «deturpada» (voz recogida en el DLE, poco usada; alternativa: «deformada»).
+bng-0281: «xestión que se fixo destas» → «de estas», referente poco claro, mantenido.
+bng-0283: «Equiparar… como en calquera actividade laboral» literal.
+bng-0293: «para as que continúan» → femenino mantenido, sin antecedente claro.
+bng-0295: «as estudantes» → «las estudiantes», femenino mantenido.
+bng-0296: «ludomanía» → «ludopatía» (glosario).
+bng-0302: «faixas» → «pancartas» (en gallego, también «franjas/bandas»).
+bng-0317: «causas radicais» → «causas radicales» (de raíz), literal.
+ecp-0001: «que creiem esgotades» → «creemos» (presente, como está escrito; quizá «créiem», «creíamos»); «ha estat fent en govern de coalició» → sin sujeto, literal.
+ecp-0002: «garanteixi l'eliminació de la pobresa, l'atur i la reducció…» → «la eliminación de la pobreza, el paro y la reducción», sintaxis mantenida.
+ecp-0005: «allò que realment importen» → «importa» (concordancia).
+ecp-0012: la creación de la banca pública sale dos veces en el original.
+ecp-0014: «Crear una moratòria (…), especialment els bancs» literal, frase incompleta; «Prohibir… i de les inventades» → literal.
+ecp-0020: «va suposar» → «supusieron» (concordancia).
+ecp-0021: «Establir per llei que… prohibeixi» → literal, sin sujeto.
+ecp-0024: «el tercer fil» → «el tercer hilo» (tercer carril ferroviario), como término usado también en castellano.
+ecp-0029: «en industrial indústries emergents» → «en industrias emergentes» (palabra repetida).
+ecp-0030: comilla suelta final mantenida.
+ecp-0031: «productes industrials que per la seva fabricació no es pugui demostrar» literal.
+ecp-0033: «els productes la d'importació llunyana» → «los productos de importación lejana» (artículo sobrante).
+ecp-0040: «creixentista» → «crecentista» (neologismo).
+ecp-0042: «Govern Català» → «Gobierno Catalán», con sus mayúsculas.
+ecp-0046: «les gestioni» → «las gestione» (las políticas), género mantenido.
+ecp-0052: «la impunitat dels que grans defraudadors quedin» → «la impunidad de que grandes defraudadores queden» (arreglo mínimo).
+ecp-0054: «a la FER la inspecció fiscal» → «a HACER la inspección» (mayúsculas mantenidas); «Declarar els amnistiats fiscals» → literal (quizá «hacer públicos»).
+ecp-0056: «permetria obtenir obtindríem» → «permitiría obtener» (verbo repetido); «estimat… pel 2013» → «para 2013»; «i d'altres organismes» → «y de otros organismos», literal; última frase sin verbo principal, mantenida.
+ecp-0061: «respecte a o d'altres figures» → «respecto a otras figuras» (errata).
+ecp-0064: «vinculades per la possessió sense ocupar» literal, oscuro.
+ecp-0066: «al tipus únic del 99% de la plusvàlua» literal.
+ecp-0075: «que promoguin… i que faciliti» → singular mantenido.
+ecp-0076: «i als vehicles adscrits» → «y a los vehículos», sintaxis mantenida.
+ecp-0084: «llocs d'ocupació» → «puestos de empleo».
+ecp-0085: «centres especials de treball» → «centros especiales de empleo» (nombre legal).
+ecp-0089: «avantatges… vers la creativitat» → «hacia», literal.
+ecp-0090, 0095, 0097: «procomú» → «procomún».
+ecp-0105…0111: «programari» → «software»; «programari propietari» → «software propietario», «privatiu» → «privativo».
+ecp-0108: «solucions que només existeixen en forma de programari propietari» literal.
+ecp-0110: «envers» → «frente a» (con respecto a).
+ecp-0115: «com s'hi ha accedit, perquè s'utilitzen» → «por qué se utilizan» (errata por «per què»).
+ecp-0120: «Xarxa Oberta de Catalunya» sin traducir (nombre propio); «el Govern» → «el Gobierno», ambiguo (parece el de la Generalitat).
+ecp-0122: «(de ràdio, televisió, Internet. )» → puntuación mantenida.
+ecp-0125: «a temps pericial» → «a tiempo parcial» (errata evidente).
+ecp-0128: «jubilació avançada» → «jubilación adelantada» (anticipada).
+ecp-0129: «reequilibrar… i enfortint» → sintaxis mantenida.
+ecp-0132: «regulació…, superador» → «superadora» (concordancia).
+ecp-0134: literal: tal como está, también pide garantizar el carácter público de las agencias lucrativas.
+ecp-0138, 0144: «En Comú Podem volem» → nombre del partido sin traducir, verbo en 1.ª persona del plural.
+ecp-0141: «persones en diversitat funcional» → «con» (preposición).
+ecp-0142, 0144: «nouvinguda/es» → «recién llegada/s», distinto de «migrades» → «migradas».
+ecp-0148: «complerta» → «completa»; «cap menor» → «ningún menor».

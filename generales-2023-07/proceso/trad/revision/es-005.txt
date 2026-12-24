@@ -1,0 +1,22 @@
+# erc-0841: «socialment i ecològica» es la elipsis catalana de «-ment» en dos adverbios coordinados («social y ecológicamente»); «sostenible socialmente y ecológica» lo convertía en un adjetivo
+@@@ erc-0841
+@t
+3. **Un sistema alimentario justo** para los animales, el campesinado y las generaciones futuras. Tenemos que transitar hacia un modelo de producción alimentaria compatible con el bienestar de los animales, sostenible social y ecológicamente, que dé más y mejores oportunidades al entorno rural.
+# erc-0870: verbo sin conjugar del original («Tornar a ser»): el arreglo mínimo es el presente («Torna a ser»), como «es la que podamos»; el pasado pediría añadir un auxiliar (regla 11)
+@@@ erc-0870
+@t
+Además, de nuevo nos hemos vuelto a encontrar con los vicios propios del Estado español: planificar las infraestructuras desde Madrid y de acuerdo con sus intereses, en lugar de tener en cuenta las necesidades y realidad del territorio concreto. Este es el caso de la abnegación del PSOE y AENA por la ampliación de la tercera pista del aeropuerto de El Prat, sin escuchar ni al Gobierno de la Generalitat, ni a los Ayuntamientos afectados ni a entidades ecologistas locales. Incluso sin escuchar a la propia Unión Europea, que obliga a la protección del espacio natural de la Ricarda que la propuesta de AENA quería destrozar para ampliar, sí o sí, la pista aeroportuaria.
+
+Vuelve a ser evidente que la mejor gestión posible de las infraestructuras es la que podamos hacer desde la proximidad de las instituciones propias, sin imposiciones desde Madrid que solo responden a sus intereses y a los intereses de las empresas del IBEX-35.
+@q
+la mejor gestión posible de las infraestructuras es la que podamos hacer desde la proximidad de las instituciones propias, sin imposiciones desde Madrid
+# erc-0885: «accessos i connexions als ports» son accesos y conexiones a los puertos, no dentro de ellos
+@@@ erc-0885
+@t
+- Obligar al Estado a firmar los convenios necesarios para construir los accesos y conexiones ferroviarias a los puertos de los Países Catalanes para aumentar la competitividad y reducir las emisiones contaminantes.
+# erc-0958: «redactat» como nombre es un calco: es el texto
+@@@ erc-0958
+@t
+Esta situación lleva a numerosos casos de vulneraciones de los derechos lingüísticos de la ciudadanía de lengua catalana por parte de funcionarios públicos, también en aquellos casos en los que se trata de derechos reconocidos por alguna ley. El carácter profundamente ideológico de buena parte de las instituciones y administraciones del Estado hace que estas vulneraciones sean toleradas, hecho que genera un clima de impunidad que favorece la autocensura en el uso de las lenguas propias en los hablantes del catalán y otras lenguas oficiales del Estado, y todavía más de las no oficiales.
+
+La Constitución española afirma en el artículo 3 que las lenguas oficiales del Estado serán objeto de especial respeto y protección. El no cumplimiento de este artículo, que forma parte del texto de la carta magna, es uno de los ejemplos de cómo el nacionalismo español, que se autoproclama constitucionalista y defensor absoluto del principio de legalidad, es capaz de ignorar la legalidad cuando esta no se adecua a sus posicionamientos.

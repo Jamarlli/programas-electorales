@@ -1,0 +1,33 @@
+{
+ "boe.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15066",
+  "descripcion": "BOE-A-2023-15066 (BOE núm. 152, 27-6-2023): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+  "descargado": "2026-12-23T15:42:35+01:00"
+ },
+ "boe-correccion-BOE-A-2023-15548.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15548",
+  "descripcion": "BOE-A-2023-15548 (BOE núm. 158, 4-7-2023): corrección de errores de las candidaturas proclamadas",
+  "descargado": "2026-12-23T15:42:37+01:00"
+ },
+ "boe-correccion-BOE-A-2023-15828.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15828",
+  "descripcion": "BOE-A-2023-15828 (BOE núm. 161, 7-7-2023): corrección de errores de las candidaturas proclamadas; proclama las listas de PACMA en Teruel",
+  "descargado": "2026-12-23T15:42:39+01:00"
+ },
+ "jec-cuadros.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-18907",
+  "descripcion": "BOE-A-2023-18907 (BOE núm. 209, 1-9-2023): resolución de la Presidencia de la Junta Electoral Central con el resumen de los resultados definitivos; votos y escaños al Congreso por circunscripción (cuadros II y III)",
+  "descargado": "2026-12-23T15:42:31+01:00"
+ },
+ "jec-relaciones.txt": {
+  "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
+  "descripcion": "El texto del PDF de la misma resolución (BOE-A-2023-18907): el cuadro I y las relaciones de diputados y senadores electos, que en el XML son imágenes",
+  "descargado": "2026-12-23T15:43:40+01:00",
+  "sha256_pdf": "f2146cfbf00d2b6eb6f8dd0dcdebc1e10298019589b2254e244e0ebc513d2f8a"
+ },
+ "jec-correccion-BOE-A-2023-19537.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-19537",
+  "descripcion": "BOE-A-2023-19537 (BOE núm. 222, 16-9-2023): corrección de la resolución de resultados; solo los votos de un candidato al Senado por Madrid que no salió elegido",
+  "descargado": "2026-12-23T15:42:33+01:00"
+ }
+}

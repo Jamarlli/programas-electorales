@@ -1,0 +1,872 @@
+@@@ ecp-0149
+@t
+- Incrementar la cobertura en caso de paro en lo que respecta a las personas jóvenes. Hay que reformar las actuales prestaciones y ayudas que excluyen a muchas personas jóvenes, situándose en riesgo de exclusión social y sin poder poner en marcha un proyecto vital autónomo.
+@@@ ecp-0150
+@t
+Sumar En Comú Podem queremos un mercado de trabajo con igualdad de oportunidades y de condiciones entre hombres y mujeres, jóvenes, personas recién llegadas, personas con diversidad funcional y personas de edad avanzada. Hay que garantizar los derechos laborales como un primer paso para alcanzar la igualdad, pero también tenemos que hacer políticas que la estimulen. Para hacerlo posible nos comprometemos a:
+@@@ ecp-0151
+@t
+- Acabar con la discriminación laboral de las mujeres. Impulsar políticas de igualdad que eviten cualquier discriminación de género y en especial la discriminación salarial de facto.
+@@@ ecp-0152
+@t
+- Medidas de apoyo a la participación de las mujeres en los consejos de Administración.
+@q
+Medidas de apoyo a la participación de las mujeres en los consejos de Administración
+@@@ ecp-0153
+@t
+- Aumento de la dotación presupuestaria de los planes de empleo destinados a mujeres. Estudiar y potenciar fórmulas de creación de puestos de trabajo para los sectores femeninos más desfavorecidos, especialmente para mujeres víctimas de la violencia machista, paradas de larga duración, recién llegadas y mujeres en situación de exclusión social.
+@@@ ecp-0154
+@t
+- Incorporación de indicadores de género a los sistemas de seguimiento y evaluación de servicios y recursos estatales de formación y empleo, de manera que permitan valorar los resultados obtenidos y su impacto en términos de género y, si procede, el diseño e incorporación de medidas correctoras.
+@@@ ecp-0155
+@t
+Las trabajadoras autónomas son un colectivo especialmente vulnerable frente a los factores de inestabilidad productiva y económica, de ahí su afectación por situaciones como la crisis asociada a la pandemia de la Covid – 19, la erupción del volcán de La Palma o la guerra en Ucrania. Aunque la participación de nuestro espacio en el gobierno del estado, muy principalmente desde el Ministerio de Trabajo, se ha traducido en un avance en derechos de este colectivo, todavía nos queda mucho camino por recorrer para garantizar su equiparación en derechos a otras trabajadoras. Por eso nos comprometemos a:
+@@@ ecp-0156
+@t
+- Posibilitar el pago trimestral de las cuotas de cotización a la SS de las trabajadoras autónomas, en lugar de mensual. Analizar la posibilidad de desarrollar un régimen de cotizaciones a tiempo parcial.
+@@@ ecp-0157
+@t
+- Impulsar una modificación del Estatuto del Trabajo Autónomo que garantice y amplíe los derechos de las trabajadoras autónomas dependientes y del colectivo que se puede incluir bajo esta denominación.
+@@@ ecp-0158
+@t
+- Impulsar la reivindicación de que los autónomos y autónomas en situación de cese de la actividad profesional tengan derecho, en las mismas condiciones que las personas provenientes del mundo asalariado, al acceso a las prestaciones no contributivas y los subsidios existentes en cada momento.
+@@@ ecp-0159
+@t
+- Modificar la normativa para ampliar el actual plazo a un mínimo de 5 años, a fin de que las personas asalariadas, con derecho a prestación por desempleo y que sin agotarla se hayan establecido como autónomas y cesen posteriormente en la actividad como tales, puedan cobrar las prestaciones suspendidas y no agotadas en su día.
+@@@ ecp-0160
+@t
+- Modificar la actual normativa de las mutuas para que los autónomos y autónomas también puedan acceder, como las empresas, a los órganos de gobierno y control.
+@@@ ecp-0161
+@t
+- Establecer un plan específico para la detección de falsos autónomos y autónomas y el reconocimiento de la condición de trabajadores asalariados con los derechos inherentes.
+@@@ ecp-0162
+@t
+Las reformas legales aprobadas por el PSOE y el PP, con el apoyo parlamentario de la antigua CDC, causaron una grave desregulación del mercado de trabajo, individualización de las relaciones laborales y pérdida de fuerza de los representantes de los trabajadores y trabajadoras. Esta es una etapa superada por la reforma laboral impulsada por el Ministerio de Trabajo de Yolanda Díaz, pero para consolidar este cambio en el modelo de relaciones laborales es esencial introducir la democracia en los centros de trabajo.
+
+Así pues, impulsaremos:
+@q
+Esta es una etapa superada por la reforma laboral impulsada por el Ministerio de Trabajo de Yolanda Díaz, pero para consolidar este cambio en el modelo de relaciones laborales es esencial introducir la democracia en los centros de trabajo
+@@@ ecp-0163
+@t
+- Introducir la flexibilidad interna negociada, basada en la negociación colectiva y mayor participación en la organización del trabajo, la modificación sustancial de las condiciones de trabajo dejaría así de ser potestad exclusiva de la empresa.
+@@@ ecp-0164
+@t
+- Introducir en los órganos directivos de las grandes empresas, con voz y voto, la representación unitaria de los trabajadores y trabajadoras.
+@@@ ecp-0165
+@t
+- Restringir la regulación de la clasificación profesional y la movilidad funcional al convenio colectivo sectorial.
+@@@ ecp-0166
+@t
+- Recuperar la autorización administrativa previa tanto para la modificación sustancial de las condiciones de trabajo como para los Eres de suspensión y reducción de jornada.
+@q
+Recuperar la autorización administrativa previa tanto para la modificación sustancial de las condiciones de trabajo como para los Eres de suspensión y reducción de jornada
+@@@ ecp-0167
+@t
+- Garantizar los derechos de las trabajadoras en caso de externalización productiva.
+@@@ ecp-0168
+@t
+- Responsabilidad solidaria de la empresa principal, respecto al cumplimiento de todas las obligaciones laborales y limitación de la cadena de subcontratas con garantía del convenio colectivo aplicable, con la finalidad de evitar el dumping empresarial.
+@@@ ecp-0169
+@t
+- Equiparación de derechos entre las trabajadoras de la empresa principal y la subsidiaria.
+@@@ ecp-0170
+@t
+- Extender el concepto de sucesión de empresa a la transmisión de la actividad empresarial que no vaya acompañada de medios de producción.
+@@@ ecp-0171
+@t
+La reactivación de la economía necesitaba frenar la caída de los salarios y que estos recuperasen su capacidad adquisitiva, de manera que la participación de la masa salarial en la renta se estabilizase, primero, y recuperase lo perdido en los años de crisis. El gasto de la población asalariada es uno de los factores (junto con la mejora de las prestaciones de paro y el gasto en servicios públicos) que ha permitido aumentar la demanda interna y contribuir no poco a generar empleo estable y de calidad, demostrando así que otra política era posible y ofrecía mejores resultados que los recortes salariales de los años precedentes.
+
+A pesar de las subidas anuales del SMI, hasta situarlo en los 1080€ actuales, en cumplimiento de la Carta Social Europea, las ganancias empresariales no han dejado de crecer, de la mano del incremento en la inflación, menor que en el resto de la UE, pero, aun así, insostenible para los trabajadores y trabajadoras, a quienes se les están traspasando los costes del escenario bélico, y haciendo necesaria una reversión de este proceso por motivos de justicia social.
+
+Para revertir la situación nos comprometemos a:
+@@@ ecp-0172
+@t
+- Seguir incrementando el salario mínimo para ir reduciendo el diferencial con el resto de países de nuestro entorno, aplicando la misma ratio a las pensiones mínimas contributivas.
+@q
+Seguir incrementando el salario mínimo para ir reduciendo el diferencial con el resto de países de nuestro entorno
+@@@ ecp-0173
+@t
+- Derogar la ley de desindexación de la economía española, volviendo a hacer del IPC el índice de referencia para la actualización de precios en todos los sectores de la economía.
+@@@ ecp-0174
+@t
+- Introducir cláusulas de revisión salarial, en función del IPC real.
+@@@ ecp-0175
+@t
+- Ampliar los niveles de cobertura del Fondo de Garantía Salarial, aumentando el número de mensualidades y los importes máximos, tanto en lo que respecta a indemnizaciones como a salarios.
+@@@ ecp-0176
+@t
+La formación profesional tiene que ser el pilar fundamental para la mejora de la cualificación de la población activa, con el objetivo de garantizar el principio de igualdad de oportunidades. Unas políticas formativas, que tienen que garantizar el acceso a la formación profesional a lo largo de nuestra vida, y permitir también nuestro enriquecimiento y crecimiento como personas. Un objetivo que requiere un diseño y ejecución con participación de los agentes sociales y que, necesariamente, tiene que respetar el marco competencial de las comunidades autónomas en la ejecución de estas. Para hacerlo posible, nos comprometemos a:
+@@@ ecp-0177
+@t
+- Regular todas las etapas de la FP, tanto la inicial como las acciones de inserción y reinserción laboral, y la formación continua.
+@@@ ecp-0178
+@t
+- Solucionar el desequilibrio entre educación superior y FP, así como el gran déficit en formación profesional de grado medio. Ampliar y facilitar el sistema de acreditación de competencias profesionales.
+@@@ ecp-0179
+@t
+- Invertir en la mejora de la FP de grado medio como herramienta de acceso a nuevos sectores productivos y nuevos puestos de trabajo, prestigiándola y vinculándola a las apuestas estratégicas de nuestros sectores.
+@@@ ecp-0180
+@t
+- Potenciar la FP dual, como herramienta combinada de formación y experiencia laboral. Regular las condiciones laborales asociadas a la realización de prácticas en las empresas, garantizando que cuentan con los mismos derechos laborales que reconocen los contratos en prácticas. Recuperar escuelas Taller y Casas de Oficios.
+@@@ ecp-0181
+@t
+La apuesta por políticas laborales que recuperan el principio de causalidad laboral, haciendo del contrato indefinido el contrato de referencia y derogando aquellas modalidades que pudiesen implicar la desaparición de la causa en el contrato, han reducido la temporalidad, con cifras récord de contratación indefinida mes tras mes.
+
+Pero no renunciamos a seguir mejorando esta situación y, por tanto, nos comprometemos a:
+@@@ ecp-0182
+@t
+- Derogar la última reforma legal del contrato de trabajo a tiempo parcial: La jornada no superará el 80 % de la jornada a tiempo completo. Se suprimen las horas complementarias en contratos de duración determinada. Queda suprimida la posibilidad de realizar horas extra o complementarias voluntarias. En caso contrario, con el consentimiento de la persona contratada, se operará la conversión automática del contrato en contrato a jornada completa. Garantizar la plena protección social a efectos de cómputo del tiempo de cotización, con la única diferencia del importe de las bases de cotización.
+@@@ ecp-0183
+@t
+- Reformar los programas de incentivo a la contratación, canalizarlo hacia ayudas directas a programas y actuaciones de creación de empleo. Implementar los sistemas de bonus-malus para bonificar la estabilidad en la contratación y penalizar la precariedad, el despido y la eventualidad en la contratación.
+@@@ ecp-0184
+@t
+A pesar de la reducción de la disponibilidad unilateral por parte de las empresas en las condiciones de trabajo, incluida la modalidad de contratación, subsiste la facilidad así como la reducción de costes en el despido, lo que lleva a una situación de gran inseguridad jurídica respecto a la duración de la relación laboral. La flexibilidad en el despido ha contribuido a crear un clima social en el que la rotación de plantillas se considera una herramienta de gestión más, en lugar de un error estratégico en la gestión empresarial que perjudica gravemente los resultados de las empresas, así como un elemento de precariedad para la población laboral en el estado español. Por eso nos comprometemos a:
+@@@ ecp-0185
+@t
+- Considerar que la falta de causa, el fraude de ley y la falta de actividad probatoria respecto a la causa por parte de la empresa determinarán la nulidad del despido.
+@@@ ecp-0186
+@t
+- Considerar que, en los supuestos de despido por causas económicas, el ámbito para la acreditación de la causa será el conjunto del grupo empresarial.
+@@@ ecp-0187
+@t
+- Recuperar la capacidad de opción del trabajador/a en caso de despido improcedente.
+@@@ ecp-0188
+@t
+- Recuperar el derecho a la percepción de salarios de tramitación, así como las cuantías de las indemnizaciones por despido que había antes de la reforma laboral del año 2012.
+@q
+las cuantías de las indemnizaciones por despido que había antes de la reforma laboral del año 2012
+@@@ ecp-0189
+@t
+- Recuperar la capacidad contractual de la representación de las trabajadoras en la tramitación de los despidos colectivos: reimplantar el periodo de consultas con emisión de informe y con recuperación del trámite de autorización administrativa de la decisión extintiva.
+@q
+reimplantar el periodo de consultas con emisión de informe y con recuperación del trámite de autorización administrativa de la decisión extintiva
+@@@ ecp-0190
+@t
+La administración pública se ha convertido en el primer operador económico en el mercado laboral en el estado español, y lo es desde una doble perspectiva: directamente como empleador e, indirectamente, como generadora de empleo en las empresas adjudicatarias de los contratos públicos.
+
+Esta creciente importancia de la contratación administrativa ha dado lugar a una problemática muy específica: la evaluación de la prestación de los servicios públicos y los criterios de adjudicación de estos en relación con la calidad del empleo necesario para la prestación del servicio público. Para hacer frente a esta realidad proponemos:
+@@@ ecp-0191
+@t
+- Regular los criterios para la acreditación de empresas y los pliegos de condiciones. Garantizar la participación sindical en la elaboración de los Pliegos de Condiciones y la adjudicación de los contratos. Introducción de cláusulas sociales en materias como: empleo, salud laboral y medio ambiente, políticas de igualdad, subcontratación, revisión de precios o reducción de la jornada laboral, entre otras.
+@@@ ecp-0192
+@t
+- Introducir el concepto de solvencia social, previamente a la adjudicación, tanto como criterio para la clasificación de empresas, como en las cláusulas de todos los pliegos de condiciones, con referencias a la obligación de cumplimiento de la normativa laboral general y el convenio colectivo de referencia.
+@@@ ecp-0193
+@t
+- Introducir el concepto de insolvencia social sobrevenida, en caso de incumplimiento reiterado de los requisitos de empleo se resolverá anticipadamente la adjudicación.
+@@@ ecp-0194
+@t
+- Introducir el concepto de baja temeraria social, los casos en que una oferta no contemple el cumplimiento de la normativa laboral o el convenio colectivo de referencia, constituirá causa para la desestimación de la oferta.
+@@@ ecp-0195
+@t
+La prevención de riesgos laborales (PRL) tiene que ser una inversión para la mejora de la salud y la seguridad de trabajadores y trabajadoras, y la competitividad de las empresas. Para alcanzar este objetivo hay que impulsar las medidas necesarias para conseguir avanzar en las condiciones de trabajo y la calidad de la prevención de riesgos laborales en las empresas. Así pues, proponemos:
+@@@ ecp-0196
+@t
+- Garantizar el cumplimiento de la legislación vigente en materia de prevención de riesgos laborales, tanto en el sector privado como en las administraciones públicas. Considerar como requisito imprescindible para pedir ayudas o subvenciones públicas, así como para acceder a la adjudicación de contratos públicos, tener aprobado previamente el Plan de Prevención de Riesgos Laborales de Empresa, así como no superar la tasa de siniestralidad media del sector productivo correspondiente.
+@@@ ecp-0197
+@t
+- Desarrollar políticas formativas de PRL: incluir contenidos preventivos en la ESO, estudios de arquitectura e ingenierías técnicas y superiores. Establecer una línea de apoyo a la investigación (I+D+i) en el campo de la prevención de riesgos laborales.
+@@@ ecp-0198
+@t
+- Impulsar políticas específicas dirigidas a las PYMES para mejorar la gestión y la calidad de las acciones en materia de PRL.
+@@@ ecp-0199
+@t
+- Garantizar la perspectiva de género en todas las acciones que se planteen en materia de PRL.
+@@@ ecp-0200
+@t
+- Aplicación al 100 % de la legislación de salud pública en los apartados concretos de salud laboral y desarrollo de los apartados sobre tratamiento preventivo de enfermedades profesionales.
+@@@ ecp-0201
+@t
+Hay que abordar la actuación de las Mutuas Colaboradoras de la Seguridad Social (en adelante MATPSS) como entidades que gestionan recursos públicos que, a causa de su gestión en base a criterios exclusivamente privados, no redundan en una mejora de la salud de los ciudadanos y ciudadanas. Para revertir la situación impulsaremos:
+@@@ ecp-0202
+@t
+- Introducir un sistema de tutela administrativa de fondos públicos: nombramiento de un interventor de la SS en cada MATPSS. Someterlas a la ley de contratos del estado. Tutela sanitaria por la Administración de la concesión y extinción de la prestación pública.
+@@@ ecp-0203
+@t
+- Democratizar el control de la gestión de la Seguridad Social. Gestión independiente de las MATEPSS bajo tutela de la administración. Elección de la modalidad de asistencia sanitaria exclusivamente por parte de la trabajadora.
+@@@ ecp-0204
+@t
+- Garantizar el acceso de las trabajadoras a la prestación de riesgo durante el embarazo o lactancia, frente a su denegación injustificada de acuerdo con criterios ajenos a los riesgos existentes en el puesto de trabajo.
+@@@ ecp-0205
+@t
+- Equiparar los derechos de todas las usuarias de la sanidad. Control exclusivo de la incapacidad temporal común de altas, bajas y seguimiento por los facultativos de la SS. Retorno de la gestión económica de IT por contingencias comunes a la Seguridad Social. Incremento de la cuantía de la prestación por incapacidad común al 75 % desde el primer día, y al 100 % por contingencias profesionales.
+@@@ ecp-0206
+@t
+- Poner fin a la discriminación en el pago de cuotas entre las empresas cubiertas por la SS y las empresas cubiertas por entidades colaboradoras equiparando los importes. Eliminación del RD 404/2010, de 31 de marzo, de reducción de las cotizaciones por contingencias profesionales.
+@@@ ecp-0207
+@t
+Durante décadas hemos asistido a un progresivo desmantelamiento del tejido productivo en el estado español, debilitando la industria, contribuyendo a la destrucción y la precarización del empleo, el desequilibrio territorial y pérdida de cohesión social, así como a la pérdida de soberanía económica, aumentando la dependencia de la producción industrial de otros países. Hay que iniciar un proceso de reindustrialización, en sectores de alto valor añadido, con inversiones en innovación, vinculada al tejido productivo local, como herramienta generadora de riqueza y cohesión social, implantando un nuevo modelo productivo sostenible y basado en el empleo estable, seguro y de calidad. Solo un rico tejido industrial local permite garantizar las necesidades más elementales de la población, como pudimos comprobar durante la crisis de la Covid-19. Para revertir esta situación impulsaremos:
+@@@ ecp-0208
+@t
+- Potenciar la internacionalización de la infraestructura productiva en el estado español, explorando las nuevas oportunidades de atracción de actividad productiva exterior.
+@@@ ecp-0209
+@t
+- Garantizar que las ayudas públicas a empresas multinacionales se traduzcan en compromisos de creación de trabajo estable, de calidad y de permanencia a largo plazo en el estado. El incumplimiento de los compromisos de inversión dará lugar a la devolución de las ayudas y la penalización en el acceso futuro a ayudas o contrataciones públicas.
+@@@ ecp-0210
+@t
+- Hacer una política activa del tejido productivo e industrial que favorezca la relocalización y territorialización de actividades industriales. Que dé apoyo a nuevas actividades y empresas, dotando de los servicios e infraestructuras necesarios a los polígonos de actividad económica y velando por el equilibrio territorial.
+@@@ ecp-0211
+@t
+- Desarrollar un Plan Nacional de Reindustrialización, para hacer de la industria una parte fundamental del tejido productivo del país. Una industria que mantenga su aportación a la creación de riqueza y empleo, moderna, sostenible y orientada a productos de alto valor añadido.
+@@@ ecp-0212
+@t
+Las sucesivas reformas del sistema público de pensiones y los consiguientes recortes de derechos de la ciudadanía han sido un ejemplo más de las políticas de un partido, el PP, que legisla para los sectores empresariales que representa. Recortes que solo recientemente hemos conseguido empezar a revertir, pero todavía queda por hacer. Y por eso impulsaremos:
+@@@ ecp-0213
+@t
+- Modificación de las normas de cálculo de la jubilación, con reducción del tiempo de cotización y periodo de cálculo.
+@@@ ecp-0214
+@t
+- Recuperación de los 65 años como edad de jubilación.
+@q
+Recuperación de los 65 años como edad de jubilación
+@@@ ecp-0215
+@t
+- Derogación del límite de cobertura de 48 lagunas de cotización.
+@@@ ecp-0216
+@t
+- Incremento de la pensión mínima contributiva hasta el SMI.
+@@@ ecp-0217
+@t
+- Financiación mediante la recuperación de los tipos patronales de cotización por desempleo, y la eliminación del tope máximo de cotización avanzando hacia la progresividad en la cotización, sin modificar el importe de la pensión máxima; revisión de la cotización por pluriempleo.
+@@@ ecp-0218
+@t
+- Combatir la economía sumergida, estimada en un 23 % del PIB, el equivalente a 4 años de pensiones.
+@@@ ecp-0219
+@t
+- Gestionar planes de pensiones públicos por parte de la Tesorería de la SS, vía cotizaciones complementarias, suprimiendo los incentivos fiscales a los planes de pensiones privados.
+@q
+Gestionar planes de pensiones públicos por parte de la Tesorería de la SS, vía cotizaciones complementarias, suprimiendo los incentivos fiscales a los planes de pensiones privados
+@@@ ecp-0220
+@t
+- Garantizar una financiación suficiente del sistema público de pensiones, profundizando en fórmulas de financiación mixta a cargo de presupuestos generales del Estado, y en que la SS pueda recibir parte de sus ingresos del sistema tributario.
+@@@ ecp-0221
+@t
+El tiempo es una cuestión política y la forma de organizar el tiempo determina el tipo de modelo social establecido, que se tiene que adaptar a los cambios estructurales de cada época y evolucionar con el progreso de la sociedad. La importancia de regular el tiempo de trabajo es histórica. En 1919, el primer convenio de la Organización Internacional del Trabajo (OIT) se focalizó en regular el tiempo de trabajo.
+
+España tiene un problema con los horarios y sus usos del tiempo comparado con el resto de Europa. Esto genera impactos negativos en salud, eficiencia, igualdad y sostenibilidad democrática y medioambiental, pobreza del tiempo (no tener tiempo para uno mismo) y un gran malestar para la mayoría de la ciudadanía.
+
+Algunos datos:
+ - En España dormimos menos que la media europea.
+ - Salimos de trabajar más tarde que la media europea.
+ - Tenemos una capacidad de conciliación menor que el resto de Europa.
+ - El 35 % de las mujeres con hijos sufren pobreza del tiempo (no tienen tiempo).
+ - Tenemos una productividad, nivel de teletrabajo, desconexión digital y autonomía en los horarios de trabajo más baja que el resto de Europa.
+@@@ ecp-0222
+@t
+Además, como otros países desarrollados, el modelo horario actual responde a una sociedad preindustrial, diseñado en el siglo XIX, basado en las 8-8-8 horas. Este modelo hay que modernizarlo a la sociedad actual e incorporando los cuidados. España fue el primer estado del mundo en introducir, por ley, la jornada laboral de 8 horas en todos los sectores laborales. Ahora queremos ser el primer país en el siglo XXI en hacer una ley de usos del tiempo integral que tiene que buscar conseguir estos grandes beneficios:
+ - Aumentar los niveles de bienestar social, la salud física y mental. Dar valor al tiempo de descanso. Se calcula que, si descansamos más y mejor, podamos alcanzar una mejora de entre el 1 y 2 % del PIB.
+ - Reducir la pobreza del tiempo y alcanzar unos niveles más altos de conciliación y corresponsabilidad y armonizar las condiciones horarias del mercado laboral, que actualmente tiende a la dualización.
+ - Mejorar la competitividad de las empresas por medio de la mejora de la productividad, reduciendo los índices de absentismo y la rotación del personal y ser más competitivos, al poder atraer mejor el talento.
+ - Asegurar unos usos del tiempo sostenibles con el planeta y contribuir al ahorro energético.
+
+Proponemos aplicar las siguientes medidas para fomentar una organización más equilibrada del tiempo y de racionalización horaria:
+@@@ ecp-0223
+@t
+1. Aprobar la Ley de los Usos del Tiempo y Racionalización Horaria, una ley holística que permita avanzar en una organización del tiempo más equilibrada en España, que fomente el bienestar de las personas y la eficiencia del tejido empresarial y asociativo. La ley tiene que establecer un marco regulatorio mínimo y que deje espacio a la negociación colectiva y se adapte a las singularidades de cada sector y territorio.
+@@@ ecp-0224
+@t
+A nivel laboral por su relevancia e incidencia, en el ámbito laboral y para alcanzar una ordenación del tiempo de trabajo equilibrada, las medidas no pasan solo por racionalizar y reducir el tiempo de trabajo, sino que hay otros objetivos igualmente esenciales:
+
+Una racionalización del tiempo de trabajo. El estado español es el país donde las personas trabajadoras acaban más tarde su jornada laboral. Un 30 % trabaja hasta las 7 de la tarde y hasta un 10 % trabaja después de las 9h de la noche. Por tanto, un primer objetivo tiene que ser la racionalización del tiempo de trabajo.
+@@@ ecp-0225
+@t
+- En concreto, proponemos reducir gradualmente la jornada semanal máxima para alcanzar las 37,5 horas en 2024 y las 32 horas semanales en 2030. La reducción de la jornada permitiría alinear la regulación laboral con una tendencia que han empezado muchos países y empresas de reducción de la jornada, con la jornada aplicable en la Administración Pública y la regulada en muchos convenios colectivos.
+@q
+proponemos reducir gradualmente la jornada semanal máxima para alcanzar las 37,5 horas en 2024 y las 32 horas semanales en 2030
+@@@ ecp-0226
+@t
+- Compactación de la jornada. Proponemos establecer una única interrupción en las jornadas partidas y con una duración máxima de 1 hora, salvo que por convenio colectivo se amplíe. Limitar las interrupciones en la jornada es especialmente importante en el contrato a tiempo parcial; el contrato a tiempo parcial; el contrato a tiempo parcial muy feminizado y, en muchas ocasiones involuntario, ya que muchas personas que trabajan a tiempo parcial lo hacen por no encontrar trabajo a tiempo completo o por necesidades de conciliación.
+@@@ ecp-0227
+@t
+Alcanzar una ordenación del tiempo de trabajo más saludable y segura. Tenemos que tener en cuenta que el estrés explica el 30 % de las bajas laborales y que el 60 % de las personas trabajadoras afirman tener estrés en el trabajo. Por tanto, la seguridad y la salud de las personas es otro objetivo esencial en la ordenación del tiempo de trabajo.
+@@@ ecp-0228
+@t
+- Proponemos una reforma de la regulación del trabajo a turnos y del trabajo nocturno. La evidencia científica nos dice que las personas que trabajan a turnos o en horario nocturno tienen más riesgo de sufrir problemas de salud derivados del trabajo. Por ejemplo, proponemos que las personas que trabajan en turnos rotatorios no puedan trabajar más de cinco noches consecutivas. O introducir un derecho de cambio de turno de trabajo para las personas mayores de 50 años
+@@@ ecp-0229
+@t
+- Garantizar mayor transparencia y previsibilidad en la ordenación del tiempo de trabajo. Reforzar la obligación de la empresa de informar a las personas trabajadoras y a su representación de todos aquellos aspectos relacionados con el tiempo de trabajo, como la jornada, el horario o la regulación aplicable en la empresa de las horas extraordinarias
+@@@ ecp-0230
+@t
+- Flexibilidad en la ordenación del tiempo de trabajo. Es importante aumentar la autonomía de las personas en la gestión del tiempo de trabajo para, de esta manera, contribuir a incrementar la satisfacción de las personas trabajadoras y favorecer también la productividad de las empresas. Apostamos por una mayor flexibilidad pactada en la organización del tiempo de trabajo (ej. Bolsas de horas).
+@@@ ecp-0231
+@t
+- Avanzar en una ordenación del tiempo de trabajo corresponsable e igualitaria. Sin ningún tipo de duda, la actual organización del tiempo de trabajo dificulta e, incluso en algunos casos, imposibilita la conciliación de la vida familiar y personal. Muchas personas -mayoritariamente mujeres- se ven obligadas a reducir su jornada o, incluso, renunciar a su carrera profesional para poder conciliar sus responsabilidades familiares y laboral. Proponemos ampliar las opciones de reducción de la jornada permitiendo, por ejemplo, que la reducción de jornada pueda ser discontinua a lo largo de la semana, del mes o del año o permitir la reducción de jornada para personas que convivan en el mismo domicilio, aunque no exista una relación de parentesco.
+@@@ ecp-0232
+@t
+- Fomentar una mayor participación en la empresa en la ordenación del tiempo de trabajo. Por eso proponemos que las empresas de 50 o más personas trabajadoras tengan que elaborar y aplicar un Plan de Mejora de la Organización del Tiempo de Trabajo y los Usos del Tiempo. El objetivo es que el Plan, negociado entre la empresa y la representación legal de la plantilla, incluya un diagnóstico de cuál es la situación en la empresa y, en atención a ello, adopte medidas necesarias para avanzar hacia unos horarios más equilibrados.
+@@@ ecp-0233
+@t
+- Promover unos horarios más racionales en el sector audiovisual. En lo que respecta a países de nuestro entorno, la hora punta de los programas televisivos comienza 2 horas más tarde, con lo cual retrasa nuestra hora de dormir y la cantidad de horas dormidas. Un pacto de Estado para adelantar el prime time y la promoción de una programación horaria audiovisual responsable que tenga en cuenta al público objetivo más vulnerable, especialmente menores y adolescentes.
+@@@ ecp-0234
+@t
+- Adelantar los horarios de cierre del comercio. España es uno de los países donde de forma habitual el comercio cierra más tarde (el 30 % de los españoles a las 19h todavía están trabajando). En la mayoría de los países europeos, el horario de cierre del comercio es entre las 17h-19h. Compactar la pausa del mediodía de los comercios y cerrar antes de las 19h de la noche.
+@q
+Compactar la pausa del mediodía de los comercios y cerrar antes de las 19h de la noche
+@@@ ecp-0235
+@t
+- Unos horarios educativos más saludables, más conciliadores. España tiene más horas lectivas que la media de UE y OCDE, aunque el rendimiento académico está por debajo de la media de la OCDE y la UE y los alumnos piden más tiempo libre y pasar más tiempo con sus familias. a. Adaptar los horarios de las escuelas y centros de formación a los ritmos circadianos, empezando las clases más tarde para adolescentes y jóvenes universitarios, y seguir el modelo de “centros abiertos” de Portugal y Alemania, sin aumentar las horas lectivas pero aumentando los extraescolares.
+@@@ ecp-0236
+@t
+- Más participación de la ciudadanía y el tejido social y productivo en los horarios cotidianos de su municipio. Esto es una medida que ciudades europeas llevan varias décadas aplicando para mejorar sus horarios y servicios (ej. Fomentar la entrada a la ciudad durante la hora punta o Establecer la obligatoriedad de tener Planes de Organización del Tiempo del Municipio para municipios mayores de 50.000 habitantes)
+@@@ ecp-0237
+@t
+- Una Administración Pública ejemplo e impulsor de estos horarios más racionales tanto internamente, humanizando los horarios especialmente de los altos cargos (ej. Horarios de plenos y ruedas de prensa y actos públicos) como externamente, impulsando medidas para:
+ - Establecer medidas de estímulo para empresas y organizaciones para este cambio cultural y organizacional (estímulo económico, fiscal o de reconocimiento social)
+ - Creación de una Mesa de Concertación Social para los Usos del Tiempo y Racionalización Horaria en España con los agentes sociales más representativos.
+ - Definir campañas de sensibilización hacia la ciudadanía, para unos usos del tiempo más equilibrados y saludables.
+@@@ ecp-0238
+@t
+La emergencia climática, con las desigualdades sociales y la pobreza, es uno de los principales retos que tiene que afrontar la humanidad, y que afectará a las generaciones actuales y futuras.
+
+Sus consecuencias están bien presentes, según indican los informes científicos, con especial incidencia en la península Ibérica y el Mediterráneo. En los últimos años se han incrementado los fenómenos meteorológicos extremos, las sequías, la reducción de recursos hídricos, la desertización y la pérdida de biodiversidad, fenómenos que afectan también a la salud de las personas. Los años con las temperaturas más altas se concentran en el siglo XXI. Es necesario un nuevo modelo económico que garantice la prosperidad y el progreso social para la mayoría, sin poner en peligro los ecosistemas y sin superar los límites físicos del planeta.
+
+Las evidencias científicas demuestran que son responsables de ello tanto las actividades de combustión de diferentes sectores (energía, transporte, industria, construcción...) como otras actividades productivas, la producción agraria y ganadera o incluso los incendios forestales.
+
+La descarbonización de la economía se ha convertido en una emergencia social. Según diferentes informes del IPCC, el grupo intergubernamental de personas expertas en cambio climático de Naciones Unidas, es imprescindible tomar medidas inmediatas la próxima década.
+@@@ ecp-0239
+@t
+El 2022 acabó con mejores acuerdos globales sobre clima y biodiversidad, aunque todavía son insuficientes. La Conferencia de la ONU sobre Cambio Climático, la COP27, salvó la fractura Norte-Sur, pero con compromisos para reducir emisiones muy insuficientes: si se cumpliesen todos, el calentamiento llegaría a finales de siglo a los 2,2-3,4 °C, cuando se considera que 1,5 °C es el umbral de seguridad para evitar impactos crecientes. La Conferencia sobre Biodiversidad, la COP15, consiguió un inesperado acuerdo histórico para proteger el 30 % del planeta en 2030, aunque parece que será muy difícil de cumplir.
+
+La emergencia climática es el paradigma de un conflicto ecológico distributivo, en el que una minoría global se apropia de unos recursos comunes, en este caso las reservas de combustibles fósiles o la atmósfera de nuestro planeta, beneficiando económicamente su explotación y dejando para una mayoría los pasivos ambientales generados en el proceso.
+@@@ ecp-0240
+@t
+Esta deuda ecológica no solo existe entre diferentes estados, sino que en el seno de cada Estado hay diferencias sustanciales entre los colectivos sociales más responsables de la emergencia climática y los grupos de población más vulnerables, entre los cuales destacan particularmente las mujeres, que sufren o sufrirán las peores consecuencias del cambio climático. Desde este punto de vista, la puesta en marcha de políticas efectivas de lucha contra la emergencia climática es, más allá de su dimensión puramente ambiental, una cuestión de justicia social.
+
+Por tanto, ponemos de relieve el concepto de transición justa, de acuerdo con el cual hay que proteger adecuadamente a aquellas personas y territorios que, sin ser responsables de la degradación ambiental, se vean perjudicadas por las medidas necesarias para corregirla, evitando que la transición de modelo energético se convierta en una nueva fuente de injusticia y desigualdad. Hay que empezar la transición justa hacia un nuevo modelo de vivir, trabajar, consumir, movernos y relacionarnos que detenga la emergencia climática, preserve la biodiversidad, el suelo fértil y el ciclo del agua para garantizar a todo el mundo una vida digna, incluidas las generaciones futuras.
+@@@ ecp-0241
+@t
+La transición se tiene que planificar. Es imprescindible para gestionar el tiempo disponible, para ganar tiempo y retrasar la superación del umbral de seguridad de los 1,5 °C. Necesitamos transformar esta misma década el sistema energético, de movilidad, alimentario, dar dirección a la economía para ponerla al servicio de la transición, transformar la cultura hegemónica hacia una civilización sostenible. Necesitamos acelerar la transición a la sostenibilidad y un cambio en la manera de producir y consumir que afectará al modelo energético, la movilidad, la gestión del agua, la industria, las ciudades, la agricultura y la ganadería y la misma administración pública.
+
+La transición se tiene que concretar en planes de reindustrialización para crear nuevos puestos de trabajo en aquellos territorios que se verán afectados por el cierre de las centrales nucleares y térmicas, contribuir al cambio en sectores industriales que tienen que asumir el reto climático, una política efectiva para erradicar la pobreza energética y reducir el precio de la factura eléctrica garantizando el derecho a la energía y mejorando la competitividad de las empresas.
+@@@ ecp-0242
+@t
+Proponemos un plan de garantía o (Pacto de transiciones justas) que garantice, en el marco del diálogo social y la concertación, la participación de los trabajadores y trabajadoras. Que prevea medidas compensatorias para empresas en crisis y personas en riesgo de paro. Que facilite la formación para la empleabilidad digital y para reducir las brechas de género, edad, idioma o procedencia. Que ponga los recursos y las ayudas públicas necesarios para acompañar las transiciones con planes alternativos de reindustrialización. Que impulse un nuevo modelo de turismo, comercio o regulación del sistema financiero. Y que regule las prácticas abusivas que aprovechan el trabajo en línea para desposeer de derechos a las personas trabajadoras.
+
+La lucha contra la emergencia climática es crucial para paliar las graves consecuencias que genera: amenazas sobre el litoral por el aumento del nivel del mar, la pérdida de la fertilidad de los suelos o el aumento del riesgo de incendios forestales e inundaciones, entre otras. Luchar contra el cambio climático es luchar por la sociedad de hoy y de mañana.
+@@@ ecp-0243
+@t
+El eje de nuestra propuesta es **el Pacto Social Verde y Feminista,** un Green New Deal, que utilizando los recursos europeos del Next Generation movilice el máximo de recursos para la transición ecológica, la digitalización y las políticas de igualdad y de cohesión social con la creación de nuevos puestos de trabajo en las energías renovables, la rehabilitación energética de viviendas, la economía circular, el ahorro y la eficiencia en los procesos industriales, la electrificación de la movilidad, la investigación y la innovación.
+
+No se trata solo de un cambio tecnológico, la soberanía energética no se alcanza solo cambiando los combustibles fósiles importados por energía limpia y renovable, sino pasando de un modelo dominado por el oligopolio a un modelo de energía distribuida y descentralizada. Se trata de democratizar la energía, de poner en el centro a la ciudadanía, que puede producir su propia energía; los municipios; las pequeñas y medianas empresas o las cooperativas para superar el dominio de unas pocas empresas que controlan la producción, la distribución y la comercialización de la energía:
+@@@ ecp-0244
+@t
+- Incrementar la ambición de la Ley de cambio climático y transición energética:
+ - 55 % de reducción de emisiones en 2030
+ - 50 % de electrificación de la demanda total de energía en 2030
+ - 55 % de mejora de la eficiencia en el uso final de la energía
+ - 90 % de energía renovable en la generación de electricidad en 2030
+ - Emisiones netas nulas en 2040
+@q
+Incrementar la ambición de la Ley de cambio climático y transición energética
+@@@ ecp-0245
+@t
+- Garantizar las inversiones y reformas necesarias para la transición ecológica.
+@@@ ecp-0246
+@t
+- Promover un Plan de inversiones para la transición ecológica. Este plan tiene que movilizar recursos públicos y privados equivalentes a un mínimo del 2,5 % del PIB en las renovables, la eficiencia energética, la movilidad.
+@@@ ecp-0247
+@t
+- Mantenimiento de una Vicepresidencia del Gobierno de transición ecológica para coordinar, con la necesaria autoridad ante el resto de ministerios, para realizar una verdadera política transversal de lucha contra la emergencia climática.
+@@@ ecp-0248
+@t
+- Contribuir financieramente con los países más empobrecidos en sus programas de adaptación y mitigación, dado que tenemos más responsabilidad en el calentamiento global.
+@@@ ecp-0249
+@t
+- Liderar la iniciativa política a escala europea y mundial para hacer frente al cambio climático y recoger los compromisos adquiridos en la COP21 de París, entendidos como pactos de mínimos.
+@@@ ecp-0250
+@t
+- Desarrollar un plan de mitigación y adaptación en todos los ámbitos responsables de las emisiones, tanto directas como difusas, a través de la relocalización de la economía.
+@@@ ecp-0251
+@t
+- Tramitar como ley, cada cinco años, unos presupuestos del carbono con los límites contraídos de emisiones por sectores, para alcanzar los objetivos globales de reducción de emisiones.
+@@@ ecp-0252
+@t
+- Potenciar el papel de las comunidades autónomas y los municipios en la lucha contra la emergencia climática, desplegando planes de adaptación propios en ciudades, administraciones públicas y sectores estratégicos (energía, transporte, etc.).
+@@@ ecp-0253
+@t
+Para garantizar a cualquier persona la máxima protección ante los episodios climáticos extremos que se irán normalizando los próximos años y proteger a la población más vulnerable, impulsaremos un paquete de medidas adaptativas y de regulación bajo el paraguas de una Estrategia Nacional para el calor extremo y recurrente como parte específica del Plan Nacional de Adaptación al cambio climático.
+
+Entre otros elementos de actuación se incluirán:
+@@@ ecp-0254
+@t
+- Impulsaremos un Plan de choque de inversión para adaptar espacios públicos para crear refugios climáticos, con una atención especial a escuelas y residencias, a las olas de calor. En colaboración con los municipios, el plan incluirá espacios de interior y exterior (reverdecimiento, sombras, fuentes, aires acondicionados) y la creación de una red de refugios climáticos de amplia cobertura.
+@@@ ecp-0255
+@t
+- Incluiremos la alerta por ola de calor en el ámbito de la salud pública, con el consiguiente desarrollo de planes de preparación y respuesta y crear un sistema de alerta móvil.
+@@@ ecp-0256
+@t
+- Reforzaremos nuestro sistema sanitario para adaptarlo a la prevención de las olas de calor, así como a los protocolos de actuación.
+@@@ ecp-0257
+@t
+Los próximos años la era de los combustibles fósiles tendrá que dar paso a un modelo energético sostenible y sin emisiones. Queremos aprovechar este paso para democratizar el sector de la energía en todas sus vertientes, empezando por un sector eléctrico que en el estado español está en manos de una minoría privilegiada.
+
+El sector eléctrico está en manos de un oligopolio que domina todas las fases del proceso, desde la generación hasta la comercialización, y opera con enormes beneficios escandalosos. Hay un exceso de capacidad de generación eléctrica instalada muy por encima de los máximos históricos de consumo, uno de los precios de la electricidad más elevados de Europa.
+
+Por eso proponemos apostar por un sistema eléctrico público, más democrático y más descentralizado:
+@@@ ecp-0258
+@t
+- Impulsar un nuevo **operador público energético estatal** siguiendo el modelo de Barcelona.
+@@@ ecp-0259
+@t
+- Internalizar mediante una ley, la gestión directa de las centrales hidroeléctricas cuando la concesión caduque, sea cual sea su titularidad. La explotación será asumida por los organismos públicos correspondientes.
+@q
+Internalizar mediante una ley, la gestión directa de las centrales hidroeléctricas cuando la concesión caduque, sea cual sea su titularidad
+@@@ ecp-0260
+@t
+- Reforma profunda del mercado eléctrico, incluyendo un cargo a la sobrerretribución que acabe con los «beneficios caídos del cielo» de ciertas centrales de generación.
+@@@ ecp-0261
+@t
+- Un sistema tarifario para el consumidor doméstico, que sea progresivo y tenga en cuenta las características de la unidad familiar. Este sistema asegurará un consumo mínimo vital garantizado para los primeros 1.500 kWh/año, con un IVA superreducido del 4 % y reducción de cargos regulados y peajes, convirtiéndose automáticamente en **Tarifa social a coste cero** para consumidoras vulnerables. El sistema irá incrementando el IVA y los costes regulados de manera proporcional al consumo en tres tramos: consumo normalizado, que es el hogar medio español (entre 1.500 kWh/ año hasta los 4.000 kWh/año), con un IVA del 10 %, pero eliminando las asimetrías por las cuales el sector residencial subvenciona a la industria, sobreconsumo, con IVA del 10 % pero más participación en costes regulados, y sobreconsumo excesivo (más de 7.500 kWh/año), que incrementará el coeficiente de cargos y con el IVA al IVA 21 %.
+@@@ ecp-0262
+@t
+- Medidas de democratización del sistema eléctrico, incluyendo:
+ - La obligación de que, para nuevos proyectos de generación renovable, se abra parte de la inversión a las personas que residan en las proximidades de este, así como a cooperativas, pequeñas y medianas empresas y municipios cercanos.
+ - Otorgar ayudas directas a la inversión para las instalaciones de pequeña potencia promovidas por entidades locales, ciudadanas o cooperativas para el consumo eléctrico de proximidad.
+ - Obligación por parte del Estado de incrementar progresivamente su participación en el capital de Red Eléctrica de España hasta alcanzar el 100 %.
+ - Reapropiarse desde el ámbito público de la red de transporte. Impulsaremos la obligación por parte del Estado de incrementar progresivamente su participación en el capital de Red.
+ - Impulsar la modernización de la REE para adaptarla al nuevo modelo energético de generación descentralizada, facilitando líneas de evacuación y transporte con el mínimo impacto ambiental y sobre la actividad agraria. (aceptada).
+ - Poner fin al dominio del oligopolio. Garantizar la separación real y efectiva de los grupos verticalmente integrados del sector eléctrico, de forma que las mismas empresas no puedan tener una posición dominante en la producción, la distribución y la comercialización de energía.
+@@@ ecp-0263
+@t
+- Implementar medidas para asegurar que no se sobredimensionen las infraestructuras del sector energético, hecho que comporta un perjuicio a las personas contribuyentes. Hay que poner especial atención a las infraestructuras de gas natural (porque como combustible fósil que es el objetivo a medio y largo plazo es la reducción de su consumo) y a las interconexiones en el sector eléctrico.
+@@@ ecp-0264
+@t
+- Promover el desarrollo de sistemas de autoconsumo en las cubiertas de los edificios públicos que tendrán que reducir la dependencia externa de energía al mismo tiempo que ejercer un papel ejemplarizante.
+@@@ ecp-0265
+@t
+- Promover en el nivel local y supramunicipal el desarrollo de las comunidades energéticas tanto en el ámbito residencial, industrial, etc; y ampliar distancia máxima actual de 2 km entre las instalaciones de producción y puntos de consumo, para facilitar la implantación y adaptarse a las necesidades del territorio.
+@@@ ecp-0266
+@t
+- Promover el autoconsumo comunitario que fomente el asociacionismo y empodere a la ciudadanía en contraposición al modelo de autoconsumo individual.
+@@@ ecp-0267
+@t
+- Facilitar y promover la creación de empresas públicas en el ámbito estatal, catalán y local para promover la instalación de energías renovables.
+@@@ ecp-0268
+@t
+- Impulsar un Pacto Social y Territorial como compromiso estratégico de que el proceso de transformación de la estructura energética española se despliega en un proceso ordenado que cumpla los máximos estándares sociales y ambientales, en diálogo con las comarcas y municipios en la instalación de las nuevas plantas y revirtiendo en ellos la riqueza generada de manera prioritaria.
+@@@ ecp-0269
+@t
+- Impulsar en los presupuestos generales del Estado una línea de financiación para proyectos energéticos de ámbito local y planes de formación para empoderar a la ciudadanía.
+@@@ ecp-0270
+@t
+El uso de los hidrocarburos y la energía nuclear son los principales responsables del cambio climático y de la generación de residuos radiactivos peligrosos que dejamos injustamente a las generaciones futuras.
+
+Por eso hay que acelerar la transición hacia un mundo en el cual la generación de energía sea distribuida y basada al 100 % en el uso de las energías renovables. La economía verde y el modelo de generación descentralizada aseguran la generación de trabajo sostenible, distribuido entre autónomos y autónomas y pequeñas y medianas empresas.
+
+Así pues, es necesario:
+@@@ ecp-0271
+@t
+- Plan Estatal de Energías Renovables mediante los recursos procedentes del Programa Europeo Next Generation. Con una planificación adecuada para alcanzar los objetivos de renovables, impulsando la energía eólica, solar fotovoltaica geotermia, biomasa de baja emisión; promoviendo la investigación, especialmente en campos como el almacenamiento, y una política industrial para promover el sector de las renovables, incluida la fabricación. El Plan incluirá un programa de ayudas a las pequeñas y medianas instalaciones renovables en las que participe la ciudadanía, los entes locales o cooperativas.
+@@@ ecp-0272
+@t
+- Plan Estatal para promover la instalación de tecnologías que favorecen la eficiencia energética en las pequeñas y medianas empresas y el pequeño comercio.
+@@@ ecp-0273
+@t
+- Implementar la Estrategia de Contratación Pública Verde, que establecerá la obligación de las administraciones públicas de contratar el suministro eléctrico 100 % renovable de todos sus consumos eléctricos y promover que las administraciones públicas contraten el abastecimiento con empresas que comercialicen exclusivamente electricidad de origen renovable.
+@@@ ecp-0274
+@t
+- Definir un plan nacional de impulso de la I+D+i para las energías renovables.
+@@@ ecp-0275
+@t
+- Impulsar el IDAE para garantizar el despliegue equilibrado de la generación con renovables en todo el Estado y los sectores económicos.
+@@@ ecp-0276
+@t
+- Impulsar medidas de fomento de la movilidad eléctrica:
+ - Compromiso de mantener el calendario de cierre del parque nuclear, aplicando una moratoria a cualquier nueva iniciativa nuclear, exigiendo revisiones e inversiones para garantizar la seguridad del proceso y subrayando en él la responsabilidad de los propietarios. Mientras tanto, se propone sacar la energía nuclear del mercado marginalista por su efecto distorsionador, incrementar la tasa de residuos radiactivos y asegurar un proceso de transición justa de los trabajadores vinculados al sector.
+ - Establecer planes de transición justa para las comarcas afectadas por los cierres de centrales, impulsando políticas de reindustrialización y creación de nuevo empleo, especialmente en el sector de las renovables y la economía verde, y planes sociales para los trabajadores y trabajadoras de las empresas afectadas.
+@q
+Compromiso de mantener el calendario de cierre del parque nuclear, aplicando una moratoria a cualquier nueva iniciativa nuclear
+@q
+se propone sacar la energía nuclear del mercado marginalista por su efecto distorsionador
+@@@ ecp-0277
+@t
+- Propiciar una desinversión del Estado en combustibles fósiles. El Estado se abstendrá de invertir, directa o indirectamente, en empresas que se dediquen a la exploración, extracción, refinado, procesado o distribución de combustibles fósiles.
+@@@ ecp-0278
+@t
+El sector energético está en manos de un oligopolio que opera buscando sus intereses empresariales y en contra del bien común. De momento los municipios no existen como actores en la planificación energética a gran escala. La transición energética hacia un modelo 100 % renovable se tiene que basar en la producción y la gestión descentralizada de la energía y esto significa que el papel de las administraciones locales -además de la ciudadanía y el movimiento cooperativo- es fundamental en un modelo basado en la autoproducción.
+
+Por eso proponemos:
+@@@ ecp-0279
+@t
+- Incorporar a los municipios como actores fundamentales en el desarrollo de la planificación energética. Es muy importante que esta política incorpore el trabajo, las iniciativas, la experiencia y el conocimiento de los municipios, y que los municipios asuman su corresponsabilidad en esta transición y comprendan las oportunidades que esto supone.
+@@@ ecp-0280
+@t
+- Incrementar la dotación de los municipios de los instrumentos necesarios para reducir las emisiones de gases de efecto invernadero, del consumo energético y hacerlo más eficiente, incrementar la producción local, el consumo y, especialmente, el autoconsumo de energía renovable en un horizonte del 100 % renovable.
+@@@ ecp-0281
+@t
+- Incentivar la creación de operadores energéticos municipales y/o supramunicipales que favorezcan el cambio de modelo energético desde una óptica local, ciudadana, la democratización en el acceso a la energía y su gestión como servicio público.
+@@@ ecp-0282
+@t
+- Conceder ayudas directas a la inversión para las instalaciones de pequeña potencia promovidas por entidades locales, ciudadanas o cooperativas para el consumo eléctrico de proximidad.
+@@@ ecp-0283
+@t
+- Permitir que la explotación de la red de distribución pueda ser considerada un servicio público de titularidad municipal. Los municipios, las mancomunidades o asociaciones de municipios que lo consideren conveniente podrán ejercer el derecho a adquirir y gestionar su red de distribución.
+@@@ ecp-0284
+@t
+La energía más barata y verde es la que no se consume. Las tecnologías que hay disponibles actualmente permitirían ahorrar inmediatamente más de un 30 % de energía primaria (2020, respecto a 2007) para obtener el mismo nivel de producción y servicios.
+
+Así pues, proponemos:
+@@@ ecp-0285
+@t
+- Poner en marcha un plan estatal de rehabilitación energética que establezca los recursos y las prioridades de intervención, y que priorice las actuaciones destinadas a reducir los consumos energéticos de las viviendas en situación de pobreza energética. Actuaremos en 500.000 hogares priorizando aquellos con familias o en barrios más vulnerables. Dicho plan es complementario al fondo de mejora de barrios creado por nuestra ley de barrios verdes aprobada en el Parlamento de Cataluña.
+@@@ ecp-0286
+@t
+- Desarrollar las tecnologías, los recursos y las capacidades para garantizar el cumplimiento de los objetivos europeos en relación con la implementación de los edificios de consumo de energía casi nulo.
+@@@ ecp-0287
+@t
+- Obligar a las compañías eléctricas a poner a disposición de los ciudadanos los datos de sus consumos y promover programas de reducción de la factura energética doméstica y del pequeño comercio.
+@@@ ecp-0288
+@t
+- Implementar gradualmente sistemas de procesos de eficiencia energética en el sector primario, con auditorías energéticas para empresas con un elevado consumo energético. Las auditorías tendrán que incluir un inventario de las emisiones de gases de efecto invernadero resultantes de su actividad, un análisis de su vulnerabilidad ante la emergencia climática y propuestas de adaptación y de reducción de sus consumos.
+@@@ ecp-0289
+@t
+El aire es uno de los pilares clave en el bienestar de las personas. Las políticas públicas tienen que poner la atención en su calidad y los factores que producen impactos negativos. Queremos impulsar una política potente y transversal sobre la calidad del aire.
+
+Las evidencias científicas ponen de manifiesto que la contaminación atmosférica tiene graves efectos sobre el medio ambiente y la salud humana. Los principales problemas de contaminación del aire en las zonas más pobladas derivan, desde hace años, de las emisiones de dióxido de nitrógeno (NO2) y partículas menores de 10 micras (PM10). Combatir este problema es una prioridad para las administraciones públicas y la Administración municipal tiene que velar por la protección del medio atmosférico en las zonas urbanas.
+@@@ ecp-0290
+@t
+La calidad del aire es un aspecto fundamental en la vida, la salud y el bienestar de todo el mundo. Se calcula que cada año la contaminación atmosférica provoca 27.000 muertes prematuras en todo el Estado y un gasto público superior a los 38.000 millones de euros. Todos los sectores productivos están relacionados con ella, desde el transporte y la movilidad hasta la industria y las infraestructuras. Sin embargo, no se cumple el principio de “quien contamina paga”. Porque queremos un aire limpio y sano, creemos que hay que reducir la contaminación atmosférica actual y promover la corresponsabilización, articulando las políticas de aire con las energéticas y de cambio climático.
+
+La experiencia de Cataluña a través de los diferentes acuerdos y cumbres sobre la Calidad del Aire impulsados por diferentes administraciones (Generalitat de Catalunya, ATM, AMB, Ayuntamiento de Barcelona, Diputación de Barcelona,
+
+Autoridad Portuaria de Barcelona, AMTU, Asociación Catalana de Municipios y Federación de Municipios de Cataluña) puede ser una excelente referencia para extender en el ámbito del Estado.
+
+En este sentido, proponemos:
+@@@ ecp-0291
+@t
+- Crear una comisión científica independiente que haga el seguimiento de los acuerdos firmados por el Estado en la COP 27.
+@@@ ecp-0292
+@t
+- **Confeccionar un calendario de reducción de emisión de gases de efecto invernadero de obligado cumplimiento para todas las administraciones.**
+@@@ ecp-0293
+@t
+- **Crear un sistema de sanciones administrativas y dependiendo de la gravedad también penal, que sancionen el incumplimiento del anterior punto.**
+@@@ ecp-0294
+@t
+- **Crear un cuerpo de inspectores que haga este seguimiento a todas las administraciones locales y autonómicas, con poderes para sancionar administrativamente y abrir expedientes penales.**
+@@@ ecp-0295
+@t
+- **Legislar de manera que los incumplimientos sean tratados como delito contra el medio ambiente.**
+@@@ ecp-0296
+@t
+- **Crear un Juzgado especializado en delitos contra el medio ambiente.**
+@@@ ecp-0297
+@t
+- Llevar a cabo las acciones estructurales necesarias para acelerar la mejora de la calidad del aire y tender, progresivamente, a alcanzar los niveles que recomienda la OMS.
+@@@ ecp-0298
+@t
+- Dar continuidad a las estrategias coordinadas de información, sensibilización y educación ambiental para implicar a la industria y la ciudadanía para que se convierta en un agente activo y comprometido en la modificación de los hábitos que tienen incidencia en la calidad del aire y en su salud, velando por una transición justa que no deje a nadie atrás.
+@@@ ecp-0299
+@t
+- Dar apoyo a la investigación y promover el conocimiento de las causas y el comportamiento de la contaminación atmosférica en Cataluña, así como su impacto sobre la salud.
+@@@ ecp-0300
+@t
+- De acuerdo con la normativa, los municipios de más de 50.000 habitantes tienen que implantar Zonas de Bajas Emisiones (ZBE). Esta obligatoriedad también aplica a los municipios de más de 20.000 habitantes donde se superen los valores límite de calidad del aire regulados. Acordamos dar un paso adelante y asumimos el compromiso de trabajar para la implementación de ZBE en todos los municipios de Cataluña de más de 20.000 habitantes antes de acabar el año 2025.
+@q
+asumimos el compromiso de trabajar para la implementación de ZBE en todos los municipios de Cataluña de más de 20.000 habitantes antes de acabar el año 2025
+@@@ ecp-0301
+@t
+- El diseño de las ZBE tiene que responder a unos criterios comunes y consensuados que faciliten la comprensión por parte de la ciudadanía y que velen por una transición justa e inclusiva. La experiencia de la ZBE Rondas de Barcelona, donde viven más de 2 millones de ciudadanos y ciudadanas, tiene que ser un referente. A la vez, es necesario que este modelo general común sea adaptable a las diferentes realidades territoriales, sociales y ambientales de los municipios.
+@@@ ecp-0302
+@t
+- Pondremos en marcha un Plan Nacional de Ozono Troposférico
+@@@ ecp-0303
+@t
+- Crearemos carriles bus VAO en todas las carreteras y autovías de acceso a las áreas urbanas sin que esto suponga un aumento del número de carriles convencionales existentes.
+@@@ ecp-0304
+@t
+- Renovaremos los parques de vehículos hacia flotas con menos emisiones y ambientalización de las flotas de las administraciones públicas.
+@@@ ecp-0305
+@t
+- Revisaremos profundamente el sistema de etiquetas de la DGT de manera que permita discriminar los vehículos por su contaminación real y no por lo que declare la empresa fabricante.
+@@@ ecp-0306
+@t
+- Establecer una normativa ambiental en los puertos y aeropuertos del Estado teniendo en cuenta qué aparatos son más contaminantes. Presionaremos por la creación de la ECA (Área de Control de Emisiones) en el Mediterráneo, de manera que se prohíba el uso de combustibles muy contaminantes en el transporte marítimo.
+@@@ ecp-0307
+@t
+- Electrificaremos los puertos del Estado para que los barcos que amarren en ellos puedan conectarse a la red eléctrica y evitar la emisión de partículas contaminantes.
+@@@ ecp-0308
+@t
+- Promover la implantación de captadores de CO₂ en las instalaciones de los grandes emisores.
+@@@ ecp-0309
+@t
+Reducir la contaminación acústica es un compromiso para mejorar el bienestar y la salud de las personas. La Organización Mundial de la Salud considera que la contaminación acústica —o el ruido— es la primera molestia ambiental en los países desarrollados, una problemática que afecta especialmente a las zonas metropolitanas. Un aumento del estrés, la alteración del sueño y el riesgo de infarto y de hipertensión son algunas de las consecuencias de vivir en un ambiente ruidoso. Aunque la Ley del ruido de 2003 intentó ordenar las diferentes disposiciones y normativas existentes hasta entonces —y que la misma Unión Europea ha regulado—, hoy en día todavía estamos muy lejos de vivir en un ambiente acústicamente sano.
+
+Por eso proponemos un plan de acción estatal que incluya:
+@@@ ecp-0310
+@t
+- Promoveremos la movilidad sostenible, especialmente en las zonas urbanas, incentivando la reducción de la velocidad del tráfico rodado.
+@@@ ecp-0311
+@t
+- Actuaremos sobre el paisaje urbano, utilizando pantallas acústicas y asfaltos porosos.
+@@@ ecp-0312
+@t
+- Implementar mejores medidas de control y seguimiento sobre la contaminación acústica en todo el territorio.
+@@@ ecp-0313
+@t
+- Facilitaremos con recursos que las administraciones autonómicas y locales aprueben los mapas estratégicos de ruido y los correspondientes planes de acción, con especial interés en la zonificación por capacidad acústica.
+@@@ ecp-0314
+@t
+- Impulsaremos campañas de sensibilización tanto para la ciudadanía como para las mismas administraciones.
+@@@ ecp-0315
+@t
+Venimos de unos años en que la visión del agua como un negocio se ha impuesto a la visión del agua como un bien común, de todos y todas y sobre el cual nadie tendría que poder hacer negocio a costa de la privación de otros. Numerosas voces están ya abriendo el camino hacia una nueva cultura del agua y queremos impulsarlas y potenciarlas.
+
+Consideramos el acceso al agua como un derecho humano universal inalienable, y por tanto los poderes públicos tienen que garantizar su accesibilidad, asequibilidad, calidad y disponibilidad.
+
+La gestión del agua tiene que ser pública, tiene que estar fuera de las leyes del mercado, de los intereses privados o de manos privadas con intereses comerciales y ánimo de lucro.
+
+Gestionar públicamente el servicio de agua implica disponer del cuadro de mando de la obtención del agua del medio, de una manera sostenible. Cataluña no puede tener privatizada la gestión ni del agua, ni la del medio. Ni por razones ambientales, ni por razones sociales, ni por razones políticas. Los servicios públicos del agua se tienen que regir por parámetros de eficacia social, ambiental y económica, a la vez que tienen que promover la participación, el control ciudadano, y una gestión transparente.
+@@@ ecp-0316
+@t
+El abastecimiento de agua en los domicilios es competencia de los municipios, que pueden decidir si quieren prestar este servicio ellos mismos o delegarlo en una empresa privada. La privatización afecta hoy a más de la mitad de la población española y a un 84 % de la población catalana, con unas tarifas un 25 % más caras de media, cortes de agua indiscriminados a quien no puede pagar el recibo, opacidad y poca (o nula) sensibilidad ambiental
+
+En cambio, países como Holanda o Uruguay han protegido por ley el carácter público de la gestión del agua y garantizan el acceso a este recurso en todas partes. Asimismo, muchos pueblos y ciudades de aquí y de todo el mundo están volviendo a la gestión pública, municipalizando el servicio e incorporando la voz de los vecinos y vecinas en sus decisiones.
+
+Proponemos:
+@@@ ecp-0317
+@t
+- Blindar legalmente el carácter público de la gestión del agua desde una perspectiva de bien común, promocionando formas de gestión público-cooperativas y público-comunitarias y otras no mercantiles con protagonismo ciudadano.
+@@@ ecp-0318
+@t
+- Eliminar la figura del canon de concesión, un instrumento recaudatorio que encarece innecesariamente el recibo del agua sin que este incremento se refleje en una mejora del servicio.
+@@@ ecp-0319
+@t
+- Dar apoyo a los procesos de remunicipalización del agua que se están dando a través de la creación de equipo jurídico y técnicos que puedan acompañar y asesorar a los municipios.
+@@@ ecp-0320
+@t
+- Introducir y ampliar en los órganos de decisión la voz de los colectivos sociales y de los vecinos y vecinas para avanzar hacia una gestión más democrática del agua.
+@@@ ecp-0321
+@t
+En el año 2010 la Asamblea General de la ONU reconoció que el acceso al agua y al saneamiento tenían que ser considerados un derecho humano fundamental sin el cual no es posible la realización de otros derechos humanos.
+
+En esta misma dirección se ha expresado el Parlamento Europeo, con una iniciativa que recogió dos millones de firmas y donde la Comisión Europea recordó a los estados que son competentes en esta materia. Pero al mismo tiempo, miles de familias continúan teniendo problemas para pagar el recibo del agua o sufren cortes de suministro por motivos económicos, y desde las administraciones se permite que las grandes empresas del sector vayan arraigando en la sociedad, con presencia en las universidades y con influencia en el sector judicial mientras se continúan dando puertas giratorias.
+
+Por todo ello:
+@@@ ecp-0322
+@t
+- Reconoceremos legalmente el acceso al agua y al saneamiento como un derecho humano dentro de la Ley de aguas estatal.
+@@@ ecp-0323
+@t
+- Garantizaremos un mínimo universal de 50 litros por persona y día.
+@@@ ecp-0324
+@t
+- Impulsaremos los partenariados y las colaboraciones entre empresas públicas de agua, tanto en el ámbito estatal, como en el ámbito internacional.
+@@@ ecp-0325
+@t
+Ante el escenario de sequía actual y las previsiones de que haya una reducción significativa de las precipitaciones en los próximos años hay que activar dos líneas de acuerdo para fomentar que la situación actual sirva como estímulo para provocar un salto que haga que la gestión sea menos dependiente del ciclo natural del agua.
+
+La primera línea de actuación corresponde a las medidas urgentes para hacer frente a la actual situación. Encaminada a movilizar recursos y a mejorar la respuesta de las diferentes administraciones para hacer frente a la situación de sequía presente y a garantizar, en un escenario incierto, el abastecimiento de agua al conjunto del territorio.
+
+La segunda vía de actuación es aquella de carácter estratégico, para adaptar el país a una situación de cambio, tiene cariz estructural y busca construir respuestas estructurales ante la disminución de las precipitaciones.
+@@@ ecp-0326
+@t
+- Introduciremos en el actual contexto de sequía, el concepto de las ciudades esponja con el diseño de infraestructura verde que permite que el agua se filtre al subsuelo, combinando las zonas inundables para almacenar aguas, y zonas verdes que envían el agua hacia abajo.
+@@@ ecp-0327
+@t
+- Medidas y actuaciones urgentes para la modernización de los sistemas de riego y la optimización del uso del agua en el sector ganadero.
+@@@ ecp-0328
+@t
+- Fondos extraordinarios para hacer frente a las actuaciones urgentes.
+@@@ ecp-0329
+@t
+- Medidas y actuaciones urgentes para reducir las pérdidas en las redes de suministro y alcantarillado.
+@@@ ecp-0330
+@t
+- Medidas extraordinarias de ahorro de agua que restrinjan consumos
+@@@ ecp-0331
+@t
+El río Ebro hace años que es objeto de mercadeo por parte de aquellos que consideran que el agua es un recurso económico más, ilimitado y al servicio de quien pueda sacar de él más beneficio económico. De los intentos de los gobiernos del PP de promover un Plan Hidrológico con construcción masiva de nuevos embalses y el aumento desmesurado de las tierras que podrían hacer desaparecer el delta, un espacio de alto valor ecológico y en el cual viven y trabajan 50.000 personas. Queremos unos ríos que sean portadores de vida como garantía de un presente y un futuro mejores para todo el mundo, y para hacerlo hay que recuperar y aplicar una visión sostenibilista del Ebro y toda su cuenca, incluyendo el Noguera Pallaresa, el Noguera Ribagorzana y el Segre, entre otros.
+@@@ ecp-0332
+@t
+- Incorporar unos caudales ambientales que tengan en cuenta la Directiva Marco del Agua y las propuestas del Consejo de Sostenibilidad de las Terres de l’Ebre, y proteger de proyectos urbanísticos las zonas inundables del cauce.
+@@@ ecp-0333
+@t
+- Elaborar un plan de garantía de abastecimiento que permita minimizar el trasvase del Ebro hacia Tarragona.
+@@@ ecp-0334
+@t
+- Implementar las medidas necesarias para que los sedimentos puedan circular hasta los deltas y no queden almacenados en los embalses.
+@@@ ecp-0335
+@t
+- Eliminar el trasvase del Siurana.
+@q
+Eliminar el trasvase del Siurana
+@@@ ecp-0336
+@t
+- Reformular las confederaciones hidrológicas actuales para democratizarlas y dar voz a todos los actores, además de implicar a la Agencia Catalana del Agua en la cogestión de la cuenca del Ebro, que supone un 50 % del territorio catalán.
+@@@ ecp-0337
+@t
+- Impulsar un modelo agrario sostenible, arraigado y libre de grandes infraestructuras, como el canal Segarra-Garrigues o el Hard Rock.
+@@@ ecp-0338
+@t
+En esta línea proponemos:
+@@@ ecp-0339
+@t
+- Estudiaremos una moratoria en la creación de nuevos regadíos.
+@q
+Estudiaremos una moratoria en la creación de nuevos regadíos
+@@@ ecp-0340
+@t
+- Impulsaremos reformas legislativas y en concreto una nueva ley de Aguas que elimine los trasvases, proteja los patrimonios acuáticos y los efectos de la sequía y del cambio climático.
+@q
+Impulsaremos reformas legislativas y en concreto una nueva ley de Aguas que elimine los trasvases
+@@@ ecp-0341
+@t
+El consumo desmesurado nos ha llevado no solo a producir cada vez más sino también, por extensión, a tener un volumen de residuos cada vez más elevado. Desde Sumar En Comú Podem trabajaremos para reducir el número de residuos hasta llegar al “residuo cero”, así como mejorar los procesos de tratamiento actuales.
+
+Promover instrumentos económicos para mejorar la gestión de residuos:
+@@@ ecp-0342
+@t
+- Eximiremos de pagar el IVA a productos reutilizados o a actividades de reparación y reutilización de productos. Desplegar el sistema de depósito como instrumento para promover la recogida de determinados tipos de productos de interés especial (pilas, acumuladores, teléfonos, etc.) por su peligrosidad o porque contienen materiales estratégicos (metales preciosos, tierras raras).
+@@@ ecp-0343
+@t
+- Implantaremos el sistema de depósito, devolución y retorno (SDDR), inicialmente para los envases de bebidas de un solo uso, pero que se podría extender a otros productos envasados.
+@@@ ecp-0344
+@t
+- Abriremos el debate sobre el papel y el futuro de la valorización energética y la incineración en el Estado, con la voluntad de reducir el peso de la incineración como tratamiento finalista, en la línea de los estándares europeos, y estableceremos un calendario progresivo de eliminación de este tratamiento para evitar los impactos ambientales y sobre la salud que comporta este tratamiento finalista.
+@@@ ecp-0345
+@t
+- Actuar sobre el abandono de residuos en el mar, como uno de los problemas más urgentes en el ámbito estatal e internacional, aplicando instrumentos legales, económicos y fiscales más eficaces, como los SDDR, medidas en el sector pesquero y de transporte marítimo, etc.
+@@@ ecp-0346
+@t
+- Crear una comisión científica independiente que haga el seguimiento de los acuerdos firmados por el Estado en la COP 27.
+@@@ ecp-0347
+@t
+- Confeccionar un calendario de reducción de emisión de gases de efecto invernadero de obligado cumplimiento para todas las administraciones.
+@@@ ecp-0348
+@t
+- Crear un sistema de sanciones administrativas y dependiendo de la gravedad también penal, que sancionen el incumplimiento del anterior punto.
+@@@ ecp-0349
+@t
+- Crear un cuerpo de inspectores que haga este seguimiento a todas las administraciones locales y autonómicas, con poderes para sancionar administrativamente y abrir expedientes penales.
+@@@ ecp-0350
+@t
+- Legislar de manera que los incumplimientos sean tratados como delito contra el medio ambiente.
+@@@ ecp-0351
+@t
+- Crear un Juzgado especializado en delitos contra el medio ambiente.
+@@@ ecp-0352
+@t
+La materia orgánica supone el 40 % del total de residuos. No recoger selectivamente la materia orgánica supone no solo un problema ambiental por la potencialidad de emisión de gases de esta fracción si no es tratada de manera adecuada en las instalaciones especializadas, sino que perdemos un recurso importantísimo para la mejora de la calidad de nuestros suelos.
+
+El 30 % de la superficie española corre riesgo de desertificación por erosión de los suelos a causa de prácticas agrícolas y forestales inadecuadas, incendios forestales y otros factores. Por otro lado, la agricultura estatal es muy dependiente de la importación de fertilizantes químicos. Estas situaciones se podrían atenuar recuperando los residuos orgánicos y utilizándolos como abono o enmienda para los suelos empobrecidos.
+
+Por todo ello:
+@@@ ecp-0353
+@t
+- Estableceremos objetivos de calidad de la materia orgánica recogida.
+@@@ ecp-0354
+@t
+- Fomentaremos la gestión de la fracción orgánica en plantas de proximidad descentralizadas y favorecer el compostaje doméstico o comunitario.
+@@@ ecp-0355
+@t
+- Haremos una diagnosis de la necesidad de materia orgánica en los suelos por zonas o regiones para promover la aplicación de los residuos orgánicos como enmienda agrícola y para luchar contra la desertificación y la pérdida de suelos.
+@@@ ecp-0356
+@t
+- Promover los sistemas de recogida más efectivos, como la recogida puerta a puerta.
+@@@ ecp-0357
+@t
+La prevención de residuos es la primera prioridad en las políticas de gestión. El Gobierno estatal aprobó la Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular. Y ahora son necesarias medidas concretas y presupuestadas para promover la reducción en origen, la reutilización y la desmaterialización en todos los ámbitos:
+@@@ ecp-0358
+@t
+- Fomentaremos el ecodiseño para minimizar la incorporación al mercado de productos no reutilizables o no reciclables o con presencia de productos tóxicos, nocivos o peligrosos.
+@@@ ecp-0359
+@t
+- Investigaremos y combatiremos los casos de obsolescencia programada. Promoveremos la redacción y aprobación de una ley que reconozca la existencia de la obsolescencia programada y sancione la práctica de predeterminar la vida útil de un producto, así como las técnicas que introduzcan en él defectos, debilidades, paradas programadas, obstáculos para su reparación y limitaciones técnicas. El objetivo es superar un modelo de fabricación que incide directamente en el agotamiento de las materias primas, el aumento de emisiones de CO₂ y el endeudamiento de familias, empresas e, incluso, Estados.
+@@@ ecp-0360
+@t
+- Potenciaremos la reutilización de envases y embalajes. Promover la estandarización de los envases —especialmente de bebidas— para facilitar la competitividad de los envases y embalajes reutilizables. Establecer objetivos vinculantes de reutilización en el sector de los envases y embalajes comerciales, así como para los flujos con alto potencial de reutilización, como RAEE, muebles o textiles.
+@@@ ecp-0361
+@t
+- Potenciaremos la preparación para la reutilización de productos como los residuos de aparatos eléctricos y electrónicos (RAEE), los muebles o la ropa —garantizando su recogida separada y estableciendo objetivos específicos de reutilización—, así como el consumo de productos reutilizados.
+@@@ ecp-0362
+@t
+- Actuaremos contra el desperdicio alimentario en el sector primario y agroalimentario, así como en el ámbito de la distribución, la restauración y el ámbito doméstico.
+@@@ ecp-0363
+@t
+- Restringiremos hasta eliminar los plásticos de un solo uso.
+@@@ ecp-0364
+@t
+- Impulsaremos un modelo sostenible de gestión de residuos agrarios y ganaderos, en beneficio del reciclaje y de la producción energética sostenible, y que distribuya la responsabilidad a todas las capas de la cadena de producción y distribución del alimento (en especial, a las grandes empresas integradoras.
+@@@ ecp-0365
+@t
+La producción limpia, la responsabilidad ampliada del productor y el residuo cero se han convertido en una prioridad en las políticas de residuos en todas partes. Hay que cumplir los mandatos de la Unión Europea, especialmente en lo que respecta a los niveles de recogida selectiva y la reincorporación de los materiales al ciclo productivo en un concepto de economía circular. Todo esto nos lleva al compromiso de alcanzar una tasa de reciclaje del 55 % en 2025 y del 60 % en 2030.
+@@@ ecp-0366
+@t
+- Colaboraremos con el mundo local en:
+ - Implementaremos modelos que permitan alcanzar los porcentajes de recogida selectiva y reciclaje impuestos por la Unión Europea (50 % en 2020 y 60 % en 2030) con ayudas y apoyo al mundo local.
+ - Priorizaremos la recogida de la fracción orgánica de los residuos municipales (FORM), con un tratamiento diferenciado para los grandes generadores (sectores de la restauración, el comercio alimentario, las escuelas, las residencias, etc.)
+@@@ ecp-0367
+@t
+- Implantaremos sistemas que promuevan la individualización y descartaremos el anonimato. Este modelo se tiene que basar en las medidas siguientes:
+@@@ ecp-0368
+@t
+- Sistema de recogida de puerta a puerta u otras vías de individualización, como por ejemplo contenedores cerrados con sistema de apertura por tarjeta o chip.
+@@@ ecp-0369
+@t
+- Estableceremos una estructura fiscal que sea capaz de visualizar con transparencia el coste de la recogida y el tratamiento, y que facilite el estímulo de la recogida selectiva a través de bonificaciones en la tasa en función del comportamiento individual (pago por generación) y de los resultados globales.
+@@@ ecp-0370
+@t
+- Promoveremos políticas para la prevención de residuos con capacidad de ser implementadas a nivel local: lucha contra el desperdicio alimentario, extensión de los compostadores domésticos allí donde sea posible, campañas educativas para fomentar la compra de productos a granel o sin embalaje adicional, etc.
+@@@ ecp-0371
+@t
+- Potenciar las políticas educativas y de sensibilización en materia de residuos. Apostar por la figura de los y las agentes medioambientales a pie de calle.
+@@@ ecp-0372
+@t
+El sector agrario de este país se configura como un sector estratégico, por su relevancia económica y social, pero sobre todo porque garantiza la seguridad alimentaria de la población suministrando los productos más esenciales, los alimentos. Nuestro sector primario hace años que está duramente castigado por los procesos de concentración, donde cada vez menos actores controlan todo el proceso de producción y distribución. Las políticas de fomento de la actividad rural tienen que permitir reequilibrar el territorio y dar igualdad de oportunidades a todos y todas, a la vez que tienen que promover prácticas sostenibles e incentivar los circuitos locales y de proximidad. Pero el último cuatrienio ha sido crítico. Desde 2020, ha estado sometido a grandes tensiones causadas por factores exógenos que se han superpuesto: la pandemia de COVID-19 –durante la cual se mantuvo en todo momento la cadena de producción y distribución de alimentos–, la crisis logística de 2021 y la situación de costes y mercados generada por la invasión de Ucrania en febrero de 2022, que todavía perdura y a la cual se añade ahora un escenario prolongado de sequía, altas temperaturas y fenómenos climatológicos extraordinarios. El gobierno de coalición ha llevado a cabo diferentes decretos con medidas subvencionadas para abordar la pérdida de cosechas por la sequía de los cultivos más comprometidos por la falta de lluvias y las elevadas temperaturas.
+@@@ ecp-0373
+@t
+Nuestro eje central en las políticas agrícolas es la defensa de un nuevo modelo de territorios agroecológicos que integren espacios urbanos sostenibles con un mundo rural vivo a través de alimentos sanos y otros servicios ecosistémicos, una economía circular que reduzca y recicle los residuos en nuevos parques ecoindustriales, y una movilidad basada en el transporte público colectivo y la bicicleta, que pongan el cuidado de la vida en el centro.
+@@@ ecp-0374
+@t
+El despoblamiento, el envejecimiento y la masculinización de la población rural es un problema ecosocial y tiene que ver con la falta de políticas que garanticen unos servicios y un desarrollo adecuado de las nuevas tecnologías, que promuevan la generación de empleo de calidad y la incorporación de jóvenes bien formados y con iniciativas para crear riqueza y empleo. Tenemos que asegurar un mundo rural vivo, con servicios equivalentes a los que ofrecen las áreas metropolitanas. Un mundo rural lleno de oportunidades laborales de calidad.
+
+Por eso proponemos:
+@@@ ecp-0375
+@t
+- Crearemos una Mesa Estatal del Medio Rural con entidades representativas, administraciones públicas a todos los niveles y expertos.
+@@@ ecp-0376
+@t
+- Recuperar las obligaciones de evaluación de impacto ambiental y sobre la actividad agraria de las instalaciones de energías renovables.
+@@@ ecp-0377
+@t
+- Velaremos con todos los instrumentos propios del Estado para que los habitantes de las zonas rurales disfruten de todos los servicios necesarios y de calidad: sanidad, transporte público, acceso a la cultura y a la educación de calidad, conexiones a redes de telefonía, bancos, trámites burocráticos, fiscalidad para población residente y para la implantación de actividades económicas, con especial atención a la singularidad de los micropueblos, etc.
+@@@ ecp-0378
+@t
+- Reactivaremos la Ley 45/2007 de desarrollo sostenible del medio rural, dotándola de un presupuesto adecuado, y elaborar un nuevo Programa de Desarrollo Sostenible del Medio Rural, asegurando la sostenibilidad de las actividades y la calidad de la vida en el medio rural.
+@@@ ecp-0379
+@t
+- Ejecutaremos un plan de promoción de las redes de consumo de proximidad, distribución y venta de kilómetro cero y cooperativas de consumo, buscando fórmulas de innovación que garanticen un precio justo para los productores/as y los consumidores/as y adaptando las normas para hacerlo viable.
+@@@ ecp-0380
+@t
+- Mejorar la oferta de formación profesional con nuevas titulaciones relacionadas con la producción agroecológica, la pesca sostenible, la transformación agroalimentaria artesanal, el aprovechamiento de recursos forestales, las energías alternativas en el ámbito rural, el ecoturismo.
+@@@ ecp-0381
+@t
+- Impulsar la protección, reconocimiento y puesta en valor de la arquitectura tradicional en piedra seca.
+@@@ ecp-0382
+@t
+- Profundizar en la representación democrática del mundo agrario.
+@@@ ecp-0383
+@t
+- Defender la representatividad de la mujer en el mundo rural.
+@@@ ecp-0384
+@t
+La soberanía alimentaria es fundamental nuestro deber de que toda la población tenga acceso a alimentos de calidad y en una cantidad suficiente. Para hacerlo tenemos que velar para que los productores agrarios de escala familiar, la pequeña y mediana empresa y las cooperativas de productores sean la unidad básica de la agricultura. No podemos dejar la agricultura y, por tanto, la alimentación en manos de grandes empresas con fuertes intereses económicos y convertir a los agricultores en trabajadores precarizados.
+
+Por todo ello nos comprometemos a:
+@@@ ecp-0385
+@t
+- Favorecer el acceso a la tierra y evitar la especulación y la concentración de la propiedad de tierras, lo que desplaza a la población y pone en riesgo la seguridad alimentaria.
+@@@ ecp-0386
+@t
+- Promover una reforma fiscal basada en principios ambientales y sociales, incluyendo una redefinición de los impuestos según los principios de “quien contamina paga” y “quien conserva recibe”, que permita un apoyo efectivo a la gestión sostenible de las explotaciones agrarias y forestales y el mantenimiento de las prácticas con más valor ambiental.
+@@@ ecp-0387
+@t
+- Regular la contratación de trabajadores temporales, inmigrantes, para luchar contra los abusos favoreciendo los acuerdos bilaterales y la contratación en origen.
+@@@ ecp-0388
+@t
+- Revisar profundamente el modelo de aplicación de la Política Agrícola Común (PAC)
+@@@ ecp-0389
+@t
+- Trabajar por un precio justo agrario, impulsando medidas de restricción de las posiciones oligopolísticas, de cumplimiento (y desarrollo) de la ley de cadena alimentaria, de restricción del libre comercio con terceros países (en competencia desleal), de ayudas a los sectores más debilitados (arroceros, fruta de hueso y cítricos, lácteos, etc.).

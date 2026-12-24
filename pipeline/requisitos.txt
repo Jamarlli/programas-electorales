@@ -1,0 +1,4 @@
+# Python 3.11 o posterior. Las limpiezas de <eleccion>/proceso/limpia/ están escritas sobre el bruto de esta versión.
+pymupdf4llm==2.1
+pymupdf==2.1
+pymupdf_layout==2.1

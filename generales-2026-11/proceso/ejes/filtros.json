@@ -1,0 +1,261 @@
+{
+ "eje-irpf": {
+  "subtemas": [
+   "imp-irpf",
+   "imp-modelo"
+  ],
+  "patron": "IRPF|[Rr]enta de las [Pp]ersonas"
+ },
+ "eje-patrimonio": {
+  "subtemas": [
+   "imp-capital-patrimonio",
+   "imp-modelo"
+  ],
+  "patron": "[Ii]mpuesto (sobre el|de) [Pp]atrimonio|[Gg]randes (fortunas|patrimonios)|riqueza"
+ },
+ "eje-herencias": {
+  "subtemas": [
+   "imp-capital-patrimonio"
+  ],
+  "patron": "[Ss]ucesiones|[Hh]erencia|[Dd]onaciones"
+ },
+ "eje-sociedades": {
+  "subtemas": [
+   "imp-sociedades"
+  ],
+  "patron": "[Ii]mpuesto (sobre|de) [Ss]ociedades|tipo m[ií]nimo"
+ },
+ "eje-iva": {
+  "subtemas": [
+   "imp-iva-indirectos"
+  ],
+  "patron": "\\bIVA\\b"
+ },
+ "eje-capital": {
+  "subtemas": [
+   "imp-capital-patrimonio"
+  ],
+  "patron": "rentas del capital|dividendos|plusval[ií]as|ahorro"
+ },
+ "eje-ley-vivienda": {
+  "subtemas": [
+   "vivienda-derecho"
+  ],
+  "patron": "Ley (por el Derecho a la|de) Vivienda|Ley 12/2023|ley de vivienda"
+ },
+ "eje-alquiler": {
+  "subtemas": [
+   "vivienda-alquiler"
+  ],
+  "patron": "precios? del alquiler|zonas? tensionad|[ií]ndice de referencia|control de (precios|rentas)|limitar? (el precio|las rentas)"
+ },
+ "eje-okupacion": {
+  "subtemas": [
+   "vivienda-okupacion-desahucios"
+  ],
+  "patron": "[Oo]kupa|[Oo]cupaci[oó]n ilegal|desahucio|desalojo|inquiokup"
+ },
+ "eje-smi": {
+  "subtemas": [
+   "trab-salarios"
+  ],
+  "patron": "[Ss]alario [Mm][ií]nimo|\\bSMI\\b"
+ },
+ "eje-jornada": {
+  "subtemas": [
+   "trab-jornada"
+  ],
+  "patron": "jornada laboral|reducci[oó]n de (la )?jornada|horas semanales|37[,.]5"
+ },
+ "eje-reforma-laboral": {
+  "subtemas": [
+   "trab-contratos-despido"
+  ],
+  "patron": "[Rr]eforma [Ll]aboral|despido"
+ },
+ "eje-nuclear": {
+  "subtemas": [],
+  "patron": "[Nn]uclear"
+ },
+ "eje-agua": {
+  "subtemas": [
+   "agua"
+  ],
+  "patron": "[Tt]rasvase|interconexi[oó]n de cuencas|[Pp]lan [Hh]idrol[oó]gico"
+ },
+ "eje-gestion-sanitaria": {
+  "subtemas": [
+   "san-modelo"
+  ],
+  "patron": "gesti[oó]n (p[uú]blica|directa|privada)|privatiz|concierto|colaboraci[oó]n p[uú]blico"
+ },
+ "eje-regularizacion": {
+  "subtemas": [
+   "inm-regularizacion"
+  ],
+  "patron": "[Rr]egulariza|arraigo"
+ },
+ "eje-violencia-genero": {
+  "subtemas": [
+   "igu-violencia"
+  ],
+  "patron": "[Vv]iolencia de g[eé]nero|[Vv]iolencia intrafamiliar|[Ll]ey [Ii]ntegral|1/2004"
+ },
+ "eje-aborto": {
+  "subtemas": [
+   "igu-vida",
+   "san-sexual-reproductiva"
+  ],
+  "patron": "[Aa]borto|[Ii]nterrupci[oó]n voluntaria|desde (su|la) concepci[oó]n"
+ },
+ "eje-trans": {
+  "subtemas": [
+   "igu-lgtbi"
+  ],
+  "patron": "[Ll]ey [Tt]rans|autodeterminaci[oó]n|personas trans"
+ },
+ "eje-memoria": {
+  "subtemas": [
+   "igu-memoria"
+  ],
+  "patron": "[Mm]emoria [Dd]emocr[aá]tica|[Mm]emoria [Hh]ist[oó]rica|[Cc]oncordia"
+ },
+ "eje-territorial": {
+  "subtemas": [
+   "inst-territorial"
+  ],
+  "patron": "[Ff]ederal|[Pp]lurinacional|recentraliz|devolver al Estado|[Ee]stado de las [Aa]utonom[ií]as"
+ },
+ "eje-jefatura": {
+  "subtemas": [],
+  "patron": "[Mm]onarqu[ií]a|[Rr]ep[uú]blica|\\bCorona\\b|[Jj]efatura del Estado"
+ },
+ "eje-defensa": {
+  "subtemas": [
+   "seg-defensa"
+  ],
+  "patron": "[Gg]asto (militar|en defensa)|\\bOTAN\\b|PIB en defensa|[Rr]earme|belicis"
+ },
+ "eje-cgpj": {
+  "subtemas": [],
+  "patron": "\\bCGPJ\\b|Consejo General del Poder Judicial|vocales"
+ },
+ "eje-lengua": {
+  "subtemas": [
+   "edu-lenguas"
+  ],
+  "patron": "lengua vehicular|inmersi[oó]n|lenguas cooficiales|en espa[nñ]ol"
+ },
+ "eje-financiacion-autonomica": {
+  "subtemas": [
+   "inst-financiacion-autonomica"
+  ],
+  "patron": "[Cc]ondona|deuda auton[oó]mica|deuda de las [Cc]omunidades"
+ },
+ "eje-amnistia": {
+  "subtemas": [],
+  "patron": "[Aa]mnist[ií]a"
+ },
+ "eje-sedicion": {
+  "subtemas": [],
+  "patron": "[Ss]edici[oó]n|[Uu]ltrajes?|[Ii]njurias a la Corona|[Oo]fensas"
+ },
+ "eje-mordaza": {
+  "subtemas": [],
+  "patron": "[Ss]eguridad [Cc]iudadana|[Mm]ordaza"
+ },
+ "eje-prioridad-nacional": {
+  "subtemas": [
+   "inm-integracion"
+  ],
+  "patron": "[Pp]rioridad nacional|[Pp]rioridad .{0,40}espa[nñ]oles|arraigo|a[nñ]os de residencia"
+ },
+ "eje-burka": {
+  "subtemas": [],
+  "patron": "[Bb]urka|[Nn]iqab"
+ },
+ "eje-clima-ritmo": {
+  "subtemas": [
+   "clima"
+  ],
+  "patron": "[Pp]acto [Vv]erde|[Aa]genda 2030|[Nn]eutralidad clim[aá]tica|PNIEC|[Dd]escarboniza"
+ },
+ "eje-tauromaquia": {
+  "subtemas": [
+   "rural-tradiciones"
+  ],
+  "patron": "[Tt]aurom|[Tt]oros|[Cc]orridas"
+ },
+ "eje-prostitucion": {
+  "subtemas": [],
+  "patron": "[Pp]rostituci|[Pp]roxenet|[Tt]rabajo sexual|[Tt]rabajadoras sexuales"
+ },
+ "eje-eutanasia": {
+  "subtemas": [
+   "igu-vida"
+  ],
+  "patron": "[Ee]utanasia|[Cc]uidados paliativos|[Ss]uicidio asistido|[Mm]uerte digna"
+ },
+ "eje-concertada": {
+  "subtemas": [],
+  "patron": "[Cc]oncertad|[Ll]ibertad de (elecci[oó]n|ense[nñ]anza)|elecci[oó]n de centro"
+ },
+ "eje-lomloe": {
+  "subtemas": [],
+  "patron": "LOMLOE|[Ll]ey educativa|[Ll]ey Cela[aá]"
+ },
+ "eje-jubilacion": {
+  "subtemas": [],
+  "patron": "[Ee]dad (legal )?de jubilaci[oó]n|jubilaci[oó]n anticipada|jubilaci[oó]n flexible|jubilaci[oó]n activa|65 a[nñ]os|67 a[nñ]os"
+ },
+ "eje-voto16": {
+  "subtemas": [],
+  "patron": "16 a[nñ]os"
+ },
+ "eje-mercosur": {
+  "subtemas": [],
+  "patron": "[Mm]ercosur|[Cc]l[aá]usulas? espejo"
+ },
+ "eje-otan": {
+  "subtemas": [],
+  "patron": "\\bOTAN\\b|\\bNATO\\b|[Aa]lianza [Aa]tl[aá]ntica|[Aa]li[aà]n[cç]a [Aa]tl[aà]ntica|[Bb]ases (militares|estadounidenses|norteamericanas|de Rota)|[Bb]ases militars|\\bRota\\b|Mor[oó]n"
+ },
+ "eje-ppr": {
+  "subtemas": [],
+  "patron": "[Pp]risi[oó]n [Pp]ermanente|[Cc]adena [Pp]erpetua|[Pp]res[oó] [Pp]ermanent|[Cc]adena [Pp]erp[eè]tua|[Pp]risi[oó]n perpetua"
+ },
+ "eje-gestacion": {
+  "subtemas": [],
+  "patron": "[Gg]estaci[oó]n? subrogada|[Vv]ientres? de alquiler|[Vv]entres? de lloguer|[Mm]aternidad subrogada|[Ee]xplotaci[oó]n reproductiva|[Ee]xplotaci[oó] reproductiva"
+ },
+ "eje-cie": {
+  "subtemas": [],
+  "patron": "\\bCIE\\b|\\bCIEs\\b|[Cc]entros? de [Ii]nternamiento|[Cc]entres? d.[Ii]nternament|[Ii]nternamento|\\bCATE\\b"
+ },
+ "eje-cannabis": {
+  "subtemas": [],
+  "patron": "[Cc][aà]nn?abis|[Mm]arihuana|[Cc]a[nñ]amo|[Dd]espenaliz|[Aa]utocultivo|[Dd]rogas|[Dd]rogues"
+ },
+ "eje-renta-basica": {
+  "subtemas": [
+   "fam-pobreza"
+  ],
+  "patron": "[Rr]enta [Bb][aá]sica|[Rr]enda [Bb][aá]sica|[Rr]enda [Bb]àsica|[Ii]ngreso [Mm][ií]nimo|\\bIMV\\b|[Pp]aguitas|incondicional"
+ },
+ "eje-ley-electoral": {
+  "subtemas": [],
+  "patron": "[Ll]ey [Ee]lectoral|[Rr]eforma electoral|[Ll]lei [Ee]lectoral|LOREG|[Rr][eé]gimen [Ee]lectoral|[Ss]istema [Ee]lectoral|[Cc]ircunscripci[oó]n|[Cc]ircumscripci|proporcional|D.Hondt|lista m[aá]s votada"
+ },
+ "eje-listas": {
+  "subtemas": [],
+  "patron": "[Ll]istas? (electorales )?(abiertas|desbloqueadas|cerradas|abertas)|[Ll]listes (electorals )?(obertes|desbloquejades|tancades)|[Dd]esbloque|[Dd]esbloqueig|[Vv]oto preferencial"
+ },
+ "eje-mandatos": {
+  "subtemas": [],
+  "patron": "[Ll]imitaci[oó]n de mandatos|[Ll]imitar (los )?mandatos|[Ll]imitaci[oó] de mandats|dos mandatos|ocho a[nñ]os|m[aá]ximo de (dos|tres) (mandatos|legislaturas)|mandatos"
+ },
+ "eje-santa-sede": {
+  "subtemas": [],
+  "patron": "[Ss]anta [Ss]ede|[Ss]anta [Ss]eu|[Ss]anta S[eé]\\b|[Vv]aticano|[Cc]oncordato|[Ii]nmatricula|[Ii]mmatricula|[Cc]asilla de la [Ii]glesia|[Ff]inanciaci[oó]n de la [Ii]glesia"
+ }
+}

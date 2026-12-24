@@ -1,0 +1,52 @@
+general: mismas pautas que es-011…016: «ocupació» → «empleo»; «atur» → «paro» (pero «protecció per atur» → «protección por desempleo», eif-0014); «haver de» → «tener que»; «cal» → «hay que»; «xiquets i xiquetes» → «niños y niñas»; «persones majors» → «personas mayores». Minúsculas de «estado», comillas y falta de punto final, como en el original.
+general: «Eivissa» → «Ibiza», «eivissenca» → «ibicenca», «Pitiüses» → «Pitiusas», «Illes Balears» → «Islas Baleares» (con «islas» en minúscula donde el original la lleva).
+compromis-0042: «davant la despesa pública» → «frente al gasto público».
+compromis-0048: errata «una órgan» → «un órgano»; «con menos recursos y duplicidades con el Congreso», literal.
+compromis-0051: concordancia «xiquets i xiquetes… escoltades» → «escuchados».
+compromis-0052: errata «hagen assolit 18 d'edat» → «hayan alcanzado 18 años de edad» (falta «anys» en el original).
+compromis-0053: «l'abast i accessibilitat a l'Ingrés Mínim Vital» → literal.
+compromis-0055: «acolliment» → «acogida» (también en 0052); el término legal del permiso es «acogimiento».
+compromis-0057: «variants dialèctiques» → «variantes dialécticas», literal (quizá «dialectales»).
+compromis-0059, 0060, 0071, 0080, 0101, 0111, 0117: falta un artículo o una preposición en el original («Posada en marxa de sistema», «comissió interministerial joventut», «Impuls una política»…); añadido lo mínimo.
+compromis-0061: «com a mínim fins a arribar al 60%» → mismo orden que el original; «salari mitjà» → «salario medio».
+compromis-0062: «reformes… que milloren… i augmenten» → subjuntivo («mejoren», «aumenten»); la forma valenciana sirve para indicativo y subjuntivo. Igual en 0067 («generen», «permitan»), 0095 («devuelvan»), 0108 («cumplan») y 0140 («colaboren»). En indicativo: 0072 («perjudican»), 0079 («sufren»), 0085 («cuentan») y 0128 («garantizan»).
+compromis-0066: «índex de preus… que asseguren» → «que aseguren», en plural como el original (referente dudoso); errata «Harmonització les normatives» → «Armonización de las normativas».
+compromis-0068: «TTIP, TISA CETA» copiado, sin coma.
+compromis-0082: cambio de infinitivo a «crearemos», como en el original; igual en 0100 («y estableceremos»).
+compromis-0087: errata «independent de» → «independientemente de».
+compromis-0092: «combustibles fòssils de terres rares» → literal, sin coma entre los dos, también en la cita.
+compromis-0093: «abocaments» → «vertidos»; «abocadors» → «vertederos».
+compromis-0094: errata «vols curts que comptem» → «que cuenten», también en la cita.
+compromis-0098: concordancia «inversions… que compense» → «que compensen»; errata «dèficil» → «déficit»; «fons d'anivellament» → «fondo de nivelación».
+compromis-0107: «per què artistes… puguen» → «para que… puedan»; «s'obligarà tributar» → «se obligará a tributar».
+compromis-0110: errata «el mitjans» → «los medios».
+compromis-0115: «tria/triat» → «elección/elegido».
+compromis-0125: «equiparant les indemnitzacions per terrorisme a les dones víctimes…» → literal, construcción ambigua mantenida.
+compromis-0126: «tràfic de dones i xiquetes» → «trata de mujeres y niñas» (glosario).
+compromis-0141: «batudes racistes» → «redadas racistas».
+compromis-0142: «sense que aquesta expulsió…» → «esta expulsión», aunque antes solo habla de interceptar; «territorio Español» con mayúscula, como el original.
+compromis-0143: «a protegir el dret d'asil» → literal.
+eif-0001: «a les Illes Pitiüses necessiten» → «necesitan», sujeto poco claro mantenido.
+eif-0002: «dins de les seves institucions» → «dentro de sus instituciones», referente ambiguo mantenido.
+eif-0005: «al respecte a la pluralitat» → «al respeto a la pluralidad», literal.
+eif-0008: dos puntos finales «..», como en el original.
+eif-0009, 0010: «es compromet», «Votarà» en singular tras «Los candidatos»: mantenido (puede referirse al Senador/a).
+eif-0010: errata de puntuación «sol.licitin. almenys,» → «soliciten, al menos,».
+eif-0013: «mesos d'aturs» → «meses de paro».
+eif-0019: «a l'increment de població com a les característiques» → «así como a las características» (falta «així»).
+eif-0031: «Sant Antoni» → «San Antonio».
+eif-0038, 0049: «Assegurem» → «Aseguramos», presente como el original.
+eif-0046: concordancia «polítiques que els introdueixi… ofereixi» → «introduzcan… ofrezcan»; signos y comas del inciso como en el original.
+eif-0052: coma antes de «y la creación de nuevas plazas», ambigüedad mantenida.
+eif-0062: concordancia «es faci compatible les inversions» → «se hagan compatibles».
+eif-0066: «taxa» → «tasa».
+eif-0069: «de la zona de la zona» repetido en el original → una sola vez, también en la cita; «a la urbanització de la costa» → literal.
+eif-0073: «pagesos» → «payeses» (forma castellana usada en Baleares).
+eif-0077: «cobriment de les plantilles» → «cobertura de las plantillas».
+eif-0081: «plurinsularitat» → «pluriinsularidad» (igual que en 0085).
+eif-0086: «el Consell» (insular) sin traducir.
+eif-0090: paréntesis de cierre suelto, como en el original.
+eif-0095: «objectius l'abast dels quals» → «cuyo alcance».
+eif-0096: «que reconegui… i afavorir» → literal, sin concordar.
+eif-0098: primera frase sin nexo, literal.
+eif-0103: «el 0,7 del PIB» sin signo de porcentaje, como en el original.

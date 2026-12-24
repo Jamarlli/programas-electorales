@@ -1,0 +1,62 @@
+[
+ {
+  "eje": "eje-motor-combustion",
+  "id": "vox-0106",
+  "posicion": "permitir",
+  "cita": "impulsando en Europa la suspensión inmediata de la prohibición del motor de combustión para 2035"
+ },
+ {
+  "eje": "eje-motor-combustion",
+  "id": "vox-0333",
+  "posicion": "permitir",
+  "cita": "Exigiremos el fin de la prohibición de fabricar coches de combustión a partir de 2035"
+ },
+ {
+  "eje": "eje-motor-combustion",
+  "id": "sumar-0021",
+  "posicion": "retirar",
+  "cita": "siga desarrollando la electrificación del parque móvil, con el objetivo de que en 2040 no circulen en España vehículos con motores de combustión interna"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "vox-0129",
+  "posicion": "derogar",
+  "cita": "leyes de apoyo a la natalidad y la familia, así como la derogación de las leyes de eutanasia y del aborto"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "vox-0407",
+  "posicion": "derogar",
+  "cita": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "vox-0416",
+  "posicion": "derogar",
+  "cita": "Derogaremos la Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia, contraria a la dignidad de toda persona"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "pp-0170",
+  "posicion": "revisar",
+  "cita": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "psoe-1115",
+  "posicion": "mantener",
+  "cita": "Ante una derecha que quiere derogar esta ley, su defensa está garantizada por nosotras y nosotros, contando además con el aval del Tribunal Constitucional"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "sumar-0503",
+  "posicion": "mantener",
+  "cita": "reconociendo la necesidad de tener una muerte digna, en coherencia con lo establecido en la Ley de Regulación de la Eutanasia"
+ },
+ {
+  "eje": "eje-eutanasia-2023",
+  "id": "ecp-0603",
+  "posicion": "mantener",
+  "cita": "Defensarem cures pal·liatives i l’eutanàsia assistida com a garant d’una atenció al dolor i al procés de la mort amb dignitat"
+ }
+]

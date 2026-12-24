@@ -1,13 +1,18 @@
-"""Construye los ficheros de una elección a partir de sus fuentes, de manual.json y de la exportación de Programas 29N.
+"""Construye los ficheros de una elección a partir de sus fuentes, de manual.json y de la exportación de sus programas.
 
-Uso: python scripts/construir.py <ruta de la exportación de Programas 29N> [--eleccion generales-2026-11]
+Uso: python scripts/construir.py <ruta de la exportación> [--eleccion generales-2026-11]
+
+La exportación es la de Programas 29N (2026) o la de pipeline/exportar.py (<eleccion>/proceso/exportar). Los resultados
+salen de Interior (provisionales) o de la Junta Electoral Central (definitivos), según manual.json o, si no lo dice, según
+los ficheros que haya en fuentes/.
 """
 import argparse
 import collections
 import pathlib
 import shutil
 
-from comun import (catalogo, codigos_posibles, escribir_json, fallo, leer_boe, leer_json, mas_repetido,
+import jec
+from comun import (catalogo, codigos_posibles, escribir_json, fallo, fuente_resultados, leer_boe, leer_json, mas_repetido,
                    mismo_territorio, plano, reglas_casado)
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -84,7 +89,7 @@ def resultados(F, listas, M):
                 l['codigo_interior'] = hits[0]
             else:
                 l['agrupaciones_posibles'] = {P3[k]['agrupacion'] for k in hits}
-    return P2, P3, h2, leer_json(F / 'interior-senado.json'), h3
+    return P2, P3, h2, leer_json(F / 'interior-senado.json')
 
 
 # ---------------------------------------------------------------- programas
@@ -123,6 +128,7 @@ def programas(exp, M):
 # ---------------------------------------------------------------- candidaturas
 
 def candidaturas(grupos, M, progs, P2, P3):
+    """P2 y P3, los catálogos de Interior; None si los resultados son de la Junta Electoral Central."""
     por_clave = {plano(x['siglas']): x for x in M['candidaturas']}
     if len(por_clave) != len(M['candidaturas']):
         fallo('siglas repetidas en manual.json candidaturas')
@@ -138,12 +144,15 @@ def candidaturas(grupos, M, progs, P2, P3):
             if v['programa'] not in url:
                 fallo(f'{x["id"]}: programa {v["programa"]} no existe')
             fuente = v.get('fuente')
-            # un programa propio se justifica con el propio documento; uno declarado, solo con una fuente que lo diga
+            # un programa propio se justifica con el propio documento; uno declarado, solo con una fuente que lo diga;
+            # el estatal del partido en una federación suya, o el de un socio de una coalición, con la decisión de
+            # ponerlo y una nota que lo cuente
             if not fuente and v['relacion'] == 'propio':
                 fuente = url[v['programa']]
             if not fuente:
                 fallo(f'{x["id"]}: vínculo {v["relacion"]} a {v["programa"]} sin fuente en manual.json')
-            vinculos.append({'programa': v['programa'], 'papel': v['papel'], 'relacion': v['relacion'], 'fuente': fuente})
+            vinculos.append({'programa': v['programa'], 'papel': v['papel'], 'relacion': v['relacion'], 'fuente': fuente,
+                             **({'nota': v['nota']} if 'nota' in v else {})})
         propios = [v['programa'] for v in vinculos if v['papel'] == 'base' and v['relacion'] == 'propio']
         if propios and propios[0] != x['id']:
             fallo(f'{x["id"]}: su programa propio es {propios[0]}; la candidatura debe llevar ese id')
@@ -155,12 +164,19 @@ def candidaturas(grupos, M, progs, P2, P3):
                   for l in sorted(ls, key=lambda l: (l['camara'] != 'congreso', l['orden']))]
         agr = {}
         for camara, P in (('congreso', P2), ('senado', P3)):
+            if P is None:
+                agr[camara] = None
+                continue
             lcam = [l for l in ls if l['camara'] == camara]
             a = {P[l['codigo_interior']]['agrupacion'] for l in lcam if l['codigo_interior']}
             a |= set().union(*(l['agrupaciones_posibles'] for l in lcam))
             if len(a) > 1:
                 fallo(f'{x["id"]}: varias agrupaciones de Interior en {camara}: {sorted(a, key=int)}')
             agr[camara] = a.pop() if a else None
+        # la formación con que la JEC suma sus votos al Congreso (el PSdeG, en la del PSOE)
+        jec_ = {l['agrupacion_jec'] for l in ls if l.get('agrupacion_jec')}
+        if len(jec_) > 1:
+            fallo(f'{x["id"]}: la JEC la suma en varias formaciones: {sorted(jec_)}')
         lc = [l for l in ls if l['camara'] == 'congreso']
         lsen = [l for l in ls if l['camara'] == 'senado']
         res = {
@@ -174,6 +190,7 @@ def candidaturas(grupos, M, progs, P2, P3):
             'siglas': mas_repetido([l['siglas'] for l in ls]),
             'denominaciones': denominaciones,
             'agrupacion_interior': agr,
+            **({} if P2 else {'agrupacion_jec': jec_.pop() if jec_ else None}),
             'socios_boe': x.get('socios_boe', []),
             'programas': vinculos,
             'sin_programa': x.get('sin_programa'),
@@ -192,11 +209,18 @@ def eleccion(M, F, exp, h2, h3):
         fallo(f'la exportación es de {x["id"]}, no de {M["eleccion"]["id"]}')
     e = {'id': x['id'], 'nombre': x['nombre'], 'tipo': M['eleccion']['tipo'], 'fecha': x['fecha'],
          'legislatura': x['legislatura'], 'camaras': M['eleccion']['camaras']}
-    # Interior marca cada dato con «pro» (provisional) y «def» (definitivo); este repo usa el provisional
-    e['resultados'] = 'provisional'
-    e['escrutado'] = {'congreso': h2['escrutinio']['porcMesasEscrutadas']['pro'],
-                      'senado': h3['escrutinio']['porcMesasEscrutadas']['pro']}
-    e['fecha_escrutinio'] = {'congreso': h2['escrutinio']['fecha']['pro'], 'senado': h3['escrutinio']['fecha']['pro']}
+    if h2:
+        # Interior marca cada dato con «pro» (provisional) y «def» (definitivo); este repo usa el provisional
+        e['resultados'] = 'provisional'
+        e['escrutado'] = {'congreso': h2['escrutinio']['porcMesasEscrutadas']['pro'],
+                          'senado': h3['escrutinio']['porcMesasEscrutadas']['pro']}
+        e['fecha_escrutinio'] = {'congreso': h2['escrutinio']['fecha']['pro'], 'senado': h3['escrutinio']['fecha']['pro']}
+    else:
+        # los de la JEC son los del escrutinio general: no hay % escrutado ni hora
+        e['resultados'] = 'definitivo'
+        e['fuente_resultados'] = 'Junta Electoral Central'
+        e['escrutado'] = {'congreso': None, 'senado': None}
+        e['fecha_escrutinio'] = {'congreso': None, 'senado': None}
     e['fuentes'] = [{'archivo': k, 'url': v['url'], 'descripcion': v['descripcion'], 'descargado': v['descargado']}
                     for k, v in fu.items()]
     # dos fechas: la de los datos oficiales (BOE e Interior, la última descarga) y la de la búsqueda de programas
@@ -211,7 +235,7 @@ def eleccion(M, F, exp, h2, h3):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('exportacion', help='carpeta exportar/<eleccion> de Programas 29N')
+    ap.add_argument('exportacion', help='carpeta con la exportación de los programas de la elección')
     ap.add_argument('--eleccion', default='generales-2026-11')
     a = ap.parse_args()
     exp = pathlib.Path(a.exportacion)
@@ -225,7 +249,11 @@ def main():
     grupos = agrupar(listas)
     if len(grupos) != M['misma_candidatura']['total']:
         fallo(f'salen {len(grupos)} candidaturas y manual.json dice {M["misma_candidatura"]["total"]}')
-    P2, P3, h2, h3, _ = resultados(F, listas, M)
+    if fuente_resultados(F, M) == 'jec':
+        jec.resultados(F, listas, M)
+        P2 = P3 = h2 = h3 = None
+    else:
+        P2, P3, h2, h3 = resultados(F, listas, M)
     progs = programas(exp, M)
     cands = candidaturas(grupos, M, progs, P2, P3)
 

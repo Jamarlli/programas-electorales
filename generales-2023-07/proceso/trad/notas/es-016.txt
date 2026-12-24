@@ -1,0 +1,46 @@
+general: «haver de» → «tener que»; «cal» → «hay que / hace falta»; «donar suport» → «dar apoyo»; «eina» → «herramienta»; «recerca» → «investigación» («búsqueda» en 1316, niños y niñas); «País Valencià» → «País Valenciano» y «València» → «Valencia». Mezcla de infinitivos y sustantivos mantenida; sin punto final donde el original no lo lleva; femeninos genéricos mantenidos.
+ecp-1189: falta el verbo en «evitar que persones imputades llistes electorals» → «evitar que haya personas imputadas en listas electorales» (arreglo mínimo).
+ecp-1192: el alcance de la negrita («a las Cortes Generales» dentro del título) es el del original; quitado el espacio antes de «**Acuerdo».
+ecp-1197: errata «cal modificar de l'article 71» → «hay que modificar el artículo 71».
+ecp-1201: «de forma estable i clarament definint processos i òrgans» (frase rota) → «de forma estable y claramente definida procesos y órganos».
+ecp-1229: «veure's privades» → «verse privadas», femenino como el original.
+ecp-1236: «que s'hauria de convertir» (Senado) → singular, como el original.
+ecp-1264: errata «que la incompleixin» → «que lo incumplan» (el código ético).
+ecp-1276: construcción irregular («mecanismos para la revisión, y en su caso, de retirada») mantenida.
+ecp-1278: «hauria de ser la descentralització i amb una alta capacitat d'autonomia» → literal.
+ecp-1279: falta el relativo en «un triangle els tres angles són» → «un triángulo cuyos tres ángulos son».
+ecp-1280: «que hauria de plasmar» → «que se tendría que plasmar» (falta el pronombre).
+ecp-1282: sigla «TFEU» copiada (en castellano sería TFUE).
+ecp-1287: errata «te encomanada» → «tiene encomendada».
+ecp-1293: «1,994» y «2.014» (años mal escritos) copiados tal cual.
+ecp-1294: frase incompleta, literal.
+ecp-1300: «síndic de greuges» se deja en catalán (nombre de la institución).
+ecp-1301: «que amplia… i hi restringeix» → singular mantenido («que amplía… y les restringe»); el pronombre «hi» se entiende referido a los sospechosos.
+ecp-1304: el alcance de «la asunción de sus funciones» es ambiguo en el original; se mantiene.
+ecp-1305: concordancia «fent efectiu els drets» → «haciendo efectivos los derechos».
+ecp-1315: habla de la Audiencia Nacional sin nombrarla; no se añade. «y que no tiene» mantenido.
+ecp-1322: quitada la coma entre sujeto y verbo («Audiovisual, compleixi»); lo mismo en 1328 («privats, ha de ser»).
+ecp-1324: «les diversitats culturals, sexual, de gènere» → «las diversidades cultural, sexual, de género» (concordancia); «y reforzar sus incompatibilidades», construcción mantenida.
+ecp-1357: «dels seus i les seves representants» → «de sus representantes» (forma común; el desdoblamiento no cabe en castellano).
+ecp-1358: «Estat Espanyol- Santa Seu» con el guion y el espaciado del original, también en la cita.
+ecp-1360: «inequitat» → «inequidad» (literal).
+ecp-1362: «L'Església catòlica, també la resta…» literal.
+ecp-1370: «Jefatura Superior de Policía» (en castellano en el original); «Via Laietana» se deja; «per tal de dignificar les víctimes i el reconeixement…» literal.
+ecp-1371: «la seva capacitat… és digne» → «es digna» (concordancia); falta puntuación en el original y no se añade.
+ecp-1372: «confondre's de present» → «confundirse de presente», literal.
+ecp-1375: errata «ens local» → «entes locales»; «Cataluña que así lo contempla en el Estatuto, a la cual…» literal.
+ecp-1382: «financer i deute públic» → «financiera y deuda pública» (concordancia); «Resto de entes locales.» suelto, como el original.
+ecp-1391: «tal com preveu a l'Estatut» → «tal como prevé en el Estatuto», literal; «vegueria» → «veguería».
+ecp-1392: quitado el espacio antes de «;»; guiones de inciso con el espaciado del original.
+ecp-1397: errata «l'accés… la protecció social» → «a la protección social».
+ecp-1400: «contra cíclica» → «contracíclica», también en la cita.
+ecp-1412: «paradigma securitari» → «paradigma securitario»; «devolucions sumàries» → «devoluciones sumarias» (literal, no «en caliente»).
+compromis-0003: «minoritzades» → «minorizadas» (no «minoritarias»).
+compromis-0013: «lloguer i venda assequible» → singular mantenido; lo mismo en 0014.
+compromis-0018: errata «Traspàs de de les» → «Traspaso de las», también en la cita; «rodalies» (minúscula, genérico) → «cercanías», y en 0019.
+compromis-0019: «Aeroport de l'Altet» → «Aeropuerto de El Altet»; «Gandia», «Dénia», «Xàtiva» y «Alcoi» en su forma original; Alicante, Elche, Murcia y Sagunto (0020) en castellano.
+compromis-0020: «túnel passant» → «túnel pasante».
+compromis-0022: «facilite intermodalitat» sin artículo, mantenido.
+compromis-0023: errata «Paralització definitiva l'ampliació» → «Paralización definitiva de la ampliación».
+compromis-0026: «Convent de Sant Domènec» → «Convento de Santo Domingo».
+compromis-0032: «especialment de la reciprocitat» → literal.

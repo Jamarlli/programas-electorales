@@ -1,0 +1,873 @@
+@@@ ecp-0390
+@t
+- Promourem mesures de suport al sector frutícola: reconversió varietal, ajudes a l’arrencada i altres accions per a fer front al veto rus, al canvi de tendències de consum i a la reacció enfront de la invasió de producte d’origen no UE.
+@@@ ecp-0391
+@t
+- Defensarem els drets de les persones consumidores a través d’un etiquetatge clar, amb indicacions de traçabilitat d’origen, de garanties en seguretat alimentària, etc., per a conscienciar a la persona d’adulteracions i processos d’elaboració i a la consumidora com a protagonista de l’evolució del mercat de consum alimentari.
+@@@ ecp-0392
+@t
+L’agricultura és la principal font de contaminació difusa al món. L’agricultura ecològica i l’agroecologia són models de producció agrària compatibles amb la protecció del medi ambient i la salut dels consumidors i consumidores. Hem de garantir que l’activitat agrícola, ramadera, forestal i pesquera sigui respectuosa amb el medi on es desenvolupa.
+
+Aquestes activitats econòmiques han de preservar el seu principal capital: el medi natural en el qual es desenvolupen.
+
+Per fer-ho proposem:
+@@@ ecp-0393
+@t
+- Posar en marxa un nou Pla Estatal de Foment de l’Agricultura Ecològica amb una dotació pressupostària que inclogui fiscalitat favorable a aquest tipus de producció, a més d’impulsar la recerca i transferència tecnològica i substituir tota la compra pública d’aliments possible per compra pública de proximitat i aliments ecològics.
+@@@ ecp-0394
+@t
+- Promocionar i incentivar la ramaderia extensiva gairebé universal, establir un pla integral per a la conversió de les dejeccions ramaderes en oportunitats d’obtenció d’energia (metà) i adobs orgànics d’alt rendiment i impulsar un programa d’ajut d’adequació de les granges al benestar animal.
+@@@ ecp-0395
+@t
+L’activitat pesquera té una gran tradició al nostre país i està fortament lligada a la cultura i el desenvolupament econòmic de molts pobles del litoral. Per això volem canviar la gestió de la pesca per fer-la una activitat productiva sostenible socialment i ecològicament per tal que segueixi sent una font de sobirania alimentària.
+
+Aquesta és una prioritat que ha d’anar lligada a la conservació i manteniment dels ecosistemes marins per això és imprescindible aplicar mesures en ambdós sentits.
+
+Per tot això ens comprometem a:
+@@@ ecp-0396
+@t
+- Prioritzar les ajudes a la pesca artesanal i a la pesca costanera litoral, entesa com aquella flota que ocupa els mateixos ports base, opera en els mateixos caladors locals, aglutina el teixit social tradicional de les poblacions costaneres, és gestionada per pimes i empreses familiars d’un sol vaixell en què treballen un o diversos membres de la mateixa família.
+@@@ ecp-0397
+@t
+- Elaborar un Informe Anual de l’estat de les pesqueries de Catalunya per tal de conèixer amb criteris científics com estan els estocs i poder aplicar els indicadors als plans de gestió, a l’establiment de vedes, disminució/eliminació dels descarts, etc. per aconseguir un bon estat ecològic en 4 anys (RMS).
+@@@ ecp-0398
+@t
+- Ampliar les Reserves Marines i dotar els recursos públics que garanteixin el manteniment i l’efectiva protecció.
+@@@ ecp-0399
+@t
+Tot i que la gran majoria de la població realitza desplaçaments curts en el seu dia a dia, les polítiques de transport i mobilitat s’han basat en la creació de grans infraestructures, com AVE, aeroports i grans autovies urbanes, que després han demostrat ser un fracàs o han augmentat la dependència del vehicle privat. És el moment de posar la mobilitat al servei de la majoria, fomentant un transport públic de primer ordre i on tothom pugui accedir. Cal millorar les infraestructures existents, prioritzant la millora de la gestió, l’actualització i la compleció de les infraestructures presents en lloc de la construcció de noves infraestructures rodades. Catalunya i Espanya han de ser països de trens.
+@@@ ecp-0400
+@t
+Cal convertir el suport al transport públic en una veritable estratègia a totes les escales. Per aquest motiu és necessària una llei de bases de mobilitat sostenible i segura que el defineixi com un dret i n’asseguri l’accessibilitat i l’assequibilitat per a tots i totes a través d’una oferta equitable social i territorialment, així com la sostenibilitat econòmica i l’equilibri financer dels sistemes de transport públic.
+@@@ ecp-0401
+@t
+- Garantirem el finançament de serveis de mobilitat suficients perquè la dotació de serveis públics al conjunt del territori estigui disponible en un temps de viatge inferior als 30 minuts, amb especial atenció a les peculiaritats tant de les àrees metropolitanes com de l’Espanya buidada. Disposar de connexions intermodals dignes i coordinades amb transport de més freqüència i capacitat, per facilitar l’accés a tot el territori estatal. Impulsar el tren i l’autobús com a modes sostenibles, flexibles i eficients de transport.
+@@@ ecp-0402
+@t
+- Legislarem perquè les noves planificacions urbanes plantegin ciutats de distàncies curtes i que tots els barris tinguin els mateixos drets garantits: serveis públics (escoles infantils, escoles, espais esportius, centres de salut), comerç local i espais d’oci (carrers amb arbrat, parcs i jardins).
+@@@ ecp-0403
+@t
+Entre els aspectes que aquesta llei ha de preveure, destaquen els següents:
+@@@ ecp-0404
+@t
+- Prorrogar de manera indefinida l’actual bonificació dels bons de transport, en col·laboració amb les comunitats autònomes i els ajuntaments per facilitar el dret a la mobilitat i potenciar el transport públic com a alternativa a altres mitjans de mobilitat més contaminants.
+@q
+Prorrogar de manera indefinida l’actual bonificació dels bons de transport
+@@@ ecp-0405
+@t
+- Revertir les desigualtats territorials quant al transport públic, com a eina per potenciar el reequilibri territorial envers la Catalunya buidada.
+@@@ ecp-0406
+@t
+- Impulsar el transport públic en els territoris o comarques més allunyats de la capital.
+@@@ ecp-0407
+@t
+- Revertirem el greuge comparatiu de les targetes de transport subvencionades en les comarques sense ATM. Recentment aprovada al Parlament de Catalunya l’extensió de la bonificació i creació de l’ATM a les Terres de l’Ebre:
+ - Fomentar la demanda i la xarxa de transport públic col·lectiu perquè tingui una competitivitat que el converteixi en l’opció més favorable de transport.
+ - Definir els nivells de qualitat exigibles com a servei públic, pel que fa a la freqüència, la seguretat, l’accessibilitat, la fiabilitat i la cobertura horària segons uns estàndards mínims en funció del tipus d’assentament urbà.
+ - Definir les condicions d’un sistema de tarifació social obligatori que garanteixi l’accés universal i com a instrument fonamental per a la millora de la cohesió social i la lluita contra la vulnerabilitat i l’exclusió. Es definirà un marc únic de finançament de la mobilitat que garanteixi la sostenibilitat del servei i inversions en transport públic i la seva tarificació social i que fomenti l’ús del transport públic enfront dels modes menys sostenibles.
+ - Complementar la inversió en el transport públic amb una política “push-pull” de desincentivació de l’ús del vehicle privat, indispensable per al traspàs efectiu d’aquest mode al transport públic, com la reducció de la capacitat dels accessos a les zones urbanes o la reducció del nombre de carrils urbans i l’oferta d’estacionament a la via pública.
+ - Completar les accions anteriors amb altres actuacions de caràcter ambiental per tal de constituir una estratègia completa de racionalització de l’ús del vehicle privat, com regular l’accés i la velocitat del vehicle privat als carrers urbans segons la seva capacitat ambiental, o instaurar zones urbanes de restricció de l’accés als vehicles segons superin cert llindar d’emissió de contaminants atmosfèrics (normativa EURO), garantint en tot moment el compliment de les normatives europees de qualitat de l’aire.
+@q
+instaurar zones urbanes de restricció de l’accés als vehicles segons superin cert llindar d’emissió de contaminants atmosfèrics (normativa EURO)
+@q
+Definir les condicions d’un sistema de tarifació social obligatori que garanteixi l’accés universal i com a instrument fonamental per a la millora de la cohesió social i la lluita contra la vulnerabilitat i l’exclusió
+@@@ ecp-0408
+@t
+- Impulsar campanyes informatives sobre l’ús responsable del cotxe i de la moto.
+@@@ ecp-0409
+@t
+- Fomentar el cotxe compartit (carpooling) i el cotxe multiusuari/ària (car sharing) com a alternatives a la tinença de vehicle privat i l’aparcament compartit per avançar cap a un rendiment millor dels espais d’aparcament dels centres de treball i les ciutats.
+@@@ ecp-0410
+@t
+- Incentivar la creació d’aparcaments de dissuasió a les estacions de tren amb l’objectiu de fomentar la intermodalitat i un ús més eficient del vehicle privat.
+@@@ ecp-0411
+@t
+- Fomentar la connexió dels polígons industrials i els centres comercials o de lleure amb transport públic.
+@@@ ecp-0412
+@t
+- Obligar a formular plans d’accessibilitat en transport públic a les grans empreses en zones de concentració d’activitats industrials i terciàries, així com els centres de les administracions públiques.
+@@@ ecp-0413
+@t
+- Impulsar la seguretat en la mobilitat, donant més protecció jurídica als i a les ciclistes i als i les vianants. Cal aprovar un full de ruta per reduir a la meitat les defuncions i ferits i ferides, també a les àrees urbanes, i una normativa que protegeixi realment els més vulnerables: vianants i ciclistes.
+@@@ ecp-0414
+@t
+- Continuar adaptant el servei a les persones amb mobilitat reduïda per garantir l’accessibilitat 100%.
+@@@ ecp-0415
+@t
+- Aprovar una Llei del Transport Públic Urbà que garanteixi la seva sostenibilitat.
+@@@ ecp-0416
+@t
+- Tancar o reconvertir infraestructures innecessàries o redundants. Amb els recursos que s’alliberin cal incrementar les inversions en les rodalies, la xarxa convencional ferroviària, els carrils bus i infraestructures ciclistes.
+@@@ ecp-0417
+@t
+- Avançar cap a un sistema de vinyeta i no de gratuïtat un cop ja han finalitzat les concessions d’autopistes a les vies d’alta capacitat de Catalunya.
+@q
+Avançar cap a un sistema de vinyeta i no de gratuïtat un cop ja han finalitzat les concessions d’autopistes a les vies d’alta capacitat de Catalunya
+@@@ ecp-0418
+@t
+Tradicionalment, els plans d’infraestructures han estat un simple catàleg de grans obres que en molts casos responen més a interessos especulatius que no pas a les necessitats de la majoria de la ciutadania. Amb aquesta proposta es vol donar un enfocament al transport i a la mobilitat entenent-los com un servei i una necessitat integrals, per arribar a definir amb posterioritat les seves necessitats infraestructurals. A més, en l’actual context de crisi energètica i econòmica planejaments faraònics com l’AVE per a tots i totes” són totalment inviables. En canvi, projectes ferroviaris d’articulació del territori com el tren de la Costa Brava i la línia orbital Vilanova-Mataró i les xarxes tramviàries del Camp de Tarragona, Bages, Olot, etc. queden postergades i d’altres com el corredor mediterrani no avancen prou ràpidament.
+
+Per aquests motius proposem:
+@@@ ecp-0419
+@t
+- Culminar el traspàs a Catalunya de les infraestructures ferroviàries de l’operadora RENFE dels mitjans materials i humans vinculats, i la dotació econòmica corresponent, tant per a la seva administració i manteniment com la corresponent a les inversions necessàries per adequar-les i millorar-les.
+@q
+Culminar el traspàs a Catalunya de les infraestructures ferroviàries de l’operadora RENFE dels mitjans materials i humans vinculats
+@@@ ecp-0420
+@t
+- Fer una diagnosi ferroviària amb indicadors transparents de demanda que tingui en compte les principals relacions de mobilitat metropolitana, regional i de mercaderies, considerant l’accessibilitat al servei, la freqüència de pas, el cost, la integració tarifària del servei i la competitivitat amb altres mitjans de transport.
+@@@ ecp-0421
+@t
+- Aprovar un programa únic d’inversions ferroviàries, global i integrat, per a totCatalunya, on es prioritzin les inversions que poden captar més passatgers i generar més connectivitat, al marge de qui sigui l’operador. Aquest programa estaria cofinançat al 70% per l’administració de l’estat, el 30% per la Generalitat.
+@@@ ecp-0422
+@t
+- Potenciar els serveis de rodalies i regionals i passar del sistema d’inversions concentrat només en l’alta velocitat a un que prioritzi la millora dels serveis de rodalies i regionals, els que utilitza el 95% de la població. Les línies de rodalies de Barcelona necessiten un suport robust per part de l’Administració i corregir dèficits històrics, com els que pateix l’R3, entre d’altres.
+@@@ ecp-0423
+@t
+- Fomentar la construcció de trens-tram en les comarques on sigui més sostenible, econòmic i viable per la seva implantació, com és el cas de les Terres de l’Ebre.
+@@@ ecp-0424
+@t
+- Continuar la progressió de la planificació acordada per a l’execució d’Executar les obres de soterrament dels nuclis urbans de Montcada i Reixac, Sant Feliu de Llobregat i l’Hospitalet.
+@@@ ecp-0425
+@t
+- Donar cobertura tècnica i econòmica als projectes de mobilitat ferroviària supramunicipals de trens tramvies, recollint així el projecte de tren-tramvia de la Selva Marítima, el tren-tramvia Olot-Girona-Sant Feliu, el tren-tramvia del Bages, continuar el desplegament del de les Terres de l’Ebre i Camp de Tarragona, i el del Pirineu.
+@@@ ecp-0426
+@t
+- Desplegar una xarxa de serveis Intercity per a connectar les capitals de comarca i les grans ciutats amb serveis directes de ciutat a ciutat.
+@@@ ecp-0427
+@t
+És un fet indiscutible que el transport és una de les principals fonts de contaminació que es genera la nostra societat. Aquesta contaminació té efectes directes sobre els ecosistemes globals i locals i sobre la salut de les persones. L’estructura econòmica actual ha crescut i es desenvolupa al voltant del consum de combustibles fòssils. A més, cal considerar la gran importància i pes que té la indústria automobilística en l’economia, per la qual cosa se subvenciona i promou l’adquisició de vehicles. Per aquest motiu, cal substituir la fiscalitat actual per una de nova que afavoreixi l’ús dels sistemes sostenibles.
+
+En aquest sentit, proposem:
+@@@ ecp-0428
+@t
+- Continuarem incorporant incentius fiscals per a l’abandonament dels motors de combustible fòssil.
+@@@ ecp-0429
+@t
+- Impulsarem un Pla de substitució dels vehicles dièsel per l’elèctric atenent les rendes més baixes.
+@@@ ecp-0430
+@t
+- Inclourem en la determinació dels impostos de matriculació i de circulació de vehicles (IM i IVTM) criteris d’eficiència i criteris d’impacte ambiental més enllà de les emissions de diòxid de carboni com paràmetre únic que penalitza els vehicles de gasolina enfront dels Dièsel, com la classificació Euro, la qual es té en compte els contaminants que surten pel tub d’escapament, molt més gran als vehicles Dièsel.
+@@@ ecp-0431
+@t
+- Bonificarem fiscalment els vehicles que hagin fet una modificació que augmenti l’eficiència o redueixi la contaminació, amb el suport de la ITV, com la instal·lació de catalitzadors o filtres de partícules als motors Dièsel, els quals a Alemanya permeten, a més de la reducció fiscal, augmentar un nivell la classificació Euro a efectes, per exemple, de l’accés a zones urbanes de restricció per emissions. Això permet allargar la utilitat sostenible d’un vehicle abans del cost ambiental de comprar-ne un altre.
+@@@ ecp-0432
+@t
+- Eliminarem els privilegis fiscals de l’aviació i taxar el combustible de l’aviació per evitar el dumping econòmic d’aquest sistema en relació amb els medis terrestres.
+@@@ ecp-0433
+@t
+Ja no es pot planificar sense considerar l’emergència climàtica, no tenir presents els efectes negatius que generen la pèrdua de biodiversitat a escala planetària, la vulnerabilitat al canvi climàtic dels nostres entorns urbans i la fragilitat dels entorns naturals escassos que han sobreviscut a la voracitat d’un sistema i avui són el nostre més preuat bé comú. El compromís del Govern d’Espanya amb els 17 objectius de desenvolupament sostenible de les Nacions Unides i el seu compliment per a l’any 2030, conviden a descartar de manera valenta propostes que allunyin Espanya de la consecució dels 17 Objectius de l’Agenda 2030.
+
+Per això:
+@q
+conviden a descartar de manera valenta propostes que allunyin Espanya de la consecució dels 17 Objectius de l’Agenda 2030
+@@@ ecp-0434
+@t
+- Continuarem rebutjant la proposta d’ampliar la tercera pista de l’aeroport del Prat que destruiria la Ricarda, un efecte que suposaria un desastre natural, agrícola i patrimonial irreversible i la vulneració de les directives europees.
+@@@ ecp-0435
+@t
+- Fomentarem un sistema aeroportuari Barcelona-Girona-Reus que seria la solució alternativa a l’ampliació, alhora que també una aposta estratègica per l’equitat territorial i la consecució d’un model econòmic competitiu on prevalgui la innovació al sector aeri, amb una xarxa d’infraestructures adequades, resilients, fiables i de qualitat.
+@@@ ecp-0436
+@t
+- Inclourem la prohibició de vols de curta distància amb alternativa ferroviària com recentment ha fet França. La reducció dels vols curts que poden ser substituïts per trajectes en tren de menys de 3 hores.
+@q
+Inclourem la prohibició de vols de curta distància amb alternativa ferroviària com recentment ha fet França
+@@@ ecp-0437
+@t
+- Incloure la limitació dels creuers com ha fet recentment el darrer Govern de les Illes Balears.
+@@@ ecp-0438
+@t
+La gestió centralitzada actual dels ports i aeroports estatals no s’està demostrant com una estratègia eficaç de coordinació i optimització dels recursos i l’activitat econòmica. Ans al contrari, es manifesta una clara utilització partidista i conjuntural de les accions de gestió, així com una descoordinació amb altres estratègies de desenvolupament del territori, un elevat desconeixement de la realitat de l’entorn i una falta d’implicació en la resolució de problemàtiques específiques.
+
+Per aquests motius es considera necessari transferir la competència de la seva gestió i desenvolupament als diferents territoris de l’Estat perquè les gestionin conjuntament amb les ciutats on estan implantats. Aquesta transferència anirà acompanyada del corresponent finançament i actualització de les inversions.
+
+Per tot això ens comprometem a:
+@q
+es considera necessari transferir la competència de la seva gestió i desenvolupament als diferents territoris de l’Estat perquè les gestionin conjuntament amb les ciutats on estan implantats
+@@@ ecp-0439
+@t
+- Garantirem que Aena continuï sent una empresa pública i la primera gestora aeroportuaria del món.
+@@@ ecp-0440
+@t
+- Defensarem una convivència equilibrada de l’aeroport del Prat amb els nuclis urbans del seu entorn, advertint que qualsevol operativa de l’aeroport ha de tendir a minimitzar l’impacte acústic que pateixen les poblacions de Prat, Viladecans, Gavà i Castelldefels.
+@@@ ecp-0441
+@t
+El Corredor Ferroviari Mediterrani es considera un eix de transport cabdal. Aquest eix suposa l’accés als principals ports mediterranis espanyols, de manera que es genera una política d’estalvi de costos i benefici mediambiental perquè es potencien els dos mitjans més eficients i això beneficia la connexió i competència amb xarxes de transport mundial. Per altra banda, es tracta d’un eix on es troben concentrats habitants i activitat industrial. L’eix Algesires-Estocolm arriba als 3.500 quilòmetres, connectant 245 milions de ciutadans (el 54% d’habitants de la Unió Europea) i el 66 % del producte interior brut europeu. Per tot això hem de seguir accelerant en els pròxims quatre anys el Corredor Ferroviari Mediterrani i que els trens de mercaderies i viatgers puguin circular pel litoral, des del sud de Múrcia fins a França, reforçant així mateix el transport de mercaderies ferroviari per reduir el trànsit de camions pesants de llarg recorregut a autopistes i carreteres.
+@@@ ecp-0442
+@t
+- Desafectació del tram entre Terrassa i la Roca del Vallès del Quart Cinturó i nou estudi de mobilitat de viatgers i mercaderies per millorar la connexió entre els nuclis urbans del Vallès Occidental i el Vallès Oriental.
+@@@ ecp-0443
+@t
+La política desarrollista i predadora que hem viscut és absolutament insostenible. Continuen planificant-se tot grans operacions urbanístiques i d’infraestructures que han demostrat ser innecessàries i fallides. Tot sobre la base de macroprojectes sense sentit que internalitzen beneficis i externalitzen costos socials i ambiental És hora de dir prou a la barra lliure de l’especulació i posar per davant les necessitats reals de la població. Cal revertir la política d’extensió urbana per una política de millora de les ciutats existents que eviti més ocupació del sòl.
+@@@ ecp-0444
+@t
+La política especulativa de les últimes dècades a casa nostra s’ha construït a còpia de mega-projectes i infraestructures que no responien ni responen a les necessitats reals de la ciutadania. Inversions multimilionàries en ports, aeroports, línies d’alta velocitat i projectes energètics són només alguns dels àmbits en els quals la mà dels grans interessos financers ha esquitxat el territori de contaminació, conflictivitat social i també, sovint, de corrupció. Organitzacions i moviments socials s’han mobilitzat molts cops per denunciar l’ús mercantilista de la terra i els recursos. És hora de dir prou, i per això ens comprometem a:
+@@@ ecp-0445
+@t
+- Auditar el projecte Castor, avaluar el deute públic que ha generat i investigar les responsabilitats jurídiques que se’n puguin derivar
+@@@ ecp-0446
+@t
+- Prohibir legalment la fracturació hidràulica (fracking) i les prospeccions petrolíferes al litoral.
+@q
+Prohibir legalment la fracturació hidràulica (fracking) i les prospeccions petrolíferes al litoral
+@@@ ecp-0447
+@t
+- Cancel·larem els projectes en actiu de línies de molt alta tensió (MAT) i considerar la necessitat de les que es troben en funcionament.
+@@@ ecp-0448
+@t
+- Posar fi a l’activitat descontrolada i els abocaments massius d’Iberpotash a les mines de sal.
+@@@ ecp-0449
+@t
+- Derogarem el Pla Hidrològic de l’Ebre tenint en compte la resolució del Consell de Sostenibilitat de les Terres de l’Ebre. Reclamem una protecció més efectiva dels medis naturals cada cop més amenaçats pel canvi climàtic, i per a això proposem regulacions i programes que vagin més enllà de la protecció dels espais, i garanteixin la seva subsistència i millora -com per exemple blindar el cabal ecològic mínim de rius.
+@@@ ecp-0450
+@t
+- Evitarem que el canal Segarra-Garrigues serveixi com a banc d’aigües per un transvasament del Segre cap a Barcelona.
+@@@ ecp-0451
+@t
+- Seguirem avançant en el tancament de les centrals nuclears al llarg d’aquesta legislatura. Per a això, volem crear un marc efectiu de desenvolupament de les energies renovables implantades amb cura pel paisatge i pel medi. Proposem que es defineixin via cartes del paisatge les condicions d’implantació de molins eòlics i plaques fotovoltaiques, i s’estableixin programes ambiciosos que permetin complir amb els compromisos adoptats per la Unió Europea (com Kyoto i París) que despleguin de forma intensiva la rehabilitació energètica als nostres pobles, viles i ciutats i la instal·lació d’energies renovables a cobertes d’edificis -en particular cobertes d’edificis industrials.
+@q
+Seguirem avançant en el tancament de les centrals nuclears al llarg d’aquesta legislatura
+@@@ ecp-0452
+@t
+- Comprometre’s amb l’Agenda 2030 i les mesures per al compliment efectiu de l’Agenda Urbana de l’Estat espanyol i els seus 10 objectius: ordenar el territori i fer un ús racional del sòl, conservar-lo i protegir-lo; evitar la dispersió urbana i revitalitzar la ciutat existent; etc.
+@q
+Comprometre’s amb l’Agenda 2030 i les mesures per al compliment efectiu de l’Agenda Urbana de l’Estat espanyol
+@@@ ecp-0453
+@t
+- Reformarem la legislació estatal del sòl per incorporar nous estàndards generals de dotacions, equipaments serveis i infraestructures per a les actuacions urbanístiques, amb especial èmfasi en la ‘internalització’ de les externalitats mediambientals; normes actualitzades i de caràcter general de protecció del paisatge, especialment de litoral; restriccions de caràcter general a usos i activitats en sòls no urbanitzables protegits.
+@@@ ecp-0454
+@t
+- Reconeixement i preservació del Paisatge com a element amb valor propi, de qualitat de vida, generador de riquesa, garantia de biodiversitat i identitat i patrimoni cultural del territori.
+@@@ ecp-0455
+@t
+- Lluitarem contra l’extractivisme miner i energètic: Prohibició en zones naturals protegides (Xarxa Natura, PEIN, ZEPA, etc.) i garantia de Compliment de la normativa d’aigües i d’aus a la resta, amb especial cura en règim de Garanties i fiances de restauració de les afectacions.
+@q
+Prohibició en zones naturals protegides (Xarxa Natura, PEIN, ZEPA, etc.) i garantia de Compliment de la normativa d’aigües i d’aus a la resta, amb especial cura en règim de Garanties i fiances de restauració
+@@@ ecp-0456
+@t
+- Protegir el litoral a través d’una moratòria urbanística i una reforma legislativa que permeti dotar d’instruments el territori per la protecció del seu paisatge costaner natural.
+@@@ ecp-0457
+@t
+Les plusvàlues de les millores urbanes, decidides col·lectivament, s’han de destinar a la millora de les condicions de vida de la col·lectivitat, no s’ha de deixar que altres agents privats se n’apropiïn, de manera que s’acabi generant un “negoci urbanístic” que, com hem vist, té unes conseqüències fatals per al bé comú, d’exclusió del mercat d’una part de la població, generació de bombolles. Cal, doncs, revertir aquesta situació i per fer-ho és imprescindible elaborar una nova llei del sòl. Quan ningú estigui particularment interessat en una reclassificació o una requalificació urbanística haurem posat fi a l’especulació immobiliària i la consegüent depredació de la ciutat i del territori.
+
+Per això ens comprometem a:
+@@@ ecp-0458
+@t
+- Establir mecanismes de control públic de la producció de sòl i sostre d’habitatge i altres usos urbans.
+@@@ ecp-0459
+@t
+- Recuperar les plusvàlues generades per decisions de la col·lectivitat (acció pública), i també mitjançant inversions públiques, també per la via fiscal.
+@@@ ecp-0460
+@t
+- Fer neutres per als propietaris les decisions urbanístiques sobre el que és comú.
+@@@ ecp-0461
+@t
+- Establir un sistema de valoracions immobiliàries en funció dels valors inicials i no de les expectatives urbanístiques.
+@@@ ecp-0462
+@t
+- Formular els mecanismes necessaris de repartiment equitatiu entre les diferents àrees i barris de la ciutat per desplegar polítiques urbanes redistributives.
+@@@ ecp-0463
+@t
+- Apostar per la cooperació entre municipis per evitar la competició entre municipis per atraure activitat econòmica, per a generar consorcis que permetin una dedicació més efectiva de recursos a mantenir espais i valors de caràcter supramunicipal –com els grans espais oberts- i que aposti per una planificació de serveis i equipaments oberts i compartits a diferents municipis així com projectes conjunts –com per exemple, l’actualització de polígons d’activitat econòmica (PAE) d’interès per a diferents municipis o projectes conjunts de transport públic.
+@@@ ecp-0464
+@t
+- Establirem, per al sòl de reserva per a habitatge subjecte a algun règim de protecció pública, un percentatge no inferior al 50%.
+@@@ ecp-0465
+@t
+La rehabilitació, entesa des d’una mirada àmplia, inclou conceptes com el manteniment i la conservació del parc construït, el reciclatge i la reutilització d’edificis infrautilitzats o la recuperació de barris amb deficiències, tant constructives com socioeconòmiques. Però a més volem que els edificis esdevinguin marcs de garanties contra la pobresa energètica i s’equipin com a fonts de sobirania energètica. Es tracta d’un fenomen que pretén generar un desenvolupament sostenible de les poblacions, emprant menys recursos territorials, materials i energètics i reduint significativament el volum de residus que generen les operacions lligades a l’obra nova.
+
+És per aquest motiu que la rehabilitació es considera un factor de sostenibilitat propi de les societats mes avançades en qüestions mediambientals i que respecten la seva tradició constructiva com a part de la seva cultura. El foment de la rehabilitació requereix la complicitat i l’esforç de tots els agents que intervenen en el procés: personal tècnic amb formació específica en aquesta disciplina, empreses contractistes especialitzades, una normativa tècnica i urbanística adaptada a la realitat de la rehabilitació, finançament que permeti als propietaris i propietàries planificar correctament el manteniment de les finques i una sensibilització de les persones usuàries i la població en general per promoure un ús correcte als edificis.
+
+Per això proposem:
+@@@ ecp-0466
+@t
+Desenvoluparem i estendrem la llei de millorament de barris i viles impulsada per En Comú Podem i aprovada al Parlament Impulsarem la rehabilitació urbana per millorar i conservar la ciutat existent, no per estendre-la
+@@@ ecp-0467
+@t
+- Promoure que el sector de la construcció s’orienti preferentment a la rehabilitació i per això; revisió de competències professional, capacitació de treballadors/-res, recuperació d’oficis tradicionals, etc.
+@@@ ecp-0468
+@t
+- Establir mesures econòmiques i fiscals per situar la rehabilitació en un lloc preferent respecte de l’obra nova i garantir-ne l’accés a les persones en situació de major vulnerabilitat.
+@@@ ecp-0469
+@t
+Cal l’increment de les zones de protecció de la costa i si s’escau desafectar moltes edificacions i implementar un marc legal que actualitzi la llei anterior amb una mirada holística sobre el litoral, marcada per les Directives europees. Cal una nova legislació que tingui com a primer objectiu la protecció mediambiental de la costa, diferenciant entre els trams urbans i naturals de les platges, preservant les platges verges en limitar-hi tant les ocupacions com les activitats, i augmentant-ne en tot cas la protecció.
+@q
+Cal l’increment de les zones de protecció de la costa i si s’escau desafectar moltes edificacions i implementar un marc legal que actualitzi la llei anterior
+@@@ ecp-0470
+@t
+- Reformarem la llei de costes ampliant la zona de servitud de protecció, i reorientarem les polítiques urbanístiques no autoritzant noves construccions a zones de risc per inundacions o per augment del nivell del mar. Es fomentarà una rigorosa política de gestió d’inundacions basada en el respecte a les planes d’inundació, sistemes de drenatge sostenible i inversions per a la millora de les infraestructures de les Estacions Depuradores d’Aigua, amb l’objectiu de retenir l’aigua torrencial i evitar així desbordaments que contaminin els rius i les platges. Aquesta reforma prohibeix noves edificacions al litoral, tant en domini públic marítim terrestre (ribera del mar i de les platges) com a la seva zona adjacent de servitud de protecció. També prohibeix qualsevol increment del qual ja s’ha edificat.
+@q
+Reformarem la llei de costes ampliant la zona de servitud de protecció
+@@@ ecp-0471
+@t
+- Prohibirem noves edificacions. Es manté la prohibició d’edificació residencial a la costa, i reforçarem amb mecanismes específics preventius, prohibint també que les obres de millora impliquin augments de mida, alçada o superfície.
+@@@ ecp-0472
+@t
+- Aturarem immediatament qualsevol obra il·legal o de dubtosa legalitat que s’estigui fent en els àmbits de protecció del litoral.
+@@@ ecp-0473
+@t
+Aconseguir que les superfícies dedicades a l’agricultura, l’aqüicultura, la pesca i la silvicultura es gestionin de manera sostenible, en particular mitjançant la utilització sostenible de la diversitat biològica, entre altres coses, mitjançant un augment substancial de l’execució de pràctiques amables amb la diversitat biològica, com ara la intensificació sostenible, mètodes arqueològics i altres mètodes nous, contribuint així a la resiliència i al rendiment de llarga durada, i a la productivitat d’aquests sistemes de producció i la seguretat alimentària, conservant i restaurant la diversitat biològica i mantenint les contribucions de la naturalesa a les persones, inclosos els serveis i les funcions dels ecosistemes.
+
+És urgent posar en marxa mesures urgents que posin fre a la pèrdua de capital natural del país més biodivers d’Europa. Espanya hauria de liderar les polítiques de conservació de la biodiversitat.
+
+La base del treball de Sumar En Comú Podem són els tres objectius del Conveni sobre la Diversitat Biològica de Nacions Unides:
+ - 4. La conservació de la diversitat biològica
+ - 5. L’ús sostenible dels components
+ - 6. El repartiment just i equitatiu dels beneficis derivats de la utilització dels recursos genètics
+@@@ ecp-0474
+@t
+El conveni és legalment vinculant per a les parts contractants, per la qual cosa constitueix el referent i la base fonamental per al desenvolupament de la normativa i les mesures per a l’assoliment dels seus objectius a Espanya.
+@@@ ecp-0475
+@t
+- Ens comprometem a aplicar els objectius i mesures de la conferència de les parts en el conveni sobre la diversitat biològica de Montreal 2022, anomenat marc mundial Kunming-Montreal de la diversitat biològica.
+@@@ ecp-0476
+@t
+El Marc té com a finalitat catalitzar, facilitar i impulsar l’acció urgent i transformadora dels governs, els governs subnacionals i locals i amb la participació de tota la societat, aturar i invertir la pèrdua de diversitat biològica, per aconseguir els resultats que estableix visió, missió, objectius i metes, i contribuir així als tres objectius del Conveni sobre la Diversitat Biològica i als seus Protocols.
+@@@ ecp-0477
+@t
+- Executarem polítiques públiques de biodiversitat per aconseguir que per al 2030 almenys un 30 % de les zones d’ecosistemes terrestres, d’aigües continentals, costaners i marins degradats estiguin sent objecte d’una restauració efectiva, amb la finalitat de millorar la biodiversitat i les funcions i els serveis dels ecosistemes, la integritat ecològica i la connectivitat.
+@@@ ecp-0478
+@t
+- Augmentarem significativament la superfície i la qualitat i connectivitat dels espais verds i blaus en zones urbanes i densament poblades de manera sostenible, així com l’accés a ells i els beneficis que se’n deriven, integrant la conservació i la utilització sostenible de la diversitat biològica.
+@@@ ecp-0479
+@t
+- Assolirem una planificació urbana atenta a la diversitat biològica, millorant la diversitat biològica autòctona, la connectivitat ecològica i la integritat, i millorant la salut i el benestar humans i la connexió amb la natura, i contribuint a una urbanització inclusiva i sostenible i a la provisió de funcions i serveis dels ecosistemes.
+@@@ ecp-0480
+@t
+- Elaborar un pla d’ocupació verda que restauri zones degradades.
+@@@ ecp-0481
+@t
+- Recuperar la Llei de Patrimoni Natural i Biodiversitat, en relació a les espècies exòtiques invasores.
+@@@ ecp-0482
+@t
+- Aprovar d’un Pla d’emergència per aturar la pèrdua de biodiversitat
+@@@ ecp-0483
+@t
+Als valors tradicionals de protecció del medi físic i biòtic singularment valuós o fràgil cal afegir-hi els valors de la natura com a proveïdora de serveis ambientals sostenibles. Cal transcendir el simple concepte de protecció ambiental per valors naturals singulars afegint-hi els espais que contribueixen al benestar i la salut de la població. Cal, doncs, que sigui possible protegir per llei espais que contribueixen a la qualitat ambiental de l’hàbitat humà, tant en zones periurbanes i urbanes com en espais que contribueixen a la protecció de recursos bàsics com l’aigua o l’atmosfera. Per aquests motius protegirem per llei els espais que proveeixin serveis ambientals valuosos i, si cal, aquestes proteccions incorporaran plans d’inversió per a la millora d’aquests espais.
+@@@ ecp-0484
+@t
+El nostre principal compromís és impulsar iniciatives parlamentàries i acció de Govern que tinguin com a objectiu acabar amb els abandonaments, els maltractaments, el tràfic d’espècies i la cria per a la compravenda d’animals. Ampliar i actualitzar els protocols d’actuació i la formació dels cossos de seguretat per actuar davant el maltractament animal i decomisos.
+@@@ ecp-0485
+@t
+- Reforçarem la Direcció General pels drets dels animals per a gestionar de manera transversal amb la resta del Govern l’impuls de legislació, la coordinació amb les comunitats autònomes i Ajuntaments i el diàleg social entre sectors, especialment amb el món rural, pel que fa al benestar animal.
+@@@ ecp-0486
+@t
+- Impulsarem la transició ecològica, d’un nou model alimentari sostenible i saludable, de proximitat, no depenent de l’agroindústria, exigint-ne la reorganització competencial amb el Ministeri d’Agricultura, des d’una perspectiva de benestar dels animals dedicats a la producció i prioritzant la gestió mediambiental sostenible de les activitats que es produeixen en el medi natural, com ho són les activitats cinegètiques.
+@@@ ecp-0487
+@t
+- Proposarem agilitzar, abans de la data fixada el 2030, el tancament de les granges pelleteres. Aturar la construcció de macrogranges i aqüicultura intensiva. Desenvoluparem un etiquetatge ètic dels aliments, per a informar amb transparència de l’origen dels aliments d’origen animal i derivats. Reformarem la Llei 32/2007 per la cura dels animals en la seva explotació, transport, experimentació i sacrifici, incloent-hi mesures de benestar i controls ètics.
+@@@ ecp-0488
+@t
+- Desenvoluparem el reglament de la Llei 7/2023, de 28 de març, de protecció dels drets i el benestar dels animals. Comprometent-nos a treballar per la inclusió dels animals que van quedar fora de la Llei, com són els gossos dedicats a la caça.
+@@@ ecp-0489
+@t
+- La nostra màxima és **la tortura no és cultura.** Treballarem per la derogació de la Llei 18/2013 que regula la tauromàquia com a patrimoni cultural que s’ha de protegir en tot el territori espanyol. Eliminarem el finançament públic d’espectacles cruels amb els animal **s. Protegirem als menors posant fi a la seva entrada en places de braus** , espectacles, escoles taurines i la seva participació en esdeveniments recreatius que explotin, torturin, abusin i denigrin animals.
+@q
+Treballarem per la derogació de la Llei 18/2013 que regula la tauromàquia com a patrimoni cultural
+@@@ ecp-0490
+@t
+- Reduirem l’IVA del 21% al 10% dels serveis veterinaris a animals de família.
+@@@ ecp-0491
+@t
+- Ampliarem els recursos, subvencions, ajudes, convenis estatals a entitats de protecció animal i reforçarem amb recursos i reconeixement les ciutats i pobles amics dels animals.
+@@@ ecp-0492
+@t
+- Vetllarem per facilitar l’accés d’animals de família a centres de persones grans, reforçant programes d’acollida temporal dels animals de les dones i infants víctimes de violència masclista. Reforçarem programes d’adaptació dels establiments turístics perquè puguin convertir-se en establiments pet friendly i revisarem les actuals normatives per l’accés al transport col·lectiu.
+@@@ ecp-0493
+@t
+- Avançarem cap a un canvi de model dels actuals parcs zoològics amb la creació d’una subcomissió d’estudi al Congrés dels Diputats sobre la transformació dels parcs zoològics i parcs aquàtics, a partir de criteris ètics, científics, pedagògics.
+@@@ ecp-0494
+@t
+- Desenvoluparem un pla estatal per l’erradicació del maltractament i l’abandonament dels animals de família i els denominats animals exòtics.
+@@@ ecp-0495
+@t
+- Modificarem l’actual Reglament d’articles pirotècnics i desplegarem una nova regulació de la pirotècnia no-professional, establint limitacions al seu ús incontrolat i a la potència màxima permesa.
+@@@ ecp-0496
+@t
+- Apostarem per cercar mètodes alternatius a l’experimentació animal. Revisarem les composicions dels comitès d’ètica dels parcs científics de les universitats i centres de recerca.
+@@@ ecp-0497
+@t
+- Exclourem del “Bono Cultural Joven” la tauromàquia i qualsevol altra activitat no respectuosa amb el benestar animal.
+@q
+Exclourem del “Bono Cultural Joven” la tauromàquia i qualsevol altra activitat no respectuosa amb el benestar animal
+@@@ ecp-0498
+@t
+Les societats del segle XXI estan marcades per múltiples eixos de pobresa, desigualtat i exclusió social al nostre país. Aquests eixos estan agreujats pels efectes derivats de l’envelliment de la població, els fluxos migratoris i el canvi climàtic. Aquestes condicions estructurals tenen impacte real a la vida de les persones i la fan més difícil i abocada a una precarietat creixent.
+
+Aquesta situació només es pot superar amb una conjunció de polítiques estructurals valentes que ataquin l’arrel dels problemes i de polítiques socials que permetin pal·liar les seves conseqüències. La defensa dels drets socials, les polítiques de benestar i la construcció de sistemes públics de protecció sòlids són els elements prioritaris per avançar cap a una societat més justa i igualitària.
+@@@ ecp-0499
+@t
+La proposta electoral de Sumar-En Comú Podem sobre el dret a una prestació econòmica per a garantir suficiència d’ingressos a tota la ciutadania en situació de vulnerabilitat com a prestació no contributiva de la Seguretat Social per assegurar els mínims per una vida digna es va concretar l’any 2020 per part del Govern de Coalició en la creació de l’Ingrés Mínim Vital (IMV).
+
+La creació d’aquesta prestació es pot considerar un avanç històric en reconèixer la responsabilitat de l’Administració de l’Estat en garantir uns ingressos mínims a qualsevol ciutadà o ciutadana més enllà del lloc on visquin. Malauradament, la creació accelerada de la prestació a causa de la situació d’excepcionalitat derivada de la Pandèmia de la COVID-19 i les diferents visions sobre les polítiques de garantia d’ingressos en el si del Govern, van determinar que la política dissenyada no arribi a totes les persones que la necessiten ni cobreixi les seves despeses mínimes per a una vida digna. L’encàrrec a l’Institut Nacional de la Seguretat Socials (INSS) de la gestió de l’IMV ha estat també una de les causes en el seu pobre desplegament.
+@@@ ecp-0500
+@t
+Per altra part, s’ha demostrat que ajudes i prestacions adreçades a la infància i la seva criança són una de les majors inversions socials que es poden fer. L’Estat Espanyol és una de les excepcions en els països del nostre entorn que no té desenvolupada una prestació per fill a càrrec de caràcter universal.
+
+Per això proposem una reforma en profunditat de l’Ingrés Mínim Vital, del sistema públic de gestió de les prestacions no lligades a una contribució i la creació d’una Prestació Universal per fill a càrrec. Els punts de la proposta serien:
+@q
+la creació d’una Prestació Universal per fill a càrrec
+@@@ ecp-0501
+@t
+- Reformarem la Llei de l’Ingrés Mínim Vital per a millorar la seva capacitat de reduir la pobresa i eliminant requeriments que dificulten l’accés de determinats col·lectius:
+ - Pujarem el nivell d’ingressos que dona dret a demanar l’IMV per a arribar a totes les persones en situació de pobresa i millorarem les seves quanties.
+ - Revisarem la compatibilitat de l’IMV amb les rendes provinents del treball generalitzant l’incentiu actual per a millorar la seva capacitat d’activació i a la vegada evitar la “trampa de la pobresa”.
+ - Baixarem l’edat mínima per a tenir accés dels 23 als 18 anys.
+ - Canviarem el criteri de considerar per al càlcul els ingressos del darrer any pels ingressos del mes en curs de la sol·licitud.
+ - Revisarem els criteris relatius al patrimoni de les persones sol·licitants per a evitar efectes no previstos en l’accés a la prestació.
+ - Canviarem la definició de la unitat de convivència perquè sigui considerada l’existent a Llibre de Família o a la declaració de la renda.
+@q
+Reformarem la Llei de l’Ingrés Mínim Vital per a millorar la seva capacitat de reduir la pobresa i eliminant requeriments que dificulten l’accés de determinats col·lectius
+@q
+Baixarem l’edat mínima per a tenir accés dels 23 als 18 anys
+@@@ ecp-0502
+@t
+- Traspassarem la gestió íntegra de l’Ingrés Mínim Vital a les comunitats autònomes per a garantir una integració coherent amb les seves rendes mínimes i una finestreta única de gestió. Aquest traspàs es farà sota criteris de cooperació, compromís i compliment d’objectius acordats de reducció de la pobresa amb cadascuna de les Comunitats.
+@q
+Traspassarem la gestió íntegra de l’Ingrés Mínim Vital a les comunitats autònomes
+@@@ ecp-0503
+@t
+- Crearem una Prestació universal per fill o filla a càrrec adreçada a totes les menors de 18 anys de 150 euros mensuals en forma d’una deducció fiscal que es pugui percebre mensualment o aplicar a la declaració de la renda.
+@q
+Crearem una Prestació universal per fill o filla a càrrec adreçada a totes les menors de 18 anys de 150 euros mensuals
+@@@ ecp-0504
+@t
+- Treballarem per a la creació d’una Agència estatal consorciada amb les comunitats autònomes i els ajuntaments per a gestionar la IMV, les rendes mínimes autonòmiques i les prestacions socials locals de caràcter econòmic. Aquesta agència ha d’assegurar un servei proper i eficaç a la ciutadania, amb menys burocràcia i amb recursos de suport perquè la bretxa digital no sigui un entrebanc en cap cas. L’Agència disposarà d’una oficina de lluita activa per a la promoció de l’accessibilitat a la IMV.
+@q
+L’Agència disposarà d’una oficina de lluita activa per a la promoció de l’accessibilitat a la IMV
+@@@ ecp-0505
+@t
+- Reformarem la Llei General de Subvencions perquè reculli com a excepció a la seva aplicació a totes les prestacions socials de caràcter econòmic estatals, autonòmiques i locals destinades a tenir uns ingressos suficients per a una vida digna, tal com ja es fa amb les prestacions de la Seguretat Social.
+@@@ ecp-0506
+@t
+Disposar d’aigua, llum i gas a la llar és dret bàsic per tal de poder viure amb dignitat. Tanmateix, moltes persones de l’estat espanyol pateixen vulnerabilitat energètica, és a dir, tenen dificultats severes per poder pagar les factures d’aquests subministraments. Pateixen talls de subministrament fet que va causar mortalitat associada, mentre les empreses subministradores d’aquests serveis repartien milers de milions en dividends als seus accionistes.
+
+A Catalunya es va impulsar i aprovar, mitjançant una Iniciativa Legislativa Popular (ILP), la llei 24/2015, del 29 de juliol, de mesures urgents per a afrontar l’emergència en l’àmbit de l’habitatge i la pobresa energètica que mostra quin és el camí a seguir.
+
+Durant aquest mandat, el Govern d’Unidas Podemos i el PSOE van modificar el bo social elèctric millorant l’accés de les persones vulnerables. També s’han implementat diverses mesures de lluita contra la inflació que han repercutit en moderar l’alça de preus dels subministraments.
+
+Malgrat això l’accés a l’energia i els subministraments bàsics continua sent un problema per a moltes famílies vulnerables. Per això proposem:
+@@@ ecp-0507
+@t
+- Treballarem les reformes legals necessàries per a fixar un mínim vital energètic per unitat familiar, amb garantia de preu reduït adaptat a cada circumstància.
+@@@ ecp-0508
+@t
+- Continuarem vetllant perquè s’apliqui el principi de precaució. Prohibint els talls de l’aigua, la llum o el gas fins que no s’hagi comprovat la capacitat econòmica de la persona deutora.
+@@@ ecp-0509
+@t
+- Continuarem Responsabilitzant econòmicament les empreses a l’hora de garantir un subministrament mínim, descomptes en les factures i bons socials, que podran ser contractats amb qualsevol comercialitzadora, privada o municipal.
+@@@ ecp-0510
+@t
+- Promoure la transparència en la gestió dels impagaments. A curt termini, publicar totes les dades de talls per impagament a nivell estatal.
+@@@ ecp-0511
+@t
+- Establir tarifes progressives que incentivin l’estalvi i considerin criteris de renda. Tothom ha de tenir garantit l’accés a un consum vital d’aigua, llum i gas.
+@@@ ecp-0512
+@t
+- S’impulsarà una línia de finançament en els pressupostos generals de l’Estat per donar suport als serveis socials per a la gestió de les accions relacionades amb la pobresa energètica.
+@@@ ecp-0513
+@t
+- Es reglamentarà amb detall la consideració de persona consumidora electrodependent, per impedir talls de subministraments a persones que necessiten el subministrament elèctric per al seu tractament mèdic i/o condicions de salut.
+@@@ ecp-0514
+@t
+En aquest mandat des del Govern s’ha treballat en la formulació de la “Ley de condiciones básicas para la igualdad en el acceso y disfrute de los servicios sociales” amb l’objectiu tant de reconèixer el paper fonamental que tenen en la promoció i garantia de drets, com el fet que comptin amb dècades de desenvolupament i estiguin disponibles per a tota la ciutadania.
+
+Partint d’aquest reconeixement, el valor afegit d’aquesta legislació es volia que fos articular els sistemes autonòmics de serveis socials en una xarxa integrada única mitjançant dos components fonamentals: la definició d’un sòl mínim comú d’atenció a tot el territori i un sistema comú d’informació.
+
+Més enllà d’aquesta proposta el Sistema de Serveis Socials té el gran repte d’integrar les necessitats socials derivades de l’envelliment de la població, les econòmiques, conseqüència de la desigualtat i les socials nascudes arran de l’aparició de les noves xarxes de relacions i d’integrar a la seva missió l’acompanyament a la ciutadania en la seva vida autònoma i integrada a la seva comunitat.
+
+Per això creiem que cal en continuar avançant cap a uns serveis socials bàsics propers, centrats en les persones i en els seus processos de vida, i d’orientació comunitària.
+@@@ ecp-0515
+@t
+I creiem que cal recuperar el debat entorn de la necessitat d’un Sistema de Serveis Socials just i equitatiu a tot l’Estat i que cal fer-ho des del diàleg i la corresponsabilització entre tots els nivells de l’Administració: central, autonòmic i local.
+
+També cal poder concretar aquest debat en les prioritats pressupostàries del nostre estat del benestar. Entenem que “la despesa social és inversió de present i de futur”, ja que assegura la sostenibilitat del nostre sistema de llibertats, drets i benestar, i crea nova ocupació. La cohesió social és la millor garantia per al present i per al nostre futur com a societat. Sense un salt qualitatiu en inversió social serà impossible donar resposta als reptes de benestar de la nostra societat.
+
+Les propostes que fem són:
+@@@ ecp-0516
+@t
+- Farem que sigui prioritari l’increment qualitatiu i sostingut de la inversió social promovent els canvis en la fiscalitat que siguin necessaris.
+@@@ ecp-0517
+@t
+- Promourem un sistema de finançament eficaç per a les comunitats autònomes per a garantir el desenvolupament del Sistema de Serveis Socials d’acord amb els reptes socials que ha d’afrontar.
+@@@ ecp-0518
+@t
+- Canviarem l’actual Pla Concertat de Prestacions Bàsiques de Serveis Socials per un sistema de finançament just de les corporacions municipals fins que sigui suficient per a cobrir les necessitats que han d’abordar.
+@@@ ecp-0519
+@t
+- Garantirem que la ciutadania tingui accés a un catàleg de serveis socials mínim i comú, amb independència de la comunitat autònoma on resideixin.
+@@@ ecp-0520
+@t
+- Promourem que aquests serveis donin resposta tant a necessitats causades per la vulnerabilitat econòmica, com a altres necessitats d’atenció social, dissenyant les respostes per a adaptar-se als canvis en els cicles vitals.
+@@@ ecp-0521
+@t
+- Potenciarem les estructures de coordinació i disseny de polítiques de serveis socials entre les comunitats autònomes amb l’objecte d’aconseguir un Sistema que abordi des del coneixement els nous reptes socials.
+@@@ ecp-0522
+@t
+- Treballarem per a la consideració dels Serveis Socials com a serveis essencials per ser necessària per al manteniment de les funcions socials bàsiques, la salut, la seguretat, el benestar social i econòmic de la ciutadania.
+@@@ ecp-0523
+@t
+- Promourem l’atribució a la jurisdicció social de les qüestions litigioses que es promoguin en matèria dels drets vinculats amb els serveis socials.
+@@@ ecp-0524
+@t
+- Aplicarem una avaluació rigorosa de les polítiques públiques socials per conèixer el seu impacte i assignar millor els recursos amb l’objectiu de reduir de manera gradual i contínua l’externalització dels serveis, posant fi als casos privatització encoberta.
+@@@ ecp-0525
+@t
+- Articularem mesures per a donar suport a la infància potenciant la intervenció des de la proximitat, des del treball comunitari i d’entorn, en la detecció del risc d’exclusió i per lluitar contra la pobresa infantil i la desigualtat.
+@@@ ecp-0526
+@t
+- Activació de polítiques actives de coordinació intersectorial (sanitat, habitatge, ocupació, educació i justícia) dissenyades per les diferents administracions implicades i els col·lectius professionals.
+@@@ ecp-0527
+@t
+- Dissenyarem un nou model de serveis socials que garanteixi la proximitat i el treball comunitari , que redueixi la càrrega burocràtica als professionals de l’atenció social, i que pugui fer font d’una forma eficient als encàrrecs que rep en relació amb la gestió de prestacions o l’emergència habitacional.
+@@@ ecp-0528
+@t
+- Ampliarem recursos per a la prevenció des dels Serveis Socials, especialment en infància i adolescència.
+@@@ ecp-0529
+@t
+- Potenciarem els programes d’intervenció comunitària, garantint la seva sostenibilitat en el temps i millorant el seu finançament.
+@@@ ecp-0530
+@t
+El Govern ha aplicat, amb relació a la Dependència, un pla de xoc que ha permès implementar el rescat ciutadà que reclamaven al programa electoral de les eleccions del 2019. Aquest pla ha comportat 1.800 milions de finançament addicional per a les CCAA amb la voluntat d’aconseguir tres objectius principals: reduir substancialment la llista d’espera i els temps de tramitació de les sol·licituds; assegurar que les condicions laborals i professionals de les persones que treballen al SAD són adequades, com a garantia de la qualitat de l’atenció que reben les persones beneficiàries del sistema; i introduir millores en els serveis i prestacions per garantir l’atenció adequada de les persones dependents, preferiblement mitjançant serveis professionals de qualitat.
+
+Paral·lelament, també s’ha desenvolupat una visió estratègica de les reformes a mitjà termini que necessita l’atenció a la dependència i dels canvis que cal impulsar en el model de cures de llarga durada i una previsió de les inversions necessàries per aconseguir-ho.
+@@@ ecp-0531
+@t
+També cal destacar que, transversalment a altres àmbits de l’acció socials, s’ha iniciat la redacció de l’Estratègia estatal de desinstitucionalització, per a una bona vida a la comunitat, que té com a objectiu donar un impuls en el desenvolupament dels serveis comunitaris i la transformació del model de suports i cures, posant al centre els drets i el projecte de vida de cada persona.
+
+Superada amb el Pla de xoc la situació conseqüència de les polítiques de retallades del Govern del PP, ara cal pensar en la necessitat d’una nova Llei de les cures que, amb ampli consens polític i social, es proposi integrar i superar les lleis actuals sobre dependència, atenint-nos a la diversitat de situacions vitals (nens i nenes, gent gran, diversitat funcional...). L’objectiu de la llei és caminar cap a un veritable Sistema de Cura i avançar a la vegada en l’autonomia, tant de les persones en situació de dependència com de familiars cuidadors i cuidadores i dignificar les condicions de treball d’aquest sector.
+
+Per això amb aquesta nova llei:
+@@@ ecp-0532
+@t
+- Perseguirem eliminar la violació quotidiana dels drets humans de les persones en situació de dependència, la greu discriminació econòmica que pateixen elles i les seves famílies, el patró d’intensa desigualtat de gènere existent en l’economia de la cura i el consegüent foment de l’economia submergida i l’explotació laboral a què condueix l’actual esquema.
+@@@ ecp-0533
+@t
+- Integrarem les reivindicacions dels moviments feministes i de vida independent, reconeixent la tasca que desenvolupa tant el tercer sector com el personal professional dels serveis socials de l’administració, professionalitzant la figura de la cuidadora/ cuidador.
+@@@ ecp-0534
+@t
+- Reformarem l’accés al reconeixement de la situació de dependència per simplificar-ho i agilitzar-ho passat d’un reconeixement administratiu a un reconeixement de drets, revisant i unificant criteris per a garantir l’accés al dret es visqui on es visqui.
+@@@ ecp-0535
+@t
+- Crearem un nou model d’assignació de serveis i prestacions eliminant incompatibilitats i tenint en compte les preferències i necessitats canviants de les persones dependents. L’autonomia de les persones per decidir les formes i les modalitats d’atenció serà reforçada.
+@@@ ecp-0536
+@t
+- Treballarem per a universalitzar l’accés, com a dret de ciutadania, a una cartera integral de serveis d’atenció domiciliària, teleassistència i centre de dia, i garantir l’accés a una plaça pública de centre residencial per a totes les persones que ho requereixin.
+@@@ ecp-0537
+@t
+- Impulsarem un canvi profund en els serveis de cura de les persones dependents. Els serveis de cura de persones dependents (a domicili, residència o centres de dia) necessiten una profunda reforma que els posi al servei dels projectes de vida de les persones ateses i en garanteixin la qualitat. En col·laboració amb les comunitats autònomes, continuarem i intensificarem l’esforç iniciat en aquesta legislatura de millorar els criteris d’acreditació i impulsarem una modernització i millora de la qualitat dels serveis.
+@@@ ecp-0538
+@t
+- Apostarem per una assistència personal que s’ajusti a les necessitats de les persones i que permeti portar a terme projectes de vida independent de modus real i efectiu, així com esquemes de vida que potencien la permanència de les persones en el seu entorn social.
+@@@ ecp-0539
+@t
+Els infants i adolescents són persones de ple dret en la nostra societat, i en aquest sentit se’ls ha de garantir poder viure en condicions dignes, poder-se desenvolupar com a persones, poder participar en la societat i que la seva veu sigui escoltada i poder-ho fer en el màxim de condicions d’igualtat possible, visquin on visquin i vinguin d’on vinguin.
+
+Malgrat els avenços fets en els darrers anys, Espanya encara és a la cua d’Europa en garantia de condicions de vida dignes per a la infància, especialment pel nivell de pobresa infantil, que encara afecta un terç dels infants tant a Espanya com a Catalunya. Si no existissin ajudes públiques, aquesta xifra seria d’un 40%. Per tant no es pot desmantellar res del que existeix, però cal invertir molt més i de manera més efectiva. Si mirem el que funciona a la resta d’Europa, la lliçó és clara: cal una ajuda directa en forma de Prestació Universal per fill a càrrec. I cal una avaluació rigorosa de l’impacte que tenen en la infància totes les polítiques públiques que s’aprovin i s’implantin.
+
+També cal valentia, inversió i aposta decidida per desplegar del tot i arreu la llei pionera impulsada per Unidas Podemos al Govern de l’Estat per protegir la infància i l’adolescència de les violències.
+@q
+cal una ajuda directa en forma de Prestació Universal per fill a càrrec
+@@@ ecp-0540
+@t
+I cal garantia de drets, també respecte a la diversitat, dels infants i adolescents que formen part de la nostra societat.
+@@@ ecp-0541
+@t
+- Pla de suport a la participació infantil en la definició de polítiques públiques i incorporació del paper de la infància i de la seva perspectiva en la modificació de lleis com la de transparència, la d’educació i la de bases de règim local.
+@@@ ecp-0542
+@t
+- Assegurar que s’aplica l’avaluació d’impacte en la infància de totes les noves normatives i polítiques que s’aprovin i s’apliquin.
+@@@ ecp-0543
+@t
+- Establir una aliança per combatre la pobresa infantil destinant un mínim del 2% del PIB a polítiques de suport a la infància i la família gestionat per les CCAA (beques menjador, serveis d’acollida, material, transport, activitats extraescolars, educació de 0 a 3 anys, lleure educatiu i familiar...).
+@@@ ecp-0544
+@t
+- Implementació de la Prestació Universal descrita a l’apartat “Ingressos suficients per a viure”.
+@@@ ecp-0545
+@t
+- Iniciar el desplegament de les carteres públiques de salut bucodental, òptica i d’atenció integral de salut mental per la població infantil i adolescent.
+@@@ ecp-0546
+@t
+- Aprofundir en mesures de regulació de la publicitat i de la informació al consumidor per a protegir la infància del consum de productes insalubres, amb excessos de sucres i greixos.
+@@@ ecp-0547
+@t
+- Garantir que tots els infants reben educació afectiva-sexual amb perspectiva de gènere a les escoles
+@q
+Garantir que tots els infants reben educació afectiva-sexual amb perspectiva de gènere a les escoles
+@@@ ecp-0548
+@t
+- Desplegar tots els mecanismes i eines, i en tots els nivells administratius, creats per la Llei Orgànica de protecció integral a la infància a l’adolescència respecte a la violència. Assegurar que es desplega l’avaluació d’impacte en la infància de totes les noves normatives i polítiques que s’aprovin. Reforçar i garantir la protecció de les famílies amb infants en situacions de perill de pèrdua de l’habitatge. Acollir als infants i joves migrats que no tenen cap referent familiar amb mesures que identifiquin i atenguin les seves necessitats a l’arribada, ordenin la seva inserció comunitària en tot el territori i es creïn dispositius per a aconseguir la seva inserció sociolaboral, amb dotació de recursos suficient.
+@q
+Acollir als infants i joves migrats que no tenen cap referent familiar amb mesures que identifiquin i atenguin les seves necessitats a l’arribada, ordenin la seva inserció comunitària en tot el territori
+@@@ ecp-0549
+@t
+Seguint la classificació europea ETHOS que entén que estar sense llar inclou més situacions que la de dormir al ras, a l’Estat espanyol hi ha més d’1,5 milions de persones sense sostre, segons dades de la fundació Foessa. A Catalunya, unes 37.000 persones tenen greus problemes d’allotjament, de les quals més d’11.500 no tenen llar, segons dades oficials. L’exclusió de l’habitatge, el sensellarisme, s’identifica com una de les formes més extremes en què es manifesta la pobresa a les nostres ciutats, i, per tant, una vulneració dels drets més fonamentals.
+
+Les persones sense sostre, que fan vida les 24 hores a l’espai públic, són la part més visible del sensellarisme, però no l’única.
+
+L’exclusió residencial es manifesta en diferents intensitats en funció de la relació de les persones amb l’espai de què disposen per a la seva vida personal. Qui viu en un centre residencial de serveis socials, en una llar d’acollida o en un espai sense condicions d’habitabilitat, disposa d’un sostre però no pas d’una llar.
+@@@ ecp-0550
+@t
+- Dimensionar el fenomen del sensellarisme: generar informació rigorosa sobre la població sense llar a fi de poder millorar l’efectivitat de les polítiques; recollir totes les situacions de sensellarisme que incloses a les categories ETHOS i proposades per la plataforma europea FEANTSA (Federació Europea d’Organitzacions Nacionals que Treballen per les Persones Sense Llar). L’objectiu és trencar la idea que el sensellarisme és una patologia social, quan en realitat és un problema d’accés a l’habitatge.
+@@@ ecp-0551
+@t
+- Prevenir les situacions de sensellarisme: preveure els processos de desinstitucionalització. El moment de sortida de certes institucions (presons, hospitals, centres de tractament...) que proporcionen a les persones allotjament continuat durant llargs períodes de temps pot esdevenir desencadenant de processos cap a l’exclusió severa i cap a la situació de sense llar.
+@@@ ecp-0552
+@t
+- Vetllar perquè polítiques de lluita contra el sensellarisme incideixin en la prevenció i l’atenció des d’una perspectiva de foment de l’autonomia personal i dels vincles relacionals, de reducció dels riscos vitals i d’enfortiment de les capacitats. Impulsar projectes de prevenció de la institucionalització reforçant equips de suport social que acompanyin a les persones en l’accés a una solució residencial autònoma.
+@@@ ecp-0553
+@t
+- Garantir unes polítiques d’habitatge orientades a garantir els drets de les persones sense llar.
+@@@ ecp-0554
+@t
+- El Parc d’Habitatge Social ha de garantir reserva d’habitatge per programes que ofereixen estabilitat residencial a les persones sense llar.
+@@@ ecp-0555
+@t
+- Promoure l’expansió de la metodologia “Primer la llar” (Housing First), consistent en facilitar l’accés a l’habitatge com a primer pas en el procés de recuperació de persones sense sostre amb llarga trajectòria de carrer.
+@@@ ecp-0556
+@t
+- Lluitar contra la discriminació i la violència per causa d’odi contra les persones sense llar (aporofòbia, des de 2006, més de 500 persones sense sostre han mort als carrers del nostre país).
+@@@ ecp-0557
+@t
+El tercer sector català ha mostrat un clar compromís en la defensa de les persones, lluitant contra les situacions de vulnerabilitat, i que està format per més de 6.800 entitats, representa el 2,8% del PIB català i té contractades més de 100.000 persones. Aquesta situació en el període del govern del PSOE no s’ha revertit.
+
+En aquest context, des d’En Comú Podem ens comprometem a:
+@@@ ecp-0558
+@t
+- Millorar les lleis estatals del Tercer Sector d’Acció Social i del Voluntariat, treballant per un marc català d’Associacionisme i Voluntariat.
+@@@ ecp-0559
+@t
+- Auditar les empreses del tercer sector per poder promoure i enfortir aquelles que siguin de proximitat. El tercer sector no pot respondre a les lògiques de mercat.
+@@@ ecp-0560
+@t
+- Traspassar i territorialitzar els recursos provinents del 0,7% del IRPF destinat a altres fins d’interès social cap a les CCAA.
+@q
+Traspassar i territorialitzar els recursos provinents del 0,7% del IRPF destinat a altres fins d’interès social cap a les CCAA
+@@@ ecp-0561
+@t
+- Establir un diàleg transparent i un marc de coordinació estable amb les associacions representatives del tercer sector i la societat civil.
+@@@ ecp-0562
+@t
+- Promocionar l’associacionisme i la iniciativa social com a forma clau de participació ciutadana i de reforç de la cohesió social.
+@@@ ecp-0563
+@t
+- Exigir clàusules socials en les contractacions públiques i la no discriminació de les entitats del tercer sector en relació amb l’IVA, quan aquest vagi a càrrec de la persona que fa el contracte, i garantir la prestació de serveis de qualitat.
+@@@ ecp-0564
+@t
+- Fomentar i millorar la qualitat de l’ocupació, tant la que es deriva de l’activitat econòmica que desenvolupen les entitats i empreses socials del sector com la vinculada als col·lectius més vulnerables de la nostra societat.
+@@@ ecp-0565
+@t
+- Defensar uns serveis públics també amb drets laborals garantits per als treballadors i treballadores del tercer sector que redundin en benefici dels usuaris i usuàries, però també en el dels i les professionals.
+@@@ ecp-0566
+@t
+Aquesta darrera legislatura, hem patit una pandèmia per la COVID-19 i s’ha constatat que uns serveis públics de salut ben dotats; tant els serveis sanitaris, com els sociosanitaris i especialment amb una avaluació continuada pels serveis de salut són indispensables; però alhora hem constatat les febleses de l’estructura per les retallades viscudes durant la recessió econòmica i les polítiques de privatització per part dels governs de dretes tant a Catalunya com a l’estat espanyol.
+
+S’ha constatat també la necessitat de reforçar els sistemes de cooperació territorial atenent al desplegament competencial que pivota de forma majoritària pels governs autonòmics i tenir present el lloc que li pertoca al món local en el desplegament comunitari de la salut, la garantia de prestació de serveis i la promoció i la prevenció d’aquesta.
+
+En aquest mateix sentit, constatem i denunciem els poders de la indústria farmacèutica i altres sectors on volen fer de la salut un negoci, avantposant els seus interessos als de la comunitat. Un cas, prou evident, ha estat el debat sobre les patents de les vacunes per combatre la pandèmia provocada pel virus SARS-CoV-2.
+
+La salut és un bé social i un dret humà fonamental que ha de ser garantit per les institucions de l’estat mitjançant les seves polítiques econòmiques, socials i culturals.
+@@@ ecp-0567
+@t
+Entenem la salut, més enllà del dret universal, com una política clau pel desenvolupament social, econòmic i polític d’un país.
+
+Des d’En Comú Podem-Sumar hem desenvolupat un programa de Salut dirigit a recuperar el model sanitari públic, finançat amb impostos i sense prepagaments ni copagaments, universal, equitatiu i de qualitat i que, a més, estigui sotmès al control democràtic i la participació social.
+
+En definitiva, propostes per tal de garantir un servei públic que garanteixi la sanitat pública universal i els drets sociosanitaris de les persones, incorporant la democràcia participativa de la comunitat i accentuant, ampliant i reforçant els serveis atenent les noves necessitats dels serveis públics sanitaris per donar resposta als reptes actuals.
+
+Les propostes se sustenten en:
+@q
+un programa de Salut dirigit a recuperar el model sanitari públic, finançat amb impostos i sense prepagaments ni copagaments
+@@@ ecp-0568
+@t
+La salut és un pilar bàsic del nostre estat del benestar que ha de ser reconegut en el Capítol I de la CE. El gaudi i les garanties del dret a la salut per part de la ciutadania es rep tard i amb pocs recursos.
+
+La crisi econòmica va ser l’excusa dels governs del PP i JxCAT per realitzar fortes retallades dels recursos públics sanitaris, en un intent de desacreditar i fer insostenible el SNS públic i així fomentar l’assegurança privada i la mercantilització de la salut I que avui dia encara en patim els efectes. Mentrestant, la ciutadania pateix retallades i llistes d’espera insuportables.
+
+Cal recuperar reforçant, el nostre SNS. En aquest sentit, proposem:
+@@@ ecp-0569
+@t
+- Inclourem la salut com a dret fonamental a la Constitució i garantirem un SNS públic, universal, gratuït i sostingut a través dels pressupostos generals.
+@@@ ecp-0570
+@t
+- Garantirem un Sistema Nacional de Salut integral i integrat que estableixi els serveis públics, en titularitat i gestió.
+@q
+Garantirem un Sistema Nacional de Salut integral i integrat que estableixi els serveis públics, en titularitat i gestió
+@@@ ecp-0571
+@t
+- Augmentarem progressivament el PIB sanitari fins a la mitjana de la UE. El nostre objectiu ha de ser com a mínim el 7% del PIB.
+@@@ ecp-0572
+@t
+- El Consejo Interterritorial ha de ser l’òrgan de codecisió, concertació i distribució de recursos, respectant les competències dels territoris, amb l’objectiu de reduir les iniquitats i fomentar la solidaritat i la concertació.
+@@@ ecp-0573
+@t
+- Recuperarem la universalitat i l’equitat territorial i social de la sanitat. Garantirem el compliment i desenvolupament del Reial Decret llei 7/2018, de 27 de juliol, sobre l’accés universal al Sistema Nacional de Salut. Tothom té els mateixos drets en salut. Cap persona pot ser exclosa per qüestions d’origen, edat, gènere o orientació sexual.
+@q
+Tothom té els mateixos drets en salut. Cap persona pot ser exclosa per qüestions d’origen, edat, gènere o orientació sexual
+@@@ ecp-0574
+@t
+- Establirem pautes clares sobre responsabilitats de les CCAA i el govern central en la incorporació de noves prestacions i vacunes, respectant els criteris d’autonomia, eficàcia, eficiència i seguretat.
+@@@ ecp-0575
+@t
+- Promulgarem una Llei Orgànica de Salut laboral, per a la promoció, prevenció i gestió sanitària.
+@@@ ecp-0576
+@t
+Sabem que els principals determinants de la salut són econòmics, socials, culturals i ambientals. En el marc dels compromisos europeus de “La salut a totes les polítiques”, les propostes s’articulen en:
+@@@ ecp-0577
+@t
+- Impulsarem un pla transversal d’incidència en la salut i de lluita contra les desigualtats i els determinants en salut, desplegant polítiques des d’altres òrgans ministerials vinculats amb factors de salut com el gènere, l’habitatge, l’educació, la cultura, el treball, la mobilitat, el medi ambient, l’esport, el consum, l’alimentació.
+@@@ ecp-0578
+@t
+- Reforçarem i impulsarem les agències de salut pública estatals i autonòmiques.
+@@@ ecp-0579
+@t
+- Coordinarem les competències dels diversos departaments implicats en organismes de seguretat alimentària i de qualitat ambiental amb competències, participació i coordinació de les polítiques conjuntament amb els Ministeris i Departaments autonòmics corresponents (indústria, agricultura, energia, transport, etc.).
+@@@ ecp-0580
+@t
+- Dotarem l’atenció primària i comunitària i el treball social dels recursos necessaris per dur a terme les seves tasques. El nostre objectiu ha de ser que l’atenció primària disposi al menys d’un 25% de la despesa pública en sanitat (com proposa l’OMS).
+@@@ ecp-0581
+@t
+- Ampliarem la cartera bàsica de serveis de salut comunitària, reforçant i ampliant entre altres els serveis de salut mental, logopèdia i odontologia.
+@@@ ecp-0582
+@t
+- Impulsarem programes d’atenció primària sobre determinants territorials de la salut, coordinant les accions amb treball social i les agències de salut pública.
+@@@ ecp-0583
+@t
+- Promulgarem una Llei Celíaca, atenent que les persones celíaques pateixen dificultats per accedir a aliments bàsics (Segell de control pel ministeri, ajudes econòmiques, controls infantils...).
+@@@ ecp-0584
+@t
+- Impulsarem polítiques d’alimentació saludable en l’àmbit de l’educació i en la vida quotidiana.
+@@@ ecp-0585
+@t
+- Aplicarem mesures per continuar reduint els consums de productes ultraprocessats i de begudes ensucrades.
+@@@ ecp-0586
+@t
+- Revisarem la normativa d’etiquetatge per afavorir un consum saludable.
+@@@ ecp-0587
+@t
+És imprescindible fer una avaluació continuada dels indicadors de gestió i dels vectors de salut, incorporant indicadors qualitatius. Proposem la recuperació de la gestió pública de serveis i la participació ciutadana com a responsable última del finançament i de l’ús dels serveis. Això comporta potenciar l’Agència de Qualitat i Avaluació Sanitària de Catalunya i la creació d’un organisme independent auditor, que garanteixi la transparència de les dades d’avaluació i els resultats, per a una orientació i planificació estratègica estatal dels serveis i de les mesures.
+
+Les propostes per a garantir la qualitat, l’eficiència, l’equitat i l’avaluació se sustenten en:
+@q
+Proposem la recuperació de la gestió pública de serveis
+@@@ ecp-0588
+@t
+- Crearem l’Observatori d’Avaluació, Control, Transparència, Qualitat i Sostenibilitat del SNS, com a ens independent de l’administració.
+@@@ ecp-0589
+@t
+- Executarem un pla de reversió dels serveis totalment privatitzats, així com dels de titularitat pública i gestió privatitzada, inclosos els centres de reconeixement mèdic. Control i avaluació de l’acompliment dels contractes de gestió, aplicant les clàusules de rescissió de contractes.
+@q
+Executarem un pla de reversió dels serveis totalment privatitzats, així com dels de titularitat pública i gestió privatitzada
+@@@ ecp-0590
+@t
+- Ampliarem la cartera bàsica de serveis i prestacions del SNS, amb criteris d’eficàcia, seguretat, efectivitat i eficiència.
+@@@ ecp-0591
+@t
+- Ampliar la cartera de serveis dels hospitals de les zones rurals, per millorar l’equitat territorial del SNS (endocrinologia, neurologia, oncologia, dermatologia...)
+@@@ ecp-0592
+@t
+- Recuperarem les condicions de treball i de sou dignes per al col·lectiu de treballadors i treballadores dels serveis sanitaris, a la vegada que redistribuirem o reforçarem els recursos quan faci falta i revisarem les estructures més ineficients per corregir o reforçar-les.
+@@@ ecp-0593
+@t
+- Aplicarem mesures per la reducció de llistes d’espera a qualsevol nivell del sistema.
+@@@ ecp-0594
+@t
+- Ens comprometem a definir criteris de bona praxi per a assegurar un contínuum assistencial transversal de patologies amb fortes repercussions socials: oncològiques, salut mental, malalties psicosocials laborals (mobbing), malalties minoritàries i emergents (sensibilitats múltiples), síndrome de fatiga crònica i fibromiàlgia, entre d’altres.
+@@@ ecp-0595
+@t
+- Revisarem l’ordenament i l’oferta de places als estudis de professions i especialitats sanitàries per tal de garantir la planificació dels recursos humans necessaris per a una bona prestació de salut pública.
+@@@ ecp-0596
+@t
+- Revisarem l’ordenament i l’oferta de places als estudis de professions sanitàries i les especialitats sanitàries per tal de garantir la planificació dels recursos humans necessaris per a una bona prestació de salut pública.
+@@@ ecp-0597
+@t
+La recerca mèdica té grans mancances a l’Estat central i a les CCAA. Aquesta ha quedat massa sovint, exclusivament, en mans privades que estan molt interessades en els guanys econòmics.
+
+S’han de prescriure com a primer criteri els medicaments que hagin demostrat eficàcia i eficiència a menor cost. Cal suprimir la promoció farmacològica amb objectius comercials i impulsar organismes públics amb comitès de tècnics i tècniques del mateix sistema públic que acreditin els productes.
+
+Per això, proposem les següents mesures:
+@@@ ecp-0598
+@t
+- Implementarem un pla pel foment de la recerca pública, incrementant els recursos econòmics públics, que també prioritzi la identificació, la descripció i l’avaluació dels problemes, els determinants i les necessitats de salut, així com l’avaluació de l’activitat assistencial i l’equitat.
+@@@ ecp-0599
+@t
+- Desenvoluparem un pla transversal per a la recerca i l’estudi de les patologies derivades de la contaminació ambiental.
+@@@ ecp-0600
+@t
+- Revisarem amb criteris clínics i d’equitat el catàleg dels medicaments de finançament públic.
+@@@ ecp-0601
+@t
+- Aprovarem un catàleg de comercialització i dispensació d’envasos de medicaments en correspondència al nombre d’unitats que fixi la patologia corresponent i el prescriptor/a.
+@@@ ecp-0602
+@t
+- Lluitarem contra la medicalització excessiva i dels hàbits de consum tòxics o que generen dependències.
+@@@ ecp-0603
+@t
+Un dels grans avenços de la legislatura anterior ha estat legislar el dret a l’eutanàsia. En aquest sentit, i davant l’onada reaccionària, en els objectius i la planificació del SNS, les garanties de prestació de serveis i vida saludable, requereixen una visió comunitària i la privacitat i confidencialitat de les dades. Defensarem cures pal·liatives i l’eutanàsia assistida com a garant d’una atenció al dolor i al procés de la mort amb dignitat.
+@q
+Defensarem cures pal·liatives i l’eutanàsia assistida com a garant d’una atenció al dolor i al procés de la mort amb dignitat
+@@@ ecp-0604
+@t
+- Reforçarem els sistemes registrals per garantir la privacitat i confidencialitat de les dades clíniques que disposen les administracions sanitàries.
+@@@ ecp-0605
+@t
+- El treball digne fomenta la salut. Invertirem en salut laboral dels professionals sanitaris. Amb la crisi s’han precaritzat les condicions laborals, s’ha augmentat la precarietat i els riscos psicosocials que pateixen les persones treballadores, sobretot les més joves, les dones i les migrades, i tot això ha provocat més patologies i també un fort impacte en la salut mental.
+@@@ ecp-0606
+@t
+- Regularem l’activitat de professionals sanitaris en l’aplicació de teràpies complementàries, per tal de garantir la seguretat de la ciutadania en la línia de la legislació europea.
+@@@ ecp-0607
+@t
+- Reforçarem l’atenció comunitària i la seva coordinació amb altres nivells, per a la prevenció i promoció de la salut mental i la no estigmatització de la patologia mental; amb la finalitat de detectar la patologia mental incipient i disminuir la taxa de suïcidis.
+@@@ ecp-0608
+@t
+Els objectius, planificació i prestació de serveis de salut no pot estar només en mans del nivell polític representatiu, ni del nivell gestor. Per aconseguir una bona qualitat del sistema cal una participació real del personal sanitari, agents socials i ciutadania, veritables actors del sistema, per tal d’aportar a la governança i presa de decisions les seves visions.
+
+Cal regular aquesta participació, per tal que la ciutadania co-participi de les decisions i recursos que es destinen a mantenir un SNS públic i que es respectin els seus drets i llibertats individuals i de la comunitat.
+
+La delegació de la gestió no pot conduir a una mercantilització de la salut. En aquest sentit, per garantir un servei de qualitat, s’han de regular els contractes de concertació de serveis prestats per centres privats mentre es produeixi la transició cap a la gestió pública directa.
+@q
+s’han de regular els contractes de concertació de serveis prestats per centres privats mentre es produeixi la transició cap a la gestió pública directa
+@@@ ecp-0609
+@t
+- Instaurarem mecanismes explícits i reglats de participació en la governança del sistema sanitari públic per part de les persones professionals dels àmbits sanitaris, els agents socials i la ciutadania en els òrgans territorials de gestió sanitària i en els consells comunitaris de salut.
+@@@ ecp-0610
+@t
+- Crearem l’Agència de Qualitat i Avaluació del Sistema, independent dels organismes gestors, que haurà de publicar pressupostos i resultats en salut i benestar.
+@@@ ecp-0611
+@t
+- Assegurarem la total transparència i avaluació dels recursos del sistema sanitari, de manera que el 100% de la despesa assistencial vagi a les accions per a garantir la salut i no al lucre privat.
+@@@ ecp-0612
+@t
+- L’extinció de la mutualització Muface, Mugeju i Isfas.
+@@@ ecp-0613
+@t
+- Reforçar la vigilància epidemiològica i la producció i emmagatzematge de productes estratègics en cas de pandèmies.
+@@@ ecp-0614
+@t
+- En el cas del sistema concertat de prestació pública, obligarem a la restitució dels recursos siguin materials o econòmics en cas de no justificar adequadament les prestacions efectuades.
+@@@ ecp-0615
+@t
+- Els contractes-programa de prestació de serveis públics per centres privats seran ajustats als preus del sistema públic. En cap cas poden suposar benefici lucratiu per la prestació de serveis de salut pública.
+@@@ ecp-0616
+@t
+L’aposta pel consum especulatiu del sòl, l’urbanisme sense control i la manca de regulació del mercat immobiliari ha provocat una situació de crisi habitacional. Una crisi que és múltiple i és causada per un model immobiliari que posa per davant l’habitatge com a inversió, en lloc d’un dret ciutadà. A més, la crisi de l’habitatge no és només una crisi social, sinó també climàtica, ja que compta amb un parc d’habitatge molt envellit i ineficient energèticament.
+
+El problema principal és la dificultat en l’accés a l’habitatge a conseqüència dels seus preus elevats, ja sigui en compra o en lloguer. L’habitatge és cada dia més inassequible per a la majoria de la societat. L’actual combinació de precarietat laboral i habitatge inassequible produeix en aquests moments inseguretat residencial.
+@@@ ecp-0617
+@t
+Si bé la primera Llei de Dret a l’Habitatge, després d’anys d’impuls de lleis per abordar l’emergència habitacional, aprovada recentment constitueix un gran pas endavant, queden molts elements pendents i necessitem ferlo complir, considerant, a més, que el gaudi del dret a un habitatge digne i adequat és precondició de l’exercici i l’accés a altres drets fonamentals i a la mateixa dignitat humana. La societat espanyola en general i el sector públic en particular tenen una missió: desenvolupar un sistema d’habitatge com un pilar més del seu estat del benestar, convergint així amb Europa. I això significa desenvolupar un servei públic d’habitatge i una normativa que eviti l’especulació, protegeixi els residents i garanteixi la funció social de la propietat, fent efectiu el dret a l’habitatge mitjançant el diàleg social.
+@q
+queden molts elements pendents i necessitem ferlo complir
+@@@ ecp-0618
+@t
+La nostra principal proposta en matèria d’habitatge és fer realitat el dret constitucional i dret humà fonamental a un habitatge digne i adequat per a tothom que ho necessiti, contingut en la Declaració Universal dels Drets Humans i en l’article 11 del Pacte internacional dels drets econòmics, socials i culturals (PIDESC), que reconeix el dret de tota persona a un nivell de vida adequat per a ella mateixa i per a la seva família, incloent-hi l’alimentació, el vestit i l’habitatge, i també a una millora constant de les seves condicions de vida –el que inclou el dret a disposar dels subministraments bàsics d’aigua i energia.
+
+Perquè el dret a l’Habitatge esdevingui un dret efectiu i no ajornable proposem:
+@@@ ecp-0619
+@t
+- Invertir sostingudament, durant 10 anys, almenys l’1% del PIB (actualment, uns 13.000 milions d’euros a l’any) en construcció, compra, mobilització i rehabilitació d’habitatge per generar un veritable parc de lloguer protegit, social i assequible de més 2 milions d’habitatges protegits (200.000 habitatges per any de mitjana). Sense una inversió important i constant, no serà possible fer créixer el parc d’habitatge protegit de lloguer social i assequible per situar-lo a l’alçada d’Europa, així com la rehabilitació amb eficiència energètica del parc ja construït.
+@@@ ecp-0620
+@t
+Des del 2008 fins ara, prop de mig milió de famílies han estat desnonades a tot l’Estat. Malgrat que majoritàriament es tracta de desnonaments per execucions hipotecàries, en els últims anys els desnonaments derivats de l’impagament del lloguer han augmentat. La crisi econòmica derivada de la pandèmia ha agreujat aquesta situació i, per tant, cal impulsar els canvis legislatius necessaris per aturar aquesta vulneració flagrant de drets. Calen també polítiques públiques que promoguin el lloguer com una opció estable i segura per accedir a un habitatge.
+
+Per fer-ho possible creiem que cal:

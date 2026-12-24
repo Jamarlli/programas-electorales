@@ -1,0 +1,20 @@
+# junts-0404: «arrosseguen» es indicativo en catalán (el subjuntivo sería «arrosseguin»)
+@@@ junts-0404
+@t
+- La industria está obligada a innovar. Hay que destinar recursos públicos a subvencionar proyectos con un riesgo tecnológico empresarial y elevadas potencialidades de nueva actividad económica y empleo que arrastran financiación privada. En concreto, habría que transferir recursos con el fin de hacer más eficiente el desarrollo de nuevas startups industriales, un elemento complementario y consustancial a la nueva economía mundial.
+# junts-0488: «necessiten» es indicativo en catalán (el subjuntivo sería «necessitin»)
+@@@ junts-0488
+@t
+- Para dinamizar el empleo, la Generalitat tiene que disponer de los recursos necesarios para atender a las personas que lo necesitan, de manera individualizada y efectiva, mediante políticas activas de empleo. Y estos recursos se tienen que incrementar significativamente (en 2012 y en 2013 se recortaron notablemente)
+# junts-0508: concordancia con «vivienda»: error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0508
+@t
+Educación, salud, bienestar social, todos ellos requieren recursos públicos suficientes para llevar a cabo sus políticas; vivienda no es ninguna excepción y, actualmente, necesita más recursos públicos porque históricamente han sido del todo insuficientes. Mientras la media europea de gasto destinado a la vivienda es del 0,6 % del PIB, en el Estado español es del 0,2 %. Son muchos millones de diferencia y todavía son más si se acumulan en el tiempo.
+
+Además, en los últimos diez años, la situación ha empeorado. La Generalitat recibe, ahora, la mitad de las transferencias para políticas de vivienda que recibía del Estado en la pasada década.
+
+El reto es disminuir el actual peso del coste de la vivienda en relación con la renta disponible de las familias o, al menos, prever unas políticas sociales de vivienda capaces de dar respuesta a las familias vulnerables. Esto significa, principalmente, articular políticas para disponer de vivienda de alquiler —pública o privada— a precios accesibles para los diferentes colectivos que lo necesitan y disponer de un parque público de vivienda para garantizar el derecho a la vivienda a las personas más vulnerables.
+# junts-0547: «Vam contribuir» es pasado; «Contribuimos» se lee como presente junto a «continuaremos»
+@@@ junts-0547
+@t
+- Hemos contribuido a hacer posible el aumento y la revalorización de las pensiones como nuevo marco normativo en diferentes reformas durante esta legislatura para mantener su poder adquisitivo; y continuaremos siendo propositivos para que esta revalorización se pueda continuar dando los próximos años.

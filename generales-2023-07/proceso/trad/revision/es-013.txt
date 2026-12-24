@@ -1,0 +1,22 @@
+# ecp-0423: «per la seva implantació» es finalidad («per» por «per a», como en el resto del programa): «viable para», no causa
+@@@ ecp-0423
+@t
+- Fomentar la construcción de trenes-tram en las comarcas donde sea más sostenible, económico y viable para su implantación, como es el caso de las Terres de l’Ebre.
+# ecp-0467: «i per això;» introduce los medios para lograrlo: «para ello», no «por eso»
+@@@ ecp-0467
+@t
+- Promover que el sector de la construcción se oriente preferentemente a la rehabilitación y para ello; revisión de competencias profesionales, capacitación de trabajadores/as, recuperación de oficios tradicionales, etc.
+# ecp-0505: sobra la «a» ante el complemento directo («recoja… todas las prestaciones»); error gramatical del original, regla 11
+@@@ ecp-0505
+@t
+- Reformaremos la Ley General de Subvenciones para que recoja como excepción a su aplicación todas las prestaciones sociales de carácter económico estatales, autonómicas y locales destinadas a tener unos ingresos suficientes para una vida digna, tal como ya se hace con las prestaciones de la Seguridad Social.
+# ecp-0563: calco «vagi a càrrec de» → «corra a cargo de»
+@@@ ecp-0563
+@t
+- Exigir cláusulas sociales en las contrataciones públicas y la no discriminación de las entidades del tercer sector en relación con el IVA, cuando este corra a cargo de la persona que hace el contrato, y garantizar la prestación de servicios de calidad.
+# ecp-0589: «acompliment dels contractes» es «cumplimiento», no «desempeño»
+@@@ ecp-0589
+@t
+- Ejecutaremos un plan de reversión de los servicios totalmente privatizados, así como de los de titularidad pública y gestión privatizada, incluidos los centros de reconocimiento médico. Control y evaluación del cumplimiento de los contratos de gestión, aplicando las cláusulas de rescisión de contratos.
+@q
+Ejecutaremos un plan de reversión de los servicios totalmente privatizados, así como de los de titularidad pública y gestión privatizada

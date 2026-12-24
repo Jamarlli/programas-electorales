@@ -1,0 +1,2097 @@
+@@@ titulo:erc
+@s
+¡Defiende Cataluña!
+@@@ ruta:erc:1
+@s
+Presentación
+@@@ ruta:erc:2
+@s
+I. Compromiso en defensa de Cataluña
+@@@ ruta:erc:3
+@s
+1. Monarquía o república
+@@@ ruta:erc:4
+@s
+República Catalana y democracia
+@@@ ruta:erc:5
+@s
+a) El régimen monárquico del 78
+@@@ ruta:erc:6
+@s
+b) La República Catalana para todo el mundo
+@@@ ruta:erc:7
+@s
+Una oportunidad de cambio
+@@@ ruta:erc:8
+@s
+c) Mientras tanto, en defensa de Cataluña en el Congreso y Senado
+@@@ ruta:erc:9
+@s
+La Europa y el mundo de los pueblos y los derechos
+@@@ ruta:erc:10
+@s
+a) La Unión Europea, un proyecto en construcción
+@@@ ruta:erc:11
+@s
+b) Una República europea implicada en la gobernanza global
+@@@ ruta:erc:12
+@s
+2. Represión o libertad
+@@@ ruta:erc:13
+@s
+Derechos
+@@@ ruta:erc:14
+@s
+a) Un estado represor y con deficiencias democráticas
+@@@ ruta:erc:15
+@s
+b) Una República Catalana basada en los valores de la igualdad y la libertad
+@@@ ruta:erc:16
+@s
+c) Mientras tanto, en defensa de Cataluña en el Congreso y en el Senado:
+@@@ ruta:erc:17
+@s
+Antifascismo
+@@@ ruta:erc:18
+@s
+a) La amenaza de la extrema derecha y el retroceso de derechos y libertades
+@@@ ruta:erc:19
+@s
+b) Una República abierta, inclusiva y diversa, libre de fascismo y populismo
+@@@ ruta:erc:20
+@s
+c) Mientras tanto, en defensa de Cataluña en el Congreso y Senado:
+@@@ ruta:erc:21
+@s
+Justicia
+@@@ ruta:erc:22
+@s
+a) Una justicia de parte subordinada a los poderes fácticos
+@@@ ruta:erc:23
+@s
+Un Poder Judicial politizado, tendencioso y caducado
+@@@ ruta:erc:24
+@s
+Discrecionalidad y desproporcionalidad judicial
+@@@ ruta:erc:25
+@s
+b) Una justicia independiente garantía de los derechos y libertades de todo el mundo
+@@@ ruta:erc:26
+@s
+Administraciones públicas
+@@@ ruta:erc:27
+@s
+a) Una administración sobredimensionada y burocratizada
+@@@ ruta:erc:28
+@s
+Corrupción estructural e institucionalizada
+@@@ ruta:erc:29
+@s
+b) Una administración pública republicana: cercana, eficiente y transparente
+@@@ ruta:erc:30
+@s
+Seguridad ciudadana
+@@@ ruta:erc:31
+@s
+a) Una policía concebida como cuerpo de represión
+@@@ ruta:erc:32
+@s
+Las cloacas del Estado
+@@@ ruta:erc:33
+@s
+b) Un modelo de seguridad integral al servicio de la ciudadanía
+@@@ ruta:erc:34
+@s
+Cooperación
+@@@ ruta:erc:35
+@s
+a) Gasto militar y exportación de armas
+@@@ ruta:erc:36
+@s
+Industria armamentística
+@@@ ruta:erc:37
+@s
+b) Una República solidaria comprometida con la paz y los derechos humanos
+@@@ ruta:erc:38
+@s
+Laicidad
+@@@ ruta:erc:39
+@s
+a) Un Estado confesional heredero del nacionalcatolicismo
+@@@ ruta:erc:40
+@s
+b) Una República laica con libertad de conciencia
+@@@ ruta:erc:41
+@s
+Memoria
+@@@ ruta:erc:42
+@s
+a) El modelo español de impunidad y la tímida recuperación de la memoria
+@@@ ruta:erc:43
+@s
+b) Una República con memoria democrática
+@@@ ruta:erc:44
+@s
+c) Mientras tanto, en defensa de Cataluña en el Congreso y Senado
+@@@ ruta:erc:45
+@s
+3. Discriminación o igualdad
+@@@ ruta:erc:46
+@s
+Ciudadanía
+@@@ ruta:erc:47
+@s
+a) Las personas extranjeras tratadas como mercancía
+@@@ ruta:erc:48
+@s
+b) Una República cohesionadora que vele por los derechos humanos
+@@@ ruta:erc:49
+@s
+Política migratoria y fronteras
+@@@ ruta:erc:50
+@s
+Niños y adolescentes migrantes sin referentes familiares
+@@@ ruta:erc:51
+@s
+Perspectiva de género y Derechos de las mujeres migrantes
+@@@ ruta:erc:52
+@s
+Derecho de asilo
+@@@ ruta:erc:53
+@s
+Derechos humanos
+@@@ ruta:erc:54
+@s
+Identificaciones policiales por perfil racial
+@@@ ruta:erc:55
+@s
+Regularización de trabajo y residencia
+@@@ ruta:erc:56
+@s
+Empadronamiento:
+@@@ ruta:erc:57
+@s
+Derecho al voto y participación política
+@@@ ruta:erc:58
+@s
+Igualdad de trato y no discriminación
+@@@ ruta:erc:59
+@s
+Acceso a la justicia. Denuncia segura
+@@@ ruta:erc:60
+@s
+Trabajo
+@@@ ruta:erc:61
+@s
+Vivienda
+@@@ ruta:erc:62
+@s
+Salud
+@@@ ruta:erc:63
+@s
+Feminismos
+@@@ ruta:erc:64
+@s
+a) Un Estado con una visión de género obsoleta y de machismo blanqueado
+@@@ ruta:erc:65
+@s
+b) Una República feminista con justicia de género
+@@@ ruta:erc:66
+@s
+Familias e infancia
+@@@ ruta:erc:67
+@s
+LGTBI
+@@@ ruta:erc:68
+@s
+a) Un Estado “progre” que deja a gente atrás
+@@@ ruta:erc:69
+@s
+b) Una República que garantice la diversidad afectiva y sexual y la identidad y expresión de género
+@@@ ruta:erc:70
+@s
+Juventud
+@@@ ruta:erc:71
+@s
+a) Un Estado que ignora a la juventud
+@@@ ruta:erc:72
+@s
+b) La juventud firme que avanza hacia la República
+@@@ ruta:erc:73
+@s
+c) Mientras tanto, en defensa de Cataluña en el Congreso y en el Senado
+@@@ ruta:erc:74
+@s
+4. Desigualdad o justicia social
+@@@ ruta:erc:75
+@s
+Derechos sociales
+@@@ ruta:erc:76
+@s
+a) Un Estado que acentúa las desigualdades
+@@@ ruta:erc:77
+@s
+Una fiscalidad para las élites
+@@@ ruta:erc:78
+@s
+Infrafinanciación en dependencia
+@@@ ruta:erc:79
+@s
+Gasto militar frente a gasto social
+@@@ ruta:erc:80
+@s
+Boicot a las medidas sociales
+@@@ ruta:erc:81
+@s
+b) Una República de bienestar que redistribuya la riqueza, garantice los derechos sociales y valore los cuidados
+@@@ ruta:erc:82
+@s
+Infancia y adolescencia
+@@@ ruta:erc:83
+@s
+a) La infrafinanciación del sistema público de salud
+@@@ ruta:erc:84
+@s
+b) Un sistema público de salud y social para el país entero
+@@@ ruta:erc:85
+@s
+Deportes
+@@@ ruta:erc:86
+@s
+a) La mala utilización del deporte para la proyección española
+@@@ ruta:erc:87
+@s
+b) El deporte para una sociedad saludable, cívica y cohesionada
+@@@ ruta:erc:88
+@s
+Selecciones deportivas
+@@@ ruta:erc:89
+@s
+Lengua catalana
+@@@ ruta:erc:90
+@s
+Ámbito competencial
+@@@ ruta:erc:91
+@s
+Trato fiscal a la actividad física y deportiva
+@@@ ruta:erc:92
+@s
+Financiación
+@@@ ruta:erc:93
+@s
+5. Déficit o prosperidad
+@@@ ruta:erc:94
+@s
+Economía
+@@@ ruta:erc:95
+@s
+a) La perpetuación del déficit fiscal en los Países Catalanes
+@@@ ruta:erc:96
+@s
+b) Una República emprendedora de prosperidad compartida
+@@@ ruta:erc:97
+@s
+Una economía para hacer frente a la derecha y la extrema derecha
+@@@ ruta:erc:98
+@s
+1) Una consolidación presupuestaria diferente a la de una década atrás
+@@@ ruta:erc:99
+@s
+2) Una década clave para la transición energética
+@@@ ruta:erc:100
+@s
+3) Mantener el gasto necesario para la cohesión social
+@@@ ruta:erc:101
+@s
+4) Una nueva distribución del margen de déficit
+@@@ ruta:erc:102
+@s
+5) Garantizar los ingresos necesarios para el estado del bienestar y la cohesión social
+@@@ ruta:erc:103
+@s
+a) Una reforma fiscal integral que garantice una distribución justa de la riqueza
+@@@ ruta:erc:104
+@s
+b) Acabar con la discriminación de las rentas del trabajo frente a las rentas del capital
+@@@ ruta:erc:105
+@s
+c) Consolidar de forma permanente las figuras temporales de impuestos sobre los beneficios extraordinarios de la banca y las energéticas
+@@@ ruta:erc:106
+@s
+d) Mejorar el funcionamiento del impuesto a las grandes fortunas
+@@@ ruta:erc:107
+@s
+e) Luchar contra el fraude y elusión fiscal de las grandes empresas y fortunas.
+@@@ ruta:erc:108
+@s
+6) Garantizar una distribución justa del poder económico
+@@@ ruta:erc:109
+@s
+Agricultura, ganadería, silvicultura y pesca
+@@@ ruta:erc:110
+@s
+a) La despoblación rural y el desequilibrio de precios
+@@@ ruta:erc:111
+@s
+b) Un sector agrario y pesquero sostenible para una alimentación de proximidad, de calidad y saludable
+@@@ ruta:erc:112
+@s
+Empresa
+@@@ ruta:erc:113
+@s
+a) Privilegios del IBEX 35 ante las pymes
+@@@ ruta:erc:114
+@s
+Industria, emergencia climática y futuro
+@@@ ruta:erc:115
+@s
+b) La empresa, motor de una economía productiva, innovadora, circular y socialmente responsable
+@@@ ruta:erc:116
+@s
+Consumo
+@@@ ruta:erc:117
+@s
+a) Blindaje de competencias en políticas de consumo
+@@@ ruta:erc:118
+@s
+b) Un mercado más democrático y consciente
+@@@ ruta:erc:119
+@s
+Comercio
+@@@ ruta:erc:120
+@s
+a) La invasión competencial en materia de comercio
+@@@ ruta:erc:121
+@s
+b) Un modelo comercial equilibrado y conectado
+@@@ ruta:erc:122
+@s
+Turismo
+@@@ ruta:erc:123
+@s
+a) El monocultivo del turismo
+@@@ ruta:erc:124
+@s
+b) Un turismo sostenible y equilibrado
+@@@ ruta:erc:125
+@s
+Investigación
+@@@ ruta:erc:126
+@s
+a) I+D+i civil frente a I+D+i militar
+@@@ ruta:erc:127
+@s
+b) La investigación y la transferencia de conocimiento como oportunidad generadora de futuro
+@@@ ruta:erc:128
+@s
+Sociedad digital
+@@@ ruta:erc:129
+@s
+a) Un Estado que espía con Pegasus
+@@@ ruta:erc:130
+@s
+b) La innovación tecnológica al servicio de la ciudadanía
+@@@ ruta:erc:131
+@s
+6. Precariedad o trabajo digno
+@@@ ruta:erc:132
+@s
+Trabajo y autónomos
+@@@ ruta:erc:133
+@s
+a) Un sistema precarizador que no cumple los compromisos
+@@@ ruta:erc:134
+@s
+La no reforma laboral
+@@@ ruta:erc:135
+@s
+b) Una República con trabajo y salario dignos
+@@@ ruta:erc:136
+@s
+Trabajo digno
+@@@ ruta:erc:137
+@s
+Salario digno
+@@@ ruta:erc:138
+@s
+Trabajo autónomo
+@@@ ruta:erc:139
+@s
+Sindical
+@@@ ruta:erc:140
+@s
+Economía social y solidaria
+@@@ ruta:erc:141
+@s
+a) La superposición de crisis
+@@@ ruta:erc:142
+@s
+b) Economía democrática, plural y justa
+@@@ ruta:erc:143
+@s
+Pensiones
+@@@ ruta:erc:144
+@s
+a) Un Estado que saquea la caja de la Seguridad Social
+@@@ ruta:erc:145
+@s
+b) Un sistema de pensiones sostenibles y equiparadas con el nivel de vida
+@@@ ruta:erc:146
+@s
+6. Especulación o sostenibilidad
+@@@ ruta:erc:147
+@s
+Medio ambiente
+@@@ ruta:erc:148
+@s
+a) La desprotección del medio ambiente
+@@@ ruta:erc:149
+@s
+Destrucción de la costa de los Países Catalanes
+@@@ ruta:erc:150
+@s
+b) Una República sostenible que afronte la emergencia climática
+@@@ ruta:erc:151
+@s
+Emergencia climática
+@@@ ruta:erc:152
+@s
+Movilidad sostenible
+@@@ ruta:erc:153
+@s
+Residuo cero
+@@@ ruta:erc:154
+@s
+Protección de los ecosistemas
+@@@ ruta:erc:155
+@s
+Gestión del agua y lucha contra la sequía
+@@@ ruta:erc:156
+@s
+Energía
+@@@ ruta:erc:157
+@s
+a) La oligarquía de las eléctricas
+@@@ ruta:erc:158
+@s
+b) Una energía 100 % renovable, democrática y de proximidad
+@@@ ruta:erc:159
+@s
+Derechos animales
+@@@ ruta:erc:160
+@s
+a) Un Estado que no defiende a los animales
+@@@ ruta:erc:161
+@s
+b) Una República para todos los animales
+@@@ ruta:erc:162
+@s
+Territorio
+@@@ ruta:erc:163
+@s
+a) Unas infraestructuras ineficientes y subsidiarias
+@@@ ruta:erc:164
+@s
+Una red ferroviaria ineficiente
+@@@ ruta:erc:165
+@s
+El modelo subsidiario de los aeropuertos
+@@@ ruta:erc:166
+@s
+El control estatal de los puertos
+@@@ ruta:erc:167
+@s
+La red viaria radial
+@@@ ruta:erc:168
+@s
+b) Un territorio equilibrado y bien conectado
+@@@ ruta:erc:169
+@s
+Transporte público
+@@@ ruta:erc:170
+@s
+Puertos y aeropuertos
+@@@ ruta:erc:171
+@s
+Red viaria
+@@@ ruta:erc:172
+@s
+Rodalies
+@@@ ruta:erc:173
+@s
+Red ferroviaria
+@@@ ruta:erc:174
+@s
+a) La especulación del precio de la vivienda
+@@@ ruta:erc:175
+@s
+b) Una República que garantice el derecho de acceso a una vivienda digna
+@@@ ruta:erc:176
+@s
+7. Uniformidad o diversidad
+@@@ ruta:erc:177
+@s
+Cultura
+@@@ ruta:erc:178
+@s
+a) Negación de la realidad plurinacional y pluricultural del Estado
+@@@ ruta:erc:179
+@s
+b) Una República creativa que invierta en cultura
+@@@ ruta:erc:180
+@s
+Política lingüística
+@@@ ruta:erc:181
+@s
+a) Supremacía del castellano y alergia a la diversidad lingüística
+@@@ ruta:erc:182
+@s
+b) El catalán, lengua cohesionadora de una sociedad plurilingüe
+@@@ ruta:erc:183
+@s
+Comunicación audiovisual
+@@@ ruta:erc:184
+@s
+a) Ataque al espacio catalán de medios de comunicación
+@@@ ruta:erc:185
+@s
+b) Un espacio de comunicación para una ciudadanía libre e informada
+@@@ ruta:erc:186
+@s
+Educación
+@@@ ruta:erc:187
+@s
+a) Los continuos ataques al modelo de escuela catalana
+@@@ ruta:erc:188
+@s
+b) Una República educadora con equidad y valores compartidos
+@@@ ruta:erc:189
+@s
+Universidades
+@@@ ruta:erc:190
+@s
+a) La asfixia centralista que inmoviliza a la universidad
+@@@ ruta:erc:191
+@s
+b) Una universidad puntera para una República avanzada
+@@@ titulo:junts
+@s
+Programa electoral. Por Cataluña.
+@@@ ruta:junts:1
+@s
+Por Cataluña.
+@@@ ruta:junts:2
+@s
+¿A qué responde nuestro programa electoral? ¿Qué está en juego en estas elecciones?
+@@@ ruta:junts:3
+@s
+Ya basta
+@@@ ruta:junts:4
+@s
+La coalición
+@@@ ruta:junts:5
+@s
+La candidatura
+@@@ ruta:junts:6
+@s
+1. Para recuperar nuestros derechos políticos y libertades
+@@@ ruta:junts:7
+@s
+a. Porque ya basta.
+@@@ ruta:junts:8
+@s
+i. Vulneración de derechos fundamentales de los catalanes.
+@@@ ruta:junts:9
+@s
+Antecedentes
+@@@ ruta:junts:10
+@s
+Estrategia general
+@@@ ruta:junts:11
+@s
+Estrategia en las Cortes Generales
+@@@ ruta:junts:12
+@s
+ii. Diferentes gobiernos, los mismos agravios.
+@@@ ruta:junts:13
+@s
+Memorial actualizado de agravios en diferentes ámbitos y sectores
+@@@ ruta:junts:14
+@s
+1. Infraestructuras
+@@@ ruta:junts:15
+@s
+2. Economía productiva
+@@@ ruta:junts:16
+@s
+3. Políticas sociales y de empleo
+@@@ ruta:junts:17
+@s
+4. Enseñanza
+@@@ ruta:junts:18
+@s
+5. Salud
+@@@ ruta:junts:19
+@s
+6. Justicia y seguridad
+@@@ ruta:junts:20
+@s
+7. Cultura, lengua y deporte
+@@@ ruta:junts:21
+@s
+8. Acción exterior
+@@@ ruta:junts:22
+@s
+iii. Pérdida de autogobierno y vulneraciones competenciales
+@@@ ruta:junts:23
+@s
+Algunos proyectos de ley aprobados con afectación competencial esta pasada legislatura
+@@@ ruta:junts:24
+@s
+b. Porque hay que hacer frente a la represión político-judicial e impulsar una regeneración democrática
+@@@ ruta:junts:25
+@s
+Acción política y denuncia
+@@@ ruta:junts:26
+@s
+Tomar la iniciativa
+@@@ ruta:junts:27
+@s
+c. Porque hay que perseverar en la acción exterior
+@@@ ruta:junts:28
+@s
+Cataluña y la Unión Europea
+@@@ ruta:junts:29
+@s
+Cataluña y la acción exterior
+@@@ ruta:junts:30
+@s
+2. Para hacer respetar nuestros derechos económicos y fiscales
+@@@ ruta:junts:31
+@s
+a. Déficit fiscal y de financiación estructurales
+@@@ ruta:junts:32
+@s
+i. Déficit fiscal
+@@@ ruta:junts:33
+@s
+ii. Infrafinanciación injusta de Cataluña
+@@@ ruta:junts:34
+@s
+iii. La trampa del FLA
+@@@ ruta:junts:35
+@s
+b. Déficit estructural de inversiones
+@@@ ruta:junts:36
+@s
+i. Incumplimiento de ejecución de inversiones
+@@@ ruta:junts:37
+@s
+ii. Bajo peso de la inversión del Estado en Cataluña
+@@@ ruta:junts:38
+@s
+Aumentar la inversión efectiva del Estado en Cataluña
+@@@ ruta:junts:39
+@s
+iii. Impago disposición adicional tercera del EAC
+@@@ ruta:junts:40
+@s
+c. Déficit de infraestructuras
+@@@ ruta:junts:41
+@s
+i. Aeropuertos
+@@@ ruta:junts:42
+@s
+ii. Ferrocarriles
+@@@ ruta:junts:43
+@s
+iii. Puertos
+@@@ ruta:junts:44
+@s
+iv. Transporte
+@@@ ruta:junts:45
+@s
+v. Infraestructuras hidráulicas y de abastecimiento de agua
+@@@ ruta:junts:46
+@s
+vi. Red viaria
+@@@ ruta:junts:47
+@s
+vii. Tecnologías de la información y de la comunicación
+@@@ ruta:junts:48
+@s
+Infraestructuras TIC
+@@@ ruta:junts:49
+@s
+Servicios de telecomunicaciones
+@@@ ruta:junts:50
+@s
+Servicios de plataformas digitales
+@@@ ruta:junts:51
+@s
+Industria TIC
+@@@ ruta:junts:52
+@s
+Regulación de la inteligencia artificial
+@@@ ruta:junts:53
+@s
+Ciberseguridad
+@@@ ruta:junts:54
+@s
+Sociedad digital
+@@@ ruta:junts:55
+@s
+Administración digital
+@@@ ruta:junts:56
+@s
+d. Poner la economía y el empleo al servicio de Cataluña
+@@@ ruta:junts:57
+@s
+I. Política económica
+@@@ ruta:junts:58
+@s
+ii. Política fiscal. Estimular la economía, reducir las desigualdades
+@@@ ruta:junts:59
+@s
+iii. Política financiera. Al lado de la economía productiva
+@@@ ruta:junts:60
+@s
+iv. Políticas de empleo y trabajo autónomo
+@@@ ruta:junts:61
+@s
+Políticas para mantener y crear puestos de trabajo, y para mejorar su calidad.
+@@@ ruta:junts:62
+@s
+Impulso al crecimiento competitivo y sostenible como base de la creación de empleo
+@@@ ruta:junts:63
+@s
+Mejorar salarios para dignificar el empleo y para ser más competitivos
+@@@ ruta:junts:64
+@s
+Aumentar la seguridad y empleabilidad de los trabajadores: formación y acompañamiento
+@@@ ruta:junts:65
+@s
+Más recursos para las políticas activas de empleo
+@@@ ruta:junts:66
+@s
+Mejor formación para el empleo
+@@@ ruta:junts:67
+@s
+Reforzar la protección de los que pierden el trabajo
+@@@ ruta:junts:68
+@s
+Implementar políticas activas específicas para el empleo de diversos colectivos
+@@@ ruta:junts:69
+@s
+Más empleos para los jóvenes
+@@@ ruta:junts:70
+@s
+Atención a los trabajadores de más edad
+@@@ ruta:junts:71
+@s
+Apoyo al emprendimiento y al trabajo autónomo
+@@@ ruta:junts:72
+@s
+Revisión del Estatuto del trabajo autónomo y de las cotizaciones sociales
+@@@ ruta:junts:73
+@s
+Acercar la carga administrativa y fiscal a la realidad de los trabajadores por cuenta propia
+@@@ ruta:junts:74
+@s
+Actualizar la normativa que regula los TRADEs
+@@@ ruta:junts:75
+@s
+Apoyo al emprendimiento, a la solvencia y a las segundas oportunidades de los autónomos
+@@@ ruta:junts:76
+@s
+Salud en el trabajo. Prevención de riesgos laborales
+@@@ ruta:junts:77
+@s
+Mutualidades laborales
+@@@ ruta:junts:78
+@s
+Un mercado de trabajo más inclusivo y socialmente responsable
+@@@ ruta:junts:79
+@s
+v. Políticas sectoriales
+@@@ ruta:junts:80
+@s
+1. Agricultura
+@@@ ruta:junts:81
+@s
+2. Comercio
+@@@ ruta:junts:82
+@s
+3. Industria
+@@@ ruta:junts:83
+@s
+4. Turismo
+@@@ ruta:junts:84
+@s
+5. Competitividad empresarial
+@@@ ruta:junts:85
+@s
+6. Defensa de la micro, pequeña y mediana empresa y de los emprendedores
+@@@ ruta:junts:86
+@s
+7. Modelo energético
+@@@ ruta:junts:87
+@s
+Políticas de ahorro, eficiencia energética y bajas emisiones
+@@@ ruta:junts:88
+@s
+Aumentar el uso de las fuentes de energía renovables, fundamentalmente las autóctonas
+@@@ ruta:junts:89
+@s
+Potenciar una movilidad sostenible y el vehículo eléctrico
+@@@ ruta:junts:90
+@s
+Democratización de la energía, participación social en el nuevo modelo energético y lucha contra la pobreza energética
+@@@ ruta:junts:91
+@s
+Decisión sobre política energética
+@@@ ruta:junts:92
+@s
+Mix eléctrico y al cierre de las nucleares
+@@@ ruta:junts:93
+@s
+Subasta eléctrica
+@@@ ruta:junts:94
+@s
+3. Para hacer crecer nuestros derechos sociales, culturales y medioambientales
+@@@ ruta:junts:95
+@s
+A. Derechos y políticas sociales
+@@@ ruta:junts:96
+@s
+i. Pobreza, inclusión social y trabajo digno
+@@@ ruta:junts:97
+@s
+ii. Apoyo a las familias con niños
+@@@ ruta:junts:98
+@s
+iii. Políticas de vivienda social
+@@@ ruta:junts:99
+@s
+iv. Políticas para los jóvenes
+@@@ ruta:junts:100
+@s
+Formación
+@@@ ruta:junts:101
+@s
+Acceso a la vivienda y políticas de emancipación
+@@@ ruta:junts:102
+@s
+Acceso al empleo
+@@@ ruta:junts:103
+@s
+Salud
+@@@ ruta:junts:104
+@s
+Derechos
+@@@ ruta:junts:105
+@s
+v. Pensiones
+@@@ ruta:junts:106
+@s
+vi. Personas mayores y personas en situación de dependencia
+@@@ ruta:junts:107
+@s
+vii. Personas con discapacidad
+@@@ ruta:junts:108
+@s
+viii. Cooperación con la iniciativa social del tercer sector y el voluntariado
+@@@ ruta:junts:109
+@s
+ix. Cooperación al desarrollo
+@@@ ruta:junts:110
+@s
+x. Flujos migratorios y acogida de refugiados
+@@@ ruta:junts:111
+@s
+xi. Salud
+@@@ ruta:junts:112
+@s
+xii. Igualdad
+@@@ ruta:junts:113
+@s
+Igualdad de género y lucha contra la violencia machista
+@@@ ruta:junts:114
+@s
+Igualdad con el colectivo LGTBI y otros colectivos discriminados
+@@@ ruta:junts:115
+@s
+xiii. Enseñanza
+@@@ ruta:junts:116
+@s
+Defendemos el modelo educativo propio de Cataluña
+@@@ ruta:junts:117
+@s
+Los retos del sistema universitario y de investigación de Cataluña
+@@@ ruta:junts:118
+@s
+xiv. Una administración pública al servicio del ciudadano
+@@@ ruta:junts:119
+@s
+Administraciones locales
+@@@ ruta:junts:120
+@s
+Gobierno abierto
+@@@ ruta:junts:121
+@s
+xv. Una Administración de justicia al servicio del ciudadano.
+@@@ ruta:junts:122
+@s
+1. La financiación de la justicia
+@@@ ruta:junts:123
+@s
+2. El catalán en la justicia
+@@@ ruta:junts:124
+@s
+3. La defensa de las competencias de la Generalitat de Catalunya en materia de justicia, cumplimiento del Estatuto
+@@@ ruta:junts:125
+@s
+4. Justicia eficiente y ágil al servicio de la ciudadanía y respetuosa con los derechos de los profesionales
+@@@ ruta:junts:126
+@s
+5. Propuestas de mejora en los ámbitos procesal y penal
+@@@ ruta:junts:127
+@s
+6. Ámbito del derecho, las entidades jurídicas y la mediación
+@@@ ruta:junts:128
+@s
+7. Memoria democrática
+@@@ ruta:junts:129
+@s
+8. Otros
+@@@ ruta:junts:130
+@s
+Secretarios e interventores
+@@@ ruta:junts:131
+@s
+xvi. Seguridad y defensa
+@@@ ruta:junts:132
+@s
+Área de Policía y Seguridad Ciudadana
+@@@ ruta:junts:133
+@s
+Actuaciones
+@@@ ruta:junts:134
+@s
+Tráfico y seguridad vial
+@@@ ruta:junts:135
+@s
+Emergencias, protección civil y resiliencia
+@@@ ruta:junts:136
+@s
+Defensa
+@@@ ruta:junts:137
+@s
+Adicionalmente promoveremos
+@@@ ruta:junts:138
+@s
+xvii. Deporte
+@@@ ruta:junts:139
+@s
+B. Derechos y políticas culturales y lingüísticas
+@@@ ruta:junts:140
+@s
+i. Cultura y lengua.
+@@@ ruta:junts:141
+@s
+Lengua.
+@@@ ruta:junts:142
+@s
+El catalán en Europa
+@@@ ruta:junts:143
+@s
+La disponibilidad lingüística de los servicios y empleados públicos estatales
+@@@ ruta:junts:144
+@s
+La lengua en los medios audiovisuales
+@@@ ruta:junts:145
+@s
+La defensa de la lengua también en las normas y estructuras estatales
+@@@ ruta:junts:146
+@s
+Patrimonio
+@@@ ruta:junts:147
+@s
+Equipamientos
+@@@ ruta:junts:148
+@s
+Legislación
+@@@ ruta:junts:149
+@s
+Creadores
+@@@ ruta:junts:150
+@s
+ii. Medios de comunicación
+@@@ ruta:junts:151
+@s
+C. Derechos y políticas medioambientales y animales
+@@@ ruta:junts:152
+@s
+i. Naturaleza, medio ambiente y cambio climático
+@@@ ruta:junts:153
+@s
+II. Bienestar animal
+@@@ titulo:bng
+@s
+Programa electoral. Elecciones generales 2023
+@@@ ruta:bng:1
+@s
+0. Introducción
+@@@ ruta:bng:2
+@s
+¡Es el momento!
+@@@ ruta:bng:3
+@s
+La voz de Galicia en el Congreso
+@@@ ruta:bng:4
+@s
+Los incumplimientos del Gobierno español
+@@@ ruta:bng:5
+@s
+Los derechos de las gallegas y gallegos, la fuerza que nos mueve
+@@@ ruta:bng:6
+@s
+Un contexto político complejo
+@@@ ruta:bng:7
+@s
+¡Galicia, con más fuerza!
+@@@ ruta:bng:8
+@s
+1. Soberanía política para garantizar mayor bienestar social
+@@@ ruta:bng:9
+@s
+2. Más derechos para una mayor justicia social
+@@@ ruta:bng:10
+@s
+Combatir la pobreza y promover la inclusión social
+@@@ ruta:bng:11
+@s
+Por el derecho a una vivienda digna
+@@@ ruta:bng:12
+@s
+Más derechos para la clase trabajadora
+@@@ ruta:bng:13
+@s
+En la defensa del sistema público de pensiones
+@@@ ruta:bng:14
+@s
+Garantizar los derechos de las personas mayores y dependientes
+@@@ ruta:bng:15
+@s
+Ninguna persona es ilegal
+@@@ ruta:bng:16
+@s
+3. Políticas feministas para avanzar en los derechos de las mujeres
+@@@ ruta:bng:17
+@s
+Vidas libres de violencia machista:
+@@@ ruta:bng:18
+@s
+Promover la igualdad real
+@@@ ruta:bng:19
+@s
+4. La defensa de los derechos de las personas LGBT
+@@@ ruta:bng:20
+@s
+5. En la defensa de la democracia y de las libertades públicas
+@@@ ruta:bng:21
+@s
+6. Por unos servicios públicos de calidad
+@@@ ruta:bng:22
+@s
+Educación
+@@@ ruta:bng:23
+@s
+Sanidad
+@@@ ruta:bng:24
+@s
+7. La economía al servicio de las mayorías sociales
+@@@ ruta:bng:25
+@s
+Por una nueva fiscalidad
+@@@ ruta:bng:26
+@s
+Sector industrial
+@@@ ruta:bng:27
+@s
+Sector Agroganadero
+@@@ ruta:bng:28
+@s
+Sector pesquero
+@@@ ruta:bng:29
+@s
+Ciencia e investigación
+@@@ ruta:bng:30
+@s
+Gestión directa de los Fondos Europeos de Recuperación y Resiliencia
+@@@ ruta:bng:31
+@s
+8. Por una transición energética justa
+@@@ ruta:bng:32
+@s
+9. Infraestructuras públicas y ordenación territorial
+@@@ ruta:bng:33
+@s
+Infraestructuras ferroviarias
+@@@ ruta:bng:34
+@s
+Infraestructuras viarias
+@@@ ruta:bng:35
+@s
+Puertos y aeropuertos
+@@@ ruta:bng:36
+@s
+10. Por la protección del medio y por la biodiversidad
+@@@ ruta:bng:37
+@s
+11. Lengua y cultura
+@@@ ruta:bng:38
+@s
+12. Políticas para la juventud
+@@@ ruta:bng:39
+@s
+13. Galicia, en la vanguardia deportiva
+@@@ ruta:bng:40
+@s
+14. Por la paz mundial y por la convivencia de los pueblos y de las naciones
+@@@ titulo:ecp
+@s
+A tu favor
+@@@ ruta:ecp:1
+@s
+01. Un nuevo modelo económico a favor de la vida
+@@@ ruta:ecp:2
+@s
+1.1. Introducción
+@@@ ruta:ecp:3
+@s
+1.2. Modelo económico social y sostenible
+@@@ ruta:ecp:4
+@s
+1.2.1 Un modelo económico ambientalmente sostenible y socialmente justo
+@@@ ruta:ecp:5
+@s
+1.2.2. Regular e impulsar un nuevo modelo financiero que priorice el interés social
+@@@ ruta:ecp:6
+@s
+1.2.3. Crear una banca pública
+@@@ ruta:ecp:7
+@s
+1.2.4. Garantizar la sostenibilidad de las políticas sociales y de salud
+@@@ ruta:ecp:8
+@s
+1.3. Tejido económico e industrial
+@@@ ruta:ecp:9
+@s
+1.3.1. Impulso a la industria y la reindustrialización en sectores estratégicos y emergentes
+@@@ ruta:ecp:10
+@s
+1.3.2. Democratización de los sectores estratégicos
+@@@ ruta:ecp:11
+@s
+1.3.3. Preservar y mejorar el modelo comercial propio de Cataluña
+@@@ ruta:ecp:12
+@s
+1.4. Fiscalidad
+@@@ ruta:ecp:13
+@s
+1.4.1. Luchar contra el fraude fiscal y la economía sumergida
+@@@ ruta:ecp:14
+@s
+1.4.2. Una fiscalidad más justa y solidaria
+@@@ ruta:ecp:15
+@s
+1.4.3. Impulsar una fiscalidad ambientalmente avanzada para el cambio de modelo productivo y de consumo
+@@@ ruta:ecp:16
+@s
+1.5. Economía social, solidaria y colaborativa
+@@@ ruta:ecp:17
+@s
+1.5.1. Fortalecer la economía social y solidaria para democratizar la economía
+@@@ ruta:ecp:18
+@s
+1.5.2. Promover la innovación y consolidar Cataluña como referente mundial de la economía colaborativa
+@@@ ruta:ecp:19
+@s
+1.5.3. Fomento de la economía digital y colaborativa
+@@@ ruta:ecp:20
+@s
+1.5.4. Derecho de acceso, uso y copia privada a los conocimientos y las culturas
+@@@ ruta:ecp:21
+@s
+1.5.5. Uso social y cooperativo del software libre de código abierto y de la gestión de datos abiertos
+@@@ ruta:ecp:22
+@s
+1.5.6. Acceso universal y la neutralidad de la red
+@@@ ruta:ecp:23
+@s
+1.5.7. Promover una política tecnológica libre y descentralizada
+@@@ ruta:ecp:24
+@s
+1.6. Derechos laborales, empleo y prestaciones
+@@@ ruta:ecp:25
+@s
+1.6.1. Impulsar un plan de creación de empleo e igualdad de oportunidades
+@@@ ruta:ecp:26
+@s
+1.6.2. Impulsar un Estatuto del Trabajo del siglo XXI para garantizar el derecho a un trabajo digno
+@@@ ruta:ecp:27
+@s
+1.6.3. Recuperar el carácter público de los servicios de empleo y garantizar igualdad en el acceso a los mismos
+@@@ ruta:ecp:28
+@s
+1.6.4. Garantizar unas relaciones laborales en igualdad y libres de discriminación
+@@@ ruta:ecp:29
+@s
+1.6.5. Garantizar los derechos laborales de la juventud: por un trabajo en igualdad de oportunidades
+@@@ ruta:ecp:30
+@s
+1.6.6. Trabajar en condiciones de igualdad y sin discriminación por razón de género
+@@@ ruta:ecp:31
+@s
+1.6.7. Proteger a las trabajadoras autónomas avanzando en derechos
+@@@ ruta:ecp:32
+@s
+1.6.8. Implantar un nuevo sistema de relaciones laborales más democráticas: participar en la organización del trabajo
+@@@ ruta:ecp:33
+@s
+1.6.9. Recuperar la capacidad adquisitiva de los salarios para reactivar la economía
+@@@ ruta:ecp:34
+@s
+1.6.10 Mejorar el sistema de formación profesional para garantizar la igualdad de oportunidades
+@@@ ruta:ecp:35
+@s
+1.6.11. Profundizar las reformas en el sistema de contratación laboral: empleo estable y con más derechos
+@@@ ruta:ecp:36
+@s
+1.6.12. Desarrollar una nueva regulación del despido más segura y garantista
+@@@ ruta:ecp:37
+@s
+1.6.13. Introducir un sistema de compra pública que potencie las conductas socialmente responsables en el empleo
+@@@ ruta:ecp:38
+@s
+1.6.14. Implantar una adecuada política de prevención de riesgos laborales, por un empleo seguro y con derechos
+@@@ ruta:ecp:39
+@s
+1.6.15. Reformar la ley de mutuas colaboradoras de la seguridad social
+@@@ ruta:ecp:40
+@s
+1.6.16. Potenciar la reindustrialización y la internacionalización: un nuevo modelo productivo para un empleo estable y de calidad
+@@@ ruta:ecp:41
+@s
+1.6.17. Garantizar pensiones dignas para todo el mundo
+@@@ ruta:ecp:42
+@s
+1.7. Políticas del tiempo y racionalización horaria
+@@@ ruta:ecp:43
+@s
+2. Ámbito laboral
+@@@ ruta:ecp:44
+@s
+3. Medidas a nivel transversal
+@@@ ruta:ecp:45
+@s
+02. Un país a favor de la planificación ecológica
+@@@ ruta:ecp:46
+@s
+2.1 Liderar la lucha contra la emergencia climática. Por una transición verde y justa
+@@@ ruta:ecp:47
+@s
+2.2. Energía
+@@@ ruta:ecp:48
+@s
+2.2.1. Acelerar la transición energética hacia un mundo 100 % renovable
+@@@ ruta:ecp:49
+@s
+2.2.2. Empoderar a los municipios en el sector de la energía
+@@@ ruta:ecp:50
+@s
+2.2.3. Impulsar el ahorro y la eficiencia energética
+@@@ ruta:ecp:51
+@s
+2.3. Aire
+@@@ ruta:ecp:52
+@s
+2.3.1. Garantizar un aire limpio y sano
+@@@ ruta:ecp:53
+@s
+2.3.2. Luchar contra la contaminación acústica
+@@@ ruta:ecp:54
+@s
+2.4. Agua
+@@@ ruta:ecp:55
+@s
+2.4.1. Por una gestión pública, democrática y no lucrativa del agua
+@@@ ruta:ecp:56
+@s
+2.4.2. Reconocer el agua como un derecho humano para impulsar una política pública fuerte al respecto
+@@@ ruta:ecp:57
+@s
+2.4.3. Luchar contra la sequía
+@@@ ruta:ecp:58
+@s
+2.4.4. Revisar las medidas del Ebro, y la inclusión de medidas similares en otras zonas y/o cuencas en regresión
+@@@ ruta:ecp:59
+@s
+2.5. Residuos
+@@@ ruta:ecp:60
+@s
+2.5.1. Impulsar la maximización de la recogida selectiva de la materia orgánica
+@@@ ruta:ecp:61
+@s
+2.5.2. Promover la prevención de residuos
+@@@ ruta:ecp:62
+@s
+2.5.3. Comprometerse con los objetivos de recogida selectiva que marca la UE
+@@@ ruta:ecp:63
+@s
+2.5.4. Medio rural, agricultura y pesca
+@@@ ruta:ecp:64
+@s
+2.5.5. Asegurar la sostenibilidad de las actividades y la calidad de la vida en el medio rural
+@@@ ruta:ecp:65
+@s
+2.5.6. Favorecer la soberanía alimentaria y la agricultura familiar
+@@@ ruta:ecp:66
+@s
+2.5.7. Promover la producción agropecuaria ecológica y competitiva
+@@@ ruta:ecp:67
+@s
+2.5.8. Potenciar la pesca sostenible y la actividad del sector pesquero
+@@@ ruta:ecp:68
+@s
+2.5.9. Movilidad e infraestructuras del transporte
+@@@ ruta:ecp:69
+@s
+2.5.10. Garantizar el acceso universal al transporte público
+@@@ ruta:ecp:70
+@s
+2.6. Ciudades y territorios cercanos, accesibles y con servicios públicos
+@@@ ruta:ecp:71
+@s
+Territorios de los 30 minutos
+@@@ ruta:ecp:72
+@s
+Ciudades de los 15 minutos
+@@@ ruta:ecp:73
+@s
+2.7. Priorizar el transporte ferroviario
+@@@ ruta:ecp:74
+@s
+2.8. Aplicar una fiscalidad ecológica del transporte
+@@@ ruta:ecp:75
+@s
+2.9. La gestión de los puertos y aeropuertos
+@@@ ruta:ecp:76
+@s
+2.10. Acelerar la ejecución del Corredor Ferroviario Mediterráneo
+@@@ ruta:ecp:77
+@s
+2.11. Repensar infraestructuras insostenibles
+@@@ ruta:ecp:78
+@s
+2.12. Territorio y urbanismo
+@@@ ruta:ecp:79
+@s
+2.13. Poner fin a las agresiones al territorio
+@@@ ruta:ecp:80
+@s
+2.14 Convertir las plusvalías generadas por la acción pública en un bien común
+@@@ ruta:ecp:81
+@s
+2.15 Rehabilitación residencial y renovación urbana
+@@@ ruta:ecp:82
+@s
+2.16. Reforma de la ley de costas
+@@@ ruta:ecp:83
+@s
+2.17. Biodiversidad
+@@@ ruta:ecp:84
+@s
+2.17.1. Ampliar la red de espacios naturales del conjunto del Estado
+@@@ ruta:ecp:85
+@s
+2.18. Defensa de los animales
+@@@ ruta:ecp:86
+@s
+2.18.1 La Agenda de un Gobierno que vela por los derechos de los animales
+@@@ ruta:ecp:87
+@s
+2.18.2. Por una convivencia ecológicamente ética y por la tenencia responsable
+@@@ ruta:ecp:88
+@s
+03. A favor de ampliar derechos
+@@@ ruta:ecp:89
+@s
+3.1. Derechos y servicios sociales
+@@@ ruta:ecp:90
+@s
+3.1.1. Ingresos suficientes para vivir
+@@@ ruta:ecp:91
+@s
+3.1.2. Acabar con los cortes de suministros básicos y eliminar la pobreza energética
+@@@ ruta:ecp:92
+@s
+3.1.3. Garantizar el derecho al acceso a unos servicios sociales públicos y de calidad
+@@@ ruta:ecp:93
+@s
+3.1.4. Del rescate ciudadano a las personas en situación de dependencia a la formulación de una nueva Ley de los Cuidados
+@@@ ruta:ecp:94
+@s
+3.1.5. Garantizar el derecho a ser niño, erradicar la pobreza infantil
+@@@ ruta:ecp:95
+@s
+3.1.6. Garantizar una vivienda estable a las personas sin hogar
+@@@ ruta:ecp:96
+@s
+3.1.7. Tercer Sector: defender el asociacionismo de acción social y de proximidad
+@@@ ruta:ecp:97
+@s
+3.2. Salud
+@@@ ruta:ecp:98
+@s
+3.2.1. Considerar la salud como un derecho fundamental. Un Sistema Nacional de Salud (SNS) integral y con servicios de titularidad pública y respetando las competencias autonómicas
+@@@ ruta:ecp:99
+@s
+3.2.2. Asegurar unos servicios de salud orientados a la salud de la comunidad: prevención, promoción y asistencia sanitaria
+@@@ ruta:ecp:100
+@s
+3.2.3. Mejorar la calidad, la eficiencia, la equidad y la evaluación del SNS
+@@@ ruta:ecp:101
+@s
+3.2.4. Garantizar la independencia del sistema sanitario con relación a la industria farmacéutica y biotecnológica. Política pública de medicamentos e investigación. Atención especial a determinantes de salud
+@@@ ruta:ecp:102
+@s
+3.2.5. Derechos y libertades individuales en el ámbito sanitario con perspectiva de comunidad saludable
+@@@ ruta:ecp:103
+@s
+3.2.6. Garantizar los derechos y dar respuesta a las necesidades y variabilidad en salud de la ciudadanía con su participación y codecisión
+@@@ ruta:ecp:104
+@s
+3.3. Vivienda
+@@@ ruta:ecp:105
+@s
+3.3.1. Detener todos los desahucios por motivos económicos que puedan conducir a la falta de vivienda
+@@@ ruta:ecp:106
+@s
+3.3.2. Crear un fondo de vivienda social
+@@@ ruta:ecp:107
+@s
+3.3.3. Declarar el derecho a la vivienda como derecho subjetivo exigible ante la Administración
+@@@ ruta:ecp:108
+@s
+3.3.4. Priorizar el alquiler en las promociones públicas de vivienda
+@@@ ruta:ecp:109
+@s
+3.3.5. Regular y limitar los precios de la vivienda y del suelo
+@@@ ruta:ecp:110
+@s
+3.3.6 Establecer un procedimiento de segunda oportunidad que permita liquidar la deuda hipotecaria y, si hace falta, hacer la reducción ordenada de todas las deudas que afectan a las personas y familias
+@@@ ruta:ecp:111
+@s
+3.3.7 Contrarrestar las condiciones ventajosas de los fondos de inversión respecto a las personas afectadas en la compra de préstamos hipotecarios
+@@@ ruta:ecp:112
+@s
+3.3.8 Aprobar una nueva ley de arrendamientos urbanos y medidas fiscales que protejan a las personas arrendatarias y fomenten la estabilidad en la vivienda de alquiler
+@@@ ruta:ecp:113
+@s
+3.4. Educación
+@@@ ruta:ecp:114
+@s
+3.4.1. Fortalecer un sistema de educación pública y de calidad para todos y todas
+@@@ ruta:ecp:115
+@s
+3.4.2. Fomentar una educación pública inspirada en valores de interculturalidad, laicidad, inclusión, diversidad, respeto, civismo, cooperación, solidaridad y feminismo
+@@@ ruta:ecp:116
+@s
+3.4.3. Garantizar el ejercicio efectivo del derecho a la educación mediante la introducción de medidas de compensación económica que eliminen la desigualdad de partida
+@@@ ruta:ecp:117
+@s
+3.4.4. Garantizar el derecho fundamental de acceso a la educación y de participación en una educación de calidad para todas las personas a través de diversas acciones
+@@@ ruta:ecp:118
+@s
+3.4.5. Recuperar los criterios pedagógicos para llevar a cabo esta planificación, la cual no debe estar sustentada por criterios económicos
+@@@ ruta:ecp:119
+@s
+3.4.6. Fomentar la formación a lo largo de la vida, mejorando los niveles educativos obligatorios, postobligatorios e infantiles, así como impulsando la creación de centros para personas adultas
+@@@ ruta:ecp:120
+@s
+3.4.7. Promover un sistema educativo que eduque en la ciudadanía y la construcción de una sociedad democrática y participativa
+@@@ ruta:ecp:121
+@s
+3.4.8. Dignificar y promover la formación profesional como una opción educativa postobligatoria de calidad y al servicio de las necesidades de la ciudadanía
+@@@ ruta:ecp:122
+@s
+3.4.9. Un sistema educativo en mejora permanente
+@@@ ruta:ecp:123
+@s
+3.4.10. Impulsar las metodologías activas y participativas
+@@@ ruta:ecp:124
+@s
+3.5. Universidad
+@@@ ruta:ecp:125
+@s
+3.5.1. Incrementar la inversión pública en educación superior, cumpliendo con lo fijado en la ley de destinar el 1 % del PIB y aumentar progresivamente hasta el 2 % del PIB para equipararnos con la media europea en un periodo de 10 años.
+@@@ ruta:ecp:126
+@s
+3.5.2. Garantizar el acceso universal a la educación universitaria con independencia de la situación socioeconómica y otras vulnerabilidades
+@@@ ruta:ecp:127
+@s
+3.5.3. Universidades públicas para todo el mundo
+@@@ ruta:ecp:128
+@s
+3.5.4. Eliminar la precarización del estudiantado y de las universidades y centros de investigación, mejorando las trayectorias personales, desde la docencia hasta la investigación o la transferencia
+@@@ ruta:ecp:129
+@s
+3.5.5. Avanzar en su internacionalización y en los intercambios con sus territorios, minimizando el impacto de la desigualdad
+@@@ ruta:ecp:130
+@s
+3.5.6. Reformular los criterios de evaluación de la carrera investigadora
+@@@ ruta:ecp:131
+@s
+3.5.7. Consolidar un plan de movilidad a lo largo de la carrera investigadora
+@@@ ruta:ecp:132
+@s
+3.5.8. Desarrollar un “Plan estratégico de apoyo y fomento a la investigación y la transferencia de conocimiento”
+@@@ ruta:ecp:133
+@s
+3.5.9. Diseñar políticas científicas más transparentes y socialmente comprometidas
+@@@ ruta:ecp:134
+@s
+3.5.10. Aumentar la inversión pública en I+D+i en ciencia e innovación
+@@@ ruta:ecp:135
+@s
+3.6. El deporte como derecho de la ciudadanía que participa del bienestar, la calidad de la vida y la salud
+@@@ ruta:ecp:136
+@s
+3.7. Cultura
+@@@ ruta:ecp:137
+@s
+3.7.1. Pacto por la Cultura
+@@@ ruta:ecp:138
+@s
+3.7.1.1. Impulso de reformas legislativas y programas
+@@@ ruta:ecp:139
+@s
+3.7.2. Cultura y Tecnología
+@@@ ruta:ecp:140
+@s
+3.7.3. Impulsar un nuevo modelo de gobernanza de la cultura
+@@@ ruta:ecp:141
+@s
+3.7.4. Impulsar la igualdad de género en el ámbito cultural
+@@@ ruta:ecp:142
+@s
+3.7.5. Educación, cultura y sostenibilidad
+@@@ ruta:ecp:143
+@s
+3.7.5.1. Educación y Cultura
+@@@ ruta:ecp:144
+@s
+3.7.5.2. Cultura y sostenibilidad
+@@@ ruta:ecp:145
+@s
+3.7.6. Cultura y Medios de Comunicación
+@@@ ruta:ecp:146
+@s
+3.7.7. Pluriculturalidad del Estado español y competencias
+@@@ ruta:ecp:147
+@s
+3.8. Lengua catalana y plurilingüismo del Estado
+@@@ ruta:ecp:148
+@s
+04. Un país a favor de la igualdad
+@@@ ruta:ecp:149
+@s
+4.1. Un feminismo para todo el mundo
+@@@ ruta:ecp:150
+@s
+4.2. Gobernanza con perspectiva de género
+@@@ ruta:ecp:151
+@s
+4.2.1. Promover los derechos económicos de las mujeres y combatir la feminización de la pobreza
+@@@ ruta:ecp:152
+@s
+4.2.2. Reorganizar los tiempos de cuidados y de trabajo asalariado para alcanzar la justicia de género y situar la sostenibilidad de la vida en el centro
+@@@ ruta:ecp:153
+@s
+4.2.3. Garantizar el derecho al propio cuerpo, a la salud sexual y reproductiva, y el derecho a la salud integral de las personas trans y de las personas que viven con VIH/SIDA
+@@@ ruta:ecp:154
+@s
+4.2.4. Lucha contra las violencias hacia las mujeres
+@@@ ruta:ecp:155
+@s
+4.2.5. Promover la diversidad afectiva, sexual y de género
+@@@ ruta:ecp:156
+@s
+4.2.6. Luchar contra la trata de seres humanos con finalidad de prostitución forzada
+@@@ ruta:ecp:157
+@s
+4.3. Juventud
+@@@ ruta:ecp:158
+@s
+4.3.1. Hacer frente al problema del exilio económico y garantizar la movilidad europea de los y las jóvenes
+@@@ ruta:ecp:159
+@s
+4.3.2. Combatir el paro y la precariedad juvenil
+@@@ ruta:ecp:160
+@s
+4.3.3. Emancipación juvenil y proyectos de vida para los jóvenes
+@@@ ruta:ecp:161
+@s
+4.3.3.1. Vivienda
+@@@ ruta:ecp:162
+@s
+4.3.3.2. Educación
+@@@ ruta:ecp:163
+@s
+4.3.3.3. Salud
+@@@ ruta:ecp:164
+@s
+4.3.3.4. Cultura
+@@@ ruta:ecp:165
+@s
+4.3.3.5. Igualdad
+@@@ ruta:ecp:166
+@s
+4.3.3.6. LGTBI+
+@@@ ruta:ecp:167
+@s
+4.3.4. Fomentar la participación social y política de la juventud
+@@@ ruta:ecp:168
+@s
+4.3.4.1. Participación y democracia
+@@@ ruta:ecp:169
+@s
+4.4. Personas mayores
+@@@ ruta:ecp:170
+@s
+4.4.1. Garantizar un envejecimiento activo, con suficiencia económica y de pleno derecho
+@@@ ruta:ecp:171
+@s
+4.4.1.1. Potenciar el envejecimiento activo
+@@@ ruta:ecp:172
+@s
+4.5. Migraciones y ciudadanía
+@@@ ruta:ecp:173
+@s
+4.5.1. Garantizar el derecho de acceso a la sanidad universal
+@@@ ruta:ecp:174
+@s
+4.5.2. Garantizar el derecho a voto de las personas residentes en el extranjero
+@@@ ruta:ecp:175
+@s
+4.5.3. Garantizar el derecho a voto de la población inmigrante
+@@@ ruta:ecp:176
+@s
+4.5.4. Luchar contra la trata de personas
+@@@ ruta:ecp:177
+@s
+4.5.5. Derogar la ley de extranjería y facilitar el proceso de obtención de la nacionalidad
+@@@ ruta:ecp:178
+@s
+4.5.6. Personas refugiadas y derecho de asilo: garantizar los derechos de las personas en los corredores humanitarios
+@@@ ruta:ecp:179
+@s
+4.5.7. Impulsar una Ley Integral contra el racismo y la xenofobia
+@@@ ruta:ecp:180
+@s
+4.6. Diversidad funcional
+@@@ ruta:ecp:181
+@s
+4.6.1. Facilitar la participación política de las personas con diversidad funcional
+@@@ ruta:ecp:182
+@s
+4.6.2. Ley de inclusión laboral de personas con diversidad funcional
+@@@ ruta:ecp:183
+@s
+4.6.3. Acceso a la jubilación
+@@@ ruta:ecp:184
+@s
+4.6.4. Luchar contra la exclusión y la estigmatización de las personas con diversidad funcional
+@@@ ruta:ecp:185
+@s
+4.6.5. Vida independiente y acceso a la vivienda
+@@@ ruta:ecp:186
+@s
+4.6.6. Universalización de atenciones a la diversidad funcional
+@@@ ruta:ecp:187
+@s
+05. A favor de un país plural y democrático
+@@@ ruta:ecp:188
+@s
+5.1. 23J: Una propuesta a favor de Cataluña
+@@@ ruta:ecp:189
+@s
+5.1.1. Un nuevo pacto territorial entre Cataluña y España alcanzado a través del diálogo, la negociación y el acuerdo
+@@@ ruta:ecp:190
+@s
+5.1.2. Hay que dar continuidad a la desjudicialización de la política que han abierto los indultos y la derogación del delito de sedición
+@@@ ruta:ecp:191
+@s
+5.1.3. El Reconocimiento de la España Plurinacional
+@@@ ruta:ecp:192
+@s
+5.1.4. La mejora del autogobierno, el blindaje y el crecimiento del marco competencial
+@@@ ruta:ecp:193
+@s
+5.1.5. Un nuevo sistema de financiación, justo y solidario, con la Agencia Tributaria de Cataluña como motor de una verdadera hacienda catalana
+@@@ ruta:ecp:194
+@s
+5.1.6. Es necesario que el acuerdo surgido de la negociación entre Cataluña y el Estado sea votado por la ciudadanía de Cataluña
+@@@ ruta:ecp:195
+@s
+5.2. Radicalidad democrática
+@@@ ruta:ecp:196
+@s
+5.2.1. Transparencia y lucha contra la corrupción
+@@@ ruta:ecp:197
+@s
+5.2.2. Aprobar un código ético de los diputados, diputadas, senadores y senadoras
+@@@ ruta:ecp:198
+@s
+5.2.3. Participación y democracia directa
+@@@ ruta:ecp:199
+@s
+5.2.3.1. Fomentar la participación ciudadana y el gobierno abierto
+@@@ ruta:ecp:200
+@s
+5.2.3.2. Impulsar los presupuestos participativos
+@@@ ruta:ecp:201
+@s
+5.2.3.3. Promover la coproducción de políticas públicas
+@@@ ruta:ecp:202
+@s
+5.2.3.4. Reformar los requisitos legales para facilitar el impulso de la Iniciativa Legislativa Popular (ILP) y habilitar otros mecanismos similares
+@@@ ruta:ecp:203
+@s
+5.2.4. Innovación institucional
+@@@ ruta:ecp:204
+@s
+5.2.4.1. Reformar la ley electoral estatal para mejorar la proporcionalidad, la representatividad y la participación
+@@@ ruta:ecp:205
+@s
+5.2.4.2. Ampliar el derecho de voto a todas las personas mayores de 16 años y que viven en España desde hace más de 3 años
+@@@ ruta:ecp:206
+@s
+5.2.4.3. Implementar el voto electrónico para elecciones, referéndums y procesos participativos
+@@@ ruta:ecp:207
+@s
+5.2.4.4. Democratizar el Congreso y el Senado con medidas innovadoras
+@@@ ruta:ecp:208
+@s
+5.2.4.5. Promover medidas de innovación y transversalidad en las administraciones públicas
+@@@ ruta:ecp:209
+@s
+5.2.4.6. Promover medidas para unas instituciones con equidad de género
+@@@ ruta:ecp:210
+@s
+5.2.5. Empoderamiento
+@@@ ruta:ecp:211
+@s
+5.2.5.1. Poner en valor y dar apoyo a las experiencias transformadoras de innovación Social
+@@@ ruta:ecp:212
+@s
+5.2.5.2. Escuchar las reivindicaciones de los movimientos sociales respetando su autonomía
+@@@ ruta:ecp:213
+@s
+5.2.5.3. Promover el asociacionismo
+@@@ ruta:ecp:214
+@s
+5.2.5.4. Promover el desarrollo de las competencias para la participación en la ciudadanía
+@@@ ruta:ecp:215
+@s
+5.2.6. Compromisos extrainstitucionales
+@@@ ruta:ecp:216
+@s
+5.2.6.1. Promover el diálogo constante con la sociedad civil y garantizar un comportamiento ético de nuestros y nuestras representantes
+@@@ ruta:ecp:217
+@s
+5.2.6.2. Luchar por la democracia a nivel global
+@@@ ruta:ecp:218
+@s
+5.3. Seguridad
+@@@ ruta:ecp:219
+@s
+5.3.1. Derogar los aspectos más lesivos de la “ley mordaza”
+@@@ ruta:ecp:220
+@s
+5.3.2. Avanzar en la democratización de los cuerpos policiales
+@@@ ruta:ecp:221
+@s
+5.3.3. Crear cuerpos especiales de prevención, mediación y resolución de conflictos
+@@@ ruta:ecp:222
+@s
+5.3.4. Definir un nuevo modelo policial
+@@@ ruta:ecp:223
+@s
+5.3.5. Luchar contra los delitos de odio y discriminación
+@@@ ruta:ecp:224
+@s
+5.3.6. Mejorar y dotar de recursos los servicios de emergencias y de protección civil
+@@@ ruta:ecp:225
+@s
+5.3.7. Desarrollar el Reglamento de Seguridad Privada
+@@@ ruta:ecp:226
+@s
+5.4. Justicia
+@@@ ruta:ecp:227
+@s
+5.4.1. Mejorar la organización y el funcionamiento de la Administración de Justicia
+@@@ ruta:ecp:228
+@s
+5.4.2. Modificar el Código Penal e instaurar una política criminal progresista
+@@@ ruta:ecp:229
+@s
+5.4.3. Exigir la inmediata implantación del protocolo de las Naciones Unidas para la prevención de la tortura y los malos tratos
+@@@ ruta:ecp:230
+@s
+5.4.4. Impedir la detención en régimen de aislamiento
+@@@ ruta:ecp:231
+@s
+5.4.5. Restablecer la jurisdicción universal y favorecer la justicia penal internacional sin limitaciones
+@@@ ruta:ecp:232
+@s
+5.4.6. Impulsar la justicia de proximidad
+@@@ ruta:ecp:233
+@s
+5.4.7. Regular íntegramente el cannabis y el modelo de asociaciones cannábicas basadas en el autoconsumo y sin ánimo de lucro
+@@@ ruta:ecp:234
+@s
+5.4.8. Despolitizar la justicia
+@@@ ruta:ecp:235
+@s
+5.4.9. Garantizar el buen funcionamiento del turno de oficio y la justicia gratuita
+@@@ ruta:ecp:236
+@s
+5.4.10. Eliminar los Tribunales de Justicia Militar
+@@@ ruta:ecp:237
+@s
+5.4.11. Supresión de la Audiencia Nacional
+@@@ ruta:ecp:238
+@s
+5.4.12. Ley sobre bebés robados
+@@@ ruta:ecp:239
+@s
+5.4.13. Ley sobre el derecho a la defensa
+@@@ ruta:ecp:240
+@s
+5.4.14. Revisión y elaboración de una nueva ley de indulto
+@@@ ruta:ecp:241
+@s
+5.5. Derecho a la información
+@@@ ruta:ecp:242
+@s
+5.5.1. Garantizar el derecho a una información plural y de calidad
+@@@ ruta:ecp:243
+@s
+5.5.2. Desgubernamentalizar RTVE y hacer que sea un servicio público efectivo
+@@@ ruta:ecp:244
+@s
+5.5.3 Impulsar una ley que regule los derechos laborales de los y las profesionales de la información
+@@@ ruta:ecp:245
+@s
+5.5.4. Fomentar y proteger el tercer sector de la comunicación
+@@@ ruta:ecp:246
+@s
+5.5.5. Hacer accesible la información pública a los colectivos minoritarios o con dificultades de comprensión
+@@@ ruta:ecp:247
+@s
+5.6. Laicidad
+@@@ ruta:ecp:248
+@s
+5.6.1. Garantizar y hacer visible la laicidad del Estado
+@@@ ruta:ecp:249
+@s
+5.6.2. Eliminar los beneficios fiscales de las confesiones religiosas
+@@@ ruta:ecp:250
+@s
+5.6.3. Establecer la laicidad en la educación
+@@@ ruta:ecp:251
+@s
+5.6.4. Prevenir la intolerancia religiosa
+@@@ ruta:ecp:252
+@s
+5.7. Memoria democrática
+@@@ ruta:ecp:253
+@s
+5.8 Gobiernos locales y organización territorial
+@@@ ruta:ecp:254
+@s
+5.8.1. Defensa del municipalismo y la autonomía local. Nueva ley de gobiernos locales y financiación local
+@@@ ruta:ecp:255
+@s
+5.8.2. Una nueva financiación para el mundo local
+@@@ ruta:ecp:256
+@s
+5.8.3. Desarrollar una organización territorial propia para Cataluña: las veguerías
+@@@ ruta:ecp:257
+@s
+5.9. Construir una Unión Europea garante de los derechos sociales, de una transición ecológica justa y que tenga un papel propio en el mundo
+@@@ ruta:ecp:258
+@s
+5.10 Una política exterior por un mundo más justo, descarbonizado, solidario y respetuoso con los derechos humanos
+@@@ titulo:compromis
+@s
+Programa electoral 23J: 12 propuestas ×12 ministerios
+@@@ ruta:compromis:1
+@s
+01. Ministerio de Educación Pública, Formación de Calidad, Innovación y Ciencia
+@@@ ruta:compromis:2
+@s
+02. Ministerio de Vivienda Digna y Movilidad Sostenible
+@@@ ruta:compromis:3
+@s
+03. Ministerio de Industria Cultural y Sociedad de la Información
+@@@ ruta:compromis:4
+@s
+04. Ministerio de Administraciones Cercanas y Transparentes y de Descentralización del Estado
+@@@ ruta:compromis:5
+@s
+05. Ministerio de Políticas Inclusivas y Pacto Intergeneracional
+@@@ ruta:compromis:6
+@s
+06. Ministerio de Economía para las Personas, Empleo de Calidad y Seguridad Social
+@@@ ruta:compromis:7
+@s
+07. Ministerio de Sanidad Universal, Salud y Deportes
+@@@ ruta:compromis:8
+@s
+08. Ministerio de Transición Ecológica Justa y Modelo Energético
+@@@ ruta:compromis:9
+@s
+09. Ministerio de Justicia Fiscal, Hacienda y Financiación Justa
+@@@ ruta:compromis:10
+@s
+10. Ministerio de Justicia, Valores Democráticos y Protección Ciudadana
+@@@ ruta:compromis:11
+@s
+11. Ministerio de Igualdad y Derechos LGTBI
+@@@ ruta:compromis:12
+@s
+12. Ministerio de Unión Europea, Relaciones Exteriores y Derecho a Migrar
+@@@ titulo:eif
+@s
+Programa electoral
+@@@ ruta:eif:1
+@s
+Primera parte: desarrollar la igualdad de oportunidades
+@@@ ruta:eif:2
+@s
+1- Un trabajo de calidad
+@@@ ruta:eif:3
+@s
+2. Educación y sanidad.
+@@@ ruta:eif:4
+@s
+3. Garantizar los derechos sociales
+@@@ ruta:eif:5
+@s
+4. Vivienda.
+@@@ ruta:eif:6
+@s
+5. Cultura.
+@@@ ruta:eif:7
+@s
+6. Juventud
+@@@ ruta:eif:8
+@s
+7. Personas mayores
+@@@ ruta:eif:9
+@s
+8. Lucha contra la violencia machista
+@@@ ruta:eif:10
+@s
+9. Política migratoria
+@@@ ruta:eif:11
+@s
+10. Tecnologías de la información y medios de comunicación.
+@@@ ruta:eif:12
+@s
+Segunda parte: por un modelo económico progresista
+@@@ ruta:eif:13
+@s
+11. Un turismo de calidad
+@@@ ruta:eif:14
+@s
+12. Defensa del medio ambiente
+@@@ ruta:eif:15
+@s
+13. Agricultura y economía
+@@@ ruta:eif:16
+@s
+Tercera parte: medidas de seguridad ciudadana y justicia
+@@@ ruta:eif:17
+@s
+14. Justicia
+@@@ ruta:eif:18
+@s
+15. Seguridad ciudadana
+@@@ ruta:eif:19
+@s
+16. Servicios del Estado
+@@@ ruta:eif:20
+@s
+Cuarta parte: medidas de autogobierno y reformas institucionales
+@@@ ruta:eif:21
+@s
+17. Compensaciones de la insularidad
+@@@ ruta:eif:22
+@s
+18. Autogobierno
+@@@ ruta:eif:23
+@s
+19. Reconocimiento de la realidad plurilingüe del Estado
+@@@ ruta:eif:24
+@s
+20. Reformas institucionales
+@@@ ruta:eif:25
+@s
+Quinta parte: profundización democrática
+@@@ ruta:eif:26
+@s
+21. La actividad política.
+@@@ ruta:eif:27
+@s
+22. Europa y el mundo
+@@@ titulo:mes
+@s
+Un programa para vivir mejor
+@@@ ruta:mes:1
+@s
+Islas sostenibles
+@@@ ruta:mes:2
+@s
+1. Financiación e inversiones
+@@@ ruta:mes:3
+@s
+2. Diversificación económica
+@@@ ruta:mes:4
+@s
+3. Medio ambiente y territorio
+@@@ ruta:mes:5
+@s
+4. Agricultura, ganadería y pesca
+@@@ ruta:mes:6
+@s
+5. Energía
+@@@ ruta:mes:7
+@s
+6. Movilidad
+@@@ ruta:mes:8
+@s
+Islas sociales
+@@@ ruta:mes:9
+@s
+Islas democráticas y soberanas
+@@@ ruta:mes:10
+@s
+1. Autogobierno y lengua
+@@@ ruta:mes:11
+@s
+2. Memoria democrática

@@ -1,0 +1,444 @@
+{
+  "eleccion": "generales-2023-07",
+  "documentos": [
+    {
+      "id": "BOE-A-2023-15066",
+      "titulo": "Candidaturas proclamadas para la elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.",
+      "url": "https://www.boe.es/boe/dias/2023/06/27/pdfs/BOE-A-2023-15066.pdf",
+      "fecha_consulta": "2026-12-22",
+      "que_es": "Anuncio de las Juntas Electorales Provinciales con las candidaturas proclamadas (BOE núm. 152, de 27-06-2023, 256 págs.)."
+    },
+    {
+      "id": "BOE-A-2023-15548",
+      "titulo": "Corrección de errores de las candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15548",
+      "fecha_consulta": "2026-12-22",
+      "que_es": "Primera corrección de errores (BOE núm. 158, de 04-07-2023). Cambia las siglas de SUMAR MÉS en el Congreso por Baleares y el formato de las siglas del PSE-EE (PSOE) en Bizkaia, además de nombres de candidatos."
+    },
+    {
+      "id": "BOE-A-2023-15828",
+      "titulo": "Corrección de errores de las candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-15828",
+      "fecha_consulta": "2026-12-22",
+      "que_es": "Segunda corrección de errores (BOE núm. 161, de 07-07-2023). Proclama en Teruel la candidatura de PACMA al Congreso y al Senado, que antes figuraba como no proclamada. No afecta a ninguna candidatura con escaño. No estaba en elecciones.json."
+    },
+    {
+      "id": "BOE-A-2023-18907",
+      "titulo": "Resolución de 30 de agosto de 2023, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado convocadas por Real Decreto 400/2023, de 29 de mayo, y celebradas el 23 de julio de 2023, conforme a las actas de escrutinio general y de proclamación de electos...",
+      "url": "https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf",
+      "fecha_consulta": "2026-12-22",
+      "que_es": "Resultados oficiales de la JEC (BOE núm. 209, de 01-09-2023). El cuadro II (Total estatal: 350 escaños) agrega por formación. El conteo por candidatura sale de la «Relación de Diputados proclamados electos» (p. 122226 y ss.) y de la «Relación de Senadores proclamados electos» (p. 122238 y ss.), cruzadas con el BOE-A-2023-15066 por circunscripción."
+    },
+    {
+      "id": "BOE-A-2023-19537",
+      "titulo": "Resolución de 14 de septiembre de 2023, de la Presidencia de la Junta Electoral Central, por la que se corrigen de errores en la de 30 de agosto de 2023...",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-19537",
+      "fecha_consulta": "2026-12-22",
+      "que_es": "Corrección de la resolución de resultados. Solo corrige los votos de un candidato al Senado no electo por Madrid; no cambia escaños."
+    }
+  ],
+  "totales": {
+    "congreso": 350,
+    "senado": 208,
+    "parlamento_europeo": null,
+    "nota": "Congreso: «Total estatal. | 350» en el cuadro II del BOE-A-2023-18907, y 350 diputados en la relación de electos. Senado: 208 senadores elegidos en las urnas en la relación de senadores proclamados electos; los de designación autonómica no están en este documento. Las 31 candidaturas de abajo suman 350 y 208."
+  },
+  "candidaturas": [
+    {
+      "nombre_boe": "PARTIDO POPULAR",
+      "siglas_boe": "PP",
+      "escanos": {
+        "congreso": 131,
+        "senado": 120,
+        "parlamento_europeo": null
+      },
+      "id_repo": "pp",
+      "nota": "Fuera de Cataluña. El repo suma aquí también las dos denominaciones catalanas (137/120)."
+    },
+    {
+      "nombre_boe": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "siglas_boe": "PSOE",
+      "escanos": {
+        "congreso": 85,
+        "senado": 48,
+        "parlamento_europeo": null
+      },
+      "id_repo": "psoe"
+    },
+    {
+      "nombre_boe": "VOX",
+      "siglas_boe": "VOX",
+      "escanos": {
+        "congreso": 33,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "vox"
+    },
+    {
+      "nombre_boe": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+      "siglas_boe": "PSC",
+      "escanos": {
+        "congreso": 19,
+        "senado": 12,
+        "parlamento_europeo": null
+      },
+      "id_repo": "psc"
+    },
+    {
+      "nombre_boe": "SUMAR",
+      "siglas_boe": "SUMAR",
+      "escanos": {
+        "congreso": 10,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar"
+    },
+    {
+      "nombre_boe": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+      "siglas_boe": "PSdeG-PSOE",
+      "escanos": {
+        "congreso": 7,
+        "senado": 4,
+        "parlamento_europeo": null
+      },
+      "id_repo": "psdeg-psoe"
+    },
+    {
+      "nombre_boe": "SUMAR-EN COMÚ PODEM",
+      "siglas_boe": "SUMAR-ECP",
+      "escanos": {
+        "congreso": 7,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-ecp"
+    },
+    {
+      "nombre_boe": "ESQUERRA REPUBLICANA DE CATALUNYA",
+      "siglas_boe": "ERC",
+      "escanos": {
+        "congreso": 7,
+        "senado": null,
+        "parlamento_europeo": null
+      },
+      "id_repo": "erc",
+      "nota": "Solo se presentó al Congreso (Barcelona, Girona, Lleida, Tarragona); al Senado fue la coalición ERC-Esquerres per la Independència."
+    },
+    {
+      "nombre_boe": "EUSKAL HERRIA BILDU",
+      "siglas_boe": "EH Bildu",
+      "escanos": {
+        "congreso": 6,
+        "senado": null,
+        "parlamento_europeo": null
+      },
+      "id_repo": "eh-bildu",
+      "nota": "Solo se presentó al Congreso (Álava, Bizkaia, Gipuzkoa, Navarra); al Senado fue EH Bildu-Independentzia Ezkerretik."
+    },
+    {
+      "nombre_boe": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+      "siglas_boe": "PSE-EE (PSOE)",
+      "escanos": {
+        "congreso": 5,
+        "senado": 4,
+        "parlamento_europeo": null
+      },
+      "id_repo": "pse-ee-psoe",
+      "nota": "Las siglas aparecen entre paréntesis, corchetes o sin ellos según la junta; la corrección BOE-A-2023-15548 fija en Bizkaia «PSE-EE (PSOE)»."
+    },
+    {
+      "nombre_boe": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+      "siglas_boe": "EAJ-PNV",
+      "escanos": {
+        "congreso": 5,
+        "senado": 4,
+        "parlamento_europeo": null
+      },
+      "id_repo": "eaj-pnv"
+    },
+    {
+      "nombre_boe": "SUMAR ANDALUCÍA",
+      "siglas_boe": "SUMAR",
+      "escanos": {
+        "congreso": 5,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-andalucia"
+    },
+    {
+      "nombre_boe": "PARTIDO POPULAR/PARTIT POPULAR",
+      "siglas_boe": "PP",
+      "escanos": {
+        "congreso": 5,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "pp",
+      "nota": "Denominación del PP en Barcelona y Lleida (5 diputados por Barcelona)."
+    },
+    {
+      "nombre_boe": "COMPROMÍS-SUMAR: SUMEM PER GUANYAR",
+      "siglas_boe": "SUMAR-COMPROMÍS",
+      "escanos": {
+        "congreso": 4,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "compromis-sumar",
+      "nota": "En Alicante aparece como «COMPROMÍS - SUMAR: SUMEM PER GUANYAR (SUMAR - COMPROMÍS)»."
+    },
+    {
+      "nombre_boe": "JUNTS PER CATALUNYA-JUNTS",
+      "siglas_boe": "JxCAT-JUNTS",
+      "escanos": {
+        "congreso": 4,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "junts",
+      "nota": "Girona, Lleida y Tarragona (en Girona las siglas se imprimen «J x CAT-JUNTS»). 4 diputados (Girona 2, Lleida 1, Tarragona 1) y 1 senador (Girona)."
+    },
+    {
+      "nombre_boe": "JUNTS",
+      "siglas_boe": "JUNTS",
+      "escanos": {
+        "congreso": 3,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "junts",
+      "nota": "Denominación de la candidatura de Junts en Barcelona (Congreso y Senado). 3 diputados por Barcelona. La JEC la lista como «JUNTS PER CATALUNYA-JUNTS» en la relación de electos y como «Junts (JUNTS)» en el cuadro II."
+    },
+    {
+      "nombre_boe": "PARTIDO SOCIALISTA DE ISLAS BALEARES-PSOE",
+      "siglas_boe": "PSIB-PSOE",
+      "escanos": {
+        "congreso": 3,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "psib-psoe"
+    },
+    {
+      "nombre_boe": "EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK",
+      "siglas_boe": "EH BILDU-INDEPENDENTZIA EZKERRETIK",
+      "escanos": {
+        "congreso": null,
+        "senado": 4,
+        "parlamento_europeo": null
+      },
+      "id_repo": "izquierdas-independencia",
+      "nota": "Solo Senado (Álava, Bizkaia, Gipuzkoa, Navarra). 4 senadores: Álava 1, Gipuzkoa 3. El repo la junta con la de ERC bajo «Izquierdas por la Independencia», nombre que no está en el BOE."
+    },
+    {
+      "nombre_boe": "ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA",
+      "siglas_boe": "ERC-ESQUERRES PER LA INDEPENDÈNCIA",
+      "escanos": {
+        "congreso": null,
+        "senado": 3,
+        "parlamento_europeo": null
+      },
+      "id_repo": "izquierdas-independencia",
+      "nota": "Solo Senado (Barcelona, Girona, Lleida, Tarragona). En Barcelona el BOE la escribe «ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDÈNCIA», sin siglas. 3 senadores: Barcelona, Lleida y Tarragona."
+    },
+    {
+      "nombre_boe": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
+      "siglas_boe": "PSN-PSOE",
+      "escanos": {
+        "congreso": 2,
+        "senado": 3,
+        "parlamento_europeo": null
+      },
+      "id_repo": "psn-psoe"
+    },
+    {
+      "nombre_boe": "SUMAR GALICIA",
+      "siglas_boe": "SUMAR",
+      "escanos": {
+        "congreso": 2,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-galicia"
+    },
+    {
+      "nombre_boe": "UNIÓN DEL PUEBLO NAVARRO",
+      "siglas_boe": "UPN",
+      "escanos": {
+        "congreso": 1,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "upn"
+    },
+    {
+      "nombre_boe": "SUMAR MÉS",
+      "siglas_boe": "MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-mes",
+      "nota": "Siglas del Congreso tras la corrección BOE-A-2023-15548 (antes «MÉS PER MALLORCA-SUMAR»). Al Senado, con el mismo nombre, fue con siglas «MÉS PER MALLORCA-SUMAR» (Mallorca) y «MÉS PER MENORCA-SUMAR» (Menorca), sin escaño."
+    },
+    {
+      "nombre_boe": "BLOQUE NACIONALISTA GALEGO",
+      "siglas_boe": "BNG",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "bng",
+      "nota": "En Lugo las siglas son «B.N.G.»."
+    },
+    {
+      "nombre_boe": "SUMAR CANARIAS",
+      "siglas_boe": "SUMAR",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-canarias"
+    },
+    {
+      "nombre_boe": "COALICIÓN CANARIA",
+      "siglas_boe": "CCa",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "cca"
+    },
+    {
+      "nombre_boe": "PARTIT POPULAR/PARTIDO POPULAR",
+      "siglas_boe": "PP",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "pp",
+      "nota": "Denominación del PP en Girona y Tarragona (1 diputado por Tarragona)."
+    },
+    {
+      "nombre_boe": "SUMAR ARAGÓN",
+      "siglas_boe": "SUMAR ARAGÓN",
+      "escanos": {
+        "congreso": 1,
+        "senado": 0,
+        "parlamento_europeo": null
+      },
+      "id_repo": "sumar-aragon"
+    },
+    {
+      "nombre_boe": "EIVISSA I FORMENTERA AL SENAT",
+      "siglas_boe": "PSOE-SUMAR-EUIB-ARA EIVISSA",
+      "escanos": {
+        "congreso": null,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "eivissa-formentera-senat"
+    },
+    {
+      "nombre_boe": "AGRUPACIÓN SOCIALISTA GOMERA",
+      "siglas_boe": "ASG",
+      "escanos": {
+        "congreso": null,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "asg"
+    },
+    {
+      "nombre_boe": "AGRUPACIÓN HERREÑA INDEPENDIENTE",
+      "siglas_boe": "A.H.I.",
+      "escanos": {
+        "congreso": null,
+        "senado": 1,
+        "parlamento_europeo": null
+      },
+      "id_repo": "ahi"
+    }
+  ],
+  "discrepancias": [
+    {
+      "tipo": "agrupar-separar",
+      "candidatura": "PP",
+      "detalle": "El repo tiene una sola candidatura pp (Partido Popular, 137/120). El BOE-A-2023-15066 proclama tres denominaciones con las mismas siglas PP: «PARTIDO POPULAR (PP)» fuera de Cataluña, «PARTIDO POPULAR/PARTIT POPULAR (PP)» en Barcelona (p. 90030 y 90038) y Lleida (p. 90118 y 90121), y «PARTIT POPULAR/PARTIDO POPULAR (PP)» en Girona (p. 90088 y 90091) y Tarragona (p. 90207 y 90210). Escaños según la relación de electos del BOE-A-2023-18907: PARTIDO POPULAR 131/120, PARTIDO POPULAR/PARTIT POPULAR 5/0 (Barcelona) y PARTIT POPULAR/PARTIDO POPULAR 1/0 (Tarragona). Si se aplica el criterio al pie de la letra son tres candidaturas, aunque solo cambia el nombre bilingüe."
+    },
+    {
+      "tipo": "agrupar-separar",
+      "candidatura": "Junts",
+      "detalle": "El repo tiene junts = «Junts per Catalunya-Junts», siglas «JUNTS», 7/1. En el BOE-A-2023-15066 Barcelona proclama «10. JUNTS (JUNTS)» (Congreso, p. 90033) y «8. JUNTS (JUNTS)» (Senado, p. 90039). Girona, Lleida y Tarragona proclaman «JUNTS PER CATALUNYA-JUNTS (JxCAT-JUNTS)» (en Girona «J x CAT-JUNTS», p. 90089). Son dos candidaturas con nombre y siglas distintos: JUNTS (JUNTS) 3/0, en Barcelona, y JUNTS PER CATALUNYA-JUNTS (JxCAT-JUNTS) 4/1. La JEC (BOE-A-2023-18907) pone a todos sus electos como «JUNTS PER CATALUNYA-JUNTS» y en el cuadro II los agrega como «Junts (JUNTS)». Las siglas «JUNTS» del repo valen para Barcelona; en las otras tres provincias son «JxCAT-JUNTS»."
+    },
+    {
+      "tipo": "agrupar-separar",
+      "candidatura": "Izquierdas por la Independencia",
+      "detalle": "El repo tiene izquierdas-independencia = «Izquierdas por la Independencia», siglas «ERC-EH Bildu (Senado)», 0/7. Ese nombre no aparece en el BOE-A-2023-15066. Al Senado se proclaman dos candidaturas: «ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDENCIA (ERC-ESQUERRES PER LA INDEPENDÈNCIA)» en Girona, Lleida y Tarragona (p. 90092, 90209; en Barcelona sin siglas y con «INDEPENDÈNCIA») y «EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK (EH BILDU-INDEPENDENTZIA EZKERRETIK)» en Álava, Bizkaia, Gipuzkoa y Navarra (p. 90008, 90043, 90152). Escaños (BOE-A-2023-18907): ERC-EI 3 (Barcelona, Lleida, Tarragona) y EH Bildu-IE 4 (Álava 1, Gipuzkoa 3). Ninguna de las dos se presentó al Congreso: congreso debe ser null, no 0."
+    },
+    {
+      "tipo": "escanos",
+      "candidatura": "ERC",
+      "detalle": "El repo pone senado 0. «ESQUERRA REPUBLICANA DE CATALUNYA (ERC)» solo se proclama para el Congreso (BOE-A-2023-15066); al Senado ERC fue dentro de la coalición ERC-Esquerres per la Independència. Debe ser senado null. Congreso 7 coincide."
+    },
+    {
+      "tipo": "escanos",
+      "candidatura": "EH Bildu",
+      "detalle": "El repo pone senado 0. «EUSKAL HERRIA BILDU (EH Bildu)» solo se proclama para el Congreso (Álava, Bizkaia, Gipuzkoa y Navarra); al Senado fue «EUSKAL HERRIA BILDU-INDEPENDENTZIA EZKERRETIK». Debe ser senado null. Congreso 6 coincide."
+    },
+    {
+      "tipo": "escanos",
+      "candidatura": "ASG",
+      "detalle": "El repo pone congreso 0. «AGRUPACIÓN SOCIALISTA GOMERA (ASG)» solo se proclama al Senado por La Gomera (BOE-A-2023-15066, p. 90188). Debe ser congreso null. Senado 1 coincide."
+    },
+    {
+      "tipo": "escanos",
+      "candidatura": "AHI",
+      "detalle": "El repo pone congreso 0. «AGRUPACIÓN HERREÑA INDEPENDIENTE (A.H.I.)» solo se proclama al Senado por El Hierro (p. 90187). Debe ser congreso null. Además, las siglas del BOE son «A.H.I.», no «AHI». Senado 1 coincide."
+    },
+    {
+      "tipo": "escanos",
+      "candidatura": "Eivissa i Formentera al Senat",
+      "detalle": "El repo pone congreso 0. Solo se proclama al Senado por Eivissa-Formentera. Debe ser congreso null. Las siglas del BOE son «PSOE-SUMAR-EUIB-ARA EIVISSA» («3. EIVISSA I FORMENTERA AL SENAT (PSOE-SUMAR-EUIB-ARA EIVISSA)»); «EiF al Senat», las del repo, no aparecen en el BOE. Senado 1 coincide."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "Compromís-Sumar",
+      "detalle": "El repo pone siglas «COMPROMÍS-SUMAR». En el BOE son «SUMAR-COMPROMÍS»: «COMPROMÍS-SUMAR: SUMEM PER GUANYAR (SUMAR-COMPROMÍS)» en Valencia y Castellón, y «COMPROMÍS - SUMAR: SUMEM PER GUANYAR (SUMAR - COMPROMÍS)» en Alicante (p. 89998). Los escaños 4/0 coinciden."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "Sumar Andalucía",
+      "detalle": "El repo pone siglas «SUMAR ANDALUCÍA». En el BOE son «SUMAR»: «SUMAR ANDALUCÍA (SUMAR)», en las ocho provincias andaluzas (p. ej. p. 90003). Los escaños 5/0 coinciden."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "Sumar Galicia",
+      "detalle": "El repo pone siglas «SUMAR GALICIA». En el BOE son «SUMAR GALICIA (SUMAR)» (p. ej. p. 90076). Los escaños 2/0 coinciden."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "Sumar Canarias",
+      "detalle": "El repo pone siglas «SUMAR CANARIAS». En el BOE son «SUMAR CANARIAS (SUMAR)» (p. ej. p. 90165). Los escaños 1/0 coinciden."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "Sumar Més",
+      "detalle": "El repo pone siglas «SUMAR MÉS». Al Congreso, la corrección BOE-A-2023-15548 cambia «6. SUMAR MÉS (MÉS PER MALLORCA-SUMAR)» por «6. SUMAR MÉS (MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR)». Al Senado se presentan con siglas «MÉS PER MALLORCA-SUMAR» (Mallorca, p. 90026) y «MÉS PER MENORCA-SUMAR» (Menorca, p. 90027). Los escaños 1/0 coinciden."
+    },
+    {
+      "tipo": "nombre-siglas",
+      "candidatura": "PP",
+      "detalle": "El nombre del repo, «Partido Popular (en Barcelona: 'Partido Popular/Partit Popular'; en Tarragona: 'Partit Popular/Partido Popular')», se queda corto: la forma «PARTIDO POPULAR/PARTIT POPULAR» se usa también en Lleida y «PARTIT POPULAR/PARTIDO POPULAR» también en Girona. Ver la discrepancia de agrupar y separar."
+    }
+  ],
+  "no_comprobado": "No se ha cotejado con Interior ni con el Congreso/Senado (no hace falta: el documento de la JEC cuadra). No se ha buscado ninguna corrección de errores del anuncio de candidaturas aparte de las dos enlazadas en el análisis del propio BOE-A-2023-15066 (15548 y 15828). La extracción del PDF se hizo con Ghostscript (txtwrite) y del XML del BOE; las páginas citadas salen de la capa de texto del PDF. Criterio aplicado: se separan las candidaturas cuando cambia la denominación (PP bilingüe en Cataluña; JUNTS en Barcelona frente a JUNTS PER CATALUNYA-JUNTS; las dos coaliciones al Senado). Se juntan las variantes solo tipográficas: espacios, puntos, corchetes, la tilde de INDEPENDÈNCIA, «J x CAT» frente a «JxCAT», o la falta de siglas en Barcelona para ERC-EI. Se juntan también las de Sumar Més, que cambian de siglas entre cámaras con el mismo nombre. Separar las tres denominaciones del PP es aplicar la regla al pie de la letra; está pendiente de confirmar."
+}
