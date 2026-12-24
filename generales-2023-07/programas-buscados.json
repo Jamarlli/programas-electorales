@@ -29,7 +29,7 @@
   "pp sigue siendo una (137/120): sus tres denominaciones bilingües tienen siglas PP.",
   "null donde no se presentaba: senado de erc, eh-bildu y sumar-mes; congreso de asg, ahi, eivissa-formentera-senat y de las dos listas del Senado de ERC y EH Bildu.",
   "Nombres y siglas literales del BOE (la denominación más repetida) y campo denominaciones con todas las del BOE. Cambian siglas: compromis-sumar (SUMAR-COMPROMÍS), sumar-mes (MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR), ahi (A.H.I.), eivissa-formentera-senat (PSOE-SUMAR-EUIB-ARA EIVISSA), junts (JxCAT-JUNTS), sumar-aragon y otras solo de mayúsculas.",
-  "Programas: junts-barcelona y erc-esquerres-independencia llevan como 'declarado' el de Junts y el de ERC, porque el propio documento lo dice (citas en fuente_relacion). eh-bildu-independentzia-ezkerretik queda sin_programa 'pendiente-javier'."
+  "Programas: junts-barcelona y erc-esquerres-independencia llevan como 'declarado' el de Junts y el de ERC, porque el propio documento lo dice (citas en fuente_relacion). eh-bildu-independentzia-ezkerretik queda sin programa en esta búsqueda; hoy lleva los de sus dos socios (manual.json)."
  ],
  "fecha_busqueda": "2026-12-21",
  "fuentes_representacion": [
@@ -339,7 +339,7 @@
       "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
       "Solo una página sin texto.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+      "«MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
      ]
     }
    ],
@@ -398,7 +398,7 @@
       "En la CDX de socialistes.cat (wp-content/uploads/2023/06 y 2023/07, y las páginas de junio de 2023 a julio de 2024) no aparece ningún programa para las generales de 2023. Solo salen el Programa Marc de las municipales de 2023, el presupuesto de campaña y una carta a la militancia del 23J.",
       "El PDF «programa-electoral-generals-2023-v2.pdf» alojado en elnacional.cat no es del PSC: su índice («El nostre compromís a Madrid», «El repte nacional: Catalunya») corresponde a otra formación catalanista.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+      "Comprobado: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
      ]
     }
    ],
@@ -457,7 +457,7 @@
       "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
       "Solo una página sin texto.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+      "«MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
      ],
      "nota": "Programa estatal del PSOE; no consta uno propio."
     }
@@ -472,7 +472,7 @@
     "WebSearch: Besteiro PSdeG 23J programa compromisos",
     "WebSearch: PSdeG presenta en Galicia el programa electoral del PSOE 23J Formoso",
     "WebSearch: Formoso programa PSOE 23-X xerais",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "Wayback: CDX de psdeg-psoe.com del 15-06 al 30-09-2023 y noticias bajadas (98 URL pedidas, casi todas obtenidas), buscando «programa», «23X» y «lexislatura».",
     "Buscador en gallego y castellano, prensa gallega admitida."
    ]
@@ -527,7 +527,7 @@
       "La declaración es indirecta. Andueza habla del «programa electoral de su partido para el 23-J» y, como medidas de ese programa, cita las del PSOE. No he encontrado un texto del PSE-EE que diga expresamente que asume el programa del PSOE. Si el criterio es estricto, esta candidatura debería quedar como «no-encontrado».",
       "En la CDX de socialistasvascos.com (junio a diciembre de 2023) no hay programa para las generales. Solo aparecen la presentación del programa del 28M, las candidaturas del 23J y notas de prensa de campaña.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: la cita de Onda Vasca está en el artículo tal como se transcribe. Se mantiene «declarado»: Andueza presenta las medidas del PSOE como las del programa de su partido para el 23-J."
+      "Comprobado: la cita de Onda Vasca está en el artículo tal como se transcribe. Se mantiene «declarado»: Andueza presenta las medidas del PSOE como las del programa de su partido para el 23-J."
      ]
     }
    ],
@@ -582,7 +582,7 @@
       "El «Programa PSIB23» (psib-psoe.org/wp-content/uploads/Programa_PSIB23_digital_V3-1-2.pdf) es de las autonómicas, insulares y municipales del 28 de mayo de 2023. No vale para esta elección.",
       "Solo vale para la candidatura PSIB-PSOE (Congreso y senador de Mallorca). Las coaliciones al Senado de Ibiza y Formentera van aparte y no heredan este programa.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+      "Comprobado: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
      ]
     }
    ],
@@ -632,7 +632,7 @@
       "Intenté bajarlo hoy de la URL oficial y psoe.es devuelve una página de bloqueo antibots (Incapsula, 212 bytes de HTML), no el PDF. No he podido comprobar si sigue publicado. Por eso uso la copia de Wayback de la URL oficial, capturada el 9 de julio de 2023.",
       "Solo una página sin texto.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Corrección del verificador: «MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
+      "«MADRID 7 DE JULIO 2023» está en la p. 2 (al pie del índice), no en la p. 15."
      ],
      "nota": "Programa estatal del PSOE; no consta uno propio."
     }
@@ -646,8 +646,8 @@
     "WebSearch: PSN-PSOE elecciones generales 23 julio 2023 programa electoral Navarra",
     "WebSearch: Santos Cerdán PSN 23J programa propuestas para Navarra",
     "WebSearch: PSN-PSOE «programa electoral» PSOE Navarra 23J compromisos",
-    "Verificador: repetida la API de WordPress de psn-psoe.org (05-06 a 25-07-2023): una sola entrada («Construir Europa con los ayuntamientos», 23-06-2023), sin programa.",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "Repetida la API de WordPress de psn-psoe.org (05-06 a 25-07-2023): una sola entrada («Construir Europa con los ayuntamientos», 23-06-2023), sin programa.",
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "Wayback: archivos mensuales de psn-psoe.org de junio, julio y agosto de 2023 (todos los titulares) y 14 noticias de campaña a texto completo.",
     "CDX de todos los PDF de psn-psoe.org: los de 2023 son forales y municipales del 28-M.",
     "API de WordPress de psn-psoe.org: nada sobre un programa del 23J.",
@@ -992,19 +992,19 @@
     "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=sumarandalucia.es/*&filter=mimetype:application/pdf&from=2023&to=2023 (vacío)",
     "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=andalucia.podemos.info/*&filter=mimetype:application/pdf&from=20230601&to=20230831 (vacío)",
     "[Sumar Andalucía, antes candidatura aparte] https://web.archive.org/cdx/search/cdx?url=iuandalucia.org/*&filter=mimetype:application/pdf&from=20230601&to=20230831 (el Wayback no respondió: sin comprobar)",
-    "[Sumar Andalucía, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "[Sumar Andalucía, antes candidatura aparte] El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "[Sumar Galicia, antes candidatura aparte] https://movimientosumar.es/ga/wp-json/wp/v2/media (junio y julio de 2023) y /ga/wp-json/wp/v2/pages?search=program",
     "[Sumar Galicia, antes candidatura aparte] Wayback CDX movimientosumar.es (dominio, 202306-202308, PDF): solo estatutos y Un-Programa-para-ti.pdf",
     "[Sumar Galicia, antes candidatura aparte] Wayback CDX sumarfuturo.info (dominio): ningún programa territorial",
     "[Sumar Galicia, antes candidatura aparte] sumargalicia.gal y sumargalicia.org (no responden)",
     "[Sumar Galicia, antes candidatura aparte] WebSearch: \"Sumar Galicia\" programa electoral 23 xullo 2023; Sumar Galicia 23X programa propostas para Galicia Martínez Barbero Lois xullo 2023; búsqueda ampliada en gallego",
     "[Sumar Galicia, antes candidatura aparte] https://www.vigoe.es/vigo/local/sumar-galicia-promete-6-000-millones-para-dependencia-entre-2024-y-2027 (no habla del programa)",
-    "[Sumar Galicia, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "[Sumar Galicia, antes candidatura aparte] El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "[Sumar Canarias, antes candidatura aparte] https://sumarcanarias.es/ y su wp-json (posts y media)",
     "[Sumar Canarias, antes candidatura aparte] Wayback CDX proyectodrago.org y dragocanarias.org (dominio, 202306-202308)",
     "[Sumar Canarias, antes candidatura aparte] proyectodrago.org en directo (no responde)",
     "[Sumar Canarias, antes candidatura aparte] WebSearch: \"Sumar Canarias\" programa elecciones generales 2023 Drago; Noemí Santana Sumar programa propuestas para Canarias elecciones generales julio 2023",
-    "[Sumar Canarias, antes candidatura aparte] Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+    "[Sumar Canarias, antes candidatura aparte] El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504."
    ],
    "nota": "Junta, por la regla de siglas, las listas «SUMAR (SUMAR)» con «SUMAR ANDALUCÍA (SUMAR)», «SUMAR GALICIA (SUMAR)» y «SUMAR CANARIAS (SUMAR)»: las cuatro llevan siglas SUMAR en el BOE-A-2023-15066. Antes eran cuatro candidaturas (sumar 10, sumar-andalucia 5, sumar-galicia 2, sumar-canarias 1). Las tres regionales no tenían programa atribuido (no-encontrado); al ser la misma candidatura, ahora llevan el de Sumar. Lo que se anotó entonces: Sumar Andalucía: No encontré ningún programa propio de «Sumar Andalucía» para el 23J ni ningún documento de medidas andaluzas. Tampoco ninguna fuente que diga expresamente que esta candidatura usa el programa común de Sumar («Un programa para ti»). Es lo más probable, porque es la denominación andaluza de la misma coalición, pero nadie lo dice. Europa Press (19-6-2023) solo cuenta que, según Iniciativa del Pueblo Andaluz, la papeleta en Andalucía llevaría el nombre «Sumar Andalucía». No dice nada del programa. El programa de Adelante Andalucía de 2023 que sale en las búsquedas es de otro partido, que fue fuera de Sumar. | Sumar Galicia: No hay programa propio de Sumar Galicia para el 23J, ni una fuente que diga que usaba el estatal de Sumar («Un programa para ti»), aunque sea lo probable. El subsitio gallego de Sumar no tiene versión en gallego del programa. La prensa solo recoge medidas sueltas de Verónica Martínez Barbero, como el plan de dependencia (Vigoé, 08-07-2023), sin decir de qué programa salen. El «Un proxecto de país» de Sumar Galicia es de las autonómicas de febrero de 2024, no de esta elección. Los socios no están comprobados. | Sumar Canarias: No hay programa propio de Sumar Canarias para el 23J, ni una fuente que diga que usaba el estatal de Sumar, aunque sea lo probable. La web sumarcanarias.es es posterior (desde 2025). La prensa solo da la candidatura de Noemí Santana por Las Palmas y el acuerdo con Proyecto Drago (elDiario.es), sin programa. Los socios no están comprobados."
   },
@@ -1127,7 +1127,7 @@
       "Capa de texto anómala: en las páginas impares del PDF en castellano se extrae también texto en valenciano (capas superpuestas). Al extraer citas hay que filtrar por idioma.",
       "No he comprobado los socios de la coalición en la JEC.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: el texto del PDF no nombra a Compromís ni a Sumar (el logo será imagen). Se atribuye a la candidatura porque lo alojaba y enlazaba su web de campaña sumar.compromis.net. Es un documento corto (12 propuestas); no hay constancia de un programa más largo propio de Compromís-Sumar. No se pudo revisar de nuevo la web de campaña en Wayback (fuera de servicio)."
+      "Comprobado: el texto del PDF no nombra a Compromís ni a Sumar (el logo será imagen). Se atribuye a la candidatura porque lo alojaba y enlazaba su web de campaña sumar.compromis.net. Es un documento corto (12 propuestas); no hay constancia de un programa más largo propio de Compromís-Sumar. No se pudo revisar de nuevo la web de campaña en Wayback (fuera de servicio)."
      ]
     },
     {
@@ -1215,7 +1215,7 @@
     "sumarmes.org en directo (no responde); mespermenorca.org (no responde)",
     "WebSearch: \"Sumar Més\" programa eleccions generals 2023 Més per Mallorca Vicenç Vidal; Sumar Més programa electoral presentació propostes Balears 23J juliol 2023",
     "periodicodeibiza.es 08-07-2023 y 01-07-2023 (medidas sueltas; solo un pie de foto habla de «su programa»)",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504."
    ],
    "nota": "Congreso por Baleares, con las siglas de la corrección BOE-A-2023-15548 («MÉS PER MALLORCA-MÉS PER MENORCA-SUMAR»). Senado null: las listas «SUMAR MÉS» al Senado llevan otras siglas, «MÉS PER MALLORCA-SUMAR» (Mallorca) y «MÉS PER MENORCA-SUMAR» (Menorca), así que por la regla son otras candidaturas, y sin escaño."
   },
@@ -1262,7 +1262,7 @@
       "En la web de Sumar hay una versión anterior: programa-sumar-23J-2023.pdf, subida el 06-07-2023 (https://movimientosumar.es/wp-content/uploads/2023/07/programa-sumar-23J-2023.pdf). No se ha descargado ni comparado.",
       "Los socios (CHA con Movimiento Sumar) salen de las notas de CHA. No están comprobados en el BOE.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
+      "Comprobado: la cita de «fuente_relacion» está en la página citada, descargada de nuevo el 21-12-2026."
      ]
     }
    ],
@@ -1316,7 +1316,7 @@
       "Cubre a ERC en el Congreso y, según su p. 6, también al Senado, adonde ERC fue con la lista «ERC-ESQUERRES PER LA INDEPENDÈNCIA» (erc-esquerres-independencia), que lleva este mismo programa como declarado.",
       "Hay un PDF en elnacional.cat (programa-electoral-generals-2023-v2.pdf) que parece otra copia o versión. No se ha usado ni comprobado.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023."
+      "Comprobado: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023."
      ]
     }
    ],
@@ -1654,7 +1654,7 @@
      "capa_texto": "si",
      "avisos": [
       "No es un programa solo de CC: es un manifiesto programático que CC firma junto a otras 10 fuerzas canarias. Es el único documento de 2023 para las generales en la página oficial coalicioncanaria.org/programas-electorales/, que lo enlaza como «00_COALICION POR CANARIAS» junto a los programas de generales de años anteriores. No encontré ningún otro programa de CC para el 23J.",
-      "En esa página oficial el enlace lleva a otra copia, https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/00_COALICION%20POR%20CANARIAS.pdf (sha256 cc33ca907f700b3201560b77d82793f844afcfa812709ef0f33c82379814e749, creada el 2023-07-20). Tiene el mismo texto y el mismo número de palabras por página, pero es otro binario. He guardado la subida original de junio de 2023 (creada el 2023-06-26). La otra copia solo está en el scratchpad.",
+      "En esa página oficial el enlace lleva a otra copia, https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/00_COALICION%20POR%20CANARIAS.pdf (sha256 cc33ca907f700b3201560b77d82793f844afcfa812709ef0f33c82379814e749, creada el 2023-07-20). Tiene el mismo texto y el mismo número de palabras por página, pero es otro binario. He guardado la subida original de junio de 2023 (creada el 2023-06-26).",
       "Sin comprobar en el BOE la denominación exacta de la candidatura (si fue «Coalición Canaria» sola o con siglas compuestas). La prensa (RTVC, Diario de Avisos) habla de candidatura de Coalición Canaria con Cristina Valido por Santa Cruz de Tenerife.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas."
      ]
@@ -1769,7 +1769,7 @@
       "El servidor da Last-Modified 05-09-2023 y la ruta es uploads/20230905: esta copia se subió a la sección de transparencia después de la elección. Tiene 132 páginas, las mismas que Nació Digital dio para el programa publicado antes de la campaña, pero no he podido compararla byte a byte con una copia de julio de 2023: la CDX de Wayback para esquerra.cat no dio resultados (Internet Archive estuvo caído a ratos).",
       "Hay un PDF en elnacional.cat (programa-electoral-generals-2023-v2.pdf) que parece otra copia o versión. No se ha usado ni comprobado.",
       "Verificación (21-12-2026): abierto el fichero; sha256, páginas y capa de texto coinciden con lo anotado, y las citas de «prueba_eleccion» están en esas páginas.",
-      "Comprobado por el verificador: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023.",
+      "Comprobado: los metadatos del PDF dan como fecha de creación el 11-07-2023, antes de la elección, aunque el servidor lo sirva con fecha 05-09-2023. Wayback seguía fuera de servicio el 21-12-2026 y no se pudo cotejar con una captura de julio de 2023.",
       "Mismo fichero que el de erc; no se duplica. Vinculado el 22-12-2026: el documento dice que es el programa de ERC al Congreso y al Senado, y al Senado ERC solo fue con esta lista."
      ]
     }
@@ -1782,7 +1782,7 @@
     "Wayback: ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (texto completo leído)",
     "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/dokumentuak/*&filter=mimetype:application/pdf&from=202306&to=202308 y ehbildu.eus/* (filtrado por senad|programa|23j)",
     "en.esquerra.cat/en/esquerra-republicana-and-basque-pro-independence-eh-bildu-to-stand-in-coalition-... (hoy da 404). No busqué en la CDX de esquerra.cat.",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "22-12-2026: sin búsqueda nueva; solo lectura de los programas de ERC y EH Bildu ya guardados."
    ],
    "nota": "Sale de izquierdas-independencia («Izquierdas por la Independencia», nombre que no está en el BOE). Solo Senado: Barcelona, Girona, Lleida y Tarragona; en Barcelona el BOE no pone siglas (ver misma_candidatura.excepciones). 3 senadores (Barcelona, Lleida, Tarragona)."
@@ -1825,7 +1825,7 @@
     "Wayback: ehbildu.eus/dokumentuak/albisteak/ES_1686223453.pdf (texto completo leído)",
     "CDX: web.archive.org/cdx/search/cdx?url=ehbildu.eus/dokumentuak/*&filter=mimetype:application/pdf&from=202306&to=202308 y ehbildu.eus/* (filtrado por senad|programa|23j)",
     "en.esquerra.cat/en/esquerra-republicana-and-basque-pro-independence-eh-bildu-to-stand-in-coalition-... (hoy da 404). No busqué en la CDX de esquerra.cat.",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador.",
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504.",
     "22-12-2026: sin búsqueda nueva; solo lectura de los programas de ERC y EH Bildu ya guardados."
    ],
    "nota": "Solo Senado: Álava, Bizkaia, Gipuzkoa y Navarra. 4 senadores (Álava 1, Gipuzkoa 3)."
@@ -1864,8 +1864,8 @@
     "CDX: https://web.archive.org/cdx/search/cdx?url=agrupacionsocialistagomera.es/*&collapse=urlkey (13.523 URLs, ninguna en PDF ni de programa del 23J)",
     "CDX de asgomera.com, asgomera.es, agrupacionsocialistagomera.com y asg.es (Wayback respondió a veces 'Temporarily Offline'; asg.es no se ha comprobado que sea del partido)",
     "Se descartó https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/00_Programa%20Electoral%20La%20Gomera.pdf: es de Coalición Canaria y para el Cabildo, no de ASG ni de las generales",
-    "Verificador: repetida la API de WordPress de agrupacionsocialistagomera.es (search=programa, 01-06 a 26-07-2023): 11 entradas, ninguna con documento de programa; confirmadas las dos citas.",
-    "Verificador (21-12-2026): no se pudo repetir la búsqueda por otra vía. El cupo de búsquedas web estaba agotado y Wayback (web y CDX) estaba «Temporarily Offline» o daba 504. El estado queda como lo dejó el buscador."
+    "Repetida la API de WordPress de agrupacionsocialistagomera.es (search=programa, 01-06 a 26-07-2023): 11 entradas, ninguna con documento de programa; confirmadas las dos citas.",
+    "El 21-12-2026 no se pudo repetir la búsqueda por otra vía: Wayback (web y CDX) estaba «Temporarily Offline» o daba 504."
    ],
    "nota": "Solo se presentó al Senado: congreso null (antes 0)."
   },
@@ -1904,7 +1904,7 @@
      "idioma": "es",
      "capa_texto": "si",
      "avisos": [
-      "Corrección del verificador: la copia de fuentes/programas/ahi/ era un duplicado byte a byte (mismo sha256) de la de cca/ y se ha borrado; el archivo apunta ahora a la de cca/. Es el manifiesto conjunto que firman Coalición Canaria, AHI y otras 9 fuerzas: no es un programa exclusivo de AHI.",
+      "La copia de fuentes/programas/ahi/ era un duplicado byte a byte (mismo sha256) de la de cca/ y se ha borrado; el archivo apunta ahora a la de cca/. Es el manifiesto conjunto que firman Coalición Canaria, AHI y otras 9 fuerzas: no es un programa exclusivo de AHI.",
       "Origen: web oficial de Coalición Canaria, cofirmante del manifiesto (Wikipedia da coalicioncanaria.org/ahi como web de AHI; sin comprobar). Que AHI lo firma consta en la p. 14 del propio documento («Agrupación Herreña Independiente») y en la nota oficial de CC del 26-06-2023: «Coalición Canaria (CC), Unidos por Gran Canaria, Agrupación Herreña Independiente (AHI), [...] trabajarán en sus respectivos espacios de acción política».",
       "Es un manifiesto-programa de 14 páginas y lo firman 11 fuerzas. No hay propuestas específicas de El Hierro ni del candidato de AHI al Senado (Javier Armas).",
       "La relación es 'propio' porque AHI firma el documento. Si se prefiere un criterio más estricto, pásese a 'declarado' con la misma fuente.",
@@ -1989,10 +1989,10 @@
  "avisos": [
   "Candidaturas con escaño: 26 (regla de siglas sobre el BOE-A-2023-15066; antes 27). Congreso: 350 diputados; Senado: 208 senadores elegidos en las urnas. Cuadra con el BOE-A-2023-18907.",
   "Con documento atribuido: 21 de 26 (15 propio y 6 declarado: psc, pse-ee-psoe, psib-psoe, sumar-aragon, junts-barcelona, erc-esquerres-independencia).",
-  "Sin programa: 5. psdeg-psoe (no-encontrado); psn-psoe (no-encontrado); sumar-mes (solo-web); eh-bildu-independentzia-ezkerretik (pendiente-javier); asg (existe-sin-copia).",
+  "Sin programa: 5. psdeg-psoe (no-encontrado); psn-psoe (no-encontrado); sumar-mes (solo-web); eh-bildu-independentzia-ezkerretik (hoy lleva los de sus dos socios, manual.json); asg (existe-sin-copia).",
   "Ficheros únicos guardados: 15 PDF, todos con capa de texto. Ninguno necesita OCR. El de VOX tiene 29 de 178 páginas sin texto, todas portadillas o páginas en blanco.",
   "Ficheros compartidos: el PDF del PSOE vale para PSOE, PSC, PSE-EE y PSIB-PSOE; el de Sumar, para Sumar y Sumar Aragón; el de Junts, para junts y junts-barcelona; el de ERC, para erc y erc-esquerres-independencia; el manifiesto de CC, para CCa y AHI.",
-  "Verificación limitada: el 21-12-2026 Wayback estaba fuera de servicio y el cupo de búsquedas web agotado. Por eso no se repitió por otra vía la búsqueda de las 8 candidaturas sin programa, y no se cotejó el PDF de ERC con una captura de julio de 2023."
+  "Verificación limitada: el 21-12-2026 Wayback estaba fuera de servicio. Por eso no se repitió por otra vía la búsqueda de las 8 candidaturas sin programa, y no se cotejó el PDF de ERC con una captura de julio de 2023."
  ],
  "cambios_23_12": [
   "Programas de las federaciones del PSOE y de IU, según el criterio de este repositorio del 23-12-2026, tras buscar si tenían uno propio; y programas estatales nuevos donde faltaban."

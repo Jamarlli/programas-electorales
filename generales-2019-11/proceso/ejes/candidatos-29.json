@@ -1,0 +1,901 @@
+[
+ {
+  "eje": "eje-paridad-listas",
+  "pregunta": "¿Qué hacer con las cuotas de mujeres y hombres en las listas electorales?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirlas"
+   },
+   {
+    "id": "alternar",
+    "nombre": "Obligar a alternar mujeres y hombres (listas cremallera)"
+   }
+  ],
+  "n": 99,
+  "palabras": 4955,
+  "candidatos": [
+   {
+    "id": "psoe-0092",
+    "partido": "psoe",
+    "titular": "Eliminar el voto rogado y promover el voto en urna en el exterior",
+    "marca_actual": [],
+    "texto": "- Eliminaremos el **voto rogado** en las elecciones autonómicas, generales y europeas, suprimiendo las barreras administrativas hoy existentes para garantizar los derechos y facilitar la participación de la ciudadanía española en el exterior, y promoveremos el **voto en urna** en los lugares donde el número de residentes españoles sea significativo."
+   },
+   {
+    "id": "psoe-0101",
+    "partido": "psoe",
+    "titular": "Pacto de Estado sobre inmigración que revise la Ley de Extranjería",
+    "marca_actual": [],
+    "texto": "- Impulsaremos un **Pacto de Estado sobre inmigración** que incluya la revisión de la vigente Ley de Extranjería 4/2000 y su reglamento, eliminando el **principio de reciprocidad del derecho de sufragio** en las elecciones municipales de los extranjeros residentes en España, y fomentando la **plena integración y la igualdad de oportunidades de las llamadas segundas generaciones**, dedicando especial atención al **refuerzo de la formación educativa**."
+   },
+   {
+    "id": "pp-0204",
+    "partido": "pp",
+    "titular": "Reformar el «voto rogado» para facilitar la participación desde el exterior",
+    "marca_actual": [],
+    "texto": "200. Ante los problemas que se han manifestado con el actual sistema de “voto rogado”, reformaremos la LOREG para facilitar la participación de los españoles en el exterior en los diferentes procesos electorales."
+   },
+   {
+    "id": "vox-0011",
+    "partido": "vox",
+    "titular": "Elegir una parte de los diputados en distrito único nacional",
+    "marca_actual": [],
+    "texto": "11. Reforma del sistema electoral para que valga lo mismo el voto de todos los españoles y los Diputados respondan ante los electores y no tanto ante los partidos políticos. Una parte de los Diputados serán elegidos en distrito único nacional."
+   },
+   {
+    "id": "vox-0012",
+    "partido": "vox",
+    "titular": "Suprimir las cuotas en las listas electorales",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "12. Supresión de las cuotas (por sexo o por cualquier otra causa) en las listas electorales. Cada partido las elaborará de acuerdo a las decisiones de sus militantes."
+   },
+   {
+    "id": "up-0138",
+    "partido": "up",
+    "titular": "Sustituir la fórmula D’Hondt por la de Sainte-Laguë en el reparto de escaños",
+    "marca_actual": [],
+    "texto": "126. Reformar la ley electoral para atender al principio de «una persona, un voto» y aumentar la proporcionalidad del sistema. Sustituiremos la fórmula de reparto de escaños D’Hondt por la de Sainte-Laguë, más proporcional. Con este cambio en la ley electoral, atenuaremos la diferencia entre el porcentaje de votos y el porcentaje de escaños que obtiene cada partido y, con ello, las desigualdades en el valor del voto y la representación."
+   },
+   {
+    "id": "up-0139",
+    "partido": "up",
+    "titular": "Hacer obligatorias las listas cremallera en todos los procesos electorales",
+    "marca_actual": [
+     "alternar"
+    ],
+    "texto": "127. Listas cremallera en todos los procesos para garantizar la presencia de mujeres en las instituciones. Superaremos la regla de paridad que introdujo la Ley de Igualdad (40-60 %) al hacer obligatorio un sistema de listas cremallera, que solo se romperá si beneficia a las mujeres. Así, garantizaremos que al menos la mitad de las personas con posibilidad de ser representantes políticas sean mujeres."
+   },
+   {
+    "id": "up-0140",
+    "partido": "up",
+    "titular": "Sustituir el sistema mayoritario del Senado por uno más proporcional",
+    "marca_actual": [],
+    "texto": "128. Reformar la ley electoral para hacer el Senado más proporcional. Sustituiremos el sistema mayoritario actual —que hace que, por ejemplo, el PSOE tenga casi un 60% de los senadores y las senadoras de elección directa con algo menos del 30 % de los votos o que el PP haya tenido un 62 % con poco más del 30% de votos— por un sistema más justo, similar al del Congreso."
+   },
+   {
+    "id": "up-0141",
+    "partido": "up",
+    "titular": "Derogar el voto rogado de quienes residen en el extranjero",
+    "marca_actual": [],
+    "texto": "129. Derogar el voto rogado para garantizar el derecho a voto de quienes están fuera. Reformaremos de manera urgente la ley electoral para eliminar la carrera de obstáculos para votar que se impuso en 2011 contras los y las compatriotas en el extranjero y que PP, PSOE y Cs no han querido quitar, lo que ha hecho que el voto de las personas que residen fuera de nuestro país haya caído desde el 31 % previo a la reforma de 2011 hasta cifras del 4 % y el 6 % en las últimas elecciones generales."
+   },
+   {
+    "id": "up-0142",
+    "partido": "up",
+    "titular": "Crear una circunscripción electoral exterior para los residentes en el extranjero",
+    "marca_actual": [],
+    "texto": "130. Crear una circunscripción electoral exterior para hacer oír la voz de quienes viven fuera. Al mismo tiempo que se impide el voto de nuestros y nuestras compatriotas que viven fuera con el endiablado sistema del voto rogado, para los 2,5 millones de españoles y españolas en el extranjero no existe un canal parlamentario a través del cual puedan hacer valer sus demandas concretas. Por eso, crearemos una circunscripción para quienes viven en el exterior, con la representación política proporcional a su número."
+   },
+   {
+    "id": "up-0143",
+    "partido": "up",
+    "titular": "Garantizar dos debates electorales y un envío único de papeletas",
+    "marca_actual": [],
+    "texto": "131. Democratizar y modernizar las campañas electorales. Como las campañas deben servir para que la ciudadanía pueda conocer los diferentes proyectos políticos en liza, estableceremos la garantía de al menos dos debates entre los o las candidatas a la presidencia del Gobierno, de los que al menos uno se celebrará en la televisión pública. También estableceremos un envío único de papeletas que permitirá ahorrar millones de dinero público."
+   },
+   {
+    "id": "up-0144",
+    "partido": "up",
+    "titular": "Reconocer el derecho de sufragio a partir de los 16 años",
+    "marca_actual": [],
+    "texto": "132. Reconocer el derecho de sufragio a partir de los 16 años. Frente al discurso conservador que dice que la juventud no se interesa por la política, estos meses hemos visto las calles llenas de jóvenes defendiendo el feminismo el 8M y la lucha contra el cambio climático el 15 de marzo. La juventud quiere un país mejor y debe poder participar. Además, a partir de esta edad, se les reconoce la capacidad para realizar actividades como trabajar, emanciparse o conducir, por lo que no está justificado restringirles el voto."
+   },
+   {
+    "id": "up-0146",
+    "partido": "up",
+    "titular": "Obligar a los partidos a celebrar primarias y tener órganos paritarios",
+    "marca_actual": [],
+    "texto": "134. Democratizar los partidos. Aparte de las listas electorales, incorporaremos la paridad a los órganos de los partidos políticos y serán obligatorias las primarias para acceder a presidir los órganos ejecutivos de los partidos."
+   },
+   {
+    "id": "up-0155",
+    "partido": "up",
+    "titular": "Establecer vías legales de entrada y flexibilizar arraigo, reagrupación y nacionalidad",
+    "marca_actual": [],
+    "texto": "143. Establecer vías legales y seguras de entrada en España, poner fin a la irregularidad sobrevenida y garantizar los derechos civiles de las personas migradas. Las migraciones deben darse en condiciones de seguridad para las personas, y el Estado tiene que articular los mecanismos para garantizar los derechos humanos, especialmente el derecho a la vida. Por ello, flexibilizaremos los procesos de reagrupación familiar, recuperaremos la posibilidad de solicitar asilo en embajadas y consulados de terceros países, articularemos visados humanitarios, aumentaremos los programas de reasentamiento y crearemos nuevas modalidades de visado, como el de búsqueda de empleo. Además, flexibilizaremos los procesos de arraigo, dejando de vincular exclusivamente la renovación de las autorizaciones de residencia a un contrato en vigor u oferta de empleo. En la misma línea, el derecho al sufragio municipal de las personas extranjeras dejará de estar vinculado a tratados internacionales bilaterales; y, asimismo, se acortarán los plazos requeridos para adquirir la nacionalidad y se suprimirán las trabas burocráticas y requisitos discrecionales en el procedimiento de adquisición, como puede ser el examen de nacionalidad."
+   },
+   {
+    "id": "up-0169",
+    "partido": "up",
+    "titular": "Elegir el CGPJ directamente por la ciudadanía",
+    "marca_actual": [],
+    "texto": "157. Reformar el Consejo General del Poder Judicial (CGPJ) para reforzar su independencia a través de un sistema de elección directa por la ciudadanía. Hasta que se apruebe la necesaria reforma constitucional, mejoraremos el sistema parlamentario de elección de vocales para aumentar la pluralidad y la transparencia de la elección de las doce vocalías de procedencia judicial, incluyendo la posibilidad de propuesta de candidaturas avaladas por la ciudadanía y las comparecencias públicas iguales a las de procedencia no judicial. El CGPJ deberá cumplir escrupulosamente, en todos los nombramientos discrecionales, los principios de mérito, capacidad y paridad de género para compensar la actual infrarrepresentación de mujeres en la cúpula judicial."
+   },
+   {
+    "id": "ecp-0075",
+    "partido": "ecp",
+    "titular": "Cuotas de autónomos progresivas según el rendimiento neto y pago trimestral",
+    "marca_actual": [],
+    "texto": "- Establir quotes de la Seguretat Social percentuals i progressives en funció del rendiment net. Estudiar l’equiparació de les prestacions del Règim Especial de Treballadors Autònoms amb el Règim General de la Seguretat Social. Possibilitar el pagament trimestral, en lloc de mensual, de les cotitzacions, i només des de l’inici de l’activitat, i simplificar els tràmits. Analitzar la possibilitat de desenvolupar un règim de cotitzacions a temps parcial."
+   },
+   {
+    "id": "ecp-0260",
+    "partido": "ecp",
+    "titular": "Equiparar las cuotas de las empresas cubiertas por mutuas y por Seguridad Social",
+    "marca_actual": [],
+    "texto": "- Posar fi a la discriminació en el pagament de quotes entre les empreses cobertes per la SS i les empreses cobertats per entitats col·laboradores equiparant els imports. Eliminació del RD 404/2010, de 31 de març, de reducció de les cotitzacions per contingències professionals."
+   },
+   {
+    "id": "ecp-0675",
+    "partido": "ecp",
+    "titular": "Permitir parar la ejecución hipotecaria pagando las cuotas vencidas",
+    "marca_actual": [],
+    "texto": "- Possibilitar l’aturada dels processos d’execució hipotecària i desnonament en qualsevol moment mitjançant la consignació de les quotes vençudes."
+   },
+   {
+    "id": "ecp-0895",
+    "partido": "ecp",
+    "titular": "Ampliar la Ley de Igualdad: planes obligatorios, paridad y fin de conciertos segregadores",
+    "marca_actual": [],
+    "texto": "- Avançar en l’ampliació i millora de la Llei Orgànica per a la Igualtat efectiva de Dones i Homes en els següents aspectes: obligatorietat dels plans d’igualtat en l’administració i en empreses amb plantilles de menys de 150 persones, mesures per abordar el sostre de vidre i la paritat, creació de la figura professional d’agents d’igualtat, supressió dels concerts amb centres que segreguin per sexe i establir la paritat en els òrgans de representació escolar, entre d’altres."
+   },
+   {
+    "id": "ecp-0999",
+    "partido": "ecp",
+    "titular": "Derecho al voto a partir de los 16 años",
+    "marca_actual": [],
+    "texto": "- Incloure el dret al vot a partir dels 16 anys en la reforma de la LOREG"
+   },
+   {
+    "id": "ecp-1020",
+    "partido": "ecp",
+    "titular": "Diagnóstico: el voto rogado obstaculiza el derecho a voto en el extranjero",
+    "marca_actual": [],
+    "texto": "L’establiment del que es coneix com a “vot pregat”, que afecta les persones que resideixen a l’estranger, suposa un obstacle per a l’exercici del dret a vot. Des que es va aprovar la normativa, la participació en les eleccions ha baixat, a causa de la complexitat dels tràmits, la manca de temps per dur-los a terme i la descoordinació entre la gestió i el temps electoral, cosa que afecta la qualitat de la nostra democràcia.\n\nEl dret a vot és fonamental en qualsevol sistema democràtic, i per això proposem:"
+   },
+   {
+    "id": "ecp-1021",
+    "partido": "ecp",
+    "titular": "Eliminar el voto rogado y actualizar automáticamente el censo de residentes ausentes",
+    "marca_actual": [],
+    "texto": "- Eliminar el vot pregat i establir actualitzacions automàtiques i periòdiques del Cens Electoral dels Residents Absents (CERA) mitjançant la renovació de la inscripció electoral cada 5 anys."
+   },
+   {
+    "id": "ecp-1022",
+    "partido": "ecp",
+    "titular": "Ampliar el proceso electoral de 2 a 4 semanas",
+    "marca_actual": [],
+    "texto": "- Ampliar el procés electoral de 2 a 4 setmanes, perquè les persones votants disposin de més temps per enviar les seves paperetes."
+   },
+   {
+    "id": "ecp-1023",
+    "partido": "ecp",
+    "titular": "Crear una circunscripción exterior para la emigración",
+    "marca_actual": [],
+    "texto": "- Crear una circumscripció exterior que doni veu l’emigració i canalitzi les seves demandes."
+   },
+   {
+    "id": "ecp-1024",
+    "partido": "ecp",
+    "titular": "Mejorar la información electoral que dan las instituciones",
+    "marca_actual": [],
+    "texto": "- Millorar la informació electoral proporcionada per les institucions."
+   },
+   {
+    "id": "ecp-1026",
+    "partido": "ecp",
+    "titular": "Crear una Oficina de Emigración y renovar el censo exterior cada 5 años",
+    "marca_actual": [],
+    "texto": "- Creació d’una Oficina d’Emigració, amb seu a països de destinació i a les principals capitals de l’Estat espanyol com a mitjà d’intercanvi d’informació i assistència per facilitar el procés d’adaptació al país de recepció i de facilitats per al retorn. Que la renovació de la inscripció en el CERA sigui cada 5 anys mitjançant imprès oficial o formulari telemàtic. Aquest imprès s’ha de remetre als espanyols i espanyoles inscrites en l’esmentat cens amb anterioritat de sis mesos a la caducitat de la seva inscripció, sense perjudici de trobar-se disponible a les dependències consulars i de poder emplenar per via telemàtica."
+   },
+   {
+    "id": "ecp-1027",
+    "partido": "ecp",
+    "titular": "Pasar a un voto exterior mixto que incorpore los trámites electrónicos",
+    "marca_actual": [],
+    "texto": "- Canviar el mètode únic de vot a un de mixt, mantenint l’actual sistema i incorporant els tràmits electrònics."
+   },
+   {
+    "id": "ecp-1028",
+    "partido": "ecp",
+    "titular": "Permitir el registro consular a distancia",
+    "marca_actual": [],
+    "texto": "- Establir els mecanismes i instruccions necessàries que permetin el registre consular a distància."
+   },
+   {
+    "id": "ecp-1029",
+    "partido": "ecp",
+    "titular": "Ampliar los plazos de escrutinio para poder contar el voto exterior",
+    "marca_actual": [],
+    "texto": "- Ampliació dels terminis d’escrutini per afavorir la possibilitat del vot exterior al ser comptabilitzat."
+   },
+   {
+    "id": "ecp-1030",
+    "partido": "ecp",
+    "titular": "Reformar la LOREG para enviar antes la documentación del voto exterior",
+    "marca_actual": [],
+    "texto": "- Proposar una reforma de la disposició addicional setena de la Llei Orgànica 5/1985, de 19 de juny, del règim electoral general (LOREG) de manera que es pugui enviar en un menor termini la documentació necessària per a l’exercici del vot en els casos que disposa l’article 75 de l’esmentada Llei."
+   },
+   {
+    "id": "ecp-1031",
+    "partido": "ecp",
+    "titular": "Reformar el artículo 75 de la LOREG para derogar el voto rogado",
+    "marca_actual": [],
+    "texto": "- Proposar una reforma de l’article 75 de la LOREG de manera que es pugui derogar el sistema de “vot pregat” i s’asseguri el dret a sufragi actiu per part dels espanyols a l’exterior."
+   },
+   {
+    "id": "ecp-1032",
+    "partido": "ecp",
+    "titular": "La falta de voto de la población inmigrante merma la calidad democrática",
+    "marca_actual": [],
+    "texto": "Que una proporció significativa de la població real del país no pugui influir, a través del vot, en les polítiques que l’afecten, no solament atempta contra els seus drets bàsics, sinó que minva la qualitat democràtica del sistema.\n\nPer això proposem:"
+   },
+   {
+    "id": "ecp-1033",
+    "partido": "ecp",
+    "titular": "Voto activo y pasivo en todas las elecciones tras un año de residencia",
+    "marca_actual": [],
+    "texto": "- Regular el dret al sufragi mitjançant la via legal (a partir d’una reforma de la LOREG) i promoure la modificació de la Constitució Espanyola per tal d’incorporar el dret a vot actiu i passiu en totes les eleccions per a les persones estrangeres a partir d’un any de residència a l’Estat espanyol."
+   },
+   {
+    "id": "ecp-1034",
+    "partido": "ecp",
+    "titular": "Eliminar el requisito de acuerdos entre países para el voto de extranjeros",
+    "marca_actual": [],
+    "texto": "- Eliminació del requisit d’acords entre països per a l’exercici del sufragi, prioritzant la residència al país a partir d’un any, amb la finalitat d’eliminar qualsevol discriminació per país d’origen."
+   },
+   {
+    "id": "ecp-1081",
+    "partido": "ecp",
+    "titular": "Asegurar el derecho a voto de las personas con diversidad funcional",
+    "marca_actual": [],
+    "texto": "Des d’En Comú Podem ens assegurarem que totes les persones amb diversitat funcional puguin participar, de forma plena i efectiva, en igualtat de condicions que la resta de la ciutadania i a través del dret a vot, en la vida política i pública.\n\nPer això proposem:"
+   },
+   {
+    "id": "ecp-1082",
+    "partido": "ecp",
+    "titular": "Conocer cuántas personas con diversidad funcional no pueden votar",
+    "marca_actual": [],
+    "texto": "- Establir mecanismes per obtenir les dades de la Junta Electoral Central sobre el número de persones amb diversitat funcional que no poden exercir el seu dret a vot."
+   },
+   {
+    "id": "ecp-1083",
+    "partido": "ecp",
+    "titular": "Favorecer que las personas con diversidad funcional recuperen el derecho a voto",
+    "marca_actual": [],
+    "texto": "- Realitzar accions que afavoreixin la recuperació del dret a vot d’aquestes persones."
+   },
+   {
+    "id": "ecp-1084",
+    "partido": "ecp",
+    "titular": "Reformar la LOREG para que nadie con diversidad funcional pierda el voto",
+    "marca_actual": [],
+    "texto": "- Reformar la Llei Orgànica del Règim Electoral General (LOREG), per tal que qualsevol persona amb diversitat funcional pugui exercir el seu dret a vot i no pugui ser privada d’aquest dret en el futur."
+   },
+   {
+    "id": "ecp-1188",
+    "partido": "ecp",
+    "titular": "Reformar la ley electoral para mejorar la proporcionalidad y la participación",
+    "marca_actual": [],
+    "texto": "El sistema territorial de repartiment d’escons actua dificultant l’obtenció d’escons per part de partits petits en circumscripcions amb pocs habitants. Això fa que la representació obtinguda en escons no sigui proporcional al resultat electoral emès en vots. Com a conseqüència, és molt difícil que el sistema de partits canviï i els grans partits (particularment el PP i el PSOE) en surten afavorits.\n\nD’altra banda, la configuració de les llistes electorals ha demostrat ser molt resistent a la representació igualitària de dones i homes, i per tant hi ha una infrarepresentació sistemàtica de les dones, que no han arribat mai al 40% de la cambra tot i la modificació de la llei electoral que es va produir amb l’aprovació de la Llei d’Igualtat (3/2007). Per últim, també cal implementar mesures per garantir que el dret a vot es pot fer efectiu i per incrementar els nivells de participació.\n\nPer tot això proposem fer una reforma de la llei electoral segons els criteris següents:"
+   },
+   {
+    "id": "ecp-1189",
+    "partido": "ecp",
+    "titular": "Equilibrar la proporcionalidad con la proximidad de los representantes al territorio",
+    "marca_actual": [],
+    "texto": "- Millorar la representativitat buscant un equilibri entre, d’una banda, una major proporcionalitat i, de l’altra, una major proximitat dels i les representants amb els seus territoris."
+   },
+   {
+    "id": "ecp-1190",
+    "partido": "ecp",
+    "titular": "Eliminar la recogida obligatoria de avales para presentarse a las elecciones",
+    "marca_actual": [],
+    "texto": "- Eliminar l’obligatorietat de recollida d’avals per presentar-se a les eleccions."
+   },
+   {
+    "id": "ecp-1191",
+    "partido": "ecp",
+    "titular": "Listas electorales cremallera que alternen mujeres y hombres",
+    "marca_actual": [
+     "alternar"
+    ],
+    "texto": "- Promoure la paritat entre homes i dones: implementar el criteri de cremallera (alternar dones i homes successivament en les llistes electorals)."
+   },
+   {
+    "id": "ecp-1192",
+    "partido": "ecp",
+    "titular": "Derogar el voto rogado, alargar el horario de votación y crear urnas móviles",
+    "marca_actual": [],
+    "texto": "- Facilitar el vot anticipat per correu i derogar immediatament el vot pregat per simplificar el procediment relatiu al vot exterior. Allargar l’horari de votació i organitzar “urnes mòbils” que visitin residències de gent gran, hospitals, centres penitenciaris i altres institucions per tal que hi puguin votar persones electores amb dificultats per traslladar-se."
+   },
+   {
+    "id": "ecp-1193",
+    "partido": "ecp",
+    "titular": "Eliminar los bloques electorales en los medios de comunicación",
+    "marca_actual": [],
+    "texto": "- Eliminar els blocs electorals als mitjans de comunicació."
+   },
+   {
+    "id": "ecp-1194",
+    "partido": "ecp",
+    "titular": "Voto para mayores de 16 años y personas inmigrantes, hoy sin derechos políticos",
+    "marca_actual": [],
+    "texto": "El dret de vot és un dret fonamental que ha de ser a l’abast de tota la comunitat política. Això inclou persones que avui com avui, de forma injusta, no el tenen legalitzat malgrat poder patir-ne les conseqüències amb plena responsabilitat: els i les menors a partir dels 16 anys poden veure’s privades de la seva llibertat per ser responsables penals, i les persones que treballen al nostre país han de contribuir mitjançant els seus impostos al nostre Estat social de dret, independentment de si són nacionals o no. Així doncs, ens trobem amb uns ciutadans i unes ciutadanes de segona, amb responsabilitats però sense drets polítics per poder-s’hi pronunciar.\n\nPer això proposem:"
+   },
+   {
+    "id": "ecp-1195",
+    "partido": "ecp",
+    "titular": "Voto de las personas inmigradas en todas las elecciones tras tres años",
+    "marca_actual": [],
+    "texto": "- Garantir el dret de vot per a les persones immigrades en totes les eleccions, a partir dels tres anys de residència."
+   },
+   {
+    "id": "ecp-1196",
+    "partido": "ecp",
+    "titular": "Garantizar el derecho de voto a partir de los 16 años",
+    "marca_actual": [],
+    "texto": "- Garantir el dret de vot a partir dels 16 anys en totes les eleccions."
+   },
+   {
+    "id": "ecp-1197",
+    "partido": "ecp",
+    "titular": "Implantar el voto electrónico remoto en elecciones, referéndums y procesos participativos",
+    "marca_actual": [],
+    "texto": "Proposem desenvolupar un sistema de vot electrònic que permeti poder votar de manera remota, segura i encriptada a tota la ciutadania. El vot electrònic hauria de servir per a qualsevol tipus d’elecció representativa (eleccions europees, generals, catalanes i locals), però també per a la realització de referèndums o qualsevol altre procés de participació ciutadana vinculant. A més, el vot electrònic permetria resoldre la problemàtica que hi ha actualment amb el vot exterior.\n\nPer tant, caldria:"
+   },
+   {
+    "id": "ecp-1198",
+    "partido": "ecp",
+    "titular": "Desarrollar un sistema de voto electrónico seguro, encriptado y vinculado al censo",
+    "marca_actual": [],
+    "texto": "- Desenvolupar un sistema de votació electrònica segur, encriptat i vinculat al cens electoral."
+   },
+   {
+    "id": "ecp-1199",
+    "partido": "ecp",
+    "titular": "Facilitar el voto electrónico a todas las administraciones públicas",
+    "marca_actual": [],
+    "texto": "- Fomentar i facilitar l’ús d’aquesta eina a totes les administracions públiques per tal que pugui ser implementada per a diferents formes de participació (eleccions, referèndums i altres mecanismes participatius) i a qualsevol escala territorial."
+   },
+   {
+    "id": "ecp-1200",
+    "partido": "ecp",
+    "titular": "Usar el voto electrónico para garantizar el voto de los residentes en el extranjero",
+    "marca_actual": [],
+    "texto": "- Utilitzar aquesta eina per garantir el dret de vot de les persones residents a l’estranger."
+   },
+   {
+    "id": "ecp-1233",
+    "partido": "ecp",
+    "titular": "Apoyar a las organizaciones que funcionan en el ámbito internacional",
+    "marca_actual": [],
+    "texto": "- Donar suport a les organitzacions que funcionen o volen funcionar en l’àmbit internacional (per exemple, suport al pagament de quotes a les federacions internacionals) i promoure la creació de xarxes a aquest nivell."
+   },
+   {
+    "id": "ecp-1436",
+    "partido": "ecp",
+    "titular": "Dar permisos de residencia y voto local a británicos y europeos tras el Brexit",
+    "marca_actual": [],
+    "texto": "- Permisos de residència i treball per als ciutadans de la UE residents a Regne Unit i per als britànics al conjunt de la UE i dret d’aquests a sufragi actiu i passiu en les eleccions locals, entre d’altres."
+   },
+   {
+    "id": "ecp-1440",
+    "partido": "ecp",
+    "titular": "Revisar las cuotas de importación y los contingentes arancelarios agrícolas y alimentarios",
+    "marca_actual": [],
+    "texto": "- Revisar les quotes d’importació i contingents aranzelaris agrícoles i alimentaris, conseqüència de la reducció de la capacitat d’absorció del mercat europeu d’aliments. serà més reduïda."
+   },
+   {
+    "id": "encomun-0657",
+    "partido": "encomun",
+    "titular": "Sustituir la fórmula D'Hondt por Sainte-Laguë en el reparto de escaños",
+    "marca_actual": [],
+    "texto": "628. **Reforma da lei electoral para atender ao principio dunha persoa un voto e aumentar a proporcionalidade do sistema.** Substitución da fórmula de repartición de escanos D’Hondt por Sainte Laguë, máis proporcional. Con este cambio na lei electoral atenuarase a diferenza entre a porcentaxe de votos e a porcentaxe de escanos que obtén cada partido, e con iso, as desigualdades no valor do voto e a representación."
+   },
+   {
+    "id": "encomun-0658",
+    "partido": "encomun",
+    "titular": "Voto a los 16 años y para inmigrantes con 2 años de residencia",
+    "marca_actual": [],
+    "texto": "629. **Ampliar o dereito de sufraxio.** Igualación da idade á que se pode votar nun proceso electoral coa idade á que se recoñece capacidade para realizar actividades como traballar, emanciparse ou conducir, os 16 anos. Así mesmo, inclusión do dereito a sufraxio das persoas inmigrantes con 2 anos de residencia no Estado español."
+   },
+   {
+    "id": "encomun-0659",
+    "partido": "encomun",
+    "titular": "Listas cremallera obligatorias, que solo se rompan en beneficio de las mujeres",
+    "marca_actual": [
+     "alternar"
+    ],
+    "texto": "630. **Listas cremalleira en todos os procesos electorais para garantir a presenza de mulleres nas institucións.** Superar a regra de paridade que introduciu a Lei de Igualdade (40-60%), ao facer obrigatorio un sistema de listas cremalleira que só romperá se beneficia ás mulleres. Así se garante que polo menos a metade das persoas con posibilidade de ser representantes políticas sexan mulleres."
+   },
+   {
+    "id": "encomun-0660",
+    "partido": "encomun",
+    "titular": "Elegir el Senado con un sistema más proporcional, similar al del Congreso",
+    "marca_actual": [],
+    "texto": "631. **Reformar a lei electoral do Senado para facelo máis proporcional.** Substituír o sistema maioritario actual, por un sistema máis xusto, similar ao do Congreso."
+   },
+   {
+    "id": "encomun-0661",
+    "partido": "encomun",
+    "titular": "Circunscripción electoral única para Galicia",
+    "marca_actual": [],
+    "texto": "632. **Circunscrición electoral única para Galicia.** Para facer máis efectivo o criterio de “unha persoa, un voto” e que todos os votos dos galegos e galegas nos procesos electorais vallan o mesmo, de tal maneira que a representación institucional de Galicia se corresponda realmente ao sentir da súa xente."
+   },
+   {
+    "id": "encomun-0662",
+    "partido": "encomun",
+    "titular": "Derogar el voto rogado de los residentes en el extranjero",
+    "marca_actual": [],
+    "texto": "633. **Derrogación do voto rogado para garantir a participación dos nosos emigrantes.** Reforma urxente da lei electoral para evitar os grandes problemas burocráticos que se presentan na actualidade aos e as compatriotas que residen no estranxeiro. Desta forma revértese a reforma realizada en 2011, que provocou que o voto desde o estranxeiro baixase dunha porcentaxe do 31% ata niveles de entre o 4% e o 9% nas posteriores citas electorais."
+   },
+   {
+    "id": "encomun-0663",
+    "partido": "encomun",
+    "titular": "Crear una circunscripción electoral exterior para los residentes en el extranjero",
+    "marca_actual": [],
+    "texto": "634. **Unha circunscrición electoral exterior para facer oír a voz de quen vive fóra.** A creación dunha circunscrición exterior, cunha representación política proporcional ao número de residentes no estranxeiro, posibilitará a estas persoas contar cunha canle parlamentaria a través do que poidan facer valer as súas demandas concretas."
+   },
+   {
+    "id": "encomun-0664",
+    "partido": "encomun",
+    "titular": "Garantizar al menos dos debates electorales entre candidatos a la Presidencia",
+    "marca_actual": [],
+    "texto": "635. **Democratizar as campañas electorais.** Garantía de realización de polo menos dous debates entre os ou as candidatas á Presidencia do Goberno, dos que polo menos un celebrarase na televisión pública."
+   },
+   {
+    "id": "encomun-0665",
+    "partido": "encomun",
+    "titular": "Envío único de papeletas y límite a la propaganda electoral",
+    "marca_actual": [],
+    "texto": "636. **Abaratamento das campañas.** Implantación dun sistema de envío único de papeletas que permitirá aforrar millóns de euros de diñeiro público. Limitación do volume de propaganda ou publicidade directa e indirecta que se destina a promover o voto ás candidaturas."
+   },
+   {
+    "id": "encomun-0666",
+    "partido": "encomun",
+    "titular": "Fijar un tope de gasto en campaña electoral y sancionar su incumplimiento",
+    "marca_actual": [],
+    "texto": "637. **Estipulación dun tope de gasto.** Fixación dun tope máximo para a cantidade de gasto en campaña e execución efectiva das sancións por incumprimento da normativa de limitación de gastos."
+   },
+   {
+    "id": "encomun-0675",
+    "partido": "encomun",
+    "titular": "Paridad y elección democrática en los órganos internos de los partidos",
+    "marca_actual": [],
+    "texto": "646. **Participación e democracia nos partidos.** Incorporación da paridade non só ás listas electorais, senón tamén aos órganos internos dos partidos políticos. Os partidos políticos deben empregar métodos democráticos para elixir os responsables dos seus órganos executivos."
+   },
+   {
+    "id": "encomun-0687",
+    "partido": "encomun",
+    "titular": "Elección directa del Consejo General del Poder Judicial por la ciudadanía",
+    "marca_actual": [],
+    "texto": "658. **Reforma do Consello Xeral do Poder Xudicial (CGPJ) para reforzar a súa independencia.** Propoñemos un sistema de elección directa pola cidadanía, e ata que se aprobe a necesaria reforma constitucional, esixiremos a mellora do sistema parlamentario de elección de vogais, para aumentar a pluralidade e a transparencia da elección das doce vocalías de procedencia xudicial, incluíndo a posibilidade de proposta de candidaturas avaladas pola cidadanía e as comparecencias públicas iguais ás de procedencia non xudicial. O CGPJ deberá cumprir escrupulosamente en todos os nomeamentos discrecionais os principios de mérito, capacidade e paridade de xénero, compensando a actual infrarrepresentación de mulleres na cúpula xudicial."
+   },
+   {
+    "id": "encomun-0744",
+    "partido": "encomun",
+    "titular": "Voto municipal de las personas extranjeras sin depender de tratados bilaterales",
+    "marca_actual": [],
+    "texto": "715. **Dereito a sufraxio.** O dereito a sufraxio municipal das persoas estranxeiras deixará de estar vinculado a tratados internacionais bilaterais."
+   },
+   {
+    "id": "erc-0054",
+    "partido": "erc",
+    "titular": "Crítica al sistema electoral por favorecer el bipartidismo y el voto conservador",
+    "marca_actual": [],
+    "texto": "El sistema electoral espanyol actual està dissenyat per afavorir un sistema bipartidista estable, un sistema que ara també ha entrat en crisi. Això és degut a la combinació de circumscripcions petites amb un sistema de prorrateig d’escons poc proporcional, fet que permet obtenir la majoria absoluta amb poc més d’un 35% de vots a la circumscripció. Així, l’actual sistema electoral espanyol a qui beneficia és a les províncies més despoblades i els partits que més se n’han beneficiat han estat el PP i el PSOE, especialment el primer. No és casual que sigui així. El sistema electoral dissenyat a la Constitució –i pactat amb les forces franquistes- estava pensat en reduir la representació dels partits esquerranosos, que concentren el seu vot als territoris més poblats, a l’hora que en beneficiar el vot conservador de les zones rurals.\n\nLa desproporció en el Senat és encara més gran que al Congrés en tant que es basa en un sistema majoritari que encara referma més la lògica bipartidista i perjudica els partits minoritaris.\n\nL’establiment d’un mínim de 4 senadors per província beneficia especialment les zones més despoblades i, en conseqüència, uns determinats territoris (amb uns interessos concrets) i una determinada ideologia (conservadora)."
+   },
+   {
+    "id": "erc-0226",
+    "partido": "erc",
+    "titular": "Argumentos para rebajar la edad de voto a los 16 años",
+    "marca_actual": [],
+    "texto": "La llei electoral espanyola reconeix els drets polítics, com el de sufragi, als 18 anys. Paradoxalment, al 16 anys es pot accedir legalment al mercat laboral, existeix l’obligatorietat de pagar impostos o el ple consentiment als tractaments mèdics. En aquest mateix sentit, cal assenyalar que l’Assemblea Parlamentària del Consell d’Europa va aprovar l’any 2011 la resolució 1826 sobre l’enfortiment de la democràcia mitjançant la reducció de l’edat per votar als 16 anys, en què s’instava els estats membres del Consell d’Europa a permetre el dret al vot a partir d’aquesta edat. La resolució vincula els principis de la democràcia, que exigeixen la participació del major nombre possible de persones en el procés polític i en la presa de decisions, amb la necessitat d’ampliar el dret a votar als 16 anys; i assenyala que l’evolució demogràfica a Europa podria portar a la creixent marginació de la joventut en el procés polític, que corre el risc de ser dominat per qüestions principalment d’interès per a persones de més edat. Malgrat això, el Congrés dels Diputats va rebutjar la proposició de llei d’Esquerra Republicana en què es modificava la llei electoral per tal de permetre el vot als 16 anys."
+   },
+   {
+    "id": "erc-0280",
+    "partido": "erc",
+    "titular": "Impulsar el derecho a voto a partir de los 16 años",
+    "marca_actual": [],
+    "texto": "- **Impulsar el dret a vot a partir dels 16 anys** per implicar els joves en la participació política, ja que si poden pagar impostos o tenir responsabilitats penals, també han de poder decidir el futur mitjançant el vot."
+   },
+   {
+    "id": "erc-0577",
+    "partido": "erc",
+    "titular": "Crear el voto electrónico oficial y potenciar su uso",
+    "marca_actual": [],
+    "texto": "- Crear el **vot electrònic oficial** i potenciar-ne l’ús en tots els àmbits ciutadans."
+   },
+   {
+    "id": "erc-0609",
+    "partido": "erc",
+    "titular": "Cuotas de autónomos según ingresos, bonificaciones y equiparación de derechos",
+    "marca_actual": [],
+    "texto": "- **Donar suport a l’emprenedoria i al treball autònom** amb una administració àgil, progressivitat contributiva amb quotes en funció dels ingressos de l’activitat, baixant la quota a nivells homologables europeus, fomentant mesures com vacances fiscals i bonificacions, i amb l’equiparació de drets amb les persones treballadores per compte d’altri."
+   },
+   {
+    "id": "erc-0772",
+    "partido": "erc",
+    "titular": "Reconocer el derecho a voto a toda la ciudadanía",
+    "marca_actual": [],
+    "texto": "- **Reconèixer el dret a vot a tota la ciutadania**."
+   },
+   {
+    "id": "erc-0840",
+    "partido": "erc",
+    "titular": "Un proyecto educativo de país público, laico, universal y en catalán",
+    "marca_actual": [],
+    "texto": "La República ha de bastir un projecte educatiu de país que garanteixi el dret a l’educació per a tothom i que, prenent com a fonament la igualtat, l’equitat i la justícia social, ofereixi una educació gratuïta i de qualitat. Un model educatiu i d’excel·lència que, com a servei públic, garanteixi la igualtat d’oportunitats i la inclusió educativa, prioritzi la millora dels resultats i, en el qual, la formació professional sigui un element cabdal en l’equitat i en la competitivitat del sistema productiu. Un nou model lleial als valors republicans i compromès fermament en el poder transformador que pot tenir l’educació per formar la ciutadania de la República Catalana i garantir-ne la cohesió social. L’assumpció de quotes creixents de responsabilitat pública per part de tots els centres educatius, amb independència de la titularitat i del projecte educatiu de cada centre, permetrà avançar cap a la integració del conjunt del sistema educatiu en un únic model educatiu públic, laic, universal i en català. En aquest àmbit, els pilars fonamentals de la República són els següents:"
+   },
+   {
+    "id": "cs-0206",
+    "partido": "cs",
+    "titular": "Exigir un 3 % del voto nacional para entrar en el Congreso",
+    "marca_actual": [],
+    "texto": "206. **Reformaremos la Ley Electoral para que los partidos tengan que conseguir un mínimo del 3% del voto nacional para entrar en el Congreso y que España no dependa de los que quieren romperla.** Este umbral será del 6% en el caso de coaliciones electorales. Queremos lograr que todos los electores se vean representados en el Congreso y contar con diputados que trabajen por el interés común de toda España, no sólo de una parte."
+   },
+   {
+    "id": "cs-0207",
+    "partido": "cs",
+    "titular": "Impedir que los fugados de la justicia sean candidatos o reciban dinero público",
+    "marca_actual": [],
+    "texto": "207. **Impediremos que quienes se fuguen de la justicia puedan presentarse a las elecciones y/o beneficiarse del dinero de todos.** Es inadmisible que se destine dinero público a pagar la propaganda separatista y los gastos de Puigdemont y del resto de consellers huidos de la justicia en el extranjero. Con Cs, los políticos fugados de la justicia perderán automáticamente su cargo, no podrán presentarse a ningunas elecciones y no podrán beneficiarse, directa o indirectamente, de recursos o financiación con cargo a los presupuestos públicos."
+   },
+   {
+    "id": "cs-0208",
+    "partido": "cs",
+    "titular": "Mejorar la proporcionalidad del sistema electoral y desbloquear las listas",
+    "marca_actual": [],
+    "texto": "208. **Mejoraremos la proporcionalidad del sistema electoral para asegurar que el reparto de escaños se ajuste a lo votado por los españoles.** Desbloquearemos las listas electorales para que los ciudadanos puedan decidir qué candidatos les representan dentro de la candidatura que elijan."
+   },
+   {
+    "id": "cs-0209",
+    "partido": "cs",
+    "titular": "Eliminar el «voto rogado» de los españoles en el extranjero",
+    "marca_actual": [],
+    "texto": "209. **Eliminaremos el actual sistema de ‘voto rogado’ para los españoles que votan en el extranjero.** El actual sistema, aprobado con los votos de PP, PSOE, CiU y PNV, ha impedido la participación de miles de españoles que residen en el exterior."
+   },
+   {
+    "id": "cs-0210",
+    "partido": "cs",
+    "titular": "Reducir los gastos electorales con un envío único de papeletas",
+    "marca_actual": [],
+    "texto": "210. **Reduciremos los gastos electorales para que cada campaña no suponga un despilfarro a costa del bolsillo de los ciudadanos.** Implantaremos el sistema de mailing único al que se oponen PP, PSOE y los nacionalistas y que ahorrará 20 millones de euros a los españoles con un único envío centralizado de sobres, papeletas e información electoral."
+   },
+   {
+    "id": "cs-0211",
+    "partido": "cs",
+    "titular": "Hacer obligatorios los debates electorales y permitir encuestas al final de campaña",
+    "marca_actual": [],
+    "texto": "211. **Daremos carácter obligatorio a la celebración de debates electorales para que los ciudadanos puedan contrastar las propuestas de cada partido.** Eliminaremos la absurda prohibición sobre la publicación de encuestas electorales en el último tramo de la campaña electoral."
+   },
+   {
+    "id": "cs-0229",
+    "partido": "cs",
+    "titular": "Permitir votar en su lugar de origen a los exiliados por ETA",
+    "marca_actual": [],
+    "texto": "229. **Los exiliados vascos y navarros por el terrorismo de ETA podrán votar en sus lugares de origen.** Reconoceremos a todas las personas que sufran o hayan sufrido persecución o desplazamiento forzoso interno por causa del terrorismo la plena condición de víctimas del terrorismo y el derecho al voto en las elecciones del lugar en que residieran antes de verse forzados a huir."
+   },
+   {
+    "id": "junts-0247",
+    "partido": "junts",
+    "titular": "Bonificar el 50 % de las cotizaciones de trabajadores con guarda legal",
+    "marca_actual": [],
+    "texto": "- En benefici de la coresponsabilitat, implementarem bonificacions del 50 % a les quotes de cotització a la Seguretat Social de les empreses amb treballadors que s’acullin a la guarda legal."
+   },
+   {
+    "id": "junts-0381",
+    "partido": "junts",
+    "titular": "Deducir en sociedades las cuotas de los autónomos societarios",
+    "marca_actual": [],
+    "texto": "- Articular, a l’impost de societats, la possibilitat de deduir les quotes dels autònoms societaris, sempre que hi hagi proporcionalitat entre la seva base de cotització i els rendiments que obté de la societat."
+   },
+   {
+    "id": "junts-0649",
+    "partido": "junts",
+    "titular": "Desplegar infraestructuras tecnológicas para el voto electrónico en Cataluña",
+    "marca_actual": [],
+    "texto": "- Impuls i desplegament d’infraestructures tecnològiques per facilitar el desplegament del vot electrònic a Catalunya."
+   },
+   {
+    "id": "junts-0789",
+    "partido": "junts",
+    "titular": "Crítica: la ley electoral no garantiza el voto de los residentes en el exterior",
+    "marca_actual": [],
+    "texto": "- Avui la llei electoral espanyola no té la capacitat de garantir el dret de vot dels ciutadans espanyols que viuen a l’exterior, tal com s’ha demostrat repetidament, tant a les eleccions generals com a les eleccions al Parlament. Aquesta sí que hauria d’haver estat una prioritat de democràcia, pels governs de l’Estat i en canvi, no ho ha sigut."
+   },
+   {
+    "id": "junts-0820",
+    "partido": "junts",
+    "titular": "Derogar la ley mordaza, la LRSAL, la prisión permanente y el voto rogado",
+    "marca_actual": [],
+    "texto": "- Entre les reformes que legislatives recents que cal derogar citar:\n - La reforma de la Llei orgànica del Tribunal Constitucional,\n - la Llei Mordassa,\n - La Llei de reforma i sostenibilitat de l’Administració local (LRSAL)\n - La reforma del Codi Penal que va incorporar la pena de presó permanent revisable, sinònim de cadena perpètua.\n - La reforma de la Llei electoral relativa al vot per correu de les persones a l’estranger, la qual exigeix el tràmit burocràtic del vot “pregat”, un tràmit que dificulta enormement l’exercici del dret a vot dels no residents. Cal substituir-lo pel vot electrònic."
+   },
+   {
+    "id": "junts-0826",
+    "partido": "junts",
+    "titular": "Voto electrónico desde el exterior y como complemento del presencial",
+    "marca_actual": [],
+    "texto": "- Incorporar eines de democràcia electrònica, com és el vot electrònic per votar des de l’exterior, per substituir el vot per correu o fins i tot per complementar el vot presencial."
+   },
+   {
+    "id": "maspais-0293",
+    "partido": "maspais",
+    "titular": "Reformar la ley electoral para mejorar la proporcionalidad e igualar el voto",
+    "marca_actual": [],
+    "texto": "- **Reforma de la Ley Orgánica de Régimen Electoral General**\nImpulsaremos la reforma de la Ley Orgánica del Régimen Electoral General con el objetivo de mejorar la proporcionalidad. Es necesario igualar el valor del voto de todas las personas con derecho a ejercerlo, evitando así desequilibrios derivados del lugar en el que se ejercita y garantizando que la representación en las instituciones es justa y ecuánime."
+   },
+   {
+    "id": "compromis-0228",
+    "partido": "compromis",
+    "titular": "Mejorar las bonificaciones de cuotas en la inserción de personas en exclusión",
+    "marca_actual": [],
+    "texto": "56. Millorar les bonificacions en les quotes de Seguretat Social en les Empreses d’Inserció i en la contractació indefinida de persones en situació o risc d’exclusió social."
+   },
+   {
+    "id": "compromis-0689",
+    "partido": "compromis",
+    "titular": "Circunscripción electoral autonómica con diputados proporcionales a la población",
+    "marca_actual": [],
+    "texto": "17. La circumscripció electoral serà la comunitat autònoma, a què se li assignarà un nombre de diputats i diputades proporcional a la seua població."
+   },
+   {
+    "id": "compromis-0692",
+    "partido": "compromis",
+    "titular": "Derogar las condenas que impiden ejercer el derecho de voto",
+    "marca_actual": [],
+    "texto": "20. Derogació de les condemnes que impedeixen l’exercici del sufragi actiu."
+   },
+   {
+    "id": "compromis-0693",
+    "partido": "compromis",
+    "titular": "Garantizar la paridad en la representación parlamentaria mediante la cremallera amplia",
+    "marca_actual": [
+     "alternar"
+    ],
+    "texto": "21. Garanties efectives de paritat en la representació parlamentària mitjançant la cremallera ampla."
+   },
+   {
+    "id": "compromis-0694",
+    "partido": "compromis",
+    "titular": "Derogar el voto rogado y simplificar los trámites consulares para votar",
+    "marca_actual": [],
+    "texto": "22. Derogació del “vot pregat” per a les espanyoles i espanyols residents a l’estranger. Simplificació dels tràmits consulars per poder exercir el dret al vot, amb terminis d’enviament i recepció de paperetes raonables."
+   },
+   {
+    "id": "compromis-0695",
+    "partido": "compromis",
+    "titular": "Reconocer el derecho de voto a los 16 años",
+    "marca_actual": [],
+    "texto": "23. Dret al vot als 16 anys."
+   },
+   {
+    "id": "compromis-0894",
+    "partido": "compromis",
+    "titular": "Destinar el 30 % de la nueva construcción a vivienda protegida, con cuota joven",
+    "marca_actual": [],
+    "texto": "9. Impulsarem la promoció pública i reserva de quotes d’habitatges de lloguer a preus inferiors al mercat per a joves què no ultrapassen un nivell màxim d’ingressos, mitjançant una borsa pública d’habitatges. Implementarem l’obligació de destinar un 30% de la nova construcció a vivenda protegida de Protecció Oficial, de Preu taxat i de lloguer; del qual un 7% es destinarà a habitatge jove."
+   },
+   {
+    "id": "compromis-0902",
+    "partido": "compromis",
+    "titular": "Reconocer el derecho de voto a los 16 años",
+    "marca_actual": [],
+    "texto": "16. Dret a vot a 16 anys."
+   },
+   {
+    "id": "compromis-1034",
+    "partido": "compromis",
+    "titular": "Garantizar el sufragio activo y pasivo a las personas migrantes",
+    "marca_actual": [],
+    "texto": "57. Promourem les reformes necessàries per a garantir el dret de sufragi actiu i passiu a les persones migrants."
+   },
+   {
+    "id": "bng-0172",
+    "partido": "bng",
+    "titular": "Reconocer el derecho de voto a los 16 y 17 años",
+    "marca_actual": [],
+    "texto": "- Recoñecer o dereito das mozas e mozos de 16 e 17 anos a poderen votar nas diferentes convocatorias electorais."
+   },
+   {
+    "id": "bng-0231",
+    "partido": "bng",
+    "titular": "Reforma electoral con cuota Hare, circunscripción gallega y sin umbral del 5 %",
+    "marca_actual": [],
+    "texto": "- Reforma estrutural da normativa electoral: implantación do método proporcional directo (cota Hare), estabelecemento da Galiza como circunscrición electoral, eliminación porcentaxes mínimas do 5 por 100 para ter representación, obrigatoriedade do voto secreto en cabina, prohibición de reparto de papeletas, garantía de debates en campaña e asegurar o exercicio do dereito de voto dos mariñeiros embarcados nas frotas de altura."
+   }
+  ]
+ },
+ {
+  "eje": "eje-inviolabilidad-rey",
+  "pregunta": "¿Qué hacer con la inviolabilidad del Rey ante la justicia?",
+  "posiciones": [
+   {
+    "id": "suprimir",
+    "nombre": "Suprimirla"
+   },
+   {
+    "id": "limitar",
+    "nombre": "Limitarla a los actos institucionales"
+   }
+  ],
+  "n": 22,
+  "palabras": 2366,
+  "candidatos": [
+   {
+    "id": "up-0136",
+    "partido": "up",
+    "titular": "Suprimir los aforamientos y acabar con la irresponsabilidad del Rey",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "124. Suprimir los aforamientos y acabar con la irresponsabilidad del Rey. La proliferación de la figura de los aforamientos no ha tenido nada que ver con la protección de los representantes públicos frente a represalias y amenazas de los más poderosos, sino con un sistema de protecciones y favores que permite a los partidos ofrecer cierto privilegio judicial a algunos de sus miembros. Por eso, iniciaremos una acción articulada para la supresión de aforamientos desde las comunidades autónomas y el Estado. Al mismo tiempo, trabajaremos en una reforma constitucional para eliminar el privilegio judicial más grave, que es la ausencia de responsabilidad del Rey, establecida en el artículo 56 .3 de la Constitución, así como el hecho de que, en pleno siglo xxi, la justicia se siga administrando bajo la fórmula arcaica de «en nombre del Rey», cuando, en realidad, esta emana del pueblo. Asimismo, pondremos en marcha una comisión de investigación sobre los negocios de la monarquía con el objetivo de determinar si, por ser irresponsable, es una institución idónea para nuestra democracia."
+   },
+   {
+    "id": "ecp-1103",
+    "partido": "ecp",
+    "titular": "Una república parlamentaria federal con relación confederal con Cataluña",
+    "marca_actual": [],
+    "texto": "Com a força catalana, entenem que és urgent fer una aposta valenta i responsable per donar una sortida democràtica a l’actual situació de bloqueig i divisió en blocs, que impliqui la superació del marc jurídic de l’estat de les autonomies i un projecte compartit basat en la fraternitat entre Catalunya i la resta de pobles que conformen l’estat espanyol, si així ho decideix lliurement la ciutadania en referèndum. Un nou marc que reconegui la plurinacionalitat, la pluriculturalitat i el plurilingüisme que existeixen al conjunt de l’Estat, i una nova relació entre pobles lliures i iguals. Una aposta que es fonamenti en el desplegament d’una proposta territorial pròpia que sigui visibilitzada com una solució d’àmplies majories: una república parlamentària federal, amb una relació de caràcter confederal respecte Catalunya i les nacions que així ho decideixin. Aquest model es concretaria a través d’acords bilaterals amb el marc d’un Estat Plurinacional. Per desenvolupar aquest objectiu En Comú Podem ens diferenciem tant de la via unilateral independentista com de l’immobilisme centralista i monàrquic, tot definint amb claredat una proposta pròpia que parteixi del reconeixement mutu de totes les posicions. Enfront el fracàs evident d’aquestes dues vies (la unilateral i la immobilista), nosaltres continuem apostant fermament per la via del diàleg."
+   },
+   {
+    "id": "ecp-1119",
+    "partido": "ecp",
+    "titular": "Transformar España en un Estado plurinacional como república parlamentaria federal",
+    "marca_actual": [],
+    "texto": "Espanya, com a país de països, ha de construir-se com un Estat Plurinacional on totes les nacions i comunitats polítiques puguin desenvolupar-se en un marc igualitari i solidari, sense imposicions. Un estat que es construeixi valorant i dignificant la seva rica diversitat nacional, cultural i lingüística.\n\nL’Estat Espanyol ha d’adoptar una nova forma política que s’ajusti a la seva realitat, a la seva pluralitat nacional. Proposem, en aquest sentit, iniciar un procés de canvis constituents per transformar l’Estat espanyol en un Estat Plurinacional. És a dir, un estat format per diferents nacions que comparteixen sobirania. Un estat que adoptarà la forma d’una República parlamentària federal i que reconeixerà Catalunya com una nació amb sobiranies plenes i lliurement compartides.\n\nAquesta nou model territorial per a l’Estat espanyol es concretaria, com a mínim, en les següents qüestions:"
+   },
+   {
+    "id": "encomun-0725",
+    "partido": "encomun",
+    "titular": "Suprimir la inviolabilidad del Rey mediante una reforma constitucional",
+    "marca_actual": [
+     "suprimir"
+    ],
+    "texto": "696. **Supresión da inviolabilidade do Rei.** Ao mesmo tempo traballarase nunha reforma constitucional para eliminar a ausencia de responsabilidade do Rei establecida no artigo 56.3 da Constitución, de tal maneira que se faga efectivo o artigo 14, que proclama que os españois son iguais ante a lei."
+   },
+   {
+    "id": "encomun-0726",
+    "partido": "encomun",
+    "titular": "Comisión de investigación sobre los negocios de la monarquía",
+    "marca_actual": [],
+    "texto": "697. **Comisión de investigación sobre os negocios da monarquía,** co obxectivo de determinar se é unha institución idónea para a nosa democracia."
+   },
+   {
+    "id": "encomun-0828",
+    "partido": "encomun",
+    "titular": "Crítica a la herencia de la Transición y rechazo de la monarquía",
+    "marca_actual": [],
+    "texto": "Hoxe sabemos que a herdanza derivada da Transición levounos a unha democracia feble, raquítica, inzada de eivas derivadas da forza que aínda tiñan aqueles que estenderon unha longa noite de pedra durante 40 anos. Entraron en democracia mudando simplemente de chaqueta, e así conquistaron institucións democráticas para perpetuar o silencio sobre a súa responsabilidade. Así puideron asentarse modelo monárquico, modelo territorial e modelo relixioso. Por riba, eles mesmos converteron en papel mollado os principais dereitos consagrados na Constitución Española, á que atacaron de forma aldraxante cando reformaron o artigo 135 para dar acubillo ás políticas de recortes do neoliberalismo.\n\nNunha democracia o pobo elixe o modelo de Estado. E elixe as persoas que representan a ese Estado. Por iso estamos en contra da Monarquía; unha institución non democrática herdada de tempos xa pasados, con potestades e dereitos que só ela ten, o que contravén a noción de igualdade, e que xa pasou á historia na maior parte do mundo occidental, onde moitos estados adoptan a forma de República."
+   },
+   {
+    "id": "encomun-0833",
+    "partido": "encomun",
+    "titular": "Referéndum vinculante sobre monarquía o república y Estado centralizado o federal",
+    "marca_actual": [],
+    "texto": "799. **Referendo para elixir o modelo de Estado.** Realización dun referendo vinculante no que a cidadanía decida entre Monarquía ou República, entre Estado centralizado e Estado federal."
+   },
+   {
+    "id": "erc-0049",
+    "partido": "erc",
+    "titular": "Crítica a la monarquía de 1978 como continuidad del franquismo",
+    "marca_actual": [],
+    "texto": "La Constitució Espanyola del 1978 va reconèixer com a cap de l’Estat el rei Joan Carles de Borbó i Borbó, hereu i successor del dictador Franco, que el 1969 havia jurat els _Principios del Movimiento Nacional y Leyes Fundamentales del Reino_ . D’aquesta manera, el franquisme es perpetuava a les més altes institucions de l’Estat amb la monarquia com a insígnia. La democràcia espanyola nascuda el 1978 negava així la legítima legalitat republicana enderrocada pel cop d’estat feixista i sense permetre que la ciutadania decidís en referèndum sobre el model d’estat.\n\nA la Constitució del 1978, la figura del rei, com a cap d’estat i cap de les forces armades, manté els seus privilegis i poder militar, i és l’últim responsable de l’actuació de l’Exèrcit, com va quedar en evidència la nit del 23-F, quan Joan Carles de Borbó va ordenar aturar un cop d’estat en què, fos com fos, hi estava relacionat."
+   },
+   {
+    "id": "erc-0050",
+    "partido": "erc",
+    "titular": "Crítica a los privilegios y la inviolabilidad del Rey",
+    "marca_actual": [],
+    "texto": "La dinastia de Borbó és hereva de Felip V, el rei que va ocupar els territoris dels Països Catalans per dret de conquesta i va suprimir les seves llibertats i institucions. Felip VI, en el seu discurs del 3 d’octubre del 2017, es va mostrar hereu d’aquesta tradició autoritària legitimant la repressió violenta contra la ciutadania que volia votar en el referèndum de l’1 d’octubre.\n\nLa Constitució espanyola consagra els privilegis de la figura del cap d’estat establint una discriminació per raó de naixença en atorgar a una família l’exclusivitat d’ocupar la més alta institució de l’Estat, al marge que tingui o no la capacitat d’assumir aquesta responsabilitat. Un privilegi que, a més, és un precepte masclista, ja que posa l’home al davant de la dona.\n\nEn la mateixa Constitució es declara que la persona del rei és inviolable i que no està subjecte a cap tipus de responsabilitat, de manera que s’avala la seva absoluta impunitat davant de qualsevol delicte que pugui cometre. La figura del rei i la institució monàrquica són, a més, intocables, un clar límit a la llibertat d’expressió. Així, cremar una foto del rei, fer una cançó ofensiva contra la seva figura o fer-ne sàtira en una revista d’humor desencadena una immediata i contundent resposta repressiva per part de l’Estat."
+   },
+   {
+    "id": "erc-0051",
+    "partido": "erc",
+    "titular": "Crítica a la falta de transparencia económica y al sueldo del Rey",
+    "marca_actual": [],
+    "texto": "Així mateix, la monarquia està exempta de la plena transparència econòmica i del preceptiu control i fiscalització a qualsevol institució democràtica, de manera que no té cap tipus d’obligació de comparèixer davant del Congrés dels Diputats per retre comptes per la seva actuació, posant en entredit el mateix concepte de monarquia parlamentària.\n\nEl rei cobra gairebé 8 milions d’euros a l’any, la qual cosa significa que cobra més de 21.600 euros al dia, és a dir, cobra en un dia més que un mileurista en tot l’any i en quatre dies més que el mateix president del govern espanyol (80.953 euros anuals). El règim intenta confondre la ciutadania fent veure que aquesta despesa és per sostenir totes les responsabilitats del cap d’estat i tota la casa reial. Això no és cert, ja que s’incorporen altres partides pressupostàries a altres ministeris dedicades a sostenir l’activitat i les funcions del cap d’estat i al manteniment de la seva infraestructura. Sigui com sigui, entre l’assignació constitucional i altres possibles negocis opacs, la revista _Forbes_ situa Joan Carles de Borbó com una de les més grans fortunes mundials, una fortuna que xifra en uns 2.000 milions d’euros. Enguany, els pressupostos presentats pel PSOE incrementaven el salari del rei en 111.890 euros"
+   },
+   {
+    "id": "erc-0052",
+    "partido": "erc",
+    "titular": "La monarquía como perpetuación de privilegios señoriales y esencia del régimen del 78",
+    "marca_actual": [],
+    "texto": "Així, la monarquia acaba significant la perpetuació d’uns privilegis senyorials, hereus del sistema feudal, en què una classe social privilegiada manté extensos latifundis i títols nobiliaris en una Espanya que pateix la manca d’una reforma agrària, condemnant els treballadors jornalers del sud peninsular a la seva submissió, com bé denuncien els companys del Sindicato Andaluz de Trabajadores. Si bé és cert que avui dia els títols nobiliaris no comporten privilegis ni beneficis econòmics directament, aquesta distinció facilita l’accés a unes relacions econòmiques i socials i a un prestigi social que els permet tenir informació, influència i poder.\n\nLa monarquia no és només, doncs, el paradigma del règim del 78, sinó que n’és l’essència. El règim del 78 és l’adaptació constitucionalitzada de la monarquia espanyola a un sistema de baixa qualitat democràtica sustentat per una oligarquia hereva del franquisme que ocupa els poders fàctics de l’Estat."
+   },
+   {
+    "id": "erc-0053",
+    "partido": "erc",
+    "titular": "Abolir la monarquía y constituir repúblicas en Cataluña, el País Valenciano y Baleares",
+    "marca_actual": [],
+    "texto": "Esquerra Republicana hem denunciat reiteradament aquest règim monàrquic i militar, estendard del nacionalisme uniformitzador espanyol, que perpetua una situació de privilegi, opacitat, discriminació i impunitat que no hauria de tenir cabuda en una societat democràtica. De fet, la mesa del Congrés dels Diputats ha rebutjat sistemàticament les més 100 preguntes que hem presentat per qüestionar la monarquia. Així mateix, la majoria parlamentària monàrquica ha rebutjat totes les propostes d’Esquerra Republicana tendents a la fiscalització de la monarquia, a la rebaixa del seu salari o a la creació d’una comissió d’investigació per investigar els seus privilegis.\n\nEn definitiva, Esquerra Republicana apostem per l’abolició de la monarquia i l’establiment de la República, en solidaritat amb totes les repúbliques ibèriques que es vulguin constituir lliurement. I evidentment, per la constitució de repúbliques a Catalunya, al País Valencià i a les Illes Balears, amb la construcció d'uns Països Catalans lliures i independents amb drets per a tothom."
+   },
+   {
+    "id": "erc-0082",
+    "partido": "erc",
+    "titular": "La República Catalana como palanca para otras repúblicas en la península ibérica",
+    "marca_actual": [],
+    "texto": "La concepció republicana d’Espanya és la d’un conjunt de nacions i pobles sobirans que compartim vincles comuns i convivim de manera fraternal en l’espai peninsular. Res més lluny de l’Espanya centralista, autoritària i uniformitzadora que se’ns ha volgut imposar. Així, la creació d’una República Catalana ha de ser vista com a palanca de canvi per a la constitució d’altres repúbliques a la península Ibèrica que convisquin en fraternitat i respecte mutu. Unes repúbliques que enforteixin les relacions entre si amb un nou model de cooperació entre iguals que respecti la sobirania de cadascuna. En definitiva, la República Catalana és també una oportunitat perquè la societat espanyola progressista i republicana posi en qüestió el règim monàrquic del 78 i avanci cap a la instauració d’un sistema republicà. En aquest àmbit, els eixos fonamentals són els següents:"
+   },
+   {
+    "id": "erc-0083",
+    "partido": "erc",
+    "titular": "Desmontar el régimen del 78 y favorecer la instauración de repúblicas en España",
+    "marca_actual": [],
+    "texto": "1. **Desmuntar el règim del 78.** El republicanisme català ha estat l’únic moviment que ha estat capaç de posar en entredit les estructures del règim monàrquic. La consecució de la República Catalana pot esdevenir un revulsiu que ajudi a crear les circumstàncies favorables que posin en qüestió la monarquia i afavoreixin la instauració de repúbliques a Espanya."
+   },
+   {
+    "id": "erc-0087",
+    "partido": "erc",
+    "titular": "Apoyar la convocatoria de un referéndum sobre monarquía o república",
+    "marca_actual": [],
+    "texto": "- **Donar suport a la convocatòria d’un referèndum sobre monarquia o república**."
+   },
+   {
+    "id": "erc-0090",
+    "partido": "erc",
+    "titular": "Aprobar una ley orgánica de fiscalización parlamentaria y económica de la monarquía",
+    "marca_actual": [],
+    "texto": "- **Aprovar una llei orgànica de fiscalització parlamentària i econòmica de la monarquia** de les seves activitats i del compliment de les seves obligacions fiscals."
+   },
+   {
+    "id": "cs-0220",
+    "partido": "cs",
+    "titular": "Ampliar los derechos fundamentales y eliminar la preferencia del varón en la Corona",
+    "marca_actual": [],
+    "texto": "220. **Ampliaremos el catálogo de derechos fundamentales.** Incorporaremos nuevas realidades, como el derecho a la salud, a la atención a la dependencia, a la conciliación, a la transparencia y al acceso a la información pública. Eliminaremos la preferencia del varón sobre la mujer en la sucesión de la Corona y blindaremos el matrimonio entre personas LGTBI. Impulsaremos la modificación del artículo 49 de nuestra Constitución para pasar de una concepción médico asistencial de la discapacidad a la nueva realidad garantista de derechos e igualdad de oportunidades que demanda la Convención internacional de Derechos de las Personas con Discapacidad suscrita por España."
+   },
+   {
+    "id": "junts-0851",
+    "partido": "junts",
+    "titular": "Desfranquizar la vida institucional, con reparación a las víctimas y abolición del monarca",
+    "marca_actual": [],
+    "texto": "Entenem aquest procés de desfranquització de la vida institucional, política i ciutadana de l’Estat espanyol com un acte eficaç de dignificació, reparació i reconeixement real de les víctimes, de coneixement de la història, de reconciliació i de qualitat democràtica.\n\nLa desfranquització també ha de comportar l’abolició del monarca, que va ser posat a dit pel dictador.\n\nDe la mateixa manera, no és admissible que es parli d’un procés de desfranquització a la vegada que tornin a haver presos polítics perseguits per les seves idees. Als adversaris polítics se’ls combat en el debat polític –en igualtat de condicions- i a les urnes, no se’ls combat tancant-los a la presó, vulnerant drets fonamentals, aplicant l’art.155, ni procedint a la recentralització. Desfranquitzar la vida política és avançar cap a una democràcia de qualitat."
+   },
+   {
+    "id": "pnv-0216",
+    "partido": "pnv",
+    "titular": "Suprimir los aforamientos y la inviolabilidad del Rey en actos no institucionales",
+    "marca_actual": [
+     "limitar"
+    ],
+    "texto": "- **Supresión de los aforamientos y de la inviolabilidad del Rey.** En cuanto a la eliminación de aforamientos, y en línea con la mayoría de los países de nuestro entorno, entendemos que deberían ser eliminados, incluida la inviolabilidad del Rey en actos no institucionales."
+   },
+   {
+    "id": "compromis-0828",
+    "partido": "compromis",
+    "titular": "Convocar un referéndum para elegir entre monarquía y república",
+    "marca_actual": [],
+    "texto": "La democràcia espanyola té un deute pendent amb la societat, com és la convocatòria d’un referèndum que permeta a la ciutadania optar entre continuar sent serfs o ser ciutadans lliures, optar entre la monarquia o la república com a model d’Estat. Per això considerem necessari que s’inicie la consulta i reforma constitucional que permeta al poble sobirà manifestar-se amb total llibertat al respecte per abordar la reforma constitucional necessària."
+   },
+   {
+    "id": "cup-0015",
+    "partido": "cup",
+    "titular": "Abolir la monarquía como paso previo a la soberanía de los pueblos",
+    "marca_actual": [],
+    "texto": "- **b. Abolició de la Monarquia**, com a pas previ i imprescindible a l’articulació d’unes relacions entre els pobles de l’Estat basades en la solidaritat i la igualtat, la independència dels pobles, i la seva plena sobirania política i econòmica. Combatrem el règim del 78, representat per la seva monarquia corrupta i tot els aparells judicials, militars i d’Estat, continuadors del franquisme; i combatrem, igualment, totes les seves expressions, tant en l’àmbit de la memòria, lluitant per la recuperació i la reparació, com en el present enfrontant-nos al feixisme i a totes les seves expressions."
+   },
+   {
+    "id": "cup-0036",
+    "partido": "cup",
+    "titular": "Denuncia de la monarquía como cima de una estructura de poder corrupta",
+    "marca_actual": [],
+    "texto": "- **b. Denunciem i assenyalem la monarquia com el cim d’aquesta estructura de poder corrupta**, un poder constitucionalment inviolable, que exerceix la funció de representació simbòlica de la unitat i inviolabilitat de l’Estat, i que, aprofitant-se d’aquesta posició, es reprodueix fent els seus propis negocis privats."
+   }
+  ]
+ }
+]

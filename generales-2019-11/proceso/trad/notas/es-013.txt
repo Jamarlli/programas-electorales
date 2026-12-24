@@ -1,0 +1,53 @@
+general: mismas decisiones que en es-012 y en los lotes de ERC de generales-2023-07: «haver de» → «tener que», «cal» → «hay que», «País Valencià/Països Catalans» → «País Valenciano/Países Catalanes», «tothom» → «todo el mundo», «esdevenir» → «convertirse en», «estat/Estat» y «govern/Govern» con la caja del original; se deja «Generalitat de Catalunya». Los pasajes que se repiten en 2023 siguen aquella traducción (0386, 0387, 0388, 0434, 0490, 0491, 0503, 0523 a 0527…).
+general: quitados los espacios sobrantes alrededor de las cursivas (0395, 0405, 0415, 0427, 0443, 0481, 0512, 0516); sin punto final donde el original no lo lleva (0467, 0468).
+general: «MEUR» se copia; «Institut Català de Finances» → «Instituto Catalán de Finanzas»; «Agència Tributària de Catalunya» → «Agencia Tributaria de Cataluña»; «R+D+I» y «R+D+i» → «I+D+i»; «regla de (la) despesa» → «regla de gasto» (0399, 0400, 0440); «jaciments d'ocupació» → «yacimientos de empleo».
+erc-0354: «suïcidi assistir» (errata) → «suicidio asistido».
+erc-0356, 0449, 0532: «recerca i investigació», «investigació, recerca», «recerca investigadora» → «investigación» una sola vez: en castellano son la misma palabra (como en 2023 con erc-0561). «malalties minoritàries» → «enfermedades minoritarias», como en ECP.
+erc-0372: la negrita del original parte la palabra («ordinàri** a de») → «ordinaria** de».
+erc-0379: «contractats com a consellers» → «como consejero» (un solo presidente en cada caso).
+erc-0380: «les retallades… va començar» → «empezaron» (concordancia).
+erc-0382: «com gran part aquest sector» → «gran parte de este sector»; «diners públic» → «dinero público»; «se'l decidia rescatar» → «se decidía rescatarlo».
+erc-0384: «basada en el totxo» → «basada en el ladrillo»; «el problema havia estat que les caixes havien estat» con la repetición mantenida.
+erc-0386: «Una de les grans perjudicades… van ser les petites i mitjanes d'empreses» → «Unas de las grandes perjudicadas… fueron las pequeñas y medianas empresas» (erratas).
+erc-0387: «els que més menys guanyen» → «los que menos ganan» (sobra «més»), como en 2023. «la economía productiva soporte mayor carga impositiva que las grandes empresas», literal.
+erc-0389: «_ajustos_» → «_ajustes_», cursiva mantenida.
+erc-0390: «‒-o les seves filials‒», «del l'IBEX», «pel l'administració» (erratas) corregidas.
+erc-0391: «les rendes del capital tributen més que les rendes del treball» se traduce tal cual, aunque el original parece haberlo escrito al revés (0393, 0406 y 0433 dicen lo contrario).
+erc-0392: «n'ha sigut partícip» → «ha sido partícipe de ello»; «el govern… havien previst» mantiene el plural; «tipus d'interès reduït» → «tipo de interés reducido», literal (es un tipo impositivo).
+erc-0394: «R+D+i / R+D+I» unificados en «I+D+i».
+erc-0395: «inferiors que als qualsevol regió… inferiors que el de l'Estat» → «inferiores a los de cualquier región… a los del Estado» (concordancia con «salarios»).
+erc-0396: «dèficit fiscal a l'Estat» → «con el Estado»; quitada la comilla simple que sobra tras «interterritorial”»; «les ha reforçat» mantiene el singular (sujeto poco claro).
+erc-0397: «Fons de Liquiditat Autonòmica» → «Fondo de Liquidez Autonómico» (nombre oficial); quitadas las comas entre sujeto y verbo («l'Estat, disposa»).
+erc-0398: «va imposar una demanda al govern» (errata de «interposar») → «interpuso una demanda contra el gobierno». «basada» puede ir con «falta» o con «financiación»; en el original va con «finançament».
+erc-0399: «arran la reforma» → «a raíz de la reforma»; «fons immigració» → «fondo inmigración», sin añadir preposición.
+erc-0400: «tenir-los aturats» → «tenerlo parado» (el superávit); «de de la restricció» → «de la restricción».
+erc-0401: «La crisi de econòmica» → «La crisis económica»; «força més preocupant» → «bastante más preocupante».
+erc-0403: «ha generat de profundes desigualtats» → quitado el «de»; «només 9,7%» → «solo un 9,7 %».
+erc-0404: «la problemàtica… no han estat abordada» → «no ha sido abordada» (concordancia).
+erc-0405: «de l'economia social» queda dependiendo de «la financiación», como en el original.
+erc-0406: «alts índex» → «altos índices»; «tot just es comença a superar ara» → «apenas se empieza a superar ahora».
+erc-0413: «remuneració dels riscos assolits» → «riesgos alcanzados», literal; parece errata de «assumits» (asumidos).
+erc-0416: «impostos actuals que recapten diferents àmbits administratius» → «que recaudan diferentes ámbitos administrativos», con la misma ambigüedad de sujeto.
+erc-0419: el paréntesis de «(ex: sicav» no se cierra en el original; cerrado tras «sicav».
+erc-0426: «centrat en» → «centrada», referido a «financiación»; también podría ser el «sector productivo».
+erc-0432: «Incorporació de la política de competència en el mercat lliure d'elements com…» literal; parece querer decir «incorporación a la política de competencia… de elementos como…».
+erc-0436: «aplicar la taxa digital proposada per la Comissió a tots els estats membres» → «en todos los estados miembros».
+erc-0437: «la introducció clàusules» → «la introducción de cláusulas».
+erc-0439: «Eliminar les empares a l'elusió dels terminis» → «Eliminar los amparos a la elusión de los plazos», literal (= la protección legal de la que se valen para eludirlos).
+erc-0443: «l'_asset_ management» → «el _asset_ management», cursiva solo en la primera palabra, como en el original.
+erc-0444: «lands alemanys» → «länder alemanes»; «European Competition Network» se deja en inglés, como en el original.
+erc-0446: «L'activitat… ajuda… i són la base» → «ayuda… y es la base» (concordancia).
+erc-0447: «a partir de l'aplicació de pràctiques agràries li permetin» literal; falta algo en el original (en 2023 la frase es otra).
+erc-0458: «primer sector» → «primer sector», literal (= sector primario).
+erc-0460: «dels centre de recerca» → «de los centros»; «per la sanitat» → «para la sanidad».
+erc-0463: «en reculli i estructuri les actuacions» → «recoja y estructure sus actuaciones»: el «en» se refiere a la estrategia o a la política marítima.
+erc-0469: «crisi de la fruita dolça» aparece dos veces en el original y se mantiene. «fruita dolça» → «fruta dulce».
+erc-0478: «posant a disposició les infraestructures… a les empreses» → «poniendo las infraestructuras… a disposición de las empresas».
+erc-0485: «persones vulnerables i discapacitades» → «personas vulnerables y discapacitadas», literal.
+erc-0488: «Rodalies» sin traducir, como en 2023; sublista con la sangría de un espacio del original.
+erc-0499: «mecanismes de transparència, control intern… i clàusules abusives per aturar…» enumeración suelta mantenida.
+erc-0502: «Transposar la directiva… i reformes profundes» sin verbo para «reformas», como en el original.
+erc-0515: «ocupació laboral» → «ocupación laboral».
+erc-0520, 0521: «esdeveniments» → «eventos» (en deporte, 2023 usó «acontecimientos»); «marca Catalunya» → «marca Cataluña».
+erc-0536: «sostres de vida» (errata de «vidre») → «techos de cristal».
+erc-0540: «Universitat Rei Juan Carlos» → «Universidad Rey Juan Carlos».

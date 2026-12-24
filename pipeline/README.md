@@ -2,7 +2,7 @@
 
 De los PDF de los programas de una elección a la exportación que lee `scripts/construir.py`: Markdown limpio, extractos con su página, temas, posturas en las preguntas de contraste y traducción al castellano.
 
-Son los scripts de [Programas 29N](https://github.com/Jamarlli/programas29N) (`main`, commit `b7fbb2c`), con lo que estaba sin commit en el equipo del autor (rama `traspaso-programas29n`, commit `70c4b61`): `limpia_uno.py` y `segment.py` por elección y la `exportar()` de `build_web.py`. Las reglas y los formatos son los mismos; cambian las rutas, que ahora son las de cada elección, y lo que estaba fijado a 2026. La web (`build_web.py`, `bundle.py`, `i18n.py`, `mapa_ccaa.cjs`) se queda en Programas 29N.
+Son los scripts de [Programas 29N](https://github.com/Jamarlli/programas29N) (`main`, commit `b7fbb2c`), con lo que estaba sin commit en el equipo del autor: `limpia_uno.py` y `segment.py` por elección y la `exportar()` de `build_web.py`. Las reglas y los formatos son los mismos; cambian las rutas, que ahora son las de cada elección, y lo que estaba fijado a 2026. La web (`build_web.py`, `bundle.py`, `i18n.py`, `mapa_ccaa.cjs`) se queda en Programas 29N.
 
 ## Requisitos
 
@@ -52,7 +52,7 @@ Un encargo a un subagente es corto: le dice qué instrucciones seguir, la elecci
 
 ### 1. Programas (a mano)
 
-La elección tiene que estar en `elecciones.json`. Con los PDF ya en `<eleccion>/fuentes/programas/`, se escribe `<eleccion>/proceso/partidos.json`. Buscar y bajar los PDF no es parte de este pipeline: lo hacen otros procesos, que apuntan lo que encuentran en `<eleccion>/programas-buscados.json`. (El encargo de búsqueda de Programas 29N y su brief están en la rama `traspaso-programas29n`, `traspaso/trabajo/encargos.md` y `traspaso/trabajo/busqueda/brief-busqueda.md`; no se han portado.)
+La elección tiene que estar en `elecciones.json`. Con los PDF ya en `<eleccion>/fuentes/programas/`, se escribe `<eleccion>/proceso/partidos.json`. Buscar y bajar los PDF no es parte de este pipeline: lo hacen otros procesos, que apuntan lo que encuentran en `<eleccion>/programas-buscados.json`.
 
 `limpia_uno.py` apunta en la cabecera de cada Markdown el sha256 del PDF del que sale (`sha256_pdf`). `segment.py` y `actualizar_extractos.py` lo comprueban antes de trocear y paran si el PDF falta o es otra copia, porque las páginas de los extractos salen de él; `coverage.py` avisa. Si el PDF ha cambiado de verdad, se vuelven a pasar `conv_uno.py` y `limpia_uno.py` y se usa `actualizar_extractos.py`.
 
@@ -166,7 +166,7 @@ Respecto a lo que publicó Programas 29N hay dos posturas más, `comuns-0403` en
 
 ## Plantillas de encargo
 
-Adaptadas de los primeros encargos reales de cada tipo en Programas 29N (`traspaso/trabajo/encargos.md` de la rama `traspaso-programas29n`). `<repo>` es la ruta del repositorio y `<scratch>`, una carpeta temporal propia de cada subagente.
+Adaptadas de los primeros encargos reales de cada tipo en Programas 29N. `<repo>` es la ruta del repositorio y `<scratch>`, una carpeta temporal propia de cada subagente.
 
 ### Limpieza de un programa
 

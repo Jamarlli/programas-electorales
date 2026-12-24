@@ -1,0 +1,51 @@
+general: mismos criterios que es-001…012: «cal» → «hay que / es necesario»; «haver de» → «tener que» (alguna vez «deber»); «donar suport» → «dar apoyo»; «ocupació» laboral → «empleo», «atur» → «paro», «prestacions d'atur / de desocupació» → «prestaciones por desempleo»; «tot / bo i + gerundio» → gerundio solo; «estat espanyol», «Govern de l'estat» con la mayúscula o minúscula del original.
+general: topónimos en su forma castellana: «Comunidad Valenciana», «Castellón», «Valencia», «Júcar», «Turia», «Palancia», «Azud de la Marquesa» (0240, 0448, 0449, 0471, 0472, 0473). «Generalitat» se deja. Comprobar que es-019, 021 y 022 (mismo programa) hacen lo mismo con «Comunitat Valenciana».
+general: sin punto final donde el original no lo lleva (0279 a 0285, 0293, 0326, 0354, 0379, 0410 a 0416, 0473).
+compromis-0199, 0200: «treballadores de la llar» → «trabajadoras del hogar» (femenino del original); en 0204, «persones treballadores de la llar» → «personas trabajadoras del hogar».
+compromis-0205: «una fiscalitat justa equitativa» → «justa, equitativa» (añadida la coma que falta).
+compromis-0218: «les persones consumidores coneguen que en adquirir… contribueix» → «contribuyen» (concordancia).
+compromis-0222: «les Empreses d'Inserció i a les Cooperatives» → «a las Empresas… y a las Cooperativas» (preposición desigual en el original).
+compromis-0230: «serveis d'ajut personal i social» → «servicios de ayuda personal y social», literal; el nombre legal en castellano es «ajuste personal y social».
+compromis-0233, 0373, 0425: verbo en singular con sujeto doble → plural (concordancia). En 0240, «la falta… y la infradeclaración… es un hecho» se deja en singular.
+compromis-0239: «etc..» → «etc.»; 0238: guiones desiguales igualados («–delegados de prevención–»).
+compromis-0246: «dotant-lo dels límits socials» → «dotándolo» (se refiere a «el mantenimiento»), como el original.
+compromis-0246: «llançaments» → «lanzamientos» (término judicial).
+compromis-0250: «als arrendataris que lloguen per sota d'un preu» → «a los arrendatarios que alquilen», literal; por el sentido parece querer decir «arrendadores».
+compromis-0255: «els anomenats “passis”» → «los llamados “pases”».
+compromis-0256: «avantatges socials de les SOCIMI» → «ventajas sociales», literal (parece errata por «fiscals»); el desarrollo de la sigla se traduce tal como está.
+compromis-0245, 0261: el mismo texto dos veces en el original, traducido igual.
+compromis-0274: «pilota valenciana» → «pelota valenciana».
+compromis-0276: «travesses esportives» → «quinielas deportivas».
+compromis-0290: falta la puntuación entre «la transición justa» y «En términos generales»; se deja igual. «el cessament… acompanyada» → «acompañado» (concordancia).
+compromis-0289, 0301: «planejament» → «planificación».
+compromis-0302: «R+ D+i» → «I+D+i» (espacio sobrante).
+compromis-0314: «tot possibilitant estar presents» → «posibilitando estar presentes», literal, sin sujeto claro.
+compromis-0315: «illes de finques» → «manzanas de fincas» («finca» en valenciano es el edificio de viviendas).
+compromis-0316: «Reial decret llei RDL 15/2018» → «Real decreto-ley RDL 15/2018», con la repetición del original.
+compromis-0327, 0335: propuesta repetida en el original; también 0369 y 0377, 0371 y 0382 (con pequeñas diferencias, que se mantienen: «claramente» / «netamente»).
+compromis-0346: «Construirem dades» → «Construiremos datos», literal; «afecció» → «afección».
+compromis-0349: «Redimensionarem l'entitat de macroplantes» → «la entidad de macroplantas», literal y oscuro.
+compromis-0351: «per què es puguen» → «para que se puedan» (errata por «perquè»).
+compromis-0360: «punts nets» → «puntos limpios».
+compromis-0376, 0458, 0467, 0486: erratas de artículo («el canals», «maximització del serveis», «del costos», «del zoològics») corregidas.
+compromis-0380: «lleis bàsiques de Muntanyes, de Costes» → «leyes básicas de Montes, de Costas» (nombre de la Ley de Montes en castellano).
+compromis-0388, 0396, 0397: «delimitació i fitació» → «delimitación y amojonamiento», literal (el término legal es «deslinde»); «vies ramaderes» → «vías pecuarias».
+compromis-0395: los desarrollos de LIC («Lugares de Interés Comunitario») y ZEPA («Zonas de Especial Importancia para las Aves») se traducen como están, aunque no coinciden con los nombres oficiales.
+compromis-0396: «que encara no ha estat delimitades» → «no han sido» (concordancia).
+compromis-0401: «la modificació de la llei 33/2015 que modifica la llei 42/2007», literal; leyes en minúscula como el original (también 0482).
+compromis-0409: «agrupades 7 eixos» → «agrupadas en 7 ejes» (falta la preposición); «períodes nivals» → «periodos nivales», literal.
+compromis-0414: «Protegir i recuperar del bon estat» → «Proteger y recuperar el buen estado»; 0434: «determinar dels cabals» → «determinar los caudales»; 0431: «a l'hora calcular» → «a la hora de calcular» (erratas).
+compromis-0418: «sostenible» sale dos veces en la misma enumeración; se mantiene.
+compromis-0420: sintaxis confusa («no genera… que no socava… o que cuenta… y son mecanismos»), literal.
+compromis-0439: «masses d'aigua superficial i subterrànies» → «superficiales y subterráneas» (concordancia).
+compromis-0445: «llits» → «cauces»; «assuts» → «azudes».
+compromis-0451: «la seua substitució» → «su sustitución», con el referente abierto (las extracciones), como el original.
+compromis-0456: «en els casos en què aquest ús depèn… o afecte» → «dependa… o afecte» (modos desiguales en el original).
+compromis-0459: «buffer bands» se deja en inglés; «llauradors i llauradores» → «agricultores y agricultoras».
+compromis-0461: «La implementació… han d'anar acompanyats» → «tiene que ir acompañada»; «avaluar… els projectes… i de la seua interrelació» → «y su interrelación» (concordancia y preposición).
+compromis-0464: «que afavoreixen» en indicativo → «que favorecen».
+compromis-0468, 0471, 0476: «dessalobració» → «desalobración»; «dessalatge» → «desalación».
+compromis-0471: «de la província de Castelló i València» en singular → «de la provincia de Castellón y Valencia», como el original.
+compromis-0480: «control de les gateres» → «control de las gateras», literal; por el contexto parece referirse a las colonias de gatos.
+compromis-0482: «12 novembre» → «12 de noviembre» (falta la preposición).
+compromis-0484: «qualsevol excepció sobre sacrifici amb atordiment» → «cualquier excepción sobre sacrificio con aturdimiento», literal.

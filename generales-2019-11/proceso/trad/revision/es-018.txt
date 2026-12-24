@@ -1,0 +1,24 @@
+# junts-0576: «rodalies», en minúscula, es el nombre común del servicio y había quedado sin traducir: «de cercanías», como en junts-0044 (es-015, ya revisado) y junts-0305 (es-017)
+@@@ junts-0576
+@t
+- Reclamar la titularidad y la administración de la totalidad de la red ferroviaria que transcurre por Cataluña, conjuntamente con los fondos suficientes para poder realizar las inversiones necesarias, con especial atención a la red regional y de cercanías y al Corredor Mediterráneo.
+
+# junts-0730: «relats que generen» es indicativo en catalán (el subjuntivo sería «generin»): «que generan», no «que generen»
+@@@ junts-0730
+@t
+- Garantizar que no se produzcan filtraciones interesadas en los procesos judiciales con el objetivo de evitar relatos que generan juicios mediáticos paralelos que nada tienen que ver con la acción imparcial de la justicia, tal como estamos pudiendo comprobar ahora mismo, en vísperas de las elecciones del 10N con los independentistas detenidos.
+
+# junts-0762: «es violen» es indicativo en catalán (el subjuntivo sería «violin», como «cometi o faciliti» en la misma frase): «donde se violan», como en generales-2023-07 (junts-0736)
+@@@ junts-0762
+@t
+- El compromiso de no exportación de material de defensa, otro material o productos y tecnologías de doble uso a países donde se violan los Derechos Humanos y se cometa o facilite una violación grave del Derecho Internacional, tal como hemos denunciado en la última legislatura con el caso de las exportaciones a Arabia Saudí.
+
+# junts-0768: «fer fora de» es echar o expulsar; «dejándolas fuera» lo suavizaba. La misma frase, idéntica, está así en junts-0049 (es-015, ya revisado)
+@@@ junts-0768
+@t
+- La presencia del catalán en los medios de comunicación de alcance estatal, públicos y privados, es escasa o nula. El Gobierno español redujo el espacio de comunicación catalán y limitó las emisiones de TV3 y Catalunya Ràdio solo a Cataluña, expulsándolas del ámbito lingüístico de las tierras de lengua y cultura catalanas.
+
+# junts-0797: «existeixi» es subjuntivo en catalán: «con los que exista», no «existe», como en generales-2023-07 (junts-0107)
+@@@ junts-0797
+@t
+- Manifestamos la necesidad de intensificar las relaciones políticas, institucionales, comerciales, empresariales y culturales con América del Norte, América Latina, Asia y África, en especial con aquellos países con los que exista una mayor relación por parte de los ciudadanos y las empresas de Cataluña.

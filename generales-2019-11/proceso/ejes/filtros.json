@@ -1,0 +1,866 @@
+{
+ "eje-modelo-territorial-2019-11": {
+  "subtemas": [
+   "terr-general"
+  ],
+  "patron": "[Ee]sta(do|t) ([Aa]uton[oòó]mic|de [Dd]erecho unitario|unitari|[Ff]ederal|[Pp]lurinacional|galego soberano|[Pp]ropi)|[Ee]sta(do|t) de l[ae]s [Aa]utonom|[Ff]ederal(izante|isme|ismo)?\\b|[Pp]lurinacional|[Cc]onfedera|[Ee]statutos de Autonom[ií]a|[Ii]ndepend[eè]ncia (é|és|del|de Catalunya|de Galiza|nacional)|plena independ|[Rr]ep[uú]blica [Cc]atalana|República da Galiza|España autonómica"
+ },
+ "eje-autodeterminacion": {
+  "subtemas": [
+   "terr-autodeterminacion"
+  ],
+  "patron": "[Aa]utodeterminaci|[Dd]ere(cho|ito) a decidir|[Dd]ret a decidir|[Rr]efer[eèé]nd|[Rr]eferendo|decidir (o|el|nuestro|lliurement el) (noso |seu )?futur|triar lliurement el seu futur"
+ },
+ "eje-conflicto-cataluna": {
+  "subtemas": [
+   "terr-cataluna"
+  ],
+  "patron": "\\b155\\b|[Rr]equerimiento|Seguridad Nacional|[Ss]uspensi[oó]n de la autonom|[Tt]aul(a|es) (de|a nivell)|[Mm]esa de (di[aá]logo|negociaci)|[Dd]i[aáà]l[oe][gc]|[Nn]egociaci[oó]|negociad|[Cc]onflicte (pol[ií]tic|de Catal|catal)|[Cc]onflicto (de convivencia|catal[aá]n|en Catalu)|[Cc]onflito catal|[Ss]oluci[oó]n? pol[ií]tica"
+ },
+ "eje-condenados-proces": {
+  "subtemas": [
+   "terr-proces"
+  ],
+  "patron": "[Aa]mnist[ií]a|[Ii]ndult|[Pp]res(os|es)( i preses)? pol[ií]ti|[Ll]lib[eè]r(tat|ació) d(e )?els? (pres|condemn)|alliberament dels pres|[Cc]umplimiento íntegro"
+ },
+ "eje-delito-sedicion": {
+  "subtemas": [
+   "terr-proces"
+  ],
+  "patron": "[Ss]edici|[Rr]ebeli[oó]n|[Rr]ebel·li"
+ },
+ "eje-competencias-autonomicas-2019-11": {
+  "subtemas": [
+   "terr-competencias"
+  ],
+  "patron": "[Cc]ompet[eè]nci(as|es)|[Tt]ransfer[eèé]nci|[Tt]raspas(o|os|ar|sar|sos)\\b|[Tt]raspàs|[Aa]utogob[ie]e?rno|[Aa]utogovern|[Rr]ecentrali|estructura central del Estado|150\\.2"
+ },
+ "eje-accion-exterior-autonomica-2019-11": {
+  "subtemas": [
+   "terr-accion-exterior"
+  ],
+  "patron": "[Ee]mbajadas|[Aa]mbaixad|[Aa]cci[oó]n? [Ee]xterior|[Aa]fers [Ee]xteriors|[Dd]elegaci[oó]n?s?.{0,60}([Ee]xterior|[Ee]xtranjero|[Ee]stranger|UE\\b)|[Oo]ficinas .{0,20}exterior|DIPLOCAT|[Pp]res[eè]nc[ií]?i?a (en el |al |no )?(exterior|internacional|món)|[Rr]epresentaci[oó]n? pol[ií]tica exterior|[Rr]elacions? exteriors|ámbitos de decisión comunitarios|a escala europea|[Cc]onsell de [Mm]inistres de la UE|política exterior del nostre pa[ií]s"
+ },
+ "eje-concierto-economico": {
+  "subtemas": [
+   "terr-financiacion"
+  ],
+  "patron": "[Cc]oncierto|[Cc]oncerto econ|[Cc]oncert econ|[Cc]onvenio ([Ee]con|[Nn]avarro)|\\b[Cc]upo\\b|[Rr][eé]gimen [Ff]oral"
+ },
+ "eje-recaudacion-impuestos": {
+  "subtemas": [
+   "terr-financiacion"
+  ],
+  "patron": "[Hh]isenda (pr[oò]pia|catalana|p[uú]blica)|[Ff]acenda [Gg]alega|[Hh]acienda (propia|canaria|vasca|gallega)|[Aa]gencia [Tt]ributaria (propia|consorc|canaria)|[Aa]g[eè]ncia [Tt]ribut[aà]ria (de Catalunya|pròpia|valenciana)|[Aa]xencia [Tt]ributaria|[Aa]dministraciones tributarias de las comunidades|[Ss]obirania fiscal|[Rr]ecade todos|[Rr]ecaptar|[Cc]onsorcia|[Ss]o[bv][ei]ran[ií]a (e autonom[ií]a )?fiscal|recaptats directament|recapta la major part|responsabilidade fiscal"
+ },
+ "eje-financiacion-autonomica-2019-11": {
+  "subtemas": [
+   "terr-financiacion"
+  ],
+  "patron": "[Ff]inanciaci[oó]n [Aa]uton[oó]mica|[Ff]inanciaci[oó]n igualitaria|[Ff]inançament ([Aa]uton[oò]mic|de les comunitats)|[Ff]inanciamento [Aa]uton[oó]mic|([Ss]istema|[Mm]odelo?|[Mm]odel) (actual )?de finan[cç]|[Oo]rdinali|[Cc]ost(e)? de la vida|criterios de población|[Ii]nfrafinan|finan[zc]amento auton[oó]mico"
+ },
+ "eje-diputaciones": {
+  "subtemas": [
+   "terr-local"
+  ],
+  "patron": "[Dd]iputaci[oó]n|[Dd]iputacion|[Dd]eputaci[oó]n|[Dd]eputacion|[Vv]egueri"
+ },
+ "eje-competencias-municipales": {
+  "subtemas": [
+   "terr-local"
+  ],
+  "patron": "27/2013|[Rr]acionali[tz]aci[oó]n? (y|i|e) [Ss]o?u?st|[Ll]lei de Racionalitzaci[oó]|[Ll]ey de Racionalizaci[oó]n|[Rr]acionalidade e [Ss]ustentab|LRSAL|ARSAL|[Cc]ompetencias? impropia|[Cc]ompet[eè]nci[ae]s (impr[oò]pies|municipa[li]s|locals|dels ajuntaments|dos concellos)|[Aa]utonom[ií]a (local|municipal)|[Bb]ases de Régimen Local|tareas indebidas|competències autonòmiques sobre règim local|[Bb]ases de [Rr]éxime [Ll]ocal"
+ },
+ "eje-senado-2019-11": {
+  "subtemas": [
+   "ins-general"
+  ],
+  "patron": "\\b[Ss]ena(do|t)\\b"
+ },
+ "eje-forma-estado": {
+  "subtemas": [
+   "ins-monarquia"
+  ],
+  "patron": "[Mm]onarqu|[Mm]onàrqu|\\bmonarca\\b|\\b[Cc]orona\\b|[Rr]ep[uú]blica (parlament|federal)|modelo de Estado|model d.Estat|[Jj]efatura del Estado"
+ },
+ "eje-inviolabilidad-rey": {
+  "subtemas": [
+   "ins-monarquia"
+  ],
+  "patron": "[Ii]nviolab|[Ii]rresponsabilidad del Rey|(ausencia|falta) de responsabilidade? do? ?e?l? Re[iy]|56 ?\\.3"
+ },
+ "eje-voto-extranjeros": {
+  "subtemas": [
+   "ins-electoral"
+  ],
+  "patron": "[Ss]ufragi|[Ss]ufraxio|[Dd]ret (a|de|al) vot|[Dd]erecho (a|al|de) vot|[Dd]ereito (a|ao|de) vot|[Rr]eciproci|a través del vot|drets polítics de la població"
+ },
+ "eje-paridad-listas": {
+  "subtemas": [
+   "ins-electoral"
+  ],
+  "patron": "[Cc]remaller|[Cc]remalleira|[Cc]uotas \\(|[Cc]uotas (por|de) (sexo|género)|[Qq]uotes|[Pp]ari(dad|tat|dade) .{0,60}(list|llist|electoral|parlament|representaci)|([Ll]istas|[Ll]listes) .{0,40}(paridad|paritat|paritari|paritàri)"
+ },
+ "eje-circunscripcion-electoral": {
+  "subtemas": [
+   "ins-electoral"
+  ],
+  "patron": "[Cc]ircu[mn]scrip?ci|[Dd]istrito [uú]nico"
+ },
+ "eje-creditos-partidos": {
+  "subtemas": [
+   "ins-partidos"
+  ],
+  "patron": "[Cc]r[eé]ditos? bancari|[Cc]rèdits? bancari|[Pp]r[eé]stamos que reciben|[Pp]réstecs|[Ee]ndeutament|[Dd][eé]b[e]?das dos partidos|([Cc]ondonaci|[Pp]r[eé]stam|[Dd]euda).{0,60}partido"
+ },
+ "eje-subvenciones-partidos": {
+  "subtemas": [
+   "ins-partidos"
+  ],
+  "patron": "[Ss]ubvenci[oó]n?(es|s)? p[uú]blicas? (a|e)|[Ff]inanciaci[oó]n (a|de) los partidos|[Ff]inançament (dels partits|basat)|[Ff]inanciamento dos partidos|[Aa]portacion?s p[uú]bliques|[Ff]ondos p[uú]blicos"
+ },
+ "eje-aforamientos-2019-11": {
+  "subtemas": [
+   "ins-transparencia"
+  ],
+  "patron": "[Aa]foram[ei]e?n|[Aa]forad"
+ },
+ "eje-gestion-servicios-publicos": {
+  "subtemas": [
+   "ins-administracion"
+  ],
+  "patron": "[Ee]xternali[tz]|[Pp]rivati[tz]a|[Rr]emunicipal|[Pp]rocesso? privati|[Gg]esti[oó]n? (p[uú]blica )?(i )?directa|[Xx]esti[oó]n (p[uú]blica|directa)|[Gg]estió pública dels|titularitat p[uú]blica|[Cc]ol·?laboraci[oó]n? p[uú]blic|público-privad"
+ },
+ "eje-tasa-reposicion": {
+  "subtemas": [
+   "ins-empleo-publico"
+  ],
+  "patron": "[Rr]eposici[oó]"
+ },
+ "eje-justicia-autonomica": {
+  "subtemas": [
+   "jus-general"
+  ],
+  "patron": "[Cc]ompet[eè]nci(as|es) .{0,80}([Jj]ust[ií]cia|[Xx]ustiza)|\\([Ss]anidad, [Ee]ducación, [Jj]usticia|([Tt]raspàs|[Tt]ransfer[eèé]ncia|[Tt]raspaso) .{0,80}([Jj]ust[ií]cia|[Xx]ustiza|[Ll]letrats)|[Tt]ribunal(es|s)? [Ss]uperiore?s? d[eo]|Conse(ll|jo)s? (de Justícia|Vasco de Justicia|Autonòmics|Judicials)|[Úú]ltima instancia|última instància"
+ },
+ "eje-cgpj-2019-11": {
+  "subtemas": [
+   "jus-poder-judicial"
+  ],
+  "patron": "CGPJ|[Cc]ons[ej]l?l?j?o? ?[GXgx]ener?al? d[eo]l? [Pp]oder|122\\.3|[Vv]ocal(e|í)?a?s|[Vv]ogais|govern dels jutges|òrgan de govern de jutges|elecció dels membres del poder judicial|òrgans de govern del poder judicial"
+ },
+ "eje-tribunal-constitucional": {
+  "subtemas": [
+   "jus-poder-judicial"
+  ],
+  "patron": "[Tt]ribunal [Cc]onstitucional"
+ },
+ "eje-acceso-judicatura": {
+  "subtemas": [
+   "jus-poder-judicial"
+  ],
+  "patron": "[Oo]posici[oó]n?|[Jj]udicatura|([Aa]cceso|[Aa]cc[eé]s|[Aa]cceso) á? ?a? ?l?a? ?(la )?carr(era|eira) [JjXx]udicial|[Mm]emor[ií]stic|professió de magistrat"
+ },
+ "eje-fiscal-general-2019-11": {
+  "subtemas": [
+   "jus-poder-judicial"
+  ],
+  "patron": "[Ff]iscal [Gg]eneral|[Ff]iscal [Xx]eral|[Mm]inisteri [Ff]iscal|[Mm]inisterio [Ff]iscal|[Ff]iscal[ií]a [Gg]eneral"
+ },
+ "eje-competencia-prisiones": {
+  "subtemas": [
+   "jus-penal"
+  ],
+  "patron": "([Cc]ompetenc|[Tt]ransferencia|[Pp]ol[ií]tica|[Aa]dministraci[oó]n|[Ee]xecuci[oó]|[Tt]raspas).{0,60}[Pp]enitenci|[Cc]entros penitenciarios|sanidade penitenciaria"
+ },
+ "eje-prision-permanente-2019-11": {
+  "subtemas": [
+   "jus-penal"
+  ],
+  "patron": "[Pp]ri?e?s[ioó]+n? [Pp]ermanente?|[Cc]adena [Pp]erp[eèé]tua|[Cc]adea perpetua"
+ },
+ "eje-ley-menor": {
+  "subtemas": [
+   "jus-penal"
+  ],
+  "patron": "[Ll]ey del [Mm]enor|[Ll]lei del [Mm]enor|[Rr]esponsabili[dt]a[dt]e? [Pp]enal d(el|e los|els|o) [Mm]enor|[Mm]en[oe]re?s infractor|[Jj]ust[ií]cia juvenil"
+ },
+ "eje-ley-seguridad-ciudadana-2019-11": {
+  "subtemas": [
+   "jus-libertades"
+  ],
+  "patron": "[Mm]orda[sz]s?a|([Ll]ey|[Ll]lei|[Ll]ei) (Orgánica )?(4/2015|d?e? ?([Pp]rotecci[oó]n? d?e? ?l?a? ?)?([Ss]eguridad [Cc]iudadana|[Ss]eguretat [Cc]iutadana|[Ss]eguridade [Cc]idadá))"
+ },
+ "eje-ofensas-corona-simbolos": {
+  "subtemas": [
+   "jus-libertades"
+  ],
+  "patron": "[Ii]nj[uú]ri[ae]s|[Ii]nxurias|[Uu]ltraj|[Uu]ltratg|[Oo]fen[sd][ae]s?|[Ss][ií]mbolos (constitucionales|nacionales|de la naci)|símbols de l.Estat"
+ },
+ "eje-ley-memoria": {
+  "subtemas": [
+   "jus-memoria"
+  ],
+  "patron": "[Mm]em[oòó]ria [Hh]ist[oòó]rica|[Mm]em[oòó]ria [Dd]emocr[aàá]tica|[Ll]ey de [Cc]oncordia|52/2007"
+ },
+ "eje-acuerdos-santa-sede-2019-11": {
+  "subtemas": [
+   "jus-laicidad"
+  ],
+  "patron": "[Ss]anta [Ss]e[ud]e?|[Vv]atican|[Cc]oncordat|[Aa]cuerdos con la Iglesia|[Aa]cords amb l.[Ee]sglésia"
+ },
+ "eje-policias-autonomicas-2019-11": {
+  "subtemas": [
+   "seg-policia"
+  ],
+  "patron": "[Pp]olic[ií]as? ([Aa]uton[oó]mica|[Ii]ntegral|[Gg]alega|[Cc]anaria|[Ff]oral|catalana)|[Pp]olic[ií]a de Catalunya|[Mm]ossos|[Ee]rtzain|[Ss]eguridad [Pp][uú]blica|[Ss]eguranza [Pp][uú]blica|cuerpos autonómicos"
+ },
+ "eje-venezuela": {
+  "subtemas": [
+   "ext-general"
+  ],
+  "patron": "[Vv]enezuela|[Vv]eneçuela|Maduro|Grupo de Lima|Guaid[oó]"
+ },
+ "eje-gibraltar": {
+  "subtemas": [
+   "ext-ue"
+  ],
+  "patron": "[Gg]ibraltar"
+ },
+ "eje-union-europea": {
+  "subtemas": [
+   "ext-ue"
+  ],
+  "patron": "[Ee]uropa [Ff]ederal|[Mm]odel federal|[Tt]all federal|[Ll][oò]gica federal|democràtica-federal|[Uu]ni[oó]n? [Pp]ol[ií]tica|[Ii]ntegraci[oó]n? (europea|pol[ií]tica|creixent)|[Mm][aá]s Europa|[Mm]és Europa|soberan[ií]a (nacional|europea)|Visegrado|[Dd]issolució|[Ee]uropa (dels pobles|dos pobos|de los pueblos)|[Vv]elocidades"
+ },
+ "eje-presencia-militar-eeuu": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "\\bRota\\b|VI Flota|EE\\. ?UU|\\bEEUU\\b|[Ee]stados Unidos|[Ee]stats Units|[Bb]ases (militares|americ|norteam|estadounid)|[Tt]ractats militars"
+ },
+ "eje-ejercito-europeo": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "[Ee]j[eé]rcito (europeo|com[uú]n)|[Ee]x[eèé]rcit (europeu|com[uú])|[Ff]uerzas armadas europeas|[Uu]ni[oó]n Europea de la Defensa|PESCO|PCSD|política com[uú]n? de (seguretat|seguridad)|defensa europe|de una forma autónoma|òptima estrictament nacional|avances en integración europea"
+ },
+ "eje-otan-2019-11": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "\\bOTAN\\b|\\bNATO\\b|[Aa]lianza [Aa]tl|[Aa]liança [Aa]tl|[Rr]elación (tr[aá]ns?s?atlántica)|[Vv]ínculo (tr[aá]ns?s?atlántico)"
+ },
+ "eje-gasto-militar": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "[Dd]espesa militar|[Dd]espeses militars|[Gg]astos? militar|[Gg]astos? (en|de) [Dd]efensa|[Pp]resupuestos? (de|en) [Dd]efensa|[Pp]ressupost .{0,30}([Dd]efensa|militar)|programes? especials? d.armament|[Dd]esmilitarit"
+ },
+ "eje-misiones-exteriores": {
+  "subtemas": [
+   "ext-defensa"
+  ],
+  "patron": "[Mm]isi[oó]n(es|s)? (militares|exterior|internacional|en el ext)|[Mm]issions (exteriors|internacionals|militars)|[Ii]ntervenci[oó]n?s? militar|[Ii]ntervencions militars|[Oo]peraciones militares|[Tt]ropas do Estado|intervención ou apoio ás guerras|missions emmarcades"
+ },
+ "eje-ley-extranjeria-2019-11": {
+  "subtemas": [
+   "mig-general"
+  ],
+  "patron": "[Ll]ey de [Ee]xtranjer[ií]a|[Ll]lei d.[Ee]strangeria|[Ll]ei de [Ee]stranxeir[ií]a|4/2000|legislación de extranjería|materia de extranjería"
+ },
+ "eje-regularizacion-arraigo": {
+  "subtemas": [
+   "mig-general"
+  ],
+  "patron": "\\b[Aa]rraigo|[Aa]rraigamento|[Aa]rrelament|[Rr]egularit?zaci|sense papers|sin papeles|sen papeis|[Mm]edios de vida|legalizar su situaci|irregulari[dt]a[dt]e? sobrev"
+ },
+ "eje-inmigracion-laboral": {
+  "subtemas": [
+   "mig-general"
+  ],
+  "patron": "[Vv]isados? (por|de|autom|para)|modalidades de visado|[Vv]isats?\\b|[Cc]uotas de origen|[Vv][ií]as legales|[Vv]ies legals|inmigración legal|mercado de trabajo|contractació en origen|contratación en origen|b[uú]squeda de empleo|procura de emprego"
+ },
+ "eje-nacionalidad-requisitos": {
+  "subtemas": [
+   "mig-general"
+  ],
+  "patron": "[Nn]acionali[dt]a[dt]e?\\b"
+ },
+ "eje-cie-2019-11": {
+  "subtemas": [
+   "mig-fronteras"
+  ],
+  "patron": "\\bCIEs?\\b|[Cc]entros? de [Ii]nterna|[Cc]entres? d.[Ii]nterna"
+ },
+ "eje-ong-rescate": {
+  "subtemas": [
+   "mig-fronteras"
+  ],
+  "patron": "\\bONGs?\\b|[Rr]escat|[Ss]alvament|[Oo]pen [Aa]rms|[Ss]alvar vides"
+ },
+ "eje-vallas-ceuta-melilla": {
+  "subtemas": [
+   "mig-fronteras"
+  ],
+  "patron": "[Cc]oncertin|\\b[Vv]all(a|as|ado)\\b|[Tt]anques|\\b[Mm]uro?r?s?\\b|medios impeditivos|[Vv]alados?\\b"
+ },
+ "eje-devoluciones-frontera-2019-11": {
+  "subtemas": [
+   "mig-fronteras"
+  ],
+  "patron": "[Ee]n calent|[Ee]n caliente|[Ee]n quente|[Rr]echazo en (la )?frontera|[Rr]ebuig en frontera|[Dd]evoluciones? (autom|inmediat|ilegal|sumari)|devolucions il·legals"
+ },
+ "eje-expulsiones": {
+  "subtemas": [
+   "mig-fronteras"
+  ],
+  "patron": "[Ee]xpulsi[oó]|[Dd]eportaci|[Rr]epatriaci|convenis de devoluci|tratados internacionales de retorno|[Dd]irectiva de retorn"
+ },
+ "eje-menores-no-acompanados": {
+  "subtemas": [
+   "mig-menores"
+  ],
+  "patron": "\\bMENA|[Nn]o acompañad|[Nn]o acompanya|[Nn]on [Aa]compañad|migran s[oó]l?[oa]?s|migrants que no tenen cap referent|migrats sols|emigren sols|[Rr]epatriaci|[Mm]enores (extranjeros|migrantes)|[Mm]enors (estrangers|migrants)|menores estranxeiros|sense referents familiars"
+ },
+ "eje-sector-publico-empresarial": {
+  "subtemas": [
+   "eco-general"
+  ],
+  "patron": "[Ss]ectore?s? [Ee]strat|[Ee]mpreses? estrat|[Ee]mpresas estrat|\\b[Nn]a[cç]ionali[tz]|[Pp]rivati[tz]|[Ee]mpres(a|as|es) p[uú]blic|[Ee]ntes p[uú]blic|[Ee]nti[dt]a[dt]e?s p[uú]bli|[Ss]ector p[uú]blic|[Pp]articipaci[oó]n? p[uú]blica|[Tt]itulari[dt]a[dt]e? p[uú]b|[Pp]ropie[dt]a[dt]e? p[uú]b|[Cc]ontrol p[uú]blic|[Ee]xpropiaci|[Rr]eapropiaci|SEPI\\b|[Oo]rgani[sz]mos duplicad|empresas, fundaciones|[Gg]asto (superfluo|pol[ií]tico)"
+ },
+ "eje-unidad-mercado-2019-11": {
+  "subtemas": [
+   "eco-mercado"
+  ],
+  "patron": "[Uu]ni[dt]a[dt]e? del? [Mm]erca|20/2013|[Nn]ormas armonizadoras"
+ },
+ "eje-horarios-comerciales-2019-11": {
+  "subtemas": [
+   "eco-comercio"
+  ],
+  "patron": "[Hh]orari|[Ll]ibertad de apertura|[Ff]estivos de apertura|[Zz]onas? de gran afluencia|20/2012"
+ },
+ "eje-tasa-turistica": {
+  "subtemas": [
+   "eco-turismo"
+  ],
+  "patron": "[Tt]a[sx]+[ae]?s? ([Tt]ur[ií]s|dirigidas)|[Ii]mp(uesto|ost|osto)s?.{0,40}([Tt]uris|[Tt]urís|[Ee]st[aà]n[cç]|[Ee]stad[ae]s)|[Ee]cota[sx]a|[Tt]ribut[os]*s? espec[ií]fic|riquesa generada pel sector tur"
+ },
+ "eje-tratados-comerciales": {
+  "subtemas": [
+   "eco-exterior"
+  ],
+  "patron": "CETA|TTIP|T[Ii]SA|[Mm]ercosur|MERCOSUR|[Tt](ratados?|ractats?) (de |d.)?([Cc]omer|(de )?libre|(de )?lliure)|[Aa]c(uer|o|òr)dos? (de )?(comerci|libre)|[Aa]cords? (comercial|de lliure)|[Ll]ib?v?re comercio|[Ll]liure comerç|[Aa]rbitraje de inver|[Ii]nversor-[Ee]stado"
+ },
+ "eje-presion-fiscal": {
+  "subtemas": [
+   "imp-general"
+  ],
+  "patron": "[Pp]ress?i[oóò]n? [Ff]iscal|[Ee]sfuerzo fiscal|[Pp]rogresividad fiscal|([Bb]aj|[Rr]educ|[Rr]ebaj|[Bb]aix|[Aa]baix)\\w* (progresiva )?(de )?(los |els |os )?(impuestos|impostos)|[Mm](ás|enos|ás|enys|és) imp(uestos|ostos)|[Ss]ub(ir|ida|idas|iremos) (de )?(los )?impuestos|[Rr]eca[pu]t?dac?i[oó]?\\w* (fiscal|p[uú]blica|tribut)|(aument|increment|augment|mellor|mejor)\\w* (de )?(la |a )?(capacidade? de )?reca[pud]\\w+|recaudar más|[Rr]eforma (fiscal|tribut)|recursos públicos|[Rr]ecaudamos|[Rr]ecaudaci[oó]n|[Rr]ecaptaci[oó]|[Rr]ecadaci[oó]n|c[aà]rrega fiscal|carga fiscal"
+ },
+ "eje-tributacion-conjunta": {
+  "subtemas": [
+   "imp-irpf"
+  ],
+  "patron": "[Tt]ributaci[oó]n? (conjunta|familiar|individual)|[Tt]ratamiento conjunto|[Dd]eclaraci[oó]n? conjunta|[Rr]enta familiar|[Rr]enda familiar|[Vv][ií]nculo conyugal|[Ss]plitting|[Cc]oeficiente (familiar|conyugal)"
+ },
+ "eje-irpf-2019-11": {
+  "subtemas": [
+   "imp-irpf"
+  ],
+  "patron": "\\bIRPF\\b|[Ii]mp(uesto|ost|osto) (sobre|de|sobre a) (la |a )?[Rr]en[dt]|[Rr]entas? (m[aá]s )?(altas|bajas|del trabajo|superiores)|[Rr]endes (més )?(altes|baixes|del treball|superiors)|[Rr]endas (m[aá]is )?(altas|baixas|do traballo)|[Tt]ip(o|us) m(arginal|[aá]xim)|[Pp]ressió fiscal sobre|[Cc]lases? medias?|[Cc]lasses? mitjan|[Ii]mpostos sobre la renda|[Rr]endes salarials|renda m[aá]is alt|renta discrecional"
+ },
+ "eje-rentas-ahorro": {
+  "subtemas": [
+   "imp-irpf"
+  ],
+  "patron": "[Rr]en[dt][ae]i?s? (de |del |do |de l.)\\s?(ahorro|capital|estalvi|aforro)|[Bb]ase (imponible )?(del |de l.|do |única)\\s?(ahorro|estalvi|aforro)?|\\b[Aa]horro\\b|\\b[Ee]stalvi\\b|\\b[Aa]forro\\b|[Pp]lusval[ií]as\\b|[Gg]anancias (patrimoniales|de capital)|les del capital|[Dd]ividend|[Bb]ase general|capital improductiu"
+ },
+ "eje-impuesto-sociedades": {
+  "subtemas": [
+   "imp-empresas"
+  ],
+  "patron": "[Ii]mp(uesto|ost|osto) (de|sobre|del|das|de les) ([Ss]oci|[Bb]enefic)|[Ss]ocieda[dt]e?s\\b.{0,60}(tipo|%)|(tipo|tipus|%).{0,60}[Ss]ocie[dt]a[dt]|[Tt]ipos? (efectiv|m[ií]nimo|reducido|general|impositiv)|[Tt]ipus (efectiu|m[ií]nim|general|reduït|impositiu)|[Tt]ributaci[oó]n? m[ií]nima|[Bb]eneficios empresariales|[Gg]ran(des|s) (corporaci|empres)\\w*.{0,120}([Tt]ribut|[Ii]mpost|[Ii]mpuest)|([Tt]ribut|[Ii]mpost|[Ii]mpuest).{0,120}[Gg]ran(des|s) (corporaci|empres)|benefici de les societats|carga das grandes empresas"
+ },
+ "eje-patrimonio-2019-11": {
+  "subtemas": [
+   "imp-patrimonio"
+  ],
+  "patron": "[Pp]atrimonio?s?\\b|[Gg]ran(de)?s (fortun|riquez)|[Ii]mp(uesto|ost) a la riqu|\\b[Rr]iqueza\\b"
+ },
+ "eje-impuesto-sucesiones": {
+  "subtemas": [
+   "imp-patrimonio"
+  ],
+  "patron": "[Ss]uc+es+i[oó]n|[Dd]onaci?[oó]n[es]*\\b|[Hh]erenci"
+ },
+ "eje-deuda-publica": {
+  "subtemas": [
+   "imp-deuda"
+  ],
+  "patron": "[Dd]euda (p[uú]blica|del Estado|ileg|odiosa|soberana)|[Dd]eute\\b|[Dd][eé]bedas? (p[uú]b|ileg|ilex|contra)|[Aa]uditor[ií]a?.{0,25}(deu|d[eé]b)|[Rr]eestructura.{0,30}(deu|d[eé]b)|[Aa]mortiza|[Ee]urobon|[Rr]educ\\w+ (de )?(la )?deuda|[Cc]onferencia.{0,20}[Dd]e[uú]d|[Ee]ndeudamiento|[Dd]euda\\b|[Dd][eé]beda|[Ee]nd[eu]\\w+ament|[Rr]eestrutura"
+ },
+ "eje-estabilidad-presupuestaria": {
+  "subtemas": [
+   "imp-deuda"
+  ],
+  "patron": "[Ee]stabili[dt]a[dt]e? ([Pp]resup|[Pp]ressup|[Oo]r[zç]am|[Ff]inanc)|[Rr]egr?la de (la )?([Gg]asto|[Dd]espesa|oro)|[Rr]egra de gasto|[Tt](echo|eito|ope|opall|opalls|eitos) de (gasto|la despesa|despesa)|\\b135\\b|2/2012|LOEPSF|[Dd][eèé]ficit (p[uú]b|cero|zero)|[Oo]bjetivos? de d[eé]ficit|[Oo]bjectius? de d[eè]ficit|[Oo]bjetivos marcados|[Ee]quilibrio presup|[Ss]uper[aà]vit|AIREF|del d[eé]ficit\\b|[Rr]educci[oó]n? del? d[eéè]ficit|[Dd]euda y d[eé]ficit"
+ },
+ "eje-bankia": {
+  "subtemas": [
+   "imp-banca-publica"
+  ],
+  "patron": "[Bb]ankia|BANKIA|\\bFROB\\b"
+ },
+ "eje-bonificaciones-contratacion": {
+  "subtemas": [
+   "emp-general"
+  ],
+  "patron": "[Bb]onific|[Rr]educci[oó]n?(es|ns|s)? .{0,25}(cuotas|cotizaci|cotitza|quotes)|[Ii]ncentiu?v?o?s? .{0,20}contrata?c|[Ii]ncentiu\\w* (per )?a (la contra[tc]|l.ocupaci|la recol)"
+ },
+ "eje-reforma-laboral-2019-11": {
+  "subtemas": [
+   "emp-reforma"
+  ],
+  "patron": "[Rr]eform[ae]s? (y contrarreformas )?[Ll]abora|[Rr]eforma do mercado|[Cc]ontrarr?eforma|3/2012|[Rr]eforma de 2012|[Ff]lexibilidad del mercado|Estatuto d[eo]s( los)? [Tt]raba"
+ },
+ "eje-contratos-temporales-2019-11": {
+  "subtemas": [
+   "emp-contratos"
+  ],
+  "patron": "[Tt]emporali[dt]a[dt]|[Cc]ontr?at?c?t?\\w* (\\w+ )?(e |i |y )?tempora|[Cc]ausali[dt]a[dt]|[Ii]ndefini[dt]|[Cc]ontrato [uú]nico|[Ee]ncadena|[Tt]ipos de contrato|[Cc]ausalizar"
+ },
+ "eje-plataformas-digitales": {
+  "subtemas": [
+   "emp-contratos"
+  ],
+  "patron": "[Pp]lataform\\w+ (d?.?di[gx]ital|dixit)|[Pp]lataformas\\b|[Rr]iders?\\b|[Ff]als(os|es|s) aut[oòó]n|[Uu]beri[zt]|economía digital|economia digital"
+ },
+ "eje-ett": {
+  "subtemas": [
+   "emp-contratos"
+  ],
+  "patron": "\\bETTs?\\b|[Ee](mpres(a|as|es) de (trabajo|treball|traballo) temporal)|[Aa](gencias? (privadas )?de colocaci|xencias? de colocaci|gències de col)|\\bETT|[Tt]r[ae][bv]al?l[hl]?[oa]? [Tt]emporal"
+ },
+ "eje-indemnizacion-despido": {
+  "subtemas": [
+   "emp-contratos"
+  ],
+  "patron": "[Mm]o[tc][xh]?h?il+a austr|[Ii]ndemni[tz]+aci|[Ff]on(do|s) de capitali[tz]|[Ss]alarios? de tramitaci|[Dd]es?p[ei]di?m?[ei]?[dn]?t?o improcedente|[Cc]uenta personal|(45|33) d[ií][ae]s|abarat\\w+ (el despido|su coste)|costos en l.acomiadament"
+ },
+ "eje-jornada-laboral-2019-11": {
+  "subtemas": [
+   "emp-jornada"
+  ],
+  "patron": "3[245] ?h(ora|ore)|[Hh]or[ae]s? (semanales|setmanals|semanais)|[Rr]edu[cz][ci]?[oó]?i?ó?n? de (la )?([Jj]|[Xx])ornada|[JjXx]ornada (laboral )?(m[aà]xima|semanal|de \\d)|[Cc]uatro días|[Rr]edu\\w+ (generalitzada |gradual |progresiva )?d[ea] (la )?([JjXx]ornada)( laboral)?\\b"
+ },
+ "eje-practicas-becarios": {
+  "subtemas": [
+   "emp-juvenil"
+  ],
+  "patron": "[Bb]ecari|[Bb]ecàri|[Pp]r[aàá]c?t?i[cq]u?[ae]s? (externas|no labora|no lab|extracurr|extracurric|formativ|acad|de los est|en empres|laborales|curricular)|[Cc]ontr\\w+ (de|en) pr[aàá]c|[Ee]statuto de(l becario| las pr[aá]c| pr[aá]c)|[Pp]r[aá]cticas (y becas|que se)|[Bb](ecari[oae]?s?\\b|ecàri[esa]*|olseir|ecas de primer)|[Pp](r[aá]cticas (no laborales|extracurr|formativas|acad|de los est|en empresas|y becas|laborales)|ràctiques (no lab|extracur|formati|en empres|acad))|[Cc](ontrat(o|os) (de pr[aá]cticas|en pr[aá]cticas|formativ|para la formaci)|ontracte (de|en) pràctiques)|[Ee](statuto del [Bb]ecario)|[Pp](r[aá]cticas? (que|se)|r[aá]cticas\\b)|[Pp](ersones becàries)|[Bb]ecari|[Pp]r[aàá][ct]+i[cq]u?[ae]s"
+ },
+ "eje-cuota-autonomos": {
+  "subtemas": [
+   "emp-autonomos"
+  ],
+  "patron": "([Cc]uota|[Cc]ota|[Qq]uot[ae]|[Cc]oti[tz]|[Tt]arifa (plana|zero|cero)|[Ii]ngresos rea|[Ii]ngressos rea|[Rr]endement|[Rr]endimientos? (neto|real|que)|[Rr]endiments? net|50 euros).{0,400}[Aa]ut[oòó]nom|[Aa]ut[oòó]nom.{0,400}([Cc]uota|[Cc]ota|[Qq]uot[ae]|[Cc]oti[tz]|[Tt]arifa (plana|zero|cero)|[Ii]ngresos rea|[Ii]ngressos|[Rr]endement|[Rr]endimientos? (neto|real|que)|[Rr]endiments? net)|\\bRETA\\b|[Rr][eèé]gim(en)? especial de la|progressivitat contributiva"
+ },
+ "eje-ingreso-minimo": {
+  "subtemas": [
+   "soc-rentas"
+  ],
+  "patron": "[Ii](ngreso [Mm][ií]nimo|ngr[eé]s [Mm][ií]nim|ngreso vital)|[Rr](ent(a|as) [Mm][ií]nim|enda (garantida|m[ií]nima|garantizada)|enta (garantizada|b[aá]sica)|endes m[ií]nimes)|[Rr](enda [Bb]àsica|enta de garant)|[Pp](restaci[oó]n? no contributiva)|[Gg](arantia de renda|arant[ií]a de ingres)|\\bRMI\\b|\\bRGI\\b|[Ss](uelo de ingresos)|600 euros|[Rr]end?t?[ae]s? ([Mm][ií]nim|[Gg]arant|[Bb][aà]sic|[Uu]niversal|[Cc]iu[dt]ad)|[Ii]ngr[eé]s+[os]* [Mm][ií]nim|[Ii]ngreso ([Vv]ital )?[Mm]|garanti[ctz]+[ea]"
+ },
+ "eje-revalorizacion-pensiones-2019-11": {
+  "subtemas": [
+   "pen-cuantia"
+  ],
+  "patron": "\\bIPC\\b|[Rr](evaloriza|evaloritz)|[Pp](oder adquisitiv|oder adquisitiu)|[Aa](ctualiza\\w+ (de |d)?(as |las )?pensi|ctualitz\\w+ (de |d)?(les )?pensi)|[Ss](ubida (anual )?de las pensiones)|\\bIPC\\b|[Rr]evalori|[Rr]evalora|poder adquisi|coste? de (la )?vida|cost de la vida"
+ },
+ "eje-calculo-pension": {
+  "subtemas": [
+   "pen-jubilacion"
+  ],
+  "patron": "[Cc]([oó]mputo|omputar|òmput)|[Aa](ños de (c[oó]mputo|cotizaci)|nos de cotiza|nys de cotitz)|[Vv](ida laboral)|[Pp](er[ií]odo? de c[aàá]lcul)|[Bb](ase reguladora)|[Cc]([aàá]lcul[o]? de (la|les|las) pensi)|35 anys|15 anos|15 años|25 años|[Vv]ida laboral|[Bb]ase reguladora|cuentas nocionales|(15|20|25|quince|veinte|quinze|[uú]ltim[oa]s|mejores|millors|mellores)( [uú]ltim[oa]s)? (años|anys|anos)|(c[aá]lculo|càlcul|cómputo|còmput)"
+ },
+ "eje-jubilacion-anticipada": {
+  "subtemas": [
+   "pen-jubilacion"
+  ],
+  "patron": "[Cc]oefici?e?i?e?nt(e|es|s) red|[Aa]nticipad|[Pp]enali[tz]a|(35|38[.,]5|40) a([nñ]os|nys)( \\w+)? (cotiz|ou)|[Pp]enalit?za"
+ },
+ "eje-edad-jubilacion-2019-11": {
+  "subtemas": [
+   "pen-jubilacion"
+  ],
+  "patron": "[Ee]da[dt]e? (legal |ordinaria |normal |m[ií]nima )?(exigible )?(de|para) (la )?([JjXx]ubila|retiro)|6[57] a(ños|nos|nys)|[JjXx]ubilaci?[oó]n? (forzosa|flexible|ordinaria)|[Rr]etras\\w+ (\\w+ ){0,3}[Jj]ubilaci|[Ee]sperança de vida|idade (efectiva )?da xubil|[Rr]etrasada|sin cobrar la pensi[oó]n|jubilació (avançada|parcial)|xubilación parcial"
+ },
+ "eje-factor-sostenibilidad": {
+  "subtemas": [
+   "pen-jubilacion"
+  ],
+  "patron": "[Ff]actor d.{0,14}([Ss]ost|[Ss]ust|[Ss]ubst)|23/ ?2013|[Ee]speran[zçc]a de vida|[Ee]quidad [Ii]ntergen|27/ ?2011"
+ },
+ "eje-cotizaciones-sociales": {
+  "subtemas": [
+   "pen-sistema"
+  ],
+  "patron": "[Cc]oti[tz]+aci|[Bb]ases? m[aàá]xim|[Tt]opall?s?|[Tt]opes?\\b|[Dd]estop|[Cc]uotas a la [Ss]eg"
+ },
+ "eje-modelo-pensiones": {
+  "subtemas": [
+   "pen-sistema"
+  ],
+  "patron": "[Cc]apitali[tz]aci|[Ss]istema mixto|[Ss]istem[ae] p[uú]blico? (de|d.|y)|[Dd]e repart(o|iment)|[Pp]rivati[tz]a|[Ss]olidari[dt]a[dt]e? intergen|[Mm]odelo de pensiones|[Bb]lind|(car[aàá]cter|sistema)( \\w+){0,3} p[uú]blic|[Pp]úblico e irregresivo"
+ },
+ "eje-planes-pensiones-2019-11": {
+  "subtemas": [
+   "pen-sistema"
+  ],
+  "patron": "[Pp]lan(es|s)? (de pensi|de aforro|de ahorro|de empresa|individuales|privad|privats)|[Ff]on(do|s)s? de pensi|[Pp]ensi[oó]n?[es]*s? (complement|privad)|[Pp]revisi[oó]n? social|[Ss]eg(undo|on) pilar|[Tt]ercer pilar|EPSV"
+ },
+ "eje-gestion-dependencia": {
+  "subtemas": [
+   "soc-dependencia"
+  ],
+  "patron": "([Gg]esti[oó]n?|[Xx]esti[oó]n|[Tt]itulari[dt]a[dt]e?|[Cc]ar[aàá]cter) p[uú]blic|[Pp][uú]blic\\w*[ -]?(y |i |e |o )?priva[dt]|[Ss]istema.{0,20} p[uú]blico?.{0,25} c[uo]?[ui]?ida|universal, p[uú]blico|[Cc]oncert(a|ada|ación|ació)\\b|[Cc]heque|[Bb]ono|[Pp]laza?e?s (residenc|p[uú]bli)|[Rr]esid[eèé]nci\\w* p[uú]bl|[Pp]rivati[tz]|[Tt]itularidade como|[Pp]la[çz]a p[uú]blic|[Ii]niciativa social|servicios públicos y comunitarios|inversiones públicas|[Rr]esid[eèé]ncia|xarxa p[uú]blica"
+ },
+ "eje-mujeres-consejos": {
+  "subtemas": [
+   "igu-laboral"
+  ],
+  "patron": "[Cc]onsejos de [Aa]dminis|[Cc]onsells d.[Aa]dminis|[Cc]onsellos de [Aa]dminis|[Pp]res[eè]ncia equilibrada|[Cc]omposici[oó]n? (equilibrada|paritaria)|[Pp]uestos (visibles )?de responsabilidad|[Òòóo]rgans de decisió|[Ss]ostre de vidre|[Tt]eito de cristal|[Tt]echo de cristal|presencia (real )?de (las )?mujeres|presència de (les )?dones"
+ },
+ "eje-ley-violencia-genero": {
+  "subtemas": [
+   "igu-violencia"
+  ],
+  "patron": "1/2004|[Ii]ntrafamiliar|[Pp]act[eo] d.\\s?[Ee]stat?d?o?|[EeIi]n?st[ae]mb[uú]l|[Ll]e[iy] .{0,30}[Vv]iol[eè]ncia|[Dd]efinici[oó]n (de|da) _?viol|[EeIi]st[ae][mn]b ?[uú]l|[Ll]egislaci[oó]n? .{0,20}sobre viol"
+ },
+ "eje-prostitucion-2019-11": {
+  "subtemas": [
+   "igu-trata"
+  ],
+  "patron": "[Pp]rostitu|[Pp]roxenet|[Tt]re?a?ball? sexual|[Ss]erv[ei]\\w+ sexua|[Ee]xplotaci[oóò]n? sexual"
+ },
+ "eje-cambio-registral-sexo": {
+  "subtemas": [
+   "igu-lgtbi"
+  ],
+  "patron": "[Tt]rans(exual|g[eéè]n|\\b)|[Rr]ectificaci[oó]n registral|[Rr]egistr[eo] [Cc]ivil|3/2007|[Aa]utodeterminaci[oó]n? de g|(canvi|cambio) de (nom|sexe|sexo|nome|registre)|[Dd]isf[oòó]ria"
+ },
+ "eje-custodia-compartida": {
+  "subtemas": [
+   "fam-familias"
+  ],
+  "patron": "[Cc]ust[oòó]dia (compart|comparti|imposta)|[Mm]odelos? de custodia|[Cc]ustòdia|[Cc]ustodia [Cc]ompart"
+ },
+ "eje-prestacion-hijo-2019-11": {
+  "subtemas": [
+   "fam-familias"
+  ],
+  "patron": "[Pp]restaci[oó]n?[es]*s? .{0,60}([Hh]ij|[Ff]ill|niñ|nen[ao]s|crian|menor|0-17)|[Hh]ij[oa]s? (o hija )?a cargo|a càrrec|ao cargo|[Aa]yudas? (directas? )?(por|a) (cada )?(hijo|la natalidad|nacimiento)|[Dd]educci[oó]n?[es]*s? .{0,30}(fill|hij|matern)|[Ff]am[ií]li[ae]s n(umerosas|ombroses)|[Pp]obreza infantil|[Pp]obresa infantil|[Nn]atali[dt]a[dt]"
+ },
+ "eje-permisos-nacimiento-2019-11": {
+  "subtemas": [
+   "fam-conciliacion"
+  ],
+  "patron": "[Pp](ermisos? (de|por|iguais|iguales|parental|de matern|retribuid)|ermisos? (parental|per naix|iguals|de patern)|ermís (per|de) (matern|patern))|[Mm](aternidad y paternidad|aternitat i paternitat|aternidad\\b|aternitat\\b)|[Pp](aternidad|aternitat|aternidade)|[Ii](ntransfer)|16 (semanas|setmanes)|24 (semanas|setmanes)|[Ss](etze setmanes)|180 días|[Pp]erm[ií]s|[Mm]aterni|[Pp]aterni|[Ss]etmanes|[Ss]emanas"
+ },
+ "eje-prescripcion-abusos-menores": {
+  "subtemas": [
+   "fam-infancia"
+  ],
+  "patron": "[Pp]rescri"
+ },
+ "eje-dentista": {
+  "subtemas": [
+   "san-acceso"
+  ],
+  "patron": "[Bb]uco-?dent|[Dd]entist|\\b[Dd]ental|[Dd]entari|[Dd]entició|[Oo]dont"
+ },
+ "eje-sanidad-sin-residencia": {
+  "subtemas": [
+   "san-acceso"
+  ],
+  "patron": "16/2012|7/2018|[Uu]niversal|[Ii]nmigrante|[Ii]mmigra|[Ee]xclusi[oó]n? sanit[aà]ria|situaci[oó]n? administrativa|[Ss]in papeles|[Ss]ense papers|[Tt]urismo sanitario|(residencia|estancia) legal|sanit[aà]ri?a? de les persones migrants"
+ },
+ "eje-copago-farmaceutico-2019-11": {
+  "subtemas": [
+   "san-acceso"
+  ],
+  "patron": "[Cc]opag|[Rr]epag|[Pp]repag"
+ },
+ "eje-cannabis-2019-11": {
+  "subtemas": [
+   "san-mental"
+  ],
+  "patron": "[Cc][aàáâ]n?n[aàá]b|[Mm]arihuana|totes les drogues|todas las drogas"
+ },
+ "eje-publicidad-apuestas": {
+  "subtemas": [
+   "san-mental"
+  ],
+  "patron": "[Aa]p(ue|o)st(a|e|o)s|[Jj]uegos? (de azar|on-?line|en l[ií]nea|patol|responsable)|[Jj]oc (online|en l[ií]nia|patol|i apost)|llei integral del joc|[Ll]udop|[Xx]ogos? (de azar|en li[ñn]a|patol)"
+ },
+ "eje-eutanasia-2019-11": {
+  "subtemas": [
+   "san-final-vida"
+  ],
+  "patron": "[Ee]utan|[Ss]u[iï]cidi(o|)\\b.{0,12}(asist|assist|m[eèé]dic)|[Mm]uerte (digna|natural)|[Mm]orte? digna|[Mm]orir|[Pp]oner fin a su vida|143\\.4|[Ff]inal de la vida|[Pp]al·?iati"
+ },
+ "eje-gestacion-subrogada": {
+  "subtemas": [
+   "san-reproductiva"
+  ],
+  "patron": "[Gg]estaci[oóò]n? (subrogad|por s)|[Mm]aterni[dt]a[dt]e? subrogad|[Vv]i?entres? d(e |.)(al|ll)|[Bb]arrigas? de al|[Ee]xplotaci[oó]n? (sexual |sexual o )?reproductiva|sexual o reproductiva"
+ },
+ "eje-aborto-2019-11": {
+  "subtemas": [
+   "san-reproductiva"
+  ],
+  "patron": "[Aa]bort|[Aa]vortament|[Ii]nterrup[cç]i.{0,6} [Vv]olunt|\\bIVE\\b|[Cc]oncepci[oó]n hasta|mozas de 16"
+ },
+ "eje-competencias-educacion": {
+  "subtemas": [
+   "edu-general"
+  ],
+  "patron": "[Aa]lta [Ii]nspec|[Cc]ompet[eè]nci[ae]s? .{0,60}([Ee]duca|[Ee]nsen|[Ee]nsin)|competències exclusives|competencia de la Comunidad|[Ll]ibros de texto|[Ll]libres de text|[Aa]doctrina|servicios públicos esenciales|materia educativa|normativa bàsica|modelo educativo (propio|galego)|[Ss]istema [Ee]ducativo y no 17|recentraliza|[Ll]lei d.[Ee]ducació de Catalunya|sistema educativo galego|[Mm]inisteri d.Educació"
+ },
+ "eje-gasto-educativo": {
+  "subtemas": [
+   "edu-general"
+  ],
+  "patron": "\\bPIB\\b|[Pp]roducto [Ii]nterior"
+ },
+ "eje-concertada-2019-11": {
+  "subtemas": [
+   "edu-concertada"
+  ],
+  "patron": "[Cc]on[cç]ertad|\\b[Cc]oncert|\\b[Cc]on[cç](ie|e)rtos? (educ|a |de)|conciertos|[Cc]heque (escolar|educ)|segreg(a|u)"
+ },
+ "eje-religion-escuela": {
+  "subtemas": [
+   "edu-curriculo"
+  ],
+  "patron": "[Rr]eli[gx]i|[Cc]onfes+ional|\\b[Ll]a[iï][cq]|[Ii]slam"
+ },
+ "eje-educacion-sexual-valores": {
+  "subtemas": [
+   "edu-curriculo"
+  ],
+  "patron": "[Aa]fe[ck]?t?iv[oa]?[- ]*(y |i |e )?[-]?sexual|[Ee]ducaci[oóò]n? (sexual|c[ií]vica|en valores|en valors|en los valores|per a la ciutad|para la ciudad|para a cidad)|[Vv]alor(e)?s ([eéè]tic|constitucional|c[ií]vic)|PIN [Pp]arental|[Cc]onsentimiento expreso|[Aa]signatura de feminismos|[Dd]iversitat [Ss]exual.{0,60}sistema educatiu|valors de la democràcia|[Ee]ducació emocional|[Cc]oeducaci"
+ },
+ "eje-educacion-especial-2019-11": {
+  "subtemas": [
+   "edu-inclusion"
+  ],
+  "patron": "[Ee]ducaci[oóò]n? [Ee]special|[Ee]nseñanza especial|(educaci[oóò]n?|escuela|escola|ensino|sistema educati[uv]o?) [Ii]nclusiv|centros? (ordinario|normalizado)|[Xx]arxa [Oo]rdin"
+ },
+ "eje-educacion-0-3": {
+  "subtemas": [
+   "edu-infantil"
+  ],
+  "patron": "\\b0 ?(-|–|a|i|y|e|a los) ?(los )?[36]\\b|[Gg]uarder|[Ee]ducaci[oóò]n? [Ii]nfantil|[Ee]sc[ou][eo]?l[ae]s? [Ii]nfant|[Ee]scoles? [Bb]ressol|[Mm]en(ore|or)s de (3|tres)"
+ },
+ "eje-pruebas-etapa": {
+  "subtemas": [
+   "edu-centros"
+  ],
+  "patron": "[Ee]xámenes de control|[Pp]ruebas (académicas|externas|de evaluaci)|[Pp]roves (externes|finals)|[Ee]valuaciones (censales|externas|finales)|[Aa]valuacions (externes|finals)|[Rr]ev[aà]lid|[Ee]fectos académicos"
+ },
+ "eje-fp-basica": {
+  "subtemas": [
+   "edu-fp"
+  ],
+  "patron": "[Pp]rofes+ional [Bb][àáa]sica|FP [Bb][àáa]sica|FPB|como la Básica"
+ },
+ "eje-becas": {
+  "subtemas": [
+   "edu-becas"
+  ],
+  "patron": "\\b[Bb](ecas?|eques|eca|olsas?)\\b"
+ },
+ "eje-matriculas-universidad": {
+  "subtemas": [
+   "edu-universidad"
+  ],
+  "patron": "[Mm]atr[ií]cul|\\b[Tt]a[sx]+[ae]s\\b|[Pp]re(cio|zo|u)s (p[uú]blic|univers|de (la|las|les|grau))|[Pp]reus d.abans|[Pp]reus i taxes|antics preus|[Gg]ratu[iï](dad|dade|tat|to|ta)|[Mm][aáà]ster(e)?s|(model|sistema) de preus"
+ },
+ "eje-investigacion-militar": {
+  "subtemas": [
+   "edu-investigacion"
+  ],
+  "patron": "([Mm]ilitar|[Dd]efensa|[Aa]rmament).{0,120}([Ii]nvestigaci|[Rr]ecerca|I\\+D|R\\+D|innovaci)|([Ii]nvestigaci|[Rr]ecerca|I\\+D|R\\+D|innovaci).{0,120}([Mm]ilitar|[Dd]efensa|[Aa]rmament|civ[ií][sl])"
+ },
+ "eje-cierre-webs": {
+  "subtemas": [
+   "cul-artistas"
+  ],
+  "patron": "[Pp]rop(iedad|iedade|ietat) [Ii]ntel|[Pp]irater|[Dd]e?ret?(cho|ito)?s (de |d.)autor|[Pp][aáà]x?g?inas web|[Pp]àgines web|Sinde"
+ },
+ "eje-archivo-salamanca": {
+  "subtemas": [
+   "cul-patrimonio"
+  ],
+  "patron": "Salamanca|Centre Documental de la Mem|[Aa]rchivo de la Guerra Civil"
+ },
+ "eje-lengua-empleo-publico": {
+  "subtemas": [
+   "cul-lenguas"
+  ],
+  "patron": "([Rr]equisit|[Mm][eèé]rit|[Bb]arrera|[Cc]apacitaci|[Aa]credit|[Cc]oneixement|[Cc]onocimiento|[Cc]o[ñn]ecemento|drets lingüístics|dereitos lingüísticos)[\\s\\S]{0,160}([Ll]engu|[Ll]leng|[Ll]ingu|[Cc]atal|[Gg]alego|[Cc]astellano|[Vv]alenci|servint)|([Ll]engu|[Ll]leng|[Ll]ingu|[Cc]atal|[Gg]alego|[Vv]alenci)[\\s\\S]{0,120}([Rr]equisit|[Mm][eèé]rit\\b|[Ff]unci(on|onar)|[Ff]unción pública)"
+ },
+ "eje-lengua-vehicular": {
+  "subtemas": [
+   "cul-lengua-ensenanza"
+  ],
+  "patron": "[Vv]ehicular|[Ii]n?m+ersi[oó]|[Tt]riling|[Pp]luriling|lenguas cooficiales como opcionales|(enseñanza|ensino|ensenyament|estudiar|educad[oa]s?) (en|do|en el|del) (castellano|español|galego|catal|valenci|euskera)|[Mm]odel d.escola catalana|modelos lingüísticos|cooficiales y propias en el sistema educativo|ensino público, galego"
+ },
+ "eje-television-autonomica": {
+  "subtemas": [
+   "cul-medios-publicos"
+  ],
+  "patron": "[Tt]elevisi[oóò]|\\bTV3|À ?[Pp]unt|IB3|[Rr]adiotelevisi|[Cc]anal(e)?s auton|[Rr]eciproci"
+ },
+ "eje-socimi": {
+  "subtemas": [
+   "viv-general"
+  ],
+  "patron": "[Ss][Oo][Cc][Ii][Mm][Ii]|cotitzades d.inversió|cotizadas (anónimas )?de inversión"
+ },
+ "eje-viviendas-vacias": {
+  "subtemas": [
+   "viv-publica"
+  ],
+  "patron": "([Vv]iviendas?|[Vv]ivendas?|[Hh]abitatges?|[Pp]is(o)?s)[^.]{0,80}([Vv]ac[ií]|[Bb]uit|[Bb]aleir|[Dd]eshabitad|[Dd]esocupa)|[Ss][Aa][Rr][Ee][Bb]|grandes .{0,3}tenedor|[Gg]rans? tenidor|quedi buit|cessió obligatòria|habitatges en aquesta situació"
+ },
+ "eje-vivienda-turistica": {
+  "subtemas": [
+   "viv-alquiler"
+  ],
+  "patron": "([Vv]iviendas?|[Vv]ivendas?|[Hh]abitatges?|[Pp]isos?|[Aa]partament?o?s?|[Aa]lquiler(es)?|[Ll]loguers?|[Aa]lugueiros?|[Aa]loj?x?amientos?|[Uu]sos?)( \\w+){0,3} (tur[ií]s|vacacional)|Airbnb|[Ll]loguer de curta"
+ },
+ "eje-duracion-alquiler": {
+  "subtemas": [
+   "viv-alquiler"
+  ],
+  "patron": "[Ii]ndefini(d|t).{0,30}|[Cc]inco años|[Cc]inc anys|\\b5 (años|anys)|[Dd]ura(da|ción|ció) (mínima|dels contractes|de los contratos)|[Pp]r[oòó]rrog|\\bLAU\\b|[Aa]rrend(amientos|aments) [Uu]rban"
+ },
+ "eje-precio-alquiler-2019-11": {
+  "subtemas": [
+   "viv-alquiler"
+  ],
+  "patron": "[Aa]lquiler|[Ll]loguer|[Aa]lugu?ei?r|[Aa]lug|[Aa]rrendad|[Aa]rrendament|[Aa]rrendamient|[Aa]rrendat|[Ii]nquilin|zon[ae]s tens"
+ },
+ "eje-desahucios": {
+  "subtemas": [
+   "viv-desahucios"
+  ],
+  "patron": "[Dd]esah[uú]ci|[Dd]esnonament|[Dd]esafiuzam|[Dd]esaloj|[Dd]espe[xj]o|[Ll]anzamiento|[Ll]lançament|habitacional alternativ|alternativa habitacional|[Rr]ealojo"
+ },
+ "eje-dacion-pago": {
+  "subtemas": [
+   "viv-desahucios"
+  ],
+  "patron": "[Dd]aci[oó]n? en pag|[Hh]ipotec|[Ss]eg(unda|ona) oportuni"
+ },
+ "eje-suelo": {
+  "subtemas": [
+   "viv-suelo"
+  ],
+  "patron": "\\b[Ss]uelo|\\b[Ss][oò]l\\b|\\b[Ss]olo\\b (urban|r[uú]stic|p[uú]blic)|[Cc]hans?\\b|[Uu]rbani[sz]|[Uu]rbanitz|[Uu]rbanístic|[Pp]laneament|[Pp]laneamiento"
+ },
+ "eje-taxi-vtc": {
+  "subtemas": [
+   "tra-general"
+  ],
+  "patron": "\\bVTCs?\\b|\\b[Tt]axis?\\b|con conductor|amb conductor"
+ },
+ "eje-alta-velocidad": {
+  "subtemas": [
+   "tra-ferrocarril"
+  ],
+  "patron": "[Aa]lta [Vv]eloc|\\bAVE\\b|\\bTAV\\b|\\bLAV\\b|[Aa]ltas prestaci|Y vasca|[Rr]odal[ií]|[Cc]ercan[ií]as|[Cc]orredor"
+ },
+ "eje-peajes-2019-11": {
+  "subtemas": [
+   "tra-carreteras"
+  ],
+  "patron": "[Pp]ea(j|x)e|[Pp]eatge|[Pp]ortazgo|[Aa]utop[ií]st|[Aa]utoestrad|[Vv]i(ny|ñ)et|\\bAP-\\d|[Pp]ago por uso|[Pp]agament per ús"
+ },
+ "eje-vehiculos-contaminantes": {
+  "subtemas": [
+   "tra-vehiculo"
+  ],
+  "patron": "[Dd]i[eèé]sel|[Bb]ai?x?j?[ae]s [Ee]mis|[Zz]on[ae]s de (protecció|baix|bajas)|Madrid Central|centres urbans|etiquet.{0,12}DGT|[Rr]estricci|zones urbanes|vehículo de combustión"
+ },
+ "eje-mix-energetico": {
+  "subtemas": [
+   "ene-general"
+  ],
+  "patron": "100 ?%[^.]{0,60}(renov|producción de fontes)|renov[^.]{0,120}100 ?%|mix energ|sin renunciar a otras tecnolog|[Gg]as como combustible|sense centrals nuclears|nuevo modelo renovable|energies no renovables"
+ },
+ "eje-objetivo-renovables": {
+  "subtemas": [
+   "ene-renovables"
+  ],
+  "patron": "\\b20[45]0\\b|100 ?% renovable|[Nn]eutrali(dad|tat) (clim|de carb)|[Zz]ero net|[Cc]ero emisiones"
+ },
+ "eje-nucleares": {
+  "subtemas": [
+   "ene-centrales"
+  ],
+  "patron": "[Nn]uclear"
+ },
+ "eje-carbon": {
+  "subtemas": [
+   "ene-centrales"
+  ],
+  "patron": "\\b[Cc]arb[oó]n?\\b|[Tt][eèé]rmi(ca|que)s?\\b|[Cc]uencas mineras|[Cc]onques mineres|[Tt]ancaments? de centrals"
+ },
+ "eje-midcat": {
+  "subtemas": [
+   "ene-centrales"
+  ],
+  "patron": "[Mm][Ii][Dd] ?([Cc][Aa][Tt]|[Gg][Aa][Ss])|[Gg]asod"
+ },
+ "eje-impuestos-electricidad": {
+  "subtemas": [
+   "ene-fiscalidad"
+  ],
+  "patron": "(([Ii]mp(ue|o)st|[Gg]rav[aà]m|[Gg]rav(a|e|ar|ant)\\b|[Tt]axa|[Ff]iscali(dad|tat)|\\bIVA\\b|sobrer+etribuci)[\\s\\S]{0,140}(el[eéè]ctric|[Ee]nerg|[Ee]nerx|nuclear|la luz|la llum|suministros|subministraments|centrals|centrales))|(factura de la l|[Ee]nerg|[Ee]nerx|el[eéè]ctric)[^.]{0,80}([Ii]mp(ue|o)st|[Gg]rav[aà]m|\\bIVA\\b)"
+ },
+ "eje-trasvases-2019-11": {
+  "subtemas": [
+   "amb-agua-planes"
+  ],
+  "patron": "[Tt]ran?s?v[aá]s|[Tt]rasvas|[Tt]ajo|[Ii]nter(conexi|relaci)[oó]n(es)? (entre |de )cuencas|[Tt]ravessa"
+ },
+ "eje-derechos-agua": {
+  "subtemas": [
+   "amb-agua-servicio"
+  ],
+  "patron": "[Mm]ercad(o|os) (del |de |da )?(agua|auga)|[Mm]ercats? (de l.|d.)aigua|[Cc]ompra-?ven[td]a|[Dd]ereitos concesionais|[Tt]ráfico con este|[Bb]anc(o)?s? p[uú]blics?(os)? (de |d.)a|[Cc]ent(ro|re)s d.? ?.?intercan|[Cc]ircumscriure|[Cc]essi[oó]n?s? de dret"
+ },
+ "eje-caza": {
+  "subtemas": [
+   "amb-tauromaquia"
+  ],
+  "patron": "\\b[Cc]a[zcç]a\\b|[Cc]a[zç]ador|[Cc]ineg[eéè]t|[Cc]inex[eé]t|\\b[Ff]urtiv"
+ },
+ "eje-tauromaquia-2019-11": {
+  "subtemas": [
+   "amb-tauromaquia"
+  ],
+  "patron": "[Tt]aurom|[Tt]aurin|\\b[Tt]oros\\b|[Tt]oreo|[Cc]orridas|[Cc]orrides de|[Cc]orrebous|[Tt]ouradas|\\b[Bb]raus\\b|\\b[Bb]ous\\b|[Bb]ecerrad|prácticas de crueldade"
+ },
+ "eje-regadios": {
+  "subtemas": [
+   "rur-general"
+  ],
+  "patron": "[Rr]egad[ií]|\\b[Rr]iego|\\b[Rr]eg(o|s)?\\b|[Rr]egant"
+ }
+}

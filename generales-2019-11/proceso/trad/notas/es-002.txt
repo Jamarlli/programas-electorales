@@ -1,0 +1,47 @@
+general: «haver de» → «tener que»; «cal» → «hay que / hace falta»; «tothom» → «todo el mundo»; «atur» → «paro», pero «prestacions/subsidis d'atur» → «prestaciones/subsidios por desempleo»; «ocupació» → «empleo»; «donar suport» → «dar apoyo».
+general: «estat espanyol», «estat», «congrés» en minúscula o mayúscula según el original (0184, 0189, 0256, 0263, 0375, 0414).
+general: «treballadors / es» → «trabajadores / as», con el espaciado de cada pasaje (0214, 0235, 0257, 0259).
+ecp-0185: «relatiu» en singular tras «el Conveni 189 i la recomanació 201» se deja en singular («relativo»).
+ecp-0197: «persones en diversitat funcional» → «personas con diversidad funcional» (errata).
+ecp-0205, 0226, 0228: «complert/a» → «completo/a» (errata por «complet/a»).
+ecp-0211, 0247, 0248: frases unidas por una coma en el original; se dejan así. En 0248, «els casos… constituirà causa» → «constituirán» (concordancia).
+ecp-0213: «Eros» → «ERE» (glosario, ERO → ERE).
+ecp-0230: «canalitzar-ho» sin referente claro → «canalizarlo», literal.
+ecp-0242: «situant-se en risc» → «situándose», sujeto suelto como en el original.
+ecp-0255, 0256, 0257: las siglas «MATPSS» y «MATEPSS» se copian como sale en cada pasaje; «Mútues Col·laboradores de la Seguretat Social» → «de la Seguridad Social», literal (también 0186).
+ecp-0256: «Traslladar… del pagament» → «Trasladar… el pago» (errata).
+ecp-0259: «incapacitat temporal comú d'altes, baixes i seguiment» se deja literal; «usuaris / es» → «usuarios / as».
+ecp-0263, 0414: «L'incompliment… donaran», «el suport… han posat» → singular (concordancia).
+ecp-0266: «90000 milions» sin punto, como en el original.
+ecp-0274: tras «tres grans causes macroeconòmiques:» falta texto en el original (la enumeración) y sigue «Les seves conseqüències»: se deja igual, solo con un espacio tras los dos puntos. «l'economia mundial… s'encaminen» → «se encamina»; «sense un posar» → «sin poner».
+ecp-0275: «per sota dels 20» y «1'5o» son «2º» y «1,5º» con el superíndice perdido: las cifras se copian («los 20», «1,5o»). Conviene mirarlo en el original.
+ecp-0275: «evitar l'increment de la temperatura superi» → «evitar que el incremento… supere» (falta el nexo).
+ecp-0276: «A l'Estat espanyol acumulen» sin sujeto → «En el Estado español acumulan», literal.
+ecp-0277: «beneficiant econòmicament la seva explotació» → «beneficiando económicamente su explotación», literal; pasaje oscuro (parece querer decir «beneficiándose de»).
+ecp-0278: «persones i territoris que… es vegin perjudicades» → «perjudicados» (concordancia).
+ecp-0282: «fraking» → «fracking» (errata).
+ecp-0283: «la reforma del o social» → «la reforma del bono social»: errata del original; el programa de ECP de abril de 2019 dice «bo social» en la misma frase.
+ecp-0289: «fons renovables» → «fuentes renovables» (errata por «fonts»), dos veces.
+ecp-0291: doble finalidad «per a coordinar… per realitzar», literal.
+ecp-0297: «set milions a l'Estat Espanyol que pateixen»: falta «de persones»; se deja «siete millones en el Estado Español que sufren».
+ecp-0298: «del SEPI» → «de la SEPI».
+ecp-0300: «MIdCat» se copia; en 0285, «MidCat».
+ecp-0302: «Establir per llei que les centrals hidroelèctriques… la prioritat en la seva operació serà» → «que en las centrales…» (nexo añadido para que la frase tenga sintaxis).
+ecp-0306: «una rendibilitat raonables» → «rentabilidad razonable»; ecp-0307: «sancions… dissuasoris» → «disuasorias» (concordancia).
+ecp-0314: añadida la coma que falta en «solar fotovoltaica geotèrmia».
+ecp-0325: «expressat en EUR/MWh» en singular, como en el original (puede referirse a «criterio»).
+ecp-0344: «Asociación Catalana de Municipios» y «Federación de Municipios de Cataluña», como en generales-2023-07; «Generalitat de Catalunya» y las siglas se copian.
+ecp-0345, 0346: ZPE se copia; estilo telegráfico mantenido.
+ecp-0366: «entre d'altres» → «entre otros», sin nombre al que referirse, como en el original; ríos en masculino y con su forma castellana («el Noguera Ribagorzana»).
+ecp-0368: «Terres de l'Ebre» se deja en catalán, como en generales-2023-07; «Consell de Sostenibilitat» → «Consejo de Sostenibilidad».
+ecp-0374: «a casa nostra» → «en nuestra tierra»; «i més posa en seriós risc» → «y además pone» (errata por «a més»).
+ecp-0384: «partenariats» → «partenariados».
+ecp-0395: «no ha estat fins… que no s'ha establert» → «no ha sido hasta… cuando se ha establecido» (el segundo «no» es expletivo).
+ecp-0400: «ha aprovat va aprovar el 2014» → «aprobó en 2014» (verbo repetido).
+ecp-0405, 0411: «malbaratament alimentari» → «desperdicio alimentario».
+ecp-0406: «d'un sòl ús» → «de un solo uso»; ecp-0407: «la responsabilitats» → «las responsabilidades» (erratas).
+ecp-0409: FORM se copia.
+ecp-0410: «una estructura que fiscal sigui capaç» → «una estructura fiscal que sea capaz» (palabras cambiadas de orden).
+ecp-0414: «actors/ es» → «actores/ as»; se mantiene el paréntesis de cierre que sobra tras «precio justo agrario».
+ecp-0415: «El despoblament, l'envelliment i la masculinització… és» se deja en singular; «tots i totes que en vulgui» → «todos y todas los que quieran» (concordancia).
+ecp-0434: «la salut del consumidors/es» → «la salud de los consumidores/as» (concordancia).

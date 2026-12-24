@@ -1,0 +1,52 @@
+general: mismos criterios que los lotes al castellano de 2023 (ECP repite muchos textos de ese programa; se ha traducido igual donde el original es igual): «Generalitat de Catalunya» en catalán, «Parlamento de Cataluña», «EE. UU.», «donar suport» → «dar apoyo», «cal» → «hay que / es necesario», «haver de» → «tener que / deber», «atur» → «paro», «ocupació» → «empleo», «programari» → «software», «procomú» → «procomún», «R+D+I» → «I+D+i». «estat / Estat» y «Estat del benestar / del Benestar» con la caja del original.
+general: Girona y Lleida se dejan en su forma oficial. Palabras partidas o con espacios sobrantes de la extracción del PDF («em preses», «im pulsar», «pres supostari», «an teriors», «deguda ment») → unidas.
+psc-0009: «tracta» → «trata».
+psc-0018: «arribarà el 5% del PIB» → «llegará al 5 %» (falta la preposición).
+psc-0020: «farem transversals… i modernitzar els espais» → «y modernizaremos» (infinitivo sin conjugar en una serie de futuros).
+psc-0027: comillas mal cerradas en el original («“Green New Deal“») → “Green New Deal”.
+psc-0030: «Ajudarem els agricultors… realitzar» → «ayudaremos… a realizar» (falta la preposición).
+psc-0033: «R + D + i» → «I + D + i», con los espacios del original.
+psc-0036: «dels compromisos aquest programa» → «de los compromisos de este programa».
+ecp-0001: «noeliberal» → «neoliberal»; «Un govern progressista en clau plurinacional Una majoria…» se deja sin puntuación entre rótulo y frase, como el original. «En Comú Podem estem compromeses» → «estamos comprometidas» (femenino mantenido; ídem 0005 «convençudes»).
+ecp-0003: «famílies… que no podem pagar el lloguer» → «no pueden» (errata por «poden»); «avançar cap una política» → «hacia una política».
+ecp-0004: «austericides» → «austericidas» (neologismo).
+ecp-0005: «Ens hi juguem la pèrdua dels drets» literal.
+ecp-0008: «Des de Catalunya En Comú Podem pensem» → «Desde Catalunya En Comú Podem», sin traducir «Catalunya» porque puede ser parte del nombre; el original no pone coma. «…Estat plurinacional que reconegui.» / «Catalunya com a nació…»: frase partida por un punto y un párrafo en el original, se deja igual.
+ecp-0009: «retallades protagonitzades» → «recortes protagonizados»: en castellano puede referirse a «movimientos», que es lo que quiere decir; el original concuerda con «retallades».
+ecp-0010: «l'economia mundial… s'encaminen» → «se encamina» (concordancia); «daltabaix» → «descalabro».
+ecp-0012: falta el punto entre «que causa» y «Hi ha alternativa» → añadido.
+ecp-0024: «d'Euros» con mayúscula mantenida; «entitats actualment propietaries dels beneficiaris» literal.
+ecp-0028: «prioritat de pagament a deutors i deutores» → «deudores y deudoras», literal (parece querer decir acreedores); «un sostre i un terra» → «un techo y un suelo».
+ecp-0036: «Prohibir les pràctiques… i de les inventades» → «y las inventadas» (preposición sobrante). En 2023 se dejó literal.
+ecp-0043: la negrita del original se corta a mitad de palabra («recupera**r») → cierra tras «recuperar».
+ecp-0045: «en cura» → «en cuidados», como en 2023.
+ecp-0046, 0158, 0174, 0177: sin punto final, como el original.
+ecp-0048: «llars d'infants» → «guarderías» (alternativa: «escuelas infantiles»); «infants atesos/ses» → «niños/as atendidos/as».
+ecp-0051: «Consell de Treball Econòmic i Social de Catalunya» → «Consejo de Trabajo, Económico y Social de Cataluña» (nombre oficial, con su coma).
+ecp-0053: «190 aturades» (persones) → «190 paradas».
+ecp-0054: «l'informe Institut Sindical de Treball Ambient i Salut» → «el informe del Instituto Sindical de Trabajo, Ambiente y Salud» (falta la preposición; nombre oficial de ISTAS, con su coma).
+ecp-0055: «de l'Observatori de la Sostenibilitat i espanyol l'informe ISTAS» → «del Observatorio de la Sostenibilidad español y el informe ISTAS» (palabras cambiadas de orden; comparar con 0054).
+ecp-0056: el original tiene un apartado intercalado en mitad de la frase («14.000 habitatges de / Potenciar… / Lloguer públic i 600 altres actuacions»); se deja en el mismo orden y con las mismas líneas. «24 empleats i empleades per habitatge gestionat» literal, aunque la cifra no cuadra.
+ecp-0060: «sense reducció de sous que permetria crear» sin coma, como el original; la raya de «—la resta» no se cierra en el original.
+ecp-0066: «el tercer fil» → «el tercer hilo», como en 2023.
+ecp-0071: «en industrial emergents» → «en industrias emergentes».
+ecp-0072: comilla suelta final mantenida, como en 2023.
+ecp-0073: «són autònomes, microempreses…» → «son autónomas», literal; «accés a finançament… motivat» → «falta de acceso… motivada».
+ecp-0077: «assegurances públiques e les petites empresas» → «a las pequeñas empresas»; «pagaments a termini» → «pagos a plazo».
+ecp-0079: «l'IVA de caixa… que la utilitzen» → «lo utilizan».
+ecp-0096: «augmentant del pes» → «aumentando el peso».
+ecp-0100: «la informació que el denúncia» → «la información que lo denuncia».
+ecp-0109: «privilegis fiscals de les de les Societats» → repetición quitada; «o d'altres figures societàries» → «o de otras figuras», literal.
+ecp-0112, 0113: «entitats vinculades per la possessió sense ocupar» literal, oscuro; el segundo hecho imponible está en 0113.
+ecp-0122: «i als vehicles adscrits» → «y a los vehículos», sintaxis mantenida.
+ecp-0132: «llocs d'ocupació» → «puestos de empleo», como en 2023.
+ecp-0133: «centres especials de treball» → «centros especiales de empleo» (nombre legal).
+ecp-0137, 0173: «el Govern» → «el Gobierno»; no queda claro si es el de España o el de la Generalitat.
+ecp-0140: «en el promoció» → «en la promoción»; «l'us i el reus» → «el uso y la reutilización»; «que concep» en singular, mantenido.
+ecp-0147: «llocs de treball compartits» (coworking) → «lugares de trabajo compartidos», como en 2023.
+ecp-0152: «la nova la Societat» → «la nueva Sociedad» (artículo repetido).
+ecp-0162: «envers el programari privatiu» → «frente al software privativo», como en 2023.
+ecp-0173: «Xarxa Oberta de Catalunya» sin traducir (nombre propio).
+ecp-0176: el texto empieza a mitad de frase en el original («_desregulació_ absoluta…»), se deja así; «els últims anys del Gobierno del PP ha agreujat» → «los últimos años… han agravado» (concordancia); «jaciment de negoci» → «yacimiento de negocio».
+ecp-0177: «societat ,més justa» → sin la coma; «estat del benestar. a partir d'un Pla» → coma en vez del punto (sigue la misma frase, en minúscula).
+ecp-0182: «jubilació avançada» → «jubilación adelantada» (anticipada), como en 2023.

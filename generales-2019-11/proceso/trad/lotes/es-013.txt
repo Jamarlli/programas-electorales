@@ -1,0 +1,695 @@
+@@@ erc-0346
+@t
+- **Promoure l’atenció primària comunitària com a base de l’atenció integral** i com a principal porta d’entrada al sistema sanitari de salut i social. Potenciar i dotar l’atenció primària perquè sigui resolutiva i alhora vertebradora dels diversos nivells assistencials.
+@@@ erc-0347
+@t
+- **Impulsar la salut comunitària amb estreta col·laboració entre els serveis d’atenció primària de salut, benestar social i salut pública**, basant la seva activitat en l’acció sobre els determinants socials de la salut.
+@@@ erc-0348
+@t
+- **Promoure una atenció social i sanitària de proximitat**, centrada en el domicili, atenent tant com es pugui els condicionants propis del pacient i del seu entorn més immediat (familiars, de veïnatge...) i amb atenció especial per als col·lectius més fràgils i vulnerables.
+@@@ erc-0349
+@t
+- **Superar la fragmentació entre nivells assistencials mitjançant l’estreta col·laboració i coordinació entre els nivells de l’assistència** (primària, hospitalària, sociosanitària i salut mental) i vetllant per l’adient aplicació dels principis d’equitat entre nivells assistencials.
+@@@ erc-0350
+@t
+- **Establir l’agència catalana del medicament com a ens regulador** de tot allò relacionat amb la recerca, el desenvolupament, la comercialització i la promoció de medicaments.
+@@@ erc-0351
+@t
+- **Potenciar la recerca i la innovació** com a eines imprescindibles per assolir l’excel·lència del sistema, orientades a millorar la salut i el benestar dels ciutadans.
+@@@ erc-0352
+@t
+- **Considerar la despesa en salut i serveis socials com una inversió creadora de benestar**. El pressupost assignat haurà de ser l’equivalent a la mitjana del percentatge del PIB que destinen els països de l’Europa dels 15 i, com a mínim, l’equivalent a la mitjana de tots els percentatges del PIB català gastat durant els últims quinze anys.
+@@@ erc-0353
+@t
+- **Crear contractes de gestió que incorporin un sistema d’incentius** per a la millora de la qualitat, l’eficiència, la recerca i la innovació, i per a l’assoliment d’objectius en salut i socials, amb arrelament territorial, amb transparència i participació.
+@@@ erc-0354
+@t
+- **Despenalitzar l'eutanàsia** i regular el suïcidi assistir per tal de garantir una mort digna.
+@q
+Despenalitzar l'eutanàsia i regular el suïcidi assistir per tal de garantir una mort digna.
+@@@ erc-0355
+@t
+- **Reclamar l’impuls d’una regulació estatal en l’àmbit de les teràpies naturals** i reconèixer la capacitat competencial del Parlament català per legislar sobre aquesta matèria, amb la voluntat d’assimilar-nos als països del nostre entorn. En aquest sentit, possibilitar l’aprovació de nou a Catalunya del decret 31/2007, derogat pel TS, pel qual es regulaven determinades teràpies naturals. Aquest decret pretenia posar ordre en el sector i alhora protegir les persones usuàries, garantir els drets dels professionals, regular els centres de formació i assegurar els controls de qualitat pertinents.
+@@@ erc-0356
+@t
+- **Recerca i investigació de malalties minoritàries.**
+@@@ erc-0357
+@t
+- **Regular la prescripció infermera de medicaments**.
+@@@ erc-0358
+@t
+La República ha d’apostar decididament per l’esport com a instrument que, en base als valors republicans, beneficii el creixement personal i la vida saludable de les persones i afavoreixi la cohesió social i la solidaritat humana de la comunitat. Un nou model esportiu basat en la concepció de l’esport com a pràctica universal d’interès públic que afavoreixi la pràctica de l'esport a totes les persones. L'activitat esportiva demana una estreta complicitat entre una societat civil esportiva organitzada i una administració pública no intervencionista que planifiqui, dinamitzi i doni suport a l’esport com a servei públic de caràcter transversal en totes les seves vessants (econòmica, de salut, educativa, social i de lleure). En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0359
+@t
+1. **Foment de la pràctica de l'esport i de l'activitat física per a tothom** en base als valors republicans per assolir una societat saludable i cohesionada.
+@@@ erc-0360
+@t
+2. **L’esport de base i l’esport femení** com a sectors estratègics per estendre la pràctica esportiva de manera igualitària a tota la societat.
+@@@ erc-0361
+@t
+3. **Una gran entitat paraigua que esdevingui una confederació esportiva** que coordini territorialment i sense exclusió la gestió de les organitzacions esportives.
+@@@ erc-0362
+@t
+4. **Una administració esportiva que planifiqui, dinamitzi i doni suport econòmic i logístic a l’esport** com a realitat educativa, econòmica, de lleure, de benestar i salut.
+@@@ erc-0363
+@t
+5. **Internacionalització de l’esport català** com a estratègia que permeti participar en els àmbits d’alt nivell de l’esport mundial i projecti Catalunya al món com a país esportiu.
+@@@ erc-0364
+@t
+6. **Ple reconeixement del voluntariat esportiu** com a base de la gestió de les entitats esportives.
+@@@ erc-0365
+@t
+- **Constituir seleccions esportives catalanes** promovent l’afiliació de les federacions catalanes a les federacions internacionals.
+@@@ erc-0366
+@t
+- **Promoure el reconeixement internacional del Comitè Olímpic de Catalunya.**
+@@@ erc-0367
+@t
+- **Fomentar la constitució d’una confederació esportiva catalana**, representativa de les organitzacions que gestionen el sector, que coordini territorialment i sense exclusió les entitats que treballen en l’àmbit de l’esport.
+@@@ erc-0368
+@t
+- **Establir una conselleria d’esports amb capacitat per dur a terme una planificació transversal** en els àmbits econòmic, educatiu, social, de salut i del lleure, i reestructurar l’administració esportiva simplificant-la, tot eliminant burocràcia i augmentant l’eficiència en la planificació del sector.
+@@@ erc-0369
+@t
+- **Fomentar projectes comuns esportius entre les entitats** que representen i apleguen els diferents sectors de l’esport de Catalunya.
+@@@ erc-0370
+@t
+- **Crear lligues catalanes de prestigi dels diversos esports i categories**, amb estructures pròpies, i establir relacions de cooperació amb entitats homòlogues dels Països Catalans.
+@@@ erc-0371
+@t
+- **Fomentar el patrocini** i l’esponsorització de l’esport.
+@@@ erc-0372
+@t
+- **Incloure la sinistralitat esportiva dins la cobertura ordinàri** a de la sanitat pública.
+@@@ erc-0373
+@t
+- **Promoure l’esport femení** i donar suport específic a la participació de les dones en els estaments directius de les organitzacions que incideixin en la gestió del sistema esportiu.
+@@@ erc-0374
+@t
+- **Definir el voluntariat esportiu de manera clara i legal**, els drets i deures que té, les diverses formes que adopta, les mesures per promoure’l i la protecció i cobertura de què disposa.
+@@@ erc-0375
+@t
+- **Planificar i donar suport a l’esport en edat escolar i universitària** com a sectors integrats territorialment en el sistema esportiu general.
+@@@ erc-0376
+@t
+- **Exclusió de la tasca voluntària de l’afiliació obligatòria al règim ordinari** de la seguretat social.
+@@@ erc-0377
+@t
+- **Llibertat d’elecció pel que fa convocatòries de seleccions esportives** estatals.
+@@@ erc-0378
+@t
+Bona part de les elits econòmiques i empresarials de l’Estat són hereves del franquisme. Les empreses que van acumular poder i riquesa mitjançant la seva connivència amb la dictadura, avui dia les podem trobar, sense complexos, cotitzant en l’IBEX 35. I unes quantes van fer ús de presos polítics republicans, en condicions de gairebé esclavitud, per enriquir-se i acumular poder. A la fi del règim franquista, aquestes pràctiques, lluny de ser qüestionades i penalitzades, com va passar a Alemanya, no van tenir cap tipus de penalització. Així és com les elits franquistes, lluny de veure disminuït el seu poder amb el canvi de règim, el van mutar i consolidar fins al punt que han acabat marcant l’estructura del model econòmic espanyol.
+@@@ erc-0379
+@t
+Els governs de Felipe González, primer, i els de José Maria Aznar, després, van promoure la liberalització de l’economia, l’augment de la flexibilització de les condicions laborals i la privatització accelerada d’empreses estatals. Anys més tard, tant un president com l’altre van ser contractats com a consellers de Gas Natural, en el primer cas, i com a assessor d’Endesa, en el segon, sense obviar que aquestes companyies multinacionals provenen d’empreses públiques privatitzades per aquests mateixos governs. Aquest fet visualitza de manera molt clara com de lligades es troben les cúpules dels poders econòmics i polítics, tret característic bàsic per analitzar l’estructura del model econòmic espanyol.
+
+Aquesta estructura oligàrquica ha estat la responsable d’executar un model econòmic extractiu basat en el poder de la gran banca, el domini del mercat de les grans companyies de serveis privatitzades, la construcció de grans infraestructures deficitàries de l’Estat i l’accelerada especulació immobiliària instigada per la liberalització del sòl. I tot això acompanyat de les corrupteles en els concursos de contractació i la manifesta evasió fiscal en paradisos fiscals. Tot plegat va comportar una construcció urbanística desorbitada, una escalada descontrolada dels preus de l’habitatge i un increment desmesurat del deute. El desenllaç era previsible, tard o d’hora la bombolla havia d’esclatar.
+@@@ erc-0380
+@t
+Arran de l’esclat de la crisi de la bombolla immobiliària i per fer front a la crisi del deute, l’Estat espanyol, davant la dicotomia de garantir els dipòsits bancaris a les famílies i pimes o la fallida de les entitats financeres, va optar per reformar l’article 135 de la Constitució per donar prioritat al pagament del deute i insuflar als bancs més de 60.000 milions d’euros de diner públic per compensar el balanç negatiu dels seus comptes de resultats. De retruc, l’aixeta del crèdit es va tancar i els bancs van començar a acumular els pisos impagats, però els diners públics transferits a les entitats financeres mai han retornat a l’erari públic, malgrat els seus beneficis posteriors. Alhora, les retallades en la despesa pública va començar a tenir els seus efectes.
+@@@ erc-0381
+@t
+Des de llavors, s’ha anat produint un procés de concentració empresarial i de situacions de domini del mercat, sobretot en sectors estratègics com el de l’energia, les telecomunicacions i les finances, que ha permès a les grans empreses d’aquests sectors actuar com a veritables oligopolis, amb el consegüent augment dels preus i de les pràctiques abusives. Davant d’aquesta situació, el govern de l’Estat no ha procurat vetllar per la lliure competència, sinó que ha blindat els privilegis d’aquests oligopolis, amb exemples paradigmàtics com l’abús de les preferents, les clàusules sòl o l’impost al sol en el cas de les renovables.
+@@@ erc-0382
+@t
+Quan va esclatar la crisi, es va assenyalar els bancs i el sistema financer com a culpables. Es va parlar de crisi del capitalisme, de refundació del sistema i de posar grans controls i vetos al poder bancari. Malgrat això, les institucions van salvar els bancs sense cap tipus de condició, sense cap tipus de control o veto i molt menys de refundació del sistema, quan, per altra banda, un gran nombre d'aquestes institucions financeres havien exercit pràctiques abusives sobre els consumidors. Estem parlant, entre altres, de casos com l'estafa de les preferents, les clàusules sòl, les clàusules de venciment anticipat o l'ús de l'índex abusiu IRPH, així com escàndols com el cas Bankia o la resolució del Banc Popular.
+
+En molts d'aquests casos el Tribunal Europeu de Justícia ha reconegut l'abús existent en moltes d'aquestes pràctiques. Sense anar més lluny, aquest mes de setembre s'ha publicat un informe de l'advocat general de la UE que, tot i que no és vinculant, estableix l'índex IRPH com abusiu i poc transparent. Un altre indici que evidencia com gran part aquest sector financer va perpetuar abusos mentre des de les elits, se'l decidia rescatar amb diners públic.
+@@@ erc-0383
+@t
+Així, tota la societat hem hagut de pagar la factura del seu deute, mentre ells mantenien sous, beneficis i privilegis (retribucions extraordinàries i complementàries, indemnitzacions, plans de pensions), alhora que absorbien les caixes obligades a bancaritzar-se i milloraven la posició en el mercat financer. En aquest sentit, convé recordar que el Congrés dels Diputats ha rebutjat les reiterades propostes d’Esquerra Republicana per tal de limitar els sous i els beneficis dels grans directius bancaris, així com les propostes per erradicar les comissions bancàries abusives.
+@@@ erc-0384
+@t
+El neoliberalisme salvatge practicat pel govern espanyol va ser clau a l’hora de generar les condicions per tal que l’Estat espanyol tingués una crisi pròpia, que es va sumar a la crisi econòmica internacional. Especialment com a conseqüència de la liberalització del sòl i la liberalització de les caixes. D’una banda, perquè es va anar inflant una economia fictícia basada en el totxo fins al punt que els préstecs a les empreses promotores van triplicar els concedits a la indústria. D’altra banda, perquè les caixes es van comportar com a bancs d’inversió, concentrant les inversions en sòl i immobles amb tanta ambició que es van endeutar amb els mercats europeus per fer més inversions de les que es podien permetre. Així, va créixer irresponsablement el risc i l’endeutament, davant el silenci còmplice d’un Banc d’Espanya que un cop va esclatar la bombolla va exigir la plena bancarització de les caixes, tot obviant que el problema havia estat que les caixes havien estat infidels a la seva essència d’inversió en economia productiva en pimes i en famílies i arrelament territorial.
+@@@ erc-0385
+@t
+La desregularització bancària impulsada per part dels diversos governs espanyols unida al procés de bancarització de les caixes d’estalvi va convertir el sector bancari estatal en un autèntic oligopoli. Segons l’informe del Banc d’Espanya 2017, els cinc principals grups bancaris han passat de representar el 49% de l’actiu total del negoci l’any 2007 a representar més d’un 70% l’any 2017, que suposa uns 20 punts per sobre de la mitjana europea.
+
+L’Estat espanyol continua sense legislar a favor d’augmentar la competència en aquest sector, mitjançant mesures com la creació d’una banca pública (que permetria posar fi al problema d’infrafinançament de les pimes) o amb mesures dins de l’àmbit fiscal com la creació d’un impost als dipòsits bancaris que contribuís a recuperar part dels recursos públics malbaratats en el rescat del sector bancari, que obté beneficis multimilionaris any rere any. Un impost que ja va impulsar el Parlament català el 2012 i que el govern espanyol va deixar inoperatiu reduint-lo a un tipus de 0% per blindar, de nou, els privilegis del sector financer.
+@@@ erc-0386
+@t
+Una de les grans perjudicades per la crisi van ser les petites i mitjanes d’empreses, que van ser excloses de l’accés al crèdit, tant de la banca privada com del mateix ICO.
+
+L’Estat espanyol lluny de garantir la competitivitat de les pimes i ajudar-les a desenvolupar-se, ha aplicat sistemàticament polítiques que ens han dut a un escenari de greuge comparatiu de les pimes envers les grans empreses de l’IBEX35. Especialment greu en el cas català, en tant que les petites i mitjanes empreses són la base del teixit productiu de Catalunya, ja que suposen el 99,8% del total d’empreses i el 69,9% de l’ocupació.
+
+La concentració empresarial i situacions de domini del mercat produïda en els darrers anys, sense les mesures de protecció i regulació necessàries, ha comportat una situació de desigualtat de condicions a l’hora d’operar en el mercat entre les grans empreses i les pimes.
+@@@ erc-0387
+@t
+Les petites i mitjanes empreses són les grans marginades d’una contractació pública que està dissenyada per beneficiar les grans empreses mitjançant la licitació de grans lots. No obstant això, un cop guanyats aquests grans lots, les grans empreses subcontracten a preus d’explotació les pimes, que són les que veritablement acaben implementant les obres, però sense tenir una justa correlació en els beneficis. I pitjor encara, les pimes són les que acaben finançant l’obra, assumint els riscos i patint l’escandalosa i legalment acceptada morositat en el pagament de les grans empreses.
+
+La morositat de les grans empreses amb les pimes és un problema persistent que llastra la competitivitat i dispara l’asfixia financera de les petites i mitjanes empreses. I per descomptat, aquest procés de precarització en la subcontractació de les pimes suposa també un procés de precarització de les condicions laborals i salarials de les treballadores i els treballadors. Ambdós són les víctimes d’un joc pervers en què els que més menys guanyen són els que veritablement posen els diners i l’esforç productiu. Un joc en perfecta sintonia amb el fet que l’economia productiva suporti major càrrega impositiva que les grans empreses.
+@@@ erc-0388
+@t
+Més enllà de la negativa incidència de la crisi i de les polítiques subsegüents, el procés regressiu que estan patint les petites i mitjanes empreses a l’Estat espanyol està clarament vinculat a una legislació que perjudica la seva competitivitat i compromet el seu futur.
+
+Com a exemple il·lustratiu de la situació de domini que genera desigualtats, hem de destacar que si els alts directius de les empreses de l’IBEX 35 cobraven fins a 23 vegades més que els seus treballadors, després de la crisi ja cobren 25 vegades més. Sembla, doncs, que aquells que prediquen austeritat i reformes laborals per abaixar els salaris als seus treballadors no se les apliquen a ells mateixos.
+@@@ erc-0389
+@t
+Les dades de fiscalitat efectiva, és a dir, el que realment acaben pagant les empreses una vegada aplicades les deduccions i altres mecanismes fiscals, mostren grans diferències amb el tipus nominal (el que la teoria diu que s’hauria de pagar) segons com sigui la grandària de l’empresa. Mentre que les petites empreses acaben pagant per l’impost de societats un 18% de mitjana, les grans empreses tributen amb menys d’un 8%, segons dades de l’Agència Tributària. Al mateix temps, els beneficis obtinguts per les grans empreses no han parat d’augmentar quan, paradoxalment, la seva aportació a les arques públiques no ha parat de disminuir. En concret, les dades mostren com des de l’any 2007, quan s’inicia la crisi econòmica, els beneficis per a les grans empreses han crescut un 25%, a costa d’un guany de competitivitat sostingut per importants _ajustos_ salarials i menor contribució fiscal, que ha provocat que s’hagin deixat de recaptar més de 20.000 milions d’euros per l’impost de societats, un 48% menys. Aquesta pèrdua de recursos té un impacte directe en el finançament de serveis i polítiques públiques, i especialment de polítiques socials com l’atenció a la dependència, amb el consegüent augment de la desigualtat.
+@@@ erc-0390
+@t
+A més, en l’actualitat ens trobem davant d’un Estat espanyol que permet inadmissibles avantatges fiscals a grans empreses i fortunes, com les sicavs, i a empreses especulatives com les socimis, _fons voltors_ que no paguen l’impost de societats, tenen la seu en paradisos fiscals i són els responsables de l’encariment de l’habitatge a les nostres ciutats. Contràriament, les empreses de l’economia social, que a diferència d’aquestes empreses especulatives cerquen un creixement sostenible i igualitari, no tenen cap tipus d’avantatge fiscal.
+
+Tot i que l’administració pública hauria de ser la primera a impulsar una contractació que afavoreixi les empreses amb conductes fiscalment responsables en detriment de les empreses que fan ús dels paradisos fiscals per defraudar la hisenda pública, el poder de les empreses del l’IBEX 35 ho ha acabat evitant. Així, i malgrat que 33 de les 35 empreses de l’IBEX tenen diners en paradisos fiscals (segons l’Observatori de Responsabilitat Social Corporativa) van ser rebutjades totes les esmenes d’Esquerra Republicana a la llei de contractes del sector públic, que tenien com a objectiu impedir que les empreses ‒-o les seves filials‒ domiciliades en paradisos fiscals poguessin ser contractades pel l’administració pública.
+@@@ erc-0391
+@t
+L’Estat espanyol té un sistema fiscal poc progressiu, en tant que es primen els impostos indirectes, com ara l’IVA, per sobre dels impostos directes, com l’IRPF o l’impost de societats. És a dir, que la pressió fiscal se sustenta més sobre els impostos que paga tota la ciutadania en el consum o les transaccions econòmiques que sobre aquells impostos que s’apliquen a la riquesa de les persones físiques i jurídiques.
+
+El sistema tributari espanyol, a més, és un sistema injust perquè les rendes del capital tributen més que les rendes del treball; les empreses innovadores i productives tributen més que les empreses especulatives; els necessaris productes d’higiene íntima femenina, de nadons i de persones dependents no tenen aplicat un IVA reduït; els serveis veterinaris paguen un IVA de luxe mentre que la tauromàquia paga un IVA reduït; o comprar un cotxe de luxe tributa amb el mateix IVA que comprar un tractor o una furgoneta per treballar.
+@@@ erc-0392
+@t
+Tanmateix, més enllà de la falta d’equitat fiscal, l’Estat té un gran problema de frau i d’elusió fiscal. Malgrat això, l’Estat espanyol lluny de prendre una posició fèrria en la lluita contra el frau i l’elusió fiscal, n’ha sigut partícip. En aquest sentit, cal subratllar que tant el PSOE com el PP quan han estat al govern han impulsat amnisties fiscals, amb les quals han permès regularitzar el diner negre dels delinqüents evasors fiscals. L’última amnistia fiscal, l’anomenada “amnistia Montoro” va permetre a gairebé 31.500 contribuents regularitzar elements adquirits amb rendes no declarades a un tipus d’interès reduït, que es va dir que seria del 10% però que finalment es va demostrar que van acabar pagant tipus efectius que rondaven el 3%. El resultat de tot plegat va ser escandalós: el govern espanyol només va recaptar 1.200 milions dels 2.500 milions que havien previst i pregonat per tal d’intentar justificar l’amnistia. Així, es calcula que algunes grans fortunes –que, malgrat les propostes d’Esquerra Republicana per conèixer els seus noms, es mantenen en l’anonimat– es van estalviar pagar uns 2.800 milions d’euros. Un autèntic privilegi fiscal que, molt lluny dels conceptes d’igualtat, proporcionalitat i progressivitat que haurien de regir un règim fiscal modern, incentiva el delicte i desmotiva les empreses que compleixen les seves obligacions legals i que pateixen el greuge d’una competència deslleial.
+@@@ erc-0393
+@t
+Així mateix, cal assenyalar que mentre que el 75% del frau fiscal es produeix per les grans empreses i fortunes, només es dediquen a la seva investigació el 20% dels inspectors d’Hisenda, mentre que la majoria d’investigacions se centren en autònoms i professionals liberals, que només representen el 8% del frau fiscal. En aquest sentit, és necessari recordar que el govern _progressista_ de Zapatero va retallar en més de 1.000 els inspectors d’hisenda dedicats a perseguir les grans fortunes i els va derivar a investigar pimes i particulars. D’altra banda, el sistema de treball implantat incentiva que els inspectors se centrin en els petits contribuents més que no pas en el grans defraudadors.
+
+Per tant, tenim davant un Estat on el règim fiscal afavoreix els poderosos i on s’acaben gravant més les rendes del treball que les del capital, afavorint les grans fortunes i ofegant fiscalment els que conformen la base de l’economia productiva. Això acaba esdevenint un model productiu que pretén guanyar competitivitat a base de baixos salaris i poc valor afegit, i sense incentius fiscals per inversió en R+D+I.
+@@@ erc-0394
+@t
+Una de les primeres retallades que va fer l’Estat espanyol quan va arribar la crisi econòmica va ser en R+D+I. Això no només suposa hipotecar l’aposta per una societat de futur per al segle XXI, sinó que implica castigar aquells territoris que més van invertir en R+D+I, com ara Catalunya.
+
+Aquestes retallades estan vinculades a una estratègia governamental en què, a diferència dels països de l’entorn que fien la sortida de la crisi al valor de la innovació, es prioritza la devaluació salarial.
+
+Finalment cal assenyalar l’important pes que ha mantingut la R+D+I militar (en bona part crèdits que no han estat retornats) en detriment de la R+D+i civil. És per això que Esquerra Republicana fa anys que defensa que es prioritzi l’R+D+i civil fins a situar-la en la mitjana europea, que es comptabilitzi l’R+D+I militar com a despesa militar i que es retornin els préstecs d’R+D+I militar per tal de poder-los invertir en R+D+I civil.
+@q
+que es prioritzi l’R+D+i civil fins a situar-la en la mitjana europea, que es comptabilitzi l’R+D+I militar com a despesa militar i que es retornin els préstecs d’R+D+I militar per tal de poder-los invertir en R+D+I civil.
+@@@ erc-0395
+@t
+El model de finançament actual de l’Estat espanyol es pot resumir en dues idees bàsiques: no ha servit per reduir les disparitats regionals i s’ha focalitzat a augmentar les inversions a Madrid, “ _capital del reino_ ”, propi de la visió imperialista i centrífuga de l’Estat.
+
+Des de la restauració democràtica, només Madrid ha guanyat pes econòmic a costa de la resta de regions espanyoles, les suposades beneficiàries de les transferències fiscals. Madrid és avui dia el quilòmetre zero de totes les infraestructures i la seu de les grans empreses públiques i de la majoria de les privades, exemple il·lustratiu d’un model anacrònic que per si sol explica la dramàtica situació espanyola.
+
+Tanmateix, tot i l’enormitat d’aquestes inversions, Catalunya ha resistit l’embat i ha estat capaç de mantenir el seu pes econòmic al voltant del 19%, però amb un cost social i mediambiental enorme. Així, la mancança d’inversió pública de l’Estat a Catalunya s’ha hagut de compensar amb la participació privada i d’iniciativa social per fer escoles, centres sanitaris i infraestructures vàries. Una major dotació de capital privat que cal remunerar i que fa que, en percentatge, els salaris siguin inferiors que als qualsevol regió europea amb PIB similar i fins i tot inferiors que el de l’Estat espanyol .
+@@@ erc-0396
+@t
+Aquest model de finançament ha comportat que Catalunya tingui un dèficit fiscal equivalent al 8% del PIB. D’aquests diners, però, menys de la meitat, només un 3% del PIB, s’envien a altres comunitats autònomes. La resta, vora el 5% del PIB, és el dèficit fiscal a l’Estat i es destina a finançar el model centralitzat del Madrid imperial. Per tant, aquestes transferències no segueixen els criteris d’equitat i eficiència i qüestionen la coartada del nacionalisme espanyol que el dèficit fiscal català és l’aportació constitucional obligada a la “solidaritat interterritorial”’. Ben al contrari, responen a un posicionament ideològic i de model d’Estat concret que, lluny de posar fi a les disparitats regionals, les ha reforçat.
+@@@ erc-0397
+@t
+Per intentar pal·liar part d’aquest infrafinançament, l’Estat posa a l’abast de les comunitats autònomes que així ho requereixin una línia de crèdit coneguda com el FLA, el Fons de Liquiditat Autonòmica. Un fons al qual Catalunya es va veure arrossegada a adherir-se en requerir finançament urgent per complir amb les seves necessitats de tresoreria, sobretot durant els anys de la crisi econòmica. No obstant això, aquesta falta de finançament es podria haver evitat amb una millor previsió de finançament per part de l’Estat mitjançant el model de bestretes. És a dir, l’Estat fa un càlcul aproximat de tot allò que recaptarà, sempre a la baixa, per transferir la quantitat de recursos corresponents a les comunitats autònomes. Quan finalment s’actualitzen els càlculs i es liquida la diferència, dos anys més tard i sense cap tipus d’interès de demora, és evident que les comunitats ja han hagut de fer front als seus pagaments corrents. Per tant, existeix un buit en el finançament que s’ha de cobrir amb mecanismes com aquest fons de liquiditat, de dubtosa legitimitat si es té en compte que mentrestant, l’Estat, disposa d’aquests recursos que no li pertanyen a un tipus d’interès zero, que pot gestionar i gastar, malgrat l’asfíxia que provoca a les comunitats autònomes.
+@@@ erc-0398
+@t
+Aquesta manca de finançament basat en un model de bestretes injust s’ha evidenciat aquest any 2019 quan l’estat espanyol ha retingut de manera il·legal 1.317 milions d’euros en concepte dels increments de finançament de l’any 2019 i la diferència amb la liquidació de l’IVA de l’any 2017. És per això que el Govern de la Generalitat va imposar una demanda al govern espanyol perquè es paguin aquests recursos, tot i que el problema de fons continua essent la recaptació d’uns recursos pagats pels ciutadans de Catalunya que haurien de ser recaptats directament per la Generalitat de Catalunya.
+
+A més, s’ha de tenir en compte que els diners que finalment acaben gestionant les comunitats autònomes tenen gairebé tots una finalitat predeterminada, atès que han de cobrir els serveis públics bàsics i les principals polítiques socials, mentre que l’Estat disposa d’un ample marge de maniobra per gestionar els seus recursos. Amb això, té la capacitat per decidir quin model de país vol construir en detriment del marge polític que queda a les comunitats autònomes i a les corporacions locals.
+@q
+el problema de fons continua essent la recaptació d’uns recursos pagats pels ciutadans de Catalunya que haurien de ser recaptats directament per la Generalitat de Catalunya
+@@@ erc-0399
+@t
+Tanmateix, les regles fiscals europees, imposades arran la reforma exprés de l’article 135 de la Constitució espanyola, avalada pels dos grans partits estatals, van suposar la consagració de l’estabilitat pressupostària per sobre de qualsevol altre objectiu mitjançant tres mecanismes: objectius de deute, objectius de dèficit i regla de despesa.
+
+Aquests objectius de dèficit es distribueixen de manera desigual entre els diferents nivells de l’administració pública, ja que l’Estat espanyol ha optat per centrifugar les polítiques d’austeritat i traslladar a les comunitats autònomes i als ajuntaments els objectius de dèficit més contundents, quan són les administracions que sustenten l’estat del benestar. De fet, l’Estat és el gran culpable d’una doble retallada de la inversió social: aquella feta directament per l’Estat (llei de dependència, pla concertat, fons immigració...) i aquella provocada per l’asfíxia financera de les comunitats autònomes i les corporacions locals, mentre que el mateix Estat mantenia o incrementava la despesa militar i policial.
+@@@ erc-0400
+@t
+En especial, la regla de despesa ha comportat que malgrat que la mateixa evolució de l’economia hagi provocat un increment d’ingressos, aquests ingressos no han pogut ser retornats a la ciutadania. La conseqüència de tot plegat és que els ajuntaments que han practicat una bona gestió econòmica durant els darrers cinc anys i han tingut superàvit només l’han pogut destinar a reduir endeutament o bé a tenir-los aturats als bancs. L’administració local és la més pròxima a la ciutadania i, per tant, els ajuntaments són els primers a respondre a les necessitats dels seus veïns i veïnes. No s’entén que un ajuntament acumuli superàvit i, en canvi, no pugui donar resposta a les seves necessitats a causa de de la restricció imposada per una llei estatal.
+@@@ erc-0401
+@t
+La crisi de econòmica del 2008 va generar una onada de destrucció d’ocupació sense precedents i va situar l’Estat espanyol en una situació d’emergència social.
+
+Malgrat no tenir uns costos laborals excessivament elevats, Espanya va decidir implantar un seguit de reformes laborals, la darrera de les quals el 2012, i el resultat ha estat una devaluació de les condicions laborals i una precarització del mercat laboral que ha suposat l’aparició de treballadors pobres. De fet, malgrat que les taxes d’atur s’han reduït en termes absoluts, Espanya segueix tenint un dels aturs més alts d’Europa i unes xifres molt preocupants pel que fa a atur juvenil i a atur de llarga durada.
+
+Des de les estructures de l’Estat s’ha intentat vendre el relat d’una recuperació econòmica miraculosa, però la realitat és força més preocupant. La recuperació ha impactat de forma molt desigual i s’ha traduït en un increment de les desigualtats entre rics i pobres.
+@@@ erc-0402
+@t
+Espanya lidera la taxa de temporalitat de l’OCDE, amb el 23,1%. Pel que fa a salaris, s’incrementa el gruix de treballadors que es consideren pobres, i el salari mitjà i mínim se situa molt per sota dels valors dels països europeus de referència. De fet, la darrera aprovació de la pujada del salari mínim interprofessional a 900 euros segueix sent molt inferior als valors que estableix la carta europea de drets, que parla del 60% del salari mitjà.
+@@@ erc-0403
+@t
+Així, d’una banda, s’intenta lluitar per la competitivitat devaluant els salaris tot i que Espanya ja estava per sota de la mitjana de la UE abans de la crisi. El 2008, el cost laboral per hora a Espanya era de 19,4 euros, mentre que per UE-28 era de 21,5 i a UE-18 era de 25,6 euros l’hora. La crisi ha fet que, per exemple, a la zona UE-28 el cost hora s’hagi incrementat en un 15% i a la zona UE-18 en el 14,5%. En canvi, a Espanya, s’ha incrementat només 9,7%. S’intenta lluitar en _low cost_ salarial, tot i saber que és una batalla perduda davant de països amb costos laborals molt més baixos com Romania (4,6 euros/hora) o Bulgària (3,8 euros/hora). D’altra banda, la crisi també ha generat de profundes desigualtats en el mercat laboral entre treballadors amb salaris dignes i treballadors pobres. Treballadors fixos i treballadors temporals amb contractes precaris. La reforma de les prerrogatives en la negociació col·lectiva ha permès afeblir el diàleg social, els nuclis de negociació, el que posa sobre la taula també la necessitat de derogar les reformes laborals, no només per la pèrdua de drets individuals, sinó també per la pèrdua de democràcia del món del treball.
+@q
+la necessitat de derogar les reformes laborals, no només per la pèrdua de drets individuals, sinó també per la pèrdua de democràcia del món del treball
+@@@ erc-0404
+@t
+El problema de la ocupabilitat és un dels grans reptes que les societats del segle XXI hauran d’afrontar tenint en compte qüestions com ara la revolució tecnològica.
+
+Uns nivells d’atur propers al 20% i que en el cas dels joves poden arribar al 40% ens alerten d’una situació de pèrdua de benestar que s’està cronificant i d’uns nivells de desigualtat i exclusió insostenibles i inacceptables en una societat que es diu avançada. La problemàtica dels elevats nivells d’atur, sumada al fenomen de la precarietat i la temporalitat laboral, no han estat abordada per l’administració de l’Estat a través de polítiques actives que fomentin la productivitat i el treball digne.
+@@@ erc-0405
+@t
+Els Països Catalans han estat, de llarg, els més perjudicats pel model de finançament espanyol, la qual cosa ha comportat que, malgrat ser els territoris que més aporten a la hisenda de l’Estat, siguin alhora els que menys reben _per capita_ . Això ha originat per a Catalunya, el País Valencià i les illes Balears un dèficit fiscal que castiga, any rere any, el finançament de les polítiques i els serveis públics necessaris per a l’estat del benestar i, en conseqüència, de l’economia social. Si a això li sumem la falta d’inversió en infraestructures de l’Estat, incomplint la disposició addicional tercera de l’Estatut, tenim com a resultat un dèficit crònic en inversió i despesa pública que esdevé un llast per al desenvolupament econòmic del país, i en especial per a l’economia productiva.
+@@@ erc-0406
+@t
+El model econòmic espanyol ha estat dirigit per una oligarquia empresarial relacionada originàriament amb el franquisme que es beneficia, de manera escandalosa, de les relacions de poder amb els aparells de l’Estat. I aquest estat de coses s’ha traduït en l’existència d’un sistema financer especulador que s’ha beneficiat de la crisi que ell mateix va generar, d’unes grans empreses de l’IBEX 35 que reben tractes de favor mentre la petita i mitjana empresa ha hagut de viure al marge de la contractació pública ‒i sovint sense poder tenir accés al crèdit bancari‒ i d’un regim fiscal que grava més les rendes del treball que les del capital. Un model econòmic que es tradueix en el mercat laboral en alts índex d’atur i precarietat laboral.
+
+L’economia productiva catalana, doncs, i molt en particular les classes mitjanes i treballadores del país, han pagat històricament un preu molt alt pel fet de no comptar amb un Estat que hagi assumit com a pròpia la defensa dels seus interessos i necessitats. I això, amb la crisi dels darrers anys, que tot just es comença a superar ara, s’ha fet encara més palès.
+@@@ erc-0407
+@t
+La República Catalana és la gran oportunitat que tenim per capgirar la situació. És l’oportunitat per disposar d’un estat emprenedor que faci una aposta decidida per l’economia productiva, social, sostenible i innovadora, que tingui com a prioritat el suport a la petita i mitjana empresa i al treball autònom i la finalitat de crear una ocupació digna i ben qualificada. Un estat que eviti les situacions de domini de les grans companyies garantint una competència real i que promogui una fiscalitat justa, eficient i amb efectes socialment redistributius. Una estat, en definitiva, que generi prosperitat.
+@@@ erc-0408
+@t
+La República ha de prendre un protagonisme actiu en l’estímul de l’economia i fer possible la llibertat de la seva ciutadania en la seva dimensió econòmica, aconseguint l’absència de dominació de qualsevol tipus, en especial de les grans corporacions i dels poders econòmics. Només un país pròsper, construït sobre una forta base industrial i innovadora i amb unes institucions eficients i independents dels poders econòmics, pot garantir que el creixement sigui compartit i que s’avanci cap a una societat sense fortes desigualtats i basada en la llibertat i la responsabilitat personal. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0409
+@t
+1. **Un estat emprenedor** amb un protagonisme actiu en l’economia, que fomenti els nous sectors productius i inverteixi en innovació.
+@@@ erc-0410
+@t
+2. **Implantar una fiscalitat justa i eficient**, que garanteixi l’estat del benestar i la funció redistributiva i que fomenti la competitivitat i prosperitat compartides.
+@@@ erc-0411
+@t
+3. **Rescatar les finances de l’especulació** per posar-les al servei de la prosperitat, l’economia productiva i els drets de les persones consumidores.
+@@@ erc-0412
+@t
+4. **Regular els mercats al servei de l’interès general, amb una política de competència** que eviti les situacions de domini (energia, telecomunicacions, etc.).
+@@@ erc-0413
+@t
+- **Creació d’un fons nacional per a la innovació**, vinculat a la nova banca pública sorgida a partir de l’Institut Català de Finances, que aposti pels nous jaciments d’ocupació i d’innovació tecnològica, que actuï com a capital de risc i capital llavor públic, i estableixi un sistema de diversificació del risc i de remuneració dels riscos assolits.
+@@@ erc-0414
+@t
+- **Aposta pressupostària per la inversió pública en infraestructures de foment de la competitivitat**, tant de transport (corredor mediterrani) com de dades (extensió de l’alta velocitat d’internet al territori) com d’energia (foment de l’autoproducció d’energia).
+@@@ erc-0415
+@t
+- **Disseny d’un impost sobre el benefici de les societats** que afavoreixi la reinversió de beneficis i la transferència de tecnologia, així com l’augment de la dimensió de les petites i mitjanes empreses per impulsar consorcis ( _pool_ ) d’innovació en l’àmbit privat.
+@@@ erc-0416
+@t
+- **Simplificació de tota l’estructura impositiva**, fusionant diversos impostos actuals que recapten diferents àmbits administratius. Per exemple: fusió de l’IBI amb l’impost de patrimoni, fusió de l’impost de societats amb l’impost d’activitats econòmiques, millorar la coordinació de l’impost de transmissions patrimonials oneroses amb l’IVA, etc., per tal de garantir una distribució adequada dels ingressos tributaris entre les administracions (el govern de la República i les administracions locals).
+@@@ erc-0417
+@t
+- **Reducció de l'IVA a aquells serveis que han de ser considerats bàsics:** bolquers, productes d'higiene íntima femenina i serveis veterinaris.
+@@@ erc-0418
+@t
+- **Reducció dels impostos sobre la renda provinents del treball**, especialment en els trams més baixos, incentiu fiscal al lloguer, simplificació de les deduccions actuals i adaptació dels trams de declaració per a autònoms i ingressos complementaris amb fiscalitat més amable.
+@@@ erc-0419
+@t
+- **Harmonització de l’impost de societats en l’àmbit europeu** per evitar el dúmping fiscal. Supressió dels tractaments fiscals favorables a determinades societats financeres (ex: sicav i creació d’un impost a la banca. Creació d’un codi impositiu ambiental per afavorir conductes ecològicament més responsables, simplificant i unificant els impostos ambientals actuals, tot incrementant la fiscalitat a l’energia nuclear. Establir i ampliar deduccions per a la reinversió productiva de beneficis empresarials.
+@@@ erc-0420
+@t
+- **Increment de la progressivitat en els impostos indirectes,** i particularment en l’IVA, sobre els productes de consum habitual per a la subsistència de les famílies i tipus més elevats per als productes de luxe.
+@@@ erc-0421
+@t
+- **Creació d’una tarifa plana impositiva i de cotitzacions socials** per als emprenedors i autònoms en el marc d’un sistema de cotització al sistema de seguretat social més progressiu.
+@@@ erc-0422
+@t
+- **Persecució del frau fiscal i l’elusió fiscal**, especialment la que es dugui a terme mitjançant l’enginyeria fiscal. Aposta per un model d’administració tributària basat en el compliment tributari de tots els agents econòmics, no només dels que declaren.
+@@@ erc-0423
+@t
+- **Redistribució de la riquesa generada pel sector turístic**, que es basa, en bona mesura, tant en elements intangibles, com el clima i la cultura, com en elements tangibles, com la seguretat i les infraestructures. Actualment, aquestes variables representen externalitats tant per als operadors turístics com per als turistes. Aquesta situació s’ha d’equilibrar amb la creació de tributs específics.
+@q
+Actualment, aquestes variables representen externalitats tant per als operadors turístics com per als turistes. Aquesta situació s’ha d’equilibrar amb la creació de tributs específics
+@@@ erc-0424
+@t
+- **Actuació en l’àmbit de la competència bancària** mitjançant la legislació d’entitats de crèdit per evitar posicions de domini, facilitant la diversificació dels tipus d’entitats financeres (a través de facilitar la incorporació al mercat de cooperatives de crèdit, caixes populars i banca pública al costat de la banca actual) tot garantint la solvència del sistema i la protecció dels consumidors.
+@@@ erc-0425
+@t
+- **Separació de la banca comercial minorista** (destinada a l’estalvi i al crèdit de les famílies) **de la banca d’inversió** (destinada a la inversió en productes de mercats cotitzats).
+@@@ erc-0426
+@t
+- **Creació d’una banca pública que aporti més competència al sector i garanteixi el finançament al sector productiu**, centrat en les petites i mitjanes empreses i en la col·laboració per a la inversió en grans projectes estratègics (infraestructures, recerca, etc.).
+@@@ erc-0427
+@t
+- **Marc regulatori per al foment de les finances alternatives efectuades mitjançant plataformes digitals,** com ara el finançament col·lectiu de préstec ( _crowdlending_ ) i el finançament col·lectiu ( _crowdfunding_ ), per tal de garantir la protecció dels consumidors.
+@@@ erc-0428
+@t
+- **Aprovació d’un estatut de l’inversor** que protegeixi els inversors minoristes i apliqui la normativa europea de protecció dels consumidors en l’àmbit financer (directives MIFID).
+@@@ erc-0429
+@t
+- **Millora de l’organització i normativa dels mercats de capital**, amb un organisme supervisor dels mercats de valors, en el marc del mercat únic de capital en procés de creació a la UE amb un marc comunitari de protecció dels consumidors.
+@@@ erc-0430
+@t
+- **Política procompetitiva i d’integració en l’espai europeu en els mercats regulats**, especialment en l’energia i les telecomunicacions, impedint la creació d’oligopolis. Una nova llei de l’energia que abarateixi els costos d’entrada, en fomenti l’autogeneració i determini un mecanisme transparent de fixació de preus. Revocació de la reforma elèctrica espanyola.
+@@@ erc-0431
+@t
+- **Garantia de la independència, la transparència i el retiment de comptes dels organismes reguladors**, creant organismes o seccions independents per a cadascun dels mercats (energia, telecomunicacions, audiovisual, transports).
+@@@ erc-0432
+@t
+- **Incorporació de la política de competència en el mercat lliure d’elements com la responsabilitat social i ambiental** per a la determinació de la competència deslleial, i evitar _ex ante_ posicions que puguin comportar un alt risc d’abús de domini del mercat.
+@@@ erc-0433
+@t
+- **Millorar el tractament fiscal de les rendes del treball**. Actualment, l’IRPF discrimina de manera molt evident les rendes del treball respecte de les de l’estalvi. Per tal de corregir-ho, es proposa incrementar en 2 punts la tarifa de les rendes de l’estalvi superiors a 100.000 euros i en 5 punts les superiors a 150.000 euros, de manera que en aquest tram es passaria de tributar del 23 al 28%. En compliment del principi de lleialtat institucional, l’augment s’hauria de repartir de manera equitativa entre l’Estat i les autonomies (50% per a cada un, com estableix el sistema de finançament). Per a Catalunya suposaria un increment de recaptació de prop de 50 milions d’euros.
+@q
+es proposa incrementar en 2 punts la tarifa de les rendes de l’estalvi superiors a 100.000 euros i en 5 punts les superiors a 150.000 euros
+@@@ erc-0434
+@t
+- **Establir un marc fiscal per al treballador autònom que impliqui la possibilitat de diferir el pagament de l’IRPF** en els primers anys d’activitat amb l’objectiu d’alleugerir la càrrega fiscal del treball, així com un sistema de cotització reduïda per a tots aquells treballadors autònoms amb una facturació inferior a la del salari mínim interprofessional.
+@@@ erc-0435
+@t
+- **Impulsar un sistema fiscal per afavorir l’economia productiva**, amb un règim simplificat de l’impost de societats (IS) a les pimes. Malgrat les diferents reformes, encara hi ha una diferència notable entre el tipus nominal i el tipus efectiu a causa de l’existència de múltiples deduccions. Això significa que pel mateix tipus nominal vigent (25%), les empreses més grans paguen un tipus efectiu molt més baix. Aquest règim tributari per a empreses de petita dimensió tindria en compte les característiques de les microempreses i les petites i mitjanes empreses: tipus únic del 20% sense possibilitat d’acollir-se a deduccions, que sovint requereixen obligacions addicionals que la pime no pot satisfer.
+@q
+Aquest règim tributari per a empreses de petita dimensió tindria en compte les característiques de les microempreses i les petites i mitjanes empreses: tipus únic del 20% sense possibilitat d’acollir-se a deduccions
+@@@ erc-0436
+@t
+- **Eliminar els privilegis fiscals a determinades societats financeres** –per exemple, a les sicavs– i instar les institucions comunitàries a **aplicar la taxa digital** proposada per la Comissió a tots els estats membres mentre no s’adapti i homogeneïtzi l’estructura de l’impost de societats per poder gravar l’activitat efectivament desenvolupada al territori amb independència del seu domicili fiscal.
+@@@ erc-0437
+@t
+- **Intensificar la lluita contra el frau fiscal.** El frau fiscal a l’Estat supera els 70.000 MEUR (6% del PIB espanyol), més del doble del pressupost de la Generalitat de Catalunya. Aquest frau atempta contra l’equitat del sistema fiscal i redueix de manera dràstica el finançament de l’estat del benestar. Incrementar la dotació de recursos humans destinats a la lluita contra el frau, disposar de sistemes informàtics avançats que permetin l’encreuament de grans bases de dades, facilitar l’intercanvi d’informació tributària entre països per detectar actius situats a l’estranger i crear una base de dades única i disponible per a totes les administracions tributàries (Agencia Estatal de Administración Tributaria, AEAT; Agència Tributària de Catalunya, ATC; i administracions tributàries locals) per tal que totes puguin tenir més eines i poder, així, assumir més funcions en inspecció i desincentivar l’operativa de les empreses en paradisos fiscals mitjançant la introducció clàusules en els processos de licitació pública en el conjunt d’administracions.
+@@@ erc-0438
+@t
+- **Continuar avançant cap a la plena sobirania fiscal.** En els últims dos anys, l’Agència Tributària de Catalunya (ATC) ha desplegat la seva estructura territorial (ha passat de 4 a 32 oficines a tot el país), ha internalitzat funcions fins llavors delegades a les oficines liquidadores gestionades pels registradors de la propietat i ha assumit noves funcions com les de la recaptació executiva. En els últims dos anys, podem dir que gairebé s’ha esgotat el marge competencial vigent. És a dir, passar a gestionar, recaptar, liquidar i inspeccionar altres impostos que no siguin els propis ni els cedits totalment. En conseqüència, l’adaptació del marc normatiu vigent per fer possible aquest avanç esdevindrà una prioritat de la legislatura.
+@q
+passar a gestionar, recaptar, liquidar i inspeccionar altres impostos que no siguin els propis ni els cedits totalment. En conseqüència, l’adaptació del marc normatiu vigent per fer possible aquest avanç esdevindrà una prioritat de la legislatura
+@@@ erc-0439
+@t
+- **Lluitar contra la morositat.** Eliminar les empares a l’elusió dels terminis de pagament, equiparant-les als estàndards legislatius europeus, implementant un reglament sancionador i establint un òrgan independent de vigilància i regulació. La morositat no pot ser una eina financera al marge de la lliure competència que escanyi econòmicament les pimes, n’impedeixi el creixement i arribi a posar en perill la seva viabilitat.
+@@@ erc-0440
+@t
+- **Posar fi a les polítiques centrifugadores i excessives d’austeritat.** La llei d’estabilitat pressupostària espanyola vigent, impulsada pel govern del PP, suposa un excés de rigor en la gestió dels pressupostos públics que resulta clarament contraproduent. L’aplicació de limitacions com la de la regla de la despesa limita de manera absurda, per exemple, la capacitat d’inversió d’administracions locals amb situació d’equilibri o superàvit pressupostari. La mateixa limitació obligaria la Generalitat a tancar els exercicis pressupostaris del 2020 i 2021 amb un superàvit de més de 600 i 800 MEUR, respectivament. La modificació de la llei d’estabilitat pressupostària vigent resulta, doncs, imprescindible.
+@q
+La modificació de la llei d’estabilitat pressupostària vigent resulta, doncs, imprescindible.
+@@@ erc-0441
+@t
+- **Elevar l’objectiu de dèficit per a les comunitats autònomes del 0,1% del PIB a un mínim del 0,3% del PIB** per a l’actual exercici 2019 és un canvi coherent i necessari en aquest sentit. El repartiment vertical dels objectius de dèficit (entre l’administració general de l’Estat, la Seguretat Social i les administracions locals) no ha respectat en cap moment els principis continguts en la mateixa llei d’estabilitat pressupostària. Hi ha hagut un desequilibri sistemàtic en favor de l’administració general de l’Estat i en detriment de les comunitats autònomes.
+@q
+Elevar l’objectiu de dèficit per a les comunitats autònomes del 0,1% del PIB a un mínim del 0,3% del PIB
+@@@ erc-0442
+@t
+- **Demanar el ple reconeixement de la banca pública de Catalunya.** En els últims anys l’Institut Català de Finances (ICF) ha transformat la seva estructura, governança i funcions per tal de convertir-se en una banca pública de promoció econòmica, seguint l’exemple de prop d’un centenar de bancs públics que conformen l’Associació Europea de Bancs Públics (EAPB), bona part d’ells d’àmbit subestatal. Per tal de completar aquest procés és convenient disposar de l’atorgament d’una llicència bancària per part del Banc d’Espanya que permetria, entre d’altres, una millor supervisió de l’entitat, un tractament fiscal equiparable al d’altres entitats bancàries, una reducció del seu cost de fondeig i un reconeixement explícit del seu rol com a intermediari financer.
+@@@ erc-0443
+@t
+- **Impulsar un nou marc regulatori favorable a la innovació en el sector financer.** El sector financer a Catalunya està format per unes 450 empreses que ocupen, globalment (no sols a Catalunya), gairebé 100.000 treballadors. A banda dels bancs, el sector assegurador, l’ _asset_ management, la gestió de patrimonis i el capital risc, són alguns dels segments més importants. Catalunya té l’oportunitat d’esdevenir un _hub_ europeu en sistemes de finançament alternatius al bancari a Europa. Aquestes iniciatives no només són clau per tal de reforçar una de les principals “indústries de serveis” del país, sinó per disminuir la dependència del crèdit empresarial de la banca generalista: actualment els cinc primers bancs de l’Estat concentren el 60% del crèdit empresarial. Per tal d’aconseguir-ho es necessita un marc regulatori que afavoreixi la innovació i l’aparició de nous productes i agents. En aquest sentit, el referent del Regne Unit, que a través de la seva autoritat competent (Financial Conduct Authority – FCA) ha desenvolupat un marc normatiu que afavoreix l’experimentació ( _sandbox_ ), pot ser un referent útil per aplicar-lo a la nostra realitat.
+@@@ erc-0444
+@t
+- **Intensificar la tasca de defensa i promoció de la competència.** Actualment, la Generalitat de Catalunya disposa de competències en matèria de promoció i defensa de la competència. Un àmbit estratègic per garantir un funcionament just i eficient dels mercats. Aquestes competències s’exerceixen a través de l’Autoritat Catalana de la Competència (ACCO). Ara bé, aquestes competències ni són completes ni amb l’ordenament jurídic actual es poden executar amb plenitud. En aquest sentit, es reclamarà: 1) La facultat de l’ACCO de participar en organismes internacionals en matèria de competència, com poden ser l’European Competition Network, la UNCTAD i l’OCDE. 2) L’atribució a l’ACCO de l’anàlisi de qualsevol operació de concentració que tingui efectes significatius a Catalunya. 3) L’atribució de la competència sobre les infraccions en matèria de competència relatives a l’àmbit europeu (art. 101 i 102 del Tractat de Funcionament de la Unió Europea) que tinguin lloc en territori català (es tractaria de posseir la mateixa facultat que tenen els lands alemanys en aquests casos).
+@q
+L’atribució de la competència sobre les infraccions en matèria de competència relatives a l’àmbit europeu (art. 101 i 102 del Tractat de Funcionament de la Unió Europea) que tinguin lloc en territori català
+@@@ erc-0445
+@t
+- **Un compromís ineludible de correcció dels greuges econòmics de l’Estat amb Catalunya.** Les relacions econòmiques entre l’Estat i Catalunya disten molt de ser justes. Tanmateix, alguns dels greuges que caracteritzen aquesta relació no parteixen únicament d’un tracte que es considera injust, sinó de l’incompliment de la normativa vigent o dels principis més bàsics de lleialtat institucional entre dues administracions. Els acords encara no materialitzats entre el govern espanyol i la Generalitat en la Comissió Mixta d’Assumptes Econòmics i Fiscals (CMAEF) de l’octubre del 2018 donaven resposta a prop de 1.500 MEUR d’aquests greuges, que en la seva totalitat ascendeixen a un mínim de 10.644,9 MEUR, 5.185,5 MEUR dels quals són greuges compartits amb altres comunitats autònomes i els 5.458,4 MEUR restants, greuges específics de Catalunya. Establir un compromís creïble de correcció d’aquests greuges esdevé una obligació ineludible per a qualsevol govern de l’Estat.
+@@@ erc-0446
+@t
+A la República Catalana, el sector agrari ha de ser competitiu i sostenible. Competitiu perquè compleixi les funcions de producció d’aliments segurs i de qualitat i pugui encarar amb garanties tant el gran potencial exportador com la demanda interna. I sostenible, tant des del punt de vista del medi com de la viabilitat econòmica de les explotacions per assegurar la seva continuïtat a través de la disponibilitat dels recursos naturals i de la seva gestió i, al mateix temps, per assegurar la continuïtat d’unes empreses, moltes de base familiar, que aporten altres efectes positius per al país, i no menys importants, com són la gestió i l’equilibri territorial. Alhora, el repte és construir una política marítima nacional que permeti el ple desenvolupament, de manera sostenible i harmònica, de l’activitat pesquera i posar les bases d’un nou pacte social per treure profit dels recursos naturals renovables de l’espai marítim català, d’acord amb els nous temps i amb la corresponsabilitat dels diversos actors. L’activitat agrària, forestal i pesquera té un paper importantíssim en l’equilibri territorial del país que cal tenir en compte, ja que ajuda a consolidar la població al territori i són la base del desenvolupament rural. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0447
+@t
+1. **La qualitat i la seguretat alimentària com a base de la confiança del consumidor en el sector agrari,** que, a partir de l’aplicació de pràctiques agràries li permetin l’obtenció de productes agroalimentaris sans, segurs i de qualitat, amb l’objectiu de consolidar els mercats i d’atendre les demandes dels consumidors.
+@@@ erc-0448
+@t
+2. **La competitivitat i la sostenibilitat han de ser la base d’un sector agrari fort**, que orienti les seves produccions als mercats, amb varietats rendibles i adaptades al medi, acompanyat d’una bona regulació de la cadena alimentària i implementant polítiques socioeconòmiques ambientalment sostenibles i territorialment dinàmiques i equilibrades: bona gestió de l’aigua, modernització del regadiu, custòdia del territori, afavoriment de la biodiversitat, reducció dels residus i evitació de la contaminació de les aigües i dels sòls.
+@@@ erc-0449
+@t
+3. **Investigació, recerca i transferència tecnològica per garantir el futur** amb l’obtenció de noves varietats pròpies i la modernització dels processos productius i de transformació dels productes agroalimentaris.
+@@@ erc-0450
+@t
+4. **Enfortiment de la condició de potència marítima en l’àmbit euromediterrani**, establint un sistema de governança marítima modern i eficient, que asseguri una gestió sostenible dels recursos pesquers.
+@@@ erc-0451
+@t
+- **Utilització de varietats agrícoles i ramaderia moderna**, adaptades al territori i a les exigències dels mercats i, alhora, la revalorització de les varietats i races autòctones.
+@@@ erc-0452
+@t
+- **Aplicació, en la producció, de les bones pràctiques agràries** i de les normes modernes de respecte ambiental i compliment estricte de les condicions de bon maneig en la transformació dels productes agraris.
+@@@ erc-0453
+@t
+- **Orientació i adaptació de les produccions a l’evolució de la demanda** mitjançant la utilització de varietats, hibridacions i encreuaments moderns i ben adaptats a les nostres condicions agroambientals i socioeconòmiques.
+@@@ erc-0454
+@t
+- **Incentivació de la inversió per dimensionar i modernitzar tant els processos productius com els processos de transformació i comercialització** per assegurar-ne la qualitat, la seguretat i la competitivitat.
+@@@ erc-0455
+@t
+- **Implantació de mecanismes efectius de promoció dels nostres productes amb distintius de qualitat i d’origen**.
+@@@ erc-0456
+@t
+- **Creació de les estructures necessàries que intervinguin en l’efectiva promoció internacional** de les produccions agroalimentàries catalanes, que proporcionin un autèntic suport i cobertura a les empreses exportadores catalanes, tant per consolidar els mercats com per obrir-ne de nous en països d’economies emergents o llunyans, i que col·laborin efectivament a posar en valor les produccions pròpies i posicionar-les en el mercat global.
+@@@ erc-0457
+@t
+- **Regulació i promoció de les relacions entre els actors de la cadena alimentària** per a una distribució més equitativa dels marges comercials, perquè l’activitat agrària sigui econòmicament més rendible, animi la transmissió generacional i permeti la viabilitat del model català d’empresa agrària de base familiar.
+@@@ erc-0458
+@t
+- **Potenciació del Consell Català de l’Alimentació** com a eina transversal de debat i de governança per fer de Catalunya un país conegut per una alimentació i un sector productor d’excel·lència. **Promoció de la participació del sector primari** en la construcció d’estructures de transformació i comercialització per millorar la rendibilitat de les explotacions i augmentar-ne la competitivitat. Només la participació del primer sector en tota la cadena que porta els aliments de les explotacions a la taula permetrà reduir significativament la vulnerabilitat produïda per l’extrema volatilitat dels preus en origen.
+@@@ erc-0459
+@t
+- **Afavoriment de la utilització i l’obtenció de varietats de conreus** i races de bestiar adaptades a l’entorn.
+@@@ erc-0460
+@t
+- **Reorientació i potenciació de la investigació adreçada al benefici del país**, incrementant l’efectivitat i els recursos dels centre de recerca, especialment en la lluita contra plagues i malalties per la sanitat vegetal i animal.
+@@@ erc-0461
+@t
+- **Potenciació de la formació professional agrària.**
+@@@ erc-0462
+@t
+- **Promoció del desenvolupament, la innovació, la transferència de tecnologia i la tecnificació** dels processos productius del sector forestal.
+@@@ erc-0463
+@t
+- **Articulació per primer cop d’una estratègia marítima per a Catalunya** que reculli les línies prioritàries d’actuació en el marc de la Política Marítima Integrada de l’UE, i en reculli i estructuri les actuacions prioritàries a dur a terme durant els propers anys sota el paraigua d’un pla d’acció. Aquesta estratègia serà l’instrument executor de la política marítima de la República per tal de materialitzar una visió de país sobre creixement blau per al 2030.
+@@@ erc-0464
+@t
+- **Exigir un pla estratègic territorial,** tal com preveu que es pot fer la proposta de reglament, ja que la diversitat del sector a l’Estat espanyol fa que un sol pla estratègic per a tot l’Estat no s’ajusti a les necessitats del sector, ni del nostre ni del de la resta de territoris de l’Estat.
+@@@ erc-0465
+@t
+- **Limitar les autoritzacions de noves plantacions i replantacions de la DO Cava**, traslladar a la UE l'allargament de terminis de plantació (de 5 a 8 anys), limitar les noves ampliacions, millorar el maneig de la superfície de vinya, especialment ecològica, i millorar la cadena de valor per a tots els agents implicats en el cava.
+@@@ erc-0466
+@t
+- **Demanar que els fons FEAGA es distribueixin seguint la referència de l’execució dels programes anteriors**, de manera que la distribució tingui en compte el percentatge d’execució.
+@@@ erc-0467
+@t
+- **Territorialitzar els ecoprogrames** que es preveuen en el primer pilar per donar coherència al paquet verd de la PAC, que inclou també les mesures agroambientals
+@@@ erc-0468
+@t
+- **Exigir que l’Estat Espanyol augmenti la seva aportació AGE al cofinançament del desenvolupament rural**
+@@@ erc-0469
+@t
+- **Instar l’Estat Espanyol a demanar a Brussel·les l’activació de les mesures de mercat que preveu l’OCM Única** en moments de pertorbació del mercat, ja sigui per entrada de producte de països tercers (crisi dels cítrics), ja sigui per un excés de producció local i col·lapse del mercat (crisi de la fruita dolça), ja sigui per raons geopolítiques (crisi de la fruita dolça).
+@@@ erc-0470
+@t
+La República té el repte que Catalunya sigui el motor econòmic del sud d’Europa a la Mediterrània, per la qual cosa cal construir un model econòmic divers, competitiu i sostenible, basat en l’economia productiva i una xarxa logística adequada, que aprofiti el talent humà a partir de la recerca i la innovació, que permeti mantenir l’estat del benestar, que ajudi solidàriament a corregir les desigualtats socials i que es faci corresponsable de la sostenibilitat ambiental. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0471
+@t
+1. **Un teixit empresarial competitiu en l’entorn globalitzat**, invertint en R+D+I, fent les infraestructures necessàries, garantint l’accés al finançament a pimes, creant ecosistemes empresarials innovadors, reduint els costos energètics i impulsant la internacionalització.
+@@@ erc-0472
+@t
+2. **El capital humà com a principal recurs**, a través d’una aposta per la formació per emprendre de manera creativa per aconseguir una economia de base innovadora.
+@@@ erc-0473
+@t
+3. **El desenvolupament sostenible com a objectiu econòmic**, implantant l’economia circular i la simbiosi industrial per a la reducció de residus en origen i el reaprofitament de recursos.
+@@@ erc-0474
+@t
+4. **Economia del bé comú per a la prosperitat i un futur col·laboratiu** a través de la responsabilitat social empresarial, el tercer sector social, les cooperatives i l’economia col·laborativa.
+@@@ erc-0475
+@t
+5. **Un estat emprenedor que estimuli l’activitat empresarial** a través del suport a la innovació, amb un pla de desenvolupament industrial i una administració eficient que doni suport a pimes i autònoms.
+@@@ erc-0476
+@t
+- **Impulsar un estat emprenedor que esdevingui una administració eficient, simplificadora i facilitadora de l’activitat econòmica**, a través d’una finestra única per a tràmits administratius, que estimuli l’emprenedoria, abandoni la burocratització i elimini les barreres innecessàries a l’activitat econòmica i industrial.
+@@@ erc-0477
+@t
+- **Impulsar l’estratègia industrial de Catalunya**, en el marc del RIS3CAT, per al desenvolupament industrial, que diversifiqui i modernitzi els polígons industrials estenent la xarxa de connexió d’alta velocitat i garantint l’equilibri territorial i la igualtat d’oportunitats.
+@@@ erc-0478
+@t
+- **Fomentar els processos d’innovació empresarial** creant ecosistemes empresarials innovadors i posant a disposició les infraestructures de recerca i innovació a les empreses, especialment a les pimes.
+@@@ erc-0479
+@t
+- **Crear una banca pública i un fons nacional per a la innovació**, a través de la reconversió de l’Institut Català de Finances, per assegurar un finançament adequat per a l’economia productiva i facilitar el crèdit a l’emprenedoria i a la innovació.
+@@@ erc-0480
+@t
+- **Promoure el finançament de capital risc de projectes empresarials** amb un seguiment transparent i real d’aquesta inversió (retorn en beneficis) i una atenció professional a les idees que es presenten.
+@@@ erc-0481
+@t
+- **Internacionalitzar l’economia catalana** reforçant la capacitat d’atracció d’inversió estrangera en economia productiva i rellançant les empreses catalanes identificant-les amb una imatge de qualitat diferenciada, a través de les oficines a l’exterior i la creació de la marca _Made in Catalonia_ .
+@@@ erc-0482
+@t
+- **Impulsar l’economia verda per a un desenvolupament econòmic sostenible** a través de l’economia circular i la simbiosi industrial per reduir els residus en origen, reutilitzar els recursos i apostar per les energies renovables.
+@@@ erc-0483
+@t
+- **Fomentar l’emprenedoria cooperativa i col·laborativa** que desenvolupi projectes competitius i de valor afegit, vinculats al territori i amb incidència en la comunitat i en la sostenibilitat.
+@@@ erc-0484
+@t
+- **Enfortir l’economia social** a través d’una llei que defineixi les seves diverses formes jurídiques, desenvolupi el seu marc d’actuació i la interrelacioni amb l’economia en general.
+@@@ erc-0485
+@t
+- **Impulsar la responsabilitat social empresarial** a través del compromís actiu del teixit empresarial amb la societat i potenciant les empreses d’inserció i integració laboral, especialment per a persones vulnerables i discapacitades.
+@@@ erc-0486
+@t
+- **Combatre la morositat i el frau fiscal** creant consciència social per tal que el defraudador no sigui ben vist, per evitar la competència deslleial i que els proveïdors financin els compradors.
+@@@ erc-0487
+@t
+- **Fomentar i facilitar la creació de noves empreses catalanes** en els sectors energètic, de telecomunicacions, de l’audiovisual i dels serveis financers amb responsabilitat social i mediambiental, allunyades dels interessos de l’IBEX 35, que permetin oferir serveis i productes de consum responsable, servei de proximitat i cost raonable.
+@@@ erc-0488
+@t
+- **Exigir a l’Estat el compliment de la inversió pendent en les infraestructures** necessàries per a la mobilitat i la connectivitat per al desenvolupament empresarial:
+ - **Construcció del corredor mediterrani de mercaderies** per al País Valencià i Catalunya.
+ - **Impulsar les interconnexions de ferrocarril** als ports i aeroports.
+ - **Corregir el dèficit d’inversions en Rodalies.**
+ - **Revocar la reforma elèctrica espanyola** per eliminar l’impost a l’autoconsum i instaurar un sistema de primes raonables a les energies renovables.
+@q
+Revocar la reforma elèctrica espanyola per eliminar l’impost a l’autoconsum i instaurar un sistema de primes raonables a les energies renovables.
+@@@ erc-0489
+@t
+Una República socialment responsable i solidària ha de promoure un consum responsable i conscient de la seva ciutadania, que democratitzi l’economia davant d’oligopolis i grans interessos empresarials i que vetlli per garantir la protecció dels drets dels consumidors, com a agents socials i econòmics, mitjançant la implicació d’organismes públics nacionals de consum amb autonomia organitzativa i pressupostària i amb l’impuls i el compliment de normes jurídiques pròpies. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0490
+@t
+1. **Fomentar el consum responsable** d’acord amb criteris de responsabilitat social, sostenibilitat mediambiental i diversitat cultural i lingüística.
+@@@ erc-0491
+@t
+2. **Democratitzar l’economia** amb l’impuls de l’economia cooperativa de crèdit i de consum i garantint la lliure elecció i la competència lleial per evitar les situacions de domini del mercat.
+@@@ erc-0492
+@t
+3. **Impulsar una política d’estat pionera que garanteixi els drets de les persones consumidores,** implantant serveis públics de consum, supervisant les empreses i fomentant processos d’arbitratge i mediació.
+@@@ erc-0493
+@t
+4. **Impulsar polítiques comunitàries al servei d’uns sistemes de protecció adequats** i del desenvolupament harmònic del mercat interior.
+@@@ erc-0494
+@t
+- **Fomentar el consum responsable** en base a criteris de responsabilitat social, sostenibilitat mediambiental i diversitat cultural i lingüística, com a via per afavorir un model de desenvolupament econòmic més equilibrat, amb programes de formació i campanyes de sensibilització continuades.
+@@@ erc-0495
+@t
+- **Promoure el català en l’etiquetatge** de productes.
+@@@ erc-0496
+@t
+- **Promoure els convenis de col·laboració amb el món local** per controlar i sancionar les activitats econòmiques en les quals s’evidenciïn situacions de competència deslleial que posin en risc la seguretat del consumidor i la qualitat del servei.
+@@@ erc-0497
+@t
+- **Impulsar l’economia cooperativa de crèdit i de consum** com a forma per afavorir la democratització empresarial i el consum responsable i de proximitat.
+@@@ erc-0498
+@t
+- **Protegir els drets de les persones consumidores a través d’organismes reguladors** per garantir la lliure i lleial competència que eviti les situacions de domini del mercat i desvinculi els grans oligopolis dels poders polítics i de les portes giratòries.
+@@@ erc-0499
+@t
+- **Desplegar la nova llei de consum i augmentar els mecanismes de transparència**, control intern, informació, publicitat i clàusules abusives per aturar pràctiques manifestament contràries als interessos dels consumidors.
+@@@ erc-0500
+@t
+- **Invertir esforços a la implantació de l’OMIC i l’OCIC**, amb la col·laboració estreta de les administracions locals, per agilitar i enfortir la relació amb les administracions.
+@@@ erc-0501
+@t
+- **Impulsar la llei de seguretat en l’adquisició de béns i serveis** bancaris i actius immobiliaris.
+@@@ erc-0502
+@t
+- **Transposar la directiva dels drets dels consumidors** i reformes profundes en l’àmbit del dret civil i mercantil perquè l’Estat català esdevingui pioner en normativa de protecció dels consumidors.
+@@@ erc-0503
+@t
+- **Evitar posicions de domini del mercat**, sigui d’empresa o de format, que qüestionin els interessos de les persones consumidores.
+@@@ erc-0504
+@t
+El comerç és un pilar fonamental de l’activitat econòmica i social als municipis. La República ha d’afavorir un model de comerç urbà amb equilibri de formats, que consolidi el criteri de la localització preferent dins les trames urbanes consolidades, com a element fonamental d’una activitat comercial sostenible i amb responsabilitat social que vertebri i cohesioni els nostres pobles, barris i ciutats. Un model comercial que cobreixi les necessitats de les persones consumidores i que s’adapti als nous hàbits de consum a través de l’ús de les tecnologies de la informació i la comunicació. Un model que garanteixi la pervivència d’una àmplia oferta de petit comerç independent i eficient, que resisteixi les tendències d’integració vertical del sector. La República haurà de vetllar també per la continuïtat de l’especialització turística per esdevenir una destinació de qualitat, fonamentada en un turisme d’alt valor afegit –que no exclusivament de luxe–, amb una oferta diversificada que ens permeti assegurar la sostenibilitat econòmica, social i ambiental de l’activitat turística, i que contribueixi a fer conèixer a tot el món els trets que ens distingeixen com a nació. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0505
+@t
+1. **Actuació pública que garanteixi l’equilibri de formats comercials** dins de les trames urbanes i una oferta sense posicions de domini en benefici de les persones consumidores.
+@@@ erc-0506
+@t
+2. **Empreses eficients i competitives** que adeqüin l’oferta als nous hàbits de consum i donin resposta a les noves necessitats de les persones consumidores.
+@@@ erc-0507
+@t
+3. **Valor social del comerç urbà** amb la funció que els nostres municipis siguin més vius, integradors i segurs.
+@@@ erc-0508
+@t
+4. **Qualitat i sostenibilitat del servei als turistes i visitants** per atraure turisme de valor afegit, generar ocupació de qualitat i distribuir els beneficis de l’activitat. **Valor social del patrimoni cultural i natural com a factor de competitivitat únic i singular per atraure un turisme de qualitat**.
+@@@ erc-0509
+@t
+5. **La marca Barcelona** com a marca clau per potenciar l’activitat turística del país.
+@@@ erc-0510
+@t
+- **Mantenir l’actual model d’equilibri de formats i llibertat d’elecció** de la població consumidora entre marques i formats. Evitar posicions de domini, sigui d’empresa o de format, que qüestionin aquests principis i perjudiquin els interessos de les persones consumidores.
+@@@ erc-0511
+@t
+- **Estimular els processos cooperatius, de competitivitat, internacionalització i innovació** de les empreses comercials i de serveis, ajudant a trobar fonts de finançament adequades per al desenvolupament empresarial i prestant una especial atenció a la introducció de les TIC en l’activitat comercial.
+@@@ erc-0512
+@t
+- **Promoure el comerç de proximitat** de productes agroalimentaris i manufacturers autòctons mitjançant els comerços locals i l’ecogastronomia ( _slow food_ ).
+@@@ erc-0513
+@t
+- **Fomentar la funció social del comerç** a través de la seva implicació en l’activitat social i cultural del municipi i en la seva participació en campanyes de sensibilització.
+@@@ erc-0514
+@t
+- **Impulsar una nova governança de turisme sostenible** que generi complicitats entre societat, institucions i món privat, dotant de més recursos la Direcció General de Turisme i les administracions amb competències turístiques, amb l’objectiu d’implementar polítiques que permetin una gestió integral de l’activitat turística i la capacitat d’actuació en cadascun dels elements de la cadena de valor que representa el turisme.
+@@@ erc-0515
+@t
+- **Elaborar un pla integral de qualificació i reciclatge dels treballadors i professionals del sector turístic**, amb l’objectiu d’impulsar la formació contínua i establir vincles permanents entre escoles de turisme, el sector privat i les institucions públiques que, mitjançant plans d’estudis i programes especialitzats de pràctiques actualitzats, permetin afavorir una ocupació laboral de qualitat i alt valor afegit.
+@@@ erc-0516
+@t
+- **Segmentar les polítiques de promoció turística perquè permetin captar nous perfils de demanda** menys sensibles al preu i més vinculats a la qualitat de l’oferta, mitjançant el desenvolupament de sistemes de gestió i monitoratge de dades turístiques i l’anàlisi de dades massives ( _big data_ ).
+@@@ erc-0517
+@t
+- **Promoure la desconcentració i diversificació territorial de l’activitat turística** amb un pla integral de modernització de les infraestructures d’acollida turística, amb l’objectiu de repartir millor la pressió dels fluxos turístics i els beneficis de l’activitat turística al territori.
+@@@ erc-0518
+@t
+- **Redistribuir la riquesa generada pel sector turístic,** que es basa en bona mesura tant en elements intangibles, com el clima i la cultura, com en elements tangibles, com la seguretat i les infraestructures. Actualment, aquestes variables representen externalitats tant per als operadors turístics com per als turistes. Aquesta situació s’ha d’equilibrar amb la creació de tributs específics.
+@q
+Actualment, aquestes variables representen externalitats tant per als operadors turístics com per als turistes. Aquesta situació s’ha d’equilibrar amb la creació de tributs específics
+@@@ erc-0519
+@t
+- **Prioritzar la rehabilitació o la substitució d’allotjaments turístics al davant de la nova creació**, especialment en zones no urbanitzades o escassament urbanitzades, per reconvertir, per exemple, les destinacions turístiques més madures que comencen a presentar importants evidències d’obsolescència turística.
+@@@ erc-0520
+@t
+- **Establir un pla estratègic de la marca Catalunya com a destinació turística singular** de manera coordinada amb tots els sectors i les administracions implicats en els elements que configuren la nostra identitat singular, com ara els culturals, els esportius, els agraris i els parcs i espais d’interès natural. Promoure de manera organitzada i programada, a curt i a mitjà termini, aquests valors i trets diferencials, tant directament i convencionalment com mitjançant altres productes (pel·lícules, exposicions, reportatges, esdeveniments...) als països emissors.
+@@@ erc-0521
+@t
+- **Aprofitar la marca Barcelona com a captació de seus d’organismes i grans esdeveniments** i desenvolupar un pla integral de modernització de les infraestructures d’acollida turística de manera coordinada entre l’administració local i la nacional.
+@@@ erc-0522
+@t
+- **Vetllar pel model propi de comerç i la defensa de la llei d’horaris comercials** d’acord amb els principis que preveuen la normativa catalana, valenciana i balear i evitar la liberalització total del sector.
+@q
+la defensa de la llei d’horaris comercials d’acord amb els principis que preveuen la normativa catalana, valenciana i balear i evitar la liberalització total del sector
+@@@ erc-0523
+@t
+- **Posar fi a les invasions competencials en matèria de turisme**, atès que les competències ja són exclusives de la Generalitat de Catalunya, i garantir així el desenvolupament d’un model turístic de més qualitat i més sostenible per al nostre país.
+@@@ erc-0524
+@t
+- **Exigir una major participació de l’IVA** perquè els ingressos dels municipis i àrees més turístiques vagin en relació amb el consum turístic i per tant amb el consum real generat.
+@@@ erc-0525
+@t
+- **Dissoldre l’empresa estatal Paradores SA i traspassar** al govern de Catalunya, a la Generalitat Valenciana i al govern de les illes Balears la titularitat i totes les competències sobre els paradors situats als Països Catalans.
+@q
+Dissoldre l’empresa estatal Paradores SA i traspassar al govern de Catalunya, a la Generalitat Valenciana i al govern de les illes Balears la titularitat i totes les competències sobre els paradors situats als Països Catalans.
+@@@ erc-0526
+@t
+- **Exigir la part equivalent dels recursos i pressupostos de TURESPAÑA**, atès que les autonomies tenen la competència exclusiva en matèria de turisme.
+@@@ erc-0527
+@t
+La República ha de fer possible un sistema universitari català que respongui a les necessitats de la societat i que disposi d’un finançament adequat que li permeti fer les seves tasques de formació, recerca i transferència de coneixement. Un model universitari que no es nodreixi de la precarietat laboral i que estigui basat en criteris d’excel·lència, transparència i igualtat d’oportunitats. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0528
+@t
+1. **Un sistema universitari capdavanter** que impulsi el coneixement i el pensament crític de la societat, que estigui orientat a l’excel·lència, que valori la tasca docent i investigadora i obtingui reconeixement internacional.
+@@@ erc-0529
+@t
+2. **Igualtat d’oportunitats sense barreres d’accés ni sostres de vidre a l’ensenyament universitari** amb preus públics que tendeixin a la gratuïtat, amb un sistema de beques ambiciós i sense discriminacions per motius de gènere en cap àmbit de la universitat.
+@q
+Igualtat d’oportunitats sense barreres d’accés ni sostres de vidre a l’ensenyament universitari amb preus públics que tendeixin a la gratuïtat
+@@@ erc-0530
+@t
+3. **Universitats participatives i inclusives socialment i territorialment**, que elaborin un mapa de titulacions acordat i que impulsin sinergies amb centres de formació professional i de batxillerat. **Finançament homologable al dels països més desenvolupats**, per garantir una oferta d’excel·lència, sense precarització laboral i amb retorn a la societat.
+@@@ erc-0531
+@t
+4. **Mecanismes de transparència per garantir el flux d’idees i de persones** amb criteris d’excel·lència i igualtat de condicions.
+@@@ erc-0532
+@t
+- **Suport i valoració de la tasca docent i de recerca del professorat**, amb incentius per als projectes de millora docent i de recerca investigadora.
+@@@ erc-0533
+@t
+- **Sistema d’avaluació de qualitat i de selecció del personal a les universitats** amb criteris oberts, clars i comprovables que garanteixin flux d’idees i persones i mecanismes clars de retiment de comptes a la societat.
+@@@ erc-0534
+@t
+- **Elaboració d’un mapa de titulacions** pactat amb tots els actors del sistema universitari, que permeti optimitzar els recursos evitant duplicitats no justificades i que potenciï les titulacions resultants. **Sistema integral de beques** a través de beques per renda, per excel·lència (beques salari) i per mobilitat amb cobertura general (manutenció, allotjament, transport) que garanteixi l’accés a la universitat a tots els estudiants independentment del seu nivell de rendes, que fomenti la motivació de l’alumnat i que valori el seu rendiment acadèmic i permeti una universitat inclusiva territorialment.
+@q
+Sistema integral de beques a través de beques per renda, per excel·lència (beques salari) i per mobilitat amb cobertura general
+@@@ erc-0535
+@t
+- **Sistema de preus i taxes no discriminatori**. Tendir a la gratuïtat per aconseguir l’augment de la formació de la ciutadania sense cap barrera d’accés econòmic.
+@q
+Sistema de preus i taxes no discriminatori. Tendir a la gratuïtat per aconseguir l’augment de la formació de la ciutadania sense cap barrera d’accés econòmic.
+@@@ erc-0536
+@t
+- **Adopció de mesures amb perspectiva de gènere** que evitin la discriminació de les dones, les barreres d’accés i els sostres de vida en tots els àmbits de la universitat. Oferta suficient i de qualitat en **formació universitària no presencial**.
+@@@ erc-0537
+@t
+- **Cobertura completa als pressupostos del finançament bàsic de funcionament de les universitats**. Inversió en ensenyament universitari públic homologable a la dels països més desenvolupats, de l’ordre del 1,5-2% del PIB, amb finançament addicional vinculat a un contracte programa amb objectius d’excel·lència i amb criteris de finançament que tinguin en compte la mida i la distribució geogràfica de les universitats en el seu finançament.
+@@@ erc-0538
+@t
+- **Revertir les retallades en el finançament** basal de les universitats.
+@@@ erc-0539
+@t
+- **Exigir les transferències corrents i de gestió de les beques pendents** per poder implementar un sistema de preus no discriminatori i un sistema de beques complet que resolgui les barreres d’accés econòmic.
+@q
+Exigir les transferències corrents i de gestió de les beques pendents per poder implementar un sistema de preus no discriminatori i un sistema de beques complet
+@@@ erc-0540
+@t
+- **Establir una comissió d’investigació sobre la concessió irregular de títols universitaris**, que vagi més enllà dels casos de la Universitat Rei Juan Carlos.
+@@@ erc-0541
+@t
+- **Transferir la competència d’universitats** per tal de poder disposar d’una llei d’universitats pròpia i flexibilitzar el model de governança universitària (també amb els criteris d’elecció del rector o rectora entre els catedràtics i catedràtiques laborals).
+@q
+Transferir la competència d’universitats per tal de poder disposar d’una llei d’universitats pròpia
+@@@ erc-0542
+@t
+- **Eliminar les taxes de reposició** i aplicar polítiques de professorat investigador i del personal d’administració i serveis que permetin l’estabilització laboral i el relleu generacional.
+@q
+Eliminar les taxes de reposició i aplicar polítiques de professorat investigador i del personal d’administració i serveis que permetin l’estabilització laboral i el relleu generacional
+@@@ erc-0543
+@t
+- Introduir la **perspectiva de gènere** en la docència, la recerca i la gestió. Potenciar les vocacions científiques entre les dones i eliminar els sostres de vidre.
+@@@ erc-0544
+@t
+- **Revisar els drets i deures del** **_Estatuto del Estudiante Universitario_** per facilitar la representació estudiantil, la conciliació de la vida familiar, la feina i els estudis, la mobilitat, les tutoritzacions i les pràctiques, entre altres qüestions.
+@@@ erc-0545
+@t
+Un sistema de recerca integral que englobi universitats, centres tecnològics, centres de recerca i teixit empresarial i administracions públiques en un engranatge conjunt per crear una economia d’alt valor afegit i una societat avançada. La innovació i la transferència de coneixement com a motor de la societat que permet generar oportunitats de país en un món globalitzat. En aquest àmbit, els pilars fonamentals de la República són els següents:
+@@@ erc-0546
+@t
+1. **Sistema de recerca amb visió integral** que doni estabilitat i incentivi sinergies entre universitats, hospitals, centres tecnològics i centres de recerca. **Recerca d’excel·lència** que es basi en l’autonomia, la transparència, l’avaluació i el retiment de comptes, facilitant la participació dels investigadors i investigadores en la gestió del sistema.
+@@@ erc-0547
+@t
+2. **Inversió en recerca per al desenvolupament social i econòmic del país** de manera estable, independentment de la conjuntura econòmica, i diversificada per a grans infraestructures, centres, recursos humans i projectes.
+@@@ erc-0548
+@t
+3. **Un estat emprenedor com a motor d’innovació** a través de polítiques transversals i de mecanismes de compra pública innovadora.

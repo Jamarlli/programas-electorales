@@ -1,0 +1,11 @@
+# erc-0352: «que destinen» es indicativo en catalán (el subjuntivo sería «destinin»): «que destinan»; copiado tal cual, en castellano era subjuntivo
+@@@ erc-0352
+@t
+- **Considerar el gasto en salud y servicios sociales como una inversión creadora de bienestar**. El presupuesto asignado tendrá que ser el equivalente a la media del porcentaje del PIB que destinan los países de la Europa de los 15 y, como mínimo, el equivalente a la media de todos los porcentajes del PIB catalán gastado durante los últimos quince años.
+
+# erc-0398: cambio de sujeto: en «han de cobrir els serveis públics» el plural puede ser «els diners» o las comunidades; con «el dinero» en singular, «tienen que cubrir» solo podía referirse a las comunidades. Con «los fondos», en plural, vuelven a caber las dos lecturas
+@@@ erc-0398
+@t
+Esta falta de financiación basada en un modelo de anticipos injusto se ha evidenciado este año 2019 cuando el estado español ha retenido de manera ilegal 1.317 millones de euros en concepto de los incrementos de financiación del año 2019 y la diferencia con la liquidación del IVA del año 2017. Por eso el Gobierno de la Generalitat interpuso una demanda contra el gobierno español para que se paguen estos recursos, aunque el problema de fondo continúa siendo la recaudación de unos recursos pagados por los ciudadanos de Cataluña que tendrían que ser recaudados directamente por la Generalitat de Catalunya.
+
+Además, hay que tener en cuenta que los fondos que finalmente acaban gestionando las comunidades autónomas tienen casi todos una finalidad predeterminada, dado que tienen que cubrir los servicios públicos básicos y las principales políticas sociales, mientras que el Estado dispone de un amplio margen de maniobra para gestionar sus recursos. Con esto, tiene la capacidad para decidir qué modelo de país quiere construir en detrimento del margen político que queda a las comunidades autónomas y a las corporaciones locales.

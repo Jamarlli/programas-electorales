@@ -1,0 +1,18 @@
+{
+ "descripcion": "Reglas de validar_taxonomia.py para esta elección: los umbrales de reglas.json (raíz) y tres límites más altos. incluye_max: 500, por los asuntos que añadió la prueba con cuatro clasificadores (24-12-2026). posicion_max: 80 y posiciones_max: 5, como en julio de 2023.",
+ "subtema_min_programas": 1,
+ "subtema_min_por_programa": 1,
+ "subtema_solo_min_extractos": 1,
+ "subtema_solo_min_pct": 0,
+ "bloques_min": 1,
+ "bloques_max": 999,
+ "subtemas_por_bloque_min": 1,
+ "subtemas_por_bloque_max": 999,
+ "subtemas_total_aviso_min": 1,
+ "subtemas_total_aviso_max": 999,
+ "subtema_max_pct": 100,
+ "subtema_min_extractos": 1,
+ "posicion_max": 80,
+ "posiciones_max": 5,
+ "incluye_max": 500
+}

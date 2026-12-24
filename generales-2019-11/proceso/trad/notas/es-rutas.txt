@@ -1,0 +1,48 @@
+general: donde el título coincide con uno de generales-2023-07 (ECP, ERC, Junts, BNG), se sigue la traducción ya revisada de aquel es-rutas. «ocupació» laboral → «empleo»; «atur» → «paro»; «tothom» → «todo el mundo»; «recerca» e «investigació» → «investigación»; «tràfic» de personas → «trata»; «Galiza» → «Galicia»; «Generalitat» sin traducir; «R+D+I / R+D+i» → «I+D+i»; porcentajes con espacio.
+general: numeración, punto final, mayúsculas y caja de «estat/Estat» como en el original, aunque sean irregulares (ecp:54 lleva «1.», ecp:194 y 195 repiten 4.1.2, ecp:227 y 228 repiten 4.3.4, cup:4 y 5 repiten el 1).
+titulo:erc: «Tornarem més forts» → «Volveremos más fuertes», como en erc-0048.
+ruta:erc:3: «Tornarem més forts, tornarem més fortes» → «Nosotros volveremos más fuertes, nosotras volveremos más fuertes»: «fuertes» no distingue género y los pronombres recogen el desdoblamiento sin añadir otra idea.
+ruta:erc:10: «Què hi anem a fer, al Congrés i al Senat» → «Qué vamos a hacer al Congreso y al Senado» (a qué vamos allí; no es futuro, por eso «al» y no «en el»).
+ruta:erc:13, 15, 21, 28, 38, 45, 48, 53, 60, 66, 74, 86, 98, 104, 109: «Acumulem», «Superem», «Construïm» pueden ser presente o exhortativo; se traducen como exhortativo («Superemos», «Construyamos»), por «Enfortim-nos» (erc:12) y la traducción de erc-0048.
+ruta:erc:58, 92: «vers» → «frente a» (contraposición), como en 2023.
+ruta:erc:71: «Retallades en R+D+I a l'economia del futur» → «a la economía del futuro», literal (también podría ser «en la»).
+ruta:erc:76: «Un sector agrari fort i pesquer sostenible» → «Un sector agrario fuerte y pesquero sostenible», con la misma construcción.
+ruta:erc:97: «a tota costa» → «a toda costa»; se conserva el juego con la costa (el apartado trata de la ley de costas).
+titulo:encomun: «Conta con nós» → «Cuenta con nosotros», como en el texto (es-007).
+ruta:encomun:15, 17: «do rural», «no rural» → «del medio rural», «en el medio rural».
+ruta:psc:3, 4: «Ara, Govern» → «Ahora, Gobierno»; «PSC al Senat» → «PSC al Senado».
+ruta:ecp:23, 51, 214, 259: «pel / per» → «para» (fin); ruta:ecp:49: «per una ocupació segura» → «por un empleo seguro», como en 2023.
+ruta:ecp:26: «economia col·laborativa procomú» → «economía colaborativa procomún» (procomún en aposición).
+ruta:ecp:46: «negociació col.lectiva i dret de vaga» → sin artículo delante de «derecho de huelga», como el original.
+ruta:ecp:67: «impulsar-ne» → «al respecto» recoge el pronombre, como en 2023.
+ruta:ecp:82: «la gestió els ports» → «la gestión de los puertos» (falta «de» en el original).
+ruta:ecp:92: «Justícia Solcial» → «Justicia Social» (errata).
+ruta:ecp:97: «serveis socials i proximitat» → «servicios sociales y proximidad», literal (quizá quería decir «de proximidad»).
+ruta:ecp:139: «2016- 2020» → «2016-2020» (espacio sobrante).
+ruta:ecp:180: «el retorn de les persones a l'estranger» → «de las personas en el extranjero»: el apartado (ecp-1036) trata de la vuelta de los emigrantes.
+ruta:ecp:216: «donar suport les experiències» → «dar apoyo a las experiencias» (falta la preposición).
+ruta:ecp:271: «capacitat per resoldre» → «capacidad para resolver» (sustantivo, coordinado con «legitimitat»).
+ruta:ecp:273: «de ala ciudadania» → «de la ciudadanía» (errata).
+ruta:junts:2: «Junts, guanyem» → «Juntos, ganamos»: es un lema; se pierde el juego con el nombre del partido. «guanyem» también podría ser «ganemos».
+ruta:junts:5, 30: «ni un vot enrere» → «ni un voto atrás» (juego con «ni un paso atrás»).
+ruta:junts:13: «Ofegament» → «Asfixia», como en el texto del apartado (es-015); en erc:72 el original ya dice «Asfíxia».
+ruta:junts:16: «3a» → «3.ª».
+ruta:junts:31: «Enfortim… Reduïm…» → «Fortalezcamos… Reduzcamos…» (exhortativo; también podría ser presente). ruta:junts:44: «Defensem» → «Defendemos».
+ruta:junts:56: «Fons de Facilitat Financera» → «Fondo de Facilidad Financiera», como en es-017; FFF se copia.
+ruta:junts:85: título cortado en «aplicades a» (sigue en la lista del apartado); se deja igual.
+ruta:junts:117: «Ciutat intel·ligents» → «Ciudades inteligentes» (concordancia).
+ruta:junts:127, 128: «art.155» → «art. 155» (falta el espacio).
+ruta:junts:131: el nombre de la ley se deja como lo da el original («Reforma y Sostenibilidad»); el oficial es «Racionalización y Sostenibilidad».
+ruta:junts:136: «cooperació amb el desenvolupament» → «cooperación al desarrollo», como en es-018.
+ruta:compromis:58, 59: «recuperar del bon estat», «Adaptar dels usos» → «recuperar el buen estado», «Adaptar los usos» (erratas); «zones humides» → «zonas húmedas», como en es-020.
+ruta:compromis:86: «Re-industrialització» → «Reindustrialización».
+ruta:compromis:93: «millora per la qualitat» → «mejora para la calidad».
+ruta:compromis:121: «Salud feminista»: el original ya lo escribe así (por «Salut»).
+ruta:compromis:132: «cuidem» → «cuidamos» (presente, como «queremos» y «necesitamos» en los apartados vecinos; también podría ser «cuidemos»).
+titulo:cup: «Combatem el règim, estenem la rebel·lia» → «Combatimos el régimen, extendemos la rebeldía» (presente, como «combatimos» en es-023).
+ruta:cup:2: «A la gola del llop» → «En la boca del lobo» (responde a «¿Cómo intervendremos?»; también podría ser «A la boca del lobo»).
+ruta:cup:6, 8: «Salvem», «esclafem», «Fem fora» → exhortativo, por la exclamación.
+titulo:bng: «Xerais» → «Generales».
+ruta:bng:3: «desde aprobación» → «desde la aprobación» (falta el artículo).
+ruta:bng:4: «en canto non se consolide» → «mientras no se consolide».
+ruta:bng:36, 37, 39, 40: nombres descriptivos de colegios y asociaciones, traducidos; «ESCULCA», «LIBERA», «AGAL» y «BAMAD» se dejan.

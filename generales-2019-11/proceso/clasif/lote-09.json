@@ -1,0 +1,2559 @@
+[
+ {
+  "id": "ecp-1023",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Crear una circunscripción exterior para la emigración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1024",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Mejorar la información electoral que dan las instituciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1025",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Crear una ponencia de estudio sobre las causas de la emigración y el retorno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1026",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "ins-electoral"
+  ],
+  "titular": "Crear una Oficina de Emigración y renovar el censo exterior cada 5 años",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1027",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Pasar a un voto exterior mixto que incorpore los trámites electrónicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1028",
+  "subtema": "ins-electoral",
+  "otros": [
+   "mig-emigracion"
+  ],
+  "titular": "Permitir el registro consular a distancia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1029",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Ampliar los plazos de escrutinio para poder contar el voto exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1030",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Reformar la LOREG para enviar antes la documentación del voto exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1031",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Reformar el artículo 75 de la LOREG para derogar el voto rogado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1032",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "La falta de voto de la población inmigrante merma la calidad democrática",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1033",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Voto activo y pasivo en todas las elecciones tras un año de residencia",
+  "ejes": [
+   {
+    "eje": "eje-voto-extranjeros",
+    "posicion": "todas"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1034",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Eliminar el requisito de acuerdos entre países para el voto de extranjeros",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1035",
+  "subtema": "ins-partidos",
+  "otros": [],
+  "titular": "Suprimir la prohibición de que las personas extranjeras creen partidos políticos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1036",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Crear las condiciones para el retorno de quienes emigraron por la crisis",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1037",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Estudiar la emigración española para hacer posible el retorno de los migrantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1038",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Políticas de retorno con las administraciones locales y la Oficina de la Migración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1039",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "ins-empleo-publico"
+  ],
+  "titular": "Reconocer en la contratación pública la experiencia y los estudios del extranjero",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1040",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Reconocer los años cotizados en la UE y equiparar derechos de los emigrados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1041",
+  "subtema": "mig-emigracion",
+  "otros": [
+   "pen-cuantia"
+  ],
+  "titular": "Garantizar pensiones dignas a los emigrantes que quieran retornar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1042",
+  "subtema": "mig-emigracion",
+  "otros": [],
+  "titular": "Impulsar la ley de nacionalidad para descendientes de españoles nacidos en el exterior",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1043",
+  "subtema": "igu-trata",
+  "otros": [],
+  "titular": "Proteger e identificar a las víctimas de trata de personas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1044",
+  "subtema": "igu-trata",
+  "otros": [],
+  "titular": "Eliminar la responsabilidad penal de víctimas de tráfico que no colaboren con autoridades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1045",
+  "subtema": "igu-trata",
+  "otros": [],
+  "titular": "Formar a profesionales y atender de forma integral a las víctimas de tráfico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1046",
+  "subtema": "igu-trata",
+  "otros": [
+   "mig-asilo",
+   "mig-general"
+  ],
+  "titular": "Garantizar asilo y permisos de residencia temporales a las víctimas de trata",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1047",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Crítica a la ley de extranjería y a los trámites de nacionalidad por discriminatorios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1048",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Derogar la ley de extranjería",
+  "ejes": [
+   {
+    "eje": "eje-ley-extranjeria-2019-11",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1049",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Suprimir el requisito de un contrato de un año para el arraigo",
+  "ejes": [
+   {
+    "eje": "eje-regularizacion-arraigo",
+    "posicion": "facilitar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1050",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Reducir a dos años la residencia exigida para obtener la nacionalidad",
+  "ejes": [
+   {
+    "eje": "eje-nacionalidad-requisitos",
+    "posicion": "facilitar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1051",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Eliminar el test y las tasas para obtener la nacionalidad española",
+  "ejes": [
+   {
+    "eje": "eje-nacionalidad-requisitos",
+    "posicion": "facilitar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1052",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Suprimir trabas burocráticas y requisitos discrecionales para obtener la nacionalidad",
+  "ejes": [
+   {
+    "eje": "eje-nacionalidad-requisitos",
+    "posicion": "facilitar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1053",
+  "subtema": "mig-general",
+  "otros": [],
+  "titular": "Dar más relevancia al ius soli en la nacionalidad de origen",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1054",
+  "subtema": "mig-menores",
+  "otros": [],
+  "titular": "Regularizar antes de la mayoría de edad a los menores llegados sin familia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1055",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Políticas migratorias y de fronteras alternativas basadas en los derechos humanos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1056",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Retirar el apoyo al acuerdo entre la UE y Turquía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1057",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Cumplir los compromisos de reasentamiento y aprobar un programa permanente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1058",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Aumentar el presupuesto y las plazas de acogida en condiciones dignas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1059",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Pasar la atención a personas refugiadas a comunidades y municipios que lo pidan",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1060",
+  "subtema": "mig-fronteras",
+  "otros": [
+   "mig-asilo"
+  ],
+  "titular": "Reforzar Salvamento Marítimo como salvación y no como control de fronteras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1061",
+  "subtema": "mig-asilo",
+  "otros": [
+   "mig-general"
+  ],
+  "titular": "Vías legales de entrada y corredores humanitarios en Ceuta y Melilla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1062",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Aplicar y reglamentar de inmediato la ley de asilo de 2009",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1063",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Agilizar la reubicación y la reagrupación familiar de las personas refugiadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1064",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Eliminar las devoluciones en caliente y los convenios de devolución con Marruecos",
+  "ejes": [
+   {
+    "eje": "eje-devoluciones-frontera-2019-11",
+    "posicion": "suprimir"
+   },
+   {
+    "eje": "eje-expulsiones",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1065",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Retirar las vallas de Ceuta y Melilla y sus concertinas",
+  "ejes": [
+   {
+    "eje": "eje-vallas-ceuta-melilla",
+    "posicion": "retirar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1066",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Crear un observatorio permanente de derechos humanos en Ceuta y Melilla",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1067",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Aumentar los recursos y el personal de las oficinas de asilo en frontera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1068",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Ampliar y mejorar los centros de estancia temporal de inmigrantes (CETI)",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1069",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Garantizar traslados a la península con seguridad, transparencia e información",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1070",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Pedir que se suspenda el Convenio de Dublín y crear una reubicación alternativa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1071",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Ayudas a entidades y municipios que apoyen a familias refugiadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1072",
+  "subtema": "mig-asilo",
+  "otros": [],
+  "titular": "Crear más plazas para refugiados con vivienda, asesoría jurídica y apoyo psicológico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1073",
+  "subtema": "mig-fronteras",
+  "otros": [],
+  "titular": "Eliminar los Centros de Internamiento de Extranjeros",
+  "ejes": [
+   {
+    "eje": "eje-cie-2019-11",
+    "posicion": "cerrar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1074",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Sancionar las conductas racistas y xenófobas y apoyar la convivencia intercultural",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1075",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Dar capacidad sancionadora contra el racismo a la Secretaría General de Inmigración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1076",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Combatir el racismo institucional y formar a los trabajadores públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1077",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Combatir el racismo en la sociedad civil y los medios de comunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1078",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Apoyar a las asociaciones que trabajan por la inmigración y la interculturalidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1079",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Extender el asistente personal y la vida independiente en la diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1080",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Extender el asistente personal y la vida independiente en la diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1081",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Asegurar el derecho a voto de las personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1082",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Conocer cuántas personas con diversidad funcional no pueden votar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1083",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Favorecer que las personas con diversidad funcional recuperen el derecho a voto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1084",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Reformar la LOREG para que nadie con diversidad funcional pierda el voto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1085",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Diagnóstico: paro y riesgo de pobreza de las personas con discapacidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1086",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Promover una ley de inclusión laboral de personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1087",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Aumentar un 50 % la tasa de actividad de personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1088",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Nuevo marco de inclusión laboral con atención, formación y apoyo individualizados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1089",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Combatir el prejuicio que estigmatiza a las personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1090",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Crear un observatorio sobre la imagen y los estereotipos de la diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1091",
+  "subtema": "soc-discapacidad",
+  "otros": [],
+  "titular": "Programas de empoderamiento ante discriminaciones múltiples de personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1092",
+  "subtema": "soc-discapacidad",
+  "otros": [
+   "cul-general"
+  ],
+  "titular": "Programas para la participación cultural de las personas con diversidad funcional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1093",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Una revolución democrática para superar el régimen del 78",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1094",
+  "subtema": "terr-cataluna",
+  "otros": [],
+  "titular": "Diagnóstico: modelo autonómico agotado y crisis territorial con Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1095",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Recuperar los derechos civiles y políticos recortados por los gobiernos anteriores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1096",
+  "subtema": "terr-cataluna",
+  "otros": [
+   "terr-proces"
+  ],
+  "titular": "Vía política, diálogo sin limitaciones y libertad de los presos y presas",
+  "ejes": [
+   {
+    "eje": "eje-conflicto-cataluna",
+    "posicion": "negociar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1097",
+  "subtema": "terr-cataluna",
+  "otros": [
+   "terr-general",
+   "terr-autodeterminacion"
+  ],
+  "titular": "Acuerdo entre fuerzas catalanas hacia un Estado plurinacional con derecho a decidir",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   },
+   {
+    "eje": "eje-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1098",
+  "subtema": "terr-cataluna",
+  "otros": [],
+  "titular": "Desbloqueo y marcos estables de diálogo entre el Estado y la Generalitat",
+  "ejes": [
+   {
+    "eje": "eje-conflicto-cataluna",
+    "posicion": "negociar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1099",
+  "subtema": "terr-competencias",
+  "otros": [
+   "terr-financiacion",
+   "cul-lengua-ensenanza"
+  ],
+  "titular": "Blindar las competencias de Cataluña, la inmersión lingüística y las inversiones pendientes",
+  "ejes": [
+   {
+    "eje": "eje-lengua-vehicular",
+    "posicion": "propia"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1100",
+  "subtema": "terr-proces",
+  "otros": [],
+  "titular": "Indulto a los condenados del procés y eliminar el delito de sedición",
+  "ejes": [
+   {
+    "eje": "eje-condenados-proces",
+    "posicion": "indulto"
+   },
+   {
+    "eje": "eje-delito-sedicion",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1101",
+  "subtema": "terr-cataluna",
+  "otros": [],
+  "titular": "Crear una mesa de diálogo para un nuevo acuerdo entre Cataluña y España",
+  "ejes": [
+   {
+    "eje": "eje-conflicto-cataluna",
+    "posicion": "negociar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1102",
+  "subtema": "terr-cataluna",
+  "otros": [],
+  "titular": "Un nuevo pacto entre Cataluña y España votado por los catalanes",
+  "ejes": [
+   {
+    "eje": "eje-conflicto-cataluna",
+    "posicion": "negociar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1103",
+  "subtema": "terr-general",
+  "otros": [
+   "ins-monarquia"
+  ],
+  "titular": "Una república parlamentaria federal con relación confederal con Cataluña",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   },
+   {
+    "eje": "eje-forma-estado",
+    "posicion": "republica"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1104",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Garantizar la soberanía del pueblo ante el Estado y los mercados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1105",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Ley de Claridad para acordar las condiciones de un referéndum en Cataluña",
+  "ejes": [
+   {
+    "eje": "eje-autodeterminacion",
+    "posicion": "reconocer"
+   },
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1106",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Reconocer el derecho de Cataluña a un referéndum políticamente vinculante sobre su futuro",
+  "ejes": [
+   {
+    "eje": "eje-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1107",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Exigir mayorías cualificadas para modificar el estatus político de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1108",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Incentivar el acuerdo bilateral para un referéndum sobre el futuro de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1109",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "Obligación de negociar lealmente para dar salida a la voluntad ciudadana",
+  "ejes": [
+   {
+    "eje": "eje-conflicto-cataluna",
+    "posicion": "negociar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1110",
+  "subtema": "terr-autodeterminacion",
+  "otros": [],
+  "titular": "La movilización ciudadana como pilar de la Ley de Claridad",
+  "ejes": [],
+  "nota": "Trozo sin contenido propio: es uno de los pilares de la Ley de Claridad que anuncia ecp-1105"
+ },
+ {
+  "id": "ecp-1111",
+  "subtema": "terr-competencias",
+  "otros": [
+   "terr-general"
+  ],
+  "titular": "Medidas transitorias para el autogobierno catalán hasta un Estado plurinacional",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1112",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Retirar los recursos de inconstitucionalidad contra leyes del Parlamento catalán",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1113",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Blindar las competencias de Cataluña y poner fin a la recentralización",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1114",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Recuperar por ley las previsiones del Estatuto declaradas inconstitucionales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1115",
+  "subtema": "terr-financiacion",
+  "otros": [
+   "terr-competencias",
+   "tra-ferrocarril"
+  ],
+  "titular": "Ejecutar las transferencias e inversiones pendientes, con prioridad a Rodalies",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1116",
+  "subtema": "terr-competencias",
+  "otros": [
+   "viv-general",
+   "tra-ferrocarril"
+  ],
+  "titular": "Transferir a Cataluña competencias en vivienda, ferrocarril, justicia y acogida",
+  "ejes": [
+   {
+    "eje": "eje-competencias-autonomicas-2019-11",
+    "posicion": "ampliar"
+   },
+   {
+    "eje": "eje-justicia-autonomica",
+    "posicion": "ampliar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1117",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Participación de la Generalitat en la designación de órganos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1118",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Oponerse a la recentralización y a los ataques al autogobierno de Cataluña",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1119",
+  "subtema": "terr-general",
+  "otros": [
+   "ins-monarquia"
+  ],
+  "titular": "Transformar España en un Estado plurinacional como república parlamentaria federal",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   },
+   {
+    "eje": "eje-forma-estado",
+    "posicion": "republica"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1120",
+  "subtema": "terr-general",
+  "otros": [
+   "terr-autodeterminacion"
+  ],
+  "titular": "Definir España en la Constitución como un Estado plurinacional",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   },
+   {
+    "eje": "eje-autodeterminacion",
+    "posicion": "reconocer"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1121",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Un modelo de Estado sustentado en la democracia participativa y directa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1122",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Nuevo sistema competencial con soberanías compartidas entre Cataluña, el Estado y la UE",
+  "ejes": [
+   {
+    "eje": "eje-modelo-territorial-2019-11",
+    "posicion": "federal"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1123",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Distinguir competencias exclusivas, compartidas y cedidas de la Generalitat",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1124",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "terr-general"
+  ],
+  "titular": "Una Constitución catalana en el marco de un Estado plurinacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1125",
+  "subtema": "terr-autodeterminacion",
+  "otros": [
+   "jus-libertades"
+  ],
+  "titular": "Carta de derechos fundamentales vinculante dentro de la Constitución catalana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1126",
+  "subtema": "terr-competencias",
+  "otros": [],
+  "titular": "Mecanismos de concertación y bilateralidad entre la Generalitat y el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1127",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Reconocer al mundo local con más competencias y suficiencia financiera",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1128",
+  "subtema": "terr-local",
+  "otros": [],
+  "titular": "Suprimir las diputaciones provinciales y coordinar los municipios mediante veguerías",
+  "ejes": [
+   {
+    "eje": "eje-diputaciones",
+    "posicion": "suprimir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1129",
+  "subtema": "jus-poder-judicial",
+  "otros": [
+   "terr-competencias"
+  ],
+  "titular": "Nuevo modelo territorial judicial y un tribunal de arbitraje competencial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1130",
+  "subtema": "cul-lenguas",
+  "otros": [],
+  "titular": "Castellano, catalán, vasco y gallego, cooficiales en todo el Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1131",
+  "subtema": "cul-lenguas",
+  "otros": [],
+  "titular": "Uso preferente del catalán en Cataluña, con castellano y occitano oficiales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1132",
+  "subtema": "terr-general",
+  "otros": [],
+  "titular": "Suprimir el artículo 145 de la Constitución, que prohíbe federarse a las comunidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1133",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Reformar el Senado como cámara de representación territorial",
+  "ejes": [
+   {
+    "eje": "eje-senado-2019-11",
+    "posicion": "territorial"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1134",
+  "subtema": "terr-financiacion",
+  "otros": [],
+  "titular": "Una hacienda propia y solidaria para Cataluña, con principio de ordinalidad",
+  "ejes": [
+   {
+    "eje": "eje-recaudacion-impuestos",
+    "posicion": "comunidad"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1135",
+  "subtema": "ins-general",
+  "otros": [
+   "ins-participacion"
+  ],
+  "titular": "Democracia radical con instituciones transparentes y mecanismos de democracia directa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1136",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Reformar la Ley de Transparencia para incluir a todas las instituciones públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1137",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Garantizar la independencia y los recursos del Consejo de Garantías",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1138",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Mejorar el portal de transparencia y diversificar el acceso a la información",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1139",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Aprobar un reglamento de transparencia que facilite el acceso a la información",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1140",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Una acción integral contra la corrupción, considerada un problema sistémico",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1141",
+  "subtema": "ins-partidos",
+  "otros": [],
+  "titular": "Financiar los partidos con aportaciones públicas y limitar donaciones y endeudamiento",
+  "ejes": [
+   {
+    "eje": "eje-subvenciones-partidos",
+    "posicion": "publica"
+   },
+   {
+    "eje": "eje-creditos-partidos",
+    "posicion": "controlar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1142",
+  "subtema": "ins-partidos",
+  "otros": [
+   "ins-corrupcion"
+  ],
+  "titular": "Tipificar como delito la financiación irregular de partidos y alargar la prescripción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1143",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Limitar el aforamiento de diputados y senadores a su actuación política",
+  "ejes": [
+   {
+    "eje": "eje-aforamientos-2019-11",
+    "posicion": "limitar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1144",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Canales para que los trabajadores denuncien actividades ilegales en la Administración",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1145",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Proyecto de ley para proteger a las personas denunciantes de corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1146",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Asistencia jurídica, médica y psicológica y blindaje laboral para los denunciantes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1147",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Crear un Observatorio de la Corrupción o una agencia independiente contra el fraude",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1148",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Aprobar una ley de registro y control de lobbies",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1149",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Registrar y publicar quiénes ejercen la actividad de lobby",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1150",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Obligar a publicar la agenda de reuniones de cargos públicos con lobbies",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1151",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Crear un Oficial de Rendición de Cuentas presente en las reuniones con lobbies",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1152",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Aprobar un código ético para diputados y senadores",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1153",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Limitar los mandatos a dos en las Cortes y tres en el Gobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1154",
+  "subtema": "ins-corrupcion",
+  "otros": [],
+  "titular": "Apartar del cargo y de las listas a los imputados por corrupción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1155",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Sueldo máximo de cargos públicos: tres veces el salario mínimo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1156",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Viajes de cargos públicos en la tarifa más económica y agendas publicadas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1157",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Extender a las Cortes Generales el acuerdo contra el transfuguismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1158",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Comprometer a los partidos a no admitir tránsfugas en sus grupos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1159",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Impedir las puertas giratorias entre empresas y administraciones públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1160",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Nueva ley de referéndums y uso normalizado de la democracia directa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1161",
+  "subtema": "ins-participacion",
+  "otros": [
+   "eco-exterior",
+   "ext-defensa"
+  ],
+  "titular": "Referéndum obligatorio en asuntos como el TTIP o las intervenciones militares",
+  "ejes": [
+   {
+    "eje": "eje-misiones-exteriores",
+    "posicion": "restringir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1162",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Permitir que ciudadanía, ayuntamientos, comunidades y Congreso impulsen referéndums",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1163",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Incorporar a la legislación los referéndums abrogativos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1164",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Dar apoyo legal a las leyes de consultas autonómicas y locales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1165",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Usar la democracia directa con frecuencia, más allá de los supuestos obligatorios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1166",
+  "subtema": "ins-participacion",
+  "otros": [
+   "ins-transparencia"
+  ],
+  "titular": "Ley de fomento de la participación y el gobierno abierto y plan interministerial",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1167",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Procedimientos formales de participación y deliberación en todos los niveles de gobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1168",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Memoria participativa obligatoria en las normas de carácter general",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1169",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Adecuar la normativa estatal a los principios de la Alianza para el Gobierno Abierto",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1170",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Promover los medios digitales para la participación y la deliberación ciudadana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1171",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Informar, formar y dotar de recursos a la participación ciudadana",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1172",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Participación directa de la ciudadanía en la elaboración anual de los presupuestos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1173",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Proceso participativo anual sobre una parte de los presupuestos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1174",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Deliberación ciudadana sobre las prioridades de ingresos y gastos del Estado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1175",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Normativa marco para presupuestos participativos en comunidades autónomas y municipios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1176",
+  "subtema": "ins-participacion",
+  "otros": [
+   "igu-general"
+  ],
+  "titular": "Evaluar el impacto de género de los presupuestos participativos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1177",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Coproducción de políticas públicas entre gobierno y ciudadanía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1178",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Promover la coproducción en todas las fases de las políticas públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1179",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Presupuesto y personal suficientes para los procesos de coproducción",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1180",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Experiencias piloto de coproducción donde haya demanda ciudadana real",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1181",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Adecuar la normativa para facilitar la coproducción de políticas públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1182",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Que la ciudadanía pueda influir en la agenda política con sus iniciativas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1183",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Permitir la firma electrónica y una plataforma web para las ILP",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1184",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Reducir a 100.000 las firmas de una ILP y permitirlas desde los 16",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1185",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Limitar los temas excluidos de la ILP a los supuestos más evidentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1186",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Obligar a tramitar las ILP y poder someterlas a referéndum",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1187",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Regular iniciativas ciudadanas similares a la ILP para reglamentos y normas locales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1188",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Reformar la ley electoral para mejorar la proporcionalidad y la participación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1189",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Equilibrar la proporcionalidad con la proximidad de los representantes al territorio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1190",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Eliminar la recogida obligatoria de avales para presentarse a las elecciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1191",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Listas electorales cremallera que alternen mujeres y hombres",
+  "ejes": [
+   {
+    "eje": "eje-paridad-listas",
+    "posicion": "alternar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1192",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Derogar el voto rogado, alargar el horario de votación y crear urnas móviles",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1193",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Eliminar los bloques electorales en los medios de comunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1194",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Voto para mayores de 16 años y personas inmigrantes, hoy sin derechos políticos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1195",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Voto de las personas inmigradas en todas las elecciones tras tres años",
+  "ejes": [
+   {
+    "eje": "eje-voto-extranjeros",
+    "posicion": "todas"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1196",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Garantizar el derecho de voto a partir de los 16 años",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la edad mínima para votar? → bajarla a los 16 años"
+ },
+ {
+  "id": "ecp-1197",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Implantar el voto electrónico remoto en elecciones, referéndums y procesos participativos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1198",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Desarrollar un sistema de voto electrónico seguro, encriptado y vinculado al censo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1199",
+  "subtema": "ins-electoral",
+  "otros": [
+   "ins-participacion"
+  ],
+  "titular": "Facilitar el voto electrónico a todas las administraciones públicas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1200",
+  "subtema": "ins-electoral",
+  "otros": [],
+  "titular": "Usar el voto electrónico para garantizar el voto de los residentes en el extranjero",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1201",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Abrir y democratizar el Congreso y el Senado y reforzar sus funciones",
+  "ejes": [
+   {
+    "eje": "eje-senado-2019-11",
+    "posicion": "territorial"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1202",
+  "subtema": "ins-participacion",
+  "otros": [
+   "ins-general"
+  ],
+  "titular": "Permitir que ciudadanía y organizaciones sociales participen en la actividad parlamentaria",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1203",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Convertir el Senado en una cámara de representación territorial",
+  "ejes": [
+   {
+    "eje": "eje-senado-2019-11",
+    "posicion": "territorial"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1204",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Reforzar el control parlamentario del Gobierno y las comisiones de investigación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1205",
+  "subtema": "ins-general",
+  "otros": [],
+  "titular": "Debate parlamentario obligatorio antes de tomar ciertas decisiones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1206",
+  "subtema": "ins-administracion",
+  "otros": [],
+  "titular": "Innovar en las administraciones para hacerlas más flexibles y abiertas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1207",
+  "subtema": "ins-administracion",
+  "otros": [],
+  "titular": "Flexibilizar las administraciones con enfoques integrales y transversales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1208",
+  "subtema": "ins-administracion",
+  "otros": [],
+  "titular": "Usar las nuevas tecnologías para conocer las necesidades y adaptar las respuestas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1209",
+  "subtema": "ins-administracion",
+  "otros": [],
+  "titular": "Unificar sistemas informáticos y bases de datos para evitar trámites y duplicidades",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1210",
+  "subtema": "igu-general",
+  "otros": [],
+  "titular": "Diagnóstico: Congreso y Gobierno, impermeables a la participación de las mujeres",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1211",
+  "subtema": "igu-general",
+  "otros": [],
+  "titular": "Auditar el impacto de género del Congreso y los órganos del Gobierno",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1212",
+  "subtema": "fam-conciliacion",
+  "otros": [
+   "ins-general"
+  ],
+  "titular": "Permiso de maternidad y paternidad para diputadas y diputados, con sustitución",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1213",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Poner en valor las experiencias de innovación social que surgen desde abajo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1214",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Identificar, reconocer y poner en valor las iniciativas socialmente innovadoras",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1215",
+  "subtema": "ins-participacion",
+  "otros": [
+   "eco-social"
+  ],
+  "titular": "Apoyar y financiar proyectos de innovación social en todo el territorio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1216",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Desarrollar capacidades cívicas y sociales en los territorios más vulnerables",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1217",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Aprobar leyes que faciliten las iniciativas sociales y cambiar las que las perjudiquen",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1218",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Escucha activa de los movimientos sociales respetando su autonomía",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1219",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Promover el asociacionismo como elemento básico de la democracia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1220",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Aprobar una nueva ley de asociaciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1221",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Plan de fomento de asociaciones abiertas, democráticas y no excluyentes",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1222",
+  "subtema": "cul-general",
+  "otros": [
+   "ins-participacion"
+  ],
+  "titular": "Modificar la ley de mecenazgo para favorecer la financiación de entidades pequeñas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1223",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Desarrollar las competencias de la ciudadanía para participar",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1224",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Considerar la dimensión educativa al diseñar los mecanismos de participación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1225",
+  "subtema": "edu-curriculo",
+  "otros": [
+   "ins-participacion"
+  ],
+  "titular": "Educar para la participación en los programas de niños, jóvenes y adultos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1226",
+  "subtema": "edu-fp",
+  "otros": [
+   "ins-participacion"
+  ],
+  "titular": "Apoyar la educación informal y no formal que promueva una ciudadanía activa",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1227",
+  "subtema": "pres-diagnostico",
+  "otros": [],
+  "titular": "Compromiso de aplicar el programa como mandato ciudadano",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1228",
+  "subtema": "ins-participacion",
+  "otros": [
+   "pres-coalicion"
+  ],
+  "titular": "Usar la democracia digital en la actividad parlamentaria de la candidatura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1229",
+  "subtema": "ins-participacion",
+  "otros": [],
+  "titular": "Participar en los debates de las organizaciones y los movimientos sociales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1230",
+  "subtema": "ins-transparencia",
+  "otros": [],
+  "titular": "Aplicar el código ético a la propia fuerza política y revocar cargos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1231",
+  "subtema": "ext-general",
+  "otros": [
+   "ext-ue"
+  ],
+  "titular": "Democratizar las instituciones supraestatales y crear redes entre fuerzas políticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1232",
+  "subtema": "ext-ue",
+  "otros": [],
+  "titular": "Defender la democratización de las instituciones supraestatales, sobre todo la Unión Europea",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1233",
+  "subtema": "ins-participacion",
+  "otros": [
+   "ext-general"
+  ],
+  "titular": "Apoyar a las organizaciones que funcionan en el ámbito internacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1234",
+  "subtema": "ins-corrupcion",
+  "otros": [
+   "ext-general"
+  ],
+  "titular": "Apoyar las iniciativas ciudadanas contra la corrupción a nivel internacional",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1235",
+  "subtema": "ext-general",
+  "otros": [],
+  "titular": "Redes de colaboración con instituciones y partidos de otros Estados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1236",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "La seguridad basada en los derechos humanos y el control democrático",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1237",
+  "subtema": "jus-libertades",
+  "otros": [],
+  "titular": "Derogar la «ley mordaza» y sustituirla por otra ley de seguridad ciudadana",
+  "ejes": [
+   {
+    "eje": "eje-ley-seguridad-ciudadana-2019-11",
+    "posicion": "sustituir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1238",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Mejorar la actuación de los cuerpos policiales con garantías democráticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1239",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Aprobar un código ético básico para los cuerpos policiales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1240",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Protocolos de actuación policial con mayores garantías democráticas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1241",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Control administrativo, judicial y ciudadano de las actuaciones policiales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1242",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Modificar la ley de condecoraciones policiales y permitir su retirada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1243",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Crear una unidad policial no uniformada de prevención y mediación de conflictos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1244",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Nuevo modelo policial y pacto de Estado sobre la seguridad pública",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1245",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Descentralizar el modelo policial y redefinir cuerpos y funciones",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1246",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Políticas de seguridad coproducidas con la ciudadanía y más papel de policías locales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1247",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Diagnóstico: la extrema derecha y el fascismo como amenaza al proyecto europeo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1248",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Extender la protección europea a víctimas de delitos que inciten al odio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1249",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Investigar la organización y financiación de los grupos violentos de extrema derecha",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1250",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Crear un observatorio estatal de las nuevas formas de fascismo",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1251",
+  "subtema": "igu-trato",
+  "otros": [],
+  "titular": "Perseguir penalmente a las organizaciones que incurran en el artículo 515.5 del Código Penal",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1252",
+  "subtema": "igu-trato",
+  "otros": [
+   "ins-partidos"
+  ],
+  "titular": "Ilegalizar los grupos fascistas, nazis, xenófobos u homófobos que propugnen la violencia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1253",
+  "subtema": "cul-deporte",
+  "otros": [
+   "igu-trato"
+  ],
+  "titular": "Exigir que la comisión contra el racismo en el deporte cumpla su control",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1254",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Dotar de recursos a los servicios de emergencias y protección civil",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1255",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Divulgar la prevención contra incendios y la autoprotección",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1256",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Regular el voluntariado en emergencias y garantizar su carácter de servicio público",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1257",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Facilitar la integración de los bomberos en cuerpos autonómicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1258",
+  "subtema": "seg-policia",
+  "otros": [
+   "ins-administracion"
+  ],
+  "titular": "Revertir la privatización de los servicios de bomberos",
+  "ejes": [
+   {
+    "eje": "eje-gestion-servicios-publicos",
+    "posicion": "revertir"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1259",
+  "subtema": "seg-policia",
+  "otros": [
+   "ext-defensa"
+  ],
+  "titular": "Disolver la Unidad Militar de Emergencias",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la Unidad Militar de Emergencias? → disolverla"
+ },
+ {
+  "id": "ecp-1260",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Actualizar el reglamento de seguridad privada de 1994",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1261",
+  "subtema": "seg-policia",
+  "otros": [],
+  "titular": "Regular la uniformidad única en la seguridad privada",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1262",
+  "subtema": "seg-policia",
+  "otros": [
+   "emp-jornada"
+  ],
+  "titular": "Erradicar la explotación en la seguridad privada y reducir las horas mensuales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1263",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Una justicia despolitizada, accesible, de proximidad y de calidad",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1264",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Más recursos humanos, económicos y tecnológicos para la Administración de Justicia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1265",
+  "subtema": "jus-penal",
+  "otros": [
+   "imp-fraude"
+  ],
+  "titular": "Suprimir la prisión permanente revisable y endurecer delitos contra intereses colectivos",
+  "ejes": [
+   {
+    "eje": "eje-prision-permanente-2019-11",
+    "posicion": "derogar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1266",
+  "subtema": "jus-libertades",
+  "otros": [
+   "emp-reforma"
+  ],
+  "titular": "No criminalizar los piquetes ni la libre expresión sobre símbolos del Estado",
+  "ejes": [
+   {
+    "eje": "eje-ofensas-corona-simbolos",
+    "posicion": "despenalizar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1267",
+  "subtema": "igu-trato",
+  "otros": [
+   "jus-memoria",
+   "jus-penal"
+  ],
+  "titular": "Tipificar el enaltecimiento del franquismo y añadir la agravante de aporofobia",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1268",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Derogar los plazos de investigación de las causas penales (artículo 324)",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con los plazos máximos de la instrucción penal (artículo 324)? → derogarlos"
+ },
+ {
+  "id": "ecp-1269",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Explorar la justicia restaurativa y la mediación penal para reparar a víctimas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1270",
+  "subtema": "jus-libertades",
+  "otros": [],
+  "titular": "Aplicar en todas las comunidades el protocolo de la ONU contra la tortura",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1271",
+  "subtema": "jus-libertades",
+  "otros": [],
+  "titular": "Impedir la detención en régimen de incomunicación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1272",
+  "subtema": "jus-libertades",
+  "otros": [
+   "mig-emigracion"
+  ],
+  "titular": "Restablecer la jurisdicción universal y dar nacionalidad a descendientes de exiliados",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1273",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Crear juzgados de proximidad y usar la conciliación y la mediación",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1274",
+  "subtema": "jus-poder-judicial",
+  "otros": [
+   "jus-general"
+  ],
+  "titular": "Crear los Consejos Autonómicos de Justicia previstos en los Estatutos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1275",
+  "subtema": "cul-lenguas",
+  "otros": [],
+  "titular": "Derecho a elegir la lengua oficial en juzgados y tribunales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1276",
+  "subtema": "san-mental",
+  "otros": [],
+  "titular": "Regular el cannabis y despenalizar la producción y el consumo propios",
+  "ejes": [
+   {
+    "eje": "eje-cannabis-2019-11",
+    "posicion": "todos-usos"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1277",
+  "subtema": "jus-poder-judicial",
+  "otros": [],
+  "titular": "Despolitizar la justicia y revisar la elección de los órganos judiciales",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1278",
+  "subtema": "jus-poder-judicial",
+  "otros": [],
+  "titular": "Reformar el acceso a la judicatura y la fiscalía sin criterios memorísticos",
+  "ejes": [
+   {
+    "eje": "eje-acceso-judicatura",
+    "posicion": "cambiar"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1279",
+  "subtema": "jus-poder-judicial",
+  "otros": [],
+  "titular": "Designación parlamentaria del fiscal general del Estado",
+  "ejes": [
+   {
+    "eje": "eje-fiscal-general-2019-11",
+    "posicion": "parlamento"
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1280",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Informar sobre la justicia gratuita y asegurar sus recursos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1281",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Retribución justa para los profesionales del turno de oficio",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1282",
+  "subtema": "jus-general",
+  "otros": [],
+  "titular": "Derogar las tasas judiciales para las pequeñas y medianas empresas",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1283",
+  "subtema": "ext-defensa",
+  "otros": [],
+  "titular": "Eliminar los tribunales militares y juzgar a los militares en los ordinarios",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la justicia militar? → suprimirla y pasarla a los tribunales ordinarios"
+ },
+ {
+  "id": "ecp-1284",
+  "subtema": "jus-poder-judicial",
+  "otros": [],
+  "titular": "Suprimir la Audiencia Nacional",
+  "ejes": [],
+  "nota": "EJE NUEVO: ¿Qué hacer con la Audiencia Nacional? → suprimirla"
+ },
+ {
+  "id": "ecp-1285",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "La información, un derecho amenazado por la concentración y el uso gubernamental",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1286",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Asegurar la independencia de los medios respecto a poderes políticos y económicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1287",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Ley del derecho a la información con derechos y deberes de los medios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1288",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Reservar espectro radioeléctrico y regular las licencias de los medios comunitarios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1289",
+  "subtema": "cul-medios-publicos",
+  "otros": [],
+  "titular": "Garantizar por ley la financiación y la gobernanza de los medios públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1290",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Crear un Consejo Estatal de Servicios Audiovisuales independiente que conceda las licencias",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1291",
+  "subtema": "cul-medios",
+  "otros": [
+   "cul-medios-publicos"
+  ],
+  "titular": "Crear un consejo de la información independiente que fije criterios para medios públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1292",
+  "subtema": "cul-medios-publicos",
+  "otros": [
+   "cul-patrimonio"
+  ],
+  "titular": "Abrir a la ciudadanía los archivos audiovisuales de RTVE y Efe",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1293",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Adjudicar con transparencia las ayudas, licencias y publicidad institucional a los medios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1294",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Reducir las ayudas a medios privados mientras falten recursos para los públicos",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1295",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Limitar al 30 % la audiencia media de un mismo grupo audiovisual",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1296",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Obligar a los servicios audiovisuales a publicar su identidad y su accionariado",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1297",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Conceder las licencias audiovisuales por concurso público y transparente",
+  "ejes": [],
+  "nota": ""
+ },
+ {
+  "id": "ecp-1298",
+  "subtema": "cul-medios",
+  "otros": [],
+  "titular": "Impedir que se cambien las condiciones de una licencia audiovisual concedida",
+  "ejes": [],
+  "nota": ""
+ }
+]

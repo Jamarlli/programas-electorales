@@ -1,0 +1,45 @@
+general: «haver de» → «tener que» («no ha de» → «no debe», para que no se lea «no hace falta»); «cal» → «hay que / hace falta»; «recerca» e «investigació» → «investigación»; «donar suport» y «recolzar» → «dar apoyo / apoyar»; «ocupació» laboral → «empleo»; «desocupació» → «desempleo»; «currículum» → «currículo»; «postdoctoral» → «posdoctoral»; «estat» en minúscula o mayúscula según el original; «R+D+i» → «I+D+i»; porcentajes con espacio.
+general: «tràfic» y «tracta» (de persones, d'éssers humans, amb finalitat de prostitució forçada) → «trata» (ecp-0951 a 0957); «En Comú Podem», «C's» y los anglicismos (tenure-track, brain-drain, bullying, cyberbullying, crowdfunding) se dejan.
+ecp-0690: «la virulència de PP i C's al model d'immersió» → «hacia el modelo» (preposición corregida); «en coneixements i suficiència superior a les escoles…» se deja literal.
+ecp-0728: «ha de ser caràcter reglat» → «ser de carácter reglado» (falta la preposición en el original).
+ecp-0735: «resoldre'ls» → «resolverlos», literal (se refiere a los objetivos).
+ecp-0737: «CFGs» copiado (probablemente CFGS).
+ecp-0739, 0790, 0791, 0792, 0818, 0877: concordancias corregidas («formació professionals», «fer més transparent els processos», «aquelles activitat», «entre centre i àrees», «altres centre», «realitat plurilingües»).
+ecp-0741: «comprensivitat de l'ESO» → «comprensividad de la ESO», término pedagógico; «sense acreditar-ho» → «sin acreditarlo», literal.
+ecp-0764: «un retorn dels nivells de formació… de fa dècades» → «un retorno de los niveles», literal.
+ecp-0765: «Despenalitzar taxes superiors per a estudiants estrangers» → «Despenalizar tasas superiores», literal y oscuro (parece querer decir no penalizar con tasas más altas).
+ecp-0773, 0813: «objectius Europe 2020» se deja en inglés como en el original (en castellano, Europa 2020); ecp-0773: «7.200 M €» copiado.
+ecp-0777: «han provocat a retallades» → «han provocado recortes» (sobra «a»).
+ecp-0781: «Garantir un salari mínim…, un salari mínim» → repetición suprimida.
+ecp-0789: «la seva carrera en tasca aquell àmbit» → «su carrera en aquel ámbito» («tasca» suelta, sin sentido en la frase).
+ecp-0798, 0800: «investigador/es», «investigadors/ es troben» → «investigadores/as», «investigadores/as encuentran» (erratas).
+ecp-0807: «despesa 46» → «gasto 46», literal (es la política de gasto 46); «62.4%» → «62,4 %», formato castellano.
+ecp-0812: «el progrés… i el desenvolupament… perilli» → «peligren» (concordancia).
+ecp-0822: «ha de ser fonamentat amb recursos públics» → «tiene que ser fundamentado», literal (quizá quería decir «fomentat»).
+ecp-0835: frase con nexos perdidos («dotar de finançament esport de mediació, impuls esport a zones deprimides…») → añadidos solo artículos y preposiciones; «I+D+I» copiado.
+ecp-0838: «mensyteniment» → «menosprecio» (errata de «menysteniment»); «CCAA» copiado.
+ecp-0841: «en els aspectes formatiu, difusió, exhibició, educatiu» → «formativo, de difusión, de exhibición, educativo»; «d eles» → «de las».
+ecp-0845: «les mesures que l'aprovació de l'Estatut… incorpora i reconeix, entre altres mesures, el reconeixement…» → sintaxis mantenida.
+ecp-0847: «Institut Ramon Llull» e «Institut d'Estudis Catalans» en catalán; «Institut Cervantes» → «Instituto Cervantes».
+ecp-0848: «Execució biblioteca Provincial» → «Ejecución de la biblioteca Provincial» (falta el nexo); «Papers de Salamanca» → «Papeles de Salamanca».
+ecp-0853: «la comunitat/a cultural» → «la comunidad cultural» (errata).
+ecp-0857: «la coneguda llei Sinde-Wert» → «la conocida ley Sinde-Wert»; «tant del concepte com del finançament i els mecanismes» literal.
+ecp-0861: «en prenguin el protagonisme» → «tomen el protagonismo en ella» («en» = de la cultura).
+ecp-0874: «l'occità a l'Aran» → «el occitano en Arán», como en generales-2023-07 (junts/erc).
+ecp-0878: «En base a» → «Con base en».
+ecp-0879: «els òrgans i les institucions que comparteixen les quatre llengües» mantiene la ambigüedad; siglas copiadas (CA, CGPJ, TS, TC).
+ecp-0880: «Adequació la legislació sectorial» → «Adecuación de la legislación sectorial» (falta el nexo).
+ecp-0886: «Carta Europea de les Llengües Regionals i Minoritàries» → «Regionales y Minoritarias», como el original (el título oficial dice «o Minoritarias»).
+ecp-0888: «garanteixi la de justícia de gènere» → «garantice la justicia de género» (errata).
+ecp-0892: «recollir rels indicadors» → «recoger los indicadores» (errata).
+ecp-0893, 0894: «tingui a clàusula de gènere», «tenir pla igualtat» → «tengan cláusula de género», «tener plan de igualdad».
+ecp-0900: «generització» → «generización», neologismo del original; «que poden repercutir» en plural, como el original.
+ecp-0905: «mpulsar» → «Impulsar» (errata).
+ecp-0910: «per vestir la Llei…, plenament efectiva, en normes laborals» → «para vestir la Ley…», literal y oscuro.
+ecp-0917: «garanties legislatives pels drets sexuals i reproductius de incloure-hi l'educació afectiva» → «por los derechos… e incluir la educación afectiva» (nexo defectuoso en el original); «cissexistes» → «cisexistas».
+ecp-0920: «obligant a empreses a vetllar per seva salut» → «por su salud» (falta el artículo).
+ecp-0929: «L'augment de noves infeccions fan necessari» → «hace necesario» (concordancia); «Sida/SIDA» con la caja del original.
+ecp-0938: «atenció i acompanyament social i terapèutica» → «social y terapéutico» (concordancia).
+ecp-0954: el título de la Ley Orgánica 19/1994 ya está en castellano en el original.
+ecp-0955: «les persones que pateixen» → «las personas que sufren», sin complemento, como el original.
+ecp-0957: «programes de testimoniatge protegit» → «programas de testimonio protegido», literal.

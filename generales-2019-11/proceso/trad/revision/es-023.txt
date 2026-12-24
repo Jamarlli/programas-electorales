@@ -1,0 +1,24 @@
+# cup-0018: «Erradiquem» puede ser presente o exhortativo; aquí abre una serie sin exclamación («Defensem», «Destaquem»), y en el resto de la CUP esas formas van en presente («Recuperamos los derechos», título «Combatimos el régimen») y solo las consignas en exhortativo
+@@@ cup-0018
+@t
+Erradicamos el racismo institucional que, basado en la mentalidad colonial, ejerce de facto una restricción de derechos según el color de la piel, la procedencia y/o la situación administrativa. Defendemos los derechos sociales, políticos, laborales y económicos de la población racializada y/o migrada a través de medidas que posibiliten políticas de reparación de las consecuencias del colonialismo ejercido durante siglos por el Imperio-Estado español.
+
+Destacamos el papel del empoderamiento digital, como concreción de los derechos y libertades fundamentales, y como un pilar fundamental de movilización y organización ciudadana, libertad de expresión, privacidad, así como su importancia como herramienta antirrepresiva. Es necesario el reconocimiento de internet como un servicio básico de acceso universal. Así como la defensa del software libre y las alternativas a los sistemas propietarios.
+# cup-0023: calco: «la Mediterrània» es el nombre corriente en catalán del Mediterráneo, que en castellano es masculino
+@@@ cup-0023
+@t
+- **d. Por una Europa y un Mediterráneo de los pueblos y las trabajadoras, no a la OTAN, la Unión Europea y el FMI**, defendemos la disolución de todas estas estructuras internacionales, contrarias a la soberanía popular, que imponen las políticas económicas a favor de los intereses de las multinacionales y de algunos estados, y que promueven la guerra en todo el mundo. Por la paz, la solidaridad y la igualdad entre pueblos, y por su autodeterminación.
+# bng-0004: «exige… más consciente, convicción y firmeza» no se entiende; es una errata por «consciencia» en una serie de tres nombres y el sentido está claro (regla 11)
+@@@ bng-0004
+@t
+Estas tendencias autoritarias y españolistas se están viendo agudizadas en este proceso electoral en relación con la respuesta del Estado a la firmeza democrática del pueblo de Cataluña en defensa de sus derechos nacionales y frente a la represión y al recorte de libertades que tiene su culmen en la aplicación del artículo 155 -con la anunciada amenaza de aplicarlo de nuevo- y la sentencia a los presos políticos catalanes. Frente a estos retrocesos en derechos y libertades, la presencia del BNG en Madrid servirá también para defender la democracia y los derechos individuales y colectivos como pueblo, empezando por el derecho de autodeterminación.
+
+En todo caso, la dinámica política que estamos viviendo viene a confirmar los análisis que lleva haciendo el BNG de que el Estado español no es reformable, por lo menos en sentido democratizador y de reconocimiento de las naciones, pues la tendencia es justamente la contraria. Esto conforma un escenario complejo, de creciente crispación y ataque a las naciones, a las lenguas y culturas nacionales y al nacionalismo como expresión política. Por tanto, también exige del pueblo gallego más conciencia, convicción y firmeza en la defensa de los derechos nacionales y democráticos, irrenunciables para conseguir avanzar en libertad y bienestar.
+# bng-0152: literalmente decía acabar con la restitución de un sistema universal; error de construcción del original con el sentido claro: la restitución es un fin de la medida (regla 11)
+@@@ bng-0152
+@t
+- Derogar el Real Decreto Ley 16/2012 de 20 de abril, para garantizar la sostenibilidad del Sistema de Salud y mejorar la calidad de sus prestaciones, para acabar de forma real con la exclusión sanitaria y para la restitución de un sistema sanitario verdaderamente universal.
+# bng-0184: el original dice «proporción», no «provisión»; puede querer decir «proporcionar» o que se cubra una parte de la renta: se deja literal (regla 11)
+@@@ bng-0184
+@t
+- Impulsar políticas de apoyo para la conciliación personal y de cuidados entre las que se contemple la compensación económica de las reducciones de jornada y la proporción de una renta para los períodos de excedencia por cuidado de criaturas y dependientes.

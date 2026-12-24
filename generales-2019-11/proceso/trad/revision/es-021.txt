@@ -1,0 +1,16 @@
+# compromis-0534: faltaba la coma de «definits, per criteris…», que hace causal el complemento (se definen a causa de esos criterios y del hecho de que la movilidad vertebra)
+@@@ compromis-0534
+@t
+Hasta ahora, hemos funcionado con planes de urbanismo jerarquizados, impuestos desde arriba y que han demostrado su incapacidad para resolver los problemas y necesidades de la ciudadanía. La movilidad y el transporte sostenible tienen que ser definidos, por criterios energéticos, medioambientales y por el hecho de que la movilidad vertebra el desarrollo de las ciudades y las interrelaciones entre los ciudadanos. La totalidad de la movilidad tiene que estar regida por planes de Movilidad y Transporte Sostenible.
+# compromis-0585: «facen» es subjuntivo (el indicativo es «fan»): «que hagan», no «que hacen»
+@@@ compromis-0585
+@t
+7. Promocionar la demanda de innovaciones por parte de las empresas sobre el sistema de investigación y desarrollo público, subvencionando a las empresas que hagan demandas concretas y bien definidas.
+# compromis-0608: «pròxim» va en masculino, con «sistema energètic», no con «aportació»: «próximo», no «próxima»
+@@@ compromis-0608
+@t
+27. Programa específico para la rehabilitación energética de los barrios y hogares más vulnerables a partir del Plan de Rehabilitación de Viviendas 2018-2021. Nuestra propuesta es la de alcanzar en 2040 el 100 % de la generación de electricidad con fuentes renovables de energía y para 2050 una aportación al sistema energético próximo al 100 % renovable, superando lo que establece actualmente la hoja de ruta de la UE. Para ello hay que implicar a todas las administraciones: europea, estatal, autonómica y local mediante objetivos temporalizados, objetivables, medibles y revisables al menos cada 5 años.
+# compromis-0744: «assolir-ne» es partitivo: «conseguir una» (una prestación), no «conseguirla»; además «conseguirla, como hay» no concuerda
+@@@ compromis-0744
+@t
+71. Una de las mejores políticas públicas para romper con la transmisión generacional del empobrecimiento es una prestación por hijo o hija a cargo. Tenemos que trabajar para conseguir una, como hay en la mayor parte de los países de la Unión Europea, pero al menos para 2020 tenemos que implementar una prestación de 120 euros mensuales por hijo o hija. Además, en el caso de familias monoparentales, incrementarla hasta los 180 euros y de hijos o hijas con una diversidad funcional superior al 60 % de 250 euros mensuales.

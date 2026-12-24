@@ -1,0 +1,19 @@
+# encomun-0710: «suborno» es aquí el tipo penal: el Código Penal en gallego (BOE) llama «suborno» al «cohecho», y el texto paralelo de Unidas Podemos dice «cohecho»; «obtivesen» con valor de tiempo compuesto, como en 0681 y 0682
+@@@ encomun-0710
+@t
+681. **Reforma del Código penal y la aprobación de una ley integral anticorrupción** para introducir el delito de enriquecimiento ilícito para cargos políticos que, sin intervenir directamente en los delitos de corrupción, sí hayan obtenido un beneficio de los mismos, así como un tipo agravado de prevaricación administrativa en las contrataciones públicas, cohecho, tráfico de influencias y fraudes a la Administración cuando se cometan a través de partidos políticos.
+
+# encomun-0715: «suborno impropio» es el término gallego del delito de «cohecho impropio», y la definición que da el propio texto es la suya; «cohecho, soborno» se mantiene porque el original los enumera por separado
+@@@ encomun-0715
+@t
+686. **Ampliación de los tipos penales y endurecimiento de las penas establecidas en el Código penal para los corruptos y para los corruptores** públicos y privados, especialmente para los delitos en materia urbanística y de ordenación del territorio, malversación o apropiación indebida de caudales públicos, prevaricación con fines de lucro, cohecho, soborno, tráfico de influencias, uso de información privilegiada, alteración de precios en concursos y subastas públicas, enriquecimiento injustificado con recursos públicos o privados, omisión del deber de perseguir delitos, blanqueo de capitales y cohecho impropio, es decir, aquel en el que no se pueda probar contraprestación a los obsequios recibidos por un cargo público.
+
+# encomun-0717: «suborno impropio» → «cohecho impropio», el nombre del delito en castellano, como en 0715
+@@@ encomun-0717
+@t
+688. **Inclusión en el Código penal del delito de cohecho impropio.**
+
+# encomun-0870: «salvo no caso de que tributasen» tiene valor de tiempo compuesto (que ya hayan tributado en el otro país), como en 0681 y 0682
+@@@ encomun-0870
+@t
+836. **Evitar el uso de paraísos fiscales para la elusión fiscal en el Impuesto de Sociedades.** Muchas grandes corporaciones evitan pagar el Impuesto de sociedades en España alegando la llamada doble tributación, es decir, que ya pagan impuestos por esos beneficios en otro país. Sin embargo, algunos de esos países son paraísos fiscales o al menos países con una tributación por sociedades mucho más baja que la nuestra. Por eso se reforzarán las inspecciones, y se aplicará la fiscalidad salvo en el caso de que hayan tributado al menos un 15 % efectivo en otro país. Esto eliminará la posibilidad de utilizar sociedades como pantallas para la elusión fiscal, para disminuir la tributación de rentas obtenidas en el extranjero o para canalizar rentas particulares.

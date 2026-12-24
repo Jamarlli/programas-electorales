@@ -1,0 +1,808 @@
+@@@ encomun-0215
+@t
+198. **Garantizar los derechos sexuales y reproductivos.** Acceso a la reproducción asistida y apoyos específicos a las mujeres en el momento en que decidan, si lo deciden, ser madres.
+@@@ encomun-0216
+@t
+199. **Acceso a los últimos métodos anticonceptivos, a la anticoncepción de urgencia y a la interrupción voluntaria del embarazo de todas las mujeres,** incluidas las jóvenes, en el Sistema Nacional de Salud.
+@q
+Acceso a los últimos métodos anticonceptivos, a la anticoncepción de urgencia y a la interrupción voluntaria del embarazo de todas las mujeres, incluidas las jóvenes, en el Sistema Nacional de Salud.
+@@@ encomun-0217
+@t
+200. **Realización de un estudio para la posible implantación de la píldora anticonceptiva masculina** en el seno del SNS.
+@@@ encomun-0218
+@t
+201. **Potenciar las Unidades de Planificación Familiar,** por medio de una mayor dotación de recursos y mejoras en materia de cobertura y accesibilidad.
+@@@ encomun-0219
+@t
+202. **Libertad sexual.** Aprobación de una Ley para la Protección de la Libertad Sexual de todas las Personas y la Erradicación de las Violencias Sexuales, que garantizará que las mujeres tengan el mismo derecho que los hombres a ocupar el espacio público y privado sin sentir miedo a ser violadas y asegurar que todas puedan ejercer su sexualidad con libertad. Esto significa colocar el consentimiento en el centro del debate político alrededor de las relaciones sexuales. Pasar del “No es No” al solo “Sí es Sí” y que esta sea la pauta para seguir en cualquier relación.
+@@@ encomun-0220
+@t
+203. **Incremento del presupuesto dedicado a políticas de igualdad.** De manera paralela a la adecuación del marco normativo, se requiere una mayor dotación de recursos que permitan la efectividad de las políticas implantadas para lograr un avance real en la igualdad de oportunidades.
+@@@ encomun-0221
+@t
+204. **Apoyo y promoción de las asociaciones de mujeres,** tanto a su creación como a su funcionamiento y consolidación, e incremento de las ayudas a entidades sin ánimo de lucro para el fomento de la igualdad.
+@@@ encomun-0222
+@t
+205. **Consolidación y ampliación de los servicios de igualdad de entes locales y comunidades autónomas** a través de un plan de apoyo específico por parte del Estado.
+@@@ encomun-0223
+@t
+206. **Desarrollo de planes de estudio en materia de Igualdad de Oportunidades entre mujeres y hombres por las universidades públicas,** y aumento de las ayudas a proyectos de investigación sobre temas de mujer I+D+i.
+@@@ encomun-0224
+@t
+207. **Incentivar planes de igualdad para pequeñas empresas y microempresas,** ampliando con ello los efectos positivos de la aplicación de estos planes que ya se promueven entre las empresas medianas y grandes, a través del apoyo técnico y económico directo por parte de los servicios públicos.
+@@@ encomun-0225
+@t
+208. **Estudio para la conciliación.** Realización de un estudio, a nivel estatal y con detalle sobre las especificidades territoriales, para la evaluación económica de los usos de los tiempos, jornadas y reparto del trabajo, con análisis de alternativas para la conciliación en los diferentes sectores de actividad. A partir de los resultados de esta investigación se realizará, en una segunda fase, el diseño de un Plan estatal de promoción de la conciliación, con objeto de aplicarlo de manera progresiva en diferentes sectores de actividad y ámbitos territoriales.
+@@@ encomun-0226
+@t
+209. **La contratación pública como herramienta de fomento de la igualdad.** Inclusión, entre los criterios de adjudicación de ofertas de licitaciones del sector público, de elementos relacionados con el fomento de la igualdad de oportunidades entre mujeres y hombres, así como establecimiento de mecanismos de control de cumplimiento de los mismos en la ejecución del contrato.
+@@@ encomun-0227
+@t
+210. **Derechos LGTBI.** Aprobación de una Ley contra la discriminación por motivos de identidad de género y orientación sexual de las personas lesbianas, gais, trans, bisexuales e intersexuales en la que se tendrán en cuenta también las dificultades específicas de las personas que forman parte de un colectivo tan amplio.
+@@@ encomun-0228
+@t
+211. **Aprobación de una Ley Integral sobre la Protección Jurídica de las Personas Trans y el Derecho a la Libre Determinación de la Identidad y Expresión de Género,** que incluirá la garantía de acceso voluntario a un acompañamiento sanitario profesional bajo criterios no patologizantes, inclusión de su atención en el Sistema Nacional de Salud o la implantación de planes de empleo, entre otras medidas.
+@q
+Aprobación de una Ley Integral sobre la Protección Jurídica de las Personas Trans y el Derecho a la Libre Determinación de la Identidad y Expresión de Género
+@@@ encomun-0229
+@t
+212. **Reconocimiento de la diversidad familiar.** Protección real de las distintas realidades familiares elegidas con libertad, con medidas de apoyo a la adopción de las familias LGTBI, reconocimiento de la filiación de las parejas de mujeres lesbianas y protección jurídica de las nuevas formas de convivencia estables sin ser pareja.
+@@@ encomun-0230
+@t
+213. **Plan estatal de lucha contra las violencias machistas con una dotación anual de 600 millones de euros.** Por medio de este plan se trata de garantizar la ejecución inmediata del Pacto de Estado contra la Violencia de Género, a la vez que se avanza en el desarrollo de otras medidas complementarias de prevención y protección.
+@q
+Por medio de este plan se trata de garantizar la ejecución inmediata del Pacto de Estado contra la Violencia de Género, a la vez que se avanza en el desarrollo de otras medidas complementarias de prevención y protección.
+@@@ encomun-0231
+@t
+214. **Implantación de protocolos de Asistencia Social Integral para todas las mujeres víctimas de violencias machistas.**
+@@@ encomun-0232
+@t
+215. **Garantizar que las mujeres con diversidad funcional puedan acceder en igualdad de condiciones a todos los recursos** de información, apoyo y atención para víctimas de violencias machistas.
+@@@ encomun-0233
+@t
+216. **Supresión de las prácticas de esterilización y abortos forzosos a mujeres por motivos de diversidad funcional.**
+@@@ encomun-0234
+@t
+217. **Impedir la retirada de la custodia de los hijos por motivos de diversidad funcional.**
+@@@ encomun-0235
+@t
+218. **Garantizar la aplicación de las medidas de protección y asistencia a las mujeres transexuales o transgénero** que sean víctimas de violencias machistas de la LO 1/2004.
+@q
+Garantizar la aplicación de las medidas de protección y asistencia a las mujeres transexuales o transgénero que sean víctimas de violencias machistas de la LO 1/2004.
+@@@ encomun-0236
+@t
+219. **Alcanzar el 100 % de las pensiones de orfandad a hijos e hijas de mujeres asesinadas por violencias machistas.**
+@@@ encomun-0237
+@t
+220. **Establecimiento de un aborto seguro y libre para todas las mujeres.**
+@@@ encomun-0238
+@t
+221. **Consideración y tratamiento de los Matrimonios Forzados como forma de Violencias Machistas.**
+@@@ encomun-0239
+@t
+222. **Revisión del Real Decreto-Ley 16/2012 Sanitario que restringe derechos de las personas inmigrantes** en situación irregular de acceso al Sistema Nacional de Salud.
+@q
+Revisión del Real Decreto-Ley 16/2012 Sanitario que restringe derechos de las personas inmigrantes en situación irregular de acceso al Sistema Nacional de Salud.
+@@@ encomun-0240
+@t
+223. **Actualización de la definición de violencias machistas** para que recoja todas las formas de violencia contra las mujeres conforme a lo que exige el Convenio de Estambul.
+@q
+Actualización de la definición de violencias machistas para que recoja todas las formas de violencia contra las mujeres conforme a lo que exige el Convenio de Estambul.
+@@@ encomun-0241
+@t
+224. **Diseño de medidas para que estas protecciones puedan extenderse a las mujeres que enfrentan discriminación interseccional.**
+@@@ encomun-0242
+@t
+225. **Mejorar la implantación del artículo 19 punto 5 de la Ley 1/2004** a través de la creación de un Protocolo de supervisión multidisciplinar con perspectiva de género para Servicios Sociales.
+@q
+Mejorar la implantación del artículo 19 punto 5 de la Ley 1/2004 a través de la creación de un Protocolo de supervisión multidisciplinar con perspectiva de género para Servicios Sociales.
+@@@ encomun-0243
+@t
+226. **Mejorar la coordinación de los diferentes sistemas y servicios de salud** y en el Proyecto de interoperabilidad de historias clínicas del Ministerio de Sanidad para los casos de violencias machistas.
+@@@ encomun-0244
+@t
+227. **Dotación presupuestaria para la formación del personal sanitario** en lo tocante a detectar situación de riesgo de mutilación genital femenina en menores.
+@@@ encomun-0245
+@t
+228. **Creación de un centro de formación educativa para la prevención de las violencias machistas** dentro de la Secretaría de Estado de Educación, Formación Profesional y Universidades.
+@@@ encomun-0246
+@t
+229. **Inclusión de estudios de género en los planes de estudio de las carreras de Medicina** y en todos los planes de las especialidades del MIR.
+@@@ encomun-0247
+@t
+230. **Instauración de medidas legislativas y de otros tipos necesarias para la erradicación del Acoso Sexual y por razón de género.**
+@@@ encomun-0248
+@t
+231. **Medidas para la promoción de la igualdad entre los sexos y la erradicación de las violencias machistas en la Administración Local.**
+@@@ encomun-0249
+@t
+232. **Dotación de personal a los servicios contra las violencias machistas.** Excluir los servicios sociales municipales y autonómicos que atiendan situaciones de prevención, intervención o seguimiento en supuestos de violencias machistas, de la aplicación de las limitaciones de la tasa de reposición de efectivos regulada en las leyes de presupuesto anuales.
+@q
+Excluir los servicios sociales municipales y autonómicos que atiendan situaciones de prevención, intervención o seguimiento en supuestos de violencias machistas, de la aplicación de las limitaciones de la tasa de reposición de efectivos
+@@@ encomun-0250
+@t
+233. **Plan de formación, refuerzo y consolidación de juzgados** en materia de dispositivos para el tratamiento de casos de violencias machistas.
+@@@ encomun-0251
+@t
+234. **Paralizar la deslocalización de Juzgados de Violencia contra la Mujer.**
+@@@ encomun-0252
+@t
+235. **Financiación a Juzgados de Violencia contra la Mujer y Juzgados de Instrucción que lleven estos casos para la contratación de asistencia** de unidades de valoración (trabajadoras sociales, psicólogas y médicas), y de unidades de acompañamiento (psicólogas y trabajadoras sociales).
+@@@ encomun-0253
+@t
+236. **Formación en atención y protección a las víctimas de violencias machistas para funcionarios** de la Policía Nacional, específicamente para miembros de la Unidad de Atención a la Familia y la Mujer (UFAM), y para funcionarios de la Guardia Civil, específicamente para miembros de los Equipos Mujer-Menor (EMUME).
+@@@ encomun-0254
+@t
+237. **Mejora y ampliación del Sistema de Seguimiento Integral** en los casos de Violencia de Género (Sistema VioGén) que incremente la seguridad de las mujeres.
+@@@ encomun-0255
+@t
+238. **Implantación de medidas que garanticen que la carga de la vigilancia y el control recaigan sobre los agresores**.
+@@@ encomun-0256
+@t
+239. **Creación de un Observatorio sobre las Violencias Machistas independiente.**
+@@@ encomun-0257
+@t
+240. **Creación de mecanismos de control del sexismo en los medios de comunicación y la publicidad** según el artículo 26.1 de la Ley 3/2007.
+@@@ encomun-0258
+@t
+241. **Implantación de protocolos contra el acoso sexual** por razones de género en las empresas, Administración Pública y universidades.
+@@@ encomun-0259
+@t
+242. **Realizar los cambios pertinentes en materia legislativa** para dar cumplimiento al Convenio de Estambul, las Directivas Europeas 2011/93/EU sobre delitos sexuales contra menores y las Directivas Europeas 2012/29/EU sobre normas mínimas de derechos a todas las víctimas de delitos.
+@@@ encomun-0260
+@t
+243. **Inclusión de un enfoque integral de derechos humanos en el Plan Integral de Lucha contra la Trata de Mujeres y Niñas** con Fines de Explotación Sexual 2015-2018.
+@@@ encomun-0261
+@t
+244. **Asumir, ratificar y poner en marcha las medidas recomendadas por la ONU en misión a España,** así como ampliar las disposiciones de la ley 1/2004 en materia de prevención, enjuiciamiento, sanción y protección para incluir todas las formas de violencia contra la mujer.
+@q
+ampliar las disposiciones de la ley 1/2004 en materia de prevención, enjuiciamiento, sanción y protección para incluir todas las formas de violencia contra la mujer.
+@@@ encomun-0262
+@t
+245. **Ayudas a la autonomía.** A través de un Plan integral de compensación, reparación y recuperación hacia la autonomía para mujeres víctimas de violencias machistas, que incluirá una prestación de garantía de vida para mujeres víctimas de violencias machistas, destinada a evitar que la falta de autonomía económica sea un factor que perjudique la salida de una relación de violencias machistas de cualquier tipo. La prestación supondría un mínimo equivalente al SMI (900 euros) durante 6 meses prorrogables, que se incrementaría dependiendo de las cargas familiares.
+@@@ encomun-0263
+@t
+246. **Plan de empleo específico** para mujeres mayores de cuarenta y cinco años y para mujeres que se encuentran en riesgo de exclusión social.
+@@@ encomun-0264
+@t
+247. **Garantía habitacional.** Se establecerán medidas y recursos para garantizar una alternativa habitacional inmediata para las víctimas de las violencias machistas y los niños, niñas y adolescentes a su cargo. Asimismo se pondrá en marcha un Fondo estatal de apoyo a equipamientos e infraestructuras para la atención a víctimas de violencias machistas (viviendas, centros de atención y centros de acogida).
+@@@ encomun-0265
+@t
+248. **Competencias a los ayuntamientos para la atención a víctimas de violencias machistas.** Establecimiento de un marco competencial claro, por medio de las reformas legislativas necesarias para incluir como competencia propia de los Ayuntamientos la promoción de la igualdad entre mujeres y hombres y la prevención y atención integral frente a las violencias machistas, así como para que puedan contar con profesionales especializadas para atender esos servicios.
+@@@ encomun-0266
+@t
+249. **Financiación a los ayuntamientos para la atención a víctimas de violencias machistas.** Establecimiento de una financiación suficiente y una estructura profesional estable que sostenga los programas y servicios de prevención, detección y atención integral necesarios. Para ello es preciso realizar, durante los cinco próximos ejercicios, la transferencia directa y finalista a los Ayuntamientos de los 20 millones de euros anuales previstos en el Pacto de Estado contra la Violencia de Género para la adecuada prestación de servicios de detección y atención integral.
+@q
+es preciso realizar, durante los cinco próximos ejercicios, la transferencia directa y finalista a los Ayuntamientos de los 20 millones de euros anuales previstos en el Pacto de Estado contra la Violencia de Género
+@@@ encomun-0267
+@t
+250. **Juzgados de Violencia sobre la Mujer.** Conversión de los Juzgados de Violencia sobre la Mujer en exclusivos en Santiago de Compostela, Ferrol, Lugo, Ourense y Pontevedra, como paso previo a la comarcalización de los Juzgados de Violencia, a fin de dar una respuesta eficiente y especializada a esta problemática. Esta medida deberá ir acompañada de la debida dotación de medios materiales y personales, así como de los equipos técnicos necesarios para garantizar el correcto y ágil funcionamiento de dichos Juzgados.
+@@@ encomun-0268
+@t
+251. **Blindar en la Constitución el derecho a la vivienda.** Se acompañará de un desarrollo normativo y reglamentario que haga efectivo este precepto constitucional conforme al derecho internacional.
+@@@ encomun-0269
+@t
+252. **Pacto de Estado por un nuevo modelo inmobiliario.** Con objeto de emprender una reforma profunda del modelo inmobiliario que acabe con la especulación y vele por el cumplimiento del derecho a una vivienda digna de todas las personas, avanzando desde el concepto de vivienda como inversión al de vivienda como bien de uso, desde la construcción hacia la rehabilitación, reutilización y ocupación del patrimonio construido, desde la vivienda libre a la vivienda social.
+@@@ encomun-0270
+@t
+253. **Mesa de concertación sectorial y territorial.** Este Pacto de Estado se desarrollará de manera paralela y en coordinación con una Mesa de concertación con representación del Gobierno central, comunidades autónomas, municipios, asociaciones de vivienda pública, sector terciario, inquilinos, y el resto de agentes implicados.
+@@@ encomun-0271
+@t
+254. **Ciudades sostenibles.** Llevaremos a cabo una política activa que transforme los ecosistemas urbanos en lugares más sostenibles y habitables para la ciudadanía. Abandonaremos el modelo productivo especulativo basado en la construcción desmesurada de viviendas y apostaremos por un modelo sostenible orientado a la rehabilitación y la eficiencia energética de los edificios existentes. Una medida que, por otra parte, generará empleo y de mayor calidad.
+@@@ encomun-0272
+@t
+255. **Cohesión urbana.** Promoveremos el uso de los instrumentos que la legislación urbanística pone en manos de las administraciones públicas para satisfacer la demanda de vivienda asequible, equipamientos y espacios libres, y prevendremos la especulación para incrementar el patrimonio público de suelo.
+@@@ encomun-0273
+@t
+256. **Accesibilidad y equidad.** Promoveremos la accesibilidad universal y la eliminación de las barreras arquitectónicas y urbanísticas. Asimismo, adoptaremos una perspectiva de género, de las necesidades de la población infantil y las personas mayores en el diseño urbano.
+@@@ encomun-0274
+@t
+257. **Ciudades inteligentes.** Aprovecharemos las oportunidades que nos brindan las nuevas tecnologías para gestionar de forma eficiente los ecosistemas urbanos y apostaremos por el desarrollo de ciudades y comunidades inteligentes.
+@@@ encomun-0275
+@t
+258. **Participación y transparencia.** Garantizaremos la transparencia y la participación de los procedimientos en la elaboración de planeamientos y convenios urbanísticos, con el fin de fomentar el acceso de la ciudadanía a toda la información, incluidos los informes técnicos y jurídicos.
+@@@ encomun-0276
+@t
+259. **Seguridad y protección ambiental.** Evitaremos la urbanización de las áreas con valor medioambiental, especialmente el litoral, y de las zonas de riesgos naturales, como las inundables.
+@q
+Evitaremos la urbanización de las áreas con valor medioambiental, especialmente el litoral, y de las zonas de riesgos naturales, como las inundables.
+@@@ encomun-0277
+@t
+260. **Constitución de un Parque Público de Vivienda Social en Alquiler.** Con base en el stock que acaparan la SAREB y otras instituciones públicas. En el caso de Galicia, la SAREB acapara alrededor de 2.000 viviendas, que suponen una base importante sobre la que constituir este parque público. El objetivo último de esta política sería el de garantizar el acceso a una vivienda digna a precios asequibles a todas las familias que lo necesiten.
+@@@ encomun-0278
+@t
+261. **Estableciendo un mecanismo de cesión** obligatoria de las viviendas vacías de las grandes sociedades y entidades propietarias de vivienda, junto a otros mecanismos de sanción, para impedir el acaparamiento y especulación con viviendas vacías.
+@q
+Estableciendo un mecanismo de cesión obligatoria de las viviendas vacías de las grandes sociedades y entidades propietarias de vivienda
+@@@ encomun-0279
+@t
+262. **Aumento de la inversión pública en vivienda** hasta equipararla a la media europea, para llegar a una cifra de 50.000 nuevas viviendas sociales en alquiler al año.
+@@@ encomun-0280
+@t
+263. **Promoción de nuevos operadores no especulativos en el mercado inmobiliario** que desarrollen proyectos de vivienda social y vivienda pública.
+@@@ encomun-0281
+@t
+264. **Impulso de nuevas figuras de cesión de uso de vivienda a la Administración,** obteniendo a cambio una garantía suficiente de cobro y conservación de la vivienda.
+@@@ encomun-0282
+@t
+265. **Desarrollo regulatorio de formas alternativas de tenencia de vivienda,** como la cesión de uso, el usufructo o las cooperativas de alquiler.
+@@@ encomun-0283
+@t
+266. **Cesión de vivienda pública a las administraciones autonómicas y locales** para programas de urgencia de garantía habitacional a víctimas de violencias machistas y otros colectivos en situación de vulnerabilidad.
+@@@ encomun-0284
+@t
+267. **Garantizar el derecho a la vivienda adecuada de personas con bajos ingresos.** Establecimiento de prioridad en el acceso a la vivienda social de gente joven y colectivos en situación o riesgo de exclusión social, de conformidad con la Observación general Nº 4 del Comité de Derechos Económicos, Sociales y Culturales de las Naciones Unidas, a través de un plan estatal que establezca los recursos, las medidas, los plazos y los criterios de evaluación, que permitirán de forma razonable y verificable garantizar el derecho a la vivienda de esas personas, en coordinación con las comunidades autónomas y hasta el máximo de los recursos disponibles.
+@@@ encomun-0285
+@t
+268. **Precios de alquiler justos y razonables.** Reformar la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, para establecer mecanismos de control del precio de alquiler, justo y razonable, con igualdad de oportunidades que generen un mercado con precios estables y asequibles. Estos mecanismos partirán de la creación de índices de precios de referencia adaptados a las realidades locales, para lo que se habilitará a los ayuntamientos para que puedan regular los precios en barrios y zonas con precios especialmente tensionados.
+@q
+Reformar la Ley 29/1994, de 24 de noviembre, de arrendamientos urbanos, para establecer mecanismos de control del precio de alquiler, justo y razonable
+@@@ encomun-0286
+@t
+269. **Establecimiento de medidas que garanticen la estabilidad del precio de alquiler** mientras dure el contrato, que sí se podrá actualizar con el IPC.
+@q
+Establecimiento de medidas que garanticen la estabilidad del precio de alquiler mientras dure el contrato, que sí se podrá actualizar con el IPC.
+@@@ encomun-0287
+@t
+270. **Creación de un modelo de contrato de alquiler indefinido que dé seguridad a las dos partes,** con causas justificadas para su rescisión.
+@q
+Creación de un modelo de contrato de alquiler indefinido que dé seguridad a las dos partes, con causas justificadas para su rescisión
+@@@ encomun-0288
+@t
+271. **Ayudas al alquiler.** Impulsar un Plan Estatal de Vivienda con programas permanentes de ayuda al alquiler, con el objetivo de evitar el lanzamiento para las personas que se encuentren en situación de exclusión residencial. Integrará ayudas directas destinadas al pago de la renta del alquiler que faciliten el acceso a la vivienda o la permanencia en la misma a familias con ingresos no superiores a 3 veces el IPREM que cubran, como mínimo, el 40 % del alquiler.
+@@@ encomun-0289
+@t
+272. **Incremento de las transferencias a la Comunidad Autónoma de Galicia en materia de ayudas** para la promoción y rehabilitación de viviendas de protección pública para alquiler social, y de las ayudas al alquiler de vivienda, con prioridad para colectivos en situaciones de vulnerabilidad.
+@@@ encomun-0290
+@t
+273. **Recuperación de la subsidiación de préstamos convenidos VPO.**
+@@@ encomun-0291
+@t
+274. **Prohibición de los desahucios.** Prohibir, a través de la Ley de Crédito Inmobiliario, que se realicen desahucios sin alternativa habitacional, estableciendo además una moratoria de lanzamientos que afecten a personas sin recursos hasta que no exista una regulación y recursos que les garanticen una alternativa habitacional. Implantación de protocolos de coordinación entre las distintas administraciones y el CGPJ para hacer efectiva esta garantía.
+@q
+Prohibir, a través de la Ley de Crédito Inmobiliario, que se realicen desahucios sin alternativa habitacional
+@@@ encomun-0292
+@t
+275. **Protección de deudores y dación en pago.** Protección de los deudores/as hipotecarios sin recursos suficientes, limitando su deuda al valor del bien hipotecado y reconociendo derechos de reestructuración y quita de la deuda. Establecimiento de la posibilidad (voluntaria para el prestamista y obligatoria para el prestatario) de pactar la dación en pago, liberando al consumidor/a de la deuda con la entrega del bien. Derecho a la dación en pago con carácter retroactivo.
+@q
+Derecho a la dación en pago con carácter retroactivo
+@@@ encomun-0293
+@t
+276. **Observatorio Gallego del Derecho a la Vivienda (ODV).** Crearemos el “Observatorio del Derecho a la Vivienda” (ODV), con delegación en cada comunidad autónoma, con el objetivo de investigar y analizar la situación de la vivienda en cada territorio. Las funciones del ODV incluirán la elaboración de censos periódicos de viviendas vacías, la realización de un seguimiento de las políticas públicas y la elaboración de informes. Las capacidades del ODV no solo serán consultivas, sino también de control, seguimiento, denuncia, ejecución y elaboración de propuestas legislativas. El ODV estará compuesto por representantes de las instituciones y de la sociedad civil de las comunidades autónomas.
+@@@ encomun-0294
+@t
+277. **Garantías frente a los bancos.** Establecer garantías a los derechos de los consumidores y sus familias, protegiéndolos de conductas abusivas de entidades de crédito, tasadoras, intermediarios hipotecarios y asesores financieros, así como manteniendo condiciones de transparencia en la comercialización de créditos hipotecarios y la regulación de las cláusulas de estos contratos para evitar que sean abusivas y contrarias a la normativa europea y nacional de protección del consumidor.
+@@@ encomun-0295
+@t
+278. **Auditoría de los activos tóxicos de las entidades financieras** que fueron rescatadas con dinero público para incorporar así a los programas de vivienda las viviendas cedidas a fondos buitre o a la SAREB.
+@@@ encomun-0296
+@t
+279. **Censo público de viviendas vacías** de entidades financieras, fondos de inversión y empresas.
+@@@ encomun-0297
+@t
+280. **Establecimiento de mecanismos de control** que obliguen a los grandes grupos propietarios de vivienda a destinar parte de su parque para garantizar el alquiler social en favor de familias en situación de vulnerabilidad que no comprometan los ingresos ponderados de la unidad familiar.
+@@@ encomun-0298
+@t
+281. **Prohibición de la venta de vivienda social** por parte de las administraciones públicas a favor de grandes grupos empresariales y financieros. Mantenimiento en régimen de vivienda social de aquellas ya vendidas a fondos y grupos empresariales, con el mantenimiento de las condiciones contractuales a las familias que las habitan.
+@@@ encomun-0299
+@t
+282. **Implantación de un organismo público independiente de tasación** y desarrollo de la regulación de obligatoriedad de independencia de las entidades de tasación privadas.
+@@@ encomun-0300
+@t
+283. **Reforma de la figura societaria de las SOCIMIS,** estableciendo un régimen fiscal adecuado con el aumento de tipos impositivos hasta ser equivalentes y proporcionales a los aplicados a otras actividades mercantiles.
+@q
+Reforma de la figura societaria de las SOCIMIS, estableciendo un régimen fiscal adecuado con el aumento de tipos impositivos hasta ser equivalentes y proporcionales a los aplicados a otras actividades mercantiles
+@@@ encomun-0301
+@t
+284. **Nueva Ley de Usos del Suelo.** Revisión de la actual Ley del Suelo Estatal para crear un nuevo marco legal que garantice una visión integral del territorio, proteja los bienes comunes y públicos, articule la vinculación sectorial y defina las unidades espaciales de planificación de los diferentes niveles administrativos. Consideraremos las calificaciones de suelos urbanizables a no urbanizables, integraremos los costes ambientales en los costes de urbanización, priorizaremos las acciones estratégicas y programaremos la adaptación de los planes sectoriales y municipales a las determinaciones de la nueva ley.
+@q
+Consideraremos las calificaciones de suelos urbanizables a no urbanizables, integraremos los costes ambientales en los costes de urbanización
+@@@ encomun-0302
+@t
+285. **Reorientación del sector de la construcción.** Reorientaremos el sector de la construcción hacia actividades de rehabilitación, mejora de la eficiencia energética en edificios y construcciones, domótica y adaptación a las nuevas necesidades sociales, para favorecer el saneamiento urbanístico. La rehabilitación ofrece un 70 % de mano de obra frente al 30 % de materiales, al contrario que la edificación de nueva planta, que invierte esos porcentajes, por lo que esta propuesta favorece la creación de puestos de trabajo. **286 ▶ Consideración de vivienda vacía.** Modificación del Real Decreto Ley 2/2004, del Texto Refundido
+@@@ encomun-0303
+@t
+286. **Consideración de vivienda vacía.** Modificación del Real Decreto Ley 2/2004, del Texto Refundido de la Ley Reguladora de Haciendas Locales, artículo 72.4, para que se fije la definición de lo que se considera vivienda vacía con carácter permanente.
+@@@ encomun-0304
+@t
+287. **IBI más redistributivo.** Reforma del artículo 74.2 del Real Decreto Ley 2/2004, para establecer un IBI más redistributivo, de modo que los ayuntamientos puedan regular bonificaciones de hasta el 90 % en casos de familias con situaciones socioeconómicas desfavorables.
+@@@ encomun-0305
+@t
+288. **Democracia y transparencia en la SAREB.** Establecer medidas y protocolos que garanticen la transparencia en los procesos y toma de decisiones en el seno de la SAREB.
+@@@ encomun-0306
+@t
+289. **Fiscalización de la SAREB.** Realizar una auditoría completa de las operaciones y cuentas, pasadas y presentes, con la publicación de sus resultados. Auditar y reformar el sistema de contabilidad, para la adecuación de sus balances a los principios de transparencia, equilibrio financiero y trazabilidad.
+@@@ encomun-0307
+@t
+290. **Defensa del interés general.** Anular, con efectos retroactivos, todas aquellas operaciones realizadas por la SAREB que supongan pérdidas para las arcas públicas y/o resulten lesivas para el interés general.
+@@@ encomun-0308
+@t
+291. **Protección frente al radón.** Aprobación del Reglamento para la protección de los edificios frente a la exposición al radón, que debe ser incorporado al Código Técnico de la Edificación (CTE) en el Documento Básico HS de Salubridad, con el fin de incorporar la normativa europea sobre protección frente al radón. Debe implicar también a los municipios con mayor potencial de exposición ya identificados por el Consejo de Seguridad Nuclear (CSN) para hacer frente a los riesgos de exposición a largo plazo.
+@@@ encomun-0309
+@t
+292. **Eliminación del amianto.** Por otra parte, también se procederá al desarrollo de actuaciones para retirar el amianto de edificios públicos.
+@@@ encomun-0310
+@t
+293. **Acceso universal a la sanidad.** Se recuperará de manera completa el acceso universal a la atención sanitaria, sin discriminaciones en el tratamiento ni requisitos innecesarios para tener acceso a los servicios.
+@q
+Se recuperará de manera completa el acceso universal a la atención sanitaria, sin discriminaciones en el tratamiento ni requisitos innecesarios para tener acceso a los servicios.
+@@@ encomun-0311
+@t
+294. **Rechazo del copago farmacéutico.** Eliminar el copago farmacéutico introducido por el Real Decreto-Ley 16/2012, que dificulta el acceso a los tratamientos de las personas en situación de vulnerabilidad económica y perjudica la salud.
+@q
+Eliminar el copago farmacéutico introducido por el Real Decreto-Ley 16/2012, que dificulta el acceso a los tratamientos de las personas en situación de vulnerabilidad económica y perjudica la salud.
+@@@ encomun-0312
+@t
+295. **Rechazo de los copagos sanitarios.** Es igualmente necesario cerrar la puerta a los copagos sanitarios a los que daba pie el citado Real Decreto-Ley, como los copagos por el transporte sanitario no urgente, por los productos ortoprotésicos y por los dietéticos.
+@q
+Es igualmente necesario cerrar la puerta a los copagos sanitarios a los que daba pie el citado Real Decreto-Ley, como los copagos por el transporte sanitario no urgente
+@@@ encomun-0313
+@t
+296. **Reducir las listas de espera.** En el marco de las competencias del Estado, a través de los órganos correspondientes y con la dotación de los recursos materiales y humanos necesarios, se procederá a la implantación de medidas para la reducción de las listas de espera en Atención Primaria, Atención Especializada, pruebas diagnósticas e intervenciones quirúrgicas, garantizándose que al final de la legislatura ninguna cita con un especialista ni operación que tenga que ver con una patología grave se retrase más de un mes.
+@@@ encomun-0314
+@t
+297. **Plan integral para afrontar la situación de las listas de espera desde la Sanidad Pública** mediante la ampliación de las camas hospitalarias, utilización plena de los centros hospitalarios, políticas de personal incentivadoras, mejora de la capacidad resolutiva de la Atención Primaria, dotación de recursos adecuados a los Servicios de Urgencias extrahospitalarios y exigencia de la dedicación exclusiva de los trabajadores sanitarios.
+@@@ encomun-0315
+@t
+298. **Publicación periódica y accesible a la ciudadanía de los datos de las listas de espera no estructurales.**
+@@@ encomun-0316
+@t
+299. **Reversión de los recortes en Sanidad.** Con objeto de equiparar las inversiones en Sanidad a las realizadas por otros países europeos, estas se incrementarán desde el actual 6 % al 7,5 % del PIB en 2023, con un aumento de la financiación a las comunidades autónomas para la cobertura de estos servicios, lo que permitirá impulsar la atención primaria con recursos suficientes, que supondrán al menos el 25 % del gasto sanitario; y cuidar al personal sanitario, acabando con su precariedad e implementando un programa de recuperación de personal sanitario que tuvo que salir a trabajar al extranjero.
+@@@ encomun-0317
+@t
+300. **Incremento de las plazas MIR para recuperar el nivel de empleo en el SNS,** mediante un plan que incluya un diagnóstico de necesidades del sistema, establezca prioridades y acabe con la precariedad laboral. Acabar con la amortización de plazas por jubilación.
+@@@ encomun-0318
+@t
+301. **Reconocimiento del grupo C1 a los Técnicos** en Cuidados Auxiliares de Enfermería (TCAE), Técnicos en Farmacia (TFAR) y Técnicos en Atención a personas en Situación de dependencia (TAPSD).
+@@@ encomun-0319
+@t
+302. **Evitar la privatización y mercantilización de la sanidad.** Recuperación y protección del carácter público del sistema sanitario e impedimento de su privatización mediante la modificación de la normativa vigente que favorece la expansión de la gestión privada, como la Ley 15/1997, de 25 de abril, sobre habilitación de nuevas formas de gestión del Sistema Nacional de Salud; la Ley 16/2012, de 27 de diciembre, por la que se adoptan diversas medidas tributarias dirigidas a la consolidación de las finanzas públicas y al impulso de la actividad económica; la Ley 15/1990, de 9 de julio, de Ordenación Sanitaria; el artículo III de la Ley 50/98 de acompañamiento de los presupuestos para 1999 sobre Fundaciones Públicas Sanitarias; la Disposición Final Quinta de la Ley 10/2013 sobre farmacovigilancia; el Real Decreto 625/2014 por el que se regulan determinados aspectos de la gestión y control de los procesos por Incapacidad temporal; y la Ley 35/2014 en relación con el régimen jurídico de las Mutuas de Trabajo. Estas medidas obligarán a revertir las privatizaciones y avanzar hacia un modelo público sanitario en todas las comunidades autónomas. En el caso de Galicia, permitirá la recuperación para el Sistema Público Gallego de los centros y servicios asistenciales privatizados, como el nuevo hospital de Vigo o el Laboratorio Central de Galicia, y la titularidad pública del Sistema de Información Sanitaria del SERGAS (Historia Clínica, Receta Electrónica y Central de Llamadas).
+@q
+Recuperación y protección del carácter público del sistema sanitario e impedimento de su privatización mediante la modificación de la normativa vigente que favorece la expansión de la gestión privada
+@@@ encomun-0320
+@t
+303. **Fomentar la Atención Primaria de Salud.** Fomentar la Atención Primaria dotándola de medios profesionales y materiales, así como de accesibilidad a pruebas diagnósticas para mejorar su capacidad de resolución. Debe promoverse el papel de la enfermería en Atención Primaria desarrollando sus competencias y favoreciendo la atención a los enfermos crónicos y el desarrollo de actividades de promoción y prevención de la salud y una asistencia de calidad. La Atención Primaria de Salud debe ser el eje del sistema y de la integración de la atención sanitaria.
+@@@ encomun-0321
+@t
+304. **Coordinación de la Atención Primaria y la Especializada.** Coordinación de los servicios de AE, AP, socio-sanitarios, salud pública y de otros sectores relacionados con la salud ambiental y el desarrollo social y económico. Hay que desarrollar una historia clínica única a la que se tenga acceso desde todos los centros sanitarios del SNS. Hay también que desarrollar una red de camas de media y larga estancia que permitan una asistencia en los mismos de los que presentan patologías que no precisa de hospitales de agudos.
+@@@ encomun-0322
+@t
+305. **Desarrollo del modelo de atención a enfermedades crónicas.** Por parte del Sistema Nacional de Salud se deben abordar las reformas pertinentes para su adaptación a los cambios demográficos y epidemiológicos, que marcan un aumento de los casos de enfermedades crónicas frente a las enfermedades agudas. Esta transformación es imprescindible si se pretende que el Sistema Nacional de Salud sea sostenible y pueda seguir cumpliendo su función social de forma satisfactoria. A su vez, este cambio comporta la adopción de un nuevo enfoque basado no ya en la enfermedad, sino en las personas, atendiendo a las necesidades sociales existentes, garantizando la continuidad y personalización de los cuidados y la atención sanitaria prestada, con capacidad de adaptación a la evolución del paciente y favoreciendo su autonomía, con el consecuente aumento de la adecuación y eficiencia del propio sistema.
+@@@ encomun-0323
+@t
+306. **Fortalecimiento de los servicios de salud mental.** Implantación de una red de servicios próximos y accesibles a la población. Garantizar la igualdad en la atención y establecer servicios de rehabilitación. Respeto a los derechos de las personas con enfermedad mental, con especial cuidado en situaciones de restricciones de derechos (ingresos involuntarios, incapacitantes, etc.). Humanización de la asistencia frente a la medicalización asistencial y apoyo real a los enfoques psicoterapéuticos y técnicas de rehabilitación psicosocial.
+@@@ encomun-0324
+@t
+307. **Investigación biomédica.** Creación de un fondo público de investigación biomédica que reciba como mínimo el 1 % del presupuesto sanitario y que sea gestionado por una agencia pública de investigación sin participación privada.
+@@@ encomun-0325
+@t
+308. **Adecuación de la utilización de la tecnología.** Acabar con la figura del “socio tecnológico” para adquirir el equipamiento tecnológico, y con los Institutos de Investigación Biomédica acogidos al modelo de colaboración público-privada y controlados por la industria farmacéutica. Favorecer la implantación de protocolos de utilización de tecnología elaborados mediante el uso de la evidencia científica. Asimismo, deben utilizarse de manera intensiva los recursos tecnológicos y de equipamientos del sistema sanitario público para el ahorro de costes en derivaciones externas.
+@q
+Acabar con la figura del “socio tecnológico” para adquirir el equipamiento tecnológico, y con los Institutos de Investigación Biomédica acogidos al modelo de colaboración público-privada y controlados por la industria farmacéutica
+@@@ encomun-0326
+@t
+309. **Coordinación de las agencias de evaluación existentes y elaboración de un plan común** de actividades. Hay que avanzar en una reducción de las variabilidades de la práctica clínica, implantar la medicina basada en la evidencia con impulso al “benchmarking” y recuperar la práctica clínica en las actuaciones sanitarias.
+@@@ encomun-0327
+@t
+310. **Control del gasto farmacéutico.** Medidas para aumentar el consumo de medicamentos genéricos para alcanzar el 25 % del gasto farmacéutico, realizar subastas de medicamentos para conseguir unos menores costes de los mismos, y establecer la financiación por equivalentes terapéuticos.
+@@@ encomun-0328
+@t
+311. **Transparencia de la industria farmacéutica.** Limitar el marketing/promoción al 5 % del gasto de las empresas, estableciendo sistemas de transparencia y publicidad de todas las subvenciones de las empresas farmacéuticas a los profesionales de la salud y establecer un sistema independiente y científicamente contrastado de información y formación de los mismos.
+@@@ encomun-0329
+@t
+312. **Industria farmacéutica pública.** Estudio para el desarrollo de un polo industrial farmacéutico público en colaboración con las Universidades y Centros de Investigación.
+@@@ encomun-0330
+@t
+313. **Central de compras.** Negociaciones con las comunidades autónomas para el establecimiento de una agencia de compras unificada del Sistema Nacional de Salud que permita una rebaja sustancial de costes en la adquisición de productos farmacéuticos, sanitarios y otros relacionados.
+@@@ encomun-0331
+@t
+314. **Garantizar la adecuación de los recursos humanos del Sistema Nacional de Salud.** Elaboración de un plan de recursos humanos del SNS que permita evaluar las necesidades futuras de profesionales, establecer las competencias y asegurar la formación continuada fuera de los intereses comerciales. Garantizar la formación continuada de todos los trabajadores y trabajadoras sanitarias de manera independiente y con contenidos fundados en la medicina basada en la evidencia sin presencia de la industria farmacéutica.
+@@@ encomun-0332
+@t
+315. **Puesta en funcionamiento urgente de la nueva regulación de especialidades médicas** que establezca la troncalidad en la formación y permita la acreditación de áreas específicas de subespecialización; asimismo debe garantizarse el desarrollo de especialidades en enfermería y su adecuación a las necesidades de salud de la población.
+@@@ encomun-0333
+@t
+316. **Carreras profesionales.** La carrera profesional dentro del SNS debe impulsarse adoptando mecanismos de control democráticos y criterios que garanticen el reconocimiento de los méritos profesionales, científicos y la calidad de la atención prestada.
+@@@ encomun-0334
+@t
+317. **Profesionalizar la gestión sanitaria.** Puesta en marcha de un sistema público de formación de especialistas en gestión sanitaria semejante al sistema MIR, mediante la acreditación de centros docentes y con un periodo educativo con prácticas. Profesionalización de los cargos intermedios del sistema sanitario. Acabar con la libre designación de los cargos de gestión de los centros sanitarios mediante la cobertura de las plazas por concurso público de acuerdo con los principios de mérito y capacidad, con evaluaciones del desempeño. Desarrollo de sistemas de acreditación profesional y provisión de plazas de jefaturas de servicio, sección, supervisiones de enfermería, etc. Estos cargos no deben ser vitalicios sino que deben estar sometidos a evaluaciones periódicas.
+@@@ encomun-0335
+@t
+318. **Incorporar la perspectiva de género en toda la política sanitaria.** Dirigir los esfuerzos de atención y prevención hacia los determinantes que crean diferencias en salud (clase económica, género, jornadas laborales, etc.). Hacer investigación diferenciada por sexos, estudios de morbilidad, asistencia sanitaria y medicalización diferencial para erradicar todo sesgo de género en salud. Elaboración de una nueva Estrategia de Salud Sexual con enfoque de género. Medir y evaluar todas las actividades en salud y hacerlo con perspectiva de género. Todo proyecto en investigación en salud tiene que llevar un estudio de impacto ambiental y también de impacto de género. Formación de los/as profesionales para la detección de casos de violencias machistas en las consultas, e implantación de protocolos de protección de la mujer maltratada.
+@@@ encomun-0336
+@t
+319. **Fomentar la participación de profesionales y usuarios.** Es necesario garantizar la democratización del funcionamiento del sistema sanitario público creando órganos de dirección y control con participación de profesionales y usuarios. El sistema sanitario público, en la medida en que está sufragado por los impuestos, debe garantizar su transparencia, la rendición de cuentas y el control democrático de su funcionamiento, tal como se establecía en la propia Ley General de Sanidad.
+@@@ encomun-0337
+@t
+320. **Modelos de gestión adecuados.** Suprimir las Unidades de Gestión Integrada y recuperación de las Gerencias de Atención Primaria. Recuperar los Consejos de Salud, como instrumento de participación social y crear un Observatorio de Salud, potenciando las Áreas Sanitarias como espacios para la coordinación de niveles y servicios asistenciales y con la Sanidad Pública. Reintegrar a los hospitales comarcales los recursos y servicios que perdieron en los últimos años.
+@@@ encomun-0338
+@t
+321. **Planificación del sistema sanitario.** Obligatoriedad para las comunidades autónomas de elaborar planes de salud cuatrienales que orienten sus políticas; en el caso de Galicia de la Consellería de Sanidad y del SERGAS. Se complementarán con Planes de Salud en cada Área Sanitaria que definan los recursos necesarios, los programas y actividades a desarrollar por centros y servicios en función de sus necesidades y problemas de salud detectados y con la participación de la población y de los trabajadores/as sanitarios/as.
+@@@ encomun-0339
+@t
+322. **Salud contra las desigualdades.** Reducir las desigualdades en salud, mejorando las condiciones de vida de las personas, luchando contra la distribución desigual de poder, recursos, etc. Incorporar el eje de las desigualdades en todos los estudios en salud.
+@@@ encomun-0340
+@t
+323. Incorporar el servicio de odontología gratuito a los servicios del sistema de salud. Se cubrirán servicios básicos no incluidos hasta ahora como empastes, limpiezas, ortodoncias, endodoncias, prótesis y férulas.
+@q
+Incorporar el servicio de odontología gratuito a los servicios del sistema de salud. Se cubrirán servicios básicos no incluidos hasta ahora como empastes, limpiezas, ortodoncias, endodoncias, prótesis y férulas.
+@@@ encomun-0341
+@t
+324. **Estudio para la ampliación de la cartera básica de servicios** para su ampliación, adaptándola con ello a las necesidades de la ciudadanía.
+@@@ encomun-0342
+@t
+325. **Ley Celíaca.** Se impulsará la investigación, prevención, promoción y tratamiento eficaz. También la creación y publicación de una lista de alimentos sin gluten, de gestión pública para evitar clientelismos y dudas. Se mejorarán, junto a las comunidades autónomas, las estrategias de diagnóstico precoz y la participación de las asociaciones de afectados y afectadas en las labores de planificación y seguimiento de la seguridad y calidad alimentaria. Se incentivará que establecimientos y productores/as incluyan opciones libres de gluten y se estudiarán ayudas directas y fiscales para las familias afectadas. Esta regulación se actualizará al ritmo de los avances médicos y científicos.
+@@@ encomun-0343
+@t
+326. **Investigación y abordaje diagnóstico-terapéutico de la endometriosis.** Impulsar una mejora de los sistemas de información sanitaria en relación con la endometriosis que ayude a paliar los déficits de conocimiento existentes alrededor de la epidemiología y evolución de esta enfermedad. Incremento de los fondos destinados a su investigación. Garantizar el acceso a las técnicas de reproducción asistida en condiciones de equidad. Promover un plan de formación específica para favorecer que los contenidos y procedimientos establecidos en la Guía de atención a las mujeres con endometriosis en el SNS sean conocidos por la totalidad de profesionales sanitarios. Desarrollar una evaluación del abordaje de la endometriosis en el SNS que permita conocer el estado de la cuestión en nuestro sistema sanitario y sirva como punto de control para estudiar la evolución de las medidas implantadas para la mejora del sistema de abordaje de esta enfermedad.
+@@@ encomun-0344
+@t
+327. **Plan Nacional de la Estrategia Española de Trastorno del Espectro del Autismo.** Aprobar este plan en el plazo de un año, con el objetivo de mejorar la calidad de vida de las personas con TEA y sus familias y de garantizar la protección de sus derechos.
+@@@ encomun-0345
+@t
+328. **Mantener la cobertura sanitaria universal para los y las emigrantes.** Recuperación del derecho a la cobertura sanitaria para todas las personas que emigraron a otros países. Para hacer efectivo esto trabajaremos por suprimir los acuerdos de exclusión sanitaria e incorporar a los emigrantes a los sistemas de salud del país receptor. De igual manera se incrementarán las partidas presupuestarias destinadas a la cobertura sanitaria en el extranjero.
+@@@ encomun-0346
+@t
+329. **Despenalización del cannabis y legalización de su uso con fines terapéuticos y medicinales.** Despenalización del cultivo y la tenencia de cannabis a nivel personal y colectivo, regulación de la actividad de los clubs sociales de cannabis y establecimiento del rol del Estado en la garantía de seguridad de los y las consumidoras y en el control de la producción, distribución y consumo de cannabis.
+@q
+Despenalización del cultivo y la tenencia de cannabis a nivel personal y colectivo, regulación de la actividad de los clubs sociales de cannabis
+@@@ encomun-0347
+@t
+330. **Control de la ludopatía y las casas de apuestas.** Prohibición de apertura de casas de apuestas en horario previo a las 22:00 horas, así como de la publicidad tanto en locales, como en televisión e internet. Será obligatorio que coloquen en su entrada un cartel de advertencia sobre los peligros de la ludopatía y se implementará una estrategia estatal para frenarla. Se limitará su proximidad a centros escolares y reclamos como “bonos de bienvenida”, comida y bebida más barata y se establecerán límites de tiempo de apuestas y de gasto diarios y mensuales. También se incrementarán los impuestos a estos negocios, con el objetivo de aumentar la inversión en la prevención y el tratamiento del daño social que producen.
+@q
+Prohibición de apertura de casas de apuestas en horario previo a las 22:00 horas, así como de la publicidad tanto en locales, como en televisión e internet.
+@@@ encomun-0348
+@t
+331. **Recuperar la inversión en Educación.** En el ámbito educativo, se pasará del 4 % del PIB en educación al 5,6 % en 2023, con una financiación suficiente a las comunidades autónomas, acercándonos así a la inversión realizada en otros países europeos.
+@q
+En el ámbito educativo, se pasará del 4 % del PIB en educación al 5,6 % en 2023, con una financiación suficiente a las comunidades autónomas
+@@@ encomun-0349
+@t
+332. **Gratuidad real y efectiva de la educación obligatoria.** Los libros, material escolar y servicios de comedor serán gratuitos para familias en situación de vulnerabilidad socioeconómica durante todas las etapas de la educación obligatoria.
+@@@ encomun-0350
+@t
+333. **Equidad del sistema educativo.** Asimismo se acabará con el pago ilegal de cuotas en la escuela concertada, que supuestamente son voluntarias pero que en realidad esconden una barrera de entrada para las familias con menos recursos y un coste añadido en una educación, como la privada concertada, que ya está financiada al 100 % con dinero público.
+@@@ encomun-0351
+@t
+334. **Cobertura universal y gratuita de la educación infantil (0 a 3 años).** El Estado, en colaboración con las administraciones autonómicas y locales, pondrá en marcha un sistema de educación infantil (de 0 a 3 años) que ofrezca una cobertura universal y gratuita a todas las criaturas al terminar los permisos parentales remunerados de sus progenitores/as. Con ello se crearán más de 100.000 puestos de trabajo directos, con enormes retornos en cotizaciones y consumo.
+@q
+pondrá en marcha un sistema de educación infantil (de 0 a 3 años) que ofrezca una cobertura universal y gratuita a todas las criaturas
+@@@ encomun-0352
+@t
+335. **Universidad pública gratuita.** Con esta propuesta se garantiza que cualquier chico o chica joven que quiera y pueda estudiar lo haga con igualdad de oportunidades al margen de donde naciese. Esta medida se extiende a la formación profesional en cualquier nivel e incluye la gratuidad de los másteres.
+@q
+Universidad pública gratuita. Con esta propuesta se garantiza que cualquier chico o chica joven que quiera y pueda estudiar lo haga con igualdad de oportunidades
+@@@ encomun-0353
+@t
+336. **Financiación de la Universidad.** Se realizará una mayor dotación económica al sistema de universidades público, con el objetivo de llegar al 2 % del PIB, y liberando al modelo de financiación del factor competitivo por resultados impuesto en la actualidad. El sistema de reparto financiero debe atender a criterios de cohesión territorial e igualdad de oportunidades, por lo que se establecerá una ponderación favorable a las universidades localizadas en territorios periféricos, como es el caso de Galicia.
+@@@ encomun-0354
+@t
+337. **Un sistema de becas de estudio suficiente.** Se implantará un nuevo sistema de becas que aumentará el número de las mismas y su cuantía, se eliminará la parte variable de la misma, y su concesión dependerá solamente de la posición económica de quien la solicite. Se establecerá un calendario para que se resuelvan antes del comienzo del curso académico y se ingresen en el primer trimestre.
+@q
+Se implantará un nuevo sistema de becas que aumentará el número de las mismas y su cuantía, se eliminará la parte variable de la misma, y su concesión dependerá solamente de la posición económica de quien la solicite.
+@@@ encomun-0355
+@t
+338. **Nueva ley de educación.** Esta norma será el instrumento fundamental para revertir las consecuencias de la implantación unilateral de la LOMCE, una ley que se hizo contra el sentir mayoritario de la ciudadanía y de las necesidades reales de la comunidad educativa y que aceleró el proceso de degradación, privatización y segregación de la educación, que impide que cumpla su función de igualador social. Esta norma incorporará también los acuerdos alcanzados por la comunidad educativa durante estos años y blindará la escuela pública como eje vertebrador del sistema educativo.
+@@@ encomun-0356
+@t
+339. **Integración de las Enseñanzas Artísticas Superiores en el Sistema Universitario.** En coordinación con la comunidad educativa y artística, se establecerán las modificaciones necesarias para implementar su plena equiparación a las enseñanzas universitarias en su regulación, estructuras de funcionamiento, categoría, independencia, autonomía, tipología y denominación de los títulos ofrecidos (grado, máster y doctorado), estatuto del estudiantado y estatuto, nivel del cuerpo y régimen retributivo del profesorado, a la vez que se respeta su idiosincrasia.
+@@@ encomun-0357
+@t
+340. **Educar en filosofía.** Recuperación de la Filosofía como materia troncal en 4º de ESO y 2º de bachillerato, modificando el currículo estatal tras su exclusión derivada de la LOMCE.
+@@@ encomun-0358
+@t
+341. **Plan de aprendizaje de lenguas cooficiales del Estado.** Se impulsará, en un máximo de dos años lectivos, un Plan de aprendizaje de las lenguas cooficiales del Estado, con el objetivo de que el alumnado pueda conocer y valorar la riqueza lingüística y cultural existente en España.
+@@@ encomun-0359
+@t
+342. **Vínculos cultura-ciencia-educación.** Fomentar las actividades, charlas, encuentros de creadoras y creadores culturales y científicos en centros de enseñanza de educación primaria y secundaria. Programas, también en centros educativos, para poner en valor a las mujeres creadoras artísticas y científicas a lo largo de la historia.
+@@@ encomun-0360
+@t
+343. **Incorporación de la Cultura Audiovisual como materia lectiva en las aulas.** En una sociedad en la que progresivamente adquiere mayor importancia tanto el poder de las imágenes como la necesidad de una reflexión crítica en el uso de ellas, dotación de instrumentos de análisis desde las edades más precoces.
+@@@ encomun-0361
+@t
+344. **Garantizar al personal docente interino las mismas condiciones laborales que al resto del personal docente.** Y la prohibición, de acuerdo con las comunidades autónomas, del esquema de contratación que permite contratar cada curso despidiendo en verano.
+@@@ encomun-0362
+@t
+345. **Consolidación de puestos.** Asimismo se establecerá un proceso extraordinario de consolidación de empleo, que nunca suponga la pérdida del puesto de trabajo para el personal docente interino, de manera que en el plazo de cuatro años se reduzca la tasa de interinidad al 7 %.
+@@@ encomun-0363
+@t
+346. **Igualdad sin segregación escolar.** Eliminación de los conciertos educativos y las subvenciones a las escuelas que practican la segregación educativa por razones de sexo.
+@q
+Eliminación de los conciertos educativos y las subvenciones a las escuelas que practican la segregación educativa por razones de sexo.
+@@@ encomun-0364
+@t
+347. **Una educación inclusiva que respete la diversidad funcional**. Implantación de la educación inclusiva en la escuela ordinaria pública. Es fundamental para el desarrollo personal e intelectual de las personas con diversidad funcional que puedan participar en la educación en un entorno inclusivo y habitual, tal como exige el artículo 24 de la Convención Internacional sobre los Derechos de las Personas con Discapacidad.
+@@@ encomun-0365
+@t
+348. **Contra el bullying y la violencia.** Implantación de un Plan de mejora de la convivencia para la prevención del bullying (acoso) y la violencia en los centros educativos, en colaboración con las comunidades autónomas. El objetivo es garantizar la seguridad y la igualdad de oportunidades para todo el alumnado, independientemente de su lugar de procedencia, orientación sexual, identidad y expresión de género o cualquier otra característica, introduciendo los perfiles profesionales educativos que sean necesarios. Para ello se establecerán protocolos de actuación y de mediación, tanto en centros públicos como privados o privados concertados. Y se suprimirán del material educativo los contenidos que perpetúen un modelo discriminatorio.
+@@@ encomun-0366
+@t
+349. **Protección a los trabajadores/as de la cultura.** Hacer efectivo el Estatuto del Artista para acabar con la precariedad del sector y los problemas de acceso a prestaciones tan básicas como la de jubilación. Reconocimiento normativo y reglamentario de este trabajo, para igualar al alza derechos con el resto de trabajadores y proteger las bases de nuestra creación. Para ello se mejorará el reconocimiento y la protección ante enfermedades profesionales, los periodos de creación y formación, se apoyará la transición profesional al final de la carrera artística, se actualizarán los epígrafes del impuesto de actividades económicas y las protecciones por desempleo.
+@@@ encomun-0367
+@t
+350. **Promover un código de buenas prácticas entre la administración y las trabajadoras y trabajadores de la Cultura.** La administración no trabajará ni concederá ayudas a empresas, asociaciones o entidades que no cumplan con determinados criterios (salarios dignos, cláusulas sociales, igualdad o buenas prácticas laborales, publicación de tarifas mínimas en el caso de trabajadores/as por cuenta propia).
+@@@ encomun-0368
+@t
+351. **Creación de Oficinas territoriales de asesoramiento.** Promover oficinas de asesoramiento (laboral, jurídico, económico) a las trabajadoras y trabajadores de la Cultura. También asesoría artística para poder llevar a cabo sus proyectos.
+@@@ encomun-0369
+@t
+352. **Protección del cine gallego.** Establecimiento de cuotas de pantalla y en cines para la emisión de producciones realizadas en las distintas lenguas cooficiales del Estado, en colaboración con las comunidades autónomas, siguiendo el modelo implantado en Francia.
+@@@ encomun-0370
+@t
+353. **Potenciar las producciones en lengua gallega.** Establecimiento de ayudas económicas para la producción cinematográfica en lenguas cooficiales. Mayor apoyo del ICAA a los festivales de cine que se desarrollan en Galicia; a la producción con versión original en lengua gallega y al resto de lenguas cooficiales del Estado. Aumento de las ayudas a la escritura de guion y creación de ayudas al desarrollo de proyectos por parte del ICAA. Fomentar que los guiones que reciben ayuda puedan llegar a producirse. Respaldo al Plan FASA.
+@@@ encomun-0371
+@t
+354. **Ayudas a salas de cine y exhibidoras independientes.** Favoreciendo la excepcionalidad cultural del cine europeo. Apoyo decidido del ICAA a estas salas y distribuidoras, para lograr una oferta cinematográfica lo más diversa posible. Las salas independientes realizan un esfuerzo económico muy importante para su digitalización. El paso por las salas de estas películas independientes resulta imprescindible para que lleguen a las espectadoras y espectadores sin que esto perjudique su paso por diferentes canales o plataformas posteriores. En los países de nuestro entorno existen ayudas públicas para este tipo de salas y exhibidoras con modelos totalmente aplicables en España.
+@@@ encomun-0372
+@t
+355. **Libertad en internet.** Devolver al Poder Judicial la competencia exclusiva de decidir qué páginas web y servicios de la sociedad de la información infringen la normativa sobre propiedad intelectual y sus consecuencias. Al mismo tiempo es necesario iniciar un diálogo social para reformar la propiedad intelectual, actualizándola a los nuevos hábitos culturales, posibilidades tecnológicas y necesidades de sostenibilidad del sector.
+@q
+Devolver al Poder Judicial la competencia exclusiva de decidir qué páginas web y servicios de la sociedad de la información infringen la normativa sobre propiedad intelectual y sus consecuencias
+@@@ encomun-0373
+@t
+356. **Protección de los derechos de autor.** Hay que proteger a autores/as, intérpretes y resto de titulares de derechos a la vez que se fomenta la flexibilidad en los modelos de difusión de la cultura, la autonomía de los creadores/as y la necesidad de hacer posibles nuevos usos legales y gratuitos de obras protegidas en el ámbito de la enseñanza, la investigación y la creación. Debe ampliarse el reconocimiento como autores/as de periodistas, directores/as de escena y diseñadores/as escénicos/as y audiovisuales, entre otras figuras, y derogarse el artículo 71 de la Ley de Propiedad Intelectual que obliga a los y las autoras musicales a ceder el 50 % de sus derechos a perpetuidad al editor/a musical.
+@@@ encomun-0374
+@t
+357. **Gestión transparente y limpia de los derechos de autor.** Se establecerán unas posibilidades de creación más abiertas y se garantizará una gestión responsable, transparente y democrática de las sociedades de derechos de autor como la SGAE, para alejar toda sospecha de corrupción, con tarifas justas y un funcionamiento que facilite el acceso a la cultura.
+@@@ encomun-0375
+@t
+358. **Reconocimiento de la lengua gallega como lengua internacional.** Declaración y definición de la lengua gallega como lengua internacional por su conexión con el mundo de la lusofonía y por compartir la misma lengua con una comunidad de hablantes de más de 200 millones de personas, permitiendo la comunicación e interconexión sin necesidad de que exista mediación.
+@@@ encomun-0376
+@t
+359. **Promoción internacional de la lengua gallega.** En el ámbito internacional, se dotará al Instituto Cervantes de personal y recursos adecuados y suficientes para la promoción y enseñanza de estas lenguas.
+@@@ encomun-0377
+@t
+360. **Cumplimiento de los derechos lingüísticos.** Cumplimiento por el Estado español de los compromisos de la Carta Europea de Lenguas Regionales o Minoritarias. Implantación normativa y de medidas para incentivar el uso de la lengua gallega y las otras lenguas cooficiales en la administración de justicia, de modo que se garantice la celebración de procedimientos judiciales en la lengua materna. Activación de los protocolos necesarios para garantizar el uso de la lengua gallega en la Administración General del Estado haciendo efectivo el derecho a realizar trámites, acceder a documentación o ser atendido en la lengua que desee cada ciudadano o ciudadana.
+@@@ encomun-0378
+@t
+361. **Plurilingüismo y promoción de las lenguas cooficiales.** Utilización y promoción del gallego y las demás lenguas cooficiales en las diferentes instituciones del Estado. Para ello, los medios de comunicación públicos estatales y las instituciones de promoción cultural (editorial, audiovisual...) deben integrar estos objetivos en su programación. Asimismo se realizarán actuaciones para promover el uso del gallego y de las otras lenguas cooficiales en los medios de comunicación privados, las oficinas bancarias y otros servicios de información y atención al público.
+@@@ encomun-0379
+@t
+362. **Ayudas a la edición literaria en lenguas cooficiales.** Se atenderá con estas ayudas tanto a la edición literaria como a la traducción de obras entre diferentes lenguas cooficiales y a la traducción a idiomas extranjeros de estas obras.
+@@@ encomun-0380
+@t
+363. **Creación de una Casa de la Lusofonía.** Crear la casa de la Lusofonía con sede en Galicia como forma de estimular las relaciones de Galicia y el Estado español con el conjunto de países que integran la lusofonía. Establecer contacto con las instituciones precisas para su puesta en marcha, además del Ministerio de Asuntos Exteriores y la AECID, la Xunta de Galicia y el ámbito municipal gallego donde se determine la sede para constituir el consorcio para su puesta en funcionamiento. Implicar a las instituciones relevantes para garantizar el desarrollo de este proyecto: Consejo de la Cultura Gallega, Real Academia Gallega, Academia Galega da Língua Portuguesa, e Instituto Gallego de Análisis y Desarrollo Internacional (AGADI).
+@@@ encomun-0381
+@t
+364. **Potenciación de las residencias artísticas y culturales.** Promover distintas metodologías y fórmulas de relación entre creador y administración.
+@@@ encomun-0382
+@t
+365. **Fomento de la creación de espacios de titularidad pública que permitan a las trabajadoras y trabajadores culturales ejercer su trabajo** y que permitan hacer más asequibles los gastos necesarios para la creación cultural. Un camino que va de la cogestión de espacios al fomento de modelos participativos en los centros y prácticas culturales.
+@@@ encomun-0383
+@t
+366. **Nuevos públicos para los museos.** Desarrollo de campañas de acceso a los museos en familia o para los más pequeños.
+@@@ encomun-0384
+@t
+367. **Fomento de la lectura.** Implantación de Planes de fomento de la lectura apoyando la labor de las bibliotecas y las librerías (actividades, cursos, firmas y charlas de autoras...).
+@@@ encomun-0385
+@t
+368. **Modificación en el permiso de acceso para menores de edad a las salas de conciertos.** Los menores podrán acceder a estos eventos culturales acompañados de una persona mayor de edad y con los lógicos controles que no permitan el consumo de bebidas alcohólicas.
+@@@ encomun-0386
+@t
+369. **Carné único de bibliotecas.** Desarrollo definitivo de un carné único de bibliotecas, al margen de las diferentes administraciones. Este proyecto permitirá la unificación del sistema o red de bibliotecas estatal a través de un modelo de tarjeta común, mejorando su accesibilidad y complementariedad.
+@@@ encomun-0387
+@t
+370. **Cheque cultural para la juventud.** Fomento del acceso a los productos culturales con inversiones en museos, teatros, cines, libros, música, etc.
+@@@ encomun-0388
+@t
+371. **Centros multicultura.** Creación desde el Ministerio de Cultura de espacios donde los colectivos de personas migrantes puedan mostrar su cultura mediante actividades artísticas propias en busca de un enriquecimiento global de la ciudadanía.
+@@@ encomun-0389
+@t
+372. **Plan contra la violencia y en defensa de los valores y la convivencia en el deporte.** Dotación de una mayor inversión en la parte formativa a escala estatal. Coordinación de la cooperación con otras administraciones.
+@@@ encomun-0390
+@t
+373. **Creación del Estatuto del trabajador/a del deporte.** Combatir la precariedad de las trabajadoras y trabajadores del deporte. Promover, para ello, medidas fiscales, laborales y jurídicas que permitan el pleno desarrollo de este trabajo. Debe tenerse en cuenta que son actividades que conllevan una retirada a una edad temprana. Negociar con las diferentes asociaciones de deportistas profesionales este estatuto. Si en la anterior legislatura se consiguió la creación del Estatuto del Artista, esta debe ser la del Estatuto del trabajador/a del deporte.
+@@@ encomun-0391
+@t
+374. **Equiparación de la figura de la mujer deportista.** Fomento de medidas para favorecer el tránsito al profesionalismo o la mera consecución de la dignificación laboral.
+@@@ encomun-0392
+@t
+375. **Accesibilidad al deporte.** Plan de accesibilidad global y de eliminación de barreras arquitectónicas en los recintos deportivos.
+@@@ encomun-0393
+@t
+376. **Creación de un Consejo Cultural.** Un órgano estatal consultivo estable con la presencia de representantes del tejido artístico y cultural del país. Asimismo, constitución de órganos consultivos asesores sectoriales de los distintos ejes de la Cultura y las artes (del libro, audiovisual, artes visuales, artes escénicas...). El Ministerio tendrá en cuenta estos Consejos a la hora de promover leyes, ayudas o las diferentes acciones lanzadas desde el Gobierno.
+@@@ encomun-0394
+@t
+377. **Digitalización del patrimonio cultural material e inmaterial y puesta a disposición de la ciudadanía.** No solo de fondos del Ministerio de Cultura, también de asociaciones, entidades y/o fundaciones, incluso de colecciones privadas. También fondos como los de RTVE, de los diferentes ministerios y de instituciones, fundaciones, asociaciones o colecciones privadas.
+@@@ encomun-0395
+@t
+378. **Plan de actuación sobre el sistema de archivos histórico en todo el territorio estatal.** Preservación, puesta en valor y garantía de inversiones. Este conjunto de acciones complementa la tarea de digitalización de materiales.
+@@@ encomun-0396
+@t
+379. **Apoyo del Ministerio de Cultura a las solicitudes gallegas de declaración como patrimonio de la humanidad.** Apoyo decidido a las candidaturas de la Ribeira Sacra, de la Vía Nova en el Val do Limia y del Ferrol de la ilustración como patrimonio de la humanidad, en la condición del Ministerio como interlocutor frente a la UNESCO.
+@@@ encomun-0397
+@t
+380. **Nueva Ley de Mecenazgo y Patrocinio.** Promoveremos una nueva Ley de Mecenazgo y Patrocinio que fomente tanto el macromecenazgo como el micromecenazgo y la participación en la financiación de la cultura de particulares y empresas. Esta ley servirá, entre otras cuestiones, para la renovación de los ámbitos de colaboración entre lo público y lo privado.
+@@@ encomun-0398
+@t
+381. **Fondo Social de la Cultura.** Creación de un Fondo Social de la Cultura, cuya gestión se realizará a través del concurso del Ministerio de Cultura, la Asamblea de Profesionales de la Cultura y el Observatorio Ciudadano de la Cultura, con el fin de que los profesionales del sector y la sociedad civil en general se impliquen en la administración. Este fondo contará con una ventana de proyectos abierta todo el año y su gestión se concentrará en el mapeo, la financiación, la mediación y la promoción de proyectos, instituciones, iniciativas, empresas y particulares que desarrollen labores de creación, educación, investigación, difusión, distribución, conservación, producción y desarrollo de proyectos relacionados con el arte y la cultura en un sentido amplio.
+@@@ encomun-0399
+@t
+382. **Red de Destinos Patrimoniales.** Impulsaremos los valores de la cultura y del patrimonio, material e inmaterial, con la creación de una Red de Destinos Patrimoniales que reúna todos los recursos, no solo los incluidos en la Lista del Patrimonio Mundial de la Unesco, en particular, la Torre de Hércules, la Muralla de Lugo, el Camino de Santiago y la Ciudad de Santiago, sino los numerosos recursos patrimoniales del país.
+@@@ encomun-0400
+@t
+383. **Planes de uso y gestión de bienes patrimoniales.** Desarrollaremos medidas encaminadas a la protección activa y pasiva de los bienes patrimoniales, culturales y ambientales, para lo que estableceremos planes de uso y gestión de dichos bienes acordes con las exigencias derivadas de su preservación.
+@@@ encomun-0401
+@t
+384. **Plan especial de recuperación del Patrimonio Histórico y Cultural de Galicia.** Inversiones para la conservación y rehabilitación del patrimonio arquitectónico gallego. Entre otros bienes, serán objeto de intervención los siguientes: Pazo de Goiáns en Boiro; Torre de Caldaloba en Cospeito; Pazo de Martelo en Rianxo; Puente de Pontenafonso en Outes; Castillo de San Felipe en Ferrol; Castillo de Monterrei; Monumento de Santa Eulalia de Bóveda en Lugo; Monasterio de Santa Catalina de Montefaro en Ares; Muralla Militar de Ferrol; centro histórico de Tui; Muralla de O Castro en Vigo; y Cova Eirós en Triacastela.
+@@@ encomun-0402
+@t
+385. **Recuperación de vías romanas.** Dotaciones presupuestarias para la recuperación de la Vía Nova romana Braga-Astorga, en los 15 tramos propuestos en el estudio realizado por el CSIC en colaboración con el Ministerio de Cultura a su paso por Galicia; y de la Vía XIX romana, en diferentes tramos de la provincia de Lugo.
+@@@ encomun-0403
+@t
+386. **Casas de Galicia en el exterior.** Disposición de créditos para obras de rehabilitación de las sedes de los Centros y Casas de Galicia en el exterior, y ayuda para la conservación de los fondos patrimoniales, artísticos y bibliográficos del Centro Gallego de Buenos Aires.
+@@@ encomun-0404
+@t
+387. **Financiación del Desarrollo Rural en Galicia.** Establecer un marco financiero multifondo para la política de desarrollo rural de manera que pueda integrarse la financiación de cualquiera de los Fondos Europeos.
+@@@ encomun-0405
+@t
+388. **Aplicar la Ley 45/07 de Desarrollo Sostenible del Medio Rural** empezando por las comarcas rurales gallegas con mayores dificultades estructurales.
+@@@ encomun-0406
+@t
+389. **Elaboración de Planes de Zona** para estas comarcas, y financiación a través de un convenio interinstitucional entre la Xunta de Galicia, las Entidades Locales y la Administración General del Estado.
+@@@ encomun-0407
+@t
+390. **Plan de desarrollo de la red rural de transporte sostenible de Galicia.** Galicia presenta un carácter singular por su gran dispersión poblacional y el pequeño tamaño de la mayor parte de núcleos de población. Esta situación dificulta la prestación de servicios de transporte público con la calidad y cobertura suficientes para atender a las necesidades de toda la población a través de los sistemas tradicionales. Se hace pues necesaria, en este ámbito, la realización e implantación de los correspondientes estudios y proyectos que delimiten y pongan en marcha nuevos sistemas de transporte público que resulten viables y sostenibles en lo económico, lo social y lo ecológico, y ayuden a la vertebración territorial de esta comunidad, tales como el transporte a demanda, sistemas de microbuses u otras fórmulas. Se establecerán las obligaciones de servicio público adecuadas para asegurar el acceso a servicios de movilidad dignos con independencia del lugar de residencia.
+@@@ encomun-0408
+@t
+391. **Asistencia sanitaria y social de proximidad garantizada.** Atención sanitaria y asistencia social a domicilio, de calidad, en el caso de que no sea posible el acceso a centros de salud o servicios sociales.
+@@@ encomun-0409
+@t
+392. **Acceso a la banda ancha en las zonas rurales de Galicia.** Impulsar la participación del sector público, a través de una estrategia liderada por Red.es y sostenida por inversiones públicas, para ampliar la cobertura de servicios de comunicaciones de banda ancha, internet y telefonía móvil, y garantizar el acceso en igualdad de condiciones para las personas que viven en los municipios rurales gallegos, las zonas periurbanas y los cascos históricos, a la vez que se incide en la reducción de la brecha digital por razones de género y edad.
+@@@ encomun-0410
+@t
+393. **Programa de empleo rural.** Línea de financiación a entes públicos y entidades sin ánimo de lucro. Con este programa se propone la contratación de personas desempleadas para la dotación de personal a las oficinas agrarias comarcales, los distritos forestales, los centros de investigación y formación agrarias, y los servicios de protección ambiental para que estos organismos se constituyan como agentes dinamizadores del desarrollo sostenible en las zonas rurales. Asimismo se dotará una segunda línea para la incorporación de personal destinado a servicios de ayuda a domicilio asistenciales y sanitarios, a servicios de transporte a demanda, así como a otras actividades que cubran necesidades básicas de la población en las zonas rurales.
+@@@ encomun-0411
+@t
+394. **Seguridad.** Atención inmediata de una patrulla de la Guardia Civil en un máximo de 15 minutos.
+@@@ encomun-0412
+@t
+395. **Servicios de suministros básicos.** Reparto habitual de suministros básicos cuando no sea posible disponer de una tienda de ultramarinos, para los que se establecerán líneas de ayudas públicas.
+@@@ encomun-0413
+@t
+396. **Servicios financieros.** Al menos un cajero automático dentro de un radio de 20 km, financiado a través de un canon del sector bancario para la inclusión financiera y gestionado por un banco público.
+@@@ encomun-0414
+@t
+397. **Promoción y acceso a la cultura.** Centros culturales ciudadanos en cada cabecera de comarca, al mismo tiempo que se impulsa una oferta cultural descentralizada en colaboración con las administraciones competentes.
+@@@ encomun-0415
+@t
+398. **Plan estatal de desarrollo rural.** Activación de un plan para revitalizar la estructura social y económica del mundo rural, mediante el impulso de las infraestructuras regionales, la localización prioritaria de nuevos proyectos y la previsión de líneas de financiación específicas para estos y otros sectores, como el sector agrario sostenible, la ganadería extensiva y la pesca artesanal y de bajo impacto.
+@@@ encomun-0416
+@t
+399. **Renovación de infraestructuras básicas.** Se modernizarán las instalaciones hídricas, las infraestructuras de regadío y las forestales, con objeto de incrementar su eficiencia y sostenibilidad.
+@@@ encomun-0417
+@t
+400. **Rejuvenecimiento del sector agropecuario.** Se ofrecerá acceso prioritario a la tierra para la juventud, en coordinación con los bancos de tierras existentes y mediante el desarrollo de nuevos bancos, además de las pertinentes ayudas para la puesta en marcha y consolidación de proyectos.
+@@@ encomun-0418
+@t
+401. **Prioridad en prestaciones.** Las principales políticas a implantar a nivel estatal, como la garantía de ingresos, la prestación por cuidado de niños y niñas o el plan de rehabilitación de vivienda, cuando deban implementarse en distintas fases, darán prioridad al mundo rural.
+@@@ encomun-0419
+@t
+402. **Prioridad en inversiones para el mundo rural.** También se descentralizarán las inversiones, en particular las de industrias e infraestructuras relacionadas con el cambio de modelo ecológico.
+@@@ encomun-0420
+@t
+403. **Beneficios fiscales**. Por otra parte, se creará el marco para reducir a la mitad el IBI de las poblaciones con menos de 5.000 habitantes, compensando a los municipios por el descenso en la recaudación, y se creará un fondo para luchar contra la despoblación en las comarcas más vulnerables, con una dotación inicial de 500 millones anuales del Estado, que se complementará con el presupuesto europeo derivado del “Programa Marco de Desarrollo Sostenible del Medio Rural”, que impulsaremos en la Unión Europea con un horizonte de 5 años.
+@@@ encomun-0421
+@t
+Es necesario un nuevo sistema de producción, un nuevo modelo que rija y explique las relaciones económicas. Esta perspectiva impregnará nuestra acción política en la consecución de un modelo económico al servicio de las personas y respetuoso con los preceptos de la ecología social: siempre priorizar la satisfacción de las necesidades de las personas, de las presentes y de las futuras, por encima del lucro creciente de unos pocos de mirada corta que busca el actual sistema. La equidad, la solidaridad, la participación, la inclusión y el compromiso con la comunidad son los valores imprescindibles que deben caracterizar nuestra vida democrática.
+
+Vivir de lo que producen nuestros montes y campos, de lo que dan nuestros mares, con dignidad, con posibilidades de realización, con derechos y acceso, eso quieren nuestras gentes para no estar en la obligación de dejar su tierra en busca de oportunidades. Ese es, sin duda, uno de los objetivos fundamentales a conseguir para evitar la progresiva desertización de nuestro medio rural, para impedir el vaciado que nos está matando demográficamente. Es necesario un presupuesto suficiente y continuado, con una organización y una planificación equilibradas y ecológicas desde un punto de vista social.
+@@@ encomun-0422
+@t
+Se perdieron decenas de miles de puestos de trabajo en el sector industrial gallego en los últimos años. En Común trabajará para favorecer el desarrollo de clústeres industriales, facilitar la diversificación y la innovación de la pequeña y mediana empresa, promover la automatización y la digitalización de las empresas industriales, mejorar las condiciones de acceso al apoyo financiero estatal a la reindustrialización y definir planes de desarrollo, tanto de los sectores productivos tradicionales como de los más innovadores.
+
+Y junto a todo eso, para emprender el necesario proyecto de reinvención de nuestro modelo industrial, que apueste por la economía circular en una simbiosis entre naturaleza y actividad humana. Esto es, innovación al servicio de la sostenibilidad, la riqueza y el empleo.
+
+Es una necesidad impostergable crear una banca pública que evite la exclusión financiera de territorios, familias y pymes, y que sirva de apoyo a las políticas estratégicas de desarrollo sostenible. Esto nos permitirá financiar el nuevo modelo productivo, de acuerdo con los criterios democráticos y con los de la ecología social. Garantiza que el crédito fluya hacia los sectores que pueden pilotar el modelo de desarrollo alternativo. Y también necesitamos unas reglas del juego que protejan a la ciudadanía frente a la voracidad de la banca privada, para que no se repitan los errores del pasado.
+@@@ encomun-0423
+@t
+La investigación científica, el desarrollo tecnológico y la innovación son ámbitos fundamentales para un desarrollo social y ecológicamente sostenible. Los recortes actuales en I+D+i ahogaron el sistema científico en todo el Estado, de tal manera que se está produciendo un retroceso en el fortalecimiento de la base del conocimiento. Así, el aprovechamiento de las oportunidades de aprendizaje permanente es muy limitado. En Galicia y en el Estado el exilio profesional se convirtió en una salida para una generación de chicos y chicas jóvenes con excelente formación. Esto no puede seguir así. Es necesario un incremento significativo del presupuesto público dedicado a I+D+i, que sea capaz de dinamizar también la inversión privada para valorizar nuestras producciones a la vez que cuidamos de nuestro medio.
+
+Las Tecnologías de la Información y de la Comunicación (TIC) tienen que implementarse desde un enfoque democratizador. Tienen que ser inclusivas y desprenderse de su categorización como simple instrumento de consumo, beneficio privado e incremento de las desigualdades, convirtiéndose en una herramienta de progreso, libertad y solidaridad en lo social, lo económico y lo cultural.
+@@@ encomun-0424
+@t
+La función del transporte es garantizar la accesibilidad a los bienes, servicios y el contacto con las demás personas, con independencia del lugar donde se viva, de la renta, edad o género. Avanzar hacia un modelo de medios de transporte público como mecanismo de cohesión social y desarrollo económico. Potenciar la sostenibilidad y la universalidad del transporte mediante una estrategia de articulación territorial de los medios de transporte público.
+
+La prioridad para En Común es superar el actual modelo energético dependiente de las energías fósiles muy contaminantes. Queremos un calendario de cierre de las nucleares y que impida el fracking, una apuesta decidida por el ahorro y la eficiencia, fundamentales para la transición energética. Queremos tener un modelo 100 % energías renovables, con espacio para el autoconsumo y la soberanía energética de los territorios, donde Galicia pueda explotar sus recursos de manera sostenible y esto revierta en beneficio de nuestra gente. El abastecimiento energético será un servicio básico y fundamental de carácter social, con presencia de lo público y de lo común en los sistemas de producción, generación y distribución de la energía.
+@q
+Queremos un calendario de cierre de las nucleares y que impida el fracking
+@q
+Queremos tener un modelo 100 % energías renovables, con espacio para el autoconsumo y la soberanía energética de los territorios
+@@@ encomun-0425
+@t
+Pero para esa vida digna es necesario resolver de manera urgente la erosión de los ecosistemas; de las tierras, los ríos y los mares que nos dan sustento y cobijo. Las carencias en materia de saneamiento de las rías gallegas suponen un grave problema ambiental y de salud pública, que además limita la actividad económica ligada a la explotación pesquera y marisquera y tiene un impacto negativo sobre los sectores turístico y recreativo en amplias zonas de la costa. Es necesario el saneamiento y una actuación integral de nuestras rías. Igualmente, es necesario anular las concesiones a ENCE (ría de Pontevedra) y REGANOSA (ría de Ferrol), factorías que contaminan nuestro medio y nuestro paisaje, al mismo tiempo que se implantan medidas para suplir los puestos de trabajo a las personas de dichas empresas.
+
+Otro tanto ocurre con la necesidad de conservar y gestionar de manera sostenible nuestros sistemas hidrológicos y forestales, así como proteger los suelos forestales afectados por incendios. Necesitamos más recursos dedicados a proteger y cuidar el medio. Devolver a la naturaleza lo que nos da. Y en ese trayecto, proteger la biodiversidad, conservar y potenciar nuestros bosques autóctonos, aprovechar los recursos que nos brindan. Otro tránsito que nos lleva a generar más y mejor empleo.
+@@@ encomun-0426
+@t
+También el agua, un recurso natural y un bien universal, por lo que el acceso a ella debe ser garantizado como un derecho humano. Defendemos y proponemos una política de uso social, racional y sostenible del agua, primando la eficiencia, el ahorro, la reutilización y la depuración integral; defendemos la gestión pública y entendemos la cuenca hidrográfica como la unidad básica de gestión integral de los ecosistemas. Porque el agua es la vida, y no podemos permitir que se pierda ni que nos la roben.
+
+El calentamiento global no es mera retórica apocalíptica o una teoría conspiratoria. No. Se trata de una realidad cuyas consecuencias aún son imprevisibles, pero que ya estremecen los diversos rincones de nuestro planeta bajo forma de fenómenos climáticos adversos. Si no reseteamos cómo producimos, cómo consumimos y cómo estamos en el mundo puede suceder que lleguemos a una situación de no retorno. Y, en el fondo, esto es una oportunidad. Una puerta abierta a nuevos modelos de vida más humanos, más naturales, más ricos, más felices. Un camino hacia un mundo mejor.
+@q
+Defendemos y proponemos una política de uso social, racional y sostenible del agua, primando la eficiencia, el ahorro, la reutilización y la depuración integral; defendemos la gestión pública
+@@@ encomun-0427
+@t
+404. **Reforma de la PAC.** Para revertir las medidas que perjudican a Galicia, exigiendo la eliminación de los derechos históricos cuyo cálculo penaliza a las producciones gallegas y a las producciones situadas en las comarcas más desfavorecidas; creando líneas de ayudas directas orientadas al sostenimiento de las rentas agrarias de las explotaciones pequeñas y medianas; desarrollando un marco normativo que evite la especulación con los derechos e introduzca criterios de asignación de carácter social; e introduciendo un cambio en los criterios de distribución de las ayudas para que estén condicionadas por factores sociales, ambientales y económicos y para que se establezca un límite claro y significativo en el monto a recibir.
+@@@ encomun-0428
+@t
+405. **Representatividad de las propuestas.** Las posiciones defendidas por el Gobierno español en lo tocante a la PAC deberán ser sometidas previamente a debate y aprobación por el Congreso de los Diputados y la Conferencia Sectorial de Agricultura y Desarrollo Rural, buscando el mayor consenso y legitimidad política posible.
+@@@ encomun-0429
+@t
+406. **Precio mínimo de los productos agropecuarios.** Establecer un precio sostén -precio mínimo- para proteger a los pequeños y medianos productores agropecuarios. Reforma de la Ley 12/2013 de mejora del funcionamiento de la cadena alimentaria para introducir por ley la obligación de un precio sostén que cubra los costes de producción y que esté fijado de manera objetiva por el organismo de control, en este caso la AICA, como ocurre en Francia.
+@@@ encomun-0430
+@t
+407. **Transparencia de mercado.** Para establecer de nuevo una regulación adecuada de la venta a pérdidas, perseguir la llamada “venta a resultas”, en la que la producción se entrega sin conocer el precio y solo se cobra al venderse finalmente.
+@@@ encomun-0431
+@t
+408. **Control de los intermediarios.** Regular la figura del mediador en la cadena alimentaria para evitar las posiciones de fuerza frente a los productores.
+@@@ encomun-0432
+@t
+409. **Fortalecer el rol de los productores/as y sus organizaciones** en las intervenciones sobre el mercado y en los procesos de negociación de precios finales.
+@@@ encomun-0433
+@t
+410. **Cooperativismo agrario**. Aumento de los fondos para el apoyo a la integración cooperativa y concentración de la oferta de pequeños productores agroalimentarios.
+@@@ encomun-0434
+@t
+411. **Protección regulatoria.** Revisión de la normativa vigente, en colaboración con agentes del sector, consumidores y representantes de toda la cadena productiva, con especial énfasis en el control de los precios y la calidad de los productos, estableciéndose en los casos necesarios la regulación que corresponda para impedir las ventas por debajo de costes, así como cualquier tipo de práctica por medio de la cual las grandes empresas intermediarias y comercializadoras presionen a la baja en los precios de los productos que supongan una situación insostenible para los productores.
+@@@ encomun-0435
+@t
+412. **Producciones ecológicas.** Apoyo al desarrollo de la agricultura ecológica y la ganadería extensiva, entendiendo que la sostenibilidad económica de estas actividades está íntimamente ligada a su sostenibilidad ambiental y social. Las ayudas irán dirigidas a proyectos de formación, calidad, nuevas tecnologías, equipamientos, movilización de tierras, extensificación y diversificación de las producciones.
+@@@ encomun-0436
+@t
+413. **Calidad y seguridad alimentaria.** Se promoverá la mejora en las condiciones de seguridad y calidad alimentaria, primando los mecanismos de apoyo y asistencia por parte de entes públicos y entidades sin ánimo de lucro frente a otros sistemas que impliquen un aumento de los costes a los pequeños productores.
+@@@ encomun-0437
+@t
+414. **Producciones sin veneno.** Posicionamiento en la UE en contra de prorrogar el uso del herbicida tóxico Glifosato, y respecto de la rebaja de los niveles máximos de ciertos metales pesados y de otras sustancias tóxicas en la composición de los fertilizantes usados en agricultura.
+@@@ encomun-0438
+@t
+415. **Profesionalización de la actividad agraria de las mujeres rurales y titularidad compartida de las explotaciones.** Campaña de sensibilización y formación para la aplicación efectiva de la Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias. Impulsar campañas de difusión de la norma y de sensibilización de hombres, mujeres y técnicos encargados de aplicarla, junto con programas de mejora de la formación del personal encargado de la atención al colectivo agrario y de los registros habilitados, la coordinación entre las distintas Administraciones Públicas y registros con competencias en la materia y, especialmente, simplificar los trámites y el proceso de inscripción en el registro de las explotaciones agrarias de titularidad compartida.
+@@@ encomun-0439
+@t
+416. **Ayudas al sector lácteo.** Mantenimiento de las ayudas directas y de la ayuda adicional del Fondo de crisis a las explotaciones que encuentran dificultades para garantizar su continuidad.
+@@@ encomun-0440
+@t
+417. **Impulso a la cooperativización del sector** y prestar apoyo a las organizaciones de productores de leche para reforzar la capacidad de las ganaderías en la negociación de precios.
+@@@ encomun-0441
+@t
+418. **Vigilar el cumplimiento del Plan Nacional de Controles de la Contratación** en el sector lácteo, junto con las CC.AA., y a través del Protocolo de control de la venta de leche líquida envasada a precios anómalamente bajos.
+@@@ encomun-0442
+@t
+419. **Avanzar en la mejora de la transparencia** de la transmisión del valor a lo largo de la cadena de suministro.
+@@@ encomun-0443
+@t
+420. **Subsidios por desempleo para trabajadoras y trabajadores agrarios.** Impulso de las reformas necesarias para extender las prestaciones y los subsidios por desempleo a los trabajadores y trabajadoras agrarios para proporcionar una renta sustitutiva del salario a las personas trabajadoras cuando pierden su empleo, o no consiguen acceder a un nuevo puesto de trabajo.
+@@@ encomun-0444
+@t
+421. **Programa de apoyo a las comarcas agrarias.** Dirigido a entes locales, entidades sin ánimo de lucro y empresas, para realizar actuaciones relacionadas con la innovación y la diversificación de la actividad económica.
+@@@ encomun-0445
+@t
+422. **Redes cortas y soberanía alimentaria.** Desarrollo de redes cortas de producción y comercialización de alimentos, por medio de líneas de ayudas para la promoción de asociaciones de productores y consumidores que desarrollen proyectos de comercio de proximidad, y líneas de ayudas a entes locales y entidades sin ánimo de lucro para la realización de inversiones en infraestructuras y equipamientos para sostener redes cortas de comercialización de alimentos (transporte, almacenaje y conservación, puntos de venta).
+@@@ encomun-0446
+@t
+423. **Impulso a la modernización y sostenibilidad de los sistemas de regadío en Val de Lemos, Terra Chá y A Limia.** Dotación y ejecución de inversiones para modernizar y ampliar las infraestructuras de regadío, reforzar las actuaciones de mantenimiento, introducir mejoras en el uso y gestión del agua y avanzar en un uso eficiente de la energía. Para avanzar en la modernización y sostenibilidad de los sistemas de regadío hace falta ampliar las inversiones de la Sociedad Estatal de Infraestructuras Agrarias (SEIASA) en la Terra Chá y A Limia y diseñar un programa de actuación en Terras de Lemos.
+@q
+Dotación y ejecución de inversiones para modernizar y ampliar las infraestructuras de regadío
+@@@ encomun-0447
+@t
+424. **Inversiones en un Plan de Gestión de Residuos Agroganaderos y Forestales de Galicia.** Desarrollo de un plan de colaboración público-privada, con la participación del Estado y la Xunta de Galicia, para hacer frente al creciente problema de gestión de los residuos agroganaderos y forestales por medio de su aprovechamiento en la generación de energía y fertilizantes.
+@@@ encomun-0448
+@t
+425. **Mejora de la gestión forestal.** Programa de ayudas a proyectos de I+D+i en valorización, aprovechamiento y gestión sostenible de montes por entidades sin ánimo de lucro o entes locales.
+@@@ encomun-0449
+@t
+426. **Montes comunales.** Reconocimiento legal de los montes vecinales como una titularidad vecinal, comunitaria y con un tratamiento fiscal acorde a sus funciones sociales.
+@@@ encomun-0450
+@t
+427. **Reforma de la Política Pesquera Común.** Impulsar un cambio en la aplicación de la Política Pesquera Común que la haga realmente transparente y participada por todos los sectores afectados. El objetivo es el de acabar con situaciones como las actuales en las que existe un reparto injusto conforme a criterios económicos y ambientales, de las posibilidades de capturas entre las distintas artes, flotas y territorios, así como unas enormes posibilidades de tráfico y especulación con los derechos de pesca, que afectan de manera muy negativa a la flota pesquera gallega.
+@@@ encomun-0451
+@t
+428. **Asegurar ingresos dignos para el sector.** Es necesario garantizar unos ingresos dignos y unos márgenes razonables a las y los productores. Además de los cambios normativos necesarios para la protección de los trabajadores y trabajadoras del sector, hay que avanzar cuanto antes en una transición ordenada, basada en la I+D+i y la diversificación, que defina con claridad y proteja la pesca artesanal y un modelo de acuicultura crecientemente orientado hacia la sostenibilidad, el modelo multitrófico integrado y la acuicultura en extensivo.
+@@@ encomun-0452
+@t
+429. **Plan Nacional de Seguros Combinados sobre pesca, marisqueo y acuicultura.** Seguros de mala mar. Desarrollar un sistema público de seguros a la pesca, marisqueo y acuicultura, semejante al que existe en agricultura, contando con una entidad estatal de seguros y con un acuerdo con las entidades aseguradoras y financieras. En una primera fase se desarrollará a través de un seguro por mala mar, contingencia absolutamente previsible.
+@@@ encomun-0453
+@t
+430. **Medidas para la defensa y puesta en valor de la pesca artesanal.** Negociaciones con la Unión Europea para que adopte, de forma consensuada con el sector, una definición de pesca artesanal clara y que incorpore las artes tradicionales respetuosas con el medio que son más relevantes en la actividad pesquera gallega como el “arte del xeito”; que se desarrolle y se aplique el apartado 25 de la Resolución del Parlamento Europeo sobre una nueva Política Pesquera Común que considera que la pesca artesanal accidental debe quedar excluida de los TAC y que a la pesca artesanal o de litoral se le apliquen devoluciones cero.
+@@@ encomun-0454
+@t
+431. **Pesca: descartes cero.** Posicionamiento y negociaciones con la Unión Europea para el establecimiento de medidas que garanticen la aplicación real y efectiva de la norma de obligación total de desembarque de descartes, partiendo de un diagnóstico real del estado de las pesquerías, el origen de los descartes y su influencia en la práctica pesquera y en los ecosistemas afectados, teniendo en cuenta el componente social como un pilar más de la sostenibilidad en la que tiene su fundamento la Política Pesquera Común.

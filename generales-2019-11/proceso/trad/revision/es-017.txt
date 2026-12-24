@@ -1,0 +1,4 @@
+# junts-0505: faltaba la «a» de «així com a donar suport», que depende de «contribuyan a»; sin ella, «dar apoyo» pasaba a ser una obligación aparte del Estado
+@@@ junts-0505
+@t
+- Abordar la digitalización industrial es el reto a corto plazo más importante que tenemos en la política industrial. Por ello, mientras sigamos pagando impuestos al Estado, este tiene que poner recursos financieros y fiscales a disposición de la industria catalana y que contribuyan a acelerar estos procesos, así como a dar apoyo a la política industrial de la Generalitat.

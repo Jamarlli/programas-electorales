@@ -1,0 +1,919 @@
+@@@ ecp-0690
+@t
+Consideramos que una educación pública de calidad es la única manera de garantizar la equidad y evitar las discriminaciones por razón de sexo o de criterios socioculturales. La libertad de enseñanza siempre tiene que estar subordinada al derecho a la educación, y por eso es imprescindible fortalecer un sistema de educación público y de calidad.
+
+En esta legislatura hemos centrado nuestro trabajo en un Pacto por la Educación, defendiendo la educación pública de los ataques de C’s y PP y ante la ambigüedad del PSOE en defensa de nuestro sistema educativo público. Conviene destacar la virulencia de PP y C’s hacia el modelo de inmersión lingüística que ha venido demostrando a lo largo de los años su importancia para garantizar la cohesión social y el aprendizaje de las lenguas en conocimientos y suficiencia superior a las escuelas del conjunto de los territorios del estado. En definitiva, un modelo de éxito.
+
+Desde En Comú Podem proponemos:
+@@@ ecp-0691
+@t
+- Incrementar el gasto en educación hasta el 7 % del PIB mediante inversiones procedentes de otras partidas presupuestarias no prioritarias (como la de defensa).
+@@@ ecp-0692
+@t
+- Desarrollar una ley de financiación de la educación que garantice la financiación adecuada y suficiente del sistema educativo y de las actuaciones de las comunidades autónomas en materia de inclusión, equidad e igualdad de oportunidades.
+@@@ ecp-0693
+@t
+- Aumentar progresiva y significativamente la oferta de plazas públicas. Las plazas públicas de proximidad crecerán de forma progresiva hasta sustituir a las plazas concertadas.
+@@@ ecp-0694
+@t
+- Abrir una línea específica de financiación presupuestaria consolidada para que los centros de titularidad privada que lo quieran puedan transformarse en centros de titularidad pública
+@@@ ecp-0695
+@t
+- Establecer un mecanismo de auditoría general y permanente de la educación concertada, y un sistema de penalizaciones y revocación de convenios para hacer frente a posibles irregularidades que se detecten en ella.
+@@@ ecp-0696
+@t
+- Revocar de forma automática los conciertos de los centros escolares privados que segreguen por razones de género, religión y élite económica.
+@@@ ecp-0697
+@t
+La educación pública garantiza la atención a la diversidad de las personas, sean cuales sean sus características. La educación pública tiene que ser el espacio social en el que se pueda superar la visión de la diversidad como problema, para entenderla como una oportunidad de enriquecimiento.
+
+La diversidad cultural tiene que ser un elemento nuclear del currículo escolar. Desde una perspectiva intercultural, el currículo tiene que ser capaz de abrir oportunidades de aprendizaje para que el alumnado conozca y reconozca la diversidad lingüística del estado, favorecida por las migraciones recientes, y comprenda la sociedad multicultural actual en clave de laicidad. Queremos una educación pública construida sobre los principios de los derechos humanos.
+
+Por eso proponemos:
+@@@ ecp-0698
+@t
+- Impulsar un Programa estatal para el fomento de la educación feminista, por la igualdad de género y contra la violencia machista.
+@@@ ecp-0699
+@t
+- Crear un Plan estatal de fomento de la educación inclusiva, para financiar las acciones de las comunidades autónomas en materia de inclusión.
+@@@ ecp-0700
+@t
+- Impulsar un Plan estatal de aprendizaje de las lenguas cooficiales del estado español en aquellas comunidades autónomas que sean monolingües.
+@@@ ecp-0701
+@t
+- Integrar los centros de educación especial y su personal en la Red Ordinaria, para reforzar de esta manera la atención a la diversidad, y permitir que estos centros puedan establecerse como centros de recursos, una vez analizadas las necesidades territoriales.
+@@@ ecp-0702
+@t
+- Introducir una red de centros de atención educativa para alumnado con dificultades severas para el aprendizaje (motoras, cognitivas o sensoriales).
+@@@ ecp-0703
+@t
+- Revocar todos los acuerdos en materia educativa que el estado mantiene con la Santa Sede y el resto de confesiones religiosas, y eliminar la asignatura confesional de religión del currículo escolar, que quedará excluida de la escuela pública.
+@@@ ecp-0704
+@t
+- Establecer el aprendizaje-servicio comunitario como un contenido y una metodología curricular durante las etapas de la enseñanza obligatoria.
+@@@ ecp-0705
+@t
+- Promover un currículo que eduque el pensamiento crítico, la creatividad, el espíritu solidario y el respeto a los derechos humanos y el medio ambiente, con valores cívicos y democráticos como ejes fundamentales.
+@@@ ecp-0706
+@t
+- Prestar especial atención a la etapa educativa de 0 a 3 años, otorgándole carácter universal no obligatorio, y fomentar la creación de plazas suficientes para esta etapa y un currículo básico para garantizar su carácter plenamente educativo.
+@@@ ecp-0707
+@t
+La crisis económica de los últimos años ha tenido un impacto negativo en los sistemas educativos. En poco tiempo han aumentado los índices más severos de pobreza entre las familias del alumnado, y de rebote este alumnado ha accedido al sistema en condiciones más precarias, que van desde la alimentación hasta los materiales escolares y las actividades no lectivas.
+
+Por otra parte, la transformación compleja de las demandas educativas de la sociedad ha hecho que hoy en día el derecho a la educación no sea equiparable al derecho a la escolarización. La educación de los niños o jóvenes hoy no pasa solo por la escuela, y por este motivo hay que repensar el derecho a la educación en clave comunitaria.
+
+Para garantizar la equidad hay que acabar con el actual elitismo educativo y favorecer que aquellos sectores de la población con dificultades económicas tengan la posibilidad de acceder a estudios postobligatorios.
+
+Desde En Comú Podem proponemos:
+@@@ ecp-0708
+@t
+- Establecer un Plan estatal de apoyo económico para los comedores escolares de centros, y garantizar, en el marco normativo correspondiente, que sean considerados como espacios educativos, que dispongan de garantías laborales para todo el personal y tengan en cuenta las necesidades alimentarias específicas del alumnado, ya sean sociales, culturales o médicas.
+@@@ ecp-0709
+@t
+- Favorecer, en el camino hacia una educación completamente gratuita, la dotación de suficientes becas para lograr una educación obligatoria y no obligatoria pública.
+@@@ ecp-0710
+@t
+- Eliminar las tasas escolares por etapas de educación postobligatoria en función de los niveles de renta del y de la estudiante/ familia del y de la estudiante.
+@@@ ecp-0711
+@t
+- Abrir una línea de financiación para corporaciones locales que financie proyectos municipales destinados a fomentar la educación en el tiempo libre y comunitaria, en especial en zonas socialmente desfavorecidas.
+@@@ ecp-0712
+@t
+- Desarrollar una línea de financiación específica para comunidades autónomas que fomente la actualización, renovación, socialización y reutilización de materiales escolares.
+@@@ ecp-0713
+@t
+- Potenciar la educación pública en el medio rural como elemento para fijar la población en las zonas rurales y evitar contribuir a su despoblamiento.
+@@@ ecp-0714
+@t
+- Promover, de forma corresponsable con el mundo local, proyectos comunitarios de atención a las necesidades específicas del alumnado, en función de las necesidades territoriales de cada zona, prestando atención a las zonas más vulnerables.
+@@@ ecp-0715
+@t
+- Promover, de forma corresponsable con el mundo local, proyectos educativos que vinculen el entorno social y territorial de cada centro educativo.
+@@@ ecp-0716
+@t
+España es uno de los seis países de la Unión Europea, junto con Grecia, Chipre, Portugal, Hungría y Rumanía, donde más ha caído el porcentaje del PIB que se destina a educación, que se sitúa actualmente en el 4,8 %. Es evidente que este porcentaje no puede asegurar un sistema público de educación que garantice el derecho universal de acceso a la educación en condiciones de igualdad y democracia.
+
+En una sociedad democrática, las administraciones públicas tienen que posibilitar que el sistema público de educación reciba el máximo de recursos y refuerzos posibles.
+
+En Comú Podem garantizará el derecho fundamental de acceso a la educación y de participación en una educación de calidad para todas las personas a través de diversas acciones:
+@@@ ecp-0717
+@t
+- Incrementar progresivamente el porcentaje del PIB dedicado a la educación, para poder alcanzar, al finalizar la legislatura, al menos la media de la Unión Europea, situada en el 5,6 %.
+ - Constituir un fondo de cohesión educativa que corrija los desequilibrios y las desigualdades territoriales en el marco local, en todo el conjunto del Estado.
+@@@ ecp-0718
+@t
+- Garantizar las condiciones básicas para la escolarización para todo el mundo, especialmente en el acceso gratuito a los materiales curriculares y didácticos, a la educación en el tiempo de ocio y a una alimentación equilibrada y de calidad.
+@@@ ecp-0719
+@t
+El Estado, como garante de la educación de toda la ciudadanía, tiene la obligación de realizar un riguroso trabajo de planificación educativa. Este proceso tiene que involucrar a las administraciones públicas para que de él resulte un buen mapa escolar, una buena política de admisión de alumnado y la dotación de unas buenas instalaciones que respondan a las necesidades educativas de cada comunidad.
+
+Asimismo, el trabajo de planificación tiene que prever que los centros tengan una plantilla profesional suficiente para cubrir las necesidades de todo el alumnado que integra la comunidad educativa.
+
+Después de los recortes de los últimos años, hay que recuperar los criterios pedagógicos para llevar a cabo esta planificación, que no debe estar sustentada por criterios económicos. Por eso,
+
+En Comú Podem propondrá una serie de medidas para subvertir esta situación:
+@@@ ecp-0720
+@t
+- Revisar las ratios alumnado/profesorado en primaria y secundaria y en los ciclos formativos, de acuerdo con las indicaciones europeas.
+@@@ ecp-0721
+@t
+- Mantener las infraestructuras de forma correcta y adecuada. Establecer diálogos con la comunidad educativa de cada centro y aprovechar las obras de mantenimiento y/o de mejora como motores de innovación educativa.
+@@@ ecp-0722
+@t
+- Fomentar la escuela rural, a partir del restablecimiento de los criterios que se utilizaban antes de los recortes para abrir o cerrar escuelas rurales: 5 alumnos para abrirlas y 3 alumnos para cerrarlas.
+@@@ ecp-0723
+@t
+- Incorporar a la educación las enseñanzas artísticas en todos los espacios educativos formales, no formales o informales, con el objetivo de promover valores como la creatividad, la capacidad crítica o la sensibilidad. Para ello, cada centro dispondrá de profesorado específico.
+@@@ ecp-0724
+@t
+- Fomentar el uso de recursos pedagógicos y psicopedagógicos en los centros, reconvirtiéndolos en motores de la innovación pedagógica.
+@@@ ecp-0725
+@t
+En el contexto actual, marcado por la globalización de los procesos económicos y sociales, que las personas se formen es imprescindible, porque permite su adaptación crítica y su participación activa en la sociedad, su intervención, desde la localidad en la complejidad mundial, y el mantenimiento de su autonomía en un mundo en el que la información está controlada desde diversos centros de poder económico y político. Este propósito reclama políticas educativas capaces de considerar la formación como un proceso que se desarrolla durante toda la vida y que, más allá del concepto tradicional de “reciclaje” en la esfera profesional, prevé el desarrollo formativo en todas las dimensiones que configuran la trayectoria vital de las personas.
+
+Desde En Comú Podem seremos sensibles a esta concepción de la formación a lo largo de la vida y por eso trabajaremos para:
+@@@ ecp-0726
+@t
+- Promover que la titularidad, la financiación y la gestión de equipamientos y programas para atender la franja de 0 a 6 años sean públicas, gratuitas y de acceso universal, como garantía de calidad, equidad y acceso libre y gratuito, para todas las familias que lo pidan.
+@@@ ecp-0727
+@t
+- Asegurar que las diferentes administraciones educativas promuevan una red de centros públicos de educación de personas adultas que garantice su suficiencia y que sea diversificada en formatos presenciales y a distancia.
+@@@ ecp-0728
+@t
+- Garantizar una oferta equilibrada y próxima al territorio en lo que respecta a las enseñanzas de régimen especial -artísticas, musicales y de idiomas- para toda la población. La oferta de idiomas tiene que ser de carácter reglado y dentro del marco común europeo, dando protagonismo a las lenguas presentes en el Estado, con la garantía de los seis niveles definidos en el marco común europeo para la enseñanza de las lenguas.
+@@@ ecp-0729
+@t
+Si queremos vivir en democracia tenemos que aprender actitudes democráticas. Uno de los espacios sociales privilegiados para adquirir estos conocimientos es la escuela, un contexto que posibilita la convivencia, el diálogo y la cooperación. La democracia se aprende ejerciéndola, pero la LOMCE va en dirección contraria a estos principios. Que las decisiones vuelvan a centralizarse y que el poder vuelva a concentrarse en órganos unipersonales dificulta la construcción de un ambiente democrático y participativo en el mundo escolar. Hay que recuperar la cultura democrática del sistema educativo, mejorarla y profundizar en ella.
+
+Por eso en En Comú Podem proponemos:
+@@@ ecp-0730
+@t
+- Derogar la LOMCE
+@@@ ecp-0731
+@t
+- Recuperar los consejos escolares de centro como órganos máximos de participación y toma de decisiones de los centros sostenidos con fondos públicos, recuperando la presencia de la representación de los ayuntamientos en todos los centros sostenidos con fondos públicos y promover su mejora.
+@@@ ecp-0732
+@t
+- Garantizar los derechos del alumnado con programas de fomento de la participación en las etapas de educación obligatoria y de participación activa en la toma de decisiones.
+@@@ ecp-0733
+@t
+- Crear líneas de apoyo específico para la creación y/o fortalecimiento de asociaciones de familias en los centros escolares.
+@@@ ecp-0734
+@t
+- Incrementar la autonomía curricular de los centros escolares y su participación en los procesos de evaluación del alumnado, del profesorado y de los centros. Impulsar líneas de financiación de programas para la autonomía de los centros escolares.
+@@@ ecp-0735
+@t
+- Favorecer la creación de redes de centros en los territorios que comparten objetivos y acuerdan acciones mancomunadas para resolverlos desde la autonomía. Fortalecer, también, el papel de los ayuntamientos para constituir auténticas comunidades educativas en red en las zonas educativas de referencia.
+@@@ ecp-0736
+@t
+- Promover planes de acogida para atender al alumnado nuevo que se incorpore al centro educativo, especialmente a aquel que provenga de familias migradas.
+@@@ ecp-0737
+@t
+La formación profesional continúa siendo una asignatura pendiente del sistema educativo español. A pesar de la racionalización de las titulaciones y currículos llevada a cabo las dos últimas décadas, y del hecho de que los CFGs han recibido la calificación de “educación superior”, esta opción formativa es vista por la ciudadanía como un itinerario de segunda categoría.
+
+Por otra parte, la orientación de la formación profesional hacia el mundo del trabajo en exclusiva, dejando de lado aspectos más humanísticos y globales, ha dejado este tipo de educación en manos del mercado y ha empujado a los jóvenes que participan en ella a abandonar un sendero de educación a lo largo de la vida. Además, la formación profesional básica de la LOMCE segrega al alumnado ya durante la ESO, con el único objetivo de cumplir los criterios de convergencia educativa europea ET2020 en lo que respecta al abandono escolar prematuro.
+
+Queremos una oferta pública de formación profesional adecuada y suficiente, capaz de equilibrar el déficit estructural que sufre la cualificación de la población activa española, relacionada estratégicamente con el mundo laboral y universitario y basada en el diálogo con los agentes sociales.
+
+Por eso, desde En Comú Podem nos comprometemos a:
+@@@ ecp-0738
+@t
+- Garantizar la gratuidad de todos los estudios de formación profesional o de cualificación profesional.
+@@@ ecp-0739
+@t
+- Ampliar la oferta de formación profesional en los centros de titularidad pública, con una planificación que responda tanto a las demandas del mercado laboral como a las de la ciudadanía del territorio de referencia.
+@@@ ecp-0740
+@t
+- Regular los aspectos docentes y laborales en los convenios de la formación en centros de trabajo, de manera que las empresas asuman su responsabilidad social y el alumnado tenga acceso a una remuneración justa.
+@@@ ecp-0741
+@t
+- Diagnosticar las causas del abandono en los Ciclos de Formación de Grado Medio y en el Bachillerato, y promover programas de reintegración al sistema para los exalumnos y las exalumnas que abandonan esta formación profesional sin acreditarlo. Derogar la formación profesional básica y recuperar la comprensividad de la ESO en toda la etapa.
+@@@ ecp-0742
+@t
+- Fortalecer y ampliar la oferta de Ciclos Formativos de Grado Superior en el marco de los centros de educación secundaria, y facilitar el acceso del alumnado a los estudios universitarios mediante sistemas de convalidaciones que reconozcan el capital formativo de los titulados y tituladas en esta formación.
+@@@ ecp-0743
+@t
+En los últimos 35 años se han elaborado 7 leyes educativas, prácticamente sin contar con la participación de la comunidad educativa, lo cual es un despropósito.
+
+En el caso de la última de estas leyes, la LOMCE, que ha significado un retroceso considerable en las políticas educativas, la participación de la comunidad educativa ha sido nula. Una de nuestras primeras medidas será su derogación. En Comú Podem quiere contribuir a generar un impulso transformador que involucre a toda la ciudadanía de forma permanente en la construcción del sistema educativo.
+
+Consideramos que de esta manera se conseguirá un proceso estable y dinámico que, como primer resultado, conducirá a una nueva ley de educación basada en el desarrollo personal y social a lo largo de toda la vida.
+
+Para la consecución de este objetivo proponemos:
+@@@ ecp-0744
+@t
+- Realizar un diagnóstico a fondo de la situación actual mediante un amplio debate entre toda la comunidad educativa, que permitirá detectar el núcleo básico de los cambios estructurales que se introducirán en el nuevo marco legal.
+@@@ ecp-0745
+@t
+- Establecer equipos de trabajo amplios y estructurados en red que coordinen la recogida de propuestas y se ocupen de dotarlas de coherencia.
+@@@ ecp-0746
+@t
+- Someter a discusión y votación las bases de la nueva ley de educación.
+@@@ ecp-0747
+@t
+- Dar formato jurídico y elaboración precisa al resultado del pronunciamiento ciudadano.
+@@@ ecp-0748
+@t
+Una de las claves fundamentales para que el sistema educativo sea capaz de responder a las expectativas de mejora de la sociedad es que esté dotado de un procedimiento de entrada de profesionales —que prevea también su formación inicial y permanente— que sea coherente con los objetivos que se pretenden conseguir. La determinación de las estrategias para estos objetivos tiene que revisarse continuamente mediante una evaluación global de todo el sistema que dote a todos sus niveles de herramientas para la mejora.
+
+En Comú Podem planteamos:
+@@@ ecp-0749
+@t
+- Incremento en las dotaciones de profesorado y otros profesionales en los centros educativos y mejora y dignificación de sus condiciones laborales
+@@@ ecp-0750
+@t
+- Fortalecer las competencias profesionales del profesorado y de los equipos educativos estableciendo las bases de una formación inicial y permanente coherente con una metodología activa y participativa del alumnado, con la innovación pedagógica y con el trabajo en equipo tanto del profesorado como del alumnado.
+@@@ ecp-0751
+@t
+- Incorporar nuevos perfiles profesionales a los centros educativos que apoyen las tareas educativas.
+@@@ ecp-0752
+@t
+- Garantizar la atención tutorial en todas las etapas educativas como elemento prioritario para conseguir la buena convivencia en los centros educativos y la orientación necesaria al alumnado.
+@@@ ecp-0753
+@t
+- Poner en marcha, de conformidad con la comunidad educativa y la representación sindical, un nuevo sistema de selección del profesorado que, de forma objetiva y transparente, y teniendo en cuenta una formación práctica, permita el pleno desarrollo de las habilidades necesarias para llevar a cabo la tarea docente.
+@@@ ecp-0754
+@t
+- Diseñar un procedimiento de evaluación del conjunto del sistema educativo a partir de todos los elementos que se involucran en él y a todos los niveles. El objetivo de este procedimiento no debe ser ningún tipo de competición sino el ajuste permanente de las estrategias a los objetivos, que tiene que hacerse con la participación amplia y activa, tanto en el diagnóstico como en las propuestas de mejora, de todas las personas involucradas en el proceso.
+@@@ ecp-0755
+@t
+Ante una visión obsoleta de la educación, presentada como una transmisión de conocimientos, nosotros la visualizamos como una guía de estrategias de aprendizaje para la comprensión activa del mundo. Es desde este enfoque desde el que creemos imprescindible desarrollar las inteligencias múltiples armonizadas del alumnado y potenciar una educación creativa, crítica y solidaria.
+
+Sabemos que no sería conveniente imponer ningún tipo de metodología pedagógica, porque generaría una reactividad contraproducente. Lo que nos proponemos es favorecer los intercambios de experiencias de metodologías activas y participativas que muchos grupos han llevado a cabo, a pesar de las trabas burocráticas de algunas administraciones educativas. Queremos que las administraciones pasen a estar decididamente al lado de la extensión y perfeccionamiento colectivo de este tipo de didácticas.
+
+Además, consideramos que uno de los factores determinantes en el abandono escolar es la falta de motivación que, en algunos y algunas estudiantes, nace, precisamente, porque tienen que seguir un planteamiento en el aula que los considera meros contenedores de contenidos aprendidos memorísticamente y que resulta alejado de sus preocupaciones.
+
+Por todo ello, proponemos:
+@@@ ecp-0756
+@t
+- Fomentar y difundir el trabajo en red interdisciplinar entre equipos que desarrollan metodologías activas y participativas del alumnado.
+@@@ ecp-0757
+@t
+- Promover las bibliotecas y mediatecas de aula, software libre y recursos educativos abiertos, garantizando la formación del profesorado para que pueda aprovechar estos recursos.
+@@@ ecp-0758
+@t
+- Crear un plan de lucha contra el abandono escolar prematuro y un plan de choque urgente contra el fracaso escolar y la exclusión social, que pasaría por la eliminación inmediata de todos los recortes aplicados a la educación pública por los diferentes gobiernos centrales y autonómicos, por la dotación de personal especializado y de recursos necesarios para el apoyo al alumnado y para la prevención y atención a la diversidad en todos los centros.
+@@@ ecp-0759
+@t
+- Este plan de choque contemplaría el uso de pedagogías inclusivas como elemento clave contra el fracaso y abandono escolar y contendría medidas contra el acoso escolar.
+@@@ ecp-0760
+@t
+- Asegurar que las administraciones educativas garanticen la autonomía pedagógica y la participación democrática de todos los sectores de la comunidad educativa. Las administraciones educativas tienen la obligación de promover el asociacionismo de toda la comunidad educativa en la gestión de los centros escolares.
+@@@ ecp-0761
+@t
+- Garantizar una elección democrática, participada y transparente del equipo directivo y del consejo Escolar de cada centro, a partir de la regulación del derecho a voto de las diferentes partes de la comunidad educativa y de la promoción de una dirección representativa y colegiada.
+@@@ ecp-0762
+@t
+- Garantizar la participación corresponsable de las familias en la gestión del centro educativo.
+@@@ ecp-0763
+@t
+- Establecer, en aquellos territorios que lo requieran, un plan de apertura de los centros escolares a su entorno.
+@@@ ecp-0764
+@t
+Es una realidad que muchas personas jóvenes y adultas no pueden acceder a la educación universitaria a causa del incremento de las tasas —especialmente significativo fue el encarecimiento, en 2011, de hasta un 67 % del precio de la matrícula—, o de la imposibilidad de compatibilizar formación y trabajo durante los estudios. Esta realidad puede conducir a un incremento de la desigualdad social, y a un retorno de los niveles de formación universitaria entre las clases populares de hace décadas.
+
+Por este motivo, nos comprometemos a: Volver, en el primer año de legislatura, a los precios de antes de 2011, con el horizonte de la gratuidad, tal como se hace en la mayoría de sistemas universitarios europeos.
+@@@ ecp-0765
+@t
+- Despenalizar tasas superiores para estudiantes extranjeros y extranjeras que acrediten insuficiencia de recursos económicos.
+@@@ ecp-0766
+@t
+- Facilitar las condiciones para el estudio de carreras universitarias en formato de vía lenta y/o de horario nocturno.
+@@@ ecp-0767
+@t
+- Recuperar la segunda convocatoria de evaluación. Derogar el sistema 3+2 en los grados universitarios.
+@@@ ecp-0768
+@t
+Para garantizar la transparencia y la autonomía universitaria, propondremos una nueva Ley Orgánica de Universidades que incorpore las siguientes medidas:
+@@@ ecp-0769
+@t
+- El Claustro recuperará su papel en la toma de decisiones estratégicas y volverá a tener carácter decisorio en cuestiones estratégicas como el presupuesto, los estatutos de la universidad u otras cuestiones relevantes que afecten a la plantilla.
+@@@ ecp-0770
+@t
+- La gestión y el gobierno de las universidades públicas serán participativos, y se harán públicas y accesibles todas las informaciones, especialmente las económicas, siempre desde el respeto a la privacidad de las personas.
+@@@ ecp-0771
+@t
+- No se podrá financiar universidades privadas con capital público, o en todo caso las universidades de gestión privada o mixta con financiación pública tendrán que convertirse en universidades públicas.
+@@@ ecp-0772
+@t
+Los sistemas universitarios catalán y español han sufrido en las últimas décadas una falta crónica de financiación, hasta un 50 % por debajo del entorno europeo. Para cambiar esta situación proponemos:
+@@@ ecp-0773
+@t
+- Aumentar la inversión en educación superior en esta legislatura hasta el 2 % del PIB, tal como se ha marcado España en los objetivos Europe 2020. Este aumento de un 0,7 % del PIB (7.200 M €) de la inversión actual tiene que permitir la progresiva reducción de las tasas de matrícula. Además, tiene que servir para solucionar el actual estado de falta de personal y para mejorar su situación de precarización.
+@@@ ecp-0774
+@t
+Uno de los principales impedimentos que encuentran las personas para acceder a la universidad es el coste de oportunidad. Las becas actuales no cubren las necesidades de una gran parte de la población. Por eso proponemos:
+@@@ ecp-0775
+@t
+- Aumentar la inversión pública en becas, del actual 0,11 % hasta llegar a la media europea del 0,24 % del PIB.
+@@@ ecp-0776
+@t
+- Adjudicar becas salario para paliar el coste de oportunidad, basando los criterios de adjudicación en la renta de los candidatos y candidatas.
+@@@ ecp-0777
+@t
+Las políticas que han provocado recortes de más del 40 % en los presupuestos de las universidades públicas, junto con las políticas que han priorizado la deuda pública y han prohibido la contratación de personal, han llevado las plantillas de personal a situaciones límite. Los colectivos dedicados a la investigación, tanto en la universidad como en centros públicos de investigación, están a menudo sujetos a la precarización laboral, causada por la falta de presupuestos y también por la ausencia de una carrera de investigación planificada. Como consecuencia de ello, a menudo los investigadores abandonan su carrera o emigran a países donde pueden continuar desarrollando su tarea.
+
+Por eso proponemos:
+@@@ ecp-0778
+@t
+- Eliminar la limitación de reposición de personal actual, permitiendo que las universidades renueven el personal que se ha jubilado. Favorecer que el personal docente, investigador o de administración y servicios despedido, o “no renovado” en los últimos años tenga posiciones preferentes para la contratación.
+@@@ ecp-0779
+@t
+- Acabar con las situaciones irregulares y el abuso de figuras como la del profesor/a asociado/a para cubrir la falta de personal.
+@@@ ecp-0780
+@t
+- Implementar una carrera investigadora, diseñada gracias a las recomendaciones europeas y a la consulta a los colectivos implicados, para subvertir la situación actual.
+@@@ ecp-0781
+@t
+- Garantizar un salario mínimo a los investigadores e investigadoras en etapa formativa predoctoral y posdoctoral. Su cuantía dependerá de los años de experiencia que acumule cada persona.
+@@@ ecp-0782
+@t
+- Impulsar mecanismos que permitan crear contratos tenure-track destinados a jóvenes investigadores/as que han acabado su formación posdoctoral. Además, garantizaremos la financiación de proyectos que contemplen la contratación de técnicos y técnicas y estudiantes predoctorales o posdoctorales.
+@@@ ecp-0783
+@t
+- Crear contratos de reincorporación específicos para la etapa que sigue a la maternidad y paternidad, para proteger la conciliación laboral y familiar.
+@@@ ecp-0784
+@t
+- Garantizar que las convocatorias sean estables en el tiempo, que tengan un calendario fijo y que cumplan los plazos marcados, tanto para las solicitudes como para las resoluciones.
+@@@ ecp-0785
+@t
+La formación de personal investigador y docente joven es esencial para el progreso de la sociedad y para la supervivencia de las universidades. Las ayudas actuales solo cubren el 30 % de las solicitudes.
+
+Por eso proponemos:
+@@@ ecp-0786
+@t
+- Incrementar las ayudas a personal pre y posdoctoral, de manera que lleguen a cubrir hasta un mínimo del 60 % de las solicitudes.
+@@@ ecp-0787
+@t
+- Impulsar que las ayudas tengan forma de contrato durante toda su duración.
+@@@ ecp-0788
+@t
+- Actualizar el importe de la ayuda, que no ha cambiado desde 2008, de acuerdo con los incrementos en el coste de la vida.
+@@@ ecp-0789
+@t
+Hay que cambiar la escala de valores que rige la evaluación de la investigación y la docencia en la universidad. Los mecanismos de acceso a la carrera de investigación y docencia tienen que ser lógicos, coherentes, unitarios y tienen que evitar la eterna endogamia.
+
+Además, hay que posibilitar que las personas desarrollen su carrera en aquel ámbito donde se sientan más capaces, ya sea en la docencia, en la investigación o en una situación mixta.
+
+En En Comú Podem proponemos:
+@@@ ecp-0790
+@t
+- Hacer más transparentes los procesos de evaluación llevados a cabo por la ANEP para adecuar las evaluaciones a la realidad universitaria, empleando mecanismos que favorezcan la participación de la comunidad universitaria.
+@@@ ecp-0791
+@t
+- Valorar la docencia teniendo en cuenta no solo la cantidad de horas impartidas, sino su calidad. A la vez, valorar positivamente aquellas actividades dedicadas a la divulgación científica.
+@@@ ecp-0792
+@t
+- Graduar la evaluación de acuerdo con la calidad y el impacto de la investigación realizada en cada momento, para valorar también las patentes, la movilidad entre centros y áreas, la organización de congresos y fundamentalmente la ejecución de proyectos colaborativos, sobre todo a nivel internacional
+@@@ ecp-0793
+@t
+- Valorar la gestión realizada por investigadores principales teniendo en cuenta tanto el grado de satisfacción del personal contratado como la gestión realizada a nivel científico; se tendrá en cuenta la calidad y no solo el número de tesis doctorales dirigidas, la obtención de proyectos o de nuevas líneas de investigación.
+@@@ ecp-0794
+@t
+- Consolidar un sistema de seguimiento anual de tesis doctorales.
+@@@ ecp-0795
+@t
+La movilidad de los investigadores se debería fomentar en todas las etapas de su carrera. Las estancias en otros centros no solo permiten adquirir nuevos conocimientos y aprender nuevas técnicas, sino que potencian la cooperación con otros grupos de investigación. Se tiene que entender la movilidad no como una finalidad en sí misma, sino como un medio para conseguir la excelencia investigadora, la cual se tiene que dirigir no únicamente a personas investigadoras españolas en el extranjero, sino también a personal investigador comunitario y de otros países que quieran trabajar en nuestro país.
+
+Además, se tiene que estimular la movilidad intersectorial y entre áreas de conocimiento. En los últimos cinco años la reducción del presupuesto en investigación ha venido acompañada de un descenso en el número de personas investigadoras y de personal de apoyo a la investigación. Algunas de estas personas han encontrado una alternativa a su carrera en otros países, lo cual consideramos como una pérdida.
+
+Por eso nos comprometemos a:
+@@@ ecp-0796
+@t
+- Consolidar planes de movilidad para posibilitar que las personas investigadoras cambien de centro como mínimo una vez en su carrera investigadora. Este hecho permite evitar la endogamia y los favoritismos existentes en la universidad española.
+@@@ ecp-0797
+@t
+- Promover programas que favorezcan el intercambio y la colaboración entre grupos, para mejorar la formación y establecer nuevas redes de cooperación con científicos y científicas y centros de investigación de prestigio internacional.
+@@@ ecp-0798
+@t
+- Garantizar el reconocimiento en el Estado español de la experiencia profesional adquirida en el extranjero, para promover la reincorporación de investigadores/as al sistema español de I+D+i.
+@@@ ecp-0799
+@t
+- Trabajar para desarrollar un programa de retorno para investigadores/as jóvenes expatriados.
+@@@ ecp-0800
+@t
+Los recortes económicos han afectado seriamente a la capacidad de innovación y de producción del sector de la investigación en el estado español. Por otra parte, el proceso de relevo generacional normalizado se está interrumpiendo a causa de la migración del talento a otros países, en los que los y las jóvenes investigadores/as encuentran más oportunidades (fenómeno conocido como brain-drain).
+
+Además, en un momento en el que la investigación resulta vital para promover un cambio de modelo productivo que permita al estado salir de la crisis económica en la que se encuentra, la transferencia del conocimiento se redirecciona hacia el monopolio de las necesidades y el dictado del sector privado.
+
+Por todo ello, nos comprometemos a elaborar un plan en el que participen todas las partes implicadas y que contenga como mínimo los siguientes aspectos:
+@@@ ecp-0801
+@t
+- Establecer un programa de retorno para investigadores/as jóvenes expatriados/as.
+@@@ ecp-0802
+@t
+- Crear una Agencia Estatal Pública para el Fomento de la Transferencia del Conocimiento, con una línea de financiación de proyectos directamente vinculada al ICO.
+@@@ ecp-0803
+@t
+- Introducir la figura de investigador/a júnior en el seno de la normativa actual que reconozca ventajas fiscales y económicas para los organismos públicos y privados que la utilicen.
+@@@ ecp-0804
+@t
+- Duplicar el importe económico de los programas dirigidos al fomento de la investigación y el desarrollo.
+@@@ ecp-0805
+@t
+- Establecer una línea específica de investigación, con una dotación económica que duplique la actual, para los programas de investigación del ámbito de las ciencias sociales y de las humanidades que persigan la transformación social de la ciudadanía, la participación ciudadana y la profundización democrática.
+@@@ ecp-0806
+@t
+La inversión de fondos públicos de investigación tiene que tener un retorno a la sociedad. Por lo tanto, la estrategia científica y tecnológica llevada a cabo por un gobierno tiene que ser transparente, comprometida y tiene que poder ser evaluada por el conjunto de la sociedad.
+
+Los centros de investigación son evaluados de acuerdo con su productividad científica, estrategia que genera un clima de sobrecarga y estrés. Para compensar esta situación se deberían buscar fórmulas de evaluación adicionales que incentiven una mejora en la calidad de vida de sus trabajadores y trabajadoras.
+
+Por eso nos comprometemos a:
+@@@ ecp-0807
+@t
+- Revisar y modificar el gasto 46 (I+D+i) de los presupuestos generales del Estado con el objetivo de reducir, hasta su eliminación, la investigación militar, y revisar la procedencia de los préstamos incluidos en el capítulo VIII, cuya cuantía supone el 62,4 % del total del gasto.
+@@@ ecp-0808
+@t
+- Divulgar los planes de investigación.
+@@@ ecp-0809
+@t
+- Invertir en la investigación dedicada a la ciencia básica, que es necesaria para dotar de contenido las investigaciones aplicadas del futuro.
+@@@ ecp-0810
+@t
+- Invertir en ciencia aplicada a una mejora de la calidad de vida de las personas. Esto incluye: la calidad del aire, agua y alimentos; los tratamientos médicos; el progreso tecnológico; el estudio de planes de cohesión social y con perspectiva de género; métodos de aprendizaje, de participación en la cultura o de otras actividades cívicas; y los procesos productivos sostenibles.
+@@@ ecp-0811
+@t
+- Potenciar aquellas instituciones que apliquen medidas sociales capaces de promover la conciliación familiar, la igualdad de oportunidades y la estabilidad laboral.
+@@@ ecp-0812
+@t
+La financiación pública de la investigación es básica para la consecución de conocimientos científicos y culturales que redundan en el bien común. La inversión privada no tiene capacidad para grandes investigaciones que no dan un rendimiento inmediato. Después de 5 años de recortes hemos retrocedido al nivel de inversión pública en I+D+i de 2007, lo que supone el 1,24 % del PIB. Estamos, por lo tanto, lejos del 2 % de la media europea y del 3 % que invierten países como Alemania o Finlandia. Esto hace que el progreso científico y cultural de nuestra sociedad y el desarrollo del país y de sus perspectivas económicas futuras peligren y provoca que el personal investigador emigre a otros países por falta de recursos.
+
+Por eso proponemos:
+@@@ ecp-0813
+@t
+- Aumentar la inversión pública en I+D+i hasta que llegue al 3 % del PIB, tal como marcan los objetivos Europe 2020 de la Unión Europea.
+@@@ ecp-0814
+@t
+- Fomentar la investigación sobre las problemáticas sociales urgentes.
+@@@ ecp-0815
+@t
+- Fomentar la investigación básica, artística y humanística.
+@@@ ecp-0816
+@t
+- Fomentar la investigación que ayude a la creación de tejido productivo de valor añadido.
+@@@ ecp-0817
+@t
+- Aumentar progresivamente la dotación presupuestaria destinada a I+D+i hasta que alcance al menos el 3 % del presupuesto general del Estado. Este porcentaje del presupuesto tendrá que ir destinado a los diferentes sectores involucrados en el proceso de investigación.
+@@@ ecp-0818
+@t
+- Garantizar la inversión en los sectores de generación de conocimiento, formados por los científicos y centros donde se realiza esta tarea de investigación, incluidas universidades, organismos públicos de investigación y otros centros de I+D+i.
+@@@ ecp-0819
+@t
+- Optimizar los recursos disponibles para la investigación, estimulando la inversión en equipamientos e infraestructuras, promoviendo su uso compartido entre laboratorios, institutos, universidades y parques científicos.
+@@@ ecp-0820
+@t
+- Invertir en los sectores de transferencia y promoción del conocimiento, para que se encarguen de forma efectiva de enlazar los proyectos de investigación, desarrollo e innovación (I+D+i) con las demandas del sector privado y las PYMES; para que se desarrolle la inversión realizada en cooperativas de la economía social y solidaria; y para que sirvan para divulgar el conocimiento científico y tecnológico a la sociedad, especialmente en escuelas e institutos.
+@@@ ecp-0821
+@t
+- Potenciar y colaborar con el sector de financiación que gestiona los recursos públicos y las ayudas europeas, e incentivar la inversión privada hacia la investigación no orientada.
+@@@ ecp-0822
+@t
+El deporte es un derecho de los ciudadanos y las ciudadanas que forma parte de la exigencia actual de calidad de vida y que, por lo tanto, tiene que ser fundamentado con recursos públicos por la Administración.
+
+Las competencias deportivas en el ámbito estatal deberían quedar muy reducidas, en coherencia con los estatutos de autonomía que, como es el caso del de Cataluña, recogen el carácter de competencia exclusiva en esta materia.
+
+El acceso a la práctica del deporte es un derecho que hay que garantizar para que todos y todas puedan disfrutar de los beneficios que supone para la salud y la calidad de vida. También hay que continuar promocionando y mejorando la oferta pública deportiva con una diversidad lo bastante amplia de actividades, que recoja de manera amplia las necesidades de la población en función de la edad, las preferencias y las posibilidades.
+
+El deporte es un instrumento de integración social excelente para las personas con diversidad funcional, para las personas recién llegadas o para colectivos con situaciones de riesgo de exclusión social. También es importante favorecer la práctica de actividades deportivas entre las personas mayores, adaptadas a sus necesidades, no solo por los beneficios que comporta para la salud sino también como espacio de relación social, de manera que se eviten situaciones de aislamiento y soledad.
+@@@ ecp-0823
+@t
+El deporte profesional es una realidad que requiere una regulación eficaz que garantice su incardinación en el sistema deportivo del país. Hay que garantizar especialmente los derechos de los y las deportistas profesionales, la honestidad de la competición y la contribución del deporte profesional al conjunto del sistema. El deporte tiene que ser organizado de forma que respete el medio ambiente y que promueva la aplicación de técnicas y de procedimientos que contribuyan al desarrollo sostenible.
+
+Para alcanzar estos objetivos, y otros, desde En Comú Podem proponemos:
+@@@ ecp-0824
+@t
+- Favorecer que todo el mundo tenga acceso a la práctica del deporte y, por lo tanto, el gobierno del Estado tiene que incentivar, garantizar y dar apoyo económico, a través de las comunidades autónomas, a las políticas y programas deportivos. Asimismo, tiene que garantizar su pluralismo y la igualdad de oportunidades en el acceso a la práctica deportiva, especialmente en el ámbito escolar y entre aquellos colectivos con mayores dificultades.
+@@@ ecp-0825
+@t
+- Ley de Regulación de las Profesiones del deporte. Hace falta una revisión y actualización de la misma que unifique y confiera un marco general e igualitario a todas las comunidades autónomas, otorgue una seguridad jurídica a los profesionales del deporte, clasifique las categorías profesionales, especifique las funciones y atribuciones propias de cada una y señale cómo se tiene que acreditar esta cualificación para acceder legalmente al ejercicio de la profesión
+@@@ ecp-0826
+@t
+- Plan Nacional de Apoyo Integral a la Formación de deportistas de Alto Nivel en Edad Escolar y Universitaria, formación académica y compatibilidad con la actividad deportiva
+@@@ ecp-0827
+@t
+- Plan Estratégico para el Deporte Adaptado asentado sobre cuatro pilares fundamentales:
+@@@ ecp-0828
+@t
+- Crear un área específica de Deporte Adaptado en el Consejo Superior de Deportes que se encargue de:
+ - La promoción, la detección de talentos, la tecnificación y el alto rendimiento en el Deporte Adaptado.
+ - El fomento de actividades de promoción del deporte adaptado con deportistas en edad escolar.
+@@@ ecp-0829
+@t
+- La coordinación del Comité Paralímpico Español y otros centros estatales dependientes del Ministerio de Sanidad para la captación de deportistas con discapacidad.
+@@@ ecp-0830
+@t
+- El impulso de planes de formación técnica adecuada en materia de discapacidad para técnicos y técnicas y oficiales deportivos/as.
+@@@ ecp-0831
+@t
+- La evaluación de las instalaciones de entrenamiento de los y las deportistas paralímpicos para fomentar su mejora y ampliación.
+@@@ ecp-0832
+@t
+- La violencia en los espectáculos deportivos es una lacra que hay que erradicar definitivamente con la aplicación de la Ley contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte.
+@@@ ecp-0833
+@t
+- Se tiene que continuar trabajando para la prevención y sanción del dopaje en el deporte a partir de la Ley de protección de la salud y contra el dopaje.
+@@@ ecp-0834
+@t
+- El deporte de élite, que genera mucho dinero, tiene que tener una tasa que revierta directamente en el deporte de base cuando se hagan grandes transacciones a la hora de hacer fichajes.
+@@@ ecp-0835
+@t
+- Creación del Fondo social del deporte para dotar de financiación el deporte de mediación, el impulso del deporte en zonas deprimidas o de intervención social, la investigación y difusión y el valor añadido del deporte mediante I+D+I
+@@@ ecp-0836
+@t
+- Promover el reconocimiento de las selecciones catalanas, y revisar el concepto de exclusividad a favor del Estado en la participación en competiciones deportivas oficiales de carácter internacional y, por lo tanto, la exclusividad de las federaciones españolas en lo que respecta a la gestión de programas coherentes y globales de deporte de élite.
+@@@ ecp-0837
+@t
+- Supresión de los anuncios de apuestas deportivas en la franja horaria de la retransmisión televisiva y en horarios de audiencia juvenil, respetando la directiva de televisión sin fronteras.
+@@@ ecp-0838
+@t
+Demasiados años, y de nuevo una legislatura de ataque y menosprecio a la cultura y al sector cultural. Hay que revertir la situación y hace falta un nuevo enfoque de la política cultural en el Estado que reconozca la plurinacionalidad, la existencia y promoción de diferentes tradiciones y realidades culturales, que clarifique y blinde las competencias en cultura y garantice el acceso a la cultura, la expresividad cultural y un nuevo modelo de gobernanza. Hace falta un cambio drástico a nivel de todo el Estado en lo que respecta a la política cultural con un nuevo marco económico, laboral y jurídico para impulsar los sectores culturales. En este sentido hay que recordar la competencia plena que el Estatuto de Cataluña reconoce en el ámbito de las políticas culturales. En esta legislatura hay que reconocer, gracias a nuestro papel impulsor conjuntamente con los sectores y diferentes iniciativas de administraciones de CCAA, el avance en la regulación de derechos y deberes de los y las artistas y creadores con una aprobación de un conjunto de medidas mediante el Estatuto del Artista que en esta próxima legislatura hay que acabar concretando y desplegando
+@@@ ecp-0839
+@t
+Con el objetivo de velar por la independencia del sector cultural y garantizar el conocimiento; la producción; la creación; la diversidad; el acceso; las buenas prácticas y la gestión responsable, democrática y transparente; la sostenibilidad; la promoción; la conservación; y la difusión de la cultura, al margen de las contingencias y los cambios políticos.
+
+Al amparo de este Pacto por la Cultura, se impulsarán reformas legislativas.
+@@@ ecp-0840
+@t
+- Impulsar la necesaria Ley de las Enseñanzas Artísticas Superiores para reconocer estas enseñanzas en su regulación y titulación como enseñanzas superiores con plena equiparación a las enseñanzas universitarias en su normativa en lo que respecta a las estructuras de funcionamiento, la categoría, la independencia, la autonomía, la tipología y la denominación de los títulos ofrecidos (grado, máster y doctorado), el estatuto del alumnado y el nivel del cuerpo y el régimen retributivo del profesorado.
+@@@ ecp-0841
+@t
+- Ley de las artes. Una ley que reconozca el marco general regulador en los aspectos formativo, de difusión, de exhibición, educativo y de los derechos y deberes de los espectadores y los creadores, artistas y profesionales de las artes en sus diferentes disciplinas y la concreción en ley del Libro, de la Música, de las Artes escénicas o del Cine
+@@@ ecp-0842
+@t
+Después de años de ataque frontal a la cultura desde el gobierno central es urgente un plan de choque que revierta la vulneración de la garantía de derechos culturales a la ciudadanía. En este sentido, hay que desarrollar un gran paquete de medidas que dé respuesta a la situación de emergencia creada y hacerlo desde el consenso y la construcción colectiva de alternativas a la realidad actual.
+
+En este sentido, proponemos:
+@@@ ecp-0843
+@t
+- Una nueva fiscalidad para la cultura: con la aplicación de un IVA del 4 % (IVA superreducido) para todos los servicios, instrumentos y productos culturales, haciendo desgravaciones fiscales en la financiación de producciones culturales de hasta el 30 % para cine y otras tipologías de producciones de cultura en vivo, y con deducciones en el impuesto de sociedades para pequeñas empresas culturales.
+@@@ ecp-0844
+@t
+- Una nueva ley de mecenazgo y fundaciones para impulsar y favorecer la participación de los sectores económicos en la cultura, con un incremento de la cuota de deducción del IRPF y del impuesto de sociedades (del 25 % al 60 % y del 35 % al 70 %), con la posibilidad de dación en pago de la cuota autonómica de los impuestos estatales cedidos, incentivos fiscales a la compra y la donación de obras a instituciones públicas, incluyendo cuando el autor esté vivo y con deducciones fiscales en donaciones para proyectos de crowdfunding.
+@@@ ecp-0845
+@t
+- Despliegue del marco laboral y las medidas que la aprobación del Estatuto del artista incorpora y reconoce, entre otras medidas, el reconocimiento de la discontinuidad en la actividad y la preparación previa, la consideración en la base de cálculo de la irregularidad de los ingresos y la deducción por gastos de material y transporte, la creación de la figura del autónomo dedicado a profesiones culturales con un régimen de seguridad social propio, y el reconocimiento de la representatividad de las asociaciones profesionales en la negociación colectiva y en la financiación correspondiente.
+@@@ ecp-0846
+@t
+La cultura es competencia exclusiva según el Estatuto de Cataluña. Dado el despliegue competencial de la cultura, garantizando el principio de subsidiariedad y de igualdad para todo el mundo, hay que ejecutar los traspasos competenciales, cumplir con el principio de subsidiariedad y articular las medidas de proyección exterior de la realidad pluricultural de forma integradora y a la vez singular de cada una de las culturas que conforman el Estado.
+
+En este sentido, medidas concretas que hay que tomar:
+@@@ ecp-0847
+@t
+- Políticas de reconocimiento de la pluriculturalidad: aumento del presupuesto a fondos destinados a la edición y a la difusión de las diferentes culturas que conforman el estado español, más ayudas a las traducciones, más presupuesto a la internacionalización de las culturas. Reconversión del Instituto Cervantes con una apuesta pluricultural y plurilingüística, y coordinación con las otras instituciones nacionales (en el caso catalán, con el Institut Ramon Llull y el Institut d’Estudis Catalans). Facilitación de la cooperación y de la comunicación cultural entre las diferentes comunidades autónomas, y especialmente establecimiento de redes estables culturales de los territorios de habla común.
+@@@ ecp-0848
+@t
+- Traspasos de titularidades: traspaso de la titularidad del Museo Arqueológico de Tarragona, Ejecución de la biblioteca Provincial de Barcelona convirtiéndola en un nuevo servicio de centralidad urbana y de innovación y nuevas tecnologías digitales, cambio legislativo, traspaso de los archivos provinciales y de los fondos propios del Archivo de la Corona de Aragón y hacer operativo el Patronato del Archivo de la Corona de Aragón, revitalizando el centro y su proyección cultural e histórica, cumplimiento inmediato de la ley del retorno de la totalidad de los “Papeles de Salamanca” y hacer efectivo su retorno.
+@@@ ecp-0849
+@t
+- Recuperar la aportación del Estado a la financiación de las grandes instituciones culturales catalanas y la aportación a Barcelona como capitalidad
+@@@ ecp-0850
+@t
+Hay que repensar las bases de nuestro modelo de gobernanza cultural, entendiendo la cultura como un bien común. La cultura cuenta con la aportación que hacen las diversas administraciones públicas, con la creatividad, con una ciudadanía activa, con los sectores de la cultura y con la larga y potente tradición asociativa cultural. A la vez, la cultura no está aislada de la relación con otros ámbitos centrales de la política pública, como la educación, la investigación científica, el conocimiento. Hace falta un modelo de gobernanza que incorpore a todos los actores con un solo objetivo: una ciudadanía culturalmente más activa.
+
+Por eso proponemos:
+@@@ ecp-0851
+@t
+- Aprobar normativas que establezcan el marco de las diferentes políticas que se tienen que desarrollar desde la perspectiva de un nuevo modelo de gobernanza de la gestión cultural, con el desarrollo de regulaciones que fomenten que los equipamientos se gestionen a partir de un contrato-programa y que se realicen concursos públicos para el nombramiento de las direcciones, abriendo a la participación sus espacios de decisión.
+@@@ ecp-0852
+@t
+- Medidas de fomento de modelos de contratación pública que aseguren un trato ético a los trabajadores y trabajadoras de la cultura, asegurando sus derechos.
+@@@ ecp-0853
+@t
+- Plan de fomento de la cultura de base que permita un empoderamiento mayor de toda la comunidad cultural y de la ciudadanía en general.
+@@@ ecp-0854
+@t
+- Incrementar el peso y la participación municipal en el fomento de la cultura apostando por la cultura de proximidad como modelo de gobernanza.
+@@@ ecp-0855
+@t
+- Potenciar la relación entre los ámbitos de la cultura y la educación.
+@@@ ecp-0856
+@t
+La propiedad intelectual se tiene que entender como un derecho que fomente la creación y no como un elemento que constriñe el acceso a la cultura.
+
+Desde esta filosofía se propone:
+@@@ ecp-0857
+@t
+- Reformar la ley de la propiedad intelectual, adaptándola a las legislaciones más avanzadas en el marco de hacer compatibles los derechos de autor, el impacto de las nuevas tecnologías, los nuevos factores y agentes que intervienen en los derechos de autor, y la sociedad, conciliando los necesarios derechos de autor y la accesibilidad universal y los derechos de los usuarios. Las líneas maestras de esta nueva ley tienen que ser: Revisión del canon, tanto del concepto como de la financiación y los mecanismos de lucha contra la piratería anulando la conocida ley Sinde-Wert. Revisión y reforma de las sociedades de gestión de derechos
+@@@ ecp-0858
+@t
+- Dominio público de todos los fondos en propiedad y/o depósito en las instituciones públicas.
+@@@ ecp-0859
+@t
+- Plan de fomento de la cultura libre.
+@@@ ecp-0860
+@t
+Hay un consenso generalizado sobre la importancia de la cultura como instrumento de progreso social. Sin embargo, las razones de género todavía son motivo de discriminación en el acceso y la producción cultural. Esta discriminación no solo se produce en términos cuantitativos, sino también cualitativos: hay que erradicar las reglas masculinizadas del sector y crear metodologías nuevas, para permitir la construcción de imaginarios más democráticos y adoptar la diversidad de género como principio.
+
+Con este objetivo, proponemos:
+@@@ ecp-0861
+@t
+- Reequilibrar los presupuestos con acciones positivas para descentralizar y democratizar la cultura, para que los colectivos que se han visto discriminados tomen el protagonismo en ella.
+@@@ ecp-0862
+@t
+- Se implementarán medidas positivas en la adquisición y la gestión del patrimonio, para permitir el descubrimiento o la recuperación del olvido de la obra de mujeres creadoras o personas que hayan sido invisibilizadas por razón de orientación sexual o identidad de género.
+@@@ ecp-0863
+@t
+- Fomentar la creación cultural con perspectiva de género.
+@@@ ecp-0864
+@t
+- Garantizar que los eventos culturales de titularidad pública o que cuenten con ayudas o subvenciones adopten la diversidad de género como principio, tanto en lo que respecta a las personas participantes como a los contenidos.
+@@@ ecp-0865
+@t
+- Incluir una guía de buenas prácticas en materia de género en todas las instituciones culturales de titularidad pública y promover su adopción por parte de las de titularidad privada, así como velar por el cumplimiento de los planes de igualdad y la presencia de agentes de igualdad en las instituciones.
+@@@ ecp-0866
+@t
+- Cumplimiento de igualdad en la composición de jurados y en la representación pública en las instituciones culturales
+@@@ ecp-0867
+@t
+Nuestras calles, plazas, edificios históricos y otros elementos históricos son un legado con un valor incalculable que nos han dejado los que nos han precedido. Estudiar y entender la relevancia de este patrimonio cultural contribuye a comprendernos a nosotros mismos hoy y avanzar como sociedad cohesionada y democrática.
+
+Para ello hay que actualizar el marco legal mediante la renovación de la ley vigente, datada de 1985, de manera que apostamos por:
+@@@ ecp-0868
+@t
+- Renovar la Ley de patrimonio histórico español por una nueva Ley del patrimonio cultural para integrar en ella el Patrimonio Mundial y el sello del Patrimonio Europeo, de manera que se articulen las leyes autonómicas y políticas locales dotándose de un plan de gestión económica, una política fiscal de todos los niveles de protección y una promoción de la rehabilitación, suprimida por el Gobierno del PP en 2013.
+@@@ ecp-0869
+@t
+- Incorporar el valor de la preservación y el fomento del patrimonio y el paisaje material y cultural de manera transversal en el conjunto de actuaciones que se emprendan desde las administraciones.
+@@@ ecp-0870
+@t
+- Elaborar un plan de financiación y gestión económica y un sistema de retorno de los recursos mediante las tasas turísticas.
+@@@ ecp-0871
+@t
+- Desarrollar una política fiscal gradual, que dé respuesta a todos los niveles de protección y no solo a un solo nivel, como pasa actualmente.
+@@@ ecp-0872
+@t
+- Apostar por la sostenibilidad, promocionando la rehabilitación general en las ciudades, destinando recursos a la investigación y protegiendo los núcleos históricos del impulso especulativo turístico velando por evitar los fenómenos de gentrificación que se puedan derivar de ello
+@@@ ecp-0873
+@t
+- Modificar el 1 % cultural, cambiar las orientaciones y los destinos atendiendo a las diferentes vertientes patrimoniales materiales e inmateriales. Aumentar y mejorar la distribución territorial y establecer unas fórmulas claras de acceso a las administraciones locales con intermediación de los gobiernos correspondientes. Impulsar la creación contemporánea y garantizar sus usos públicos y sociales y favorecer la coproducción social en la salvaguarda, mantenimiento y gestión del patrimonio.
+@@@ ecp-0874
+@t
+En Comú Podem apuesta por potenciar la lengua catalana y el occitano en Arán como instrumento de igualdad de oportunidades, de cohesión social y de ciudadanía.
+
+En este sentido, propone la consecución de los objetivos generales siguientes:
+@@@ ecp-0875
+@t
+- Recuperar la plena normalidad del uso del catalán como lengua propia de Cataluña en todos los ámbitos de la sociedad.
+@@@ ecp-0876
+@t
+- Conseguir el reconocimiento y la promoción exterior de la lengua catalana, a todos los niveles.
+@@@ ecp-0877
+@t
+- Hacer efectiva la realidad plurilingüe del Estado español
+@@@ ecp-0878
+@t
+- Con base en estos objetivos generales, En Comú Podem propone:
+@@@ ecp-0879
+@t
+- Oficialidad dentro del propio territorio y cooficialidad en los órganos y las instituciones que comparten las cuatro lenguas del Estado: oficialidad oral y escrita en el Congreso, en el Senado, en el resto de instituciones, órganos y empresas que comparten; oficialidad oral y escrita en la Administración de Justicia (los radicados en la CA, CGPJ, TS, TC).
+@@@ ecp-0880
+@t
+- Reconocer efectivamente la igualdad de derechos para los y las hablantes de las cuatro lenguas oficiales en el Estado español. Adecuación de la legislación sectorial al principio de personalidad en el ámbito español.
+@@@ ecp-0881
+@t
+- Adecuar las normativas que imponen el uso de la lengua castellana en el mundo socioeconómico a la realidad plurilingüe del Estado y a los derechos lingüísticos de los hablantes.
+@@@ ecp-0882
+@t
+- Asegurar la presencia de las lenguas españolas diferentes de la castellana en las radios y televisiones públicas y privadas en horarios no marginales. Garantizar desconexiones. Dar cobertura estatal a las emisoras que dependen de los gobiernos autonómicos y que emiten en lenguas diferentes de la castellana.
+@@@ ecp-0883
+@t
+- Reconocer efectivamente (el Estado) la unidad de la lengua catalana.
+@@@ ecp-0884
+@t
+- Hacer cooperar a los organismos competentes en materia de política lingüística de los territorios de lengua catalana. Establecer un acuerdo entre los gobiernos de los diferentes territorios para promover el desarrollo del patrimonio lingüístico y cultural común.
+@@@ ecp-0885
+@t
+- Hacer reconocer plenamente la lengua catalana en las instituciones europeas.
+@@@ ecp-0886
+@t
+- Cumplir la Carta Europea de las Lenguas Regionales y Minoritarias. Hacer la transición del modelo jurídico monolingüista castellano a una regulación jurídica del pluralismo lingüístico, interpretando el mandato constitucional de los artículos 3.2 y 3.3 en los términos de la Carta Europea.
+@@@ ecp-0887
+@t
+- Ley de lenguas que reconozca la realidad plurilingüe del Estado español. Alcanzar un acuerdo sobre plurilingüismo en los aspectos simbólicos y regular el uso de las lenguas en el Congreso y en el Senado. Reconocer también, en este marco, las lenguas no oficiales
+@@@ ecp-0888
+@t
+Si bien la igualdad de mujeres y hombres es un principio recogido en nuestros textos legales, las mujeres continuamos ocupando posiciones desiguales en un sistema que sigue reproduciendo expresiones patriarcales tan salvajes como las violencias machistas y los feminicidios. La discriminación por razón de género, la vulneración de los derechos económicos de las mujeres o las persistentes formas de control y tutela de la autonomía de las mujeres sobre el propio cuerpo son, entre otras, constataciones de un modelo de sociedad que no ha conseguido erradicar el machismo impuesto por un sistema heteropatriarcal.
+
+Sin las mujeres los derechos no son humanos. Sin las mujeres no hay democracia. Es una cuestión inapelable. Queremos avanzar hacia una sociedad que garantice la justicia de género, que haga efectivos los derechos humanos para las mujeres y que permita avanzar en su consolidación y acabe con las violencias machistas. Queremos y exigimos una sociedad que respete la diversidad de las personas LGTBI+, la diversidad afectiva sexual y de identidad y expresión de género. Una sociedad que incluya la diversidad como valor. Una sociedad para vivir vidas libres de imposiciones patriarcales.
+@@@ ecp-0889
+@t
+Es desde el reconocimiento de las aportaciones de los feminismos a la mejora del bienestar colectivo y a la consolidación de los derechos humanos, desde donde presentamos las propuestas programáticas con las que queremos construir las nuevas políticas para transformar nuestro modelo de sociedad, para conquistar la justicia social y de género, para completar nuestra democracia y para garantizar sostener la vida y el planeta.
+@@@ ecp-0890
+@t
+Desde la Declaración y Plataforma de Acción de Beijing, la transversalidad de género se ha mostrado como la herramienta más efectiva para introducir la perspectiva de género en todas las políticas públicas, para que tengan en cuenta de manera efectiva la diferencia de necesidades y problemas de mujeres y hombres en todos los aspectos de la vida.
+@@@ ecp-0891
+@t
+- Crear un Ministerio de Feminismos y Diversidad con un presupuesto suficiente para desarrollar planes de trabajo efectivos a nivel estatal. Este ministerio velará por la transversalidad de género y la perspectiva de género en todas las áreas de gobierno, haciendo que la transversalidad de género esté presente en todas las nuevas leyes, normas y políticas. Y estableciendo medidas para la transversalidad de género en todos los ministerios, en todas las secretarías generales y en todos los órganos de gobierno.
+@@@ ecp-0892
+@t
+- Elaborar los presupuestos con perspectiva de género en todos los ministerios y en todas las áreas, así como llevar a cabo auditorías con visión de género para revisar las partidas presupuestarias ya aprobadas y en proceso de aprobación y regular la distribución equitativa del gasto público con perspectiva de género. Esto implica: recoger los indicadores presupuestarios de ingresos y gastos desagregados por sexo; visibilizar a las personas a las que va destinado el gasto público e incorporar el criterio de género en la asignación de los recursos públicos; contabilizar el trabajo productivo no remunerado a la hora de planificar la política económica; incorporar el trabajo reproductivo a las estadísticas oficiales; garantizar la elaboración de información sensible al género desagregando los datos por sexo.
+@@@ ecp-0893
+@t
+- Analizar, hacer pública y corregir, por parte de toda administración del Estado, la brecha salarial y que todos los contratos públicos tengan cláusula de género contra la brecha salarial, para velar por la corresponsabilidad y prevenir el acoso
+@@@ ecp-0894
+@t
+- Velar por la inclusión de la equidad de género en las empresas públicas. Estas tienen que estar obligadas a tener plan de igualdad, y a tener objetivos de género en todo aquello que desarrollen
+@@@ ecp-0895
+@t
+- Avanzar en la ampliación y mejora de la Ley Orgánica para la Igualdad efectiva de Mujeres y Hombres en los siguientes aspectos: obligatoriedad de los planes de igualdad en la administración y en empresas con plantillas de menos de 150 personas, medidas para abordar el techo de cristal y la paridad, creación de la figura profesional de agentes de igualdad, supresión de los conciertos con centros que segreguen por sexo y establecer la paridad en los órganos de representación escolar, entre otros.
+@@@ ecp-0896
+@t
+- Una vez al año se rendirá cuentas de forma pública, para describir los avances alcanzados en igualdad de género.
+@@@ ecp-0897
+@t
+En la actualidad, las mujeres todavía concentran los salarios más bajos, las jornadas parciales y los trabajos peor remunerados. Esto tiene un impacto en los ingresos, en las prestaciones por desempleo (más bajas y cortas que las de los hombres) y en las pensiones de jubilación (más bajas y a menudo no contributivas).
+@@@ ecp-0898
+@t
+- Impulsar un plan de choque contra la precariedad laboral femenina que incluya la creación de empleo de calidad y también la eliminación de la discriminación laboral de las mujeres (brecha salarial, segregación horizontal y vertical, etc.).
+@@@ ecp-0899
+@t
+- Eliminar la tributación conjunta de los matrimonios en el IRPF e impulsar medidas de fomento de la autonomía económica de las mujeres.
+@@@ ecp-0900
+@t
+- Tasa Rosa: Eliminar la generización que se produce en los productos y servicios dirigidos a las mujeres y que pueden repercutir en un incremento del IVA en productos específicamente de consumo femenino.
+@@@ ecp-0901
+@t
+- Incluir de manera efectiva y plena a las trabajadoras del hogar en el Régimen General de la Seguridad Social y en el Estatuto de los Trabajadores y las Trabajadoras.
+@@@ ecp-0902
+@t
+- Aumentar las pensiones no contributivas hasta el mínimo de las contributivas.
+@@@ ecp-0903
+@t
+- Tener en cuenta, para la base cotizable de la jubilación, todos los momentos cotizados en la vida laboral: dar el mismo valor a todas las incursiones temporales dentro del mundo del trabajo oficial, incluyendo los cambios personales en el transcurso de los diferentes ciclos de la vida y consiguiendo romper con el modelo homogeneizador masculino de participación en el mercado laboral.
+@@@ ecp-0904
+@t
+- Abordar, como plan de choque, la mejora de las pensiones de viudedad más bajas, hasta que constituyan el 75 % del salario o de la pensión de la pareja y que lleguen al 100 % en caso de que los ingresos resultantes sean inferiores a los índices de renta mínima.
+@@@ ecp-0905
+@t
+- Impulsar un nuevo pacto social para el sistema de pensiones que supere el actual concepto de derecho derivado de la pareja y lo transforme en derecho garantizado por la condición ciudadana.
+@@@ ecp-0906
+@t
+- Garantizar que las personas trans no vean vulnerados los derechos laborales y el acceso al mercado de trabajo por el hecho de haber realizado una transición en el género.
+@@@ ecp-0907
+@t
+Establecer nuevos pactos sociales que otorguen valor al trabajo de cuidados y que aborden tanto la relación dinámica entre mundo productivo y mundo reproductivo, como las formas en que esta relación reproduce las desigualdades de género en la actualidad. Por eso, impulsaremos una Ley de promoción de la corresponsabilidad y la sostenibilidad de la vida con mirada integral y global, que incluya los siguientes elementos:
+@@@ ecp-0908
+@t
+- Impulsar permisos remunerados para atender necesidades familiares de cuidado sin perjudicar los derechos laborales y sociales de las personas trabajadoras.
+@@@ ecp-0909
+@t
+- Equiparar de forma efectiva los permisos de paternidad a los de maternidad, alargándolos (por nacimiento, adopción o acogida) para todas las personas trabajadoras, haciéndolos intransferibles y pagados al 100 %. Ampliándolos progresivamente hasta los 6 meses; incluyendo a todas las personas progenitoras independientemente del sexo, la opción sexual o el tipo de familia.
+@@@ ecp-0910
+@t
+- Impulsar los cambios necesarios para vestir la Ley de promoción de la corresponsabilidad y la sostenibilidad de la vida, plenamente efectiva, en normas laborales o regulaciones de servicios sociales, educación o salud.
+@@@ ecp-0911
+@t
+- Visibilizar la importancia de alcanzar la corresponsabilidad hacia los cuidados y la sostenibilidad de la vida por parte de los múltiples agentes sociales y económicos. Realizar de forma anual la encuesta de los usos de los tiempos.
+@@@ ecp-0912
+@t
+- Impulsar actuaciones laborales, socioeducativas y comunitarias dirigidas a fomentar la corresponsabilidad de los hombres en los cuidados.
+@@@ ecp-0913
+@t
+- Promover el Pacto nacional por el reparto equitativo de los trabajos y la racionalización de los tiempos y los horarios que implique a administraciones, empresas, agentes sociales y la ciudadanía. Crear un debate ciudadano sobre la organización de los tiempos de trabajo productivo o laborales y de los tiempos para la sostenibilidad de la vida, la cotidianidad, el disfrute, la afectividad, etc. Para abordar uno de los factores clave para superar las desigualdades de género hay que profundizar en la división sexual de los trabajos y avanzar en la incorporación de los hombres al cuidado y los trabajos reproductivos y domésticos. Un pacto que ponga las bases para dar un giro hacia un sistema económico sostenible ecológicamente y humanamente, que sea realmente equitativo para mujeres y hombres.
+@@@ ecp-0914
+@t
+- Por eso, dentro de este gran acuerdo hay que promover medidas para la racionalización de los horarios laborales para que no determinen la vida y el resto de ámbitos de las personas.
+@@@ ecp-0915
+@t
+Hay que garantizar el derecho a decidir sobre el propio cuerpo y a hacerlo de forma libre y segura, sobre los cuerpos, las sexualidades y las maternidades, con normativas y estructuras públicas.
+@@@ ecp-0916
+@t
+- Despenalizar la interrupción voluntaria del embarazo, garantizando el derecho de las mujeres a decidir sobre su sexualidad y su maternidad de forma libre, segura y gratuita. Derogar en consecuencia la reforma de la Ley de salud sexual y reproductiva y de interrupción voluntaria del embarazo sobre la imposición a las chicas de 16 y 17 años de obtener el consentimiento paterno o materno, incluso en casos de violencia.
+@@@ ecp-0917
+@t
+- Avanzar en las garantías legislativas por los derechos sexuales y reproductivos e incluir la educación afectiva y sexual en los currículos de la enseñanza obligatoria, reconociendo y visualizando la diversidad afectiva sexual y de identidad y expresión de género. Erradicar los discursos cisexistas de los currículos escolares.
+@@@ ecp-0918
+@t
+- La planificación y el desarrollo con eficacia de la accesibilidad a los métodos anticonceptivos dentro de la cartera de servicios de la red pública, la mejora y garantía del acceso de las mujeres a la interrupción voluntaria del embarazo de forma segura, gratuita y con la máxima calidad, la derogación de los aspectos de la ley en los que el Estado ejerce una tutela sobre los derechos de las mujeres, lesionando así su autonomía, tanto en lo que respecta a los tres días de reflexión obligatorios antes de la práctica de un aborto como por la necesidad de acompañamiento de las mujeres de 16 y 17 años.
+@@@ ecp-0919
+@t
+- Garantizar el acceso universal a una atención de calidad de la salud sexual y reproductiva de todas las mujeres y el despliegue de los recursos de atención que prevé la Ley de salud sexual y reproductiva.
+@@@ ecp-0920
+@t
+- Garantizar el derecho de las mujeres que se someten a la donación de óvulos obligando a empresas a velar por su salud y evaluar los impactos
+@@@ ecp-0921
+@t
+- Recuperar el derecho a la salud pública universal y gratuita para todas y garantizar el derecho de acceso a la tarjeta sanitaria a todas las mujeres embarazadas.
+@@@ ecp-0922
+@t
+- Regular la objeción de conciencia para que el derecho a la atención pública en la interrupción voluntaria del embarazo, tanto farmacológica como quirúrgica, quede totalmente garantizado allí donde haya financiación pública y convenios de colaboración, velando especialmente por la equidad territorial.
+@@@ ecp-0923
+@t
+- Garantizar legalmente y sin ninguna ambigüedad el acceso en igualdad de condiciones y en todo el Estado de todas las mujeres a las técnicas de reproducción asistida en la salud pública, independientemente de la orientación sexual, el estado civil y la situación personal o afectiva.
+@@@ ecp-0924
+@t
+- Adecuar los protocolos de reproducción asistida a las diferentes realidades de usuarias para evitar un trato heteronormativo y una excesiva medicalización de las mujeres sin problemas de fertilidad.
+@@@ ecp-0925
+@t
+- Modificar los formularios administrativos en los procesos de reproducción asistida para reflejar en ellos la diversidad familiar.
+@@@ ecp-0926
+@t
+- Elaborar un protocolo desde el Sistema Nacional de Salud que establezca la metodología para acompañar a las personas trans desde los servicios públicos de salud.
+@@@ ecp-0927
+@t
+- Aprobar una ley para el cambio de nombre y de sexo en la documentación oficial sin requisitos, que incluya a menores de edad. A día de hoy, el cambio de nombre y de sexo en la documentación oficial, así como las modificaciones corporales de las personas trans están sujetos a un diagnóstico de trastorno mental. Este paradigma médico ha sido ampliamente cuestionado por diversos organismos e instituciones y diversos países de todo el mundo han legislado para asegurar un abordaje de las necesidades de las personas trans desde un marco integral y despatologizador.
+@@@ ecp-0928
+@t
+- Desplegar en todo el territorio programas socioeducativos (no médicos) de información y atención a personas trans, a personas de género no binario, a personas en proceso de cuestionamiento de la propia identidad o expresión de género y sus entornos.
+@@@ ecp-0929
+@t
+- Restablecer el Plan Nacional sobre el Sida con suficiente dotación de recursos económicos y de personal, y reincorporar su secretaría al Ministerio de Sanidad. Los recortes en las políticas de salud pública en VIH/SIDA desde que se inició la crisis económica son cercanos al 90 %, y, así, el Plan Nacional sobre el SIDA no afronta esta epidemia, y no desarrolla medidas efectivas para la prevención, la atención y la lucha contra la discriminación y el estigma de las personas seropositivas. El aumento de nuevas infecciones hace necesario replantear estas políticas de austeridad
+@@@ ecp-0930
+@t
+- Elaborar una estrategia integral, entre comunidades autónomas, entidades, agentes sociales y la comunidad científica, de prevención, sensibilización e información sobre el VIH y otras infecciones de transmisión sexual (ITS), de promoción de la salud y de los derechos sexuales y reproductivos, para eliminar el estigma y las discriminaciones.
+@@@ ecp-0931
+@t
+- Garantizar el derecho de todas las personas con VIH/SIDA a recibir una asistencia integral y un trato respetuoso en la sanidad pública, independientemente de la condición laboral o la situación administrativa.
+@@@ ecp-0932
+@t
+- Crear campañas institucionales sobre la discriminación en relación con el VIH/SIDA, luchar contra la serofobia en el ámbito laboral y proteger a los grupos de personas más vulnerables con apoyo material y programas psicosociales.
+@@@ ecp-0933
+@t
+Las violencias machistas son un grave atentado contra los derechos de las mujeres y, tal y como las define la OMS, son una problemática de salud pública. Precisamente porque son una vulneración de derechos y atentan contra la libertad de las mujeres, proponemos medidas urgentes y de cuestión de Estado:
+@@@ ecp-0934
+@t
+- La violencia machista como cuestión de Estado. Crear un gran pacto social que elabore las recomendaciones y las medidas para la lucha contra la violencia machista. El acuerdo estará integrado, además, por las organizaciones feministas de defensa de los derechos de las mujeres.
+@@@ ecp-0935
+@t
+- Reforma de la Ley integral contra la violencia de género, con la finalidad de introducir las violencias machistas en todas las formas de expresión y para la redefinición de los conceptos de “violencia machista” y “feminicidio”. Construcción del Observatorio de las Violencias Machistas.
+@@@ ecp-0936
+@t
+- Desplegar un plan de medidas urgentes para un abordaje integral de las violencias machistas con recursos y servicios para la prevención, la detección, la protección, la formación, la atención y la reparación, garantizando una dotación presupuestaria suficiente como para asegurar la eficacia de las medidas integrales reguladas por ley y dar apoyo a los ayuntamientos y los recursos de proximidad. Hay que garantizar los derechos de atención, recuperación y reparación de las mujeres y sus hijas y sus hijos. Se creará también un procedimiento de actuación institucional ante los feminicidios, que condene institucionalmente el hecho y asegure la atención y el apoyo a familiares y comunidad.
+@@@ ecp-0937
+@t
+- Implementar el Convenio de Estambul y cumplir las recomendaciones de la Convención para la eliminación de todas las formas de discriminación contra la mujer (CEDAW, en inglés). Dar formación obligatoria y suficiente en perspectiva de género y en violencias machistas a cuerpos de seguridad y órganos judiciales. Crear figuras de apoyo en el acompañamiento y la información en cuerpos de seguridad y órganos judiciales. Revisar las herramientas de evaluación de riesgo y la aplicación que se hace de ellas. Aumentar los servicios de peritaje (médico y psicológico) y garantizar su formación especializada, especialmente en la evaluación de hijos e hijas.
+@@@ ecp-0938
+@t
+- Reformar la legislación para garantizar medidas adecuadas y efectivas para que los antecedentes de violencia doméstica sean tenidos en cuenta al estipular los derechos de custodia y visita relativos a hijos e hijas, y para que el ejercicio de los derechos de visita o custodia no ponga en peligro la seguridad de las víctimas de la violencia, incluyendo a hijos e hijas. Garantizando su atención y acompañamiento social y terapéutico.
+@@@ ecp-0939
+@t
+- Desarrollar una estrategia de prevención transversal de las violencias heteropatriarcales, teniendo en cuenta las TIC, así como una estrategia de mejora de la detección en educación, salud y servicios sociales.
+@@@ ecp-0940
+@t
+- Implementar protocolos específicos para las violencias machistas en los ámbitos laboral, familiar y comunitario: mutilación genital femenina (MGF), matrimonios forzados, agresiones y acoso sexual…
+@@@ ecp-0941
+@t
+- Crear un modelo de abordaje de las violencias sexuales desde la perspectiva de la libertad sexual. Garantizando una atención de calidad en todo el territorio, en todas las edades y tipologías.
+@@@ ecp-0942
+@t
+Lesbianas, gais, bisexuales, trans e intersexuales todavía sufren violencias directas, simbólicas e institucionales, en nuestra sociedad. A pesar de los avances legislativos, los prejuicios sobre la diversidad sexual y de género posibilitan discriminaciones como el bullying escolar o el no reconocimiento de la diversidad familiar y de género en las administraciones públicas.
+
+Para proteger de manera efectiva los derechos y las libertades de lesbianas, gais, bisexuales, trans e intersexuales en todo el Estado, proponemos:
+@@@ ecp-0943
+@t
+- Aprobar una ley integral contra la LGTBIfobia que garantice el derecho a la igualdad y a la no discriminación en todos los ámbitos sociales y en todas las etapas de la vida de las personas LGTBI+.
+@@@ ecp-0944
+@t
+- Establecer un Observatorio Estatal contra la LGTBIfobia que recoja casos de discriminaciones y violencias en coordinación con diferentes observatorios territoriales.
+@@@ ecp-0945
+@t
+- Impulsar un plan estatal contra el acoso LGTBI+ con protocolos para la detección, la prevención y la intervención en casos de bullying y cyberbullying.
+@@@ ecp-0946
+@t
+- Modificar los formularios administrativos para reflejar la diversidad familiar y de género, visibilizar la diversidad de las personas LGTBI+ y garantizar la libre expresión afectiva y de género en el espacio público.
+@@@ ecp-0947
+@t
+- Garantizar el derecho de asilo de las personas LGTBI+ que sufren discriminaciones en los países de origen por razón de orientación sexual, identidad o expresión de género.
+@@@ ecp-0948
+@t
+- Incorporar la perspectiva trans a los programas de prevención de las violencias machistas y la LGTBIfobia.
+@@@ ecp-0949
+@t
+- Impulsar medidas para la recuperación de la memoria histórica del Colectivo LGTBI en Cataluña.
+@@@ ecp-0950
+@t
+- Impulsar la visibilización del colectivo LGTBI, en especial personas transexuales y transgénero, en los medios de comunicación públicos y velar por un uso inclusivo y respetuoso del lenguaje y las imágenes en los medios de comunicación públicos y en internet que evite el sexismo, los estereotipos, el estigma, el binarismo de género y las expresiones LGTBIfóbicas.
+@@@ ecp-0951
+@t
+La trata con finalidad de prostitución forzada es una vulneración de los derechos humanos, por ser una forma de la esclavitud, según los artículos 4 y 5.3 de la Carta de los derechos fundamentales de la Unión Europea (2010/c 83/02), y por ser una expresión de violencia machista, según el artículo 6 de la CEDAW. Hacen falta políticas para luchar contra esta grave vulneración desde el reconocimiento de los derechos de las víctimas, consagrados principalmente en la directiva 2011/36/UE y especialmente de los vinculados a la atención integral y la protección.
+@@@ ecp-0952
+@t
+- Aprobar y promulgar una Ley integral de trata de seres humanos en el estado, con rango de ley orgánica. Que acoja buenas prácticas como el modelo de identificación, la realización de entrevistas especializadas, formación experta, creación de un turno especializado etc.
+@@@ ecp-0953
+@t
+- Implementar de la mano de la Ley, y con un claro presupuesto realista y adecuado, el plan de lucha contra la trata de seres humanos para que garantice la correcta coordinación interadministrativa de intervención y derivación de casos, de forma ágil y rápida, entre comunidades autónomas. Asumiendo que buena parte de los recursos tienen que ir a las ciudades, garantizando que dispongan de una unidad de atención integral a las mujeres.
+@@@ ecp-0954
+@t
+- Actualizar la “Ley Orgánica 19/1994, de 23 de diciembre, de protección de testigos y peritos en causas criminales”, para que cumpla con las exigencias de la coyuntura actual y resuelva problemas graves de aplicación y protección de las víctimas. Será imprescindible que el testimonio de la víctima pueda ir acompañado de más elementos probatorios y no recaiga de forma desproporcionada e ilegítima sobre ella.
+@@@ ecp-0955
+@t
+- Poner fin a las políticas criminalizadoras y basadas en multas originadas en ordenanzas municipales. Las multas administrativas son un método ineficaz en la lucha contra la trata, que requiere mecanismos más complejos y especializados, basados en la escucha, la proximidad y la protección de las personas que sufren.
+@@@ ecp-0956
+@t
+- Crear un protocolo de abordaje desplegado territorialmente que actúe desde la perspectiva integral y por lo tanto genere medidas de prevención, detección de riesgos y de casos de trata con finalidades de prostitución forzada, en el que las entidades especializadas tengan un papel capital. El otorgamiento de recursos y derechos a las víctimas no debe supeditarse en ningún caso a la denuncia penal, tal como lo consagra la directiva 2011/36/UE. Por lo tanto, todos los servicios y todas las prestaciones tienen que estar en sintonía con este paradigma.
+@@@ ecp-0957
+@t
+- Mejorar e incrementar los recursos humanos y financieros para la actuación policial y judicial contra las redes de trata de personas. Mejorar su formación especializada y los protocolos y los programas de testimonio protegido, de adopción de medidas cautelares y asistencia letrada.
+@@@ ecp-0958
+@t
+- Impulsar planes de apoyo para las organizaciones no gubernamentales que trabajan en la defensa de los derechos humanos de las mujeres y para las que prestan asistencia y asesoramiento.
+@@@ ecp-0959
+@t
+La legislación sobre prostitución en España es muy confusa: el marco general legal es vago y la práctica de la prostitución se mueve en una situación de alegalidad. Son los municipios, a través de planes y ordenanzas, los que, en la práctica, acaban regulando el ejercicio de la prostitución, con ordenanzas que han optado por un prohibicionismo contra clientes y personas que ejercen la prostitución que a quien acaba penalizando es a estas últimas y empeora sus condiciones de vida, salud y trabajo, y se crea un clima de inseguridad que aumenta la vulnerabilidad, favorece la figura del proxeneta y beneficia, por el acoso en la calle, a las personas propietarias de los burdeles.
+@@@ ecp-0960
+@t
+- Hay que proteger a las personas que ejercen la prostitución de los abusos y violencias de proxenetas, así como de la criminalización institucional. Hay que asegurar a todas las personas que ejercen la prostitución todos y cada uno de sus derechos de ciudadanía y el acceso no estigmatizado a los servicios públicos y a la justicia. Y hace falta un cuerpo normativo que garantice todos los derechos.
+@@@ ecp-0961
+@t
+- En este sentido, proponemos eliminar todas aquellas leyes y normativas que penalizan a las personas que ejercen la prostitución. Velar por los derechos sociales, laborales y de ciudadanía de las personas que ejercen la prostitución. Obstaculizar la existencia de negocios del sexo por parte de terceros, erradicando las figuras de proxenetas, permitiendo formas de trabajo autónomo por parte de quien ejerce prostitución. Desplegar una red de atención integral para personas que ejercen la prostitución en todos los territorios. Y revisar y asegurar la disponibilidad de programas de reinserción laboral para las personas que ejercen o han ejercido la prostitución.

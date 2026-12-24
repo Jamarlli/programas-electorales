@@ -1,0 +1,438 @@
+{
+ "eleccion": "generales-2019-11",
+ "documentos": [
+  {
+   "id": "BOE-A-2019-14801",
+   "titulo": "Candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 551/2019, de 24 de septiembre.",
+   "url": "https://www.boe.es/boe/dias/2019/10/15/pdfs/BOE-A-2019-14801.pdf",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Anuncio de las Juntas Electorales Provinciales con las candidaturas proclamadas (BOE núm. 248, de 15-10-2019, p. 113458 y ss.). Se leyó del XML (https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14801) y las páginas salen del PDF."
+  },
+  {
+   "id": "BOE-A-2019-14857",
+   "titulo": "Corrección de errores de las candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 551/2019, de 24 de septiembre.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-14857",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Primera corrección de errores del anuncio, la enlazada en su análisis (BOE núm. 249, de 16-10-2019). Fija las siglas del PSE-EE (PSOE) en Gipuzkoa (sin corchetes) y corrige nombres de candidatos de Vox (Palencia) y Recortes Cero (Segovia). No cambia ninguna candidatura con escaño."
+  },
+  {
+   "id": "BOE-A-2019-15006",
+   "titulo": "Corrección de errores de las candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 551/2019, de 24 de septiembre.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-15006",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Segunda corrección de errores (BOE núm. 251, de 18-10-2019, p. 115147). Solo corrige candidatos y suplentes: Recortes Cero en Segovia (Congreso), PSOE en Soria (Senado) y Cs, Más País-Equo, Unidas Podemos, Recortes Cero-GV, Escaños en Blanco, Ahora Canarias, PCPC y Contigo en Tenerife (Senado). No cambia ningún nombre ni siglas de candidatura."
+  },
+  {
+   "id": "BOE-A-2019-15224",
+   "titulo": "Corrección de errores de las candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 551/2019, de 24 de septiembre.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-15224",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Tercera corrección de errores (BOE núm. 255, de 23-10-2019, p. 116733). En Las Palmas publica como proclamadas CONTIGO SOMOS DEMOCRACIA (CONTIGO) al Congreso y al Senado (Gran Canaria) y PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS (PDSJE) al Congreso, que salían como «No proclamada», y corrige un nombre del PP al Senado por Gran Canaria. Ninguna de esas candidaturas sacó escaño."
+  },
+  {
+   "id": "BOE-A-2019-17344",
+   "titulo": "Resolución de 29 de noviembre de 2019, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado convocadas por Real Decreto 551/2019, de 24 de septiembre, y celebradas el 10 de noviembre de 2019, conforme a las actas de escrutinio general y de proclamación de electos...",
+   "url": "https://www.boe.es/boe/dias/2019/12/02/pdfs/BOE-A-2019-17344.pdf",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Resultados oficiales de la JEC (BOE núm. 289, de 02-12-2019, p. 132096-132164). El conteo por candidatura sale de la «Relación de Diputados proclamados electos» (p. 132113 y ss.; 350 nombres) y de la «Relación de Senadores proclamados electos» (p. 132125-132133; 208 nombres), cruzando cada electo con su lista en el BOE-A-2019-14801 por circunscripción."
+  },
+  {
+   "id": "BOE-A-2019-18147",
+   "titulo": "Resolución de 17 de diciembre de 2019, de la Presidencia de la Junta Electoral Central, por la que se corrigen errores en la de 29 de noviembre de 2019, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado...",
+   "url": "https://www.boe.es/boe/dias/2019/12/18/pdfs/BOE-A-2019-18147.pdf",
+   "fecha_consulta": "2026-12-22",
+   "que_es": "Corrección de la resolución de resultados (BOE núm. 304, de 18-12-2019). Vuelve a publicar los cuadros II y III del Congreso (p. 136615 y ss.) porque los votos de Zaragoza eran de Más País-Chunta Aragonesista-Equo y no de Más País-Equo. No cambia escaños. Su cuadro II agrega por formación (PSOE 108 con PSdeG y PSE-EE; UNIDAS PODEMOS 26 con sus marcas territoriales salvo En Común-UP; CC-NC 2) y suma 350."
+  }
+ ],
+ "totales": {
+  "congreso": 350,
+  "senado": 208,
+  "parlamento_europeo": null,
+  "nota": "Congreso: «Total estatal | 350» en el cuadro II (BOE-A-2019-18147, que reemplaza al del BOE-A-2019-17344), y 350 diputados en la relación de electos del BOE-A-2019-17344. Senado: 208 senadores elegidos en las urnas en la relación de senadores proclamados electos del BOE-A-2019-17344; los de designación autonómica no están en este documento. Las 33 candidaturas de abajo suman 350 y 208."
+ },
+ "candidaturas": [
+  {
+   "nombre_boe": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas_boe": "PSOE",
+   "escanos": {
+    "congreso": 94,
+    "senado": 84,
+    "parlamento_europeo": null
+   },
+   "id_repo": "psoe"
+  },
+  {
+   "nombre_boe": "PARTIDO POPULAR",
+   "siglas_boe": "PP",
+   "escanos": {
+    "congreso": 85,
+    "senado": 82,
+    "parlamento_europeo": null
+   },
+   "id_repo": "pp",
+   "nota": "Fuera de Barcelona, Lleida y Girona, donde la denominación es otra (en Tarragona se proclama «PARTIDO POPULAR (PP)», p. 113702 y ss.). El repo suma aquí también los 2 diputados de «PARTIT POPULAR/PARTIDO POPULAR» por Barcelona (87/82)."
+  },
+  {
+   "nombre_boe": "VOX",
+   "siglas_boe": "VOX",
+   "escanos": {
+    "congreso": 52,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "id_repo": "vox",
+   "nota": "En Salamanca aparece «VOX (VOX).» con punto final: variante tipográfica."
+  },
+  {
+   "nombre_boe": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES",
+   "siglas_boe": "ERC-SOBIRANISTES",
+   "escanos": {
+    "congreso": 13,
+    "senado": 11,
+    "parlamento_europeo": null
+   },
+   "id_repo": "erc-sobiranistes"
+  },
+  {
+   "nombre_boe": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+   "siglas_boe": "PSC",
+   "escanos": {
+    "congreso": 12,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "id_repo": "psc",
+   "nota": "Así en Girona (p. 113572, 113575) y Tarragona (p. 113702, 113706) y en la relación de electos de la JEC. En Barcelona (p. 113503, 113515) y Lleida (p. 113606, 113609) se proclama «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)» sin siglas aparte: variante tipográfica, se juntan. Reparto: Barcelona 8/1, Lleida 1/0, Girona 1/0, Tarragona 2/1."
+  },
+  {
+   "nombre_boe": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+   "siglas_boe": "PSdeG-PSOE",
+   "escanos": {
+    "congreso": 10,
+    "senado": 5,
+    "parlamento_europeo": null
+   },
+   "id_repo": "psdeg-psoe",
+   "nota": "Siglas «PSdeG-PSOE» en A Coruña, Ourense y Pontevedra (8/4). En Lugo la Junta proclama «PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE (PSOE)» (p. 113612 Congreso, 113615 Senado), con 2/1. Mismo nombre, siglas distintas; la JEC los pone a todos como «PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE». Se juntan."
+  },
+  {
+   "nombre_boe": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas_boe": "PSE-EE (PSOE)",
+   "escanos": {
+    "congreso": 4,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "id_repo": "pse-ee",
+   "nota": "Las siglas salen entre corchetes en Álava (p. 113478) y en Gipuzkoa; la corrección BOE-A-2019-14857 las fija en Gipuzkoa como «PSE-EE (PSOE)»."
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS",
+   "siglas_boe": "PODEMOS-IU",
+   "escanos": {
+    "congreso": 9,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unidas-podemos",
+   "nota": "Madrid 5, Murcia 1, Las Palmas 1, Santa Cruz de Tenerife 1, Zaragoza 1."
+  },
+  {
+   "nombre_boe": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+   "siglas_boe": "Cs",
+   "escanos": {
+    "congreso": 8,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "cs",
+   "nota": "Fuera de Cataluña. El repo suma aquí también los 2 diputados de «CIUTADANS-PARTIDO DE LA CIUDADANÍA» por Barcelona (10/0)."
+  },
+  {
+   "nombre_boe": "JUNTS PER CATALUNYA-JUNTS",
+   "siglas_boe": "JxCAT-JUNTS",
+   "escanos": {
+    "congreso": 8,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "id_repo": "jxcat-junts"
+  },
+  {
+   "nombre_boe": "EN COMÚ PODEM-GUANYEM EL CANVI",
+   "siglas_boe": "ECP-GUANYEM EL CANVI",
+   "escanos": {
+    "congreso": 7,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "ecp"
+  },
+  {
+   "nombre_boe": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas_boe": "EAJ-PNV",
+   "escanos": {
+    "congreso": 6,
+    "senado": 9,
+    "parlamento_europeo": null
+   },
+   "id_repo": "eaj-pnv"
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS",
+   "siglas_boe": "PODEMOS-IU LV CA",
+   "escanos": {
+    "congreso": 6,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unidas-podemos-andalucia",
+   "nota": "Cádiz 1, Córdoba 1, Granada 1, Málaga 1, Sevilla 2."
+  },
+  {
+   "nombre_boe": "EUSKAL HERRIA BILDU",
+   "siglas_boe": "EH Bildu",
+   "escanos": {
+    "congreso": 5,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "id_repo": "eh-bildu"
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS-UNIDES PODEM",
+   "siglas_boe": "PODEMOS-EUPV",
+   "escanos": {
+    "congreso": 4,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unides-podem-pv"
+  },
+  {
+   "nombre_boe": "ELKARREKIN PODEMOS-UNIDAS PODEMOS",
+   "siglas_boe": "PODEMOS-IU",
+   "escanos": {
+    "congreso": 3,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "elkarrekin-podemos"
+  },
+  {
+   "nombre_boe": "NAVARRA SUMA",
+   "siglas_boe": "NA+",
+   "escanos": {
+    "congreso": 2,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "id_repo": "na-plus"
+  },
+  {
+   "nombre_boe": "PARTIDO POPULAR-FORO",
+   "siglas_boe": "PP-FORO",
+   "escanos": {
+    "congreso": 2,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "id_repo": "pp-foro"
+  },
+  {
+   "nombre_boe": "PARTIT POPULAR/PARTIDO POPULAR",
+   "siglas_boe": "PP",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "pp",
+   "nota": "Denominación del PP en Barcelona (p. 113506 Congreso, 113516 Senado) y Lleida (p. 113607, 113610). Los 2 diputados son de Barcelona; en la relación de electos de la JEC figuran como «PARTIT POPULAR/PARTIDO POPULAR». En Girona hay una tercera denominación, «PARTIDO POPULAR/PARTIT POPULAR (PP)» (p. 113574, 113577), sin escaño."
+  },
+  {
+   "nombre_boe": "CIUTADANS-PARTIDO DE LA CIUDADANÍA",
+   "siglas_boe": "Cs",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "cs",
+   "nota": "Denominación de Cs en Barcelona, Girona, Lleida y Tarragona (p. 113504, 113572, 113606, 113702). Los 2 diputados son de Barcelona; la JEC los pone como «CIUTADANS-PARTIDO DE LA CIUDADANÍA»."
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS-UNIDES PODEM",
+   "siglas_boe": "PODEMOS-EUIB",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unides-podem-ib"
+  },
+  {
+   "nombre_boe": "EN COMÚN-UNIDAS PODEMOS",
+   "siglas_boe": "PODEMOS-EU",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "en-comun-up"
+  },
+  {
+   "nombre_boe": "MÁS PAÍS-EQUO",
+   "siglas_boe": "MÁS PAÍS-EQUO",
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "mas-pais-equo",
+   "nota": "Los 2 diputados son de Madrid. La corrección BOE-A-2019-18147 pasa los votos de Zaragoza a «MÁS PAÍS-CHUNTA ARAGONESISTA-EQUO», otra candidatura sin escaño."
+  },
+  {
+   "nombre_boe": "CANDIDATURA D’UNITAT POPULAR-PER LA RUPTURA",
+   "siglas_boe": "CUP-PR",
+   "escanos": {
+    "congreso": 2,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "id_repo": "cup-pr",
+   "nota": "Solo se proclamó al Congreso (Barcelona, Girona, Lleida, Tarragona); no hay candidatura CUP-PR al Senado."
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS-XUNÍES PODEMOS",
+   "siglas_boe": "PODEMOS-IX",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unidas-podemos-xunies"
+  },
+  {
+   "nombre_boe": "UNIDAS PODEMOS",
+   "siglas_boe": "PODEMOS-IU-BATZARRE",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "unidas-podemos-navarra"
+  },
+  {
+   "nombre_boe": "MÉS COMPROMÍS",
+   "siglas_boe": "MÉS COMPROMÍS",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "mes-compromis"
+  },
+  {
+   "nombre_boe": "BLOQUE NACIONALISTA GALEGO",
+   "siglas_boe": "BNG",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "bng"
+  },
+  {
+   "nombre_boe": "PARTIDO REGIONALISTA DE CANTABRIA",
+   "siglas_boe": "PRC",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "prc"
+  },
+  {
+   "nombre_boe": "AGRUPACIÓN DE ELECTORES «TERUEL EXISTE»",
+   "siglas_boe": "¡TERUEL EXISTE!",
+   "escanos": {
+    "congreso": 1,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "id_repo": "teruel-existe"
+  },
+  {
+   "nombre_boe": "NUEVA CANARIAS-COALICIÓN CANARIA",
+   "siglas_boe": "NC-CCa-PNC",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "cca-pnc-nc",
+   "nota": "Candidatura de Las Palmas (p. 113657 Congreso; al Senado, p. 113661). 1 diputado por Las Palmas. El repo la junta con la de Santa Cruz de Tenerife."
+  },
+  {
+   "nombre_boe": "COALICION CANARIA-NUEVA CANARIAS",
+   "siglas_boe": "CCa-PNC-NC",
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "id_repo": "cca-pnc-nc",
+   "nota": "Candidatura de Santa Cruz de Tenerife (p. 113678), así, sin tilde, en el Congreso; al Senado por las islas aparece «COALICIÓN CANARIA-NUEVA CANARIAS (CCa-PNC-NC)» (también en Lanzarote y Fuerteventura, p. 113659, 113663), sin escaño. 1 diputado por Santa Cruz de Tenerife."
+  },
+  {
+   "nombre_boe": "AGRUPACION SOCIALISTA GOMERA",
+   "siglas_boe": "ASG",
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "id_repo": "asg",
+   "nota": "Solo se proclamó al Senado por La Gomera (p. 113683). No se presentó al Congreso: congreso null."
+  }
+ ],
+ "discrepancias": [
+  {
+   "tipo": "agrupar-separar",
+   "candidatura": "PP",
+   "detalle": "El repo tiene una sola candidatura pp («Partido Popular», PP, 87/82). El BOE-A-2019-14801 proclama tres denominaciones con siglas PP: «PARTIDO POPULAR (PP)» fuera de Cataluña, «PARTIT POPULAR/PARTIDO POPULAR (PP)» en Barcelona (p. 113506 y 113516) y Lleida (p. 113607 y 113610) y «PARTIDO POPULAR/PARTIT POPULAR (PP)» en Girona (p. 113574 y 113577). Escaños según la relación de electos del BOE-A-2019-17344: PARTIDO POPULAR 85/82 y PARTIT POPULAR/PARTIDO POPULAR 2/0 (Barcelona). La de Girona no sacó escaño. Si se aplica el criterio al pie de la letra son dos candidaturas con escaño, aunque solo cambia el nombre bilingüe (como en generales-2023-07)."
+  },
+  {
+   "tipo": "escanos",
+   "candidatura": "PP",
+   "detalle": "Consecuencia de lo anterior: el repo pone a pp congreso 87; «PARTIDO POPULAR (PP)» tiene 85 (BOE-A-2019-17344, relación de diputados electos, p. 132113 y ss.). Los otros 2 son de «PARTIT POPULAR/PARTIDO POPULAR». Senado 82 coincide."
+  },
+  {
+   "tipo": "agrupar-separar",
+   "candidatura": "Cs",
+   "detalle": "El repo tiene una sola candidatura cs («Ciudadanos-Partido de la Ciudadanía», Cs, 10/0). En Cataluña el BOE-A-2019-14801 proclama «CIUTADANS-PARTIDO DE LA CIUDADANÍA (Cs)» (Barcelona p. 113504 y 113516, Girona p. 113572, Lleida p. 113606, Tarragona p. 113702). La relación de electos del BOE-A-2019-17344 da 2 diputados a «CIUTADANS-PARTIDO DE LA CIUDADANÍA» (Barcelona) y 8 a «CIUDADANOS-PARTIDO DE LA CIUDADANÍA». Con el criterio al pie de la letra son dos candidaturas: Cs 8/0 y CIUTADANS 2/0."
+  },
+  {
+   "tipo": "agrupar-separar",
+   "candidatura": "CCa-PNC-NC",
+   "detalle": "El repo tiene cca-pnc-nc («Coalición Canaria-Nueva Canarias», CCa-PNC-NC, 2/0). El BOE-A-2019-14801 proclama dos candidaturas con nombre y siglas distintos: «NUEVA CANARIAS-COALICIÓN CANARIA (NC-CCa-PNC)» en Las Palmas (p. 113657) y «COALICION CANARIA-NUEVA CANARIAS (CCa-PNC-NC)» en Santa Cruz de Tenerife (p. 113678). Cada una sacó 1 diputado (relación de electos del BOE-A-2019-17344: «NUEVA CANARIAS-COALICIÓN CANARIA» y «COALICIÓN CANARIA-NUEVA CANARIAS»). El cuadro II de la JEC (BOE-A-2019-18147, p. 136621) las agrega como «COALICION CANARIA - NUEVA CANARIAS», 2. Son dos candidaturas: NC-CCa-PNC 1/0 y CCa-PNC-NC 1/0."
+  },
+  {
+   "tipo": "escanos",
+   "candidatura": "CUP-PR",
+   "detalle": "El repo pone senado 0. «CANDIDATURA D’UNITAT POPULAR-PER LA RUPTURA (CUP-PR)» solo se proclama al Congreso (Barcelona p. 113506, Girona p. 113574, Lleida p. 113608, Tarragona p. 113705); no hay candidatura suya al Senado en el BOE-A-2019-14801. Debe ser senado null. Congreso 2 coincide."
+  },
+  {
+   "tipo": "escanos",
+   "candidatura": "ASG",
+   "detalle": "El repo pone congreso 0. «AGRUPACION SOCIALISTA GOMERA (ASG)» solo se proclama al Senado por La Gomera (BOE-A-2019-14801, p. 113683); no tiene candidatura al Congreso. Debe ser congreso null. Senado 1 coincide (BOE-A-2019-17344, «AGRUPACION SOCIALISTA GOMERA», Santa Cruz de Tenerife: La Gomera)."
+  },
+  {
+   "tipo": "nombre-siglas",
+   "candidatura": "PSdeG-PSOE",
+   "detalle": "Menor. El repo pone siglas «PSdeG-PSOE», que son las de A Coruña, Ourense y Pontevedra. En Lugo la Junta proclama «PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE (PSOE)» (p. 113612 y 113615), que saca 2 diputados y 1 senador. Mismo nombre, solo cambian las siglas; la JEC no los distingue. Se dejan juntos (10/5 coincide); lo anoto por si se quiere aplicar el criterio de siglas al pie de la letra."
+  }
+ ],
+ "no_comprobado": "No se ha cotejado con Interior ni con el Congreso/Senado (no hace falta: el documento de la JEC cuadra). Correcciones de errores del anuncio de candidaturas: se revisaron los sumarios del BOE del 15-10-2019 al 20-11-2019 y hay tres (BOE-A-2019-14857, BOE-A-2019-15006 y BOE-A-2019-15224); ninguna toca una candidatura con escaño. Los textos se sacaron del XML del BOE y, para los PDF, con pdfminer (pdf2txt) y Ghostscript (txtwrite); las páginas citadas salen de la capa de texto. De los 350 diputados, uno (María del Pilar Rodríguez Gómez) aparece en dos listas, PSOE de Huelva y DPL de Murcia; se asignó al PSOE de Huelva por la relación de electos de la JEC. Criterio aplicado, el mismo que en generales-2023-07: se separan las candidaturas cuando cambia la denominación (PP y Cs con nombre catalán; NC-CCa-PNC frente a CCa-PNC-NC). Se juntan las variantes solo tipográficas (corchetes del PSE-EE, falta de siglas del PSC en Barcelona y Lleida, tilde de COALICION, punto tras VOX) y las siglas «PSOE» del PSdeG en Lugo, que tiene el mismo nombre. Separar PP y Cs catalanes es aplicar la regla al pie de la letra."
+}

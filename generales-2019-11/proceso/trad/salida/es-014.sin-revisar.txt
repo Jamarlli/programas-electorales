@@ -1,0 +1,644 @@
+@@@ erc-0549
+@t
+4. **Transferencia efectiva del conocimiento que revierta en la economía** mediante una buena coordinación entre el sistema universitario y de investigación y el tejido empresarial para garantizar el éxito.
+@@@ erc-0550
+@t
+5. **Cataluña como marca de innovación** con una visión amplia que incentive la cultura de la innovación de manera transversal.
+@@@ erc-0551
+@t
+- **Estructuración integral de centros de investigación,** independientemente de su vinculación orgánica a estructuras universitarias, con participación del personal investigador en la gestión y con un sistema de evaluación de calidad y de selección de personal de investigación con criterios abiertos, claros, comprobables y con resultados.
+@@@ erc-0552
+@t
+- **Creación de ecosistemas innovadores** en los que interactúe la cuádruple hélice (universidades, empresas, instituciones y ciudadanía) y en los que se potencien las sinergias entre universidades, hospitales, centros tecnológicos y centros de investigación.
+@@@ erc-0553
+@t
+- **Fomento de la colaboración internacional** con la participación en los consorcios de grandes infraestructuras singulares y de grandes proyectos de investigación internacionales con visión de captación de talento e inversión empresarial.
+@@@ erc-0554
+@t
+- **Compra pública innovadora**, particularmente en aquellos sectores, como el sanitario, donde tanto la investigación que se lleva a cabo en Cataluña como los servicios de las administraciones públicas son potentes y, en ocasiones, punteros.
+@@@ erc-0555
+@t
+- **Valoración y motivación de la tarea investigadora** que garantice la igualdad de género en el sistema de investigación y que tenga en cuenta la conciliación con la vida familiar.
+@@@ erc-0556
+@t
+- **Implementación de una política de financiación estable del sistema de investigación**, con el objetivo de alcanzar una financiación del 3,5 % del PIB, una aportación pública del 40-50 % de la financiación global, con contratos programa de financiación por objetivos, financiación directa de contratación de captación/retención de talento y con actuaciones anticíclicas para garantizar la estabilidad de la financiación independiente de la coyuntura económica.
+@@@ erc-0557
+@t
+- **Fomento de la cultura de la innovación** a través de políticas transversales, protegiendo la iniciativa innovadora mediante la Agencia Catalana de Patentes, estableciendo una fiscalidad que incentive la inversión en I+D+i del sector privado, dando apoyo a la creación de empresas derivadas (_spin-off_) y promoviendo la marca Cataluña vinculada a innovación.
+@@@ erc-0558
+@t
+- **Revertir los recortes en la financiación de las convocatorias públicas de I+D** incrementando un 40 % el presupuesto de subvenciones para investigación civil y priorizando la excelencia en la concesión de las convocatorias públicas de I+D.
+@@@ erc-0559
+@t
+- **Establecer un calendario estable de las convocatorias públicas** y garantizar que las resoluciones definitivas de las convocatorias de un año estén resueltas antes del 1 de enero de aquel ejercicio.
+@@@ erc-0560
+@t
+- **Reconocer la investigación y el desarrollo como actividad económica**, de acuerdo con la normativa de la UE, para que, con carácter retroactivo, las universidades, los centros de investigación y los OPI tengan derecho a la devolución íntegra del **IVA** soportado.
+@@@ erc-0561
+@t
+- **Excluir de las instituciones a las que se aplican tasas de reposición** a las universidades públicas, los centros de investigación públicos y los OPI para incrementar la estabilidad laboral.
+@@@ erc-0562
+@t
+- **Considerar elegibles los gastos de personal** con independencia de la tipología del contrato laboral con la institución de investigación, para fomentar la estabilidad laboral.
+@@@ erc-0563
+@t
+- **Modificar las bases reguladoras de las convocatorias públicas de I+D** para prever el hecho de que la **duración** de muchos proyectos de investigación va más allá del periodo financiado en una convocatoria (habitualmente, dos o tres años).
+@@@ erc-0564
+@t
+- **Modificar los criterios de justificación de los proyectos de investigación** financiados con convocatorias públicas de I+D, para dar más importancia al grado de consecución de los objetivos científicos propuestos que a los procedimientos de gasto.
+@@@ erc-0565
+@t
+- **Flexibilizar la gobernanza de las universidades públicas, de los centros de investigación públicos y de los OPI** haciendo más eficientes los controles económicos y de legalidad a que los somete la administración a las actuaciones que hayan sido financiadas por la administración auditora.
+@@@ erc-0566
+@t
+- **Ratificar el acuerdo de la patente unitaria** y adhesión al espacio europeo de patente unitaria.
+@@@ erc-0567
+@t
+Una República que se convierta en referente en el mundo en el desarrollo de la innovación, tanto tecnológica como social, que permita aumentar el empoderamiento de la ciudadanía y su calidad de vida, mejore la competitividad de las empresas y favorezca la calidad de los servicios y la eficiencia de las administraciones públicas. Un modelo que sitúe a la ciudadanía en el centro del círculo de la innovación. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0568
+@t
+1. **Infraestructuras digitales para mejorar la eficiencia de los servicios y la competitividad** mediante un buen despliegue de banda ancha y redes móviles en todo el territorio.
+@@@ erc-0569
+@t
+2. **La transferencia tecnológica al servicio de la empresa, el emprendimiento y la innovación social** mediante un sector tecnológico potente que ayude a las empresas, las instituciones y la sociedad a implementar la innovación.
+@@@ erc-0570
+@t
+3. **Una administración innovadora, ágil y cercana** gracias a la incorporación de procesos eficaces que faciliten la interacción de la ciudadanía y las empresas con la administración pública.
+@@@ erc-0571
+@t
+4. **Las TIC como herramientas transversales de transformación social y de economía colaborativa** al servicio de las relaciones humanas y del cambio de paradigma entre suministrador y consumidor.
+@@@ erc-0572
+@t
+5. **Las TIC al alcance de todo el mundo** facilitando la integración de colectivos en riesgo de exclusión digital, la participación ciudadana y la conciliación laboral y familiar.
+@@@ erc-0573
+@t
+6. **Un país, unas ciudades y unos pueblos inteligentes** para mejorar los servicios y la calidad de vida de las personas y orientar nuestras vidas hacia la sostenibilidad.
+@@@ erc-0574
+@t
+- **Desplegar en el mercado diversas bandas públicas de espectro radioeléctrico** aptas para el despliegue y el complemento de la red de accesos inalámbricos, con el objetivo de promover el desarrollo de la banda ancha en todo el territorio y satisfacer las crecientes demandas de este recurso.
+@@@ erc-0575
+@t
+- **Regular y garantizar la neutralidad de red y servicios** con el fin de evitar prácticas anticompetitivas (zero rating, etc.) que puedan condicionar el acceso a infraestructuras y contenidos digitales de los ciudadanos de Cataluña.
+@@@ erc-0576
+@t
+- **Crear la identidad digital nacional** para agilizar con seguridad trámites administrativos y transacciones comerciales.
+@@@ erc-0577
+@t
+- Crear el **voto electrónico oficial** y potenciar su uso en todos los ámbitos ciudadanos.
+@@@ erc-0578
+@t
+- Potenciar la **Agencia Nacional de Ciberseguridad de Cataluña**.
+@@@ erc-0579
+@t
+- **Crear y desplegar infraestructuras críticas tecnológicas** necesarias para el funcionamiento del nuevo estado.
+@@@ erc-0580
+@t
+- **Redefinir y potenciar el CATNIX** como un punto neurálgico en la red de internet catalana.
+@@@ erc-0581
+@t
+- Impulsar la creación de un nuevo **supercomputador de Cataluña**, para hacer más potente el actual.
+@@@ erc-0582
+@t
+- **Crear un plan específico de apoyo a la creación de empresas de base tecnológica** con la creación de nuevos viveros de empresas y de espacios de oficina a precios bajos y desarrollar una red de mentores y profesionales que asesoren y ayuden a las empresas en sus fases iniciales y de lanzamiento de sus productos y servicios.
+@@@ erc-0583
+@t
+- **Potenciar la Mobile World Capital,** no solo el Mobile World Congress, sino la creación mediante la fundación de un ecosistema líder mundial en el ámbito de las tecnologías móviles.
+@@@ erc-0584
+@t
+- **Crear el Comisionado de Innovación Tecnológica**, dependiente del máximo órgano del gobierno, que permitirá potenciar transversalmente la innovación tecnológica del nuevo estado, integrando todas las entidades públicas con competencias en tecnologías de la información y las comunicaciones, así como la potenciación y la promoción del sector tecnológico en Cataluña.
+@@@ erc-0585
+@t
+- **Crear Salud y Bienestar Digital,** un conjunto de herramientas tecnológicas que permitirá acceder a la carpeta clínica compartida, así como a la prescripción y el control de la medicación, a partir de la utilización de una plataforma única digital, entre otras. No obstante, permitirá el contacto, el seguimiento y el control de las personas creando un espacio virtual para luchar contra el aislamiento y la soledad, especialmente de las personas mayores o con discapacidades.
+@@@ erc-0586
+@t
+- **Crear un ente regulador tecnológico de Cataluña** que defienda y potencie los intereses de ciudadanos, empresas y entidades ante los abusos y las carencias que puedan efectuar las empresas tecnológicas o por el uso de la tecnología de determinadas empresas o colectivos, así como establecer canales de mediación y resolución en caso de conflicto entre las partes.
+@@@ erc-0587
+@t
+- **Desplegar un plan nacional de ciudades y pueblos inteligentes**, con el que se marcarán las líneas estratégicas a seguir y los objetivos a conseguir durante los próximos veinte años y que estará abierto a la participación de cada uno de los agentes de la ciudad o el pueblo.
+@@@ erc-0588
+@t
+- **Desplegar la prestación de servicio de comunicaciones electrónicas con un ancho de banda mínimo** (superior a los 20 Mbps actuales en el Estado español) en cualquier punto del territorio y garantizar el acceso a contenidos audiovisuales en catalán.
+@@@ erc-0589
+@t
+- **Desarrollar las redes de alta velocidad de fibra óptica hasta el hogar en el 100 % del territorio**, incluyendo los polígonos industriales y las zonas de actividad económica.
+@@@ erc-0590
+@t
+- **Asignar bandas de frecuencias 5G a las comunidades autónomas** para que puedan usarlas en modo de autoprestación para el despliegue de los servicios que les sean propios, de manera que puedan ofrecer sus servicios sin depender de los despliegues y condiciones del mercado.
+@@@ erc-0591
+@t
+- **Crear el servicio universal de 5G** a través de un fondo generado a partir de los beneficios de las propias operadoras de manera que se garantice el despliegue rápido y homogéneo en todo el territorio.
+@@@ erc-0592
+@t
+- **Modificar las regulaciones para favorecer la creación de empresas innovadoras**: la continua innovación en el ámbito tecnológico hace que aparezcan nuevas profesiones y también nuevas actividades empresariales o maneras de trabajar, como los espacios de trabajo cooperativo (_coworking_).
+@@@ erc-0593
+@t
+- **Combatir la brecha digital** estableciendo como hito que en 2025 no haya analfabetismo digital, impulsando así el desarrollo social y económico del país.
+@@@ erc-0594
+@t
+- **Desarrollar políticas activas de potenciación del teletrabajo** en las empresas y en las administraciones públicas para hacer más viable el horario laboral para la conciliación familiar y reducir gastos de desplazamiento a los ciudadanos y protección medioambiental, al mismo tiempo que se aumenta la rentabilidad de las empresas.
+@@@ erc-0595
+@t
+La República tiene que construir un mercado laboral enfocado a que las personas puedan ejercer su derecho y deber al trabajo, digno y de calidad, en igualdad de condiciones, con seguridad en el trabajo, con participación en la toma de decisiones de las empresas y con concertación social en las relaciones laborales. El mercado de trabajo se basará en los trabajos por cuenta ajena, el autoempleo, el emprendimiento y la función pública. El mercado laboral se dotará de una inversión sostenible y eficiente en infraestructuras y de un sistema de cotización adecuado que permitirá establecer un sistema de protección social a la ciudadanía. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0596
+@t
+1. **Marco catalán de relaciones laborales que vele por un trabajo digno** con un sistema de protección social adecuado y sin discriminación.
+@@@ erc-0597
+@t
+2. **Mejora de la empleabilidad de las personas** a través de políticas activas de empleo.
+@@@ erc-0598
+@t
+3. **Salario digno y reducción de las desigualdades salariales** incrementando el salario mínimo interprofesional a 1.200 euros, estableciendo una escala salarial 1/12 para una equidad retributiva más alta y erradicando la brecha salarial.
+@@@ erc-0599
+@t
+4. **Nuevo modelo de productividad sostenible y reforma horaria que gestione la eficiencia** por encima de la presencia y redistribuya el uso del tiempo para conciliar la vida personal y laboral.
+@@@ erc-0600
+@t
+5. **Impulso de la formación profesional y la formación permanente a lo largo de la trayectoria profesional** que garantice un acceso con cualificación adecuada al mercado de trabajo y el reciclaje permanente en función de los cambios.
+@@@ erc-0601
+@t
+6. **Apoyo al emprendimiento y al trabajo autónomo** con una administración ágil, progresividad contributiva y equiparación de derechos con las personas trabajadoras.
+@@@ erc-0602
+@t
+7. **Impulso de la economía del bien común a través de la economía social y cooperativa** como motor de transformación hacia un modelo productivo responsable, sostenible y solidario con las personas.
+@@@ erc-0603
+@t
+- **Establecer un modelo catalán de relaciones laborales**, con concertación laboral entre los agentes sociales, a partir de una legislación laboral propia que constituya el derecho y el deber al trabajo digno, establezca los modelos de contratación por cuenta ajena y de trabajo autónomo e implemente las medidas laborales y las políticas activas de empleo para mejorar la empleabilidad de las personas trabajadoras. Habrá que revisar la subcontratación y la externalización de procesos en las empresas, así como la cesión legal de trabajadores para evitar modelos de descentralización productiva que tengan como único objetivo la precarización del trabajo.
+@@@ erc-0604
+@t
+- **Crear los organismos del Marco Catalán de Relaciones Laborales:** Consejo de Relaciones Laborales como órgano de concertación entre los agentes sociales, Tribunal Laboral de Cataluña como órgano de mediación y arbitraje para la resolución de conflictos e interpretaciones de la normativa y la Inspección de Trabajo para velar por el cumplimiento de la legislación laboral y garantizar el respeto en la calidad del trabajo.
+@@@ erc-0605
+@t
+- **Crear la Seguridad Social Catalana** a través de la Agencia Catalana de Protección Social para unificar el actual sistema de prestaciones con una ley de protección social que defina el modelo de la transición. El nuevo sistema catalán de seguridad social tiene que permitir actualizar las pensiones un 10 % en cuatro años, de acuerdo con un modelo universal de pensiones contributivas y no contributivas, que garantice una jubilación digna y una cobertura al 100 % de toda la población mayor de 65 años. Las cotizaciones sociales garantizarán la financiación de las futuras prestaciones de los beneficiarios, tanto si son cotizantes por cuenta ajena como autónomos. Y se promoverán las medidas legales necesarias para que sea económicamente posible.
+@@@ erc-0606
+@t
+- **Establecer un salario digno y equiparar las condiciones laborales.** Establecer un salario mínimo en torno a los 1.200 euros y evitar que la subcontratación sea usada como un mecanismo para reducir costes salariales. Para hacerlo efectivo habrá que igualar el salario de subcontratados y contratados, desarticular la cesión legal de trabajadores y falsos autónomos y evitar que las externalizaciones signifiquen una justificación para el despido procedente.
+@@@ erc-0607
+@t
+- **Eliminar la brecha salarial de género promoviendo la transparencia retributiva en las empresas**, así como el refuerzo y el cumplimiento de la igual remuneración en el trabajo.
+@@@ erc-0608
+@t
+- **Impulsar la ley de reforma horaria para fomentar un nuevo modelo de productividad sostenible** que gestione la eficiencia por encima de la presencia, y que redistribuya el uso del tiempo para favorecer la conciliación de la vida laboral, personal y familiar.
+@@@ erc-0609
+@t
+- **Dar apoyo al emprendimiento y al trabajo autónomo** con una administración ágil, progresividad contributiva con cuotas en función de los ingresos de la actividad, bajando la cuota a niveles homologables europeos, fomentando medidas como vacaciones fiscales y bonificaciones, y con la equiparación de derechos con las personas trabajadoras por cuenta ajena.
+@@@ erc-0610
+@t
+- **Impulsar la economía social y cooperativa** mediante la definición de un marco normativo general para el conjunto de la economía social que integre y cohesione la normativa actual, y que incorpore nuevas medidas de mejora desde la perspectiva de la democratización de la economía y la corresponsabilidad social y medioambiental.
+@@@ erc-0611
+@t
+- **Potenciar la formación profesional (FP) dual y en alternancia**: catalogar las especialidades demandadas en el mercado laboral y potenciarlas orientando la demanda real de las empresas, así como promover la formación permanente a lo largo de la trayectoria profesional que garantice un aterrizaje con formación adecuada en el mercado laboral y el reciclaje permanente en función de los cambios.
+@@@ erc-0612
+@t
+- **Transformar las políticas activas de empleo,** incrementando los recursos propios y garantizando la igualdad de oportunidades y el equilibrio territorial, que fortalezca la relación entre el sistema de empleo, el servicio de empleo y el territorio en el despliegue de estrategias de orientación efectivas potenciando el intercambio de información, empoderando a las personas ante la complejidad del mercado laboral y haciendo eficiente la inversión en formación ocupacional adaptándola a la realidad del tejido productivo.
+@@@ erc-0613
+@t
+- **Impulsar los planes locales de empleo como herramienta dirigida a los colectivos de más difícil inserción laboral** y no como herramienta para cubrir necesidades de contratación de los entes territoriales. Los planes locales de empleo tienen que ser un puente entre una situación temporal de desempleo y el mundo laboral, y por eso tienen que ir acompañados de un programa de formación y de inserción que garantice que estos planes, llamados actualmente de _Trabajo y Formación_, garanticen el derecho subjetivo a la empleabilidad de los que participan en ellos, así como su inserción efectiva.
+@@@ erc-0614
+@t
+- **Incrementar el salario mínimo interprofesional hasta situarlo en un mínimo de 1.200 euros** mensuales, de acuerdo con las recomendaciones de la Carta Social Europea, y reducir así las desigualdades salariales por la parte baja de la escala.
+@@@ erc-0615
+@t
+- **Establecer una escala salarial 1/12 para garantizar una mayor equidad retributiva**, en que la parte fija del salario más alto no supere más de doce veces el salario más bajo. Esta medida permitiría regular las diferencias máximas dentro de las empresas y la administración pública.
+@@@ erc-0616
+@t
+- **Eliminar la brecha salarial de género**, promoviendo la transparencia retributiva en las empresas, así como el refuerzo y el cumplimiento de la igual remuneración en el trabajo, teniendo en cuenta que las mujeres suponen el mayor porcentaje del total de asalariados menos retribuidos.
+@@@ erc-0617
+@t
+- **Evitar que la subcontratación sea usada como un mecanismo para reducir costes salariales**, igualando el salario de subcontratados y contratados, desarticulando la cesión legal de trabajadores y falsos autónomos y evitando que las externalizaciones signifiquen una justificación para el despido procedente.
+@@@ erc-0618
+@t
+- **Establecer un marco fiscal para el trabajador autónomo que implique la posibilidad de diferir el pago del IRPF** en los primeros años de actividad con el objetivo de aligerar la carga fiscal del trabajo, así como un sistema de cotización reducida para todos aquellos trabajadores autónomos con una facturación inferior a la del salario mínimo interprofesional.
+@@@ erc-0619
+@t
+La República Catalana tiene que garantizar el derecho a un trabajo digno, velar por los derechos laborales de todas las personas trabajadoras, sin discriminaciones y con igualdad efectiva y romper con la segmentación horizontal y vertical entre mujeres y hombres. Las relaciones laborales de la República tienen que estar basadas en la negociación y la mediación, la negociación colectiva, el diálogo social y el reconocimiento de las partes. E implementar un modelo de cogestión y corresponsabilidad de los trabajadores y trabajadoras en la empresa, impulsando la economía social y garantizando unos servicios públicos de calidad para la generación de empleo. La pluralidad sindical es un claro reflejo de la pluralidad de la sociedad. Un sindicalismo nacional y de clase fuerte tiene que ser una de las principales herramientas para avanzar en cohesión social y combatir las desigualdades, ya sea en los centros de trabajo a través de la negociación colectiva o en su tarea como interlocutores sociales. La República tiene que trabajar para fortalecer un sindicalismo nacional y de clase como contrapoder de las grandes corporaciones y del sistema económico del gran capital para construir una sociedad más justa e igualitaria. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0620
+@t
+1. **Constitucionalización del derecho a un trabajo digno y de los derechos laborales** en que la negociación colectiva y el diálogo social sean vertebradores de las relaciones laborales.
+@@@ erc-0621
+@t
+2. **Gran acuerdo social y económico para un nuevo marco laboral y de generación de empleo** con corresponsabilidad y cogestión en la empresa, impulso de la economía social y servicios públicos de calidad.
+@@@ erc-0622
+@t
+3. **Negociación, mediación y arbitraje**, ejes de las relaciones laborales. **Sindicalismo impregnado de los valores republicanos** de libertad, igualdad y fraternidad, a los que se tienen que sumar los y las feministas y ecologistas, para afrontar con garantías los retos sociales y tecnológicos que presenta el mundo de hoy y del futuro.
+@@@ erc-0623
+@t
+4. **Fomento de la participación de las trabajadoras y los trabajadores comprometidos con un sindicalismo republicano y moderno**, adaptado a las necesidades de los trabajadores del siglo XXI, donde el trabajo y los salarios dignos, la participación democrática en la empresa y la lucha contra la precariedad y la pobreza laboral sean los motivos de su acción diaria en los puestos de trabajo. Las trabajadoras y trabajadores serán la base de la República que queremos edificar.
+@@@ erc-0624
+@t
+- **Constitucionalizar el derecho a un trabajo digno**, entendido como aquel que permite una vida adecuada para las personas, el derecho a la libertad sindical y el derecho de huelga, así como a la autonomía de la negociación colectiva o la prohibición de cualquier tipo de discriminación. La Constitución Catalana tendrá que hacer un reconocimiento explícito de la legitimidad de las “partes” y de su capacidad de interlocución social, económica y laboral, además de dar cobertura jurídica y legal a los acuerdos de empresa, sectoriales e intersectoriales.
+@@@ erc-0625
+@t
+- **Promover un gran acuerdo social**, sindical, empresarial y político, para definir los elementos del modelo sociolaboral, el modelo sindical de representatividad, la legislación, el fondo de garantía salarial, el modelo de indemnizaciones, las causas de la contratación y una legislación propia de empresas en crisis, ligado al mantenimiento de la actividad y de los puestos de trabajo.
+@@@ erc-0626
+@t
+- **Legislar elementos de cogestión y corresponsabilidad de las trabajadoras y los trabajadores en las empresas grandes y pequeñas**, que permita la participación de los trabajadores en los órganos de dirección y mejorar la transparencia económica y financiera.
+@@@ erc-0627
+@t
+- **Impulsar una ley de participación sindical y de negociación** que fortalezca y reconozca la tarea desarrollada por el sindicalismo en todo el territorio, desde el más pequeño centro de trabajo hasta la gran empresa. Animar la participación de las trabajadoras y los trabajadores en espacios sindicales comprometidos en la construcción de un sindicalismo republicano y moderno, adaptado a las necesidades de los trabajadores del siglo XXI.
+@@@ erc-0628
+@t
+- **Impulsar un modelo salarial ligado a la negociación colectiva**, en que los sueldos estén referenciados al coste de la vida, al crecimiento del PIB y a la situación de los sectores y las empresas.
+@@@ erc-0629
+@t
+- **Reformular las modalidades de contratación laboral** estableciendo un nuevo sistema de tipologías contractuales adecuado al entorno competitivo de la UE.
+@@@ erc-0630
+@t
+- **Promover un pacto social para la igualdad en el trabajo** que avance en la igualdad salarial y de responsabilidad entre géneros para superar la diferencia actual del 20 % en los salarios entre hombres y mujeres.
+@@@ erc-0631
+@t
+- **Derogar las reformas laborales impulsadas por los gobiernos del PP y del PSOE**. Devolver la capacidad negociadora a los trabajadores, a la cultura laboral del diálogo, al respeto por los derechos adquiridos y a la negociación colectiva.
+@@@ erc-0632
+@t
+- **Derogar el artículo 315.3 de la Ley Orgánica del Código Penal** para poner fin a la represión contra sindicalistas y hacer efectivo el derecho de huelga.
+@@@ erc-0633
+@t
+- **Intensificar acciones preferentes para las personas en situación de paro de más de 45 años**, para garantizarles una jubilación digna.
+@@@ erc-0634
+@t
+En las últimas décadas, el modelo de crecimiento económico español se ha basado, en buena parte, en un modelo especulativo e insostenible que se ha dedicado a mercantilizar las necesidades básicas de la gente, degradar el territorio y despilfarrar recursos en infraestructuras infrautilizadas e ineficientes. De esta manera, hemos visto cómo se privatizaban las empresas públicas, de energía y de telecomunicaciones, y cómo se liberalizaba el suelo, hecho que puso en marcha una construcción urbanística desmesurada sobre el territorio que comportó una especulación descontrolada de los precios de la vivienda. Y todo esto acompañado de la construcción de grandes infraestructuras que han resultado deficitarias y muy caras de mantener.
+
+El modelo de inversión del Estado y la política de infraestructuras definen a la perfección el funcionamiento de un estado caracterizado por la ineficiencia, el centralismo y el nepotismo. El modelo de infraestructuras es irracional desde un punto de vista económico y productivo, solo responde a una visión centralista y radial del Estado sustentada por los intereses económicos de grupos empresariales demasiado vinculados a las estructuras de los grandes partidos españoles. Es por tanto un modelo territorial mucho más basado en el interés de unos pocos que en un sistema racional que beneficie a la mayoría. Se trata, lisa y llanamente, de extraer los recursos de los territorios más dinámicos y periféricos para volcarlos en las políticas estatales centralizadas.
+@@@ erc-0635
+@t
+La estructura radial del km 0 ha beneficiado extraordinariamente a la capital del Estado, que ha acaparado la concentración de empresas y organismos públicos, con la construcción prioritaria de todo tipo de infraestructuras, hecho que ha forzado una competitividad ficticia. A la vez, la centralización de la capital del Estado ha comportado como contrapartida una falta de inversión en infraestructuras en la periferia del Estado, especialmente en el eje mediterráneo, que no ha podido desplegar todo su potencial económico ni satisfacer unos servicios públicos de calidad. Además, esto teniendo en cuenta que esta falta de inversión a menudo se ha tenido que suplementar con la iniciativa privada.
+
+En consecuencia, este modelo radial y centralista ha significado una penalización para la economía productiva de los Países Catalanes: las autopistas de peaje, el corredor mediterráneo de mercancías, la conexión ferroviaria entre el País Valenciano y Cataluña, la conexión de alta velocidad con Europa, el aeropuerto de Barcelona como _hub_ internacional, los accesos ferroviarios a los puertos de Barcelona, Tarragona y Valencia, la falta de inversión en Rodalies y una larga lista de infraestructuras viarias pendientes, con los casos paradigmáticos de la N-II y la N-340.
+@@@ erc-0636
+@t
+La administración pública estatal está inmensamente sobredimensionada, burocratizada y es ineficaz. Por un lado, porque el Estado ha sido incapaz de reducir su carga funcionarial a medida que se iban descentralizando las competencias. Por otro lado, porque se han ido duplicando estructuras con el agravante de que estructuras uniformes que no se ajustan a las realidades geográficas, sociales e históricas como las diputaciones provinciales ‒herencia jacobina de la época del dominio francés‒ se superponen a estructuras como las comarcas y las veguerías que, territorialmente, se ajustan a estas realidades. De hecho, las diputaciones provinciales no se ajustan a una necesidad catalana, sino a una lógica estatal previa a las comunidades autónomas y que solo se mantienen por el interés de la administración central de mantener el control y las competencias en todo el territorio del Estado.
+
+El Estado mantiene una permanente deslealtad con las comunidades autónomas, tanto por el ejercicio constante de la concurrencia competencial como por el gasto donde el Estado no tiene competencias. Y a esto le tenemos que añadir la duplicidad de funciones que ejercen más de 150.000 funcionarios de la administración general del Estado que se tendrían que haber destinado a otras funciones o transferido a las autonomías a medida que se desarrollaba el Estado autonómico.
+@@@ erc-0637
+@t
+Este recorte de la administración estatal no es solo un imperativo en términos de racionalidad y eficiencia, sino que es un imperativo legal. La ley del proceso autonómico del año 1983 especifica en su artículo 23 que la reforma administrativa debe reorganizar sus servicios y suprimir todas las estructuras de gestión innecesarias y las delegaciones ministeriales en todos aquellos ámbitos en que las competencias se asuman por las comunidades autónomas. Ante el reiterado incumplimiento de este precepto legal, la LOFAGE, aprobada en 1997 con un gobierno del PP, insistía en la necesidad de suprimir, refundir o reestructurar los órganos duplicados.
+@@@ erc-0638
+@t
+Décadas después, continuamos en el mismo punto. Porque el Estado no está dispuesto a limitar sus competencias y su poder. Y en este sentido, en el momento en que se hace evidente la irracionalidad y el despilfarro económico en la administración pública, se señala a las comunidades autónomas y a los entes locales como culpables y empiezan a tomar fuerza las propuestas recentralizadoras, un discurso compartido por la derecha unitarista y la izquierda jacobina estatales. Obvian, así, el reparto competencial del Estado autonómico, pero también que si este ha llegado hasta la extensión generalizada que tiene en estos momentos es porque todas las autonomías fueron asumiendo competencias a medida que lo hacían, principalmente, Cataluña y el País Vasco en el contexto de la estrategia del _café para todos_ pensado para diluir las identidades nacionales de las naciones del Estado.
+
+Uno de los principales incumplimientos legales ‒y paradigma de deslealtad institucional‒ es el déficit crónico en la financiación del despliegue y la articulación del estado autonómico para que las autonomías ostenten sus competencias en condiciones adecuadas para asumirlas y ejecutarlas. Este fenómeno, a pesar de ser estructural en el actual estado autonómico, se ha hecho especialmente evidente con el flagrante incumplimiento estatal de sus responsabilidades en la financiación de las nuevas obligaciones de inversión social generadas por el mismo Estado, como el derecho a la atención a la dependencia.
+@@@ erc-0639
+@t
+En buena parte, el incumplimiento inversor estatal es fruto de la hipoteca que tiene el Estado central manteniendo estructuras, personal y competencias duplicadas, pero también es fruto del escandaloso despilfarro de recursos económicos que el Estado ejerce con la generalización de las grandes infraestructuras estatales para todos los territorios del Estado.
+@@@ erc-0640
+@t
+En el Estado español existe una corrupción estructural e institucionalizada que ha salpicado a las principales instituciones del Estado. La calidad democrática de un estado depende de la calidad de sus instituciones. La democracia en el Estado español ha perdido toda la credibilidad ante una parte significativa de su ciudadanía a causa de la degradación de su calidad institucional.
+
+El partido que ha gobernado el Estado español los últimos años, el Partido Popular, ha creado una auténtica trama de corrupción instalada en las instituciones que está estrechamente vinculada con la estructura orgánica del partido e incluso con su cúpula. De esta trama, no solo se beneficiaban individualmente los corruptos y corruptores, sino también el partido, que se financiaba ilegalmente. Esta corrupción institucional ejemplificada en el caso de la financiación irregular del Partido Popular está presente en buena parte de los partidos que han actuado de muleta del régimen del 78 y ha condicionado la relación del sistema político con los poderes económicos conformando relaciones de poder que han supuesto auténticas estafas y agresiones a los intereses generales en beneficio de estas élites.
+@@@ erc-0641
+@t
+Estafas como el rescate de las autopistas radiales de Madrid ejemplifican a la perfección la naturaleza del Estado. Unas autopistas tan innecesarias desde una perspectiva social como lo demuestra el hecho de que haya nueve que ya han quebrado y que hayan tenido que ser rescatadas con dinero público. Hay numerosas evidencias de que no se hicieron para satisfacer el interés general, sino a unas empresas concesionarias determinadas. Unas empresas vinculadas con tramas de corrupción y que ofrecían donaciones a partidos al mismo tiempo que recibían adjudicación de obras. Hay otras estafas, como la del Castor, un proyecto que inicialmente tenía que costar 500 millones y que acabará costando más de 5.000, que tendrá que pagar la ciudadanía. Más allá de la indemnización que ya ha cobrado Florentino Pérez a pesar del gran fracaso del proyecto y de que no ha habido una fiscalización pública del dinero invertido, es importante esclarecer cuál es el motivo por el que se autoriza un proyecto mastodóntico que no responde a una demanda específica de consumo, sino a previsiones que nunca se han alcanzado.
+@@@ erc-0642
+@t
+Otra forma de corrupción institucionalizada son las puertas giratorias que hacen que políticos que han tenido responsabilidades de gobierno se sienten en consejos de administración de empresas que descaradamente se benefician de las políticas que aprueban estos gobiernos, como es el caso del oligopolio eléctrico o del Ministerio de Defensa con las empresas armamentísticas que se benefician de los contratos públicos.
+
+La corrupción se ha convertido en uno de los principales agentes corrosivos del sistema político en el Estado español, ha puesto en jaque la misma estructura construida por el régimen del 78 y ha desenmascarado a las élites extractivas que lo edificaron.
+@@@ erc-0643
+@t
+Desde que se puso en marcha en 1992 la primera línea de Alta Velocidad Española (AVE) que unía Madrid con Sevilla, todavía no se ha terminado la conexión ferroviaria del principal eje económico del Estado. El corredor mediterráneo sigue siendo la gran infraestructura pendiente, una infraestructura que permitiría dar salida al tráfico de mercancías del eje mediterráneo hacia Europa, así como conectar el tráfico de mercancías de los puertos de Barcelona, Tarragona y Valencia a la red ferroviaria europea. Y lo que es peor aún, el Estado sigue sin priorizar claramente el corredor mediterráneo.
+
+El modelo radial e ineficiente del Estado se ha antepuesto claramente a la economía productiva y a las inversiones rentables. De esta manera, se ha desplegado una desmesurada red de alta velocidad en las capitales de provincia que ha convertido estas líneas en deficitarias por la falta de usuarios, hasta el punto de que no solo no es posible amortizar la inversión, sino que ni siquiera se puede mantener el coste de su funcionamiento.
+@@@ erc-0644
+@t
+El centralismo ha comportado que la toma de decisiones sobre las infraestructuras se decida en función de determinados intereses electorales del presidente de gobierno o del ministro de Fomento de turno. Así se explica que el AVE llegara a Sevilla cuando el sevillano Felipe González era presidente del gobierno; a Málaga cuando era ministra de Fomento la malagueña Magdalena Álvarez; a Valladolid cuando era presidente el leonés José María Aznar, y a Galicia cuando eran ministros de Fomento los gallegos Pepe Blanco primero y Ana Pastor después.
+
+Este diseño ineficiente del sistema ferroviario de alta velocidad ha provocado que no se haya tenido en cuenta, tal como ya avisaba Bruselas en el año 2012, la rentabilidad y la viabilidad económica en los más de 50.000 millones invertidos en AVE. En consecuencia, se han generado más de 24.000 millones de deuda entre ADIF y RENFE por unas infraestructuras que son claramente deficitarias y que lo seguirán siendo durante mucho tiempo. De hecho, son tan deficitarias que comprometen la viabilidad de estas mismas empresas públicas. Supuestamente, siguiendo el esquema ya conocido, si quebraran serían privatizadas a precio de saldo, eso sí, el Estado se quedaría con su deuda para que fuera asumida por toda la ciudadanía.
+@@@ erc-0645
+@t
+De hecho, las inversiones en alta velocidad se están haciendo a costa de las necesarias inversiones en Rodalies, que en muchos casos ‒como el de la línea Barcelona-Puigcerdà‒ siguen funcionando con velocidades más propias del siglo XIX que del siglo XXI.
+
+La falta de inversiones en Cataluña es flagrante desde hace años. De los 4.000 millones de euros de inversión previstos en el Plan de Rodalies 2008-2015, un plan pactado por el consejero Joaquim Nadal y la ministra de Fomento Magdalena Álvarez, solo se ha materializado el 13 %, unos 500 millones de euros, según la consejería. Unas cifras corroboradas por los cálculos de Comisiones Obreras. A medida que pasaban los años, y que las inversiones no se materializaban según las previsiones, en 2013, el Ministerio de Fomento y la Generalitat, esta vez liderados por Ana Pastor y Santi Vila, acordaron un plan de acciones de urgencia para Rodalies, en el que se prometieron 306 millones de euros adicionales. Y de estos, actualmente, según el Departamento de Territorio, solo se ha materializado el 12 %.
+
+Mientras tanto, las líneas básicas de comunicación en el País Valenciano como las líneas Xàtiva-Alcoi o Gandia-Dénia, siguen sin dotación económica en los PGE, a pesar de las demandas históricas del territorio.
+@@@ erc-0646
+@t
+La visión aeroportuaria del Estado sigue siendo la de un modelo fuertemente centralizado en el que existe un aeropuerto preponderante, que es el de Madrid-Barajas, y los demás son concebidos como subsidiarios.
+
+Este modelo se justifica desde la administración del Estado afirmando que se sostiene la cohesión territorial en tanto que aquellos aeropuertos que tienen más tráfico aéreo servirán para subvencionar a aquellos de las zonas más pobres, en economía o tráfico.
+
+Paradójicamente, desde esta visión, Madrid es la que ha acumulado históricamente la inversión. De hecho, en el periodo 1992-2005, Madrid acumuló el 56 % de la inversión cuando solo tenía un 22 % del tráfico aéreo estatal total. En cambio, Barcelona, con un 15 % del tráfico, solo recibía un 15 % de la inversión. Es decir, Madrid recibía tres veces más que Barcelona, a pesar de tener un volumen de tráfico aéreo equivalente.
+@@@ erc-0647
+@t
+Paralelamente al agravio económico, se producía un agravio de concepción, AENA decidía que los vuelos intercontinentales se concentraban en Madrid y no en Barcelona, con la afectación correspondiente para el turismo y la economía catalana. De hecho, no es casualidad que el aeropuerto de Barcelona se sitúe al nivel de Madrid-Barajas cuando en el año 2005 se constituyó el Comité de Desarrollo de Rutas Aéreas de Barcelona (CDRA) con participación de la Generalitat de Catalunya, el Ayuntamiento de Barcelona y la Cámara de Comercio de Barcelona, con el objetivo de promover el desarrollo de nuevas rutas intercontinentales.
+
+Si bien es cierto que en los últimos años se ha invertido en la T1 de Barcelona, esta tuvo que esperar a que se hiciera la suntuosa T4 en Madrid. Tan suntuosa que hace que Barajas arrastre una deuda de más de 5.000 millones de euros ‒equiparable a su valor‒ y que se ponga en cuestión la lógica del hecho de que Barajas sea la gran beneficiada y no la gran aportadora de las subvenciones cruzadas entre aeropuertos. Contrariamente, Barcelona ha demostrado su capacidad de financiación sin necesitar las subvenciones cruzadas.
+
+Paradójicamente, la única propuesta que hemos visto del Gobierno del PSOE para el aeropuerto de El Prat ha sido su cambio de nombre.
+@@@ erc-0648
+@t
+La gestión de los puertos en el Estado español había funcionado con una cierta autonomía en la gestión, especialmente en los puertos importantes como Barcelona, Valencia y Tarragona gracias a los acuerdos internacionales como el que firmaron el Estado español y el Banco Mundial en 1965. Posteriormente, en 1988, el Parlamento Europeo aprobó una resolución que recomendaba dar más autonomía a los entes portuarios para fomentar su despolitización y flexibilizar el margen de maniobra de los entes de gestión.
+
+Esto se acaba con el proyecto de ley de puertos de 1992, que iba en sentido opuesto a las recomendaciones comunitarias: recentralización y politización. El nuevo marco normativo creó un órgano de centralización, Puertos del Estado, que pasaba a nombrar a los miembros del consejo de administración de los puertos. También regulaba la designación de los presidentes vía Ministerio de Fomento. Posteriormente, los consejos de administración se ampliaron para dar cuota de poder a administraciones locales y autonomías, incrementando así el grado de politización pero reduciendo, aparentemente, el peso de Puertos del Estado.
+@@@ erc-0649
+@t
+Mediante las nuevas leyes de puertos de 2003 y 2010, aprobadas con el apoyo del PP y el PSOE, el estatus de los puertos de Barcelona, Valencia y Tarragona no cambió aparentemente, pero en la práctica se han ido reduciendo las funciones de las autoridades portuarias, que tienen que pedir permiso para cualquier inversión a Puertos del Estado. Además del control de las tasas que siguen en manos de la administración del Estado.
+
+En 2016, el Parlamento Europeo aprobó, a pesar de la oposición de los partidos PP, PSOE y Cs, el texto del nuevo reglamento europeo de puertos. El reglamento es muy parecido a la resolución de 1988, ya que permite a los puertos disponer de autonomía para fijar sus tarifas y reducir los subsidios para facilitar su competencia. Este nuevo escenario es importante para los puertos de Barcelona y Tarragona, ya que ambos generan beneficios suficientes para planificar, adjudicar y pagar obras cruciales como los accesos ferroviarios de ancho internacional, que el Estado se ha encargado de bloquear durante los últimos años. También se podrían presentar solos o juntos a competir con los grandes puertos del norte de Europa, cuando ahora van dentro del paquete de Puertos del Estado por obligación.
+@@@ erc-0650
+@t
+La situación de la red viaria es sobradamente conocida. La concepción radial hace que desde el km 0 establecido en Madrid salgan autovías gratuitas en todas las direcciones. Contrariamente, casi todas las vías rápidas que salen desde Barcelona son de peaje, salvo la A2, que es gratuita hasta Lleida, aunque acaba pasando a ser de peaje hasta Zaragoza. Y en el caso de la AP7 en el País Valenciano, a punto de finalizar la concesión, el ministro de Fomento ya ha afirmado que no será gratuita. El Parlamento de Cataluña ha presentado reiteradamente en el Congreso de los Diputados, tanto cuando gobernaba el PSOE como el PP, una proposición de ley para el rescate selectivo de los peajes, propuesta que nunca ha prosperado.
+
+Lo que sí ha prosperado, en cambio, es el rescate de las autopistas de peaje de Madrid, un claro ejemplo de infraestructuras sobredimensionadas y de despilfarro de recursos en favor de los intereses de una oligarquía. Durante el gobierno del PP, se licitaron y adjudicaron hasta un total de quince autopistas, de las cuales nueve ya han quebrado: las radiales madrileñas R2, R3, R4 y R5, la autopista madrileña Eje Aeropuerto M-12 (que une la ciudad de Madrid con Barajas), la AP-41 Madrid-Toledo, la AP-36 Ocaña-La Roda (Toledo-Albacete), la de Cartagena-Vera (Murcia-Almería) y la circunvalación de Alicante.
+@@@ erc-0651
+@t
+Las autopistas radiales se construyeron, supuestamente, para descongestionar el tráfico de Madrid, a pesar de no ser prioritarias para el interés público. El problema es que gracias a las generosas cláusulas de las concesiones, los riesgos y la quiebra no eran asumidos por las concesionarias, sino por el Estado, que ha tenido que pagar una factura de más de 5.000 millones de euros con el dinero de los contribuyentes. En definitiva, la quiebra de las autopistas de peaje de Madrid no se debe a la crisis económica, sino a un modelo estructural de despilfarro, en el que confluyen los intereses de los partidos de turno, de la banca y de las grandes constructoras.
+@@@ erc-0652
+@t
+El acceso a la vivienda es un principio rector en la Constitución; a pesar de ello, las instituciones del Estado no han hecho ninguna política efectiva para afrontar la grave crisis residencial que sufre la ciudadanía. Por el contrario, la inacción de las políticas de vivienda ha comportado que hayamos pasado de una burbuja inmobiliaria a una crisis en el modelo de alquiler que ha permitido la expansión del modelo de negocio especulativo gestionado por fondos de inversión internacionales sin ningún valor social añadido.
+
+La crisis de la vivienda de alquiler y el mantenimiento de la precariedad laboral está expulsando a decenas de familias cada día de su casa ante la imposibilidad de destinar el 60 % o más de sus ingresos fijos al pago de este alquiler.
+
+Paralelamente, las mayorías políticas de los grandes partidos han bloqueado sistemáticamente las iniciativas encaminadas a luchar contra lacras como los desahucios o la implementación de la dación en pago, que tenía que impedir que una familia tuviera que seguir haciendo frente a la deuda hipotecaria pendiente y quedara en la calle sin tener garantizada una alternativa residencial.
+
+Esta situación injusta, que los tribunales europeos han denunciado repetidamente, se sigue produciendo mientras el stock de vivienda rescatado a los bancos con dinero público se está subastando a fondos de inversión internacionales en lugar de destinarlos a un parque público de vivienda.
+@@@ erc-0653
+@t
+El incremento constante de los precios de los alquileres en los últimos años está muy por encima del incremento medio de los sueldos, lo cual va agravando la crisis de acceso a la vivienda, que requiere grandes medidas estructurales. La falta de voluntad de los diferentes gobiernos del PP y el PSOE para acordar medidas de gran calado, ya sea por el volumen de inversión como de modificación de leyes básicas, perpetúa la crisis y condena a toda una generación a la precariedad.
+
+Desde la administración central no se ponen soluciones sobre la mesa, al contrario. Incluso se llevó al Tribunal Constitucional la Ley 24/2015 de medidas urgentes para afrontar la emergencia en el ámbito de la vivienda y la pobreza energética, que permitía anteponer los intereses sociales por encima de los privilegios de las empresas suministradoras y productoras de energía.
+
+Durante el periodo de crecimiento económico se introdujeron elevados incentivos fiscales a la compra de vivienda que desincentivaron el alquiler y, en cambio, cuando estalló la crisis económica y muchas familias tenían dificultades para hacer frente a sus hipotecas, el gobierno optó por rescatar a los bancos antes que a las familias. En aquel momento se perdió una gran oportunidad para crear un gran parque de vivienda pública con un modelo mixto de propiedad y alquileres asequibles.
+@@@ erc-0654
+@t
+El sistema energético español es diverso, fruto de su desarrollo y factores históricos, pero el común denominador es la existencia de oligopolios que controlan las políticas _de facto_ (todas las grandes compañías tienen en nómina a exmiembros de todos los gobiernos del Estado del PP y el PSOE), que son opacos a la participación ciudadana y que extraen numerosos beneficios con políticas de precios abusivas.
+@@@ erc-0655
+@t
+El gobierno de Aznar, siguiendo el axioma neoliberal de la eficiencia privada y de las bondades de la competencia, privatizó el sector energético estatal afirmando que con la liberalización se ganaría en competitividad y que los precios bajarían. No obstante, esta liberalización, lejos de garantizar la libre competencia, dio paso a un oligopolio energético en el que cinco grandes compañías acuerdan el precio. La consecuencia de todo ello es que hoy el Estado español tiene una de las facturas de la luz más caras de la Europa continental y, además, esta situación de dominio de mercado también se ha traducido en múltiples vulneraciones de derechos de los consumidores, como incluso ha denunciado en reiteradas ocasiones la CNMC. El alto precio de la luz más allá de perjudicar el nivel de vida de las familias y la competitividad de las empresas, especialmente las pymes, está agravando el problema de la pobreza energética, que no solo afecta a la calidad de vida de la gente, sino que tiene un claro impacto sobre su salud, así como en el gasto sanitario y de servicios sociales.
+@@@ erc-0656
+@t
+La estructura del modelo, estrictamente regulado a pesar de la supuesta liberalización, impide el ahorro del consumidor, ya que 3/4 partes de la factura de la luz son costes fijos. En este sistema, cada tipo de energía no soporta su coste de producción, sino que se _equilibra_ mediante los denominados pagos por capacidad. En definitiva, es un sistema especialmente diseñado para mantener los beneficios del oligopolio en las centrales hidráulicas y nucleares, después de que estas fueran pagadas con dinero público y largamente amortizadas.
+
+El Estado tiene una dependencia energética exterior del 73 %, sobre todo por la importación de petróleo y gas natural, mientras que la media de la UE es del 53 %. Hay que recordar, de paso, que los daños colaterales de esta dependencia de los combustibles fósiles obligan a mantener políticas exteriores de apoyo a gobiernos y estados con ausencia de democracia y respeto a los derechos humanos.
+@@@ erc-0657
+@t
+Los intereses privados y la falta de políticas públicas todavía no han hecho posible un programa para la sustitución de la energía nuclear y el cierre de las centrales, así como la prohibición definitiva del uso del carbón para la generación de energía. Son asignaturas pendientes que necesitan tomar decisiones urgentes. La transición energética se ve frenada en parte por el miedo de las grandes compañías a la pérdida de cuota de mercado, ante una inevitable descentralización y atomización de los modelos de producción de energía eléctrica.
+
+El modelo energético es el principal culpable de la contaminación de CO2 y su impacto sobre el cambio climático. El Estado español destina anualmente unos 800 millones de euros a comprar derechos de emisión de gases de efecto invernadero y paga más de 74.000 euros diarios en concepto de penalización por el almacenamiento de residuos nucleares en Francia mientras sigue sin afrontar el cambio de modelo energético hacia uno sostenible. De hecho, lejos de ello, ha invertido en la búsqueda de nuevas fuentes contaminantes, como el _fracking_ o el mismo proyecto Castor.
+@@@ erc-0658
+@t
+El proyecto Castor es uno de los mayores escándalos políticos y económicos de la historia reciente de España. Un proyecto gasístico repleto de irregularidades técnicas, económicas, administrativas y políticas, que nunca llegó a entrar en funcionamiento y que los diferentes gobiernos del Estado español no han querido investigar, haciendo caso omiso a las solicitudes de comisión de investigación presentadas reiteradamente desde el año 2013 por ERC con el objetivo de exigir el cierre y desmantelamiento de la plataforma y la asunción de responsabilidades.
+
+El resultado de todo ello es que un proyecto que tenía que costar 500 millones de euros acabará costando alrededor de 5.000. Este incremento escandaloso se debe a un blindaje que asegura la inversión tanto si tiene éxito como si no, de manera que el Estado tiene que indemnizar a la empresa, participada por Florentino Pérez haciéndole efectivo el pago de 1.350 millones a cuenta de un crédito que con sus intereses se incrementará hasta los 4.700.000 euros.
+
+Finalmente, hay que señalar que el proyecto era absolutamente prescindible si tenemos en cuenta que las centrales térmicas de gas instaladas a partir del primer gobierno de Aznar solo están al 11 % de su capacidad. Teniendo presente este dato, parece que el proyecto, una vez más, responde más a los intereses económicos de Florentino Pérez que al interés general.
+@@@ erc-0659
+@t
+La liberalización del suelo impulsada por el PP y la burbuja inmobiliaria posterior comportaron también un crecimiento urbanístico desorbitado que cambió absolutamente el paisaje de pueblos y ciudades, especialmente grave en la costa, donde hizo desaparecer buena parte de los espacios naturales. Después, el gobierno socialista de Zapatero no tuvo el coraje de detener la burbuja inmobiliaria y la fiebre constructora –y destructora–. Y cuando el PP volvió al poder impulsó unas reformas legislativas en el ámbito medioambiental –obviando las directivas europeas– que han supuesto un importante retroceso en la protección del medio ambiente desde una óptica neoliberal y han abierto el camino de su privatización y mercantilización. Asimismo, estas reformas supusieron una importante recentralización e invasión competencial.
+@@@ erc-0660
+@t
+La ley de evaluación ambiental supone una importante desregulación de los requisitos medioambientales y, por extensión, una lesión a la calidad de vida de las personas y poblaciones afectadas. Se recorta el control y la fiscalización por parte de los órganos competentes de la administración en evaluación medioambiental, delegando esta función en órganos no competentes, a la vez que se recorta la información y la participación ciudadana. Se pretende incentivar la inversión económica mediante la supresión de los derechos conseguidos en el ámbito ambiental. En este sentido, se argumenta –como hacía la ley de unidad de mercado– la eliminación de trabas burocráticas y embrollos institucionales, obviando que las trabas burocráticas son los derechos conseguidos y el enredo institucional, el Estado descentralizado. En esta misma línea, la ley de evaluación ambiental supuso otra descarada invasión competencial, no solo por el proceso de recentralización en materia medioambiental, sino también por la delegación en un posterior desarrollo reglamentario por parte del gobierno español que, por definición, excede de las competencias básicas del Estado.
+
+La ley de montes es un ataque directo a los agentes forestales y les impide denunciar delitos medioambientales; es una reforma acuñada desde el interés por la explotación de recursos naturales que supone la desprotección del medio natural.
+@@@ erc-0661
+@t
+La ley de costas ampara la destrucción de los ecosistemas y el mantenimiento de la especulación urbanística que tanto ha afectado a la costa, especialmente, con la desproporcionada reducción de la servidumbre de protección, la ampliación de la moratoria a 75 años y, además, permitiendo el derecho a compraventa.
+
+Medioambientalmente, esta ley supone la sentencia de muerte para determinados ecosistemas y paisajes costeros, con una especial afectación en humedales, salinas, dunas y acantilados. Asimismo, se legitima y ampara la destrucción de valiosos espacios naturales como es Trenc en sa Ràpita. Más allá de la pérdida de capital natural, esta ley obliga a hacer mayores inversiones públicas para frenar los efectos de la agudización de temporales y la subida del nivel del mar como consecuencia del cambio climático.
+@@@ erc-0662
+@t
+Las políticas relacionadas con el medio y los recursos naturales en el Estado siguen siendo erráticas y variables según la coyuntura política y económica. La base estructural de las políticas energéticas sigue en manos de las oligarquías económicas del régimen del 78, las cuales tienen hoy numerosas puertas giratorias con el sistema político institucional. Y las tímidas apuestas por políticas medioambientales coherentes quedan sistemáticamente truncadas por alguna razón u otra: los intereses de las grandes compañías energéticas o el miedo a perder un puñado de votos por implementar medidas correctoras, como la retirada del carbón como fuente energética, por ejemplo.
+@@@ erc-0663
+@t
+El estado de las infraestructuras del transporte y la retirada deliberada de la inversión estatal han sido uno de los factores que han abonado las tesis de la independencia como única vía posible para mejorar la calidad de vida de los ciudadanos y ciudadanas de los Países Catalanes. Y hoy vemos cómo la dinámica en relación con las infraestructuras por parte del Estado continúa en la misma línea de dejadez. La falta de inversiones afecta a nuestra seguridad, como queda patente en los accidentes recientes en Rodalies, de la misma manera que también afecta a nuestra competitividad, con unos costes más altos por el uso de vías rápidas y afecta a nuestra economía, al no tener el control de las decisiones en las grandes infraestructuras como son los puertos y los aeropuertos.
+@@@ erc-0664
+@t
+En la actualidad no se puede afirmar que se cumple la obligación recogida en el artículo 26 del Estatuto de Autonomía de Cataluña, en el que se dice que las medidas tendentes a garantizar el acceso a la vivienda de las personas que no disponen de recursos suficientes son una obligación de los poderes públicos recogida en la Carta de Derechos Fundamentales de la UE. El coste de la vivienda y su sobrecoste inciden claramente en la tasa de pobreza, determinación de las desigualdades y exclusión social. Es necesario establecer mecanismos que eviten la reproducción de las circunstancias que han llevado a la burbuja inmobiliaria y efectos sociales colaterales en el futuro.
+
+La República Catalana es, pues, la única oportunidad que tenemos para avanzar hacia un futuro sostenible y con equilibrio territorial en el que dispongamos de una administración pública eficiente y transparente al margen de los intereses de una oligarquía, donde podamos disponer de las infraestructuras adecuadas que la economía productiva y la ciudadanía necesitan, donde se pueda desplegar un urbanismo con integración en el medio ambiente que garantice el acceso a una vivienda digna a todo el mundo y en el que, finalmente, hagamos una apuesta decidida por la sostenibilidad con el uso eficiente de los recursos y las energías renovables para combatir el cambio climático y no hipotecar el futuro de las generaciones futuras.
+@@@ erc-0665
+@t
+La República se dotará de unas administraciones públicas transparentes, innovadoras, participativas y simplificadas al servicio de la ciudadanía. Unas administraciones que estén financiadas adecuadamente para garantizar un buen servicio público y para desplegar el estado del bienestar con estándares de proximidad y de calidad. Una administración simplificada que reduzca a tres los niveles administrativos, mejore su eficiencia y clarifique el reparto de las competencias a partir del principio de subsidiariedad. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0666
+@t
+1. **Unas administraciones públicas republicanas** con gobierno abierto, transparencia, participación ciudadana y democracia cooperativa.
+@@@ erc-0667
+@t
+2. **Una administración innovadora y eficiente que valore a los trabajadores públicos** y que reconozca su papel clave para garantizar los servicios públicos y desplegar el estado del bienestar.
+@@@ erc-0668
+@t
+3. **Una administración cercana, simplificada y descentralizada al servicio de la ciudadanía y del estado del bienestar** organizada en dos niveles de gobierno y tres ámbitos de actuación territorial.
+@@@ erc-0669
+@t
+4. **Fomentar la mancomunidad voluntaria y flexible de los servicios municipales** con base en la singularidad comarcal.
+@@@ erc-0670
+@t
+- **Desarrollar un modelo de transparencia de gobierno abierto en las administraciones públicas** y orientado a la máxima transparencia de las actuaciones públicas y al conocimiento de los asuntos públicos por parte de la ciudadanía.
+@@@ erc-0671
+@t
+- **Una estructura simplificada y descentralizada de la Administración** organizada en dos niveles de gobierno y tres ámbitos de actuación territorial: el gobierno estatal, que actúa territorialmente en veguerías, y el gobierno municipal.
+@@@ erc-0672
+@t
+- **Reformular las comarcas** como mancomunidad voluntaria de los servicios municipales, promoción de la singularidad y planificación **territorial** del gobierno y de relación política y administrativa con el mundo local.
+@@@ erc-0673
+@t
+- **Promover una gestión pública basada en los principios de la innovación social** como motor de generación de servicios y políticas públicas.
+@@@ erc-0674
+@t
+- **Establecer modelos de cogestión y cooperación de los servicios públicos** con la colaboración de la ciudadanía, maximizando los principios republicanos de servicio público.
+@@@ erc-0675
+@t
+- **Establecer un modelo ético del personal** al servicio de las administraciones públicas basado en principios republicanos.
+@@@ erc-0676
+@t
+- **Crear un modelo catalán de trabajador público al servicio de las administraciones** basado en la globalidad del servicio público, las necesidades de la ciudadanía y los principios éticos de los valores republicanos.
+@@@ erc-0677
+@t
+- **Dotar de personal de secretaría, intervención y tesorería** por parte del gobierno de Cataluña a los ayuntamientos.
+@@@ erc-0678
+@t
+- **Establecer la Sindicatura de Cuentas como último órgano fiscalizador** de la gestión de cuentas y finanzas de las administraciones catalanas.
+@@@ erc-0679
+@t
+- **Supresión de las diputaciones y de las provincias** con el traspaso de la competencia y los recursos de la organización territorial a las autonomías y a los entes locales.
+@@@ erc-0680
+@t
+La República Catalana es la oportunidad para rediseñar un modelo territorial más equilibrado que haga de nuestros municipios lugares más habitables y con mejor relación con el entorno natural. Un país diverso, bien conectado, con transportes públicos eficientes y con infraestructuras al servicio de la economía productiva. Unos pueblos, barrios y ciudades donde todo el mundo pueda vivir con bienestar y tenga la oportunidad de acceder a una vivienda digna a precios razonables. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0681
+@t
+1. **Equilibrio territorial y ecoeficiencia en el urbanismo** con un modelo de villas y ciudades compactas, complejas en sus usos, socialmente integradoras y con una protección estructural de los espacios libres y de conexión ecológica.
+@@@ erc-0682
+@t
+2. **Movilidad de bajo impacto ambiental y gran cohesión social** con la apuesta por una combinación de sistemas de movilidad intermodales, que priorice el transporte público e invierta en ferrocarril tanto en lo que se refiere a pasajeros como a mercancías.
+@@@ erc-0683
+@t
+3. **Infraestructuras sostenibles al servicio de la economía productiva** y planificadas con criterios de rentabilidad socioeconómica, de evaluación del coste y de impacto social, territorial y medioambiental.
+@@@ erc-0684
+@t
+- **Cambios legislativos marco con la definición de una ley de territorio de Cataluña**. Un nuevo marco legislativo urbanístico, que implique un cambio de modelo y que fundamente la garantía para la preservación del suelo no urbanizable y el paisaje. El modelo de evaluación ambiental del urbanismo tiene que garantizar una mayor ecoeficiencia de los tejidos urbanos y de las obras de urbanización con nuevos campos de evaluación. El marco legislativo tiene que favorecer la desclasificación del suelo, la desurbanización y la renaturalización de espacios no ocupados u obsoletos.
+@@@ erc-0685
+@t
+- **Intervención pública proactiva de las propias administraciones en política de suelo**. Esta intervención tiene que ser posible a partir de un nuevo marco jurídico que facilite cuando sea conveniente modelos de transición de la propiedad privada a la pública como puede ser la red de custodia del territorio.
+@@@ erc-0686
+@t
+- **Construcción de un nuevo marco jurídico de la movilidad en Cataluña**, que incorpore el derecho a la movilidad de los ciudadanos y que tenga en cuenta la realidad territorial y la diversidad de usos y territorios. En este marco debemos tener la capacidad de intervención e inversión en todos los modos de transportes: red viaria, sistema de ferrocarriles, transporte marítimo y transporte aéreo.
+@@@ erc-0687
+@t
+- **Consolidación y mejora de la actual red de ferrocarril**, con una nueva programación de extensión y de interconexión de líneas y asumiendo las competencias en el conjunto de la red con el sistema de Rodalies como prioritario. Hay que hacer posible el acceso de nuevos operadores al mercado ferroviario y garantizar la conexión ferroviaria con ancho de vía internacional y el corredor mediterráneo. IFERCAT, como ente gestor de infraestructuras ferroviarias, gestionará todos los modelos y sistemas ferroviarios de Cataluña. **Fomento del transporte público como piedra angular de las políticas del derecho a la movilidad**. La programación de la intermodalidad y los sistemas de financiación son básicos para una gestión eficiente y un servicio público de calidad. Tenemos que establecer mecanismos de financiación de los servicios de transporte público y de las infraestructuras viarias, que superen el actual marco y que fomenten el uso racional del vehículo privado y la sostenibilidad del sistema público.
+@@@ erc-0688
+@t
+- **Decisiones estratégicas en los puertos de Barcelona y Tarragona y en los aeropuertos**. Destinando los recursos generados a la mejora de las infraestructuras y de los _hubs_, así como de las redes prioritarias (corredor mediterráneo) y no destinar los recursos a pagar los déficits generados por otras infraestructuras del Estado que, al mismo tiempo, compiten deslealmente.
+@@@ erc-0689
+@t
+- **La finalización de las concesiones de las autopistas** es una oportunidad para establecer un nuevo sistema de pago de las redes viarias de alta capacidad (euroviñeta) que tiene que tener un equilibrio entre la inversión, los costes de mantenimiento y la gestión, los costes ambientales y el pago por uso y servicio.
+@@@ erc-0690
+@t
+- **Traspaso de la titularidad de las autopistas y de la gestión de las vías de alta capacidad** a la Generalitat de Catalunya, la Generalitat Valenciana y al Govern de les Illes Balears con el objetivo de implementar la euroviñeta.
+@@@ erc-0691
+@t
+- **Cesión de la titularidad de la red de Rodalies** a la Generalitat de Catalunya y a la Generalitat Valenciana con un acuerdo marco de inversión estatal.
+@@@ erc-0692
+@t
+- **Soterramiento de la R2 de Rodalies** a su paso por Montcada i Reixac.
+@@@ erc-0693
+@t
+- **Inversión en el corredor ferroviario mediterráneo**
+@@@ erc-0694
+@t
+- **Pago de la deuda estatal a los sistemas de transporte público** en Cataluña, en el País Valenciano y en las Islas Baleares.
+@@@ erc-0695
+@t
+- **Modificación de la Ley del Suelo**: régimen jurídico del suelo, valoraciones y responsabilidad patrimonial que permita a la Generalitat de Catalunya, a la Generalitat Valenciana y al Govern de les Illes Balears ser más ambiciosos en el proceso iniciado de revisión del planeamiento urbanístico aprobado las últimas décadas, cuando prevé crecimientos excesivos incompatibles con un modelo de desarrollo urbanístico sostenible.
+@@@ erc-0696
+@t
+- **Modificación de la Ley de costas** por un modelo más respetuoso con la distribución competencial de la Generalitat de Catalunya, la Generalitat Valenciana y el Govern de les Illes Balears, que acerque el centro de decisión a la ciudadanía y articule un modelo de gestión integral que permita abordar los retos del cambio climático.
+@@@ erc-0697
+@t
+El derecho a acceder a la vivienda es una pieza clave del estado del bienestar. La homologación de las políticas públicas que lo hagan posible y su financiación, con los referentes europeos que puedan ser equiparables, son una necesidad y una obligación. Tenemos el reto de mejorar la actual ratio del coste de vivienda en relación con la renta disponible de las familias y de prevenir tensiones de precios derivadas de factores de demanda no derivados del uso habitual de la vivienda. La política de vivienda tiene que prever nuevas formas de tenencia y tender hacia el valor de uso de esta y no solo hacia el valor de inversión, fomentando el crecimiento del parque de alquiler y, especialmente, el parque sujeto a algún tipo de protección pública. La rehabilitación desde la mejora del actual parque de viviendas se convertirá en prioritaria en Cataluña, de manera conjunta con la regeneración de áreas urbanas al servicio de la cohesión social. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0698
+@t
+1. **Garantizar el derecho subjetivo a la vivienda para toda la ciudadanía,** incrementando el parque de vivienda existente sometido a algún tipo de protección pública, prioritariamente en régimen de alquiler social y derecho de superficie, para garantizar su perdurabilidad en el tiempo, mejorar la actual ratio del coste de vivienda en relación con la renta disponible de las familias, prevenir tensiones de precios relacionadas con factores de demanda no derivados del uso habitual de la vivienda y garantizar la dación en pago y la cancelación de deudas vinculadas a la adquisición de la vivienda con una ley de segunda oportunidad de corte europeo.
+@@@ erc-0699
+@t
+- **Tutela macroeconómica del peso del sector inmobiliario** en el total de la economía para evitar burbujas, garantizar que los precios evolucionen de acuerdo con la renta de la población, y que no se ponga en riesgo la financiación del resto de sectores económicos.
+@@@ erc-0700
+@t
+- **Homologación gradual del gasto en vivienda** dentro del global de gasto de las cuentas de protección social a la media de la UE-28. Del 0,73 % del gasto total y el 0,15 % del PIB en datos de 2011, al 2,1 % del gasto y el 0,6 % del PIB.
+@@@ erc-0701
+@t
+- **Homologación con los estándares europeos**, desarrollando el mandato de solidaridad urbana consistente en que en un plazo de veinte años el 15 % de las viviendas de primera residencia tengan algún tipo de protección pública. Y concepción de este parque como stock social intergeneracional perdurable en el tiempo, evitando como principio general su desclasificación e incorporación al mercado de renta libre. En Cataluña, este parque es del 2 % de las primeras residencias frente al 15 % de la UE-15.
+@@@ erc-0702
+@t
+- **Establecimiento del alquiler social y del derecho de superficie** como régimen de tenencia principal de la vivienda protegida en garantía de su perdurabilidad en el tiempo.
+@@@ erc-0703
+@t
+- **Control de las plusvalías** que se hayan producido en las viviendas promovidas con ayudas públicas o sobre suelos calificados para la promoción de vivienda protegida.
+@@@ erc-0704
+@t
+- **Garantía del acceso a los consumos básicos del hogar** de las personas que no puedan asumir su coste, entendido como un derecho social.
+@@@ erc-0705
+@t
+- **Promoción de cambios legislativos en materia de vivienda de alquiler.** Medidas de control de precios del alquiler y/o incremento de la intervención administrativa en el mercado del alquiler; diferenciación entre arrendadores grandes tenedores y personas físicas; aumento de la duración mínima de los contratos de alquiler a cinco años; garantías para el derecho de retorno en caso de causas no justificadas de rescisión; protección del inquilino de buena fe ante un arrendador que no sea propietario (por casos de picaresca, usurpación, mafias...); limitación de la subida de la renta al IPC; gastos de formalización del contrato a cargo de la propiedad para poner fin a sobrecostes que penalizan al inquilino; topes a las fianzas que se pueden pedir, que no puedan pasar de un mes; garantías para que los procedimientos de desahucio por impago de alquiler se coordinen con los servicios sociales con una modificación de la ley procesal civil.
+@@@ erc-0706
+@t
+- **Medidas de control de aumento del precio del alquiler** que hagan posible una intervención administrativa a partir de la limitación de aumento de los alquileres en nuevos contratos por encima de los índices de referencia. Esta intervención administrativa tiene que ser de carácter local y en áreas urbanas de especial atención y tiene que ir acompañada de medidas y recursos que prevean la picaresca y los contratos en negro.
+@@@ erc-0707
+@t
+- **Garantía de la dación en pago** y cancelación de deudas vinculadas a la vivienda con una ley de segunda oportunidad de corte europeo.
+@@@ erc-0708
+@t
+- **Nueva ley hipotecaria con topes al endeudamiento** de acuerdo con la directiva de la UE y que garantice los derechos de los consumidores.
+@@@ erc-0709
+@t
+- **Proposición de ley para recuperar los pisos de la Sareb**.
+@@@ erc-0710
+@t
+- **Medidas de protección de las víctimas de las cláusulas suelo**.
+@@@ erc-0711
+@t
+La República Catalana implantará un modelo medioambiental sostenible, innovador e integral que permita compaginar el desarrollo económico y el respeto y la protección de un entorno natural de calidad. Una República que apueste decididamente por la sostenibilidad, la minimización y la transformación del residuo, que impulse el desarrollo de las energías renovables y el autoconsumo, que implante una nueva cultura del agua y que lleve a cabo una política integral de gestión del territorio que posibilite la explotación racional y sostenible de sus recursos naturales. En un planeta donde los recursos naturales son finitos y el cambio climático es un hecho, la República tendrá el deber y la responsabilidad de cambiar hacia un modelo productivo sostenible y de consumo responsable que garantice las necesidades de las generaciones futuras. En este ámbito, los pilares fundamentales de la República son los siguientes:
+@@@ erc-0712
+@t
+1. **Acción hacia la emergencia climática** con el compromiso de tomar medidas para la reducción de emisiones contaminantes y la mejora de la calidad del aire.
+@@@ erc-0713
+@t
+2. **Una estrategia energética de país y de futuro sostenible** con una apuesta por las energías 100 % renovables, el autoconsumo, las redes inteligentes de gestión y la democratización del mercado energético con unos precios justos y libre de monopolios.
+@@@ erc-0714
+@t
+3. **Estrategia de gestión hacia el residuo cero** con la implementación de sistemas de economía circular para una transformación de los residuos con ecodiseño y procesos de gestión innovadores.
+@@@ erc-0715
+@t
+4. **Una nueva cultura del agua eficiente y sostenible** con un sistema integrado del ciclo del agua que tienda a la gestión pública, garantizando un suministro mínimo y recuperando los acuíferos y los caudales ecológicos.
+@@@ erc-0716
+@t
+5. **Preservación y gestión del medio natural y sus especies** con un equilibrio armónico entre la protección y los usos económicos y de ocio.
+@@@ erc-0717
+@t
+6. **Protección de los derechos de los animales** para que no se permitan situaciones de maltrato y sufrimiento.
+@@@ erc-0718
+@t
+- **Alcanzar los Objetivos de Desarrollo Sostenible 2030** de Naciones Unidas de manera coordinada y transversal.
+@@@ erc-0719
+@t
+- **Establecer un pacto nacional económico e industrial** que asuma los correspondientes objetivos de lucha contra el cambio climático y la mejora de la calidad ambiental. Se definirán unas ratios objetivo que relacionen la evolución de la economía y la reducción de emisiones atmosféricas, para garantizar el control de la efectividad de las medidas adoptadas, evitando que un descenso de la economía pueda distorsionar los resultados y las acciones a realizar.
+@@@ erc-0720
+@t
+- **Impulsar un pacto nacional del agua y una estrategia catalana para la contaminación hídrica cero**. Consolidar la Agencia Catalana del Agua como la administración hidráulica única y el organismo regulador de las cuencas de Cataluña. Establecer un sistema de gestión del ciclo del agua en Cataluña que garantice las inversiones necesarias, que sea sostenible económicamente, que evite el monopolio privado, que tienda a la gestión pública de los servicios y que garantice el acceso al recurso para todo el mundo y que asegure la adecuada conservación de las masas de agua.
+@@@ erc-0721
+@t
+- **Definir el sistema de infraestructuras básicas para la garantía del suministro energético** que tienen que estar bajo control público. Establecer un sistema de gestión de la energía en Cataluña que garantice las inversiones necesarias, que sea sostenible económicamente, que evite el monopolio privado y que garantice el acceso al recurso para todo el mundo. Consolidar el ICAEN como el organismo público con competencias reguladoras que asuma la supervisión del sistema energético catalán, desde la certificación de las materias primas hasta la verificación de los costes de producción que definen el precio de mercado.
+@@@ erc-0722
+@t
+- **Trabajar por la sustitución de la producción de energía nuclear por fuentes energéticas limpias y sostenibles**, elaborando un plan de sustitución y reconversión de los puestos de trabajo. Al mismo tiempo, trabajar para la plena soberanía energética de Cataluña, que permita una democratización del acceso a la producción y el consumo de energía 100 % renovable. Asunción de las competencias en centrales nucleares y sus residuos de alta y baja intensidad, estableciendo una estrategia a corto, medio y largo plazo en Cataluña.
+@@@ erc-0723
+@t
+- **Establecer una estrategia catalana hacia la contaminación atmosférica cero**. Priorizar un plan específico de medidas para acelerar la consecución de los objetivos de reducción del 20 % de las emisiones de gases de efecto invernadero dentro de los proyectos Estrategia Catalana de Adaptación al Cambio Climático (ESCACC) y Plan de la Energía y Cambio Climático. Se integrarán los planes de actuación contra el cambio climático y la lucha contra la contaminación atmosférica para potenciar su efectividad y control, además de favorecer su implantación en los sectores y agentes implicados.
+@@@ erc-0724
+@t
+- **Establecer las bases de una estrategia catalana hacia el residuo cero**, que prevea medidas integrales en todo el ciclo de vida de los productos y de los mismos residuos como recursos a aprovechar dentro de sistemas de economía circular, combatiendo la práctica de la obsolescencia programada de los productos de consumo.
+@@@ erc-0725
+@t
+- **El marco legislativo tiene que garantizar la conservación y la mejora del medio natural**, así como nuevos modelos de tenencia y uso del territorio, mediante la cesión, la custodia, la tutela, los contratos de gestión, etc. Para poder ejercer políticas coherentes, la Generalitat tiene que asumir todas las competencias de gestión y protección del medio, incluso del sistema costero y las aguas marinas.
+@@@ erc-0726
+@t
+- **Hacer efectiva la aprobación de la ley de cambio climático** para coordinar la respuesta ante la emergencia climática.
+@@@ erc-0727
+@t
+- **Impulsar acciones para garantizar el cumplimiento de la Agenda 2030** de objetivo de desarrollo sostenible.
+@@@ erc-0728
+@t
+- **Modificación del Plan Hidrológico del Ebro** para garantizar los caudales ecológicos, el equilibrio medioambiental y hacer un uso eficiente del agua.
+@@@ erc-0729
+@t
+- **Establecimiento de un calendario de cierre de las centrales nucleares** y de un plan de sustitución de generación de energía eléctrica con energías renovables.
+@@@ erc-0730
+@t
+- **Prohibición de nuevos sistemas de generación de energía con fuerte riesgo de impacto ambiental en el medio**, como por ejemplo el _fracking_.
+@@@ erc-0731
+@t
+- **Aplicación de un impuesto sobre el carbono** para desincentivar su emisión y estimular la aparición de un nuevo modelo de producción y consumo descarbonizado y basado en la economía circular.
+@@@ erc-0732
+@t
+- **Aprobación de una normativa que permita el autoconsumo eléctrico** a través de la derogación del Real Decreto 900/2015, de 9 de octubre.
+@@@ erc-0733
+@t
+- **Petición de una auditoría de los costes reales del sistema eléctrico**: modelos de producción, transporte y distribución, con el objetivo de modificar el actual sistema de subasta eléctrica y situar la deuda real de tarifa eléctrica.
+@@@ erc-0734
+@t
+- **Impedimento de prácticas oligopolísticas en los sectores energéticos**, mediante la modificación de las leyes básicas, para adoptar medidas para la separación efectiva de la propiedad y la gestión de las redes de distribución y la participación descentralizada en la implementación de la normativa y los controles.
+@@@ erc-0735
+@t
+- **Establecimiento de medidas urgentes contra las emisiones de partículas contaminantes de los barcos** de gran tonelaje en los puertos.
+@@@ erc-0736
+@t
+- **Implementación descentralizada de las políticas de economía circular**, a través de la revisión de la transposición de la directiva europea de residuos, para hacer efectiva la implementación de la responsabilidad ampliada del productor.
+@@@ erc-0737
+@t
+- **Recuperación de la gestión y titularidad de centrales hidroeléctricas.**
+@@@ erc-0738
+@t
+El reconocimiento de la España plurinacional, pluricultural y plurilingüe sigue siendo la gran asignatura pendiente del Estado. España pretende ser una realidad nacional inexorable e inmutable, pero la historia se encarga de desmentir esta rígida visión determinista una y otra vez. Es un concepto unitarista que para afirmarse como estado nación necesita negar todos los países y naciones que componen el Estado.
+
+La Constitución establece como única nación la española y el castellano como única lengua oficial del Estado. A la vez, considera los territorios que la componen, de manera indeterminada y sin ni siquiera citarlos, regiones y nacionalidades. Si el concepto región hace referencia a un fragmento geográfico de la unidad nacional, la interpretación que se ha hecho del concepto de nacionalidad es la de reconocer la existencia de ciertas identidades históricas y/o culturales pero sin otorgarles el reconocimiento político de nación.
+
+La Constitución española, sin embargo, no reconoce ninguna diferencia entre región y nacionalidad, y ha pretendido superar cualquier ambigüedad o contradicción unificando regiones y nacionalidades en el concepto común de comunidad autónoma, reforzando la uniformidad mediante leyes como la LOAPA en la estrategia política del _café para todos_.
+@@@ erc-0739
+@t
+Desde esta concepción, se ha ido construyendo el imaginario colectivo de que las comunidades autónomas son simples organismos de descentralización que gestionan en su territorio las competencias que la administración central les cede. De hecho, esta concepción está tan arraigada que la mayoría de leyes que se aprueban en el Congreso invaden competencias autonómicas, hecho que provoca una progresiva recentralización estatal.
+
+La negación de cualquier derecho histórico previo a la Constitución pretende reforzar la idea de España como nación única. A pesar de ello, el preámbulo del Estatuto de Autonomía de Cataluña de 2006 reconocía a Cataluña como nación, entroncando así con una tradición histórica y política que viene de lejos. No obstante, lejos de reconocer el derecho a decidir de cualquier nación histórica, la Constitución establece la sutil amenaza de que el ejército garantizará la integridad territorial de la nación española, pasando por encima del ejercicio de los derechos democráticos y el derecho internacional a la autodeterminación.
+@@@ erc-0740
+@t
+La construcción de la identidad nacional española se ha hecho a partir de la cultura y la lengua de una de las partes, la castellana, que se ha ido imponiendo a lo largo de la historia por encima de las demás con una clara intención de asimilación cultural.
+
+El Estado no es neutral ni imparcial en lo que se refiere a la cultura y a la identidad de su ciudadanía. En el plano cultural y lingüístico, las élites y oligarquías que controlan el aparato administrativo y el reparto de los recursos están plenamente comprometidas con una identidad nacional de matriz castellana. Esta intención se hace especialmente explícita en lo que se refiere a la lengua, hasta el punto de llamar a la lengua castellana, de forma premeditada e intencionada, “español”, en detrimento de las demás lenguas habladas distintas a la castellana.
+
+A pesar de que desde el final de la dictadura y la instauración de la monarquía parlamentaria se han dado pasos para garantizar ciertos espacios de libertad lingüística y cultural a las minorías nacionales, la realidad es que la naturaleza del Estado y su configuración legal sigue siendo muy adversa. El ejercicio de los derechos lingüísticos no está garantizado por las administraciones, a pesar de que sean oficiales y estén reconocidas legalmente en los respectivos territorios donde son propias.

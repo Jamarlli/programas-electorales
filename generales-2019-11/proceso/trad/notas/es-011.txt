@@ -1,0 +1,42 @@
+general: mismas decisiones que en los lotes de ERC de generales-2023-07: «País Valencià» → «País Valenciano», «Països Catalans» → «Países Catalanes», «Catalunya Nord» → «Cataluña Norte», «Illes Balears» → «Islas Baleares»; los pasajes que se repiten en 2023 siguen aquella traducción.
+general: «revenja» → «revancha» (0003, 0125) y «venjança» → «venganza» (0018, 0129), para no perder la distinción.
+general: se dejan en catalán «Generalitat», «Mossos d'Esquadra», «Diplocat», «TV3»; «Consell Nacional» (órgano de ERC) → «Consejo Nacional» (0001); «Consell Assessor per a la Transició Nacional» → «Consejo Asesor para la Transición Nacional» (0063).
+general: lema «Tornarem. I tornarem més forts.» → «Volveremos. Y volveremos más fuertes.» (0048); tiene que coincidir con titulo:erc en es-rutas. «tornar-hi» → «volver a hacerlo» (0017, 0048), como en 2023.
+encomun-0877: «deseñada» (no concuerda con «modelo») → «diseñado»; «supeditada» → «supeditadas».
+encomun-0877: «Precisamos», «Cómpre» → «Necesitamos», «Es necesario».
+encomun-0879: «un desprazamento progresivo… e os sistemas de armamento»: se deja la construcción del original.
+encomun-0880: «Desbunquerización» → «Desbunkerización» (de «búnker»); «MENA's» se copia; «serán tratados» → «tratadas» (concuerda con «personas»).
+encomun-0881: «implantando a sentenza» → «implantando la sentencia», literal.
+encomun-0882: «non participar ningún acordo» → «no participar en ningún acuerdo» (falta la preposición en el original); «asumiremos el compromiso del Gobierno de España» literal.
+encomun-0884: «recuperarase… á súa forma previa» → «se recuperará… en su forma previa».
+erc-0003: «fernos sentir» (errata) → «hacernos oír».
+erc-0008, erc-0124: la raya de apertura queda sin cerrar, como en el original.
+erc-0018: «No és busca» (errata de «es») → «No se busca».
+erc-0019: «tornar a anar eleccions» → «volver a ir a elecciones» (falta la preposición en el original).
+erc-0022: «Esquerra Republicana, , acudeix, doncs,» → quitada la doble coma; «encarà» → «todavía».
+erc-0024: primera frase sin verbo principal («Y, en una segunda etapa… en la que tampoco ha sido posible…»): se deja así.
+erc-0026: «vulnera dels drets també de protesta» → «vulnera los derechos también de protesta»; «acompanyades» → «acompañadas», en femenino como el original.
+erc-0027: se mantiene la coma tras «una iniciativa».
+erc-0030: añadido el punto que falta entre «la sentencia» y «Hay que desenmascarar».
+erc-0038: «el clima… es tradueixin» → «se traduzca» (concordancia); «las de la ciudadanía» deja abierto a qué se refiere, como el original.
+erc-0039: «tal com demostra la persecució… com l'alarmant tolerància» → «tal como demuestra tanto la persecución… como la alarmante tolerancia» (falta «tant» en el original).
+erc-0040: «el greuges» → «los agravios»; «capitalisme d'amiguets» → «capitalismo de amiguetes».
+erc-0047: «_status quo_» y en 0122 «_statu quo_»: se copia la forma de cada pasaje.
+erc-0048: «Enfortim-nos… arribem… Persistim, acumulem» leídos como imperativos: «Fortalezcámonos… lleguemos… Persistamos, acumulemos».
+erc-0051: la última frase no lleva punto final en el original y se deja igual.
+erc-0053: «les més 100 preguntes» → «las más de 100 preguntas» (falta «de» en el original).
+erc-0054: «estava pensat en reduir… a l'hora que en beneficiar» → «pensado para reducir… a la vez que para beneficiar».
+erc-0055: «reeixit» → «prosperado»; quitada la coma entre sujeto y verbo del original.
+erc-0058: «la reforma de la LOMCE, de la legalització de l'eutanàsia» → «la reforma de la LOMCE, la de la legalización de la eutanasia» (el original se come «la»; literal diría reformar la legalización).
+erc-0059: «quan implica» → «cuando implican» (concuerda con «iniciativas»); «entre las cuales» queda sin antecedente claro, como en el original.
+erc-0063: «La supresión de organismos…» frase sin verbo, como en el original.
+erc-0064: «organització» → «organizaciones» (concordancia); «obres de reforma, aplicació i millora» → «aplicación», literal, aunque parece errata de «ampliación».
+erc-0067: «forces més progressives» → «progresivas», literal (podría ser «progresistas»).
+erc-0088: «els hi autoritzi» → «se lo autorice», como en 2023.
+erc-0106: «decisions i acords… basades» → «basadas», femenino como el original.
+erc-0117: título de la Ley 52/2007 con la redacción oficial del BOE («en favor de quienes padecieron persecución o violencia»), manteniendo la mayúscula de «Guerra Civil»; la cita entre comillas sigue la misma fórmula. «inabastable» → «inalcanzable», literal: pasaje oscuro.
+erc-0119: «**l** lei de **m** emòria» (negritas sueltas de la extracción) → «**l**ey de **m**emoria», mismas negritas sin el espacio.
+erc-0122: «PSOE, PP CiU i el PNB» → «PSOE, PP, CiU y el PNV» (añadida la coma; sigla castellana, como en 2023).
+erc-0123: «pressa en consideració» (errata) → «tomada en consideración»; «la majoria… van bloquejar» → «bloqueó».
+erc-0125: «regular la seva situació fiscal» → «regular», literal (no «regularizar»); «si els alts directius… ho fa» → «lo hacen» (concordancia); «rovell de l'ou» → «meollo»; «que fueron acusados de terrorismo» tiene antecedente ambiguo en el original y se mantiene; «Altsasu» → «Alsasua».
+erc-0129: «“ _A por ellos”_» → «“_A por ellos_”» (cursiva y comillas mal cerradas en el original); «Les imatges… dona» → «dan» (concordancia).

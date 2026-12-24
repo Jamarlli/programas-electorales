@@ -1,0 +1,2238 @@
+{
+ "eleccion": "generales-2019-11",
+ "fecha_busqueda": "2026-12-21",
+ "misma_candidatura": {
+  "regla": "Dos listas del BOE son la misma candidatura si sus siglas coinciden una vez quitadas tildes, mayúsculas, espacios y signos. Las siglas son el último paréntesis de la denominación (o lo que diga lectura_siglas). Si el BOE no da siglas, cuenta el nombre. Las excepciones, abajo.",
+  "total": 29,
+  "lectura_siglas": [
+   {
+    "literal": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+    "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+    "siglas": "PSE-EE (PSOE)",
+    "motivo": "Gipuzkoa (Congreso y Senado), tal como queda tras la corrección BOE-A-2019-14857 (que cambia «[PSE-EE (PSOE)]» por «PSE-EE (PSOE)»). El BOE pone las siglas sin paréntesis exterior; leído al pie de la letra el último paréntesis sería «(PSOE)» y la lista se iría con el PSOE. Son las siglas PSE-EE (PSOE) de Álava y Bizkaia, que el BOE da entre corchetes, y la JEC pone a sus electos como «PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)», igual que a los de Álava y Bizkaia. Es el mismo caso que la lectura_siglas del PSE-EE en generales-2026-11."
+   }
+  ],
+  "excepciones": [
+   {
+    "literal": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) (PSC)",
+    "con_siglas": "PSC-PSOE",
+    "motivo": "Girona y Tarragona (Congreso y Senado): la denominación contiene entera la de Barcelona y Lleida, «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)», y solo le añade «(PSC)», la sigla corta del mismo partido. Mismo nombre; la JEC pone a todos sus electos como «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)»."
+   },
+   {
+    "literal": "NUEVA CANARIAS-COALICIÓN CANARIA (NC-CCa-PNC)",
+    "con_siglas": "CCa-PNC-NC",
+    "motivo": "Las Palmas (Congreso y Senado por Gran Canaria): la misma coalición con los dos nombres y las siglas en orden inverso que «COALICIÓN CANARIA-NUEVA CANARIAS (CCa-PNC-NC)» de Santa Cruz de Tenerife, Lanzarote y Fuerteventura. El acuerdo de coalición de CC y NC para el 10N es uno solo para toda Canarias (fuentes/programas/cca-pnc-nc/10N_ACUERDO_Y_MANIFIESTO.pdf, «concurrimos unidos a estas elecciones») y el cuadro II de la JEC (BOE-A-2019-18147) las suma como «COALICION CANARIA - NUEVA CANARIAS», 2 escaños."
+   },
+   {
+    "literal": "VOX (VOX).",
+    "con_siglas": "VOX",
+    "motivo": "Salamanca, Congreso: errata evidente del BOE, un punto final tras el paréntesis que impide leer las siglas. Es «VOX (VOX)», como las otras 108 listas de VOX; su diputado por Salamanca figura como «VOX» en la relación de electos de la JEC."
+   },
+   {
+    "literal": "PARTIDO POPULAR (PP).",
+    "con_siglas": "PP",
+    "motivo": "Senado por Eivissa-Formentera: errata evidente del BOE, un punto final tras el paréntesis. Es «PARTIDO POPULAR (PP)», como las demás listas del PP (sin escaño en esa isla)."
+   },
+   {
+    "literal": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs).",
+    "con_siglas": "Cs",
+    "motivo": "Illes Balears, Congreso: errata evidente del BOE, un punto final tras el paréntesis. Es «CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs)», como las demás listas de Cs (sin escaño en Baleares)."
+   }
+  ]
+ },
+ "fuentes_representacion": [
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-17344 (BOE núm. 289, 2-12-2019: resolución de la JEC con los resultados del 10N, sacados de las actas de escrutinio y de proclamación de electos. De aquí salen la lista de diputados y la de los 208 senadores electos, con su formación)",
+  "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-18147 (BOE núm. 304, 18-12-2019: corrección de la JEC que vuelve a publicar los cuadros II y III del Congreso, con los escaños por provincia de cada formación. La corrección es de votos de Más País en Zaragoza; los escaños no cambian)",
+  "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14801 (BOE núm. 248, 15-10-2019: candidaturas proclamadas por provincia (de aquí salen el nombre, las siglas y las denominaciones de cada candidatura), con el nombre y las siglas exactos de cada una: PSdeG-PSOE, PSE-EE (PSOE), las variantes de Unidas Podemos, NC-CCa-PNC y CCa-PNC-NC, y ASG solo al Senado por La Gomera)",
+  "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-14857, BOE-A-2019-15006 y BOE-A-2019-15224 (16, 18 y 23-10-2019: las tres correcciones del anuncio de candidaturas. La 14857 cambia las siglas del PSE-EE en Gipuzkoa; la 15224 da por proclamadas CONTIGO y PDSJE en Las Palmas; ninguna cambia una candidatura con escaño)",
+  "Comprobación (22-12-2026): la suma del Congreso por candidatura da 350 (PSOE 96, PSC 12, PSdeG-PSOE 8, PSE-EE 4; PP 87, PP-Foro 2; Vox 52; Unidas Podemos 12, Andalucía 6, PV 4, Baleares 2, Asturias 1, Navarra 1; ECP 7; En Común-UP 2; ERC 13; Cs 10; JxCat 8; PNV 6; Bildu 5; Más País-Equo 2; Més Compromís 1; CUP-PR 2; CC-NC 2; NA+ 2; BNG 1; PRC 1; Teruel Existe 1). El Senado suma 208 senadores elegidos en las urnas, contados uno a uno en la lista de electos de BOE-A-2019-17344: PSOE 85, PSdeG-PSOE 4, PSC 2, PSE-EE 2, PP 82, PP-Foro 1, ERC 11, PNV 9, NA+ 3, JxCat 3, Vox 2, Teruel Existe 2, EH Bildu 1, ASG 1. Los senadores que designan las comunidades autónomas no cuentan. Cada electo se casó por su nombre con su lista del BOE-A-2019-14801 (dos a mano: María Martina Velarde Gómez, Córdoba, que la JEC escribe «Doña Doña», y Jesús Manuel Alonso Jiménez, Soria, Senado, que el BOE de candidaturas da como «Jesús Alonso Jiménez» y corrige la BOE-A-2019-15006).",
+  "No se pudieron usar: los ficheros de resultados de infoelectoral.interior.gob.es (descarga en /estaticos/docxl/apliextr/) devuelven HTTP 403 a clientes automáticos. No se usó Wikipedia. Las webs de los partidos que salen en las pistas no se han comprobado."
+ ],
+ "candidaturas": [
+  {
+   "id": "psoe",
+   "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+     "siglas": "PSOE",
+     "circunscripciones": [
+      "Albacete (Congreso, Senado)",
+      "Alicante (Congreso, Senado)",
+      "Almeria (Congreso, Senado)",
+      "Asturias (Congreso, Senado)",
+      "Ávila (Congreso, Senado)",
+      "Badajoz (Congreso, Senado)",
+      "Illes Balears (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)",
+      "Burgos (Congreso, Senado)",
+      "Cáceres (Congreso, Senado)",
+      "Cádiz (Congreso, Senado)",
+      "Cantabria (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Ciudad Real (Congreso, Senado)",
+      "Córdoba (Congreso, Senado)",
+      "Cuenca (Congreso, Senado)",
+      "Granada (Congreso, Senado)",
+      "Guadalajara (Congreso, Senado)",
+      "Huelva (Congreso, Senado)",
+      "Huesca (Congreso, Senado)",
+      "Jaén (Congreso, Senado)",
+      "León (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Málaga (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Navarra (Congreso, Senado)",
+      "Palencia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "La Rioja (Congreso, Senado)",
+      "Salamanca (Congreso, Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso, Senado)",
+      "Sevilla (Congreso, Senado)",
+      "Soria (Congreso, Senado)",
+      "Teruel (Congreso, Senado)",
+      "Toledo (Congreso, Senado)",
+      "Valencia (Congreso, Senado)",
+      "Valladolid (Congreso, Senado)",
+      "Zamora (Congreso, Senado)",
+      "Zaragoza (Congreso, Senado)",
+      "Ceuta (Congreso, Senado)",
+      "Melilla (Congreso, Senado)"
+     ],
+     "listas": 89,
+     "escanos": {
+      "congreso": 94,
+      "senado": 84
+     }
+    },
+    {
+     "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "siglas": "PSOE",
+     "circunscripciones": [
+      "Lugo (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 2,
+      "senado": 1
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 96,
+    "senado": 85,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "titulo": "Ahora, progreso. (programa electoral del PSOE para las generales del 10N)",
+     "url_origen": "https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109163211id_/https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 13, Introducción: «El próximo 10 de noviembre se decide qué Gobierno quieren los españoles para resolver los desafíos que tienen por delante». La URL oficial lleva «PSOE-10N-31102019» y el título interno del PDF es «AHORA PROGRESO 30.10.19OK.docx», creado el 31-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "d1ba573a965e095ff70ec0943d1aaa54f9031848b26717dd4db2f04c48942409",
+     "paginas": 54,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Hoy no se puede comprobar en psoe.es: la web está detrás de una protección antibots (Incapsula) que devuelve HTML a curl y a WebFetch. Por eso se ha usado la copia de Wayback Machine del 09-11-2019.",
+      "Hoy hay una copia idéntica byte a byte (mismo sha256) en la web oficial del PSIB-PSOE, la federación balear: https://www.psib-psoe.org/wp-content/uploads/Programa-PSOE-10N.pdf, subida el 10-03-2020 según la API de WordPress.",
+      "Es el programa completo (54 p.). Antes salieron resúmenes, que no se han descargado: «35 compromisos sociales» (https://www.psoe.es/media-content/2019/10/20191007-Documento-35-compromisos-sociales.pdf, en Wayback del 09-11-2019) y el folleto «DOMINGO-6-OCT-FOLLETO-MICROPROGRAMA-1.pdf». Según 3cat del 30-10-2019, hasta esa fecha la web del PSOE solo tenía el resumen.",
+      "No se encontró en el texto ninguna mención al 28A ni a abril: es texto del 10N, no el programa de abril reciclado.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: psoe.es programa electoral 10N 2019 pdf; site:psoe.es programa electoral 10 noviembre 2019; \"psoe.es/media-content/2019\" programa",
+    "curl a psoe.es: bloqueado por Incapsula",
+    "CDX: url=psoe.es/media-content/2019/10/&matchType=prefix (1328 entradas; de ahí sale el PDF «Ahora-progreso-programa-PSOE-10N-31102019.pdf», 200 application/pdf, 20191109163211)",
+    "API de WordPress de psib-psoe.org (wp-json/wp/v2/media?search=programa|10N)",
+    "3cat.cat, noticia 2959550 (30-10-2019) sobre el programa del PSOE"
+   ],
+   "nota_candidatura": "Incluye las listas de Lugo, «PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE (PSOE)» (BOE-A-2019-14801, p. 113612 Congreso y 113615 Senado; 2 diputados y 1 senador): sus siglas en el BOE son «PSOE», las mismas que las del PSOE, y por la regla de siglas van con él, no con PSdeG-PSOE. Antes estaban en psdeg-psoe."
+  },
+  {
+   "id": "psc",
+   "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC-PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+     "siglas": "PSC-PSOE",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": 9,
+      "senado": 1
+     }
+    },
+    {
+     "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+     "siglas": "PSC",
+     "circunscripciones": [
+      "Girona (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": 3,
+      "senado": 1
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 12,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psc/35_compromisos_socials.pdf",
+     "titulo": "Ara sí. 35 compromisos socials (PSC, generales de noviembre de 2019)",
+     "url_origen": "https://www.socialistes.cat/historia/eleccions/generals/",
+     "url_descarga": "https://www.socialistes.cat/wp-content/uploads/2022/03/35_compromisos_socials.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 3: «El 2020, a més, actualitzarem les pensions amb l'IPC real» (compromiso que el PSOE presentó el 7-10-2019 para el 10N). p. 8: «Meritxell Batet, Cap de llista al Congrés», «Manuel Cruz, Cap de llista al Senat», «Ara, Govern.» (lema del 10N). En el archivo histórico del PSC figura como «Any 2019 – Ara Sí.», separado de «Any 2019 – L'Espanya que volem», que es el manifiesto del 28A y habla del «28 d'abril». El PDF se creó el 22-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "38777455ed5344848e9ae7f0f96412a9edd2093e6f7f725eb63fc39c407ff4eb",
+     "paginas": 8,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "Es un RESUMEN de 8 páginas: los 35 compromisos sociales del PSOE traducidos al catalán, con marca PSC y sus candidatos. No se ha encontrado un programa completo propio del PSC para el 10N.",
+      "Ninguna fuente encontrada dice que el PSC use el programa completo del PSOE («Ahora, progreso»), así que no se le atribuye.",
+      "El texto no nombra la fecha de la elección. Se ata al 10N por el lema «Ara, Govern», el compromiso de las pensiones de 2020, la fecha de creación del PDF y su sitio en el archivo del PSC.",
+      "El PDF se modificó el 28-01-2020, después de las elecciones (metadato modDate). Se subió a socialistes.cat el 21-03-2022, dentro de la carga del archivo histórico. La página del archivo dice que reúne programas «fins a les darreres de 2015», aunque lista los de 2016 y 2019.",
+      "La página 1 es una portada en imagen, sin texto.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: PSC programa electoral eleccions generals 10 novembre 2019 socialistes.cat pdf; socialistes.cat wp-content uploads 2022/03 programa electoral eleccions generals 2019",
+    "API de WordPress de socialistes.cat: media?search=programa|10N|generales|2019|generals|manifest",
+    "https://www.socialistes.cat/historia/eleccions/generals/ (listado: «Any 2019 – Ara Sí.» y «Any 2019 – L'Espanya que volem»)",
+    "Descargado y leído Manifest_Electoral_Generals2019.pdf: es del 28A («l'elecció del 28 d'abril»), descartado"
+   ],
+   "nota_candidatura": "Junta «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)» (Barcelona y Lleida, 9/1) y «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) (PSC)» (Girona y Tarragona, 3/1) por excepción (ver misma_candidatura.excepciones). Las siglas de la candidatura pasan de «PSC» a «PSC-PSOE» (empate a 4 listas; manda la primera que sale en el BOE, Barcelona)."
+  },
+  {
+   "id": "psdeg-psoe",
+   "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+   "siglas": "PSdeG-PSOE",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "siglas": "PSdeG-PSOE",
+     "circunscripciones": [
+      "A Coruña (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Pontevedra (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 8,
+      "senado": 4
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 8,
+    "senado": 4,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "titulo": "Ahora, progreso. (programa electoral del PSOE para las generales del 10N)",
+     "url_origen": "https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109163211id_/https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "estatal",
+     "fuente_relacion": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "prueba_eleccion": "p. 13, Introducción: «El próximo 10 de noviembre se decide qué Gobierno quieren los españoles para resolver los desafíos que tienen por delante». La URL oficial lleva «PSOE-10N-31102019» y el título interno del PDF es «AHORA PROGRESO 30.10.19OK.docx», creado el 31-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "d1ba573a965e095ff70ec0943d1aaa54f9031848b26717dd4db2f04c48942409",
+     "paginas": 54,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Hoy no se puede comprobar en psoe.es: la web está detrás de una protección antibots (Incapsula) que devuelve HTML a curl y a WebFetch. Por eso se ha usado la copia de Wayback Machine del 09-11-2019.",
+      "Hoy hay una copia idéntica byte a byte (mismo sha256) en la web oficial del PSIB-PSOE, la federación balear: https://www.psib-psoe.org/wp-content/uploads/Programa-PSOE-10N.pdf, subida el 10-03-2020 según la API de WordPress.",
+      "Es el programa completo (54 p.). Antes salieron resúmenes, que no se han descargado: «35 compromisos sociales» (https://www.psoe.es/media-content/2019/10/20191007-Documento-35-compromisos-sociales.pdf, en Wayback del 09-11-2019) y el folleto «DOMINGO-6-OCT-FOLLETO-MICROPROGRAMA-1.pdf». Según 3cat del 30-10-2019, hasta esa fecha la web del PSOE solo tenía el resumen.",
+      "No se encontró en el texto ninguna mención al 28A ni a abril: es texto del 10N, no el programa de abril reciclado.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ],
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: PSdeG programa eleccións xerais 10 novembro 2019 pdf; psdeg-psoe.com wp-content uploads 2019 \"35 compromisos\" OR programa xerais 10N; \"PSdeG\" \"programa\" \"10N\" xerais 2019 programa do PSOE (extended)",
+    "API de WordPress de psdeg-psoe.com / socialistas.gal: media y posts de oct-nov 2019 (vacío; la web actual empieza en 2025)",
+    "CDX: url=psdeg-psoe.com&matchType=domain&filter=mimetype:application/pdf&from=2019&to=2020 (5 PDF, ninguno de programa)",
+    "CDX: url=psdeg-psoe.com&matchType=domain&from=201910&to=201911&filter=mimetype:text/html (1553 URL; se buscó programa|10n|xerais|compromis)",
+    "Wayback: psdeg-psoe.com/eleccions-10n/ (20191011173312 y 20191111225424) y /documentos (20191017120433)",
+    "CDX psdeg-psoe.com/* PDF 201910-201911 (Wayback caído)",
+    "Wayback: archivos diarios de psdeg-psoe.com del 01-10 al 11-11-2019 (faltan algunos días, entre ellos del 8 al 10-11) y las noticias de campaña, buscando «programa», «compromiso» y «propostas».",
+    "Buscador en gallego y castellano, prensa gallega admitida."
+   ],
+   "nota_candidatura": "Solo A Coruña, Ourense y Pontevedra (siglas PSdeG-PSOE). Las listas de Lugo llevan siglas «PSOE» y por la regla van con el PSOE (ver psoe)."
+  },
+  {
+   "id": "pse-ee",
+   "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+     "siglas": "PSE-EE (PSOE)",
+     "circunscripciones": [
+      "Álava (Congreso, Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 4,
+      "senado": 2
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 4,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/psoe/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "titulo": "Ahora, progreso. (programa electoral del PSOE para las generales del 10N)",
+     "url_origen": "https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109163211id_/https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "estatal",
+     "fuente_relacion": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "prueba_eleccion": "p. 13, Introducción: «El próximo 10 de noviembre se decide qué Gobierno quieren los españoles para resolver los desafíos que tienen por delante». La URL oficial lleva «PSOE-10N-31102019» y el título interno del PDF es «AHORA PROGRESO 30.10.19OK.docx», creado el 31-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "d1ba573a965e095ff70ec0943d1aaa54f9031848b26717dd4db2f04c48942409",
+     "paginas": 54,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Hoy no se puede comprobar en psoe.es: la web está detrás de una protección antibots (Incapsula) que devuelve HTML a curl y a WebFetch. Por eso se ha usado la copia de Wayback Machine del 09-11-2019.",
+      "Hoy hay una copia idéntica byte a byte (mismo sha256) en la web oficial del PSIB-PSOE, la federación balear: https://www.psib-psoe.org/wp-content/uploads/Programa-PSOE-10N.pdf, subida el 10-03-2020 según la API de WordPress.",
+      "Es el programa completo (54 p.). Antes salieron resúmenes, que no se han descargado: «35 compromisos sociales» (https://www.psoe.es/media-content/2019/10/20191007-Documento-35-compromisos-sociales.pdf, en Wayback del 09-11-2019) y el folleto «DOMINGO-6-OCT-FOLLETO-MICROPROGRAMA-1.pdf». Según 3cat del 30-10-2019, hasta esa fecha la web del PSOE solo tenía el resumen.",
+      "No se encontró en el texto ninguna mención al 28A ni a abril: es texto del 10N, no el programa de abril reciclado.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ],
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: socialistas vascos PSE-EE programa electoral elecciones generales 10N 2019; socialistasvascos.com wp-content uploads 2019 programa generales 10N \"35 compromisos\"; site:socialistasvascos.com elecciones generales noviembre 2019 programa; PSE-EE 10N 2019 programa Euskadi Patxi López (extended)",
+    "socialistasvascos.com/documentos.htm, páginas 1 a 25",
+    "Leído https://socialistasvascos.com/documentos/paginas/INFORMES-GESTION-ORGANOS-NACIONALES.pdf",
+    "Wayback: socialistasvascos.com portada (id_ 20191105)",
+    "CDX: url=socialistasvascos.com&matchType=domain (falló: Wayback 503/504/429)",
+    "CDX socialistasvascos.com/* PDF 201910-201911 (Wayback caído)",
+    "Web del PSE-EE: portada en Wayback y unas 600 páginas archivadas de marzo-mayo y septiembre-diciembre de 2019, leídas en la web actual y filtradas por «programa electoral», «programa del PSOE» y similares: nada sobre el programa de las generales",
+    "CDX de Wayback de socialistasvascos.com y de las webs provinciales (socialistasvizcainos.com, socialistasalaveses.com, socialistasguipuzcoanos.com): nada propio de esta elección",
+    "Buscador web, en castellano, y en euskera para 1986 y 2008: nada propio de esta elección",
+    "socialistasvizcainos.com, noticias de campaña del 10N (Wayback): sin mención de un programa"
+   ],
+   "nota_candidatura": "Las siglas «PSE-EE (PSOE)» salen entre corchetes en Álava y Bizkaia; en Gipuzkoa la corrección BOE-A-2019-14857 las deja sin paréntesis exterior. Las seis listas se juntan porque la de Gipuzkoa se lee como PSE-EE (PSOE) (ver misma_candidatura.lectura_siglas)."
+  },
+  {
+   "id": "pp",
+   "nombre": "PARTIDO POPULAR",
+   "siglas": "PP",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Albacete (Congreso, Senado)",
+      "Alicante (Congreso, Senado)",
+      "Almeria (Congreso, Senado)",
+      "Álava (Congreso, Senado)",
+      "Ávila (Congreso, Senado)",
+      "Badajoz (Congreso, Senado)",
+      "Illes Balears (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Burgos (Congreso, Senado)",
+      "Cáceres (Congreso, Senado)",
+      "Cádiz (Congreso, Senado)",
+      "Cantabria (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Ciudad Real (Congreso, Senado)",
+      "Córdoba (Congreso, Senado)",
+      "A Coruña (Congreso, Senado)",
+      "Cuenca (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)",
+      "Granada (Congreso, Senado)",
+      "Guadalajara (Congreso, Senado)",
+      "Huelva (Congreso, Senado)",
+      "Huesca (Congreso, Senado)",
+      "Jaén (Congreso, Senado)",
+      "León (Congreso, Senado)",
+      "Lugo (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Málaga (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Palencia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso, Senado)",
+      "La Rioja (Congreso, Senado)",
+      "Salamanca (Congreso, Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso, Senado)",
+      "Sevilla (Congreso, Senado)",
+      "Soria (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)",
+      "Teruel (Congreso, Senado)",
+      "Toledo (Congreso, Senado)",
+      "Valencia (Congreso, Senado)",
+      "Valladolid (Congreso, Senado)",
+      "Zamora (Congreso, Senado)",
+      "Zaragoza (Congreso, Senado)",
+      "Ceuta (Congreso, Senado)",
+      "Melilla (Congreso, Senado)"
+     ],
+     "listas": 100,
+     "escanos": {
+      "congreso": 85,
+      "senado": 82
+     }
+    },
+    {
+     "nombre": "PARTIT POPULAR/PARTIDO POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": 2,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "PARTIDO POPULAR/PARTIT POPULAR",
+     "siglas": "PP",
+     "circunscripciones": [
+      "Girona (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 0,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "PARTIDO POPULAR (PP).",
+     "siglas": null,
+     "circunscripciones": [
+      "Eivissa-Formentera (Senado)"
+     ],
+     "listas": 1,
+     "escanos": {
+      "congreso": null,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 87,
+    "senado": 82,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/pp/pp_programa_electoral_2019.pdf",
+     "titulo": "Por todo lo que nos une. Programa electoral 2019",
+     "url_origen": "https://www.pp.es/storage/2019/10/pp_programa_electoral_2019.pdf",
+     "url_descarga": "https://www.pp.es/storage/2019/10/pp_programa_electoral_2019.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 3: «Por segunda vez en este año 2019 las Cortes Generales han sido disueltas y los españoles hemos sido convocados a las urnas». p. 4: «La respuesta cívica de la sociedad catalana el pasado 27 de octubre de 2019...». «Por todo lo que nos une» fue el lema del PP para el 10N. El PDF se creó el 31-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c3229f845fb004749852dc6e4ba5b8a056b4f66f9693bb0220c7b8eb467886ba",
+     "paginas": 59,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La p. 2 es una foto sin texto. Las portadillas de sección (pp. 11, 14, 16, 22...) tienen poco texto, solo el título.",
+      "Según el CDX, en pp.es/storage/2019/10/ no hay otro PDF de programa: no hay versión larga ni resumen aparte.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: pp.es programa electoral elecciones generales 10 noviembre 2019 pdf \"Por todo lo que nos une\"",
+    "Descarga directa de pp.es (200 application/pdf)",
+    "CDX: url=pp.es/storage/2019/10/&matchType=prefix&filter=mimetype:application/pdf (130 PDF; solo un programa)"
+   ],
+   "nota_candidatura": "Junta «PARTIDO POPULAR (PP)», «PARTIT POPULAR/PARTIDO POPULAR (PP)» (Barcelona, Lleida) y «PARTIDO POPULAR/PARTIT POPULAR (PP)» (Girona): mismas siglas. La lista del Senado por Eivissa-Formentera, «PARTIDO POPULAR (PP).», entra por excepción (punto final) y va como denominación aparte con su literal."
+  },
+  {
+   "id": "pp-foro",
+   "nombre": "PARTIDO POPULAR-FORO",
+   "siglas": "PP-FORO",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO POPULAR-FORO",
+     "siglas": "PP-FORO",
+     "circunscripciones": [
+      "Asturias (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 2,
+      "senado": 1
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "PP",
+    "Foro"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/pp-foro/programa_pp_foro_2019.pdf",
+     "titulo": "Programa específico para Asturias",
+     "url_origen": "https://www.foroasturias.es/pdf/programa_pp_foro_2019.pdf",
+     "url_descarga": "https://web.archive.org/web/20190528165056id_/https://www.foroasturias.es/pdf/programa_pp_foro_2019.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Portada de foroasturias.es del 31-10-2019 (https://web.archive.org/web/20191031084846/https://www.foroasturias.es/): lo enlaza como «Programa Foro/PP 2019 10-N». Nota de Foro del 27-9-2019: «la coalición concurrirá con el programa específico para Asturias que firmaron Carmen Moriyón y Pablo Casado el pasado 5 de marzo». El acuerdo de coalición publicado el 28-9-2019 dice lo mismo.",
+     "fecha_descarga": "2026-12-24",
+     "sha256": "67d2d7ee1d2fa67a238b8b86339ffa2e3c163119cb4ea96e9b5b4bc31a299e0f",
+     "paginas": 5,
+     "idioma": "es",
+     "capa_texto": "no",
+     "avisos": [
+      "Son cinco páginas escaneadas, firmadas en Oviedo el 5-3-2019 para las generales de abril. El texto se ha transcrito a mano (proceso/ocr/pp-foro.html)."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: PP Foro Asturias coalición 10N 2019 programa electoral; acuerdo coalición PP Foro Asturias generales 10 noviembre 2019 Moriyón Casado firma programa agenda asturiana (extended); \"Programa Específico para Asturias\" PP Foro 2019 (extended); \"Programa Específico para la Circunscripción de Asturias\" (extended)",
+    "Leídas en foroasturias.es: notas del 27-09-2019, 28-09-2019, 18-10-2019 y dos del 10-11-2019",
+    "API de WordPress de foroasturias.es: media?search=especifico|coalicion|programa|2019|acuerdo",
+    "menorca.info, 18-10-2019 (firma de la coalición)",
+    "CDX: url=pp.es/storage/2019/03/&matchType=prefix (leída 19.03.05_np_pablo_casado_en_oviedo.pdf)",
+    "CDX: url=foroasturias.es/wp-content/uploads/2019/ (solo imágenes); url=foroasturias.es&matchType=domain (falló: 503/504)"
+   ]
+  },
+  {
+   "id": "vox",
+   "nombre": "VOX",
+   "siglas": "VOX",
+   "denominaciones": [
+    {
+     "nombre": "VOX",
+     "siglas": "VOX",
+     "circunscripciones": [
+      "Albacete (Congreso, Senado)",
+      "Alicante (Congreso, Senado)",
+      "Almeria (Congreso, Senado)",
+      "Álava (Congreso, Senado)",
+      "Asturias (Congreso, Senado)",
+      "Ávila (Congreso, Senado)",
+      "Badajoz (Congreso, Senado)",
+      "Illes Balears (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)",
+      "Barcelona (Congreso, Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Burgos (Congreso, Senado)",
+      "Cáceres (Congreso, Senado)",
+      "Cádiz (Congreso, Senado)",
+      "Cantabria (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Ciudad Real (Congreso, Senado)",
+      "Córdoba (Congreso, Senado)",
+      "A Coruña (Congreso, Senado)",
+      "Cuenca (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)",
+      "Girona (Congreso, Senado)",
+      "Granada (Congreso, Senado)",
+      "Guadalajara (Congreso, Senado)",
+      "Huelva (Congreso, Senado)",
+      "Huesca (Congreso, Senado)",
+      "Jaén (Congreso, Senado)",
+      "León (Congreso, Senado)",
+      "Lleida (Congreso, Senado)",
+      "Lugo (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Málaga (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Navarra (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Palencia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso, Senado)",
+      "La Rioja (Congreso, Senado)",
+      "Salamanca (Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso, Senado)",
+      "Sevilla (Congreso, Senado)",
+      "Soria (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)",
+      "Teruel (Congreso, Senado)",
+      "Toledo (Congreso, Senado)",
+      "Valencia (Congreso, Senado)",
+      "Valladolid (Congreso, Senado)",
+      "Zamora (Congreso, Senado)",
+      "Zaragoza (Congreso, Senado)",
+      "Ceuta (Congreso, Senado)",
+      "Melilla (Congreso, Senado)"
+     ],
+     "listas": 108,
+     "escanos": {
+      "congreso": 51,
+      "senado": 2
+     }
+    },
+    {
+     "nombre": "VOX (VOX).",
+     "siglas": null,
+     "circunscripciones": [
+      "Salamanca (Congreso)"
+     ],
+     "listas": 1,
+     "escanos": {
+      "congreso": 1,
+      "senado": null
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 52,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/vox/gal_c2d72e181103013447.pdf",
+     "titulo": "100 medidas para la España Viva (\"Estas son nuestras 100 medidas urgentes para España\")",
+     "url_origen": "https://www.voxespana.es/espana/programa-electoral-vox",
+     "url_descarga": "https://web.archive.org/web/20191124110055id_/https://www.voxespana.es/biblioteca/espana/2018m/gal_c2d72e181103013447.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "El documento no lleva fecha ni menciona la elección: es el texto de octubre de 2018 (metadatos del PDF: 10-10-2018). Lo que lo ata al 10N es la página oficial «Programa electoral VOX» (voxespana.es/espana/programa-electoral-vox) tal como la guardó Wayback el 08-11-2019 (20191108102103): «Estas son nuestras 100 medidas urgentes para España: DESCARGAR AQUÍ», con enlace a este mismo PDF. Lo confirma elDiario.es del 06-11-2019 (eldiario.es/economia/vox_1_1159266.html), que enlaza este PDF y dice que «100 medidas para la España Viva […] es presentado como su programa electoral».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "b6a1875697db48632f89436a9abf9f92f90676ff16d5e9883866315e3b8a7f23",
+     "paginas": 25,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La URL oficial devuelve 403 hoy. La copia viene de Wayback y su digest (PPHQUHDO…) es el mismo en todas las capturas entre dic. 2018 y 2020: el fichero no cambió durante el 10N.",
+      "El texto no menciona el 10N. Es el mismo documento de 2018, que Vox enlazaba como programa electoral durante la campaña. No hubo un programa general nuevo para el 10N.",
+      "Hay otra maquetación, «maqueta_100_medidas_2019.pdf» (wp-content/uploads/2019/04, 33 p., de abril de 2019, para el 28A). La página «Programa electoral» del 08-11-2019 no la enlazaba, así que no se ha usado. Ojo: lo que sirve hoy esa URL es otra versión, cambiada en 2020 (digest XXFC…, distinto del RVC4… de 2019).",
+      "Las páginas 1 y 25 son la portada y la contraportada, sin texto.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    },
+    {
+     "archivo": "fuentes/programas/vox/programa_economico_vox_10_n_web_1.pdf",
+     "titulo": "Programa económico. Resumen ejecutivo. Elecciones 10N",
+     "url_origen": "https://www.voxespana.es/espana/programa-economico",
+     "url_descarga": "https://web.archive.org/web/20191108102110id_/https://www.voxespana.es/wp-content/uploads/2019/11/programa_economico_vox_10_n_web_1.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Portada (p. 1): «PROGRAMA ECONÓMICO / RESUMEN EJECUTIVO / ELECCIONES 10N». Pie de la p. 17: «ELECCIONES 10N». PDF creado el 04-11-2019. Lo enlazaba la página oficial «Programa económico» (Wayback 20191108102108): «Estas son las medidas económicas que presenta VOX».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "93dcf914f7494e1429555ec98ab67c4dacbac5f835a5967a8bedd596421847df",
+     "paginas": 17,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "MISMA URL, OTRO DOCUMENTO: lo que sirve hoy la URL oficial es un «Programa económico y de vivienda» de 48 páginas creado en septiembre de 2025, que no es de esta elección. La copia buena es la de Wayback del 08-11-2019 (digest 74SZN3QU…). La URL cambió de contenido ya en marzo de 2020 (digest JIWE…).",
+      "Es un programa sectorial (economía) que completa las «100 medidas». No es el programa general. elDiario.es (06-11-2019) señala contradicciones entre los dos, por ejemplo en el tipo reducido del IRPF: 22 % en uno y 20 % en el otro.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: voxespana.es/biblioteca/espana/2018m/gal_c2d72e181103013447.pdf, voxespana.es/wp-content/uploads/2019/11/programa_economico_vox_10_n_web_1.pdf, voxespana.es/wp-content/uploads/2019/04/maqueta_100_medidas_2019.pdf",
+    "Wayback: www.voxespana.es/ (20191108102044), www.voxespana.es/espana/programa-electoral-vox (20191108102103), www.voxespana.es/espana/programa-economico (20191108102108), www.voxespana.es/elecciones-10n (20191108102128)",
+    "Búsqueda web: «Vox programa electoral elecciones 10N 2019 100 medidas pdf voxespana»; elDiario.es 06-11-2019 (vox_1_1159266); El Independiente (05-03-2019, no sirve para el 10N)",
+    "Descarga directa hoy de las URLs oficiales: la de gal_… da 403; la del programa económico sirve el documento de 2025"
+   ],
+   "nota_candidatura": "La lista de Salamanca, «VOX (VOX).», entra por excepción (punto final) y va como denominación aparte con su literal; su diputado cuenta aquí."
+  },
+  {
+   "id": "unidas-podemos",
+   "nombre": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS",
+     "siglas": "PODEMOS-IU",
+     "circunscripciones": [
+      "Albacete (Congreso, Senado)",
+      "Ávila (Congreso, Senado)",
+      "Badajoz (Congreso, Senado)",
+      "Burgos (Congreso, Senado)",
+      "Cáceres (Congreso, Senado)",
+      "Cantabria (Congreso, Senado)",
+      "Ciudad Real (Congreso, Senado)",
+      "Cuenca (Congreso, Senado)",
+      "Guadalajara (Congreso, Senado)",
+      "León (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Palencia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "La Rioja (Congreso, Senado)",
+      "Salamanca (Congreso, Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso, Senado)",
+      "Soria (Congreso, Senado)",
+      "Teruel (Congreso, Senado)",
+      "Toledo (Congreso, Senado)",
+      "Valladolid (Congreso, Senado)",
+      "Zamora (Congreso, Senado)",
+      "Zaragoza (Congreso, Senado)",
+      "Ceuta (Congreso, Senado)",
+      "Melilla (Congreso, Senado)"
+     ],
+     "listas": 57,
+     "escanos": {
+      "congreso": 9,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "ELKARREKIN PODEMOS-UNIDAS PODEMOS",
+     "siglas": "PODEMOS-IU",
+     "circunscripciones": [
+      "Álava (Congreso, Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 3,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 12,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "IU"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "El Mirón de Soria, 15-10-2019, «Unidas Podemos quiere cambiar España desde el Gobierno» (https://elmirondesoria.es/soria/capital/unidas-podemos-quiere-cambiar-espana-desde-el-gobierno/amp): presenta como «programa de Unidas Podemos» el titulado «Las razones siguen intactas» y cita su punto 227 sobre la España vaciada. Público, 13-10-2019 («Elecciones 10-N: Iglesias presenta un programa casi idéntico al del 28-A: \"Las razones siguen intactas\"»), lo atribuye a Podemos, con Iglesias como candidato de Unidas Podemos. El propio documento (p. 6) pide el voto para la coalición: «en el segundo está Unidas Podemos en el Gobierno».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: podemos.info/programa (oct.-dic. 2019), podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf, …/Podemos_programa_10N_LF.pdf, …/Programa_Podemos_10N_Constitucion.pdf",
+    "Wayback: https://podemos.info/programa/ (20191108114550)",
+    "Descarga directa hoy: podemos.info (200) y extremadura.podemos.info (403, Cloudflare)",
+    "izquierdaunida.org/wp-content/uploads/2019/10/: Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf, Programa-IU-10N-Cuadernillo-01..17.pdf (comprobado con HEAD); Programa-IU-10N.pdf y Programa-IU-10N-Completo.pdf dan 404",
+    "CDX de izquierdaunida.org/wp-content/uploads/2019/: falló (Wayback caído o con timeout)",
+    "CDX de unidaspodemos.es: falló (Wayback caído)",
+    "Búsqueda web: «Unidas Podemos programa electoral 10 noviembre 2019 pdf», «\"Las razones siguen intactas\" programa Unidas Podemos 10N Izquierda Unida», «Izquierda Unida programa elecciones generales 10 noviembre 2019»; Público 13-10-2019; El Mirón de Soria 15-10-2019",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: Búsqueda web: «Elkarrekin Podemos programa electoral elecciones generales 10N 2019 pdf»",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: Búsqueda web: «Elkarrekin Podemos presenta programa 10N propuestas Euskadi Pilar Garrido noviembre 2019»",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: CDX: euskadi.podemos.info (matchType=domain, 201909-201912): sin programa",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: CDX: elkarrekinpodemos.org, elkarrekinpodemos.eus, ahaldugu.eus: sin capturas",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: CDX elkarrekinpodemos.org/* 2019-2020 y euskadi.podemos.info/* PDF 201909-201912 (Wayback caído)",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte: API de WordPress euskadi.podemos.info (403, Cloudflare)",
+    "Elkarrekin Podemos-Unidas Podemos, cuando iba aparte, sin_programa «no-encontrado». Fuente: Búsqueda web («Elkarrekin Podemos programa electoral elecciones generales 10N 2019 pdf», «Elkarrekin Podemos presenta programa 10N propuestas Euskadi …»). CDX de euskadi.podemos.info, dominio entero, sep.-dic. 2019: 360 URLs, ninguna de programa ni de las elecciones (la única de elecciones es «elecciones-26m»). CDX de elkarrekinpodemos.org y ahaldugu.eus: sin capturas en ese periodo. Nota: Solo aparece un programa de Elkarrekin Podemos para las autonómicas vascas (podemos.eus/images/programa/ElkarrekinPodemosHauteskundePrograma.pdf, de otro ciclo, no de 2019), que no vale. Para el 10N no consta documento propio ni una fuente que diga que usa el estatal de Podemos. Orain.eus (31-10-2019) cubre el inicio de campaña sin mencionar ningún programa."
+   ],
+   "nota_candidatura": "Junta las 57 listas «UNIDAS PODEMOS (PODEMOS-IU)» y las 6 de «ELKARREKIN PODEMOS-UNIDAS PODEMOS (PODEMOS-IU)» (Álava, Bizkaia, Gipuzkoa): mismas siglas, misma candidatura. Antes Elkarrekin Podemos iba aparte (elkarrekin-podemos, 3 diputados, sin programa). Al juntarse, sus listas quedan con el programa de esta candidatura; no es una candidatura que salga al separar."
+  },
+  {
+   "id": "unidas-podemos-andalucia",
+   "nombre": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU LV CA",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS",
+     "siglas": "PODEMOS-IU LV CA",
+     "circunscripciones": [
+      "Almeria (Congreso, Senado)",
+      "Cádiz (Congreso, Senado)",
+      "Córdoba (Congreso, Senado)",
+      "Granada (Congreso, Senado)",
+      "Huelva (Congreso, Senado)",
+      "Jaén (Congreso, Senado)",
+      "Málaga (Congreso, Senado)",
+      "Sevilla (Congreso, Senado)"
+     ],
+     "listas": 16,
+     "escanos": {
+      "congreso": 6,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 6,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "IU LV CA"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de las provincias andaluzas, como María Salud Márquez e Isabel Franco (Sevilla), Alberto Garzón (Málaga) o Noelia Vera (Cádiz), y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ],
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "Búsqueda web: «Unidas Podemos Andalucía programa elecciones generales 10N 2019 IU Andalucía Podemos Andalucía programa andaluz»",
+    "Resultados revisados: El Independiente 28-09-2019; El Salto (andalucistas y marca Adelante); programas de Adelante Andalucía de otras convocatorias (no sirven)",
+    "CDX andalucia.podemos.info/* e iuandalucia.org/* PDF 201910-201911 (Wayback caído: sin respuesta útil)",
+    "API de WordPress andalucia.podemos.info (403, Cloudflare) e iuandalucia.org (404)"
+   ]
+  },
+  {
+   "id": "unides-podem-pv",
+   "nombre": "UNIDAS PODEMOS-UNIDES PODEM",
+   "siglas": "PODEMOS-EUPV",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS-UNIDES PODEM",
+     "siglas": "PODEMOS-EUPV",
+     "circunscripciones": [
+      "Alicante (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Valencia (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 4,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 4,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "EUPV"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Alicante, Castellón y Valencia, como Héctor Illueca (Valencia) o María Teresa Pérez (Alicante), y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ],
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "Búsqueda web: «Unides Podem EUPV programa electoral generals 10N 2019 País Valencià»",
+    "Búsqueda web: «\"Unides Podem\" programa 10N generales noviembre 2019 presenta propuestas Comunitat Valenciana Pilar Lima»",
+    "CDX: eupv.org (matchType=domain, 201909-201912): sin PDF de programa",
+    "CDX: podemcv.info/* (201910-201911, PDF): vacío"
+   ]
+  },
+  {
+   "id": "unides-podem-ib",
+   "nombre": "UNIDAS PODEMOS-UNIDES PODEM",
+   "siglas": "PODEMOS-EUIB",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS-UNIDES PODEM",
+     "siglas": "PODEMOS-EUIB",
+     "circunscripciones": [
+      "Illes Balears (Congreso)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": 2,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "EUIB"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Baleares, como Antonia Jover y Lucía Muñoz, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas». Última Hora, 2-11-2019 (https://www.ultimahora.es/noticias/elecciones-10n/2019/11/02/1117991/elecciones-10n-podemos-apuesta-por-blindar-estado-bienestar.html): las dos candidatas explican «su programa para las elecciones generales del 10N».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ],
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "Búsqueda web: «Unides Podem Illes Balears programa eleccions generals 10 novembre 2019»",
+    "CDX: podemillesbalears.org/* (201910-201911, PDF): vacío"
+   ]
+  },
+  {
+   "id": "unidas-podemos-xunies",
+   "nombre": "UNIDAS PODEMOS-XUNÍES PODEMOS",
+   "siglas": "PODEMOS-IX",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS-XUNÍES PODEMOS",
+     "siglas": "PODEMOS-IX",
+     "circunscripciones": [
+      "Asturias (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "IX"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Asturias, como Sofía Fernández Castañón, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ],
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: Unidas Podemos Asturias Izquierda Xunida 10N 2019 programa electoral Asturies propuestas Sofía Castañón",
+    "WebSearch: \"Unidas Podemos\" Asturies presenta programa elecciones 10 noviembre 2019 (extended)",
+    "WebSearch: \"Xuníes Podemos\" OR \"Unides Podemos\" Asturies programa 10N 2019",
+    "CDX: asturies.podemos.info/* 2019-2020 (sin resultados o error)",
+    "CDX: podemosasturies.info, podemosasturies.org, iuasturias.org, iuasturies.org, izquierdaxunida.org, ixasturies.org (0 capturas en 2019-2020)",
+    "Revisado el texto del programa estatal de Unidas Podemos del 10N: no menciona Asturias, IX ni confluencias",
+    "API de WordPress asturies.podemos.info, posts oct-nov 2019 (403, Cloudflare)"
+   ]
+  },
+  {
+   "id": "unidas-podemos-navarra",
+   "nombre": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU-BATZARRE",
+   "denominaciones": [
+    {
+     "nombre": "UNIDAS PODEMOS",
+     "siglas": "PODEMOS-IU-BATZARRE",
+     "circunscripciones": [
+      "Navarra (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "IU",
+    "Batzarre"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/unidas-podemos/Podemos_programa_generales_10N.pdf",
+     "titulo": "Programa de PODEMOS. Las razones siguen intactas",
+     "url_origen": "https://podemos.info/programa/",
+     "url_descarga": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Navarra, como Ione Belarra, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "prueba_eleccion": "P. 5: «En las elecciones del 10 de noviembre, hay que elegir adónde vamos a partir de aquí». P. 6: «Depende única y exclusivamente de qué camino elijas el 10 de noviembre. […] en el segundo está Unidas Podemos en el Gobierno; en el primero, no», y «Versión corregida.». La página podemos.info/programa/ (Wayback 20191108114550) lo enlaza como «Descarga aquí el programa completo», bajo el título «Programa de Podemos. Las razones siguen intactas».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "c58695bf26d5e2c38b82b5269e3e854ab8ac908286ba8dc6ddc5ccfa6abf77fa",
+     "paginas": 119,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "CAPA DE TEXTO DOBLE: el PDF guarda, oculto bajo el visible, el texto de la versión del 28A. Al extraer el texto salen los dos mezclados. Por ejemplo, en la p. 5 aparece «En las elecciones del 28 de abril hay tres opciones…», que no se ve, y en la p. 9 «medidas fundamentales que Podemos abordará…» repetido. He renderizado la p. 5: lo que se ve es el texto del 10N. Al extraerlo hay que quedarse solo con el texto visible o revisarlo a mano.",
+      "El documento es de Podemos («Programa de PODEMOS», «proyecto de país de Podemos»), no un programa común firmado por la coalición. Se atribuye como «declarado» porque la prensa lo presenta como programa de Unidas Podemos y porque el texto pide el voto para Unidas Podemos.",
+      "IU publicó su propio programa para el 10N, aparte, sin ninguna mención a Unidas Podemos ni a Podemos: «Síntesis del Programa para un país que lucha. Resumen del programa de Izquierda Unida a las Elecciones Generales 10N 2019» (22 p.), «22 medidas para un país con futuro» (3 p.) y 17 cuadernillos temáticos. Todo está en https://izquierdaunida.org/wp-content/uploads/2019/10/ como Programa-IU-10N-Sintesis.pdf, Programa-IU-10N-22-medidas-clave.pdf y Programa-IU-10N-Cuadernillo-01.pdf a -17.pdf; los cuadernillos 01-17 responden 200 y el 18 y siguientes, 404. No se atribuye a la coalición, porque ninguna fuente dice que Unidas Podemos lo use.",
+      "La copia descargada hoy de podemos.info es idéntica byte a byte a la que guardó Wayback el 08-11-2019 (digest B7GLOIJJ…). La misma URL bajo extremadura.podemos.info da 403 (Cloudflare).",
+      "Hay versiones derivadas que no se han descargado. Programa_Podemos_10N_Constitucion.pdf: Wayback no tiene ninguna captura. Versiones en catalán, euskera y gallego: el enlace apunta a ficheros del 28A (wp-content/uploads/2019/04/Programa_Podemos_28A_Constitucion_*.pdf). Podemos_programa_10N_LF.pdf (lectura fácil): pese al nombre, su texto sigue hablando de «las elecciones del 28 de abril». Su p. 4 dice que «Podemos se presenta a estas elecciones como Unidas Podemos, que es la alianza de 3 partidos: Podemos, Izquierda Unida, el partido ecologista EQUO».",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la fuente de El Mirón de Soria (15-10-2019): habla del programa de Unidas Podemos, «Las razones siguen intactas». Relación «declarado» confirmada.",
+      "Comprobado el 22-12-2026: 22 de las 119 páginas tienen menos de 10 palabras (1, 2, 7, 8, 23, 24, 34-36, 50-52, 70-72, 86-88, 104-106, 114). Son portadillas de sección («Horizonte…», «Las razones siguen intactas») sin imágenes escaneadas: la capa de texto es «si» y no hace falta OCR."
+     ],
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: Unidas Podemos Navarra 10N 2019 programa electoral Ione Belarra Batzarre Izquierda-Ezkerra",
+    "WebSearch: Unidas Podemos Navarra programa 10N Belarra presenta programa electoral noviembre 2019 (extended)",
+    "CDX: batzarre.org/* 201909-202001 (solo notas; ningún PDF de programa del 10N)",
+    "CDX: navarra.podemos.info/*, podemosnavarra.org/*, iun-neb.org/* 201909-202001 (sin resultados)",
+    "Leída la nota de batzarre.org del 30-09-2019 sobre la coalición"
+   ]
+  },
+  {
+   "id": "ecp",
+   "nombre": "EN COMÚ PODEM-GUANYEM EL CANVI",
+   "siglas": "ECP-GUANYEM EL CANVI",
+   "denominaciones": [
+    {
+     "nombre": "EN COMÚ PODEM-GUANYEM EL CANVI",
+     "siglas": "ECP-GUANYEM EL CANVI",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Girona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 7,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 7,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/ecp/programa_ecp.10n.pdf",
+     "titulo": "Programa Eleccions Generals En Comú Podem Novembre 2019",
+     "url_origen": "http://encomupodem.cat/content/uploads/2019/11/programa_ecp.10n.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109170646id_/http://encomupodem.cat/content/uploads/2019/11/programa_ecp.10n.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1 (portada) y cabecera de cada página: «Programa Eleccions Generals En Comú Podem Novembre 2019». Metadatos del PDF: creado el 05-11-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "5a3fa72c5ad040552dea90376905a6ec65bf6f81157a807455f460429cb35e7b",
+     "paginas": 168,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "encomupodem.cat no responde hoy (en octubre de 2026 la URL daba 301). La copia es del Wayback del 09-11-2019; su digest SHA-1 (GWBYA2S5PSIAE3W5QJB6RWTXG5E7X2Z5) es el mismo que el de casi todas las capturas de 2019 a 2023.",
+      "La captura 20191109170634 falló por conexión; se usó 20191109170646, con el mismo digest.",
+      "El documento se presenta como de «En Comú Podem». El nombre del BOE añade «Guanyem el Canvi», que el texto no menciona. Se toma como propio porque es la marca de la candidatura.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: encomupodem.cat/* filter=mimetype:application/pdf 2019 (salen programa-encomu-podem-2019.pdf de abril, programa_ecp_europees2019.pdf de las europeas y programa_ecp.10n.pdf de noviembre)",
+    "CDX: encomupodem.cat/content/uploads/2019/11/programa_ecp.10n.pdf (todas las capturas)",
+    "curl a la URL oficial hoy: sin respuesta"
+   ]
+  },
+  {
+   "id": "en-comun-up",
+   "nombre": "EN COMÚN-UNIDAS PODEMOS",
+   "siglas": "PODEMOS-EU",
+   "denominaciones": [
+    {
+     "nombre": "EN COMÚN-UNIDAS PODEMOS",
+     "siglas": "PODEMOS-EU",
+     "circunscripciones": [
+      "A Coruña (Congreso, Senado)",
+      "Lugo (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Pontevedra (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 2,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Podemos",
+    "Esquerda Unida"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/en-comun-up/GEC_Programa_10N_v1.pdf",
+     "titulo": "En Común - Unidas Podemos · Programa Electoral Eleccións Xerais Novembro 2019 (#galiciaencomún, «Conta con nós»)",
+     "url_origen": "https://www.encomun.gal/wp-content/uploads/2019/10/GEC_Programa_10N_v1.pdf",
+     "url_descarga": "https://web.archive.org/web/20220426160213id_/https://www.encomun.gal/wp-content/uploads/2019/10/GEC_Programa_10N_v1.pdf",
+     "origen": "wayback-de-oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «Programa Electoral Eleccións Xerais Novembro 2019 #galiciaencomún»; cabecera de p. 4 en adelante: «En Común - Unidas Podemos · Programa Electoral Eleccións Xerais Novembro 2019». p. 5: «As mulleres e os homes de En Común-Unidas Podemos temos a experiencia de levar ao Congreso e ao Senado...». La nota oficial del 19-10-2019 en encomun.gal (https://web.archive.org/web/20191119144746/https://www.encomun.gal/galicia-en-comun-presenta-un-programa-de-goberno-destinado-a-garantir-un-executivo-progresista-que-pona-as-politicas-publicas-ao-servizo-da-cidadania-galega/) presenta «o programa da coalición para as eleccións do 10 de novembro», con 850 medidas, y enlaza este PDF.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "011a62bd65161eaddd55180d6a0f74df2493e0369b9d9000d2e8025371fdc1f3",
+     "paginas": 124,
+     "idioma": "gl",
+     "capa_texto": "si",
+     "avisos": [
+      "encomun.gal no responde hoy. La copia es la captura del Wayback del 26-04-2022, la más antigua del PDF; su digest SHA-1 (536ZGWK5QV3IP4XSY3OAJRQVF4SR5TFH) coincide con el fichero bajado.",
+      "Hay otra captura del 29-02-2024 con otro digest (LJAGMF3HI7CRTNYAYQCQJNKVEUTLNWP4). Al intentar bajarla llegó vacía, así que no se ha comparado: puede ser otra versión.",
+      "El nombre del fichero lleva «v1». Metadatos: creado el 18-10-2019, un día antes de la presentación.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: \"En Común-Unidas Podemos\" programa electoral Galicia 10N 2019",
+    "WebSearch: \"Galicia en Común\" programa electoral 10N",
+    "CDX: encomun.gal/* 2019-2020 con filtro programa|10n|pdf (sale la nota del 19-10-2019)",
+    "Leída la nota del 19-10-2019 (Wayback 20191119144746), que enlaza GEC_Programa_10N_v1.pdf",
+    "CDX: encomun.gal/wp-content/uploads/2019/10/GEC_Programa_10N_v1.pdf (capturas de 2022 y 2024)",
+    "Descartado: encomun.gal/wp-content/uploads/2019/04/programa_electoral_2019.pdf, que es de abril de 2019 (28A)",
+    "CDX: esquerdaunida.org/* PDF 2019 (sin programa)"
+   ]
+  },
+  {
+   "id": "erc-sobiranistes",
+   "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES",
+   "siglas": "ERC-SOBIRANISTES",
+   "denominaciones": [
+    {
+     "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES",
+     "siglas": "ERC-SOBIRANISTES",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Girona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 13,
+      "senado": 11
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 13,
+    "senado": 11,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "ERC",
+    "Sobiranistes"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/erc-sobiranistes/e2019-2_programa.pdf",
+     "titulo": "Esquerra Republicana. Programa eleccions generals 2019",
+     "url_origen": "https://static.esquerra.cat/arxius/programes/e2019-2_programa.pdf",
+     "url_descarga": "https://static.esquerra.cat/arxius/programes/e2019-2_programa.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 5 (Presentació): «Us presentem el programa electoral d’Esquerra Republicana amb vista a les eleccions al Congrés i al Senat del 10 de novembre.» p. 8: «Les eleccions del 10 de novembre s’inscriuen en un context polític clarament condicionat per la sentència injusta als presos i preses...». Metadatos: creado el 30-10-2019.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "0d1d3896e1570a2a852d4c8b17ef66a8b2fa38646d70ad08438ed98b9010552e",
+     "paginas": 124,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El documento es de Esquerra Republicana y no nombra a Sobiranistes. Se ha marcado como propio porque dice que es el programa de «les candidatures d’Esquerra Republicana al Congrés i al Senat» del 10N (p. 5), y esas candidaturas son las de ERC-Sobiranistes.",
+      "El nombre «e2019-2» lo distingue del de abril. No se ha encontrado versión en castellano: los nombres probados con sufijo _es o _cas dan 403.",
+      "esquerra.cat no tiene capturas del Wayback posteriores a 2017 (la CDX devuelve vacío). La URL se encontró por búsqueda web y se bajó hoy del servidor oficial.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: confirmado que el texto no nombra a Sobiranistes. Se mantiene como «propio» porque se presenta como el programa de las candidaturas de ERC al 10N, que son las de ERC-Sobiranistes."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: esquerra.cat/* mimetype PDF 2019-2020 (vacío; la API de disponibilidad solo da una captura de 2017)",
+    "WebSearch: ERC Sobiranistes programa electoral eleccions generals 10 novembre 2019 pdf esquerra.cat",
+    "WebSearch: \"esquerra.cat\" programa \"eleccions generals\" \"10 de novembre\" 2019 (extended): static.esquerra.cat/arxius/programes/e2019-2_programa.pdf",
+    "Descartado: el PDF de partitdemocrata.cat del 10N es de JxCat, no de ERC"
+   ]
+  },
+  {
+   "id": "cs",
+   "nombre": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+   "siglas": "Cs",
+   "denominaciones": [
+    {
+     "nombre": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "siglas": "Cs",
+     "circunscripciones": [
+      "Albacete (Congreso, Senado)",
+      "Alicante (Congreso, Senado)",
+      "Almeria (Congreso, Senado)",
+      "Álava (Congreso, Senado)",
+      "Asturias (Congreso, Senado)",
+      "Ávila (Congreso, Senado)",
+      "Badajoz (Congreso, Senado)",
+      "Mallorca (Senado)",
+      "Menorca (Senado)",
+      "Eivissa-Formentera (Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Burgos (Congreso, Senado)",
+      "Cáceres (Congreso, Senado)",
+      "Cádiz (Congreso, Senado)",
+      "Cantabria (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Ciudad Real (Congreso, Senado)",
+      "Córdoba (Congreso, Senado)",
+      "A Coruña (Congreso, Senado)",
+      "Cuenca (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)",
+      "Granada (Congreso, Senado)",
+      "Guadalajara (Congreso, Senado)",
+      "Huelva (Congreso, Senado)",
+      "Huesca (Congreso, Senado)",
+      "Jaén (Congreso, Senado)",
+      "León (Congreso, Senado)",
+      "Lugo (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Málaga (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Palencia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Fuerteventura (Senado)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso, Senado)",
+      "La Rioja (Congreso, Senado)",
+      "Salamanca (Congreso, Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "El Hierro (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)",
+      "Tenerife (Senado)",
+      "Segovia (Congreso, Senado)",
+      "Sevilla (Congreso, Senado)",
+      "Soria (Congreso, Senado)",
+      "Teruel (Congreso, Senado)",
+      "Toledo (Congreso, Senado)",
+      "Valencia (Congreso, Senado)",
+      "Valladolid (Congreso, Senado)",
+      "Zamora (Congreso, Senado)",
+      "Zaragoza (Congreso, Senado)",
+      "Ceuta (Congreso, Senado)",
+      "Melilla (Congreso, Senado)"
+     ],
+     "listas": 100,
+     "escanos": {
+      "congreso": 8,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "CIUTADANS-PARTIDO DE LA CIUDADANÍA",
+     "siglas": "Cs",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Girona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 2,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs).",
+     "siglas": null,
+     "circunscripciones": [
+      "Illes Balears (Congreso)"
+     ],
+     "listas": 1,
+     "escanos": {
+      "congreso": 0,
+      "senado": null
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 10,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cs/programa-electoral.html",
+     "titulo": "Programa electoral. Elecciones Generales 2019 - 10N (página web de Ciudadanos)",
+     "url_origen": "https://www.ciudadanos-cs.org/programa-electoral",
+     "url_descarga": "https://www.ciudadanos-cs.org/programa-electoral",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Cabecera de la página: «Programa electoral — ELECCIONES GENERALES 2019 - 10N». Las imágenes y el PDF de lectura fácil cuelgan de /sections/page-programa-electoral-elecciones-2019-generales-10n/. El texto habla de la quiebra de Thomas Cook (septiembre de 2019), así que es posterior al 28A. Una captura del Wayback del 17-11-2019 enlaza el mismo PDF de lectura fácil.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "207171cc4e6a6ff1b8006a3554b934cb3698d1241f148081d23704749801e1d7",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Es una página web, no un PDF, y no tiene páginas. Las medidas van numeradas: el último bloque empieza en la 241, igual que el PDF de 243 medidas.",
+      "La web oficial sigue mostrando hoy el programa del 10N en esa URL. Puede cambiar cuando haya otra convocatoria.",
+      "En la misma página hay una versión de lectura fácil (programa-electoral-lectura-facil.pdf?_v=1, en /page-programa-electoral-elecciones-2019-generales-10n/), que no se ha descargado. Es una adaptación, no el programa completo.",
+      "No se encontró en la web oficial ni en el Wayback ningún PDF del programa completo del 10N. La CDX de /page-programa-electoral-elecciones-2019-generales-10n/* no dio capturas, pero Wayback falló a ratos.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: la página oficial descargada de nuevo el 22-12-2026 da el mismo sha256."
+     ]
+    },
+    {
+     "archivo": "fuentes/programas/cs/ciudadanos-programa-electoral-10n.pdf",
+     "titulo": "Programa Electoral Ciudadanos 10 de noviembre de 2019 (Secretaría de Programas y Áreas Sectoriales)",
+     "url_origen": "https://okdiario.com/img/2019/10/31/ciudadanos-programa-electoral-10n.pdf",
+     "url_descarga": "https://okdiario.com/img/2019/10/31/ciudadanos-programa-electoral-10n.pdf",
+     "origen": "tercero: okdiario.com (prensa)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL CIUDADANOS 10 de NOVIEMBRE de 2019 — Secretaría de Programas y Áreas Sectoriales». Termina en la medida 243 (Día de Europa).",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "701dbf6a82a99bd45d8f4aba4d10c92acf3c85b7182f2dcbaea946a314c22f9b",
+     "paginas": 49,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "No es copia oficial: lo publicó okdiario el 31-10-2019. Se guarda como complemento paginado de la página oficial, que es la fuente preferente.",
+      "Los metadatos dicen título «Microsoft Word - Borrador_Pro Cs_10N», autora marina.bravo, creado el 23-10-2019 con «Microsoft: Print To PDF». Puede ser un borrador previo a la versión final, y no se ha comparado medida a medida con la web oficial.",
+      "Tiene texto en 47 de 49 páginas; las otras dos son la portada y una casi en blanco.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "CDX: ciudadanos-cs.org/* filter=mimetype:application/pdf 2019 (sale la lectura fácil del 28A y documentos de transparencia; ningún programa del 10N)",
+    "Wayback: ciudadanos-cs.org/programa-electoral 20191117072209 (enlaza la lectura fácil del 10N)",
+    "curl a https://www.ciudadanos-cs.org/programa-electoral hoy: página del programa del 10N",
+    "Pruebas de programa-electoral.pdf y programa-electoral-completo.pdf en /page-programa-electoral-elecciones-2019-generales-10n/: 302, no existen",
+    "WebSearch: Ciudadanos programa electoral elecciones generales 10 noviembre 2019 pdf (sale la copia de okdiario)"
+   ],
+   "nota_candidatura": "Junta «CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs)» y «CIUTADANS-PARTIDO DE LA CIUDADANÍA (Cs)» (Cataluña, 2 diputados por Barcelona): mismas siglas. La lista de Illes Balears al Congreso, «… (Cs).», entra por excepción (punto final) y va como denominación aparte con su literal."
+  },
+  {
+   "id": "jxcat-junts",
+   "nombre": "JUNTS PER CATALUNYA-JUNTS",
+   "siglas": "JxCAT-JUNTS",
+   "denominaciones": [
+    {
+     "nombre": "JUNTS PER CATALUNYA-JUNTS",
+     "siglas": "JxCAT-JUNTS",
+     "circunscripciones": [
+      "Barcelona (Congreso, Senado)",
+      "Girona (Congreso, Senado)",
+      "Lleida (Congreso, Senado)",
+      "Tarragona (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 8,
+      "senado": 3
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 8,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/jxcat-junts/Programa Electoral Eleccions Generals 10 novembre 2019_20191114101701.pdf",
+     "titulo": "Programa electoral. Eleccions al Congrés i al Senat. 10 de novembre de 2019 (Junts per Catalunya)",
+     "url_origen": "https://www.partitdemocrata.cat/media/pdecat/Programa%20Electoral%20Eleccions%20Generals%2010%20novembre%202019_20191114101701.pdf",
+     "url_descarga": "https://web.archive.org/web/20260212013234id_/https://www.partitdemocrata.cat/media/pdecat/Programa%20Electoral%20Eleccions%20Generals%2010%20novembre%202019_20191114101701.pdf",
+     "origen": "wayback-de-oficial (web del PDeCAT, partitdemocrata.cat; captura del 12-02-2026)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «PROGRAMA ELECTORAL ELECCIONS AL CONGRÉS I AL SENAT 10 DE NOVEMBRE DE 2019 juntspercatalunya.cat»; p. 9: «Les eleccions del 10 de novembre són un nou fracàs de la política espanyola: 4 anys i 4 convocatòries d'eleccions generals [...] perquè els partits no han estat capaços de gestionar el resultat del 28 d'Abril»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "eb8948d047090a8300719a444ce17d8c98eceef7ebf2428e680e77ddbe389227",
+     "paginas": 112,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El dominio partitdemocrata.cat ya no es del PDeCAT: hoy sirve una página de casinos. Por eso la copia viene de Wayback (la única captura de esa URL es del 12-02-2026).",
+      "En el nombre del fichero va la marca 20191114, posterior a la elección. Los metadatos del PDF dicen que se creó el 04-11-2019, antes del 10N.",
+      "El documento lo firma Junts per Catalunya (juntspercatalunya.cat), pero lo alojaba la web del PDeCAT. En el CDX de juntspercatalunya.cat no salió ningún PDF para oct-dic 2019, y no se comprobó si junts.cat tiene hoy una copia.",
+      "Lleva un «Manifest electoral» de 10 puntos (p. 3) y luego el programa por sectores. Algunas páginas separadoras casi no tienen texto (p. 8, 12, 23, 112).",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «Junts per Catalunya programa electoral eleccions generals 10N 2019»",
+    "https://www.partitdemocrata.cat/media/pdecat/... (hoy: página de casinos, no el PDF)",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=www.partitdemocrata.cat/media/pdecat/Programa%20Electoral%20Eleccions%20Generals%2010%20novembre%202019_20191114101701.pdf",
+    "CDX: juntspercatalunya.cat/* mimetype PDF 201910-201912 (vacío o sin respuesta)"
+   ]
+  },
+  {
+   "id": "eaj-pnv",
+   "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "EAJ-PNV",
+   "denominaciones": [
+    {
+     "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+     "siglas": "EAJ-PNV",
+     "circunscripciones": [
+      "Álava (Congreso, Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 6,
+      "senado": 9
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 6,
+    "senado": 9,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/eaj-pnv/programa-electoral-elecciones-generales-2019-10n.pdf",
+     "titulo": "Programa electoral. Elecciones generales 2019-2023 (EAJ-PNV, 10N)",
+     "url_origen": "https://www.eaj-pnv.eus/es/adjuntos-documentos/19437/pdf/programa-electoral-elecciones-generales-2019-10n",
+     "url_descarga": "https://www.eaj-pnv.eus/es/adjuntos-documentos/19437/pdf/programa-electoral-elecciones-generales-2019-10n",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 3 y 5: «ANÁLISIS DE LAS LEGISLATURAS XII Y XIII (2016-2019)»; p. 5: «decide realizar una convocatoria anticipada de elecciones generales para abril del mismo año [...] las pocas ganas de llegar a un entendimiento de unos, y la falta de pericia de otros, lo han hecho imposible [...] La falta de un acuerdo entre PSOE y PODEMOS»; enlazado como «programa-electoral-elecciones-generales-2019-10n» desde el micrositio hauteskundeorokorrak2019-a10.eaj-pnv.eus",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "07b23e8ad2941ae60155db8f40fbd720356bdab3a1e4b6779d9571ea81d43d1d",
+     "paginas": 35,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "La URL no lleva extensión y el servidor no manda Content-Disposition. Se guardó con el último segmento de la URL más «.pdf».",
+      "En la portada pone «Elecciones generales 2019-2023», sin fecha. Que es del 10N se deduce de la p. 5, que cuenta el bloqueo posterior al 28A, y del slug de la URL.",
+      "Las páginas 2 y 4 están en blanco.",
+      "No se buscó la versión en euskera.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «programa electoral EAJ-PNV elecciones generales 10 noviembre 2019 pdf»",
+    "https://hauteskundeorokorrak2019-a10.eaj-pnv.eus/es/ (micrositio del 10N, enlaza el programa)",
+    "https://www.eaj-pnv.eus/es/adjuntos-documentos/19437/pdf/programa-electoral-elecciones-generales-2019-10n"
+   ]
+  },
+  {
+   "id": "eh-bildu",
+   "nombre": "EUSKAL HERRIA BILDU",
+   "siglas": "EH Bildu",
+   "denominaciones": [
+    {
+     "nombre": "EUSKAL HERRIA BILDU",
+     "siglas": "EH Bildu",
+     "circunscripciones": [
+      "Álava (Congreso, Senado)",
+      "Bizkaia (Congreso, Senado)",
+      "Gipuzkoa (Congreso, Senado)",
+      "Navarra (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 5,
+      "senado": 1
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 5,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/eh-bildu/programa-electoral-bildu.pdf",
+     "titulo": "Compromiso político de EH Bildu y Compromiso social de EH Bildu",
+     "url_origen": "https://www.slideshare.net/slideshow/programa-electoral-bildu/189271790",
+     "url_descarga": "https://web.archive.org/web/20220617071222/https://es.slideshare.net/20minutos/programa-electoral-bildu",
+     "origen": "terceros",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "20minutos lo subió a SlideShare el 1-11-2019, en la campaña, con el título «PROGRAMA ELECTORAL BILDU», junto a los de otros partidos para el 10N. Lleva el lema de la campaña de noviembre de EH Bildu, «Un paso más. Erabaki baietz!». Los textos no nombran la elección. No son los que EH Bildu publicó en abril con los mismos títulos: se han comparado.",
+     "fecha_descarga": "2026-12-24",
+     "sha256": "844073c49ff3f840595325088176ea208d93686d55c6d91f64755e4e681b7c3c",
+     "paginas": 9,
+     "idioma": "es",
+     "capa_texto": "no",
+     "avisos": [
+      "El PDF se ha montado con las nueve imágenes de SlideShare. El texto es el que da la misma página, cotejado con las imágenes (proceso/ocr/eh-bildu.html).",
+      "No se ha encontrado copia en la web de EH Bildu."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «EH Bildu programa electoral 10N 2019 elecciones generales pdf» y variantes en euskera y castellano",
+    "https://ehbildu.eus/dokumentuak/herriprogramak/ETORKIZUNEKO%20HERRIA_CAS.pdf (descargado y comprobado: creado el 30-10-2018, de municipales/forales)",
+    "https://web.archive.org/web/20191108111725id_/https://ehbildu.eus/es (portada del 08-11-2019: no enlaza ningún programa)",
+    "CDX: ehbildu.eus/dokumentuak/ prefix 2019; ehbildu.eus/herriak/ prefix PDF 201903-202001; ehbildu.eus/herriak/kongresua-senatua/ prefix 2019-2020; ehbildu.eus/media/ prefix 2019-2020; ehbildu.eus domain PDF 201910-201911 (falló)",
+    "https://ehbildu.eus/es/noticia/buscar?cadenadebusqueda= (10N, 10-N, programa, compromiso, Madrid, noviembre, candidaturas)",
+    "https://ehbildu.eus/es/documentos",
+    "https://www.slideshare.net/slideshow/programa-electoral-bildu/189271790",
+    "CDX ehbildu.eus/* PDF 201910-201911 (Internet Archive «Temporarily Offline»)"
+   ]
+  },
+  {
+   "id": "mas-pais-equo",
+   "nombre": "MÁS PAÍS-EQUO",
+   "siglas": "MÁS PAÍS-EQUO",
+   "denominaciones": [
+    {
+     "nombre": "MÁS PAÍS-EQUO",
+     "siglas": "MÁS PAÍS-EQUO",
+     "circunscripciones": [
+      "Asturias (Congreso, Senado)",
+      "A Coruña (Congreso, Senado)",
+      "Madrid (Congreso, Senado)",
+      "Murcia (Congreso, Senado)",
+      "Las Palmas (Congreso)",
+      "Gran Canaria (Senado)",
+      "Lanzarote (Senado)",
+      "Pontevedra (Congreso, Senado)",
+      "Santa Cruz de Tenerife (Congreso)",
+      "Tenerife (Senado)"
+     ],
+     "listas": 15,
+     "escanos": {
+      "congreso": 2,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Más País",
+    "Equo"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/mas-pais-equo/programa.pdf",
+     "titulo": "Programa. Elecciones generales 10N (Más País-EQUO)",
+     "url_origen": "https://maspais.es/uploads/programa.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109173832id_/https://maspais.es/uploads/programa.pdf",
+     "origen": "wayback-de-oficial (maspais.es, captura del 09-11-2019)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «PROGRAMA Elecciones generales 10N»; cabecera de cada página: «PROGRAMA ELECCIONES GENERALES 10N (RESUMEN) MASPAIS.ES»; p. 69 (índice, p. 2): «La atención a la dependencia universal y de calidad, una prioridad de Más País-EQUO»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "bc20edce05bb1d6ea92de5da972268c7f8e65124c3cb945972c58a9452c7b96c",
+     "paginas": 102,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Hoy maspais.es es una web de turismo que no tiene nada que ver con el partido. Por eso la copia viene de Wayback.",
+      "Wayback devolvió el fichero en gzip, tal como lo guardó con Content-Encoding. Se descomprimió con gunzip sin tocar nada más, y el sha256 es el del PDF descomprimido (775908 bytes).",
+      "En la portada pone «Reducido» y en las cabeceras «(RESUMEN)». Aun así, la página oficial maspais.es/programa/ (captura del 12-11-2019) lo enlaza como «Documento completo» y dice: «Más País-EQUO presenta un programa [...] a partir del 10 de Noviembre».",
+      "En esa misma página había programas por sectores que no se descargaron: Programa-verde-Mas-Pais.pdf (que es el adelanto «Acuerdo Verde»), programa-economico.pdf, programa-cuidados.pdf, programa-salud.pdf, programa-lgtbi.pdf y la página programa-bienestar-animal. Están en Wayback, en maspais.es/uploads/.",
+      "Este programa es el de Más País-Equo. No se comprobó si Más País-Chunta Aragonesista-Equo (Zaragoza) tenía uno propio.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «Más País programa electoral 10N 2019 pdf»",
+    "https://maspais.es/ (hoy: web ajena al partido)",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=maspais.es/uploads/&matchType=prefix&from=2019&to=2020",
+    "CDX: maspais.es/ prefix 201910-201911",
+    "https://web.archive.org/web/20191112105527id_/https://maspais.es/programa/"
+   ]
+  },
+  {
+   "id": "mes-compromis",
+   "nombre": "MÉS COMPROMÍS",
+   "siglas": "MÉS COMPROMÍS",
+   "denominaciones": [
+    {
+     "nombre": "MÉS COMPROMÍS",
+     "siglas": "MÉS COMPROMÍS",
+     "circunscripciones": [
+      "Alicante (Congreso, Senado)",
+      "Castellón (Congreso, Senado)",
+      "Valencia (Congreso, Senado)"
+     ],
+     "listas": 6,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/mes-compromis/programa_complet_VAL.pdf",
+     "titulo": "Programa Electoral 2019 (Compromís; Corts Valencianes y Eleccions Generals del 28 d'abril)",
+     "url_origen": "https://imparables.compromis.net/programa",
+     "url_descarga": "https://imparables.compromis.net/docs/programa_complet_VAL.pdf",
+     "origen": "oficial",
+     "relacion": "declarado",
+     "fuente_relacion": "Valencia Plaza, 30-09-2019, «Compromís pacta con Errejón liderar los asuntos valencianos en Madrid» (https://valenciaplaza.com/compromis-pacta-con-errejon-liderar-los-asuntos-valencianos-en-madrid): según el acuerdo, «asumen por completo el programa político que Compromís presentó en las pasadas elecciones generales del 28 de abril». Lo confirma Joan Baldoví en VilaWeb, 01-11-2019 (https://www.vilaweb.cat/noticies/joan-baldovi-no-anirem-a-madrid-a-salvar-les-esquerres-sino-a-pactar-inversions/): «Al País Valencià ens presentem amb la nostra sigla, el nostre programa electoral»",
+     "prueba_eleccion": "El documento es del 28A, no del 10N. Se usa para el 10N porque la fuente lo declara. p. 10: «Programa Electoral per a les Eleccions Generals de 2019»; p. 11: «Compromís es presenta a les eleccions del 28 d'abril perquè volem ser la teua veu a Madrid»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "6347063e73a4ff45bc6d96a7bcd723ef072c73e2f4e47918bf94d5c11f339b27",
+     "paginas": 306,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El documento se hizo para el 28-04-2019 (PDF creado el 26-04-2019) y no se reeditó para el 10N. Se atribuye por declaración: el pacto Compromís-Más País asume el programa del 28A.",
+      "Junta en un mismo PDF las secciones «Eleccions a les Corts Valencianes 2019» y «Eleccions Generals 2019», alternadas. Para el 10N solo valen las de Generals (introducción en las p. 10-14 y un apartado por tema, según el índice de las p. 2-5).",
+      "La web imparables.compromis.net solo tiene la versión en valenciano (programa_complet_CAS.pdf redirige a la portada). También hay un resumen, docs/llibret_mesures.pdf, que no se descargó.",
+      "En el CDX de compromis.net (sep-dic 2019) no salió ningún programa específico del 10N.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto.",
+      "Comprobado el 22-12-2026: releída la noticia de Valencia Plaza (30-09-2019): «asumen por completo el programa político que Compromís presentó en las pasadas elecciones generales del 28 de abril». Relación «declarado» confirmada. La VilaWeb del 01-11-2019 no se ha vuelto a abrir."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «Més Compromís programa electoral eleccions generals 10N 2019» y «acuerdo Más País Compromís programa»",
+    "CDX: www.compromis.net/ prefix PDF 201909-201912",
+    "https://imparables.compromis.net/programa y /cas/programa",
+    "https://valenciaplaza.com/compromis-pacta-con-errejon-liderar-los-asuntos-valencianos-en-madrid",
+    "https://www.vilaweb.cat/noticies/joan-baldovi-no-anirem-a-madrid-a-salvar-les-esquerres-sino-a-pactar-inversions/",
+    "https://www.vilaweb.cat/noticies/compromis-abraca-el-pragmatisme-davant-el-10-n/"
+   ]
+  },
+  {
+   "id": "cup-pr",
+   "nombre": "CANDIDATURA D’UNITAT POPULAR-PER LA RUPTURA",
+   "siglas": "CUP-PR",
+   "denominaciones": [
+    {
+     "nombre": "CANDIDATURA D’UNITAT POPULAR-PER LA RUPTURA",
+     "siglas": "CUP-PR",
+     "circunscripciones": [
+      "Barcelona (Congreso)",
+      "Girona (Congreso)",
+      "Lleida (Congreso)",
+      "Tarragona (Congreso)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": 2,
+      "senado": null
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": null,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cup-pr/PROGRAMA cup 10N.pdf",
+     "titulo": "Combatem el règim, estenem la rebel·lia. Proposta d'intervenció electoral de la CUP-Per la Ruptura a les eleccions estatals del 10-N",
+     "url_origen": "http://10n.cup.cat/programa/PROGRAMA%20cup%2010N.pdf",
+     "url_descarga": "https://web.archive.org/web/20191109170237id_/http://10n.cup.cat/programa/PROGRAMA%20cup%2010N.pdf",
+     "origen": "wayback-de-oficial (micrositio 10n.cup.cat, captura del 09-11-2019)",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «Proposta d'intervenció electoral de la CUP-Per la Ruptura a les eleccions estatals del 10-N»; p. 3: «havent de convocar novament eleccions a les Corts i al Senat de l'Estat espanyol per al pròxim 10 de novembre»",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "2c94b8b1182d0d3a926f9a6d8dcd016746f3cfc81d7865f93904951ee5f994a1",
+     "paginas": 10,
+     "idioma": "ca",
+     "capa_texto": "si",
+     "avisos": [
+      "El propio documento dice que no es un programa completo. p. 2: «La CUP-PR no presenta en aquestes eleccions un programa electoral exhaustiu [...] presentem una proposta d'intervenció política, i no pas un programa electoral típic». Es lo que la CUP publicó como programa: el micrositio lo enlaza desde /programa/.",
+      "Hoy 10n.cup.cat muestra la página por defecto de Plesk. Por eso la copia viene de Wayback. El enlace desde cup.cat sale en la entrada «Ingovernables! La CUP al 10N».",
+      "Hay versión en castellano en Wayback que no se descargó: http://10n.cup.cat/programa/PROGRAMA%20cup%2010N%20CAST.pdf (primera captura del 04-01-2020). La p. 10 es la contraportada, sin texto.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «CUP programa electoral eleccions generals 10N 2019 pdf» y en cup.cat",
+    "https://cup.cat/wp-json/wp/v2/posts?after=2019-10-01&before=2019-11-12 (lleva a la entrada ingovernables-cup-10n y de ahí a 10n.cup.cat)",
+    "https://cup.cat/cup-presentara-eleccions-impedir-governabilitat/ y https://cup.cat/cup-pr-concorrera-10n-impugnar-regim-dificultar/",
+    "CDX: cup.cat/sites/default/files/ prefix 201910-201911 (no hay programa del 10N)",
+    "CDX: https://web.archive.org/cdx/search/cdx?url=10n.cup.cat/&matchType=prefix",
+    "https://web.archive.org/web/20191210131606id_/http://10n.cup.cat/programa/"
+   ],
+   "nota_candidatura": "Solo se proclamó al Congreso (Barcelona, Girona, Lleida, Tarragona): senado null."
+  },
+  {
+   "id": "cca-pnc-nc",
+   "nombre": "COALICIÓN CANARIA-NUEVA CANARIAS",
+   "siglas": "CCa-PNC-NC",
+   "denominaciones": [
+    {
+     "nombre": "COALICIÓN CANARIA-NUEVA CANARIAS",
+     "siglas": "CCa-PNC-NC",
+     "circunscripciones": [
+      "Fuerteventura (Senado)",
+      "Lanzarote (Senado)",
+      "La Gomera (Senado)",
+      "La Palma (Senado)"
+     ],
+     "listas": 4,
+     "escanos": {
+      "congreso": null,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "NUEVA CANARIAS-COALICIÓN CANARIA",
+     "siglas": "NC-CCa-PNC",
+     "circunscripciones": [
+      "Las Palmas (Congreso)",
+      "Gran Canaria (Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    },
+    {
+     "nombre": "COALICION CANARIA-NUEVA CANARIAS",
+     "siglas": "CCa-PNC-NC",
+     "circunscripciones": [
+      "Santa Cruz de Tenerife (Congreso)",
+      "Tenerife (Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [
+    "Coalición Canaria",
+    "PNC",
+    "Nueva Canarias"
+   ],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/cca-pnc-nc/10N_ACUERDO_Y_MANIFIESTO.pdf",
+     "titulo": "Acuerdo de constitución de Coalición Electoral para las Elecciones Generales de 10 de noviembre de 2019 entre Coalición Canaria y Nueva Canarias (acuerdo y manifiesto electoral «Hagamos fuerte a Canarias»)",
+     "url_origen": "https://coalicioncanaria.org/wp-content/uploads/2019/10/10N_ACUERDO_Y_MANIFIESTO.pdf",
+     "url_descarga": "https://coalicioncanaria.org/wp-content/uploads/2019/10/10N_ACUERDO_Y_MANIFIESTO.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "p. 1: «Acuerdo de constitución de Coalición Electoral para las Elecciones Generales de 10 de noviembre de 2019 entre Coalición Canaria y Nueva Canarias»; cabecera de cada página: «ACUERDO DE COALICIÓN ELECTORAL CC/PNC-NC (4 DE OCTUBRE DE 2019)»; p. 7: «proponemos las siguientes acciones, que forman la base del programa electoral con el que concurrimos unidos a estas elecciones»; firmado en Las Palmas de Gran Canaria a 8 de octubre de 2019 por José Miguel Barragán (CC) y Román Rodríguez (NC), p. 33.",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "a91ec49e1a9493bcd825ecddfc7456166d6442eeb989d7f6bf2fde43be503159",
+     "paginas": 33,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "No es un programa extenso: es el acuerdo de coalición con un «Manifiesto electoral» (bases programáticas, pp. 2-22 aprox.) y luego normas de funcionamiento, reparto de listas, gestión económica y funcionamiento parlamentario (pp. 22-33). En p. 3 dice que los ejes «que se abordarán en la propuesta de Programa Electoral que la presente alianza electoral ofrecerá» se describen en este manifiesto, y en pp. 29-30 habla del «Programa Electoral de la coalición CC/PNC-NC». No he encontrado ningún programa más largo publicado aparte de este.",
+      "Es un documento común firmado por los dos socios, así que se marca como propio de la coalición. Está alojado en la web de Coalición Canaria. En nuevacanarias.org no lo he encontrado: la web actual no tiene contenidos de 2019.",
+      "CC publica el mismo texto, maquetado a doble página (17 pp., mismo número de palabras, 11784), en su sección de programas con el nombre «01 Programa Electoral Elecciones Generales noviembre 2019.pdf» (https://coalicioncanaria.org/wp-content/uploads/cc-pdf/programas-electorales/01%20Programa%20Electoral%20Elecciones%20Generales%20noviembre%202019.pdf, sha256 d44140bf80e58499f2ff7d4b379326b5c75009988351168bb3abc36431b4a382). Que lo llame programa sirve de apoyo a que este es el programa de la coalición. Guardé solo la versión de una página por hoja: borré el duplicado que había descargado.",
+      "Diario de Avisos (8-10-2019) dice que Pedro Quevedo y María Fernández «presentan hoy el programa de la alianza electoral», pero no da el título del documento.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «Coalición Canaria Nueva Canarias programa electoral común generales 10 noviembre 2019»",
+    "WebSearch: «\"Nueva Canarias\" \"Coalición Canaria\" presentan programa electoral 10N Quevedo \"María Fernández\" medidas»",
+    "WebSearch: «CC-NC programa electoral 10-N 2019 presentación Ana Oramas Pedro Quevedo» (sin resultados útiles)",
+    "https://diariodeavisos.elespanol.com/2019/10/cc-y-nc-unen-fuerzas-frente-a-la-fractura-y-la-pelea/",
+    "https://diariodeavisos.elespanol.com/2019/10/una-propuesta-canaria-y-social-i/ (tribuna de Román Rodríguez, 27-10-2019)",
+    "https://nuevacanarias.org/?s=programa+electoral+generales (sin contenidos de 2019)",
+    "CDX web.archive.org de coalicioncanaria.org y nuevacanarias.org (PDF, 2019-2020): no se pudo completar, Wayback rechazaba conexiones de forma intermitente"
+   ],
+   "nota_candidatura": "Junta «COALICIÓN CANARIA-NUEVA CANARIAS (CCa-PNC-NC)» (y su variante sin tilde de Santa Cruz de Tenerife, que la regla ya junta) con «NUEVA CANARIAS-COALICIÓN CANARIA (NC-CCa-PNC)» de Las Palmas, por excepción (orden inverso; ver misma_candidatura.excepciones). 1 diputado por Las Palmas y 1 por Santa Cruz de Tenerife."
+  },
+  {
+   "id": "na-plus",
+   "nombre": "NAVARRA SUMA",
+   "siglas": "NA+",
+   "denominaciones": [
+    {
+     "nombre": "NAVARRA SUMA",
+     "siglas": "NA+",
+     "circunscripciones": [
+      "Navarra (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 2,
+      "senado": 3
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 2,
+    "senado": 3,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "fuente": "https://web.archive.org/web/20191101171905/https://www.navarrasuma.es/elecciones10n/ (1-11-2019). Buscado también, el 24-12-2026, en todas las direcciones de navarrasuma.es que guarda la Wayback Machine, en upn.org y en la prensa navarra.",
+    "nota": "No hemos encontrado su programa de estas elecciones. En su web de campaña solo había noticias y la lista de candidatos, y los programas que guarda son los de las autonómicas y municipales de mayo de 2019. Ninguna fuente dice que usara el del PP, el de Ciudadanos o el de UPN. Si lo tienes, puedes aportarlo con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales."
+   },
+   "busquedas": [
+    "WebSearch: «Navarra Suma programa electoral elecciones generales 10 noviembre 2019»",
+    "WebSearch: «\"Navarra Suma\" \"programa\" generales 10-N Adanero Sayas presenta propuestas Congreso noviembre 2019»",
+    "WebSearch (extended): «Navarra Suma elecciones generales 10N \"programa electoral\" Navarra Suma Diario de Navarra octubre 2019»",
+    "https://navarrasuma.es/ y https://www.navarrasuma.es/ (no responden hoy)",
+    "https://www.upn.org/wp-json/wp/v2/media?search=programa y posts de oct-nov 2019",
+    "https://web.archive.org/cdx/search/cdx?url=navarrasuma.es/*&from=201903&to=201912",
+    "https://web.archive.org/web/20191101171905id_/https://www.navarrasuma.es/elecciones10n/",
+    "https://web.archive.org/web/20191101171852id_/https://www.navarrasuma.es/category/elecciones-10n/",
+    "CDX upn.org/* 2019 (14 capturas, ningún programa)",
+    "CDX navarrasuma.es/* PDF 201909-201912 (Wayback caído); API de WordPress navarrasuma.es (sin respuesta); upn.org posts 01-10 a 11-11-2019 con y sin «programa» (0 resultados)"
+   ]
+  },
+  {
+   "id": "bng",
+   "nombre": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "BNG",
+   "denominaciones": [
+    {
+     "nombre": "BLOQUE NACIONALISTA GALEGO",
+     "siglas": "BNG",
+     "circunscripciones": [
+      "A Coruña (Congreso, Senado)",
+      "Lugo (Congreso, Senado)",
+      "Ourense (Congreso, Senado)",
+      "Pontevedra (Congreso, Senado)"
+     ],
+     "listas": 8,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/bng/19_bng_xerais_programa.pdf",
+     "titulo": "Programa electoral do BNG. Xerais Novembro 2019 «Con Voz Propia»",
+     "url_origen": "https://www.bng.gal/estaticas/programas-eleitorais.html",
+     "url_descarga": "https://bnggaliza.opennemas.com/media/bnggaliza/files/2019/10/11/19_bng_xerais_programa.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Portada (p. 1) y cabecera de cada página: «Programa electoral do BNG. Xerais Novembro 2019»; p. 3: «Seis meses após decorreren unhas eleccións xerais, estamos de novo frente a un proceso electoral»; p. 4: «Nas pasadas eleccións de abril, o BNG multiplicou por dous o número de votos». En la página de programas de bng.gal figura en «2019 · Xerais (novembro): Programa».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "e7165e7263dc72d01a828df01fb9722c86e688b02d5756e6e5c07f210412f35b",
+     "paginas": 53,
+     "idioma": "gl",
+     "capa_texto": "si",
+     "avisos": [
+      "El enlace oficial de la página de programas de bng.gal apunta al dominio bnggaliza.opennemas.com, que es el gestor de contenidos del BNG.",
+      "La misma página enlaza también dos resúmenes del 10N, que no se han guardado porque se prefiere el programa completo: «Decálogo pola defensa de Galiza no Congreso» (19_bng_xerais_decalogo_congreso.pdf, 3 pp.) y «30 ideas claras» (19_bng_xerais_30_ideas_claras.pdf, 17 pp.), los dos en https://bnggaliza.opennemas.com/media/bnggaliza/files/2019/10/11/.",
+      "No confundir con el programa de las generales de abril de 2019 (https://www.bng.gal/media/bnggaliza/files/2019/05/16/bng_xerais_programa_electoral.pdf).",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «BNG programa eleccións xerais 10 novembro 2019 pdf»",
+    "https://www.bng.gal/estaticas/programas-eleitorais.html"
+   ]
+  },
+  {
+   "id": "prc",
+   "nombre": "PARTIDO REGIONALISTA DE CANTABRIA",
+   "siglas": "PRC",
+   "denominaciones": [
+    {
+     "nombre": "PARTIDO REGIONALISTA DE CANTABRIA",
+     "siglas": "PRC",
+     "circunscripciones": [
+      "Cantabria (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 0
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 0,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/prc/Encarte_BAJ.pdf",
+     "titulo": "Cantabria gana",
+     "url_origen": "https://docs.prc.es/web_prc/docs/Encarte_BAJ.pdf",
+     "url_descarga": "https://docs.prc.es/web_prc/docs/Encarte_BAJ.pdf",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Nota del PRC del 6-11-2019 (https://prc.es/noticia/revilla-asegura-que-al-prc-le-deberian-votar-todos-los-cantabros-porque-votar-al-resto-es-voto-tirado/): «el PRC presenta el mismo programa reivindicativo». Un artículo académico lo cita como programa del 28A y del 10N (https://polipapers.upv.es/index.php/cs/article/view/15416). El texto pide el voto para el 28 de abril.",
+     "fecha_descarga": "2026-12-24",
+     "sha256": "39d33cd828d6443e6b6c18e3ea57fd1f461952efabee8c508a96740fd2fb3146",
+     "paginas": 24,
+     "idioma": "es",
+     "capa_texto": "si",
+     "avisos": [
+      "Es el folleto de las generales de abril de 2019. Las pp. 22 y 23 son las listas de candidatos."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «PRC programa electoral elecciones generales noviembre 2019 Cantabria Mazón»",
+    "WebSearch: «PRC presenta programa elecciones generales 10 noviembre 2019 Mazón \"programa electoral\" regionalistas»",
+    "WebSearch (extended): «Partido Regionalista de Cantabria 10N 2019 programa electoral generales documento compromisos Cantabria Congreso Mazón presenta»",
+    "https://prc.es/ (web nueva, sin archivo de programas)",
+    "https://docs.prc.es/web_prc/docs/ (notas de prensa de oct-nov 2019 revisadas en su texto)",
+    "https://web.archive.org/cdx/search/cdx?url=prc.es/*&filter=mimetype:application/pdf&from=201909&to=201912 (revisados algunos PDF con nombre en hash: son notas de prensa antiguas)",
+    "https://web.archive.org/web/20191108132630id_/http://prc.es:80/",
+    "https://infocantabria.es/el-prc-presento-su-programa-para-las-elecciones-generales/ (no accesible; según el buscador es del 28A)"
+   ]
+  },
+  {
+   "id": "teruel-existe",
+   "nombre": "AGRUPACIÓN DE ELECTORES «TERUEL EXISTE»",
+   "siglas": "¡TERUEL EXISTE!",
+   "denominaciones": [
+    {
+     "nombre": "AGRUPACIÓN DE ELECTORES «TERUEL EXISTE»",
+     "siglas": "¡TERUEL EXISTE!",
+     "circunscripciones": [
+      "Teruel (Congreso, Senado)"
+     ],
+     "listas": 2,
+     "escanos": {
+      "congreso": 1,
+      "senado": 2
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": 1,
+    "senado": 2,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [
+    {
+     "archivo": "fuentes/programas/teruel-existe/programa-electoral-teruel-existe.html",
+     "titulo": "Programa electoral Teruel Existe",
+     "url_origen": "https://teruelexiste.info/programa-electoral-teruel-existe/",
+     "url_descarga": "https://teruelexiste.info/programa-electoral-teruel-existe/",
+     "origen": "oficial",
+     "relacion": "propio",
+     "fuente_relacion": null,
+     "prueba_eleccion": "Página web publicada el 2019-11-02 (datePublished 2019-11-02T03:34:06+00:00, modificada el 2019-11-06): «Aquí os presentamos el Programa Electoral de la Agrupación de Electores Teruel Existe [...] siendo la voz de los turolenses en el Congreso»; «Teruel Existe nos comprometemos a trabajar en el Congreso y el Senado para exigir»; tuit incrustado del 31 de octubre de 2019: «Presentación del Programa electoral de #TeruelExiste [...] #10N».",
+     "fecha_descarga": "2026-12-21",
+     "sha256": "2cbc88ab18d8bff38482140672cfb82c0205cea369ad115f5eeb9a8216fdbd85",
+     "paginas": null,
+     "idioma": "es",
+     "capa_texto": "html",
+     "avisos": [
+      "Es una página web, no un PDF: se ha guardado el HTML entero, con el menú y la plantilla de la web actual. El texto del programa son unas 1130 palabras en cinco ejes: Pacto de Estado contra la despoblación, accesibilidad, medio rural, telecomunicaciones y transición justa.",
+      "La página trae una imagen del programa (https://teruelexiste.info/wp-content/uploads/2019/11/Programa-Electoral-Teruel-Existe.jpg, 211735 bytes; versión reducida 724x1024) que no se ha descargado.",
+      "En la biblioteca de medios de teruelexiste.info no hay ningún PDF de programa de 2019. Los PDF de programas que hay allí son del 23J de 2023, del 28M, del 8F de 2026 y del 29N de 2026: no valen para esta elección.",
+      "Comprobado el 22-12-2026: abierto el fichero; sha256, páginas y capa de texto coinciden; citas de fecha comprobadas en el texto."
+     ]
+    }
+   ],
+   "sin_programa": null,
+   "busquedas": [
+    "WebSearch: «Teruel Existe programa electoral elecciones generales 10N 2019 pdf»",
+    "https://teruelexiste.info/wp-json/wp/v2/media?search=programa",
+    "https://teruelexiste.info/wp-json/wp/v2/media?after=2019-09-01&before=2020-01-01",
+    "https://teruelexiste.info/wp-json/wp/v2/posts?after=2019-10-01&before=2019-11-12"
+   ]
+  },
+  {
+   "id": "asg",
+   "nombre": "AGRUPACION SOCIALISTA GOMERA",
+   "siglas": "ASG",
+   "denominaciones": [
+    {
+     "nombre": "AGRUPACION SOCIALISTA GOMERA",
+     "siglas": "ASG",
+     "circunscripciones": [
+      "La Gomera (Senado)"
+     ],
+     "listas": 1,
+     "escanos": {
+      "congreso": null,
+      "senado": 1
+     }
+    }
+   ],
+   "escanos": {
+    "congreso": null,
+    "senado": 1,
+    "parlamento_europeo": null
+   },
+   "socios": [],
+   "programas": [],
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "fuente": "https://www.agrupacionsocialistagomera.es/asg-arranca-su-campana-con-un-programa-electoral-centrado-en-la-gomera-y-sus-necesidades/ (1-11-2019). Buscado también, el 24-12-2026, en las demás noticias de campaña de su web y en la Wayback Machine.",
+    "nota": "No hemos encontrado su programa de estas elecciones. ASG anunció el 1-11-2019 que arrancaba la campaña «con un programa electoral centrado en La Gomera y sus necesidades», pero no enlazó ningún documento. Si lo tienes, puedes aportarlo con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales."
+   },
+   "busquedas": [
+    "WebSearch: «Agrupación Socialista Gomera Senado 10 noviembre 2019 programa propuestas Fabián Chinea»",
+    "https://www.agrupacionsocialistagomera.es/wp-json/wp/v2/posts?after=2019-10-01&before=2019-11-12 (texto de todos los posts revisado buscando «programa electoral», «documento», PDF)",
+    "https://www.agrupacionsocialistagomera.es/wp-json/wp/v2/media?search=programa",
+    "https://web.archive.org/cdx/search/cdx?url=agrupacionsocialistagomera.es/*&filter=mimetype:application/pdf&from=2019&to=2020"
+   ],
+   "nota_candidatura": "Solo se proclamó al Senado por La Gomera (BOE-A-2019-14801, p. 113683): congreso null."
+  }
+ ],
+ "avisos": [
+  "Candidaturas con escaño: 29 (28 en el Congreso, 350 diputados; ASG solo en el Senado). Senado: 208 electos. No falta ninguna candidatura. Cuenta según la regla de siglas (misma_candidatura).",
+  "Con programa: 27 de 29, con 20 programas distintos y el económico de Vox. Sin programa, dos: Navarra Suma y ASG.",
+  "Relación «declarado»: Unidas Podemos y sus cinco listas territoriales (Andalucía, Comunitat Valenciana, Baleares, Asturias y Navarra), con el programa de Podemos «Las razones siguen intactas», y Més Compromís, con el de Compromís para el 28 de abril. Relación «estatal»: PSdeG-PSOE y PSE-EE, con el del PSOE.",
+  "Documentos que no son un programa completo: PSC (resumen «35 compromisos socials», 8 p.; no hay programa completo propio y ninguna fuente le atribuye el del PSOE), CUP-PR («proposta d'intervenció», 10 p., la CUP dice que no presenta programa exhaustivo), CC-NC (acuerdo de coalición con manifiesto electoral), Más País-Equo (versión «resumen» que la web oficial enlazaba como documento completo), Vox (las «100 medidas» de 2018, que Vox enlazaba como programa en la campaña, más un programa económico del 10N), EH Bildu (dos documentos de compromisos, 9 p.), PRC (folleto de 24 p.), PP-Foro (programa para Asturias, 5 p.), Teruel Existe (página web de unas 1130 palabras).",
+  "Documentos hechos para el 28 de abril de 2019 y mantenidos en noviembre: los de Més Compromís, PP-Foro y PRC. El PDF de Compromís también trae las autonómicas valencianas: solo valen las secciones de Generals.",
+  "Sin capa de texto: PP-Foro (escaneado) y EH Bildu (imágenes), transcritos a mano. El PDF de Podemos guarda oculto el texto del 28 de abril bajo el visible del 10 de noviembre.",
+  "Comprobación (22 y 24-12-2026): los ficheros se han abierto; los sha256, las páginas y la capa de texto coinciden con lo apuntado, y las citas de fecha están en el texto."
+ ]
+}

@@ -1,0 +1,11 @@
+# junts-0822: «procés d’elecció dels vocals que hi han de formar part i del seu President»: sin coma se lee «formar parte de él y de su Presidente»; el Presidente depende de «elección» → «formar parte de él, y de su Presidente»
+@@@ junts-0822
+@t
+- Primero, reformar el sistema de elección de los miembros del Consejo General del Poder Judicial para garantizar la independencia de la máxima institución judicial, que hoy no tiene. Hay que dotar de más transparencia, igualdad, mérito y capacidad el proceso de elección de los vocales que tienen que formar parte de él, y de su Presidente. Resulta vergonzosa la notoriedad con la que Ignacio Cosidó, exportavoz del partido popular en el Senado, explicitó, a través de whatsapps, las capacidades del poder político del Estado para controlar e incidir sobre el máximo órgano judicial español, situación que recuerda el proceso que siguió otra alta instancia estatal, también “independiente”, el Tribunal Constitucional, cuando abordó la elaboración de la Sentencia del Estatuto.
+
+# compromis-0014: «Garantirem… uns serveis bàsics… que arriben a totes les persones»: «arriben» es subjuntivo (promesa sobre unos servicios indeterminados, como «que atenguen» en el mismo párrafo) → «que lleguen», no «que llegan»
+@@@ compromis-0014
+@t
+Garantizaremos la base de una vida digna, de unos servicios básicos, públicos y de calidad que lleguen a todas las personas: la salud, entendida no solo como el cuidado de la enfermedad; la educación especializada y vinculada a las capacidades personales y no a la economía; la vivienda no puede ser un bien especulativo sino un derecho que se tiene que atender. Nos proponemos que el empleo sea tratado como una necesidad para vivir y que en ausencia de este nadie se quede fuera del sistema porque continuamos apostando por unos servicios sociales universales, que atiendan las necesidades específicas de cada persona a lo largo del ciclo vital, las diversidades funcionales o las prestaciones por dependencia.
+
+Una administración pública que continúe poniendo en el centro a las personas.

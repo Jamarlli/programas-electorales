@@ -1,0 +1,18 @@
+# ecp-0198: «Pacto Nacional por la Inmigración» → «para la Inmigración», como en la misma frase de generales-2023-07 (ecp-0142, es-011), ya revisada
+@@@ ecp-0198
+@t
+- Introducir una dimensión laboral en un Pacto Nacional para la Inmigración, como instrumento útil para la integración de las personas inmigrantes. Reconocer, a nivel estatal, las competencias profesionales de la población recién llegada, atendiendo a su trayectoria laboral en origen.
+# ecp-0275: «1,5o» → «1,5º»: en el PDF (p. 37) es un superíndice, «1’5º», que se perdió al extraer el texto; «los 20» se deja, porque el PDF imprime «20»
+@@@ ecp-0275
+@t
+Las evidencias científicas demuestran que son responsables de ello tanto las actividades de combustión de diferentes sectores (energía, transporte, industria, construcción...) como otras actividades productivas, la producción agraria y ganadera o incluso los incendios forestales. Todo ello es consecuencia de la quema masiva de hidrocarburos, que lanza a la atmósfera gases de efecto invernadero en aumento constante hasta que la llegada a los picos de producción —el llamado pico petrolero (peak oil)—, donde ya nos encontramos, y los inmediatos picos del gas y el carbón ha empezado a alterar este patrón, en lugar de apostar por la eficiencia y la reducción del consumo de energía.
+
+La descarbonización de la economía se ha convertido en una emergencia social. Según los últimos informes del IPCC, el grupo intergubernamental de personas expertas en cambio climático de Naciones Unidas, es imprescindible tomar medidas drásticas la próxima década para evitar que el incremento de la temperatura supere 1,5º en relación con el periodo preindustrial, un incremento que podría tener efectos catastróficos.
+
+Los Acuerdos climáticos de París establecen el objetivo de mantener el incremento medio de la temperatura del planeta muy por debajo de los 20 en relación con los niveles preindustriales y hacer todo lo posible para limitar el crecimiento de la temperatura a 1,5º
+# ecp-0374: «a casa nostra» es un modismo: «en nuestra tierra» se lee como el suelo en un punto sobre el regadío; «en nuestro país», como en ecp-0491 (es-003) y en generales-2023-07
+@@@ ecp-0374
+@t
+- Impulsar un modelo agrario sostenible, arraigado y libre de grandes infraestructuras, como el canal Segarra-Garrigues. Actualmente el regadío es el principal consumidor de agua en nuestro país, del orden del 84,3 % (INE 2015). Así pues, nos hace mucho más vulnerables a los periodos de sequía y además pone en serio riesgo el mantenimiento de los caudales ambientales y el agua en general para cualquier uso. En esta línea proponemos:
+ - Una moratoria en la creación de nuevos regadíos
+ - El establecimiento de restricciones previas a las campañas de riego, de manera que el volumen de agua almacenada en los embalses para el inicio del siguiente año hidrológico no se sitúe por debajo del 40 %

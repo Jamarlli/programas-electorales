@@ -120,6 +120,155 @@
      }
     ],
     "nota": "Los ids de «programa» son los de generales-2023-07/proceso/partidos.json y de extractos.json; los de «candidaturas», los de programas-buscados.json. 26 candidaturas con escaño: 24 con programa (15 programas distintos) y 2 sin programa. La de EH Bildu y ERC al Senado, sin programa común, lleva los de sus dos socios como tales (criterio de este repositorio, 24-12-2026)."
+   },
+   "generales-2019-11": {
+    "fuente": "generales-2019-11/manual.json (escaños: BOE-A-2019-17344)",
+    "programas": [
+     {
+      "programa": "psoe",
+      "candidaturas": [
+       "psoe",
+       "psdeg-psoe",
+       "pse-ee"
+      ]
+     },
+     {
+      "programa": "psc",
+      "candidaturas": [
+       "psc"
+      ]
+     },
+     {
+      "programa": "pp",
+      "candidaturas": [
+       "pp"
+      ]
+     },
+     {
+      "programa": "vox",
+      "candidaturas": [
+       "vox"
+      ]
+     },
+     {
+      "programa": "vox-economia",
+      "candidaturas": [
+       "vox"
+      ]
+     },
+     {
+      "programa": "up",
+      "candidaturas": [
+       "up",
+       "unidas-podemos-andalucia",
+       "unidas-podemos-navarra",
+       "unidas-podemos-xunies",
+       "unides-podem-ib",
+       "unides-podem-pv"
+      ]
+     },
+     {
+      "programa": "ecp",
+      "candidaturas": [
+       "ecp"
+      ]
+     },
+     {
+      "programa": "encomun",
+      "candidaturas": [
+       "encomun"
+      ]
+     },
+     {
+      "programa": "erc",
+      "candidaturas": [
+       "erc"
+      ]
+     },
+     {
+      "programa": "cs",
+      "candidaturas": [
+       "cs"
+      ]
+     },
+     {
+      "programa": "junts",
+      "candidaturas": [
+       "junts"
+      ]
+     },
+     {
+      "programa": "pnv",
+      "candidaturas": [
+       "pnv"
+      ]
+     },
+     {
+      "programa": "maspais",
+      "candidaturas": [
+       "maspais"
+      ]
+     },
+     {
+      "programa": "compromis",
+      "candidaturas": [
+       "compromis"
+      ]
+     },
+     {
+      "programa": "cup",
+      "candidaturas": [
+       "cup"
+      ]
+     },
+     {
+      "programa": "cc",
+      "candidaturas": [
+       "cc"
+      ]
+     },
+     {
+      "programa": "bng",
+      "candidaturas": [
+       "bng"
+      ]
+     },
+     {
+      "programa": "teruel",
+      "candidaturas": [
+       "teruel"
+      ]
+     },
+     {
+      "programa": "pp-foro",
+      "candidaturas": [
+       "pp-foro"
+      ]
+     },
+     {
+      "programa": "eh-bildu",
+      "candidaturas": [
+       "eh-bildu"
+      ]
+     },
+     {
+      "programa": "prc",
+      "candidaturas": [
+       "prc"
+      ]
+     }
+    ],
+    "sin_programa": [
+     {
+      "candidatura": "asg",
+      "estado": "no-encontrado"
+     },
+     {
+      "candidatura": "na-plus",
+      "estado": "no-encontrado"
+     }
+    ],
+    "nota": "Los ids de «programa» son los de generales-2019-11/proceso/partidos.json y de extractos.json; los de «candidaturas», los de manual.json. 29 candidaturas con escaño: 27 con programa (21 documentos distintos; vox-economia es un anexo del de Vox) y 2 sin programa."
    }
   },
   "decision": "22-12-2026: de momento, solo las candidaturas con escaño."

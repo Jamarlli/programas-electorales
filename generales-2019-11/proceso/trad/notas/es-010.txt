@@ -1,0 +1,37 @@
+encomun (general): «concellos/Concello de…» → «ayuntamientos/Ayuntamiento de…», con la mayúscula o minúscula del original (0767 mezcla las dos); «nomeadamente» → «en especial» (0844); porcentajes con espacio («21 %»); «A Coruña» en su forma oficial; «Catalunya» → «Cataluña» (0838, glosario).
+encomun (general): plurales de siglas copiados como en el original: «CIEs» (0749, 0752), «ETVEs», «SICAVs», «SOCIMIS» (0871).
+encomun-0667: «as decisións co impacto socioeconómico» → «con impacto» (errata); «de nenos e nenas e novas» → «de niños y niñas y jóvenes».
+encomun-0681, 0682, 0738: «librasen», «cumprisen», «adquirísen» → «hayan librado», «hayan cumplido», «hubiesen adquirido» (valor de tiempo compuesto en gallego).
+encomun-0691, 0794: letra separada por la negrita («I** mposibilidade», «C** reación») → palabra unida, fuera de la negrita. En 0691 se mantiene el punto y coma final.
+encomun-0698, 0710: «anti-monopolio», «anti-corrupción» → sin guion.
+encomun-0707: «dispón contra o seu pobo… a persoas crave» → «dispone contra su pueblo… a personas clave» («crave» por «clave»); igual en 0837, «peza crave» → «pieza clave».
+encomun-0711: «Forzas e Corpos… destinadas» → «destinados» (concordancia).
+encomun-0713: «custos… que reportan das súas accións» → «que resultan de sus acciones».
+encomun-0715, 0717: «suborno impropio» → «soborno impropio», literal (el término jurídico es «cohecho impropio»; el original usa «cohecho» y «suborno» como dos delitos).
+encomun-0728: «serán a excepción e só poderá fundamentarse» → «podrán fundamentarse» (concordancia).
+encomun-0730: «no ao artigo 20.3» → «en el artículo 20.3»; «Dotarase un Estatuto… e dun Consello» → «Se dotará de un Estatuto… y de un Consejo» (erratas). «recoñecemento… realizado pola Comisión Europea» se deja literal, aunque no queda claro a qué se refiere «realizado».
+encomun-0732: «informacións e informadores/as… suxeitas» → «sujetos» (concordancia).
+encomun-0741: «a un contrario en vigor» → «a un contrato en vigor» (errata clara; el programa de Unidas Podemos dice «contrato»).
+encomun-0745: «salvagárdaa da vida» → «la salvaguarda de la vida» (errata).
+encomun-0750: «A “Lei 14”» copiado tal cual.
+encomun-0752: «peche de vítimas en CIEs» → «encierro»; en 0749, «Peche dos Centros» → «Cierre». «eximiralles» → «las eximirá» (las víctimas).
+encomun-0760: «quede fose do sistema» → «quede fuera del sistema» (errata).
+encomun-0764: «perpetúa o rumbo económico» → «rumbo económico», literal; parece querer decir «sesgo económico», como en el texto paralelo de Unidas Podemos. No se corrige.
+encomun-0770: «Consellos de Guerra franquista» → «franquistas» (concordancia, dentro de la negrita).
+encomun-0771: «As medidas para estipular mediante esta Lei» → «Las medidas a estipular».
+encomun-0790: «cruzespada» → «cruz-espada».
+encomun-0793: «da políticas educativas» → «de las políticas educativas» (errata).
+encomun-0794, 0796: «testemuñas» → «testimonios»: en gallego es «testigos», pero «entrevistas e testemuñas das persoas» y «recollida de testemuñas de vítimas» solo tienen sentido como «testimonios».
+encomun-0797: «crise familiar, nas que» y «en situación de protección, nas que» → «crisis familiares» y «situaciones de protección» (concordancia).
+encomun-0817: «que aposten funcións libres de animais» → «que apuesten por funciones» (falta la preposición).
+encomun-0824: «Política Agraria Común» literal (también se dice «Política Agrícola Común»).
+encomun-0826: título de la propuesta entre comillas traducido («Educación en la empatía hacia los animales…»): el original lo da en gallego.
+encomun-0828, 0832: «Por riba» → «Encima» (= además). En 0828, «inzada de eivas» → «plagada de taras»; «longa noite de pedra» → «larga noche de piedra» (alusión al libro de Celso Emilio Ferreiro).
+encomun-0830: «dispoñería unha representación» → «dispondría una representación», literal; «das administración autonómicas» → «de las administraciones autonómicas» (errata). La frase «La participación de Galicia… del Estado.» se deja sin verbo, como el original.
+encomun-0842: «Santiago-San Domingo (Dozón)» → «Santiago-Santo Domingo (Dozón)» (Alto de Santo Domingo en castellano).
+encomun-0848: «por riba da medida española» → «de la media española» (errata).
+encomun-0854: «Axencia Tributaria Galega» → «Agencia Tributaria Gallega», literal (el nombre oficial es «Agencia Tributaria de Galicia»).
+encomun-0860: «ao peixe e máis alimentos básicos» → «al pescado y más alimentos básicos», literal (podría ser también «y demás alimentos básicos»); «do 10% a todas as subministracións» → «del 10 % a todos los suministros».
+encomun-0861: «solicitará estes impostos dos bancos» → «de los bancos», literal (= a los bancos).
+encomun-0863: «baixarllo ás pemes» → «bajárselo a las pymes» (errata por «baixarllelo»).
+encomun-0872: «a quen a pague e gózaa» → «a quien la pague y la disfrute» (concordancia).

@@ -1,0 +1,22 @@
+# erc-0755: «que se situen» es indicativo (el subjuntivo sería «se situïn»): «que se sitúen» → «que se sitúan»
+@@@ erc-0755
+@t
+Poner la cultura en el centro de las políticas públicas quiere decir fortalecer nuestro tejido cultural profesional, asociativo y empresarial. Supone también asegurar la presencia de la cultura en todo el territorio y posibilitar la expresión del talento creativo mediante una buena red de equipamientos y servicios culturales. Todo ello, teniendo en cuenta también que sin actividades artísticas y culturales que se sitúan al margen de las industrias y del mercado, a menudo de carácter popular, ningún sistema cultural es completo.
+
+También, sin embargo, poner la cultura en el centro de la sociedad quiere decir repensar la manera en que la cultura puede incidir en el modelo social. Por eso será imprescindible poner en valor el papel de la mujer en las políticas e instituciones culturales. El cambio en el imaginario colectivo derivado de la perspectiva de la mujer puede y debería ser el fulcro en el que se apoye la palanca de la cultura como elemento de transformación social.
+# junts-0037: concordancia: «el» remite a «finançament» (masculino en catalán); en castellano es «la financiación»: «el de la prestación básica» → «la de la prestación básica»
+@@@ junts-0037
+@t
+Desde 2010 se ha reducido la financiación por parte del Gobierno Español a los programas de políticas sociales. En 2017 la reducción se situó en un 81,7 %.
+
+Ejemplos de reducciones de 2010 a 2017 han sido la de la prestación básica de servicios sociales (-58,7 %), la intervención social integral del pueblo gitano (-61,5 %), el plan nacional de drogas (-74,5 %), la gestión de pensiones no contributivas (-99 %), el maltrato infantil (-100 %), el plan de acción para personas con discapacidades (-100 %), el fondo de acogida de integración de inmigrantes (-100 %) y menores inmigrantes no acompañados (-100 %).
+
+**La Ley de dependencia.** Especialmente grave ha sido la financiación, insuficiente, de la Ley de dependencia. Una ley que obliga a aportar por parte del Estado una financiación suficiente y a partes iguales a la aportación de las CCAA. Desde 2013 la Generalitat ha aportado más del 75 % de la financiación pública. Se estima que hasta 2017 hay una insuficiencia acumulada de aportación que le correspondía al Estado de 2.871 M€, es decir, 367 € anuales desde 2012.
+# junts-0044: «rodalies i regionals», en minúscula, es el nombre común: «Red de Rodalies y regionales» → «Red de cercanías y regionales», como en es-003; se quedan «servicio de Rodalies» y «Plan de Rodalies de Catalunya», nombres propios
+@@@ junts-0044
+@t
+Año tras año se incumplen las inversiones del Estado en Cataluña en materia de infraestructuras, las promesas de los gobiernos españoles tanto del PP como del PSOE no tienen ninguna credibilidad. Inversiones en infraestructuras clave para Cataluña como el servicio de Rodalies, los accesos ferroviarios al Puerto de Barcelona y al Aeropuerto de El Prat, el corredor Mediterráneo o la conexión entre la A-2 y la AP-7 en Castellbisbal hace años que aparecen en los presupuestos pero la realidad es que no se llegan a ejecutar nunca.
+
+**Corredor del Mediterráneo.** El retraso en la ejecución, sin calendarios claros, y la incertidumbre sobre el proyecto comprometen inversiones de escala europea. El Gobierno español insiste en una red radial de infraestructuras y prefiere dar prioridad a la construcción de kilómetros de AVE a pesar de ser el segundo país del mundo -después de China- con más kilómetros de vía de alta velocidad.
+
+**Red de cercanías y regionales.** El Plan de Rodalies de Catalunya (2008-2015) tenía que suponer una inversión de más de 4.000 M€, que incumplió el Gobierno socialista y que ha incumplido el Gobierno Rajoy. 11 años después, solo se ha ejecutado el 14 %.

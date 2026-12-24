@@ -1,0 +1,54 @@
+general: muchos extractos repiten casi palabra por palabra el programa de ERC de 2023; se han seguido las traducciones ya revisadas de generales-2023-07 (es-001 a es-006) cuando el original coincide.
+general: «País Valencià» → «País Valenciano»; se dejan en catalán «Generalitat de Catalunya», «Mossos d'Esquadra», «procés» (0136), «Corts Valencianes» (0293) y «Molt Honorable President» (0150); «Conselleria d'Interior» → «Consejería de Interior» (0190).
+general: «haver de» → «tener que»; «cal» → «hay que»; «jovent» → «la juventud»; «infants» → «niños»; «apoderament» → «empoderamiento»; «esdevenir» → «convertirse en»; «tothom» → «todo el mundo»; «estat/Estat» y «república/República» con la caja del original.
+general: LGBTI y LGTBI siguen la grafía de cada pasaje; sin punto final donde el original no lo lleva (0182, 0256) y «;» final mantenido en 0215.
+general: quitados los espacios sobrantes tras las cursivas (0130, 0132, 0222, 0223, 0224).
+erc-0132: «defensar-les i garantir-les» → «defenderlas y garantizarlas», femenino del original (concuerda solo con «libertades»); «Iak-42» → «Yak-42».
+erc-0134: «Centre Delàs d'Estudis d'Estudis per la Pau» → quitada la palabra repetida; «operació Plom Fos» → «operación Plomo Fundido»; «les reexporta», «no posen en risc»: concordancia irregular mantenida.
+erc-0136: «fa que tot plegat» → «hacen» (sujeto compuesto); «no han estat els responsables polítics…, sinó també» (parece faltar «només») se deja literal, sin añadir «solo»; «plans» → «planos».
+erc-0142: «Elaborar d'una llei» → «Elaborar una ley» (errata).
+erc-0143: «impartir justícia als crims» → «impartir justicia por los crímenes».
+erc-0146: «Tanmateix» → «No obstante», literal, aunque por el contexto parece querer decir «asimismo».
+erc-0158: la negrita del original empieza en la segunda letra («I **mpulsar»); recompuesta como «**Impulsar».
+erc-0167: los dos «quan» seguidos se mantienen («cuando… cuando»).
+erc-0175: añadido el espacio que falta en «nivells:1.».
+erc-0189: «Llei 4/2015 del Sistema de Seguretat Pública de Catalunya» se copia, aunque esa ley es la 4/2003; «s'emmiralli en» → «se mire en».
+erc-0190: «tot i respectant» → «aun respetando», literal (podría ser «respetando»).
+erc-0191: «els nou fenòmens» → «los nuevos fenómenos», leído como errata de «nous»; la otra lectura sería «los nueve».
+erc-0194: «cooperació amb la policial internacional i transfronterera» → «cooperación policial internacional y transfronteriza» (sobra «amb la»); podría ser también «con la policía internacional».
+erc-0195: «per la pèrdua… i pel registre» → «para la pérdida… y para el registro», en serie con «para poder fijar», como en 2023.
+erc-0210: «Institut Europeu de la Mediterrània» → «Instituto Europeo del Mediterráneo» (nombre oficial en castellano); la primera frase, literal.
+erc-0221: «tot rellevant SASEMAR» → «relevando a SASEMAR», sujeto ambiguo mantenido.
+erc-0222: «heteropatrialcal» (errata) → «heteropatriarcal»; «Real Academia de la Lengua Espanyola» → «Real Academia de la Lengua Española», sin cambiarlo por el nombre oficial; «cap d'estat» → «jefe de Estado».
+erc-0223: «Hazte Oir» se copia sin tilde, como en el original.
+erc-0224: «governs que es volen progressistes» → «que quieren ser progresistas»; «genera a la mateixa estructura» → «generan» (concordancia con «medidas»); «o la justícia empara» literal.
+erc-0225: «així com d'altres traves» → «así como otras trabas», sintaxis suelta mantenida.
+erc-0226: «al 16 anys» → «a los 16 años» (errata).
+erc-0227: «que empès milers de joves» → «que ha empujado a» (falta el auxiliar).
+erc-0228: «gaudir… una vida digna» → «disfrutar… de una vida digna»; «fites» → «metas» las dos veces.
+erc-0229: «La dones» → «Las mujeres» (errata).
+erc-0230: cambio de tercera a primera persona («se manifiestan… nuestra aspiración») mantenido.
+erc-0231: «escometre qualsevol discriminació» → «combatir»; «acometer» en castellano se entendería como «emprender».
+erc-0233: «terra enganxós» → «suelo pegajoso»; «trencament» → «rotura».
+erc-0236: «escoles bressol» → «escuelas infantiles» (glosario).
+erc-0258: el inciso separa «retroceso» de «de los derechos»; orden del original mantenido.
+erc-0278: «assetjament escoltar» (errata) → «acoso escolar».
+erc-0283: «ha procurat… pels seus propis beneficis» → «ha mirado… por sus propios beneficios».
+erc-0287: «el capital que tinguin» → «que tenga», concordado con «la ciudadanía», como en la versión revisada de 2023.
+erc-0288: «_calaix_ comú» → «_cajón_ común», cursiva mantenida.
+erc-0289: «salaris galdosos» → «salarios penosos».
+erc-0290: «en situació del vulnerabilitat» → «en situación de vulnerabilidad» (errata).
+erc-0291: «des que s'aprova» → «desde que se aprueba», en presente como el original.
+erc-0292: «Tenint en compte que…» frase sin principal, mantenida.
+erc-0293: «governs espanyols ha recorregut» → «han recurrido» (concordancia).
+erc-0297: «ferho» → «hacerlo»; «dels sistemes, universal i equitatiu» → «universales y equitativos» (concordancia; el singular podría referirse a un solo sistema).
+erc-0298, 0319: «0,7 de l'IRPF» sin «%», como en el original.
+erc-0302: «Redistribució de la riquesa i de la lluita» → «y lucha», quitado el «de la» que sobra (como en 2023); la lectura literal sería «redistribución… de la lucha».
+erc-0308: «contínuum assistencial» → «continuo asistencial».
+erc-0321: «deute històric… corresponents… assumits… corresponien» → en singular, concordado con «deuda».
+erc-0322: «condonar el deute acumulat per a les persones» → «a las personas».
+erc-0325: «Conveni d 'Istanb ul» → «Convenio de Estambul» (espacios del PDF).
+erc-0330: «nivell de terra social» → «nivel de suelo social», como en 2023.
+erc-0331: «en cap cas ha d'anar… ni ha de desincentivar» → «debe», porque «no tiene que» en castellano puede leerse como falta de obligación; quitada la coma entre sujeto y verbo.
+erc-0334: «una ponderació… que permetin» → «que permitan», plural mantenido.
+erc-0338: «per evitar la pèrdua… i el retorn progressiu»: literal, aunque parece que el retorno es un objetivo y no algo que se quiera evitar.

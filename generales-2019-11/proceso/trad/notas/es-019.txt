@@ -1,0 +1,57 @@
+general: solo hay @t, sin citas. Donde el texto se repite se han seguido las traducciones de Junts y Compromís de generales-2023-07 y los lotes es-016, es-021 y es-022 de esta elección: «haver de» → «tener que»; «cal» → «hay que / hace falta»; «ocupació» → «empleo»; «atur» → «paro»; «desocupació» → «desempleo»; «recerca» → «investigación»; «donar suport» → «dar apoyo».
+general: «Estado/estado», «Gobierno/gobierno» y «Congreso/congreso» con la caja del original; porcentajes con espacio; «0'7%» y «1'5%» → «0,7 %» y «1,5 %»; «43,5M€» como en el original; sin punto final donde el original no lo lleva (junts-0827, que acaba en coma, y compromis-0156).
+general: la forma valenciana en -en sirve para indicativo y subjuntivo. En subjuntivo: compromis-0044 («se ajusten», «fomenten»), 0159 («aporten»), 0167 («trabajen»), 0195 («cobren»). En indicativo: 0032 («afectan»), 0079 («aportan»), 0086 («generan»), 0095 («comportan»), 0150 («afectan»).
+general: «València» (ciudad) → «Valencia», «Oriola» → «Orihuela», «Elx» → «Elche»; la comarca «Baix Vinalopó», en su forma original (0105); «Comunitat Valenciana» → «Comunidad Valenciana» (0031, 0184), como en es-020 y es-021.
+junts-0806: «Les situacions d'emergència…, reclamarem» no tiene enlace → añadido «Ante»; «que no trigui a reaccionar quinze dies i malament» → «que no tarde quince días en reaccionar, y mal,»; «xoca» → «chocan» (concordancia); «Consell d'Europa» → «Consejo de Europa», literal, como en junts-0160.
+junts-0807: «la protección con las personas perseguidas» y «su solidaridad», literal, como en junts-0162.
+junts-0810: «tràfic de persones» → «trata de personas» (glosario), igual que en junts-0167.
+junts-0811: «dels refugiats de l'estat» → «de los refugiados del estado», ambigüedad mantenida (quizá las políticas del estado).
+junts-0816: errata «La Generalitat he de poder» → «tiene que poder».
+junts-0819: «a Les Corts Generals» → «en las Cortes Generales» (mayúscula sobrante).
+junts-0820: errata «Entre les reformes que legislatives recents que cal derogar citar» → «Entre las reformas legislativas recientes que hay que derogar, citar»; «vot “pregat”» → «voto “rogado”», nombre real del sistema.
+junts-0822: «la notorietat amb què» → «la notoriedad con la que», literal; errata «incidir sobre del màxim» → «incidir sobre el máximo»; «partido popular» en minúscula, como el original.
+junts-0825: «Llei 18/2013» copiada, aunque la ley estatal de transparencia es la 19/2013.
+junts-0833: «conxorxa» → «confabulación»; la repetición de «en el ámbito de la contratación pública» es del original.
+junts-0839: «En cas de ser jutjades» → «juzgadas», femenino del original (las personas aforadas); «en representación de sus responsabilidades», literal.
+junts-0840: «protegir investigacions per supòsits de delictes» → literal, aunque parece querer decir proteger frente a investigaciones.
+junts-0842: «la Llei 52/2007 de la Memòria Històrica» → literal; «desfranquització» → «desfranquización».
+junts-0851: guion de cierre distinto del de apertura («–en igualdad de condiciones-») mantenido, y en compromis-0041.
+compromis-0001, 0013: «Compromís hem treballat», «Només COMPROMÍS continuarem» → «Compromís hemos trabajado», «Solo COMPROMÍS continuaremos», con el verbo en primera persona del plural como el original.
+compromis-0001, 0017: hablan de las elecciones del 28 de abril, como el original.
+compromis-0012: «Només tenim una paraula, un COMPROMÍS» → «un COMPROMISO», juego con el nombre del partido; «allà on siga» → «allí donde sea».
+compromis-0013: «Montoros o Monteros» copiado.
+compromis-0018: errata «ha presentant» → «ha presentado»; «Espai Compromís» se deja como nombre propio.
+compromis-0020: «dotant-lo… i referenciant-lo» en singular (referente dudoso), mantenido.
+compromis-0022: «la continuen cobrant» → «las continúen cobrando» (concordancia con «prestaciones y ayudas»).
+compromis-0030: «en un 60 %» literal, aunque parece querer decir «hasta el 60 %», como en compromis-0763.
+compromis-0032: errata «Posarem en marxa de l'Estratègia» → «Pondremos en marcha la Estrategia»; «tant qüestions econòmiques com mèdiques» → «tanto a cuestiones».
+compromis-0035, 0059: infinitivos sueltos («dotar», «Desarrollar») mantenidos.
+compromis-0041: «interaccionen entre elles» → «entre sí».
+compromis-0043: LOMQE → LOMCE (sigla oficial en castellano), como en compromis-0909.
+compromis-0044: errata «Drets de Humans» → «Derechos Humanos»; «Declaració Universal dels Drets dels Xiquets i Xiquetes» → «Declaración Universal de los Derechos de los Niños y Niñas», literal; no es el título oficial.
+compromis-0051: «prevalga» → «prevalezcan» (sujeto compuesto).
+compromis-0068: «el segon cicle de Formació Professional» → literal.
+compromis-0078: errata «per a posar-la marxa» → «para ponerla en marcha».
+compromis-0079: «malalties estranyes» → «enfermedades raras», el término médico.
+compromis-0084: «Millorem» → «Mejoramos», en presente como el original; quizá es errata de «Millorarem». Errata «els agent» → «los agentes».
+compromis-0088 y 0089: una misma frase partida en dos propuestas en el original; mantenida así, con «las representantes» en femenino.
+compromis-0090: «la dotació a una partida protegida» → literal.
+compromis-0091: «l'estratègia Europea 2020» → «la estrategia Europea 2020», orden y caja del original.
+compromis-0092: «dedicats a la R+D+i del caràcter militar» → «de carácter militar» (errata). El aviso del validador es por el detector de idioma: está en castellano.
+compromis-0095: «Centre Superior d'Investigacions Científiques (CSIC)» → «Centro Superior», como el original, aunque el nombre es «Consejo» (así en 0081).
+compromis-0107: «les subvencions i indirectes que es fan» → «las subvenciones e indirectas que se hacen», literal; el original parece incompleto.
+compromis-0108: «permetrà que… també ho serà» → «también lo sea» (concordancia de modo).
+compromis-0109: errata «amb un dotació» → «con una dotación».
+compromis-0119: la tercera frase no tiene verbo en el original; mantenida.
+compromis-0122: «real decreto 16/2012» y «7/2018», literal; las dos normas son reales decretos-leyes.
+compromis-0131: «i d'altres disciplines» → «y otras disciplinas» (partitivo).
+compromis-0138: errata «totes les àmbits» → «todos los ámbitos».
+compromis-0140: «víctimes de tràfic» → «víctimas de trata» (glosario).
+compromis-0151: «Sistema Nacional de salud» con la minúscula del original.
+compromis-0153: errata «Sistema Nacional del Salut» → «Sistema Nacional de Salud».
+compromis-0170: errata «partit del paradigma» → «partiendo del paradigma»; «Servei Estatal Públic d'Ocupació (SEPE)» → «Servicio Estatal Público de Empleo», orden del original (el oficial es «Servicio Público de Empleo Estatal»).
+compromis-0171: «no com un objectiu per se sinó com a instruments» → singular y plural mantenidos.
+compromis-0178: «planejament» → «planificación».
+compromis-0181: «acolliment» → «acogimiento» (nombre del permiso), como en compromis-0860; «s'ampliarà» en singular, mantenido.
+compromis-0194: errata «una majora autonomia» → «una mayor autonomía».
+compromis-0195: ERO → ERE, sigla asentada en castellano.

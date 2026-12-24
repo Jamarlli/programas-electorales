@@ -130,6 +130,8 @@ def leer_cuadros(ruta_xml):
 
 def trozos(t):
     """El texto del PDF, celda a celda: las columnas de una línea van separadas por dos espacios o más."""
+    # a veces el «Doña» de la línea siguiente cae en la de la isla: «Santa Cruz de Tenerife: TENERIFE Doña»
+    t = re.sub(r'(: [A-ZÁÉÍÓÚÑ -]+[A-ZÁÉÍÓÚÑ]) (?:Don|Doña)[ \t]*$', r'\1', t, flags=re.M)
     return [' '.join(x.split()) for linea in re.split(r'[\n\f]', t) for x in re.split(r'\s{2,}', linea.strip())]
 
 
@@ -226,6 +228,12 @@ def casados_a_mano(M, camara):
                       and l['circunscripcion'] in x.get('circunscripciones', [l['circunscripcion']])]
 
 
+def sin_votos(l, M):
+    """Si es una lista proclamada al Congreso que los cuadros de la JEC no recogen (sin_votos_jec de manual.json)."""
+    return any(x['literal'] == (l.get('literal') or l['literal_boe']) and x['circunscripcion'] == l['circunscripcion']
+               for x in M.get('sin_votos_jec', []))
+
+
 def casar_columnas(columnas, prov, aqui, formas):
     """A qué lista del BOE corresponde cada columna con votos en una provincia. Falla si queda alguna suelta."""
     reglas = (
@@ -268,7 +276,11 @@ def resultados(F, listas, M):
         if len(c) != 1:
             fallo(f'la provincia «{prov}» de la JEC casa con {c} en el BOE')
         vistas.add(c[0])
-        for col, l in casar_columnas(columnas, prov, [l for l in cong if l['circunscripcion'] == c[0]], formas):
+        aqui = [l for l in cong if l['circunscripcion'] == c[0]]
+        for l in aqui:
+            if sin_votos(l, M):
+                l['escanos'] = 0
+        for col, l in casar_columnas(columnas, prov, [l for l in aqui if not sin_votos(l, M)], formas):
             l['votos'], l['escanos'], l['agrupacion_jec'] = col['votos'][prov], col['escanos'][prov], col['etiqueta']
     if vistas != set(provincias):
         fallo(f'provincias del BOE sin resultados de la JEC: {set(provincias) - vistas}')
@@ -311,6 +323,12 @@ def comprobar(F, boe, C, M, mal, ok, marca):
     desde = marca()
     filas = [(c, l) for c in C for l in c['listas']]
     lc = [(c, l) for c, l in filas if l['camara'] == 'congreso']
+    # las que la JEC no recoge no tienen casilla: van sin votos, y no se comparan con los cuadros
+    for c, l in [x for x in lc if sin_votos(x[1], M)]:
+        if (l['votos'], l['escanos']) != (None, 0):
+            mal(f'{c["id"]}, {l["circunscripcion"]}: la JEC no la recoge y no puede llevar votos ni escaños')
+        print(f'--   Congreso, {l["circunscripcion"]}: la JEC no recoge «{l["literal_boe"]}»; sus votos van a null')
+    lc = [x for x in lc if not sin_votos(x[1], M)]
     ls = [(c, l) for c, l in filas if l['camara'] == 'senado']
     for c, l in filas:
         if l['codigo_interior'] is not None or (l['camara'] == 'senado' and l['votos'] is not None):

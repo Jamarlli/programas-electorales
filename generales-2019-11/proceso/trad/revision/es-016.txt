@@ -1,0 +1,30 @@
+# junts-0120: «Vàrem contribuir» es pasado; «Contribuimos» se puede leer como presente. «Hemos contribuido», como en generales-2023-07 (junts-0547) y como decía el programa de abril de 2019 («Hem contribuït»)
+@@@ junts-0120
+@t
+- Hemos contribuido a hacer posible el aumento de las pensiones en 2018 y 2019 para mantener su poder adquisitivo. A pesar de la parálisis legislativa que ha forzado el Presidente Sánchez con la convocatoria de elecciones, exigiremos la inmediata alza de las pensiones para 2020 para mantener el poder adquisitivo.
+
+# junts-0122: «la vàrem ampliar» es pasado; «la ampliamos», junto a «cuando los beneficiarios no tienen», se lee como presente, es decir, como propuesta. El programa de abril de 2019 decía «l’hem ampliat»
+@@@ junts-0122
+@t
+- La pensión de viudedad, cuando los beneficiarios no tienen otros ingresos, la hemos ampliado del 54 % al 60 % de la base reguladora. En la próxima legislatura hay que seguir ampliándola hasta el 75 % para las rentas bajas. Por otra parte hay que mejorar la fiscalidad de las pensiones de viudedad que se compatibilizan con rentas procedentes del trabajo.
+
+# junts-0182: cambio de número: «garanteixin» es plural y puede tener como sujeto a administraciones, profesionales y pacientes; «garantice» elegía una lectura. Y concordancia con el sujeto múltiple en «la promoción de la salud y la prevención es una» (regla 11), como en generales-2023-07 (junts-0676 y 0722)
+@@@ junts-0182
+@t
+Los poderes públicos tienen que garantizar el derecho a la salud de todas las personas, por eso el principio básico en este ámbito es el acceso universal a la salud. Y hay que hacerlo con una atención especial a los más vulnerables porque las desigualdades sociales, las desigualdades de género y los factores de entorno condicionan nuestra salud; las desigualdades sociales implican desigualdades en salud y bienestar. El primer reto, por lo tanto, es reducir estas desigualdades.
+
+Estamos en un cambio de paradigma que pone en el centro a las personas y sus necesidades y por eso tenemos que asegurar una atención integral que empodere a la persona. Hay que reforzar las políticas de salud pública y la centralidad de la atención primaria y la salud comunitaria, para buscar una atención integral conjuntamente con los servicios sociales que aborden el tratamiento integral de la persona, partiendo de la base de que la promoción de la salud y la prevención son una de las principales políticas de salud.
+
+El envejecimiento de la población y el incremento de la complejidad y la cronicidad de las enfermedades llevan asociado, en primera instancia, un aumento de los costes sanitarios que pone en riesgo la sostenibilidad del sistema. El abordaje de este nuevo paradigma requiere una gobernanza entre administraciones, profesionales y pacientes que garanticen la eficiencia y la calidad del sistema en las próximas décadas.
+
+# junts-0183: concordancia con el sujeto múltiple: error solo gramatical del original, con sentido claro (regla 11), como en generales-2023-07 (junts-0625 y 0676)
+@@@ junts-0183
+@t
+Por eso, la evolución y la revisión del sistema de salud se tienen que basar en los principios de participación y transparencia como pilares fundamentales. Tiene que tener en cuenta las necesidades, las opiniones, las prioridades de las personas y de los profesionales del sistema. La implicación de los profesionales en el diseño y la planificación de las políticas de salud se convierte en primordial, y sus condiciones de trabajo se tienen que adecuar a la responsabilidad del trabajo que como sociedad les encomendamos. Por eso, hay que apostar por la mejora de la calidad del empleo de los profesionales de la salud, por su reconocimiento y por promover su desarrollo profesional.
+
+Por eso queremos:
+
+# junts-0254: concordancia con el sujeto múltiple («la declaración de las mujeres y la de los menores»): error solo gramatical del original, con sentido claro (regla 11)
+@@@ junts-0254
+@t
+- Inclusión en la legislación procesal con el fin de que en casos de violencia machista la declaración de las mujeres y la de los menores sean prueba preconstituida, no aplicando la atenuante de confesión del agresor.

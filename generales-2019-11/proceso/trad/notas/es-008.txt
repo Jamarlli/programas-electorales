@@ -1,0 +1,56 @@
+General: «violencias machistas» en plural, como el original; «concellos» → «ayuntamientos» (como en los lotes del BNG de 2023), salvo 0409, donde es el territorio («municipios rurales gallegos»).
+General: «chan» → «suelo»; «desafiuzamento» → «desahucio»; «lanzamento» → «lanzamiento»; «cómpre» → «es necesario»; «nomeadamente» → «en particular»; «sustentable/sostible» → «sostenible».
+General: porcentajes con espacio («40 %»), también donde el original los escribe pegados.
+General: «debe(n) de» con valor de obligación → «debe(n)» (0325, 0336).
+encomun-0216, 0221, 0384: la negrita corta la primera palabra de la frase siguiente («i** ncluídas», «t** anto», «I** mplantación»); la palabra se recompone fuera de la negrita.
+encomun-0218: «Farmiliar» → «Familiar» (errata).
+encomun-0219: «…teñan o mesmo dereito… e asegurar que todas poidan» → infinitivo suelto mantenido («y asegurar que»).
+encomun-0223: «temas de muller I+D+i» literal, sin nexo.
+encomun-0235: «violencias machistas da LO 1/2004» literal.
+encomun-0251, 0252: «Xulgados de Violencia contra a Muller» → «contra la Mujer», literal; el nombre oficial es «sobre la Mujer», que el original sí usa en 0267.
+encomun-0253: «Unidade de Atención á Familia e a Muller (UFAM)» → «Unidad de Atención a la Familia y la Mujer»; el nombre oficial es «…a la Familia y Mujer».
+encomun-0259: «2011/93/EU» y «2012/29/EU» se copian con «EU», como el original; el plural «las Directivas» también.
+encomun-0261: «da lei de 1/2004» → «de la ley 1/2004» (sobra «de»).
+encomun-0262: «prestación de garantía de vida» literal; condicionales mantenidos («supondría», «se incrementaría»).
+encomun-0277, 0285: «prezos alcanzables» → «precios asequibles».
+encomun-0284: «Observación xeral Nº 4» → «Observación general Nº 4», con el «Nº» del original.
+encomun-0290: «préstamos convidos VPO» → «préstamos convenidos VPO» («convidos» no es forma correcta; se entiende «convenidos»).
+encomun-0291: «unha regulación e recursos que lles garanta» → «que les garanticen» (concordancia).
+encomun-0293: «non só serán ser consultivas» → «no solo serán consultivas» (verbo repetido); espacio añadido tras la coma en «(ODV),con».
+encomun-0297: «que non comprometan os ingresos ponderados» → sin sujeto claro, mantenido.
+encomun-0301: «cualificacións de chans» → «calificaciones de suelos» (término urbanístico); «calificaciones de suelos urbanizables a no urbanizables» literal, frase poco clara del original.
+encomun-0302: el final («286 ▶ Consideración de vivenda baleira… do Texto Refundido») es el principio cortado de la medida siguiente, que está entera en 0303; se traduce tal cual.
+encomun-0302, 0303, 0304: «Real Decreto Lei 2/2004» → «Real Decreto Ley 2/2004», tal cual (la norma es un real decreto legislativo).
+encomun-0310: «tratamento» → «tratamiento», que mantiene las dos lecturas (trato y tratamiento médico).
+encomun-0315: «non estructuráis» → «no estructurales» (errata de «estruturais»).
+encomun-0319: «Sistema Información Sanitaria» → «Sistema de Información Sanitaria» (falta la preposición); «artículo III de la Ley 50/98» copiado.
+encomun-0321: «unha asistencia nos mesmos dos que presentan patoloxías que non precisa de hospitais de agudos» → literal, con «precisa» en singular (la asistencia) y «en los mismos» sin antecedente claro.
+encomun-0323: «fronte a medicalización» → «frente a la medicalización».
+encomun-0337: «Suprimir… e recuperación» → mezcla de infinitivo y nombre mantenida.
+encomun-0338: «Obrigatoriedade de elaborar plans… ás comunidades autónomas que orienten as suas políticas» → «Obligatoriedad para las comunidades autónomas de elaborar planes… que orienten sus políticas» (reordenado para que se entienda); «Consellería de Sanidad» se deja a medio traducir, como la usa la Xunta en castellano.
+encomun-0341: «Estudo para a ampliación… para a súa ampliación» → repetición mantenida.
+encomun-0344: «Estratexia Española de Trastorno do Espectro do Autismo» → literal; el nombre oficial es «en Trastornos del Espectro del Autismo».
+encomun-0352, 0423: «mozo o moza», «mozos e mozas» → «chico o chica joven», «chicos y chicas jóvenes», para mantener el desdoblamiento.
+encomun-0354: «a súa contía… a parte variable da mesma» → «de la misma», referente poco claro, mantenido.
+encomun-0355: «contra o sentir maioritario da cidadanía e das necesidades reais» → literal.
+encomun-0365: «bullyng» → «bullying» (errata, dos veces); «independente do seu lugar» → «independientemente de su lugar».
+encomun-0367: «non traballará ou concederá axudas a» → «no trabajará ni concederá ayudas a» (la negación afecta a los dos verbos).
+encomun-0370: «Plan FASA» y las siglas TCAE, TFAR, TAPSD, SOCIMIS, AICA, SEIASA, copiados.
+encomun-0376: «destas linguas» → «de estas lenguas», aunque la medida solo habla del gallego.
+encomun-0377: «dereito para realizar» → «derecho a realizar».
+encomun-0380: «Consejo de la Cultura Gallega» y «Real Academia Gallega» traducidos; «Academia Galega da Língua Portuguesa» sin traducir; «Instituto Galego de Análise e Desenvolvemento Internacional (AGADI)» → «…Análisis y Desarrollo Internacional (AGADI)», tal cual (el instituto real es el IGADI, «…Documentación Internacional»).
+encomun-0390: «conseguiuse… está debe ser» → «se consiguió… esta debe ser» (erratas).
+encomun-0396: «Ribeira Sacra», «Vía Nova» y «Val do Limia» en gallego; «ilustración» en minúscula, como el original; «na condición do Ministerio como interlocutor» literal.
+encomun-0398: «fiestra de proxectos» → «ventana de proyectos», literal (quizá «ventanilla»).
+encomun-0399: «A Muralla de Lugo» → «la Muralla de Lugo»; «Hercules» → «Hércules».
+encomun-0401: se traducen los genéricos («Puente de Pontenafonso», «Castillo», «Monasterio»); «Pazo», «O Castro» y «Cova Eirós» se dejan.
+encomun-0406: «as Entidades Locais e Administración Xeral do Estado» → «y la Administración General del Estado» (falta el artículo).
+encomun-0412: «para as que» → «para los que» (los suministros).
+encomun-0421: «noso rural» → «nuestro medio rural»; «mirada curta» → «mirada corta»; «baleirado» → «vaciado».
+encomun-0422: «E xunto a todo iso, para emprender…» → frase sin verbo principal, mantenida; «Garante que o crédito flúa» → «Garantiza que», presente sin sujeto expreso.
+encomun-0423: «nunha unha ferramenta» → «en una herramienta» (repetición); «abafaron» → «ahogaron».
+encomun-0425: «Mais» → «Pero»; «suplir os postos de traballo ás persoas» literal.
+encomun-0429: guiones de «-precio mínimo-» como el original.
+encomun-0437: «e respecto da rebaixa dos niveis máximos» → «y respecto de la rebaja», literal: no queda claro si se está a favor o en contra de esa rebaja.
+encomun-0446: «Terra Cha» → «Terra Chá» (tilde); «Val de Lemos», «Terra Chá», «A Limia» y «Terras de Lemos», en gallego.
+encomun-0453: “arte do xeito” → “arte del xeito” (el xeito es un arte de pesca gallego, sin nombre en castellano).

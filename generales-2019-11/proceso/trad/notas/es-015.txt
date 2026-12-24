@@ -1,0 +1,52 @@
+general: los pasajes de ERC y de Junts que se repiten en 2023 siguen las traducciones revisadas de generales-2023-07 cuando el original coincide; el resto es traducción nueva.
+general: «País Valencià» → «País Valenciano», «Països Catalans» → «Países Catalanes», «illes Balears» → «Islas Baleares»; se dejan en catalán «Generalitat de Catalunya», «Mossos d'Esquadra», «Rodalies», «procés», «Plataforma per la Llengua» (0742) e «Institut Català de les Empreses Culturals» (0834). El «Govern» de la Generalitat → «Gobierno de la Generalitat» / «Gobierno catalán».
+general: «haver de» → «tener que»; «cal» → «hay que»; «esdevenir» → «convertirse en»; «tothom» → «todo el mundo»; «estat/Estat» con la caja del original; porcentajes con espacio («80 %»); «M€» y «CCAA» se copian.
+erc-0817, 0818, 0819: «el govern de les illes Balears» → «el Govern de les Illes Balears», con las mayúsculas del nombre propio, como en 0859 y en 2023.
+erc-0750: «posa en contínua contraposició l'administració» → «a la administración», como en 2023.
+erc-0751: «origen de cent 183 estats» → «origen en 183 estados» («cent» repetido delante de la cifra).
+erc-0754: «empeltar-la de tradicions noves» → «injertar en ella tradiciones nuevas»; «al mig de la societat» → «en medio de la sociedad», literal («al centre» → «en el centro» en 0755 y 0756).
+erc-0756: «Deixem la cultura» leído como imperativo («Dejemos»).
+erc-0766: «Organització Internacional de les Migracions» → «Organización Internacional para las Migraciones» (nombre oficial).
+erc-0770: «vetllant… contra» → «velando… contra», literal.
+erc-0781: «llengua catalana de signes» → «lengua catalana de signos», con el orden del original (en 0780 y 0790 dice «lengua de signos catalana»).
+erc-0790: «i garantir-ne els drets» queda con el mismo sujeto aparente (la LSC), como en el original.
+erc-0793: «capdavanters de les indústries… i de les tecnologies» → «estar a la vanguardia de», sin decidir si «tecnologías» depende de «industrias».
+erc-0795: «i entre Occitània» → «y con Occitania» (el original no tiene sentido gramatical con «entre»).
+erc-0797, 0833, 0834: «plurilingüístic(a)» → «plurilingüe».
+erc-0805: «procuri per» → «vele por».
+erc-0809: «visió reduccionista de la cultura a una mera indústria» → «como una mera industria».
+erc-0811: «adaptada» en singular, como el original (no se sabe si va con «fiscalidad» o con «seguridad social»).
+erc-0814: «a tothom i arreu del país» → «a todo el mundo y a todo el país».
+erc-0830: «ITU» se copia (en castellano es UIT).
+erc-0838: «Àpunt» se copia como en el original (el nombre es «À Punt»).
+erc-0854: «dels sistema» → «del sistema» (errata). erc-0859: «la competències» → «las competencias» (errata).
+erc-0858: «a través de retirar el finançament públic del centre» → «a través de la retirada de la financiación pública del centro»; el singular «centro» y la frase «ya sea por razón de género o social» quedan sueltos, como en el original.
+junts-0001: comillas de cierre sin apertura, como en el original; «renunciats» → «renunciantes» (literal; el original tampoco es idiomático); «neguitosos» → «inquietos»; «President» → «Presidente», también en 0003.
+junts-0006: «Junts vam fer… Junts ens mobilitzem… Junts som capaços» → «Juntos…»: se pierde el juego con el nombre de la candidatura.
+junts-0012: «Solo existe un precedente como este, las elecciones…, son también» frase mal unida en el original, mantenida; «El diferents governs» → «Los diferentes gobiernos»; «l'ha abocat» → «lo ha abocado» (el Estado).
+junts-0013: el sujeto de «utilizan» es, tal como está escrito, «el exilio y los presos políticos»; se mantiene.
+junts-0013: «com a les autèntiques democràcies» → «como en las auténticas democracias».
+junts-0015: «Jordi Sánchez» se copia como en este pasaje (en 0004, «Jordi Sànchez»).
+junts-0016: «demanarem a aquells partits… que hauran d'escollir» → «pediremos… que tendrán que escoger», anacoluto del original mantenido; «com dic» → «como digo» (singular).
+junts-0017, 0020: «conflicte Catalunya Espanya» → «conflicto Cataluña-España», con guion.
+junts-0017: «Mai un bon moment» → «Nunca es un buen momento» (falta el verbo en el original); «intenta aplica» → «intenta aplicar».
+junts-0018: «no permeten investidures» → «no permitiendo investiduras» (errata de «permetent»).
+junts-0019: «ha demostrat reiteradament que és.» frase cortada en el original; se deja cortada («ha demostrado reiteradamente que es.»). «dels del propi Ministeri» → «desde el propio Ministerio».
+junts-0021, 0041: «Sànchez» (Pedro Sánchez, con tilde catalana) → «Sánchez».
+junts-0021: «l'autogovern de Catalunya -se.» → quitado el «-se» suelto.
+junts-0022: «redueix i incrementa el control de l'autonomia local» → literal, aunque se contradice (parece faltar «reduce la autonomía»).
+junts-0023: «emissions de diòxid» → «emisiones de dióxido», sin añadir «de carbono».
+junts-0025: «les vinculacions entre l'iman del CNI» → «entre el imán del CNI», literal: falta un término en el original. «S'han utilitzat el que» → «Se ha utilizado lo que».
+junts-0028: «per a la infradotació» → «por la infradotación»; «los Mossos» y «los mossos» con la caja del original.
+junts-0030, 0033: «DA 3a» → «DA 3.ª»; «10è» → «10.º».
+junts-0031: «16.570M en euros de 2014» → «16.570 M en euros de 2014»: «M» sin «€», como en el original.
+junts-0037: «367 € anuals» se copia, aunque por el contexto parece que falta «M»; «el de la prestación básica» en singular, como el original.
+junts-0038: «Centres especials de treball (CET)» → «Centros especiales de empleo (CEE)», nombre y sigla en castellano, como en 2023.
+junts-0039: «0'7%» → «0,7 %».
+junts-0040: «Respecte el model» → «Respeto al modelo», como en 2023 (podría ser «Respecto al modelo»); LOMCE con su nombre oficial («para la mejora de la calidad educativa»).
+junts-0041: «d'aquests dret» → «de este derecho» (concordancia); «limitar la asistencia… que el PP impuso» mantiene la ambigüedad del original (lo impuesto es la limitación).
+junts-0043: «Indisposició d'equiparar» → «Indisposición para equiparar» (= falta de disposición); «convenio Blois» literal; «pero que no els ha abonat» → «pero no los ha abonado».
+junts-0045: quitada la coma entre sujeto y verbo («el aeropuerto de Barcelona, aporta»).
+junts-0046: paréntesis descuadrado del original mantenido («…1998), … en funcionamiento),»); «s'han construir» → «se han construido»; «L.P.» se copia; «PIMES» → «PYMES».
+junts-0048: «R+D+I» y «R+D+i» → «I+D+i»; «Plan Nacional de R+D+i» → «Plan Nacional de I+D+i»; el «;» antes de «otorgados» se mantiene.
+junts-0049: «fent-les fora de l'àmbit lingüístic» → «expulsándolas del ámbito lingüístico» (en 2023 se tradujo «dejándolas fuera de»).

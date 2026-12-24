@@ -1,0 +1,53 @@
+general: gran parte del lote repite el programa de Junts de generales-2023-07 (es-006, es-008 y es-009); donde el original coincide se han seguido aquellas traducciones ya revisadas: «haver de» → «tener que»; «cal» → «hay que / hace falta»; «donar suport» → «dar apoyo»; «recerca» → «investigación»; «ocupació» → «empleo»; «atur» → «paro» (pero «prestacions per atur» → «prestaciones por desempleo», 0243); «masclista» → «machista»; «apoderar» → «empoderar».
+general: caja del original en «seguretat social / Seguretat Social», «govern / Govern», «estat / Estat», «llei / Llei»; comillas “ ” del original; importes con su formato («900€», «43,5M€») y porcentajes con espacio; sin punto final donde el original no lo lleva (0062, 0126, 0216 tercer subapartado, 0223, 0276).
+general: en catalán «Generalitat de Catalunya», «Institut d’Estudis Catalans» e «Institut Ramon Llull»; en castellano «Parlamento de Cataluña», «Archivo Nacional de Cataluña», «Comité Olímpico de Cataluña».
+junts-0056: errata «les nova distribució» → «la nueva distribución».
+junts-0058: «i poder-lo situar» (infinitivo suelto) literal: «y poder situarlo».
+junts-0079, 0221: mayúscula sobrante a mitad de frase («La Generalitat», «Establir») → minúscula.
+junts-0082: «Qualsevol política… portar-les a terme» → «llevarla a cabo» (concordancia); «públics o privats» → «pública o privada» (vivienda), como en 2023.
+junts-0083, 0285: «mesures a endegar» → «medidas que hay que poner en marcha».
+junts-0090: «a través d’haver de retornar» → «a través de tener que devolver», literal.
+junts-0091: «Blindar contra possibles recursos d’inconstitucionalitat de les lleis…»: a «blindar» le falta el complemento (parece querer decir «blindar las leyes»); literal.
+junts-0096: «Estratègia Catalana contra el Sensellarisme» → «Estrategia Catalana contra el Sinhogarismo».
+junts-0097: «arrendats» → «arrendatarios»; «Real Decret Llei» → «Real Decreto-ley».
+junts-0102: «transferir la seva gestió a la Generalitat que permeti que no es produeixin talls»: sintaxis suelta mantenida.
+junts-0120: «Vàrem contribuir» → «Contribuimos» (pasado, por «en 2018 y 2019»).
+junts-0141: errata «estre administracions» → «entre administraciones»; «50/50» y «80/20 por ciento» como en el original.
+junts-0144: «en base als» → «sobre la base de».
+junts-0158: «Centres especials de treball» → «Centros especiales de empleo», como en el lote es-008 de 2023.
+junts-0159: errata «Llei estatal de 27/2007» → «Ley estatal 27/2007».
+junts-0160: «Consell d’Europa» → «Consejo de Europa», literal, aunque el compromiso de las 19.499 personas parece ser del Consejo de la UE; «intenten creuar amb èxit» literal; «xoca» → «chocan» (concordancia).
+junts-0161: «quan, juntament amb Grècia, Espanya són els estats» → «cuando España, junto con Grecia, son los estados», plural mantenido.
+junts-0167, 0250, 0256, 0258: «tràfic» (de personas, de mujeres y niñas) → «trata», según el glosario; en 0256 el original dice solo «tràfic internacional» y se ha puesto «trata internacional» por el contexto (prostitución). El texto de 0167 se repite en junts-0810 (lote es-019): deben coincidir.
+junts-0162…0167, 0171, 0281: casi iguales a junts-0807…0816 (es-019) y junts-0767 (es-018); comprobar que las traducciones coinciden.
+junts-0172: «CIEs» → «los CIE».
+junts-0174: añadido el espacio que falta en «motiu.El».
+junts-0176: «Cal primer l’us dels fons públics» → «Hace falta primero el uso», literal; podría ser errata de «Cal primar l’ús» («hay que primar el uso»). En 2023 decía «Cal primer fer ús».
+junts-0181, 0187, 0297: «,...» → «...».
+junts-0182: «porta associada» → «llevan asociado» y «governança… que garanteixin» → «garantice» (concordancia); «la promoció de la salut i la prevenció és una» → singular mantenido.
+junts-0190: «i afecta al seu progrés professional»: sujeto poco claro, mantenido.
+junts-0195: errata «orientada el pacient al centre» → «orientada al paciente en el centro».
+junts-0196: «investigació i recerca» → «investigación»: son la misma palabra en castellano (como erc-0561 en 2023).
+junts-0200: «els actors que intervenen en la seva intervenció» literal.
+junts-0204: «per millorar… per establir… i per a l’establiment»: encadenado de «para» mantenido.
+junts-0209: errata «Vàrem aturat» → «Detuvimos».
+junts-0210: cerrado el paréntesis que falta tras «secundaria»; «ha estat aprofitat» literal.
+junts-0215: «però que cap govern… s’ha atrevit a derogar-la» → sin el pronombre repetido, como en 2023.
+junts-0229: «recursos recaptats» → «recursos recaudados».
+junts-0231: «el CSIC, CNIO el CNIC» → «el CSIC, CNIO o el CNIC» (falta la conjunción).
+junts-0232: «Barcelona Centre de Supercomputació» → «Barcelona Centro de Supercomputación» (en 2023 el original decía «Barcelona Supercomputing Center»).
+junts-0236: errata «del tot el Govern» → «de todo el Gobierno».
+junts-0237: «que pretén donar resposta» (la ley) en singular, como el original.
+junts-0250: errata «àmbit labora» → «ámbito laboral».
+junts-0255: «abusos sexuals infantil» → «abusos sexuales infantiles».
+junts-0259: «accions que no tenen cap tipus de tolerància» literal.
+junts-0261: «identitat de gèneres» → «identidad de géneros», plural mantenido.
+junts-0263: «Monestir de Sixena» → «Monasterio de Sijena»; «papers de Salamanca» → «papeles de Salamanca».
+junts-0269: falta la preposición en «no subjecció l’IVA» → «no sujeción al IVA».
+junts-0273: «per reforçar… i en la posada en marxa»: coordinación irregular mantenida.
+junts-0274: «amb l’objectiu de millorar…, reconegui… i permeti» → «que reconozca… y permita» (añadido «que» para que la frase se entienda).
+junts-0277: la frase continúa la de 0276 («I defensant» → «Y defendiendo»).
+junts-0281: «Recuperem» → «Recuperamos»; también podría ser «Recuperemos».
+junts-0284: «la mainada i el jovent» → «los niños y la juventud»; «clubs i clubs esportius» y la enumeración irregular («contribueixen a la seva formació…, l’educació…, a la integració») mantenidos.
+junts-0287: «la seva continuïtat com entitats esportives»: concordancia del original mantenida («su continuidad como entidades deportivas»).
+junts-0296: «Catalunya Espanya» → «Cataluña-España» (añadido el guion).

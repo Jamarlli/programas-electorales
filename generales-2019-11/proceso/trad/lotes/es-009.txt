@@ -1,0 +1,698 @@
+@@@ encomun-0455
+@t
+432. **Investigación ao servizo das frotas pesqueiras e da sustentabilidade.** Realización de estudos científicos sobre a situación das especies pesqueiras afectadas por plans de recuperación ou polo peche das pesqueiras, stocks pesqueiros, evolución das especies e estado dos ecosistemas, incidencia da contaminación e os microplásticos, que permitan implementar medidas eficaces tamén en ríos, rías e estuarios para asegurar o futuro do noso sector e o noso territorio.
+@@@ encomun-0456
+@t
+433. **Plan integral de xestión das rías galegas.** Deseño e implantación dun Plan estratéxico de xestión integrada das Rías de Galicia que incorporará obxectivos de resiliencia ambiental e ecolóxica, sustentabilidade e desenvolvemento socioeconómico. Incorporaranse neste proceso aos diferentes axentes políticos, científicos, económicos e sociais con implicación nestes ámbitos.
+@@@ encomun-0457
+@t
+434. **Establecemento de axudas á actividade do marisqueo.** Programa dirixido á promoción das artes tradicionais respectuosas co medio, que son máis relevantes na actividade pesqueira galega, así como á valorización das producións.
+@@@ encomun-0458
+@t
+435. **Revisión da idade de xubilación dos traballadores e traballadoras do mar.** Revisión das idades anticipadas de xubilación atendendo ás diferentes actividades, moi especialmente no Réxime Especial de Seguridade Social dos Traballadores do Mar mediante a modificación do Real Decreto 1311/2007, do 5 de outubro, polo que se establecen novos criterios para determinar a pensión de xubilación neste réxime especial, de maneira que se valore efectivamente a penalidade do traballo realizado, non fixando os coeficientes en función da tonelaxe do buque ou do longo de eslora, senón do tipo de traballo, da súa penosidade e da duración dos períodos de permanencia lonxe de casa.
+@@@ encomun-0459
+@t
+436. **Dereitos laborais dos traballadores e traballadoras do mar.** Reducir a idade de xubilación das redeiras, dos gardacostas, dos mariñeiros que traballan en alta mar e das persoas que traballan no sector do marisqueo en Galicia, así como recoñecemento das súas enfermidades profesionais.
+@@@ encomun-0460
+@t
+437. **Ratificación por España do Convenio número 188 da OIT** sobre o traballo na pesca.
+@@@ encomun-0461
+@t
+438. **Turismo sostible.** Desenvolveremos un plan de sostibilidade do turismo, mediante acordos concretos cos distintos actores e nun horizonte temporal de quince anos, que estableza novas bases para o desenvolvemento dun novo modelo turístico para España e para cada unha das comunidades autónomas e municipios turísticos.
+@@@ encomun-0462
+@t
+439. **Novo marco regulador do turismo** en relación co seu impacto medioambiental, cultural e social mediante a creación da etiqueta verde, impulsada polo Ministerio de Industria, Enerxía e Turismo, coa participación de comunidades autónomas, asociacións empresariais, sindicatos, organismos de investigación e xestión medioambiental e outros axentes sociais no territorio, tales como municipios ou grupos de acción local.
+@@@ encomun-0463
+@t
+440. **Modelos de xestión e produción sustentables.** Aseguraremos procesos produtivos sostibles mediante a regulación adecuada dos sistemas de transporte dos subministros, embalaxes e reciclaxe. Impulsaremos o desenvolvemento de modelos de xestión dos establecementos, dos servizos e dos destinos turísticos, así como das institucións que participan deles, baseados en criterios ecoeficientes.
+@@@ encomun-0464
+@t
+441. **Promoción da desestacionalización e o desenvolvemento dos destinos** turísticos xestionados mediante organismos participativos, capaces de incorporar os intereses dos distintos actores: empresarios, traballadores, cidadáns, xestores, investigadores, técnicos e responsables políticos.
+@@@ encomun-0465
+@t
+442. **Plan de dinamización económica, turística e de protección patrimonial das rutas xacobeas.** Desenvolvemento de programas concertados polo Goberno do Estado e a Xunta de Galicia para contribuír á dinamización económica e favorecer a permanencia de poboación nas comarcas integradas nas rutas xacobeas. Trátase de conectar a intervención pública con iniciativas locais ligadas á protección e conservación do patrimonio cultural e natural; o mantemento e mellora das rutas de peregrinación; o desenvolvemento, consolidación e diversificación de servizos turísticos; a promoción de produtos alimentarios e artesanais locais; e o desenvolvemento de industrias e servizos anexos. As intervencións terán lugar nas comarcas anexas ao Camiño Francés e ás restantes 9 rutas xacobeas en Galicia (Camiño de Fisterra e Muxía, Vía da Prata, Camiño Inglés, Camiño Primitivo, Camiño do Norte, Ruta do Mar de Arousa e río Ulla, Camiño de Inverno, Camiño Portugués e Camiño Portugués da Costa).
+@@@ encomun-0466
+@t
+443. **Plan Integral Ribeira Sacra.** Dotación de recursos e financiamento por parte do Estado para o deseño e aplicación dun plan de acción en colaboración coa Xunta de Galicia, as deputacións de Lugo e Ourense e os concellos da zona. Os obxectivos deste plan serán o desenvolvemento socioeconómico da Ribeira Sacra e a protección e divulgación do seu patrimonio ambiental e cultural a partir da súa declaración como Ben de Interese Cultural e a súa candidatura á declaración como Patrimonio da Humanidade por parte da UNESCO.
+@@@ encomun-0467
+@t
+444. **Creación dun selo de calidade turística.** Xunto coas comunidades autónomas, crearase un selo de recoñecemento da calidade turística para os establecementos que respecten os dereitos laborais e coiden a súa contorna. Esta rede de establecementos, que se promoverá por diversas canles e incluirase nunha plataforma dixital pública de servizos turísticos con selo de calidade, será a primeira liña de visibilización dunha malla de turismo sustentable de calidade e que aposta pola modernización, a desestacionalización e a descentralización deste sector.
+@@@ encomun-0468
+@t
+445. **Decisión para salvar as empresas amenazadas de peche.** Galicia está sufrindo un grave deterioro do seu sector industrial, coa perda de 40.000 empregos dende 2008, unha situación xa de por si inaceptable pero que ameaza con agravarse nos próximos tempos si non se actúa de forma rápida e decidida. Non o podemos permitir, porque seguir por esa vía é camiñar cara a un deserto industrial. Tres graves ameazas sobrevoan a industria en Galicia. A primeira é o abusivo prezo da enerxía, por culpa do oligopolio enerxético español, que afecta a todas as empresas pero de forma especial ás electro intensivas. A segunda é a deslocalización das empresas multinacionais, que logo de beneficiarse de axudas e subvencións millonarias, ameazan con irse si non lle seguimos dando máis. A terceira é o cambio tecnolóxico vinculado á transición enerxética que require un proceso de adaptación moi intenso e rápido das empresas e os sectores para non quedarse fóra do futuro inmediato en actividades tan relevantes en Galicia como a industria do automóbil.
+Hoxe a crise industrial ten nomes concretos: Alcoa, Poligal, Isowat, Ferroatlántica... que son empresas fundamentais na estrutura industrial de Galicia e para a economía e o emprego dos territorios onde se localizan. Sobre todas elas pesa a ameaza de peche nas próximas semanas ou meses, con problemas diferentes pero tamén similares. Actuar contra o prezo abusivo da enerxía, cun marco tarifario estable e competitivo, impedir a deslocalización de multinacionais que recibiron subvencións, e chegado o caso a propia intervención directa do sector publico son as medidas que levaremos ao próximo goberno.
+@@@ encomun-0469
+@t
+446. **Plan de impulso do sector industrial galego.** Con programas de apoio financeiro específicos para mellorar o valor engadido na transformación de produtos agropecuarios, do mar e forestais; aumentar o peso das actividades do sector naval e do aeronáutico, o de enerxía eólica terrestre e eólica mariña, da industria do automóbil, da industria química, do caucho, do plástico, da fabricación de equipos informáticos e de maquinaria; incrementar o número de empresas galegas exportadoras e impulsar proxectos de industria 4.0 co obxectivo de fomentar a automatización e a dixitalización das empresas industriais.
+@@@ encomun-0470
+@t
+447. **Desenvolvemento de clústeres.** Incremento dos investimentos para a formación de clústeres industriais e impulsar a diversificación das Pemes galegas.
+@@@ encomun-0471
+@t
+448. **Reinvención do complexo industrial.** Estratexia de reindustrialización verde e economía circular, para a creación de emprego en industrias cun impacto positivo sobre a contorna, actividades de xestión da contaminación, os recursos e a biodiversidade, e con prioridade nas zonas con máis problemas de emprego. Impulso á I+D+i e aos investimentos industriais para a introdución de sistemas de ciclo pechado e economía circular, promovendo con iso a recuperación e reutilización de materiais e a minimización do impacto ambiental por parte das propias empresas.
+@@@ encomun-0472
+@t
+449. **Apoio á consolidación de empresas produtoras de equipos de enerxías renovables** (eólica, biomasa, solar, mareotriz e xeotérmica). Con isto conseguiremos o obxectivo de “residuos cero” e gañaremos soberanía produtiva, ao substituír elementos importados por propios durante todo o ciclo de produción.
+@@@ encomun-0473
+@t
+450. **Plan de medidas contra a deslocalización de actividades industriais.** Aprobación dunha Lei contra a deslocalización de empresas e activación dos recursos do Estado para garantir a continuidade e permanencia daquelas empresas que sexan unha fonte crítica ou fundamental de emprego nas súas comarcas. Quen reciba axudas ou subvencións públicas asinarán un contrato de 10 anos de permanencia, e a Administración terá a obrigación de estudar a viabilidade das empresas que queiran marcharse co obxectivo de apoiar técnica e financeiramente aos seus traballadores e traballadoras na adquisición da empresa, no caso de que así o decidan. No caso de que a situación dos traballadores e a empresa fagan imposible esta transición, o Estado poderá asumir a titularidade das instalacións para evitar a eliminación abrupta dos postos de traballo e coa perspectiva de que os traballadores poidan acabar asumindo a titularidade. Nos casos máis graves e cando estea demostrada a falta de viabilidade da empresa, o Estado garantirá que se recuperan dous postos de traballo por cada posto desaparecido na mesma comarca, para o que é imprescindible un vector de desenvolvemento industrial articulado desde a SEPI que impulse o novo modelo industrial que propoñemos. Estas medidas implantaranse de maneira especial nas comarcas máis vulnerables ao despoboamento.
+@@@ encomun-0474
+@t
+451. **Recuperación da participación pública en sectores estratéxicos.** En seguimento do artigo 128 da Constitución Española, e en consonancia coas prácticas doutros países da Unión Europea, o Estado desenvolverá unha política activa de participación nos sectores estratéxicos que comprenda o desenvolvemento de novas empresas públicas, a adquisición de participacións con dereito a voto noutras empresas, ou a nacionalización de empresas e actividades concretas de interese xeral. Para iso realizaranse as dotacións económicas pertinentes, á vez que se establecerán canles de colaboración cos sectores afectados para establecer políticas industriais de futuro.
+@q
+o Estado desenvolverá unha política activa de participación nos sectores estratéxicos que comprenda o desenvolvemento de novas empresas públicas, a adquisición de participacións con dereito a voto noutras empresas, ou a nacionalización de empresas
+@@@ encomun-0475
+@t
+452. **Mellorar as condicións de acceso ao apoio financeiro estatal do Programa de reconversión e reindustrialización.** Revisión dos prazos de amortización estipulados para a súa flexibilización e ampliación, así como da ampliación do período de carencia. Eliminación dos prazos pechados para a presentación das solicitudes, cambiándoos por unha convocatoria aberta todo o exercicio. Redución dos tempos de avaliación e resposta ás solicitudes por parte da administración. Revisión dos prazos de execución, para a súa flexibilización. Establecemento de límites máximos ao incremento dos tipos de interese sobre o estipulado na metodoloxía establecida pola Comunicación da Comisión Europea relativa á revisión do método de fixación dos tipos de referencia e de actualización COM (2008/ C 14/02).
+@@@ encomun-0476
+@t
+453. **Apoio á reindustrialización de comarcas galegas.** Anulación da modificación das bases reguladoras para a concesión de apoio financeiro ao investimento industrial no marco da política pública de reindustrialización, que provocou a eliminación das convocatorias territorializadas, deixando sen efecto as específicas das comarcas de Ferrolterra, Eume e Ortegal.
+@@@ encomun-0477
+@t
+454. **Reactivar os fondos Miner para as comarcas afectadas polo peche das centrais térmicas de carbón en Galicia.** Deseño e implantación, en colaboración cos concellos e a Xunta de Galicia, de plans de emprego e reindustrialización para estas comarcas cando deixen de funcionar as centrais térmicas existentes nestes municipios, que incluirán a abordaxe dun plan de instalación de industrias de enerxía renovable. Con ese obxectivo é necesario que se reactiven os Fondos Miner paralizados en 2012, imprescindibles para financiar programas de creación de infraestruturas, a restauración de zonas degradadas por causa da actividade mineira e a formación técnica para persoas traballadoras e empresas.
+@@@ encomun-0478
+@t
+455. **Plan de apoio ao sector téxtil.** Medidas encamiñadas á mellora do rendemento do sector téxtil garantindo os dereitos laborais e minimizando o impacto ambiental:
+ - Aprobar novas certificacións de profesionalidade para as persoas traballadoras do sector téxtil e da confección.
+ - Promover proxectos de cooperación e asociacionismo entre pemes do sector, para favorecer tanto a obtención de axudas, asesoramento, novas liñas de negocio, formación de persoas empregadas, como a modernización mediante a innovación do proceso produtivo.
+ - Incentivar fiscalmente a utilización de materiais reciclados téxtiles e tinguiduras non contaminantes na industria téxtil e na confección.
+ - Elaborar elementos sectoriais de análises de riscos ambientais.
+@@@ encomun-0479
+@t
+456. **Impulso á industrialización de produtos agroalimentarios e pesqueiros.** Plan de axudas ao desenvolvemento da industria de transformación de produtos agrarios, de transformación cárnica e da industria conserveira e de transformación de produtos do mar.
+@@@ encomun-0480
+@t
+457. **Desenvolvemento dunha política comercial activa en Navantía que asegure carga de traballo aos estaleiros e a súa industria auxiliar na ría de Ferrol.** Ampliación da súa actividade e especialización en buques, plataformas e outros produtos de alto valor engadido; desenvolvemento da súa capacidade tecnolóxica. Dado que a construción da serie de Fragatas F-110 non se executará ata o ano 2021, o sector naval público necesita urxentemente carga de traballo, polo que a implantación destas medidas ha de ser inmediata.
+@@@ encomun-0481
+@t
+458. **Pulo ao sector naval.** Dotación orzamentaria de axudas á instalación de empresas auxiliares e ao desenvolvemento e a innovación de empresas privadas no sector naval nas comarcas onde opera a industria naval pública para favorecer a creación de sinerxias.
+@@@ encomun-0482
+@t
+459. **Estaleiro 4.0 en Ferrol.** Realización dos trámites e as dotacións orzamentarias oportunas para a axilización na construción do Estaleiro 4.0 na Ría de Ferrol, con obxecto de modernizar e operativizar Navantia-Ferrol para a construción de grandes buques.
+@@@ encomun-0483
+@t
+460. **Banca pública.** Creación dunha banca pública que funcione baixo criterios éticos, de transparencia e de sustentabilidade económica, social e ambiental; con xestores públicos profesionais e mecanismos de control públicos e democráticos; independente de intereses de parte políticos e económicos; e cunha función social, que sirva para evitar a exclusión financeira de sectores sociais e empresariais como a que se dá nos ámbitos rurais de Galicia, como ferramenta de soporte financeiro ás políticas económicas públicas de impulso de sectores estratéxicos, e como instrumento garante da competencia e a estabilidade do sector financeiro. Esta banca pública asentarase sobre tres alicerces: O primeiro, Bankia, entidade que polo seu tamaño e estrutura pode cumprir co papel de alicerce principal destes servizos públicos, e que pola súa situación actual como entidade nacionalizada facilitaría a transición. O segundo, o Instituto de Crédito Oficial (ICO), entidade pública empresarial con natureza xurídica de entidade de crédito e consideración de Axencia Financeira do Estado, que ten a experiencia e conformación apropiadas para o desenvolvemento do proxecto. E por último a Sociedade Estatal de Correos e Telégrafos, que por medio da Caixa Postal, primeiro, e de Bancorreos, en sociedade con Deutsche Bank, despois, ofreceu ata datas recentes servizos financeiros e bancarios a través da súa extensa rede de oficinas, que podería poñer a disposición desta nova banca pública axudando con iso a dotala dunha ampla cobertura territorial con obxecto de servir de ferramenta contra a exclusión financeira.
+@q
+Creación dunha banca pública que funcione baixo criterios éticos, de transparencia e de sustentabilidade económica, social e ambiental
+@q
+Esta banca pública asentarase sobre tres alicerces: O primeiro, Bankia, entidade que polo seu tamaño e estrutura pode cumprir co papel de alicerce principal destes servizos públicos
+@@@ encomun-0484
+@t
+461. **Banca ética.** Plan de actuación para o impulso ao desenvolvemento de cooperativas de aforro e crédito, banca ética, asociacións de préstamo solidario, asociacións de aforro e crédito e figuras alternativas similares.
+@@@ encomun-0485
+@t
+462. **Creación do Banco de Investimento para a Transición Tecnolóxica e Económica (BITTE).** Asumirá os principais investimentos para a transformación produtiva a emprender, non só en canto á expansión das enerxías renovables, do coche eléctrico e doutras industrias verdes, senón en canto á dixitalización da nosa industria ou o impulso aos investimentos en I+D+i. Para a súa creación, partirase de institucións xa existentes (ICO, CDTI, ENISA), que achegarán unha ampla infraestrutura e coñecemento da xestión dos riscos financeiros, e estableceranse canles de cooperación coas comunidades autónomas. Particularmente o CDTI manterá o seu perímetro institucional dentro do BITTE, para garantir o seu rol chave no desenvolvemento da estratexia de I+D+i e innovación empresarial.
+@@@ encomun-0486
+@t
+463. **Implementación da tecnoloxía blockchain para reducir as comisións bancarias.** Gran parte das operacións bancarias habituais requiren dunha verificación centralizada por parte do que se denomina unha autoridade bancaria. A tecnoloxía blockchain permite verificar de maneira segura e descentralizada todo tipo de transaccións, de tal modo que a súa implantación desde a banca pública que propoñemos reduciría o custo das operacións bancarias e potencialmente tamén as comisións bancarias que agora cobra a banca privada. Ao permitir xerar uns rexistros moi claros, indelebles e confirmables de todas as operacións, esta tecnoloxía tamén podería utilizarse na contratación pública para mellorar a transparencia do proceso e previr a corrupción, xa que todas as ofertas e operacións quedarían así rexistradas. A isto engadiríase o impulso dun programa sandbox (de experimentación) para implantar a tecnoloxía blockchain en diversas contornas e liderar o seu desenvolvemento en Europa.
+@@@ encomun-0487
+@t
+464. **Garantir a función social da banca** mediante a adaptación do marco normativo e institucional, dirixindo a súa actividade á cobertura das necesidades da cidadanía e a actividade económica produtiva.
+@@@ encomun-0488
+@t
+465. **Reforma profunda da normativa** que regula a actividade financeira a nivel europeo e español, para a súa maior claridade, simplicidade e transparencia.
+@@@ encomun-0489
+@t
+466. **Elevación dos cocientes de capital e provisións esixidos** ás entidades de crédito ata niveis que sirvan para contrarestar a asunción efectiva de riscos e o crecemento excesivo dos balances, garantan o seguimento estrito do criterio de prudencia e eviten a aparición de desequilibrios que requiran a inxección de capital por parte das institucións e organismos públicos.
+@@@ encomun-0490
+@t
+467. **Establecemento de chans regulatorios** que fixen uns mínimos que permitan realizar un control efectivo ao supervisor do adecuado recoñecemento do nivel de deterioración dos activos mediante a modificación da Lei 10/2014 de ordenación, supervisión e solvencia de entidades de crédito ou calquera outros desenvolvementos lexislativos que foren necesarios.
+@@@ encomun-0491
+@t
+468. **Limitación e sanción de todas aquelas prácticas especulativas alleas ao interese xeral** desenvoltas por operadores financeiros, entre eles e principalmente a creación e emisión de produtos financeiros complexos e a realización de operacións en curto nos mercados financeiros.
+@@@ encomun-0492
+@t
+469. **Establecemento de instrumentos de control e limitacións á titulización de activos** para evitar a asunción de riscos indebidos e o excesivo apancamento por parte dos axentes económicos.
+@@@ encomun-0493
+@t
+470. **Equilibrio financeiro.** Imposición de procedementos e ferramentas que garantan a máxima transparencia, o equilibrio das contas e a cobertura adecuada do risco por parte das entidades financeiras.
+@@@ encomun-0494
+@t
+471. **Equidade regulatoria.** Revisión da normativa vixente para dotala dun maior equilibrio, que evite a asimetría regulatoria, garanta a libre competencia e evite as posicións oligopólicas.
+@@@ encomun-0495
+@t
+472. **Contra os oligopolios.** Establecemento de límites legais que impidan aos socios maioritarios de entidades de crédito selo en máis dunha entidade.
+@@@ encomun-0496
+@t
+473. **Regulación da actividade dos grupos de presión** sobre instancias reguladoras e supervisoras para asegurar a súa transparencia e evitar prácticas irregulares.
+@@@ encomun-0497
+@t
+474. **Implantación de normativa que supedite a concesión de créditos á capacidade de reembolso do cliente,** e non só ás garantías subxacentes.
+@@@ encomun-0498
+@t
+475. **Limitación regulatoria do valor das garantías** na concesión de créditos.
+@@@ encomun-0499
+@t
+476. **Establecemento de medidas para o control efectivo das prácticas de refinanciamento de créditos.**
+@@@ encomun-0500
+@t
+477. **Implantación de normativa e recursos adecuados e suficientes para controlar e acoutar a actividade das Bigtech, as Fintech, e outras novas modalidades de actividade financeira,** tanto de novos axentes como de entidades consolidadas, de tal maneira que se garanta a protección dos clientes, o equilibrio e sustentabilidade dos seus balances, o seguimento de criterios de prudencia na asunción de riscos, a estabilidade financeira e a inexistencia de asimetrías regulatorias con outros axentes do sector.
+@@@ encomun-0501
+@t
+478. **Normativa sobre operacións.** Adaptación da normativa vixente e a nova normativa en desenvolvemento para regular non só aos axentes financeiros concretos, senón aos tipos de operacións realizadas, limitando de maneira tallante a existencia de prácticas de “banca na sombra”.
+@@@ encomun-0502
+@t
+479. **Modificación da regulación contable do sistema financeiro,** para supeditala ás necesidades supervisoras, dentro do marco das actuais Normas Internacionais de Información Financeira.
+@@@ encomun-0503
+@t
+480. **Maior control público sobre a creación do diñeiro.** Realización dos estudos pertinentes para avaliar a posibilidade e adecuación de impulsar un cambio do sistema actual de creación de diñeiro polos bancos privados cara a outro sistema baseado na creación de diñeiro só por parte de entidades públicas.
+@@@ encomun-0504
+@t
+481. **Separación entre aforro e especulación.** Restablecemento e adecuación da normativa para a separación da banca comercial e a banca de investimento.
+@@@ encomun-0505
+@t
+482. **Solución dos bancos “demasiado grandes para caer”.** Estudo e implantación dunha normativa que evite a conformación de bancos sistémicos mediante a segmentación corporativa dos seus negocios a nivel sectorial e territorial.
+@@@ encomun-0506
+@t
+483. **Salvagarda dos consumidores de produtos financeiros.** Desenvolvemento de normativa e plans de acción dirixidas á protección e salvagarda dos aforradores, investidores e consumidores de produtos financeiros, con obxecto de previr actuacións de abuso e falta de transparencia na comercialización destes produtos.
+@@@ encomun-0507
+@t
+484. **Devolución íntegra dos investimentos ás persoas afectadas pola colocación fraudulenta de participacións preferentes,** obrigacións subordinadas e outros produtos financeiros.
+@@@ encomun-0508
+@t
+485. **Establecemento de ferramentas e procedementos regulatorios e supervisores que garantan a non colocación de produtos financeiros** tóxicos a consumidores, pequenos aforradores e investidores.
+@@@ encomun-0509
+@t
+486. **Modificar a trasposición á lexislación española da Directiva MiFID 2** e o Regulamento MIFIR seguindo de maneira estrita criterios de priorización da protección dos pequenos aforradores e investidores.
+@@@ encomun-0510
+@t
+487. **Reforma restritiva da trasposición do artigo 24 da Directiva MiFID** para garantir a prohibición de remuneracións ligadas á colocación de produtos financeiros ou ao cumprimento de obxectivos na colocación destes produtos.
+@@@ encomun-0511
+@t
+488. **Disposición de medidas de control e supervisión adecuados e suficientes para garantir a eliminación de sistemas de incentivos,** comisións e/ou castigos que poidan xerar situacións de conflito de intereses nas prácticas de asesoramento financeiro a clientes e colocación de produtos financeiros a clientes.
+@@@ encomun-0512
+@t
+489. **Control garantista.** Garantir que os sistemas de control e supervisión dedicados á protección do cliente de entidades financeiras inclúan actuacións ex-ante, durante e ex-post.
+@@@ encomun-0513
+@t
+490. **Maior control do Banco de España.** Reinstaurar polo Banco de España, de maneira inmediata, a obrigatoriedade da necesidade de autorización previa para poder comercializar produtos financeiros nas sucursais das entidades de crédito ou por medios telemáticos.
+@@@ encomun-0514
+@t
+491. **Establecemento de criterios e procedementos obxectivos e claros.** Establecemento das medidas, procedementos e criterios oportunos e suficientes para que por parte da CNMV e o Banco de España realícense a valoración, avaliación e ditame sobre a adecuación e idoneidade dos diferentes produtos financeiros postos no mercado aos distintos perfís de entidade e de cliente, limitando en todo caso a posibilidade de interpretacións subxectivas contrarias a estes criterios por parte dos profesionais do asesoramento financeiro derivadas de carencias en materia de capacidade e coñecemento ou da concorrencia de situacións de conflito de intereses.
+@@@ encomun-0515
+@t
+492. **Certificación pública do asesoramento financeiro.** Establecemento das medidas necesarias para que, por parte dos organismos públicos pertinentes, desenvólvase un sistema público de formación e certificación en materia de asesoramento financeiro, así como un sistema público de acreditación da experiencia profesional para a obtención da certificación en materia de asesoramento financeiro.
+@@@ encomun-0516
+@t
+493. **En defensa dos dereitos de autónomos e pequenas empresas.** Reformar a Lei 3/2014, do 27 de marzo, pola que se modifica o texto refundido da Lei Xeral para a Defensa dos Consumidores e Usuarios e outras leis complementarias, aprobado polo Real Decreto Lexislativo 1/2007, do 16 de novembro, para ampliar a condición de consumidores aos autónomos e ás pequenas e medianas empresas na súa relación coas grandes corporacións.
+@@@ encomun-0517
+@t
+494. **Protección dos consumidores.** Establecer, a través da Lei de crédito inmobiliario, garantías aos dereitos dos consumidores e as súas familias, protexéndoos de condutas abusivas de entidades de crédito, taxadoras, intermediarios hipotecarios e asesores financeiros, así como mantendo condicións de transparencia na comercialización de créditos hipotecarios e a regulación das cláusulas destes contratos para evitar que sexan abusivas e contrarias á normativa europea e nacional de protección do consumidor.
+@@@ encomun-0518
+@t
+495. **Financiamento da rede da internet.** Incorporación dun canon ás operadoras de telecomunicacións destinado a financiar a ampliación da rede, que permanecerá en vigor ata alcanzar o obxectivo do 100% de cobertura.
+@@@ encomun-0519
+@t
+496. **Tarifas accesibles de conexión a internet.** O 10% do tráfico as instalacións actuais e das novas destinarase a tarifas accesibles baixo a xestión de Red.es.
+@@@ encomun-0520
+@t
+497. **Accesibilidade da rede.** Garantirase o acceso a unha conexión a internet de carácter básico, xunto ao impulso da competencia efectiva no sector das telecomunicacións que baixe esta factura ao nivel da media europea, incidindo con iso na mellora da accesibilidade para a poboación e da competitividade das pemes.
+@@@ encomun-0521
+@t
+498. **Evitar a fenda dixital e formar nun uso intelixente das tecnoloxías.** Estratexia de formación e alfabetización dixital, para que toda a cidadanía acceda en igualdade de oportunidades aos beneficios do proceso de dixitalización. Posta en marcha de recursos en todos os niveis do sistema educativo e de formación para o emprego, con especial atención ás medidas dirixidas a evitar a exclusión dixital.
+@@@ encomun-0522
+@t
+499. **Conectividade dixital de todo o territorio galego.** A dispersión demográfica e a orografía de Galicia ocasiona que o acceso a Internet e, en xeral, a implantación da banda ancha no rural galego estea moi atrasada. Iso é un hándicap económico e social, pois desanima a actividade industrial, dificulta o acceso da cidadanía á Administración e é un motivo engadido para o despoboamento. Xa que logo, debe resolverse e esta actuación é tan necesaria nesta época do século XXI como o Plan de Electrificación de Galicia o foi fai unhas décadas. Un importante aspecto deste asunto é que xa se conta aquí con empresas e centros tecnolóxicos que teñen as capacidades para levar a cabo esta tarefa, que será liderada por Red.es e sostida por investimentos públicos, de modo que levala a cabo produciría un empuxe importante no sector industrial das comunicacións dixitais.
+@@@ encomun-0523
+@t
+500. **Polígonos industriais conectados.** Investimentos para dotar de banda ancha de alta velocidade aos polígonos industriais e parques empresariais de Galicia.
+@@@ encomun-0524
+@t
+501. **Privacidade nas redes.** Estableceranse as proteccións necesarias para blindar o dereito á privacidade na rede, de maneira que as grandes corporacións tecnolóxicas non poidan facer negocio a partir da apropiación indebida dos nosos datos.
+@@@ encomun-0525
+@t
+502. **Dereitos civís e políticos na internet.** Do mesmo xeito que no mundo analóxico, eliminaranse as restricións penais e administrativas aos nosos dereitos civís e políticos na internet.
+@@@ encomun-0526
+@t
+503. **Conquistar a soberanía tecnolóxica e a liberdade na rede.** Para iso é necesario conquistar o control sobre os nosos datos e poder aproveitalos como un ben común, impulsar o sector do software e en particular das comunidades e empresas dedicadas ao software libre, unha arquitectura do internet das cousas aberta, neutral, interoperable e unha rede de infraestruturas de comunicacións de nova xeración, como 5G, orientándoa cara a unha rede compartida polas diferentes operadoras e usuarios públicos e privados, máis eficiente e con menos espazo privatizado.
+@@@ encomun-0527
+@t
+504. **Dixitalizar a Administración e reducir a burocracia.** Este avance cara ao fin dos papeis e a redución drástica da burocracia beneficiará ao conxunto da cidadanía, que tamén poderá exercer mellor o seu control democrático, e permitiranos ter unha Administración máis forte e mellor adaptada ao presente. Respectando a privacidade, os datos públicos despregaranse en formatos abertos, interoperables e accesibles, incluídos aqueles xerados por empresas privadas na execución de servizos públicos. Con isto conseguiremos unha Administración máis transparente e impulsar que as empresas e asociacións con menor capacidade para producir os seus datos poidan aproveitalos. A recollida de datos de carácter persoal limitarase a aqueles casos nos que sexa imprescindible e teña un fin concreto, co que reduciremos o risco de que eses datos se vexan comprometidos.
+@@@ encomun-0528
+@t
+505. **Plan de soberanía tecnolóxica das Administracións,** que tamén fortalecerá aos ecosistemas de pemes locais, dirixido á transición cara a tecnoloxías libres, no posible para o bo funcionamento da Administración, e á contratación de produtos e servizos de acceso aberto e que aumenten a autonomía técnica da Administración nun mundo dixital.
+@@@ encomun-0529
+@t
+506. **Dixitalización de Correos.** Implementarase un programa de investimento na dixitalización de Correos para que, en combinación con outras empresas públicas como AENA-Enaire e ADIF-Renfe, sitúese como un elemento crave da loxística en España, apostando por un sector de repartición pública con emprego digno e estable e abrindo espazos de mercado que disputar ás grandes corporacións da economía de plataforma.
+@@@ encomun-0530
+@t
+507. **Carácter público da Estratexia Nacional para o impulso do I+D+i.** Garantir o carácter público dos resultados de investigacións financiadas con fondos públicos, que deben ser de libre utilización e difusión.
+@@@ encomun-0531
+@t
+508. **Prioridade na investigación e aplicación de tecnoloxías que melloren o emprego** en función da relación innovación/volume-calidade do emprego xerado.
+@@@ encomun-0532
+@t
+509. **Promoción da investigación orientada ás necesidades sociais:** protección do medio ambiente, enerxías renovables e limpas, saúde laboral e ambiental.
+@@@ encomun-0533
+@t
+510. **Desenvolvemento de tecnoloxías xenéricas** e respectuosas co medio ambiente e a saúde pública.
+@@@ encomun-0534
+@t
+511. **Democratización da planificación, priorización e xestión dos programas de I+D+i,** que se basearán en criterios de rendibilidade social.
+@@@ encomun-0535
+@t
+512. **Crear condicións para que aumente o investimento en investigación,** pero mantendo niveis elevados de financiamento público en campos prioritarios. Limitación do papel dos grupos industriais na orientación da política tecnolóxica.
+@@@ encomun-0536
+@t
+513. **Inclusión da cohesión como criterio relevante para as propostas de investigación,** destacando as que poden resolver problemas nas comunidades autónomas con menores niveis tecnolóxicos.
+@@@ encomun-0537
+@t
+514. **Aplicación do principio de precaución na avaliación dos programas,** especialmente en Biotecnoloxía, Medio Ambiente, Telecomunicacións e Enerxía.
+@@@ encomun-0538
+@t
+515. **Recuperación e fomento da investigación en temas socioeconómicos,** con especial énfase en estudos de marxinación e exclusión social, emigración, discriminación, consecuencias sociais do paro e da precariedade laboral, e da exposición a tóxicos.
+@@@ encomun-0539
+@t
+516. **Establecemento dun orzamento mínimo dedicado a temas socioeconómicos en cada instrumento do programa.** Liña de financiamento para proxectos de investigación que respondan as demandas das organizacións sociais.
+@@@ encomun-0540
+@t
+517. **Xeración de Políticas integradas de participación** entre proxectos europeos e nacionais.
+@@@ encomun-0541
+@t
+518. **Cooperación científica e tecnolóxica** cos países en desenvolvemento.
+@@@ encomun-0542
+@t
+519. **Orientación dos recursos de I+D+i a aplicacións civís,** dándolle prioridade sobre o modelo de desenvolvemento vía innovación militar.
+@q
+Orientación dos recursos de I+D+i a aplicacións civís, dándolle prioridade sobre o modelo de desenvolvemento vía innovación militar.
+@@@ encomun-0543
+@t
+520. **Aposta pola innovación.** Converter a ciencia e a I+D+i nun puntal da nosa economía aumentando o investimento público en I+D+i ao 2% do PIB ao final da lexislatura. Con estes investimentos pódese chegar a liderar sectores como a produción de vehículos eléctricos, de enerxías renovables, naval e aeronáutica, intelixencia artificial, fármacos e biotecnoloxías. Neste investimento, as axudas directas superarán amplamente ao orzamento destinado a créditos, que se limitará a aqueles cuxa execución sexa moi probable, e garantirase que as subvencións a empresas se dediquen realmente a I+D+i e non a actividades xa consolidadas.
+@@@ encomun-0544
+@t
+521. **Reforzo da investigación, a transferencia e a democratización do coñecemento.** O sector público asumirá un rol de impulso e coordinación estratéxica da I+D+i. Reforzaremos a Axencia Estatal de Investigación, dotándoa dunha gran capacidade de investimento a través do Banco de Investimento (BITTE) e dunha gran unidade dedicada á transferencia, que nos permitirá aplicar os avances teóricos de fronteira á mellora da nosa industria, achegar novo coñecemento ao sector privado e aos sectores máis innovadores da nosa cidadanía, nun contexto de transparencia total. A política de transferencia e democratización do coñecemento debe ser unha prioridade da estratexia de I+D+i.
+@@@ encomun-0545
+@t
+522. **Creación dunha rede de comités estratéxicos sectoriais,** para que o sector público sexa un actor con capacidade para asumir riscos pero tamén para obter beneficios e orientar a I+D+i cara á creación de emprego de calidade e de valor social.
+@@@ encomun-0546
+@t
+523. **Plan de choque científico.** Reverter a expulsión de científicos e científicas cun plan de choque para situarnos ao nivel da Unión Europea na proporción de persoas dedicadas á investigación nunha lexislatura, cun aumento neto de 5.000 investigadores/as cada ano. Este plan implementarase en colaboración coas comunidades autónomas e os entes locais.
+@@@ encomun-0547
+@t
+524. **Estabilidade da carreira científica.** Un novo estatuto do persoal investigador establecerá uns criterios claros e obxectivos para acceder a cada nova fase, de maneira que ata un 75% das persoas que inician unha carreira científica poidan dedicarse de maneira estable á ciencia ou á educación superior, coidando especialmente as posicións posdoctorais, facilitando a mobilidade de científicos/as entre a academia e a empresa, estabilizando ao persoal precario dos centros de investigación, desenvolvendo unha carreira profesional para o técnico, administrativo e de servizos e sen negar aos e as investigadoras en formación dereitos recoñecidos ao conxunto de traballadores e traballadoras. Esta carreira nutrirase tamén de investigadores/as que abandonaron a carreira académica e de persoal docente e investigador a tempo completo que substitúa á actual proliferación de figuras docentes con baixos salarios, como os asociados/as.
+@@@ encomun-0548
+@t
+525. **Programa de retorno de investigadores/as no estranxeiro.** Cunha oferta dun contrato de catro anos de duración ao final do cal será posible a estabilización mediante criterios obxectivos e predeterminados.
+@@@ encomun-0549
+@t
+526. **Unha ciencia sen teito de cristal para as mulleres.** Estudo das causas concretas da brecha de xénero existente na ciencia.
+@@@ encomun-0550
+@t
+527. **Posta en marcha dun Plan Estratéxico de Vocacións Científicas e Tecnolóxicas** para reverter a desigualdade de base que fai que hoxe só un cuarto das estudantes de enxeñería e arquitectura sexan mulleres.
+@@@ encomun-0551
+@t
+528. **Introducirase o criterio de paridade** entre os criterios de avaliación académica.
+@@@ encomun-0552
+@t
+529. **A ANECA creará un selo de “Muller e Ciencia”** para certificar os centros con probada traxectoria na igualdade de oportunidades, considerando a presenza de mulleres nos postos directivos e nos grupos de investigación, a ausencia de precariedade na súa situación e a implementación de políticas de conciliación e de loita contra as violencias machistas.
+@@@ encomun-0553
+@t
+530. **A regulación da propiedade intelectual poñerase ao servizo da innovación, a ciencia e o progreso** en lugar de operar como unha barreira para o emprendemento. Xunto ao aumento do financiamento público, isto terá un efecto de arrastre sobre o investimento privado en I+D+i, que é unha das maiores debilidades do noso sistema.
+@@@ encomun-0554
+@t
+531. **Cara a unha ciencia aberta e accesible.** Para abrir o acceso á ciencia crearase unha rede de centros de innovación cidadá, como un punto de encontro entre a sociedade e a ciencia para actividades de divulgación e innovación. Impulsarase un plan de transición cara á ciencia aberta para evitar que o diñeiro público que financia as investigacións só publique os seus resultados en revistas científicas de grandes corporacións e acceso moi custoso para as nosas universidades e OPIs.
+@@@ encomun-0555
+@t
+532. **Apoiarase ás revistas científicas españolas** para que poidan aumentar o seu impacto e que publicar nelas sexa máis valorado.
+@@@ encomun-0556
+@t
+533. **Avaliación da Investigación.** Promoverase a adhesión das institucións científicas á Declaración de San Francisco sobre Avaliación da Investigación (DOURA).
+@@@ encomun-0557
+@t
+534. **Xestión dixital da ciencia,** cunha web de investigación que inclúa todas as convocatorias públicas calendarizadas e datos de investigadores/as, grupos, proxectos e centros.
+@@@ encomun-0558
+@t
+535. Observatorio para a defensa da transparencia no acceso e xestión das institucións investigadoras e universitarias.
+@@@ encomun-0559
+@t
+536. **Creación do Centro Nacional de Robótica Aplicada (CNRA).** O obxectivo desta medida é construír un polo de innovación en tecnoloxías dixitais aplicadas, con tres liñas de investigación principais en novos procesos industriais, de servizos e de mellora da vida das persoas dependentes.
+@@@ encomun-0560
+@t
+537. **Facilitar o acceso á tecnoloxía ás empresas.** Con plans específicos de financiamento e asesoramento para pemes (plan PEME 5.0), para a economía social (Plan Coopera 5.0) en moitos sectores, como as do ámbito agropecuario, e para startups, que atenda aos retos específicos nas súas fases de maduración, financiamento e conexión (Plan Startup 5.0).
+@@@ encomun-0561
+@t
+538. **Liña estratéxica de investimento en I+D+i e intelixencia artificial.** Liña de financiamento preferente dentro do sistema de ciencia e tecnoloxía a grupos de investigación no sector público e privado que se dediquen á investigación e transferencia na materia, para desenvolver sistemas de intelixencia artificial que non só poidan interaccionar de maneira fluída cos humanos, senón que permitirán tamén substituír sistemas rudimentarios de toma de decisións en distintos procesos tecnolóxicos e produtivos.
+@@@ encomun-0562
+@t
+539. **Axilización das obras para a conexión dos servizos ferroviarios de Alta Velocidade a Galicia.** Asumimos o cumprimento das obrigacións contraidas polo Estado para axilizar a finalización do tren de altas prestacións a Galicia e activar a execución da denominada Variante de Ourense e dos tramos en construción.
+@q
+Asumimos o cumprimento das obrigacións contraidas polo Estado para axilizar a finalización do tren de altas prestacións a Galicia e activar a execución da denominada Variante de Ourense e dos tramos en construción
+@@@ encomun-0563
+@t
+540. **Execución das obras de construción das estacións intermodais** en seguimento dos compromisos xa adquiridos polo Estado coa Xunta de Galicia e os concellos das principais cidades, garantindo que os proxectos terán o obxectivo de lograr unha intermodalidade real e efectiva, e que supoñerán unha mellora para a mobilidade nas propias cidades.
+@@@ encomun-0564
+@t
+541. **Tren de proximidade para as áreas metropolitanas galegas.** Se asume como prioridade o desenvolvemento de redes de tren de proximidade nas áreas Vigo-Pontevedra e A Coruña-Ferrol que, cumprindo todos os requirimentos poboacionais e de distancia, son as únicas de todo o Estado que aínda carecen do seu servizo, e planificar, igualmente, a extensión do tren de proximidade ao resto de cidades galegas.
+@@@ encomun-0565
+@t
+542. **Conexión Vigo-Porto do Eixo Atlántico.** Executar a saída sur ferroviaria de Vigo, adoptando as medidas necesarias que permitan definir compromisos temporais concretos e dotacións económicas para unha obra que supoñería a prolongación do Corredor do Eixo Atlántico con Portugal e que funcionaría como elemento facilitador para optimizar as conexións de proximidade na área Metropolitana de Vigo.
+@@@ encomun-0566
+@t
+543. **Desenvolvemento da conexión ferroviaria A Coruña-Ferrol.** Mellorar a conexión entre A Coruña e Ferrol, con actuacións en relación a: construción dunha variante (By- Pass) en Betanzos Infesta; mellora do trazado; desdobres da liña en diferentes tramos; electrificación da liña; establecemento de apeadeiros en núcleos de poboación importantes; incremento do número de circulacións e mellora das cadencias, con intervalos de tempo fixos en función do tipo de horario.
+@@@ encomun-0567
+@t
+544. **Mellora do tren convencional.** Dotar orzamentariamente proxectos para mellora do tren de media distancia con ampliación de servizos e frecuencias, e mediante a electrificación total da rede ferroviaria para avanzar cara a un sistema libre de consumo directo de combustibles fósiles.
+@@@ encomun-0568
+@t
+545. **Vertebración territorial.** Desenvolver un plan que garanta a conexión ferroviaria efectiva entre as principais cidades galegas e a súa interconexión coa rede de proximidade e de longa distancia, así como a intermodalidade con outros medios de transporte.
+@@@ encomun-0569
+@t
+546. **Modernización do Eixo Cantábrico ferroviario.** Rematar co abandono da liña do Cantábrico procedendo á modernización e reforma integral da liña de ancho métrico (antiga Feve) entre Ferrol e Gijón.
+@@@ encomun-0570
+@t
+547. **Seguridade ferroviaria.** Posta en servizo do sistema de seguridade ERTMS (European Rail Traffic Management System) no corredor do Eixo Atlántico de alta velocidade, así como na totalidade da vía Ourense-Santiago, axilizando o proceso para a súa operatividade.
+@@@ encomun-0571
+@t
+548. **Conexión ferroviaria dos portos galegos coas liñas de alta velocidade.** Desenvolvemento de infraestruturas ferroviarias que conecten os principais portos galegos (A Coruña, Vigo e Ferrol) coas liñas de alta velocidade integradas nos corredores europeos de mercadorías e a Rede Transeuropea de Transporte. O obxectivo das actuacións é o aumento da competitividade destes portos pola súa maior proximidade aos principais mercados, co consecuente incremento da actividade económica pola atracción de investimentos e o desenvolvemento empresarial que comportaría.
+@@@ encomun-0572
+@t
+549. **Investimento nas autoestradas do mar.** Plan de creación e fortalecemento de corredores marítimos desde os portos de Galicia para o transporte intercontinental de mercadorías. Para o impulso desta estratexia é imprescindible o aumento das dotacións asignadas para o reforzo da Autoestrada do Mar Vigo-Nantes e a apertura doutras novas autoestradas marítimas desde os portos de Vigo, A Coruña e Ferrol.
+@@@ encomun-0573
+@t
+550. **Consolidación e diversificación na actividade dos aeroportos de Galicia.** Estudo de alternativas e implantación dun plan de consolidación e diversificación da actividade aeroportuaria, co desenvolvemento de novas liñas de negocio como o de base de operacións de empresas de transporte aéreo de correo e pequeno paquetaxe, aproveitando o gran desenvolvemento desta actividade polo auxe das plataformas comerciais on line. Estes novos desenvolvementos servirían de impulso ao sector loxístico, que ten unha importante repercusión na apertura de novas oportunidades e nichos de mercado á industria manufactureira e o comercio.
+@@@ encomun-0574
+@t
+551. **Tecnoloxías avanzadas para a seguridade aeroportuaria.** Implantación e operativización inmediata de sistemas de axuda instrumental e sistemas de aproximación por coordenadas GPS diferencial (sistema de navegación por satélite GBAS), de todos os aeroportos que carezan deles ou que sufran demoras na súa aplicación.
+@@@ encomun-0575
+@t
+552. **Portos galegos: condonación de débeda e financiamento.** O Goberno do Estado debe garantir a igualdade de trato e consideración entre as diferentes autoridades portuarias galegas en relación ao acordado para o Consorcio Valencia 2007 nos termos relativos á adopción das medidas orzamentarias e normativas que procedan a efecto do financiamento estatal e asunción por parte do estado das débedas xa contraídas, ou que se xeren por parte das Autoridades Portuarias pola execución das infraestruturas de interese xeral en terreos portuarios ou necesarios para a súa operatividade, conectividade e competitividade. Afecta aos portos da Coruña, Ferrol-San Cribrao, Vigo e Vilagarcía. Neste sentido ínstase a condonar o préstamo de 200 millóns de euros outorgado por Portos do Estado á Autoridade Portuaria da Coruña para a construción do porto exterior de Punta Langosteira ou conceder unha axuda económica equivalente.
+@@@ encomun-0576
+@t
+553. **Convocar a Comisión de Seguimento dos convenios de 2004,** que abrían a porta á venda de terreos da fachada marítima coruñesa para o financiamento das obras do porto exterior de Punta Langosteira, co obxectivo de proceder á revisión dos mesmos para garantir a titularidade e a xestión públicas do conxunto do litoral portuario da Coruña.
+@@@ encomun-0577
+@t
+554. **Creación dun consorcio público** entre as distintas administracións con competencias no Porto da Coruña para a xestión pública destes terreos. Abordaremos unha modificación lexislativa para evitar a súa privatización.
+@@@ encomun-0578
+@t
+555. **Recuperar para o publico a AP-9.** Nos próximos anos rematan os períodos de concesión de explotación da maioría das autopistas de peaxe no estado, coa excepción da AP-9. E necesario que o estado rescate a AP-9 para rematar coa estafa das peaxes abusivas e a inaceptable prolongación do período concesional ata 2048.
+@q
+E necesario que o estado rescate a AP-9 para rematar coa estafa das peaxes abusivas e a inaceptable prolongación do período concesional ata 2048
+@@@ encomun-0579
+@t
+556. **Transferir as competencias sobre a AP-9 á Xunta de Galicia.** E preciso rematar coa anomalía de que a principal infraestuctura de comunicación de Galicia sexa unha competencia estatal.
+@q
+Transferir as competencias sobre a AP-9 á Xunta de Galicia.
+@@@ encomun-0580
+@t
+557. **Mellora de estradas de Galicia e a súa seguridade.** Deseño e execución dun Plan integral de recuperación, rehabilitación e reforma das autovías e estradas nacionais en Galicia que presentan tramos en mal estado, falta de mantemento e unha avanzada degradación produto da ausencia de investimentos na súa conservación.
+@@@ encomun-0581
+@t
+558. **Adecuación de tramos urbanos.** Estudo da Rede de Estradas do Estado en Galicia para delimitar aqueles tramos que actualmente teñen o perfil de travesías urbanas ou de tramos urbanos e que presentan problemas de seguridade viaria derivados do paso dunha vía nacional por localidades, núcleos de poboación ou zonas residenciais, e execución dos investimentos pertinentes.
+@@@ encomun-0582
+@t
+559. **Axilizar os proxectos das autovías en construción e cumprimento dos compromisos adquiridos cos concellos de Galicia en relación á mellora da rede viaria:** rehabilitación e melloras; articulación e humanización de espazos; construción de accesos, rotondas, enlaces e variantes; instalación e conservación de pantallas acústicas e sistemas antinéboa, desaugadoiros, beirarrúas, semáforos, pontes e pasarelas peonís, pasos inferiores, iluminación e paneis indicativos.
+@@@ encomun-0583
+@t
+560. **Xestión pública das autoestradas.** Recuperación para o público das autoestradas de peaxe. Non se renovarán as concesións de autoestradas a grandes corporacións, de maneira que se irán incorporando ao patrimonio común e abaratando ou convertendo en completamente gratuítos as peaxes. Mentres tanto, buscaranse fórmulas para reducir ou eliminar as peaxes naqueles tramos excesivamente caros ou que, de ser abertos, permitirían reducir os accidentes.
+@q
+Non se renovarán as concesións de autoestradas a grandes corporacións, de maneira que se irán incorporando ao patrimonio común e abaratando ou convertendo en completamente gratuítos as peaxes
+@q
+Recuperación para o público das autoestradas de peaxe. Non se renovarán as concesións de autoestradas a grandes corporacións
+@@@ encomun-0584
+@t
+561. **Eliminación dos privilexios fiscais das concesionarias.** Modificación da Lei 8/1972, de 10 de maio, de construción, conservación e explotación de autoestradas en réxime de concesión, para eliminar os privilexios fiscais para as empresas concesionarias.
+@@@ encomun-0585
+@t
+562. **Renovación do parque móbil automobilístico.** Aumento ata o 25% de coches eléctricos ou que funcionen con outras tecnoloxías alternativas aos combustibles fósiles nos turismos vendidos en España en 2025 e ata o 70% en 2030, para aproximarnos ao obxectivo do 100% en 2040. Apoio directo por parte do Estado ás empresas deste sector estratéxico en Galicia para que poidan adaptar as súas cadeas de montaxe á produción de coches eléctricos ou que funcionen con outras tecnoloxías alternativas aos combustibles fósiles e sen que o cambio do parque móbil supoña ningún custo engadido á economía das familias.
+@@@ encomun-0586
+@t
+563. **Creación dunha rede intelixente de infraestruturas de recarga.** Establecendo zonas prioritarias de instalación, creando redes máis eficientes e priorizando o seu carácter público. Todo iso dentro dun marco normativo que favoreza a xestión pública das redes de distribución eléctrica e baixo a acción da empresa pública de enerxía.
+@q
+un marco normativo que favoreza a xestión pública das redes de distribución eléctrica e baixo a acción da empresa pública de enerxía
+@@@ encomun-0587
+@t
+564. **Tecnoloxías para a mobilidade sustentable.** Establecemento de liñas de investimento prioritarias noutros elementos que apoiarán a implantación do coche eléctrico ou que funcione con outras tecnoloxías alternativas aos combustibles fósiles: industria de motores, tecnoloxía do hidróxeno, redes intelixentes, innovacións sociais para favorecer a mobilidade, etc.
+@@@ encomun-0588
+@t
+565. **Axudas á adquisición de vehículos non contaminantes.** Axudas á compra de vehículos eléctricos e/ou híbridos ou que funcionen con outras tecnoloxías alternativas aos combustibles fósiles. Mediante plans plurianuais que en función do vehículo cubrirán como mínimo entre o 15% e o 20% do prezo de adquisición.
+@@@ encomun-0589
+@t
+566. **Reforma da fiscalidade sobre vehículos de motor,** favorecendo a introdución dos modelos máis adecuados (por exemplo, aqueles con un peso e un consumo de materiais asociados á fabricación reducidos) e tendo en conta factores como a renda do comprador, á vez que se garante que esta progresiva substitución dos combustibles fósiles non vai correr a cargo das persoas usuarias.
+@@@ encomun-0590
+@t
+567. **Renovación do parque móbil público.** Programa destinado á substitución progresiva do parque móbil das Administracións Públicas por vehículos non contaminantes. Dotaranse medios económicos específicos para apoiar a renovación dos vehículos propios por parte das comunidades autónomas e os entes locais.
+@@@ encomun-0591
+@t
+568. **Mobilidade urbana intelixente, de calidade e socialmente xusta.** En coordinación coas diferentes administracións competentes, levaranse a cabo os estudos, as actuacións e os investimentos necesarios para maximizar a utilización do transporte público e baixo en emisións. Potenciarase o uso de vehículos eléctricos, bicicletas ou solucións públicas de transporte colectivo. Mellorarase a frecuencia e rutas dos servizos de mobilidade pública e implementaranse medidas para axustar o prezo dos diferentes servizos ao nivel de renda das persoas usuarias.
+@@@ encomun-0592
+@t
+569. **Plan estratéxico estatal da bicicleta.** Reforma do regulamento de circulación e lei de seguranza viaria. Estratexia de seguranza viaria orientada á seguridade de peóns e ciclistas con acougado de tráfico e velocidade 30 en cidades.
+@@@ encomun-0593
+@t
+570. **Fomentar a intermodalidade tren-bicicleta** cun mínimo de 10% de prazas que poidan levar unha bicicleta no tren para cumprir que un 10% dos desprazamentos sexan en mobilidade activa en bicicleta ao final da lexislatura.
+@@@ encomun-0594
+@t
+571. **Vías verdes.** Cesión de vías de tren en desuso ás comunidades autónomas para o equipamento de rutas ciclistas.
+@@@ encomun-0595
+@t
+572. **IVE reducido** na reparación e compra de bicicletas.
+@@@ encomun-0596
+@t
+573. **Tarxeta única de transporte gratuíto para menores de 26 anos.** Acceso gratuíto a transportes colectivos de ámbito urbano e metropolitano, comarcal e provincial para menores de 26 anos.
+@@@ encomun-0597
+@t
+574. **Prezos accesibles do transporte público para toda a poboación.** Acceso universal ao prezo máximo de 1 euro por traxecto, sen prexuízo de plans especiais para o mundo rural que poidan ter un custo inferior ou mesmo gratuíto. Tratarase sempre dunha medida vinculada a un aumento da calidade e frecuencia destes transportes conforme a novos plans de mobilidade sustentable que impulsen o transporte colectivo.
+@@@ encomun-0598
+@t
+575. **Aplicación informativa sobre transporte público.** As Administracións Públicas desenvolverán unha aplicación pública que integre toda a información sobre mobilidade dispoñible, os mecanismos de reserva e de pago dos servizos de mobilidade das grandes cidades e zonas metropolitanas, incluíndo todos os medios de transporte, como os proximidades, metro, autobuses, tranvías, taxi, bicicletas, patinetes, motocicletas eléctricas, etc. Esta é a maneira de que as Administracións aproveiten para o ben común os datos que xeramos e gobernemos a dixitalización a favor do horizonte verde e dos nosos intereses.
+@@@ encomun-0599
+@t
+576. **Reforma do mercado eléctrico.** Implantación dun prezo regulado para a produción eléctrica de orixe nuclear e hidráulica. As empresas propietarias de centrais nucleares e hidráulicas terán a obrigación de participar como contraparte, aos prezos regulados, en contratos bilaterais coa industria electrointensiva e comercializadoras reguladas e non reguladas. As porcentaxes mínimas da produción total de enerxía de orixe nuclear e hidráulica, así como o prezo co que deberán ofrecerse nestes contratos, establecerase por períodos trianuais e anuais respectivamente, compasados co calendario de peche de centrais nucleares e o desenvolvemento de enerxías renovables.
+@@@ encomun-0600
+@t
+577. **Baixada de prezos da enerxía.** A repartición da enerxía a prezos regulados entre industria e comercializadoras reguladas e non reguladas terá en conta, no primeiro caso, o estatuto da industria electrointensiva e no segundo, garantir a todos os cidadáns e en particular aos máis vulnerables o acceso á electricidade como un ben esencial.
+@@@ encomun-0601
+@t
+578. **Garantir prezos competitivos, xustos e estables para a industria electrointensiva e as renovables.** Regular no estatuto da industria electrointensiva o volume e condicións de participación desta industria en contratos bilaterais a prezos regulados, así como o acceso a liñas de axuda directa, ao amparo das directrices da Comisión Europea para concesión de axudas de Estado. A regulación terá, como mínimo, un horizonte trianual, de forma que empresas como ALCOA, Ferroatlántica ou Megasa dispoñan de enerxía a prezos competitivos e estables.
+@@@ encomun-0602
+@t
+579. **Sistema de retribucións ás electrointensivas.** Con carácter voluntario, aquelas industrias electrointensivas que o desexen poderán obter ingresos complementarios, participando nun novo servizo de xestión da demanda de interrumpibilidade con regulación anual, que actuará como un elemento máis de balance no sistema eléctrico, e que será retribuído de acordo co valor da súa participación na integración de enerxías renovables e a minimización de picos de prezo no mercado eléctrico.
+@@@ encomun-0603
+@t
+580. **Control público da distribución eléctrica.** Aplicación ás empresas de distribución dos criterios de independencia ao respecto doutras actividades do sector eléctrico, limitacións no accionariado e nos órganos de dirección que ten actualmente Rede Eléctrica de España. O Estado, a través da SEPI e outros organismos autonómicos e locais, adquirirá o 20% das accións destas empresas, por un valor aproximado de 5.850 millóns de euros segundo datos da CNMC. Nunha primeira fase manteranse a distribución territorial e empresas actuais, para máis adiante, mediante transferencia de activos, realizar unha homoxeneización territorial. O obxecto desta proposta é o de contar con ferramentas para cambiar o paradigma de xeración centralizada a distribuída, así como facilitar o autoconsumo e a penetración das enerxías renovables. Á súa vez, evitarase a redución dos investimentos en territorios, como Galicia, nos que hai unha gran dispersión e decrecemento poboacional. Coa execución desta proposta España poñeríase ao nivel do resto da Unión Europea, onde salvo no caso do Reino Unido o control público da distribución eléctrica é a norma.
+@q
+O Estado, a través da SEPI e outros organismos autonómicos e locais, adquirirá o 20% das accións destas empresas
+@@@ encomun-0604
+@t
+581. **Creación dunha empresa pública de enerxías renovables.** Configurar un novo marco institucional e produtivo baixo control democrático, coa creación dunha empresa que lidere a transición cara a un novo modelo enerxético. Desempeñará un rol activo na instalación de enerxías renovables, empuxará cara á transformación do mercado eléctrico e fará posible que cumpramos os obxectivos marcados en acordos internacionais. Pola importancia destes obxectivos, tamén se ocupará de implementar unha factura da luz máis baixa e garantir que ninguén sofre pobreza enerxética. Ao mesmo tempo traballará de forma coordinada coas empresas públicas municipais que se crearon ou se poidan crear para a comercialización e xestión da súa propia enerxía.
+@q
+Creación dunha empresa pública de enerxías renovables.
+@@@ encomun-0605
+@t
+582. **Transición cara a unha enerxía limpa.** Reducir a produción enerxética primaria baseada en combustibles fósiles á metade nunha década e alcanzar o 100% da produción de fontes renovables en 2040.
+@q
+Reducir a produción enerxética primaria baseada en combustibles fósiles á metade nunha década e alcanzar o 100% da produción de fontes renovables en 2040
+@q
+Reducir a produción enerxética primaria baseada en combustibles fósiles á metade nunha década e alcanzar o 100% da produción de fontes renovables en 2040.
+@@@ encomun-0606
+@t
+583. **Garantía de mantemento do emprego.** Garantirase por lei que, antes de que se perda un emprego do sector dos combustibles fósiles, crearanse dous empregos con condicións laborais idénticas ou mellores, na mesma comarca e que terán prioridade absoluta de acceso a eles as persoas afectadas.
+@@@ encomun-0607
+@t
+584. **Creación de 600.000 empregos no sector de enerxías renovables en 20 anos.** Mobilizar un 2,5% do PIB anual de capital público e privado, para reducir as nosas emisións de CO2 á metade nunha década e un 90% en 2040, cumprindo así os obxectivos do Panel Intergobernamental de Cambio Climático da ONU, o que xeraría grandes oportunidades de emprego no sector.
+@@@ encomun-0608
+@t
+585. **Fin do fracking.** Prohibición dá extracción de hidrocarburos polo método dá fractura hidráulica. De acordo co establecido no Acordo do Clima de París, asinado e ratificado por España, e con obxecto de evitar as consecuencias irreversibles desta práctica de extracción sobre o medio ambiente, a saúde e a seguridade das poboacións, non se autorizarán máis licenzas para exercer tal método no territorio español e traballarase para eliminar as licenzas existentes.
+@@@ encomun-0609
+@t
+586. **Peche das centrais nucleares.** Promover o desmantelamento das centrais nucleares debe ir acompañado dun plan de desenvolvemento das enerxías renovables e da dotación de programas e recursos suficientes á transición xusta nas comarcas afectadas. Elaborar un estrito calendario para iniciar o peche e desmantelamento destas instalacións. O financiamento dos plans de dinamización de cada comarca debe ser asumida polo Estado e polas empresas propietarias das centrais. Así mesmo os custos de desmantelamento e da xestión dos residuos radioactivos correrán a cargo das mesmas empresas propietarias.
+@q
+Elaborar un estrito calendario para iniciar o peche e desmantelamento destas instalacións.
+@@@ encomun-0610
+@t
+587. **Peche definitivo daquelas centrais térmicas de carbón que non se adapten aos límites de emisións fixados pola Unión Europea.** As centrais térmicas de carbón que non realicen a adaptación das súas instalacións para cumprir coas esixencias en materia de emisións contaminantes antes do 30 de xuño de 2020 deberán clausurar a súa actividade, eliminando a posibilidade de que sigan funcionando cun límite máximo de horas anuais. No caso de Galicia, este peche afectará á central de Meirama, cuxos investimentos non foron comprometidos, mentres que a central das Pontes xa aprobou o seu plan de adaptación. Nun medio prazo, e en consonancia cos calendarios de desenvolvemento das instalacións de enerxía renovable, deberá atenderse á eliminación da produción polo método das térmicas de carbón.
+@q
+Nun medio prazo, e en consonancia cos calendarios de desenvolvemento das instalacións de enerxía renovable, deberá atenderse á eliminación da produción polo método das térmicas de carbón.
+@@@ encomun-0611
+@t
+588. **Reabsorción de persoal.** En todos os casos, implantaranse medidas para a reabsorción dos traballadores destas empresas noutras actividades ligadas á industria das enerxías renovables.
+@@@ encomun-0612
+@t
+589. **Programas de transición para zonas afectadas.** Implantaranse tamén programas de transición socioeconómica para as comarcas afectadas polos peches, cos correspondentes investimentos económicos con cargo aos Orzamentos Xerais do Estado.
+@@@ encomun-0613
+@t
+590. **Planificación do Sistema Gasista.** Tramitarase de maneira urxente un Plan de desenvolvemento do sistema gasista, para cubrir o baleiro legal existente tras a finalización do Plan 2008-2016. O obxecto desta medida é o de contar cunha ferramenta de transparencia regulatoria que permita establecer as necesidades existentes neste ámbito, fixar un calendario de actuacións, asegurar os abastecementos á poboación en condicións adecuadas, tramitar os procedementos relativos a novas plantas e instalacións, e revisar aquelas instalacións sobre as que recaen indicios de graves irregularidades en materia ambiental, de saúde e seguridade, como o caso da planta de Reganosa na Ría de Ferrol.
+@@@ encomun-0614
+@t
+591. **Recuperación para a xestión pública das centrais hidroeléctricas galegas a medida que vaian rematando as concesións.** Cumprimento da Lei de Augas e compromiso de non sacar a concurso público a xestión das centrais hidroeléctricas de Galicia ás que lle caduquen a concesión e que a súa xestión pase a ser pública. Tramitación sen atrasos dos expedientes de reversión de saltos hidroeléctricos.
+@@@ encomun-0615
+@t
+592. **Restitución ás comarcas afectadas.** Destinar os beneficios das centrais de xestión pública á restitución económica e social nos concellos afectados polas instalacións hidroeléctricas e a outros fins de utilidade pública ou interese social ou ambiental.
+@@@ encomun-0616
+@t
+593. **Autoconsumo enerxético.** Derrogación do Real Decreto 900/2015, de 9 de outubro, e aprobación dunha normativa que permita o desenvolvemento do autoconsumo eléctrico, coas seguintes características básicas: (1) A enerxía autoconsumida instantáneamente queda libre de calquera tipo de imposición. (2) A enerxía vertida ao sistema eléctrico será xustamente retribuida por parte da empresa comercializadora (mediante a cancelación da cantidade de kilovatio hora consumida da rede ou por medio dun saldo económico). (3) Establecemento duns trámites administrativos áxiles.
+@@@ encomun-0617
+@t
+594. **Liña de axudas directas ao investimento de pequenas e medianas instalacións renovables.** Parte destas novas instalacións estarán promovidas por entidades locais, cidadás ou cooperativas para o consumo eléctrico de proximidade. Así mesmo implantarase unha liña de apoio para reparar a situación dos pequenos investidores prexudicados polo “machadazo ás renovables”.
+@@@ encomun-0618
+@t
+595. **Promoción de modelos cooperativos para a produción e oconsumo.** Establecerase unha regulación que favoreza as instalacións de autoconsumo compartido.
+@@@ encomun-0619
+@t
+596. **Rehabilitación enerxética.** Rehabilitación de 500.000 vivendas ao ano para a eficiencia enerxética e a redución da factura da luz. Incluirá o illamento térmico, a instalación de sistemas de calefacción e auga quente eficientes, e a iluminación de baixo consumo. Darase prioridade aos fogares e barrios máis vulnerables e a edificios situados en zonas menos poboadas conforme ás garantías de xustiza social e territorial. A consecuencia destas intervencións as familias poden chegar a reducir nun 50% o seu consumo de enerxía e aforrar unha media de 400 euros anuais. Ao mesmo tempo, crearanse miles de empregos nun sector tan castigado como é o da construción.
+@@@ encomun-0620
+@t
+597. **Apoio á eficiencia enerxética das empresas.** As empresas tamén se beneficiarán deste plan de rehabilitación a través dunha liña de subvencións para a adopción de tecnoloxías máis eficientes.
+@@@ encomun-0621
+@t
+598. **Tecnoloxías para o almacenamento enerxético.** Liña de investimento público-privado de alto impacto para desenvolver novas tecnoloxías de baterías. Aposta polo desenvolvemento dunha industria innovadora de alto valor engadido que permitirá, por unha banda, aproveitar mellor as renovables e compensar vales puntuais na xeración mediante un mellor almacenamento da enerxía e, doutra banda, mellorar a autonomía dos coches eléctricos e crear unha importante industria auxiliar que dea apoio á súa fabricación.
+@@@ encomun-0622
+@t
+599. **Implantar a Axenda 2030 e os seus Obxectivos de Desenvolvemento Sustentable (ODS).** A través dunha estratexia de desenvolvemento sustentable, que aposte pola súa vertente internacional e centrada na loita contra a pobreza, as desigualdades e a sustentabilidade ambiental. A tal fin, aplicarase un plan de desenvolvemento sustentable con marcos de acción concretos no que se incorporen mecanismos de seguimento, avaliación e auditoría social para o correcto cumprimento do mesmo. Este plan incluirá un mecanismo específico de Coherencia de Políticas para o Desenvolvemento (CPD), co fin de evitar os impactos negativos que calquera política pública puidese ter na contribución de España aos Obxectivos de Desenvolvemento Sustentable.
+@@@ encomun-0623
+@t
+600. **Plan de saneamento integral das rías e os seus ecosistemas en Galicia.** O Goberno do Estado deberá dar prioridade nos seus orzamentos á protección da calidade das augas das Rías, nos traballos de dragaxe e na dotación económica de programas de restauración dos ecosistemas naturais das rías e as súas contornas.
+@@@ encomun-0624
+@t
+601. **Desenvolvemento e mellora dos sistemas de saneamento.** Incremento dos investimentos en sistemas de saneamento e depuración de augas nas cidades galegas e nos municipios de tamaño pequeno e mediano, e cooperación coa Xunta de Galicia para acurtar os prazos de execución da construción das novas infraestruturas de saneamento. Traballaremos cos distintos axentes implicados para reducir o vertido de lixo no mar.
+@@@ encomun-0625
+@t
+602. **Protección do medio mariño e a súa contorna.** Invalidaremos as modificacións da Lei de Costas e impulsaremos un novo modelo de protección do litoral que teña en conta criterios xeomorfolóxicos e paisaxísticos.
+@@@ encomun-0626
+@t
+603. **Desenvolveremos unha Planificación Estratéxica Mariña** para o conxunto do Estado, e particularmente para Galicia, que sente as bases para as distintas actividades humanas no medio mariño e na que se primará o desenvolvemento das enerxías renovables e a protección dos nosos ecosistemas.
+@@@ encomun-0627
+@t
+604. **Desenvolvemento efectivo da Directiva Europea de Estratexias Mariñas** por medio de dotacións económicas adecuadas e suficientes con cargo aos Orzamentos Xerais do Estado.
+@@@ encomun-0628
+@t
+605. **Investigación do medio mariño.** Incluiremos no Programa Nacional de Investigación Científica un subprograma encamiñado a desenvolver a investigación do medio mariño, con obxecto de promover o desenvolvemento das enerxías renovables mariñas e a protección do medio ambiente.
+@@@ encomun-0629
+@t
+606. **Divulgación das áreas mariñas protexidas e do seu valor natural.** Incluiremos ditas áreas nas estratexias estatais e autonómicas de promoción turística e educación ambiental. Incrementaremos o impacto positivo de devanditas áreas nas poboacións costeiras máis próximas.
+@@@ encomun-0630
+@t
+607. **Etiquetado específico para o peixe e o marisco extraído mediante artes non destrutivas** permitidas no interior das reservas mariñas.
+@@@ encomun-0631
+@t
+608. **Derrogación da prórroga da concesión a ENCE.** Fiscalizar os incumprimentos da concesión e facer efectiva a derrogación da prórroga por 60 anos da concesión de ocupación de dominio público marítimo-terrestre na ría de Pontevedra outorgada a ENCE en xaneiro de 2016. Modificación daqueles artigos da Lei 2/2013, do 29 de maio, e a Lei 22/1988, do 28 de xullo, de Costas, que permiten este tipo de concesións en contra dos dereitos ambientais e de saúde da cidadanía. Implantaranse as medidas oportunas para a recolocación do persoal desta empresa no marco do Plan de transición enerxética, que estipula que por cada posto de traballo que se elimine crearanse dous con condicións laborais idénticas ou mellores na mesma comarca.
+@@@ encomun-0632
+@t
+609. **Peche de REGANOSA.** Garantir o cumprimento das resolucións xudiciais e o respecto á legalidade vixente no caso da empresa gasística REGANOSA, para o seu peche e retirada das instalacións situadas na Ría de Ferrol. Implantaranse as medidas oportunas para a recolocación do persoal desta empresa no marco do Plan de transición enerxética, que estipula que por cada posto de traballo que se elimine crearanse dous con condicións laborais idénticas ou mellores na mesma comarca.
+@@@ encomun-0633
+@t
+610. **Protección e loita contra os incendios forestales.** Aumentar a dotación de medios e recursos estatais de prevención e extinción de lumes forestais en Galicia.
+@@@ encomun-0634
+@t
+611. **Evitar a especulación con terreos calcinados.** Modificar o artigo 50.1 do texto consolidado dá Lei 43/2003, de 21 de novembro, de Montes, para acoutar e limitar as excepcións á limitación no cambio de uso do chan calcinado nun período de 30 anos posterior a un incendio forestal.
+@@@ encomun-0635
+@t
+612. **Limitacións ás plantacións de eucalipto.** Incluír na estratexia para facer fronte ao Cambio Climático a necesidade de acoutar a expansión das plantacións de eucalipto por ser especies pirófitas que facilitan a propagación rápida de incendios.
+@@@ encomun-0636
+@t
+613. **Inclusión do Eucalyptus nitens no Catálogo Español de Especies Exóticas Invasoras,** regulado polo Real Decreto 630/2013, de 2 de agosto, e a adopción das medidas de prevención e loita derivadas da mesma, seguindo o criterio do Comité Científico do Ministerio de Agricultura e Pesca, Alimentación e Medio Ambiente. Aprobación dunha moratoria para novos cultivos de eucalipto ata a tramitación destes procedementos.
+@@@ encomun-0637
+@t
+614. **Restauración hidrolóxico-forestal.** Establecer un acordo de colaboración coa Xunta de Galicia para dotar economicamente un plan de restauración dos ecosistemas e de repoboación con especies autóctonas que axuden a restaurar a biodiversidade. Darase prioridade á restauración de zonas afectadas polos incendios, con accións específicas no Parque Natural dos Ancares e no Parque Natural A Baixa Limia-O Xurés.
+@@@ encomun-0638
+@t
+615. **Impulso de proxectos de implementación e extensión de modelos de custodia do territorio.** A custodia do territorio é unha figura que ampara as prácticas de xestión de espazos naturais de maneira participada acompañando o aproveitamento dos recursos endóxenos coa conservación da diversidade biolóxica, a paisaxe e o patrimonio cultural de lugares concretos, xa sexan públicos Concellos) ou privados (particulares). Busca facilitar as iniciativas sociais e sobre todo de voluntariado, implicadas na conservación da natureza, a paisaxe e o patrimonio cultural en leiras privadas e municipais, e nas que os principais protagonistas serán, por unha banda, as persoas propietarias, e por outro, unha entidade de custodia que lle asesora para levar a cabo unha xestión da súa leira orientada á conservación dos seus valores e recursos. Dada a positiva experiencia deste tipo de iniciativas nos últimos anos, realizarase unha aposta decidida para a extensión do modelo e o desenvolvemento destas iniciativas nas mellores condicións posibles.
+@@@ encomun-0639
+@t
+616. **Nova Lei de Protección da Paisaxe.** Crearemos unha Lei de Protección da Paisaxe que promova valorar e utilizar a paisaxe a partir do principio de precaución e non permita as actuacións ou intervencións que teñan un impacto irreversible sobre el. Unificaremos as políticas de paisaxe e incorporaremos unha planificación e protección de leste na ordenación do territorio. Neste sentido, fomentaremos a planificación participativa segundo o estipulado no Convenio Europeo da Paisaxe, para que sexa a propia poboación quen defina os obxectivos de calidade da paisaxe que habita.
+@@@ encomun-0640
+@t
+617. **Preservación dos espazos naturais.** Fortalecemento dos 6 parques naturais de Galicia e impulso á declaración de novos parques naturais como o do Courel.
+@@@ encomun-0641
+@t
+618. **Protección e rexeneración de bens naturais.** Apoio estatal á protección e rexeneración de es pazos naturais, como Illa Pancha, en Ribadeo; praia de Covas, en Viveiro; ecosistema das marismas da Xunqueira e a praia do Areal, en Pobra do Caramiñal; lugar de Esteiro, en Boiro; praia de Bestarruza en Mugardos; areal de Altar, en Barreiros; praia de Arealonga, en Foz; praia de Aguete en Marín; praia Carabuxeira e praia da Lanzada en Sanxenxo e O Grove; e os ríos Azúmara, Miño e Támega, entre outros.
+@@@ encomun-0642
+@t
+619. **Plan de descontaminación de lindano.** Os informes sobre altos índices de contaminación por lindano en distintas zonas dos municipios de Porriño e Tui provocaron unha gran alarma social. Dada a envergadura do problema e a súa complexidade, consideramos fundamental a inmediata actuación do Goberno mediante a dotación de fondos que permitan a elaboración e implementación dun plan de descontaminación nas áreas afectadas.
+@@@ encomun-0643
+@t
+620. **Paralización de obras que ameazan a espazos naturais.** Compromiso de abandono dos proxectos de construción da autoestrada A-57, dado que xa existe unha autovía paralela a esta, a AP-9, e que o proxecto conta cunha alerta ambiental importante.
+@@@ encomun-0644
+@t
+621. **Prohibir a mercantilización da auga.** Modificación do marco normativo para prohibir a compravenda de dereitos concesionales con relación á auga, evitando a conversión dun ben común nun produto financeiro e favorecendo a soberanía e a garantía de abastecementos á poboación.
+@q
+Modificación do marco normativo para prohibir a compravenda de dereitos concesionales con relación á auga, evitando a conversión dun ben común nun produto financeiro
+@@@ encomun-0645
+@t
+622. **Auga pública.** Recuperar para o público e coa máxima transparencia toda a xestión da auga nunha lexislatura. Proceso coordinado entre as administracións central, autonómicas e locais, que incluiría a reversión e paralización das privatizacións da subministración, a rega, o saneamento e a depuración de augas.
+@q
+Recuperar para o público e coa máxima transparencia toda a xestión da auga nunha lexislatura.
+@q
+Recuperar para o público e coa máxima transparencia toda a xestión da auga nunha lexislatura
+@@@ encomun-0646
+@t
+623. **Novo modelo de xestión da auga.** Abandonar a política de grandes encoros e avanzar cara a unha xestión intelixente, eficiente e ecolóxica da auga. Implantación dun sistema acorde á “nova cultura da auga”, que introduza criterios de eficiencia a partir da xestión da súa demanda, única estratexia eficaz para mitigar episodios extremos e cada vez máis frecuentes como secas e crecidas, á vez que serve para construír un sector agropecuario moderno, innovador e sustentable.
+@@@ encomun-0647
+@t
+624. **Lei de Augas.** Elaboraremos unha nova Lei de Augas, en sintonía coa Directiva Marco da Auga, que garanta como un dereito o acceso á auga de calidade e, así mesmo, conserve os caudales ecolóxicos e o bo estado dos ríos, acuíferos e outras masas de auga.
+@@@ encomun-0648
+@t
+625. **Democratización dos organismos de conca** ao incorporar aos sectores ata agora excluídos dos órganos de xestión e decisión de devanditos organismos, como son os colectivos de defensa do uso sostible do auga e da conservación dos ríos.
+@@@ encomun-0649
+@t
+626. **Revisión dos Plans Hidrolóxicos** para garantir a súa plena coherencia coa Directiva Marco do Auga e que resulten máis eficaces á hora de alcanzar e manter o bo estado ecolóxico.
+@@@ encomun-0650
+@t
+627. **Impulso de plans de prevención de inundacións,** cunha correcta xestión dos territorios fluviales e as súas zonas inundables, de acordo coa Directiva europea de xestión do risco de inundacións.
+@@@ encomun-0651
+@t
+Non deixan de ter razón aqueles que pensan que a democracia é a loita polo poder da cidadanía contra as oligarquías. Non podemos perder de vista iso: non houbo nunca xentilezas de quen acapara o poder. Calquera logro foi froito da unidade de acción cidadá, das maiorías sociais. Cómpre non perder de vista ese camiño.
+
+O capitalismo salvaxe ten unha clara folla de ruta que precisa da complicidade dos Estados-Nación e require dunha cidadanía submisa e resignada. O medo que inocula (a perder o traballo, a vida, a identidade...) repercute nas loitas e reivindicacións e na nosa relación co “outro”, sexa este diferente por etnia, relixión, ideoloxía política, condición sexual ou condición de clase (xenofobia, homofobia, aporofobia, racismo...), a quen veremos, a priori, con desconfianza e a quen rexeitamos. Se vencemos ese medo, teremos un inicio para avanzar nun Estado de Dereito real e efectivo. Pero cómpre recuperarmos a hexemonía na rúa, nos debates, no imaxinario e na cultura.
+@@@ encomun-0652
+@t
+Mais o que non debemos facer nunca é empregar as súas ferramentas para pensar inxenuamente que o venceremos. Ese foi o gran erro histórico da socialdemocracia: privatizar servizos públicos, aplicar copagos para acceder a ditos servizos, degradar dereitos laborais e outros, manter en situación irregular milleiros de persoas, rebaixar impostos á oligarquía, sen ter en conta, ou sí, que sería peor, que así favorecían a imposición deste sistema hoxe hexemónico.
+
+Unha das ferramentas empregadas é convencer á cidadanía de que a política é algo malo, algo negativo, e que os políticos son todos iguais, mentireiros e corruptos. Queren exteriorizar a idea de suxeito político e suspender a cultura crítica, democrática. Así, teñen vía libre para impoñernos as súas “solucións” austericidas, disfrazadas de sentido común e cientifismo. Todo isto crea desafecto pola política, individualismo e unha redución das pretensións para que cada cal se preocupe só dos seus propios asuntos
+
+A actual distancia e desafecto que separan á cidadanía das persoas que a representan só pode reducirse se se poñen en marcha procesos que permitan camiñar cara a unha democracia mais deliberativa e participativa. Poder intervir e decidir nos asuntos da res publica só pode incidir en mellorar e afortalar a nosa democracia.
+@@@ encomun-0653
+@t
+A democracia participativa pon a cidadanía no centro da política e da economía, e permite a súa participación na toma de decisións dos gobernos, na planificación, execución e control das políticas públicas, así como na xestión dos servizos públicos. Para chegarmos a ese estadio desexado, temos que reformar o xeito de facer política e mudar a maneira en que concibimos a res publica, pois a participación e a transparencia esixen un xiro político, económico, social, cultural e ético.
+
+Se somos quen de realizarmos ese xiro, poderemos extirpar o cancro da corrupción que, día tras día, non deixa de manifestarse para anoxo da Democracia. A sentenza da Gürtel, que provocou a caída de Rajoy, o coñecemento das cloacas salferidas das escoitas ilegais do comisario Villarejo, requiren que se adopten con urxencia as medidas precisas para frear de forma drástica a comisión de novos delitos, así como para perseguir a corruptos e corruptores ata que desapareza a atmosfera actual de impunidade.
+@@@ encomun-0654
+@t
+A xustiza non pode ser un ente exterior ao goberno democrático. O equilibrio dos tres poderes (executivo, lexislativo e xudicial) non pode racharse en beneficio exclusivo dun deles en función dos tempos que se vivan. Ningún dos tres poderes pode estar libre do control democrático. Corremos o risco da “demarquía”, isto é, que se dea unha constitucionalización do dereito privado que expulse ou marxine o goberno das persoas polo goberno das leis ideadas por unha minoría de ricos e expertos: a oligarquía. Esta demarquía, que se contrapón á democracia mesmo representativa, ataca os piares do que debe ser un Estado forte, ou mais ben, a oligarquía usou as institucións e ditou leis para someter á cidadanía e transformar desde dentro a funcionalidade mesma do Estado.
+
+Por iso, unha xustiza ao servizo dos poderosos, tal como o significan a reforma do Código Civil, o Enxuizamento Criminal, ou a Lei Mordaza, só serve para eliminar o carácter público da xustiza. Serve para rachar co principio da gratuidade e da universalidade. A propia idea de xustiza que ten este modelo atenta contra a soberanía popular e as liberdades individuais. Esta situación esixe un traballo a medio e longo prazo destinado a recuperar as institucións democráticas para que estean ao servizo das persoas.
+@@@ encomun-0655
+@t
+Ao mesmo tempo, cómpre dispoñer as ferramentas necesarias para loitarmos contra a fraude fiscal e desmontar a enxeñería fiscal destinada a desbaldir recursos do público para lucrar os petos duns poucos. Son moitos os eidos que merecen unha actuación preventiva rigorosa en materia de corrupción, tal como os planeamentos urbanísticos, recalificacións de solo público e as licenzas, convenios e acordos de diversa índole.
+
+Mais democracia é tamén saber ser terra de acollida e de convivencia intercultural. Baixo unha óptica criminalizadora, a persoa migrante convertéuse en rexeitada polo sistema institucional debido a unha mala Lei de Estranxeiría que cómpre derrogar. O racismo frío da norma institucional, unido coa crise e a ausencia dunha verdadeira política de inclusión e convivencia intercultural, favoreceron o xurdimento do racismo quente, o que dá folgos a organizacións de ultradereita. Pero todas as organizacións políticas con responsabilidade de goberno aplicaron as devolucións en quente, violando dereitos humanos fundamentais ou organizando voos de deportación de migrantes. Estas prácticas deben ser borradas do quefacer do Estado que queremos.
+@q
+debido a unha mala Lei de Estranxeiría que cómpre derrogar
+@q
+aplicaron as devolucións en quente, violando dereitos humanos fundamentais ou organizando voos de deportación de migrantes. Estas prácticas deben ser borradas do quefacer do Estado que queremos.
+@q
+todas as organizacións políticas con responsabilidade de goberno aplicaron as devolucións en quente, violando dereitos humanos fundamentais ou organizando voos de deportación de migrantes. Estas prácticas deben ser borradas do quefacer do Estado que queremos.
+@@@ encomun-0656
+@t
+Un país sen memoria é un país destinado a cometer os mesmos erros do pasado. Hoxe, cando se produce un revisionismo que tende a relativizar o carácter violento da Ditadura franquista, cando se vólve a un esencialismo centralizador perigoso, cómpre non permitir a manipulación da memoria democrática deste país. Por iso, compre aprobar unha Lei que obrigue aos poderes públicos a desenvolver políticas de memoria democrática que atendan a tres dereitos fundamentais: reparación, xustiza e verdade.
+
+Por último, os seres humanos non vivimos sós neste mundo. O progreso cara a unha sociedade máis igualitaria e xusta ten que ir vinculado a un desenvolvemento moral que avance na defensa dos dereitos dos animais. Por iso, loitamos polo fin das prácticas de divertimento máis propias da barbarie de épocas pasadas. E é preciso fiscalizar a produción que emprega animais destinados ao consumo humano, controlando a sobreprodución, as infames condicións en que se atopan moitos deles e a dignidade que merecen ante a súa morte.
+@q
+compre aprobar unha Lei que obrigue aos poderes públicos a desenvolver políticas de memoria democrática que atendan a tres dereitos fundamentais: reparación, xustiza e verdade
+@@@ encomun-0657
+@t
+628. **Reforma da lei electoral para atender ao principio dunha persoa un voto e aumentar a proporcionalidade do sistema.** Substitución da fórmula de repartición de escanos D’Hondt por Sainte Laguë, máis proporcional. Con este cambio na lei electoral atenuarase a diferenza entre a porcentaxe de votos e a porcentaxe de escanos que obtén cada partido, e con iso, as desigualdades no valor do voto e a representación.
+@@@ encomun-0658
+@t
+629. **Ampliar o dereito de sufraxio.** Igualación da idade á que se pode votar nun proceso electoral coa idade á que se recoñece capacidade para realizar actividades como traballar, emanciparse ou conducir, os 16 anos. Así mesmo, inclusión do dereito a sufraxio das persoas inmigrantes con 2 anos de residencia no Estado español.
+@q
+inclusión do dereito a sufraxio das persoas inmigrantes con 2 anos de residencia no Estado español
+@@@ encomun-0659
+@t
+630. **Listas cremalleira en todos os procesos electorais para garantir a presenza de mulleres nas institucións.** Superar a regra de paridade que introduciu a Lei de Igualdade (40-60%), ao facer obrigatorio un sistema de listas cremalleira que só romperá se beneficia ás mulleres. Así se garante que polo menos a metade das persoas con posibilidade de ser representantes políticas sexan mulleres.
+@q
+Superar a regra de paridade que introduciu a Lei de Igualdade (40-60%), ao facer obrigatorio un sistema de listas cremalleira que só romperá se beneficia ás mulleres.
+@@@ encomun-0660
+@t
+631. **Reformar a lei electoral do Senado para facelo máis proporcional.** Substituír o sistema maioritario actual, por un sistema máis xusto, similar ao do Congreso.
+@@@ encomun-0661
+@t
+632. **Circunscrición electoral única para Galicia.** Para facer máis efectivo o criterio de “unha persoa, un voto” e que todos os votos dos galegos e galegas nos procesos electorais vallan o mesmo, de tal maneira que a representación institucional de Galicia se corresponda realmente ao sentir da súa xente.
+@q
+Circunscrición electoral única para Galicia. Para facer máis efectivo o criterio de “unha persoa, un voto” e que todos os votos dos galegos e galegas nos procesos electorais vallan o mesmo
+@@@ encomun-0662
+@t
+633. **Derrogación do voto rogado para garantir a participación dos nosos emigrantes.** Reforma urxente da lei electoral para evitar os grandes problemas burocráticos que se presentan na actualidade aos e as compatriotas que residen no estranxeiro. Desta forma revértese a reforma realizada en 2011, que provocou que o voto desde o estranxeiro baixase dunha porcentaxe do 31% ata niveles de entre o 4% e o 9% nas posteriores citas electorais.
+@@@ encomun-0663
+@t
+634. **Unha circunscrición electoral exterior para facer oír a voz de quen vive fóra.** A creación dunha circunscrición exterior, cunha representación política proporcional ao número de residentes no estranxeiro, posibilitará a estas persoas contar cunha canle parlamentaria a través do que poidan facer valer as súas demandas concretas.

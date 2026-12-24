@@ -1,0 +1,20 @@
+# ecp-0696: «segreguen» es indicativo en catalán (el subjuntivo sería «segreguin», como en ecp-0895): se afirma que segregan. Así también en la traducción de 2023 (ecp-0682)
+@@@ ecp-0696
+@t
+- Revocar de forma automática los conciertos de los centros escolares privados que segregan por razones de género, religión y élite económica.
+# ecp-0820: «serveixi» es singular: el plural hacía sujeto a los sectores. Misma corrección que en 2023 (ecp-0815)
+@@@ ecp-0820
+@t
+- Invertir en los sectores de transferencia y promoción del conocimiento, para que se encarguen de forma efectiva de enlazar los proyectos de investigación, desarrollo e innovación (I+D+i) con las demandas del sector privado y las PYMES; para que se desarrolle la inversión realizada en cooperativas de la economía social y solidaria; y para que sirva para divulgar el conocimiento científico y tecnológico a la sociedad, especialmente en escuelas e institutos.
+# ecp-0838: falso amigo: «creadores» es femenino en catalán (el masculino es «creadors»): «dels i les artistes i creadores» → «creadoras»
+@@@ ecp-0838
+@t
+Demasiados años, y de nuevo una legislatura de ataque y menosprecio a la cultura y al sector cultural. Hay que revertir la situación y hace falta un nuevo enfoque de la política cultural en el Estado que reconozca la plurinacionalidad, la existencia y promoción de diferentes tradiciones y realidades culturales, que clarifique y blinde las competencias en cultura y garantice el acceso a la cultura, la expresividad cultural y un nuevo modelo de gobernanza. Hace falta un cambio drástico a nivel de todo el Estado en lo que respecta a la política cultural con un nuevo marco económico, laboral y jurídico para impulsar los sectores culturales. En este sentido hay que recordar la competencia plena que el Estatuto de Cataluña reconoce en el ámbito de las políticas culturales. En esta legislatura hay que reconocer, gracias a nuestro papel impulsor conjuntamente con los sectores y diferentes iniciativas de administraciones de CCAA, el avance en la regulación de derechos y deberes de los y las artistas y creadoras con una aprobación de un conjunto de medidas mediante el Estatuto del Artista que en esta próxima legislatura hay que acabar concretando y desplegando
+# ecp-0896: concordancia: «se rendirán cuentas», no «se rendirá cuentas»; error solo gramatical, ya en el original (regla 11)
+@@@ ecp-0896
+@t
+- Una vez al año se rendirán cuentas de forma pública, para describir los avances alcanzados en igualdad de género.
+# ecp-0917: «de incloure-hi» depende de «avançar en les garanties»; «e incluir» lo convertía en un compromiso suelto. El sentido lo confirma el programa de En Comú Podem de 2016, en castellano: «Avanzar en las garantías legislativas por los derechos sexuales y reproductivos para incluir la educación afectiva y sexual…» (regla 11)
+@@@ ecp-0917
+@t
+- Avanzar en las garantías legislativas por los derechos sexuales y reproductivos para incluir la educación afectiva y sexual en los currículos de la enseñanza obligatoria, reconociendo y visualizando la diversidad afectiva sexual y de identidad y expresión de género. Erradicar los discursos cisexistas de los currículos escolares.

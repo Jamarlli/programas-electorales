@@ -1,0 +1,1293 @@
+{
+ "eleccion": {
+  "id": "generales-2019-11",
+  "tipo": "generales",
+  "camaras": [
+   "congreso",
+   "senado"
+  ],
+  "fuente_resultados": "jec",
+  "escanos": {
+   "congreso": 350,
+   "senado": 208,
+   "motivo": "Congreso: 350 diputados (LOREG, art. 162). Senado: los senadores elegidos en las circunscripciones según la relación de la Junta Electoral Central (BOE-A-2019-17344); no incluye los que designan las comunidades autónomas."
+  },
+  "fuente_resultados_motivo": "Son los definitivos, de la Junta Electoral Central, con los cuadros corregidos el 18-12-2019. No dan códigos de Interior, votos por lista al Senado ni % escrutado, y van a null."
+ },
+ "fuente": "Candidaturas: BOE-A-2019-14801 (candidaturas proclamadas, 15-10-2019) con sus correcciones BOE-A-2019-14857, BOE-A-2019-15006 y BOE-A-2019-15224, Agencia Estatal Boletín Oficial del Estado. Resultados: los definitivos de la Junta Electoral Central (BOE-A-2019-17344, 2-12-2019, con los cuadros corregidos en BOE-A-2019-18147). Programas: programas-electorales (github.com/Jamarlli/programas-electorales), a partir de los que publicó cada partido. El texto de los programas es de cada partido. La traducción al castellano de los que están en otra lengua es automática y no tiene licencia propia. Titulares, clasificación y posturas están hechos con IA, bajo CC BY 4.0.",
+ "correcciones_boe": [
+  {
+   "boe": "BOE-A-2019-14857",
+   "junta": "GIPUZKOA",
+   "camara": "congreso",
+   "donde_dice": "2. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) [PSE-EE (PSOE)]",
+   "debe_decir": "2. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "motivo": "Corrección oficial: quita los corchetes de las siglas. Se lee con lectura_siglas."
+  },
+  {
+   "boe": "BOE-A-2019-14857",
+   "junta": "GIPUZKOA",
+   "camara": "senado",
+   "donde_dice": "2. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) [PSE-EE (PSOE)]",
+   "debe_decir": "2. PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "motivo": "Corrección oficial: quita los corchetes de las siglas. Se lee con lectura_siglas."
+  },
+  {
+   "boe": "BOE-A-2019-15224",
+   "junta": "LAS PALMAS",
+   "camara": "congreso",
+   "donde_dice": "14. CONTIGO SOMOS DEMOCRACIA (CONTIGO)",
+   "debe_decir": "14. CONTIGO SOMOS DEMOCRACIA (CONTIGO)",
+   "proclamada": true,
+   "motivo": "Corrección oficial: el BOE la daba como «No proclamada» y la corrección la proclama, con sus candidatos."
+  },
+  {
+   "boe": "BOE-A-2019-15224",
+   "junta": "LAS PALMAS",
+   "camara": "congreso",
+   "donde_dice": "16. PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS (PDSJE)",
+   "debe_decir": "16. PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS (PDSJE)",
+   "proclamada": true,
+   "motivo": "Corrección oficial: el BOE la daba como «No proclamada» y la corrección la proclama, con sus candidatos."
+  },
+  {
+   "boe": "BOE-A-2019-15224",
+   "junta": "LAS PALMAS",
+   "camara": "senado",
+   "isla": "Gran Canaria",
+   "donde_dice": "14. CONTIGO SOMOS DEMOCRACIA (CONTIGO)",
+   "debe_decir": "14. CONTIGO SOMOS DEMOCRACIA (CONTIGO)",
+   "proclamada": true,
+   "motivo": "Corrección oficial: el BOE la daba como «No proclamada» y la corrección la proclama, con sus candidatos."
+  }
+ ],
+ "correcciones_no_aplicadas": [
+  {
+   "boe": "BOE-A-2019-15006",
+   "motivo": "Solo cambia nombres de candidatos, que este repositorio no recoge."
+  },
+  {
+   "boe": "BOE-A-2019-14857",
+   "motivo": "El resto corrige nombres de candidatos (Vox en Palencia, Recortes Cero en Segovia)."
+  },
+  {
+   "boe": "BOE-A-2019-15224",
+   "motivo": "El resto corrige el nombre de una candidata del PP al Senado por Gran Canaria."
+  }
+ ],
+ "lectura_siglas": [
+  {
+   "literal": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) PSE-EE (PSOE)",
+   "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "motivo": "Gipuzkoa (Congreso y Senado), tal como queda tras la corrección BOE-A-2019-14857 (que cambia «[PSE-EE (PSOE)]» por «PSE-EE (PSOE)»). El BOE pone las siglas sin paréntesis exterior; leído al pie de la letra el último paréntesis sería «(PSOE)» y la lista se iría con el PSOE. Son las siglas PSE-EE (PSOE) de Álava y Bizkaia, que el BOE da entre corchetes, y la JEC pone a sus electos como «PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)», igual que a los de Álava y Bizkaia. Es el mismo caso que la lectura_siglas del PSE-EE en generales-2026-11."
+  }
+ ],
+ "misma_candidatura": {
+  "regla": "Dos listas del BOE son la misma candidatura si sus siglas coinciden una vez quitadas tildes, mayúsculas, espacios y signos. Las siglas son el último paréntesis de la denominación (o lo que diga lectura_siglas). Si el BOE no da siglas, cuenta el nombre. Las excepciones, abajo.",
+  "excepciones": [
+   {
+    "literal": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) (PSC)",
+    "con_siglas": "PSC-PSOE",
+    "motivo": "Girona y Tarragona (Congreso y Senado): la denominación contiene entera la de Barcelona y Lleida, «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)», y solo le añade «(PSC)», la sigla corta del mismo partido. Mismo nombre; la JEC pone a todos sus electos como «PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)»."
+   },
+   {
+    "literal": "NUEVA CANARIAS-COALICIÓN CANARIA (NC-CCa-PNC)",
+    "con_siglas": "CCa-PNC-NC",
+    "motivo": "Las Palmas (Congreso y Senado por Gran Canaria): la misma coalición con los dos nombres y las siglas en orden inverso que «COALICIÓN CANARIA-NUEVA CANARIAS (CCa-PNC-NC)» de Santa Cruz de Tenerife, Lanzarote y Fuerteventura. El acuerdo de coalición de CC y NC para el 10N es uno solo para toda Canarias (fuentes/programas/cca-pnc-nc/10N_ACUERDO_Y_MANIFIESTO.pdf, «concurrimos unidos a estas elecciones») y el cuadro II de la JEC (BOE-A-2019-18147) las suma como «COALICION CANARIA - NUEVA CANARIAS», 2 escaños."
+   },
+   {
+    "literal": "VOX (VOX).",
+    "con_siglas": "VOX",
+    "motivo": "Salamanca, Congreso: errata evidente del BOE, un punto final tras el paréntesis que impide leer las siglas. Es «VOX (VOX)», como las otras 108 listas de VOX; su diputado por Salamanca figura como «VOX» en la relación de electos de la JEC."
+   },
+   {
+    "literal": "PARTIDO POPULAR (PP).",
+    "con_siglas": "PP",
+    "motivo": "Senado por Eivissa-Formentera: errata evidente del BOE, un punto final tras el paréntesis. Es «PARTIDO POPULAR (PP)», como las demás listas del PP (sin escaño en esa isla)."
+   },
+   {
+    "literal": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs).",
+    "con_siglas": "Cs",
+    "motivo": "Illes Balears, Congreso: errata evidente del BOE, un punto final tras el paréntesis. Es «CIUDADANOS-PARTIDO DE LA CIUDADANÍA (Cs)», como las demás listas de Cs (sin escaño en Baleares)."
+   },
+   {
+    "literal": "BIDEZKO MUNDURANTZ/POR UN MUNDO MÁS JUSTO (PUM+J).",
+    "con_siglas": "PUM+J",
+    "motivo": "Bizkaia: errata evidente del BOE, un punto final tras el paréntesis."
+   },
+   {
+    "literal": "POR UN MUNDO MÁS JUSTO (PUM+J).",
+    "con_siglas": "PUM+J",
+    "motivo": "Cádiz: errata evidente del BOE, un punto final tras el paréntesis."
+   },
+   {
+    "literal": "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI (ELAK/PCTE)",
+    "con_siglas": "PCTE/ELAK",
+    "motivo": "Gipuzkoa: el mismo partido, con el nombre y las siglas en orden inverso que en Bizkaia y Álava."
+   },
+   {
+    "literal": "AVANT ADELANTE LOS VERDES (AVANT LOS VERDES)",
+    "con_siglas": "AVANT ADELANTE LOS VERDES",
+    "motivo": "Castellón: el mismo nombre que en Alicante y Valencia, con las siglas abreviadas."
+   },
+   {
+    "literal": "LOS VERDES (VERDES)",
+    "con_siglas": "VERDES o LOS VERDES o LV",
+    "motivo": "Las Palmas: el mismo nombre que en Santa Cruz de Tenerife y Melilla."
+   },
+   {
+    "literal": "MÁS PAÍS (M PAÍS)",
+    "con_siglas": "MÁS PAÍS",
+    "motivo": "Illes Balears: el mismo nombre que en Barcelona, con las siglas abreviadas."
+   },
+   {
+    "literal": "PARTIDO COMUNISTA DEL PUEBLO CANARIO (PCPC)",
+    "con_siglas": "PCPC (Canarias)",
+    "motivo": "Dos partidos distintos con las mismas siglas: el del Pueblo Canario y el Partit Comunista del Poble de Catalunya. Van aparte."
+   }
+  ],
+  "total": 91
+ },
+ "casado_jec": [
+  {
+   "camara": "congreso",
+   "literal": "UNIDAS PODEMOS-UNIDES PODEM (PODEMOS-EUPV)",
+   "formacion": "UNIDAS PODEMOS (PODEMOS-IU)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en Alicante, Castellón y Valencia."
+  },
+  {
+   "camara": "congreso",
+   "literal": "UNIDAS PODEMOS-XUNÍES PODEMOS (PODEMOS-IX)",
+   "formacion": "UNIDAS PODEMOS (PODEMOS-IU)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en Asturias."
+  },
+  {
+   "camara": "congreso",
+   "literal": "UNIDAS PODEMOS-UNIDES PODEM (PODEMOS-EUIB)",
+   "formacion": "UNIDAS PODEMOS (PODEMOS-IU)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en Illes Balears."
+  },
+  {
+   "camara": "congreso",
+   "literal": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA (PCTC)",
+   "formacion": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA (PCTE)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en las cuatro provincias catalanas."
+  },
+  {
+   "camara": "congreso",
+   "literal": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA (PCTG)",
+   "formacion": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA (PCTE)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en las cuatro provincias gallegas."
+  },
+  {
+   "camara": "congreso",
+   "literal": "MÁS PAÍS-CANDIDATURA ECOLOGISTA (MÁS PAÍS-CANDIDATURA ECOLOGISTA)",
+   "formacion": "MÁS PAÍS-EQUO (MÁS PAÍS-EQUO)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en Bizkaia."
+  },
+  {
+   "camara": "congreso",
+   "literal": "MÁS PAÍS-ANDALUCÍA (MÁS PAÍS-ANDALUCÍA)",
+   "formacion": "MÁS PAÍS-EQUO (MÁS PAÍS-EQUO)",
+   "motivo": "La JEC suma sus votos en esa columna; es la única lista que queda sin columna en Cádiz, Granada, Málaga y Sevilla."
+  },
+  {
+   "camara": "congreso",
+   "literal": "PARTIDO COMUNISTA DEL PUEBLO CANARIO (PCPC)",
+   "formacion": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA (PCPE)",
+   "motivo": "La JEC suma en la columna del PCPE los votos de su marca canaria; en Las Palmas y Santa Cruz de Tenerife no hay lista del PCPE."
+  },
+  {
+   "camara": "congreso",
+   "literal": "NUEVA CANARIAS-COALICIÓN CANARIA (NC-CCa-PNC)",
+   "formacion": "COALICION CANARIA - NUEVA CANARIAS (CCa-PNC-NC)",
+   "motivo": "Las Palmas: la misma coalición, con los nombres en orden inverso."
+  },
+  {
+   "camara": "congreso",
+   "literal": "VOX (VOX).",
+   "formacion": "VOX",
+   "motivo": "Salamanca: errata del BOE, un punto final tras el paréntesis; la JEC la da como VOX."
+  },
+  {
+   "camara": "senado",
+   "literal": "PARTIDO POPULAR (PP).",
+   "formacion": "PARTIDO POPULAR",
+   "motivo": "Eivissa-Formentera: errata del BOE, un punto final tras el paréntesis."
+  },
+  {
+   "camara": "senado",
+   "literal": "MOVIMIENTO POR LA DIGNIDAD Y LA CIUDADANÍA DE CEUTA (MDyC)",
+   "formacion": "MOVIMIENTO POR LA DIGNIDAD Y LA CIUDADANÍA DE",
+   "motivo": "En la relación de la JEC, «CEUTA» cae en otra línea y se lee como el nombre de la circunscripción."
+  }
+ ],
+ "sin_votos_jec": [
+  {
+   "circunscripcion": "Teruel",
+   "literal": "RECORTES CERO-GRUPO VERDE (RECORTES CERO-GV)",
+   "motivo": "Está proclamada en el BOE (BOE-A-2019-14801) y ninguna corrección la quita, pero los cuadros de la JEC no la recogen en Teruel, ni al publicarse ni corregidos. Sus votos quedan a null, no a cero."
+  }
+ ],
+ "socios_boe_regla": "Solo partidos que se leen en el propio nombre o las siglas del BOE, como palabras enteras. Se nombra el partido y no la federación ni la candidatura: PSIB-PSOE, PSdeG-PSOE o PSC-PSOE cuentan como PSOE. Nada deducido.",
+ "relacion_estatal_regla": "Criterio de este repositorio (23-12-2026): el programa estatal de un partido vale para sus federaciones cuando no consta uno propio, aunque ninguna fuente de la época lo declare. Va con relacion «estatal», no «declarado», y con una nota que lo dice.",
+ "ids_programas_buscados_nota": "El id de una candidatura es el de su programa propio (el de los extractos). Aquí, el que tiene en programas-buscados.json cuando no es el mismo.",
+ "ids_programas_buscados": {
+  "up": "unidas-podemos",
+  "encomun": "en-comun-up",
+  "erc": "erc-sobiranistes",
+  "junts": "jxcat-junts",
+  "pnv": "eaj-pnv",
+  "maspais": "mas-pais-equo",
+  "compromis": "mes-compromis",
+  "cup": "cup-pr",
+  "cc": "cca-pnc-nc",
+  "teruel": "teruel-existe"
+ },
+ "candidaturas": [
+  {
+   "siglas": "PSOE",
+   "id": "psoe",
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PSC-PSOE",
+   "id": "psc",
+   "programas": [
+    {
+     "programa": "psc",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ],
+   "socios_boe": [
+    "PSOE"
+   ]
+  },
+  {
+   "siglas": "PSdeG-PSOE",
+   "id": "psdeg-psoe",
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "estatal",
+     "fuente": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "socios_boe": [
+    "PSOE"
+   ]
+  },
+  {
+   "siglas": "PSE-EE (PSOE)",
+   "id": "pse-ee",
+   "programas": [
+    {
+     "programa": "psoe",
+     "papel": "base",
+     "relacion": "estatal",
+     "fuente": "Criterio de este repositorio (23-12-2026): el programa estatal vale para las federaciones del mismo partido. Ninguna fuente de la época lo declara.",
+     "nota": "Programa estatal del PSOE; no consta uno propio."
+    }
+   ],
+   "socios_boe": [
+    "PSOE"
+   ]
+  },
+  {
+   "siglas": "PP",
+   "id": "pp",
+   "programas": [
+    {
+     "programa": "pp",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PP-FORO",
+   "id": "pp-foro",
+   "programas": [
+    {
+     "programa": "pp-foro",
+     "papel": "base",
+     "relacion": "propio",
+     "fuente": "Portada de foroasturias.es del 31-10-2019 (https://web.archive.org/web/20191031084846/https://www.foroasturias.es/): lo enlaza como «Programa Foro/PP 2019 10-N». Nota de Foro del 27-9-2019: «la coalición concurrirá con el programa específico para Asturias que firmaron Carmen Moriyón y Pablo Casado el pasado 5 de marzo». El acuerdo de coalición publicado el 28-9-2019 dice lo mismo."
+    }
+   ],
+   "socios_boe": [
+    "PP",
+    "FORO"
+   ]
+  },
+  {
+   "siglas": "VOX",
+   "id": "vox",
+   "programas": [
+    {
+     "programa": "vox",
+     "papel": "base",
+     "relacion": "propio"
+    },
+    {
+     "programa": "vox-economia",
+     "papel": "anexo",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PODEMOS-IU",
+   "id": "up",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "El Mirón de Soria, 15-10-2019, «Unidas Podemos quiere cambiar España desde el Gobierno» (https://elmirondesoria.es/soria/capital/unidas-podemos-quiere-cambiar-espana-desde-el-gobierno/amp): presenta como «programa de Unidas Podemos» el titulado «Las razones siguen intactas» y cita su punto 227 sobre la España vaciada. Público, 13-10-2019 («Elecciones 10-N: Iglesias presenta un programa casi idéntico al del 28-A: \"Las razones siguen intactas\"»), lo atribuye a Podemos, con Iglesias como candidato de Unidas Podemos. El propio documento (p. 6) pide el voto para la coalición: «en el segundo está Unidas Podemos en el Gobierno»."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "IU"
+   ]
+  },
+  {
+   "siglas": "PODEMOS-IU LV CA",
+   "id": "unidas-podemos-andalucia",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de las provincias andaluzas, como María Salud Márquez e Isabel Franco (Sevilla), Alberto Garzón (Málaga) o Noelia Vera (Cádiz), y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "IU LV CA"
+   ]
+  },
+  {
+   "siglas": "PODEMOS-EUPV",
+   "id": "unides-podem-pv",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Alicante, Castellón y Valencia, como Héctor Illueca (Valencia) o María Teresa Pérez (Alicante), y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "EUPV"
+   ]
+  },
+  {
+   "siglas": "PODEMOS-EUIB",
+   "id": "unides-podem-ib",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Baleares, como Antonia Jover y Lucía Muñoz, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas». Última Hora, 2-11-2019 (https://www.ultimahora.es/noticias/elecciones-10n/2019/11/02/1117991/elecciones-10n-podemos-apuesta-por-blindar-estado-bienestar.html): las dos candidatas explican «su programa para las elecciones generales del 10N».",
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "EUIB"
+   ]
+  },
+  {
+   "siglas": "PODEMOS-IX",
+   "id": "unidas-podemos-xunies",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Asturias, como Sofía Fernández Castañón, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "IX"
+   ]
+  },
+  {
+   "siglas": "PODEMOS-IU-BATZARRE",
+   "id": "unidas-podemos-navarra",
+   "programas": [
+    {
+     "programa": "up",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Web de campaña de Podemos, «Candidaturas al Congreso» (copia de archive.org del 19-11-2019, https://web.archive.org/web/20191119002118/https://podemos.info/10n/candidaturas/congreso/): entre sus candidatos da los de Navarra, como Ione Belarra, y encima dice «Consulta nuestro programa para las elecciones generales del 10N», que enlaza «Las razones siguen intactas».",
+     "nota": "No consta un programa propio de esta lista. La página de Podemos vale para todos sus candidatos, también los de Cataluña y Galicia, donde sí hubo programa propio."
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "IU",
+    "BATZARRE"
+   ]
+  },
+  {
+   "siglas": "ECP-GUANYEM EL CANVI",
+   "id": "ecp",
+   "programas": [
+    {
+     "programa": "ecp",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PODEMOS-EU",
+   "id": "encomun",
+   "programas": [
+    {
+     "programa": "encomun",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ],
+   "socios_boe": [
+    "PODEMOS",
+    "EU"
+   ]
+  },
+  {
+   "siglas": "ERC-SOBIRANISTES",
+   "id": "erc",
+   "programas": [
+    {
+     "programa": "erc",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ],
+   "socios_boe": [
+    "ERC"
+   ]
+  },
+  {
+   "siglas": "Cs",
+   "id": "cs",
+   "programas": [
+    {
+     "programa": "cs",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "JxCAT-JUNTS",
+   "id": "junts",
+   "programas": [
+    {
+     "programa": "junts",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "EAJ-PNV",
+   "id": "pnv",
+   "programas": [
+    {
+     "programa": "pnv",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "EH Bildu",
+   "id": "eh-bildu",
+   "programas": [
+    {
+     "programa": "eh-bildu",
+     "papel": "base",
+     "relacion": "propio",
+     "fuente": "20minutos lo subió a SlideShare el 1-11-2019, en la campaña, con el título «PROGRAMA ELECTORAL BILDU», junto a los de otros partidos para el 10N. Lleva el lema de la campaña de noviembre de EH Bildu, «Un paso más. Erabaki baietz!». Los textos no nombran la elección. No son los que EH Bildu publicó en abril con los mismos títulos: se han comparado."
+    }
+   ]
+  },
+  {
+   "siglas": "MÁS PAÍS-EQUO",
+   "id": "maspais",
+   "programas": [
+    {
+     "programa": "maspais",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ],
+   "socios_boe": [
+    "MÁS PAÍS",
+    "EQUO"
+   ]
+  },
+  {
+   "siglas": "MÉS COMPROMÍS",
+   "id": "compromis",
+   "programas": [
+    {
+     "programa": "compromis",
+     "papel": "base",
+     "relacion": "declarado",
+     "fuente": "Valencia Plaza, 30-09-2019, «Compromís pacta con Errejón liderar los asuntos valencianos en Madrid» (https://valenciaplaza.com/compromis-pacta-con-errejon-liderar-los-asuntos-valencianos-en-madrid): según el acuerdo, «asumen por completo el programa político que Compromís presentó en las pasadas elecciones generales del 28 de abril». Lo confirma Joan Baldoví en VilaWeb, 01-11-2019 (https://www.vilaweb.cat/noticies/joan-baldovi-no-anirem-a-madrid-a-salvar-les-esquerres-sino-a-pactar-inversions/): «Al País Valencià ens presentem amb la nostra sigla, el nostre programa electoral»"
+    }
+   ]
+  },
+  {
+   "siglas": "CUP-PR",
+   "id": "cup",
+   "programas": [
+    {
+     "programa": "cup",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "CCa-PNC-NC",
+   "id": "cc",
+   "programas": [
+    {
+     "programa": "cc",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ],
+   "socios_boe": [
+    "CCa",
+    "PNC",
+    "NC"
+   ]
+  },
+  {
+   "siglas": "NA+",
+   "id": "na-plus",
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "No hemos encontrado su programa de estas elecciones. En su web de campaña solo había noticias y la lista de candidatos, y los programas que guarda son los de las autonómicas y municipales de mayo de 2019. Ninguna fuente dice que usara el del PP, el de Ciudadanos o el de UPN. Si lo tienes, puedes aportarlo con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales.",
+    "fuente": "https://web.archive.org/web/20191101171905/https://www.navarrasuma.es/elecciones10n/ (1-11-2019). Buscado también, el 24-12-2026, en todas las direcciones de navarrasuma.es que guarda la Wayback Machine, en upn.org y en la prensa navarra."
+   }
+  },
+  {
+   "siglas": "BNG",
+   "id": "bng",
+   "programas": [
+    {
+     "programa": "bng",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "PRC",
+   "id": "prc",
+   "programas": [
+    {
+     "programa": "prc",
+     "papel": "base",
+     "relacion": "propio",
+     "fuente": "Nota del PRC del 6-11-2019 (https://prc.es/noticia/revilla-asegura-que-al-prc-le-deberian-votar-todos-los-cantabros-porque-votar-al-resto-es-voto-tirado/): «el PRC presenta el mismo programa reivindicativo». Un artículo académico lo cita como programa del 28A y del 10N (https://polipapers.upv.es/index.php/cs/article/view/15416). El texto pide el voto para el 28 de abril."
+    }
+   ]
+  },
+  {
+   "siglas": "¡TERUEL EXISTE!",
+   "id": "teruel",
+   "programas": [
+    {
+     "programa": "teruel",
+     "papel": "base",
+     "relacion": "propio"
+    }
+   ]
+  },
+  {
+   "siglas": "ASG",
+   "id": "asg",
+   "sin_programa": {
+    "estado": "no-encontrado",
+    "nota": "No hemos encontrado su programa de estas elecciones. ASG anunció el 1-11-2019 que arrancaba la campaña «con un programa electoral centrado en La Gomera y sus necesidades», pero no enlazó ningún documento. Si lo tienes, puedes aportarlo con una pull request o en los issues de https://github.com/Jamarlli/programas-electorales.",
+    "fuente": "https://www.agrupacionsocialistagomera.es/asg-arranca-su-campana-con-un-programa-electoral-centrado-en-la-gomera-y-sus-necesidades/ (1-11-2019). Buscado también, el 24-12-2026, en las demás noticias de campaña de su web y en la Wayback Machine."
+   }
+  },
+  {
+   "siglas": "PACMA",
+   "id": "pacma",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCTE",
+   "id": "pcte",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCPE",
+   "id": "pcpe",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PUM+J",
+   "id": "pum-j",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "RECORTES CERO-GV-PCAS-TC",
+   "id": "recortes-cero-gv-pcas-tc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PDSJE",
+   "id": "pdsje",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "AVANT ADELANTE LOS VERDES",
+   "id": "avant-adelante-los-verdes",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "P-LIB",
+   "id": "p-lib",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "ERPV",
+   "id": "erpv",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "RECORTES CERO-GV",
+   "id": "recortes-cero-gv",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCPA",
+   "id": "pcpa",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "EB",
+   "id": "eb",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "AxSÍ",
+   "id": "axsi",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCTE/ELAK",
+   "id": "pcte-elak",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PH",
+   "id": "ph",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "ANDECHA",
+   "id": "andecha",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "FE de las JONS",
+   "id": "fe-de-las-jons",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "XAV",
+   "id": "xav",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MÉS-ESQUERRA",
+   "id": "mes-esquerra",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MÁS PAÍS",
+   "id": "mas-pais",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MxMe",
+   "id": "mxme",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "ESQUERRA",
+   "id": "esquerra",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "I.Fem",
+   "id": "i-fem",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCPC",
+   "id": "pcpc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCTC",
+   "id": "pctc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "IZQP",
+   "id": "izqp",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MÁS PAÍS-CANDIDATURA ECOLOGISTA",
+   "id": "mas-pais-candidatura-ecologista",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "SOLIDARIA",
+   "id": "solidaria",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "EXTREMADURA UNIDA",
+   "id": "extremadura-unida",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCOE",
+   "id": "pcoe",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MÁS PAÍS-ANDALUCÍA",
+   "id": "mas-pais-andalucia",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "AUNACV",
+   "id": "aunacv",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCTG",
+   "id": "pctg",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "CAnda",
+   "id": "canda",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "IZAR",
+   "id": "izar",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "FIA",
+   "id": "fia",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PODEMOS-IU-Alto Aragón en Común",
+   "id": "podemos-iu-alto-aragon-en-comun",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "CHA",
+   "id": "cha",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PYLN",
+   "id": "pyln",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "RISA",
+   "id": "risa",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "UPL",
+   "id": "upl",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PREPAL",
+   "id": "prepal",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "C 21",
+   "id": "c-21",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "DPL",
+   "id": "dpl",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "SOMOS REGIÓN",
+   "id": "somos-region",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "CONTIGO",
+   "id": "contigo",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "GBAI",
+   "id": "gbai",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "AHORA CANARIAS",
+   "id": "ahora-canarias",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PCPC (Canarias)",
+   "id": "pcpc-canarias",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "VERDES o LOS VERDES o LV",
+   "id": "verdes-o-los-verdes-o-lv",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "AHI-CCa-NC",
+   "id": "ahi-cca-nc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "centrados",
+   "id": "centrados",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "PPSO",
+   "id": "ppso",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "UDT",
+   "id": "udt",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "UIG-SOM-CUIDES",
+   "id": "uig-som-cuides",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "UNIDOS SÍ-ACPS-DEf",
+   "id": "unidos-si-acps-def",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "UNIÓN REGIONALISTA",
+   "id": "union-regionalista",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MAS",
+   "id": "mas",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "M.PAÍS-CHA-EQUO",
+   "id": "m-pais-cha-equo",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "TA",
+   "id": "ta",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "MDyC",
+   "id": "mdyc",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  },
+  {
+   "siglas": "CpM",
+   "id": "cpm",
+   "sin_programa": {
+    "estado": "no-buscado",
+    "fuente": "programas-electorales",
+    "nota": "No sacó escaño y todavía no se ha buscado su programa."
+   }
+  }
+ ],
+ "programas_sin_texto": [],
+ "publicacion_programas": {
+  "regla": "Para los programas con texto, publicacion sale de tipo_fuente en partidos.json de la exportación: «publicado» si la copia es de la web oficial del partido o de su copia en archive.org (tipo_fuente empieza por «oficial»), «sin-copia-oficial» si es una copia de terceros. Las excepciones, abajo.",
+  "excepciones": []
+ },
+ "avisos_programas": [
+  {
+   "programa": "psoe",
+   "aviso": "Copia de archive.org del 9-11-2019 del PDF oficial: la web del PSOE bloquea la descarga.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "psc",
+   "aviso": "Es un resumen, «35 compromisos socials», no un programa completo, que no se ha encontrado. El texto no nombra la elección; el PDF se subió a la web del PSC en 2022.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "vox",
+   "aviso": "Es «100 medidas para la España Viva», de 2018, el documento que la web de Vox enlazaba como programa electoral en la campaña de noviembre de 2019. No hay un programa general nuevo para esta elección. La copia es de archive.org: el fichero no cambió entre diciembre de 2018 y 2020.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "vox-economia",
+   "aviso": "Es el resumen del programa económico de Vox para noviembre de 2019, que completa las «100 medidas», no su programa general. Copia de archive.org del 8-11-2019: la misma dirección da hoy otro documento.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "up",
+   "aviso": "Lo firma Podemos y pide el voto para Unidas Podemos; IU publicó aparte su propia síntesis, que no está aquí. El PDF guarda, en blanco sobre blanco, restos del programa de abril, que se han quitado.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "ecp",
+   "aviso": "Copia de archive.org del 9-11-2019: la web de En Comú Podem ya no responde.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "encomun",
+   "aviso": "Copia de archive.org del 26-4-2022, la más antigua que hay del PDF: la web ya no responde.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "cs",
+   "aviso": "Publicado solo como página web: no tiene páginas. Los números de página son los de un PDF hecho con su texto.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "junts",
+   "aviso": "Copia de archive.org del 12-2-2026 de la web del PDeCAT, que ya no es suya. El documento lo firma Junts per Catalunya.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "maspais",
+   "aviso": "Es un resumen: la portada dice «Reducido» y las cabeceras «(RESUMEN)». Los programas por temas que enlazaba la web no están aquí. Copia de archive.org del 9-11-2019.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "compromis",
+   "aviso": "Es el programa de Compromís para las generales del 28 de abril de 2019, que Més Compromís mantuvo en noviembre. El PDF trae también el de las autonómicas valencianas, que no está aquí.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "cup",
+   "aviso": "No es un programa completo: es una «proposta d’intervenció» de 10 páginas, y el texto lo dice. Copia de archive.org del 9-11-2019: la web ya no lo da. Hay también versión en castellano; esta es la catalana.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "cc",
+   "aviso": "No es un programa largo: es el acuerdo de coalición entre Coalición Canaria y Nueva Canarias, con su manifiesto electoral.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "teruel",
+   "aviso": "Publicado solo como entrada de su web: no tiene páginas. Los números de página son los de un PDF hecho con su texto.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "pp-foro",
+   "aviso": "Es el programa para Asturias que firmaron el PP y Foro el 5-3-2019, para las generales de abril, y que la coalición mantuvo en noviembre. Son cinco páginas escaneadas, transcritas a mano. Copia de archive.org del 28-5-2019.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "eh-bildu",
+   "aviso": "Copia de terceros: la publicó 20minutos en SlideShare el 1-11-2019 como programa de EH Bildu, y no se ha encontrado en la web del partido. Son dos documentos cortos, «Compromiso político» y «Compromiso social», que no nombran la elección.",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  },
+  {
+   "programa": "prc",
+   "aviso": "Es el folleto del PRC para las generales del 28-4-2019, y pide el voto para ese día. El partido dijo en noviembre que presentaba «el mismo programa reivindicativo».",
+   "fuente": "generales-2019-11/proceso/partidos.json, tipo_fuente"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# ecp-0436: «recerca d’alternatives» es «búsqueda de alternativas», no «investigación» (así lo dice el propio programa en castellano de 2016)
+@@@ ecp-0436
+@t
+- Declarar España Estado libre de transgénicos, buscando alternativas económicamente atractivas al maíz en zonas donde hay gran implantación de maíz transgénico y promoviendo la búsqueda de alternativas locales a la soja y el maíz en el pienso.
+
+# ecp-0656: «que es destinen» es indicativo en catalán: «que se destinan», no «que se destinen» (como en el programa en castellano de 2016 y en la traducción de 2026)
+@@@ ecp-0656
+@t
+Hasta ahora las administraciones han tratado el derecho a la vivienda como la obligación de destinar algunos recursos a este ámbito, aunque estos sean insuficientes y los resultados, nulos. Hay que exigir, pues, una obligación de resultados, es decir, asegurarse de que los recursos que se destinan al ámbito del derecho a la vivienda sean suficientes para garantizar un mínimo habitacional a toda la población, empezando por las familias o personas más vulnerables. El conjunto de actividades vinculadas a la provisión de viviendas destinadas a políticas sociales se declararán servicios de interés general, y todos los ciudadanos y ciudadanas que lo necesiten podrán ejercer acciones administrativas y judiciales para exigir su cumplimiento, tal como ya prevé la Ley del derecho a la vivienda de 2007 de Cataluña.
+
+Para conseguirlo hay que:

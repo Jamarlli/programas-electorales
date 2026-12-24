@@ -1,0 +1,16 @@
+# ecp-1295: «no s’ha de permetre» es una prohibición; «no se tiene que permitir» se puede leer como falta de obligación (en generales-2023-07, el mismo texto está como «no se debe permitir»)
+@@@ ecp-1295
+@t
+- Para garantizar el pluralismo de los medios audiovisuales, no se debe permitir que un mismo grupo supere una audiencia media del 30 % en el conjunto de sus canales de ámbito estatal, en los 12 primeros meses desde la adquisición. Cuando esto se produzca, tendrá un plazo de un año para realizar las desinversiones necesarias para bajar de nivel.
+# ecp-1380: cambio de número: el original dice «haurien», que puede incluir como sujeto a los miembros permanentes; la coma añadida tras «NNUU» y el singular elegían una lectura
+@@@ ecp-1380
+@t
+- La Unión Europea, a través de la coordinación de la Alta Representante y los miembros permanentes del Consejo de Seguridad de NNUU deberían llevar una sola voz a Naciones Unidas, y a la vez asegurar a través de la Alta Representante una acción coordinada en los otros Foros de relevancia internacional.
+# ecp-1383: «que no respecten i implementen» es indicativo en catalán (el subjuntivo sería «respectin i implementin»); se mantiene
+@@@ ecp-1383
+@t
+- Asegurar una diplomacia comercial sostenible y justa. Garantizar que los países que no respetan e implementan el Acuerdo de París se vean sujetos a aranceles proporcionales en el marco de la UE.
+# ecp-1394: «dels pressupost» es plural con una errata: la misma medida, en el programa de ICV de 2011 (n.º 765), dice «dels pressuposts»
+@@@ ecp-1394
+@t
+- Destinar un 0,3 % de los presupuestos a desarrollar proyectos de fomento de la cultura de paz e investigación para la paz.

@@ -1301,10 +1301,25 @@
    "EH BILDU",
    "ERC"
   ],
-  "programas": [],
+  "programas": [
+   {
+    "programa": "bildu",
+    "papel": "socio",
+    "relacion": "socio",
+    "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC lo dicen sus siglas en el BOE (BOE-A-2026-23103).",
+    "nota": "Programa de EH Bildu, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de EH Bildu, no de la coalición."
+   },
+   {
+    "programa": "erc",
+    "papel": "socio",
+    "relacion": "socio",
+    "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC lo dicen sus siglas en el BOE (BOE-A-2026-23103).",
+    "nota": "Programa de ERC, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de ERC, no de la coalición."
+   }
+  ],
   "sin_programa": {
    "estado": "no-encontrado",
-   "nota": "Sin programa común: el comunicado conjunto no lo menciona. Que use el de EH Bildu es una deducción, no lo dicen los partidos.",
+   "nota": "Sin programa común: el comunicado conjunto no lo menciona. Cada socio tiene el suyo: aquí van los dos, como programas de los socios.",
    "fuente": "Programas 29N, candidaturas/programas-29N.md: «El comunicado conjunto no menciona programa común. Que cada coalición use el programa del socio mayor es una deducción, no lo dicen los partidos»"
   },
   "resultados": {
@@ -1475,10 +1490,25 @@
    "ERC",
    "EH BILDU"
   ],
-  "programas": [],
+  "programas": [
+   {
+    "programa": "erc",
+    "papel": "socio",
+    "relacion": "socio",
+    "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC lo dicen sus siglas en el BOE (BOE-A-2026-23103).",
+    "nota": "Programa de ERC, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de ERC, no de la coalición."
+   },
+   {
+    "programa": "bildu",
+    "papel": "socio",
+    "relacion": "socio",
+    "fuente": "Criterio de este repositorio (24-12-2026): esta coalición lleva el programa de cada socio. Que la forman EH Bildu y ERC lo dicen sus siglas en el BOE (BOE-A-2026-23103).",
+    "nota": "Programa de EH Bildu, socio de la coalición de EH Bildu y ERC al Senado; no consta un programa común. Lo que propone es de EH Bildu, no de la coalición."
+   }
+  ],
   "sin_programa": {
    "estado": "no-encontrado",
-   "nota": "Sin programa común: el comunicado conjunto no lo menciona. Que use el de ERC es una deducción, no lo dicen los partidos.",
+   "nota": "Sin programa común: el comunicado conjunto no lo menciona. Cada socio tiene el suyo: aquí van los dos, como programas de los socios.",
    "fuente": "Programas 29N, candidaturas/programas-29N.md: «El comunicado conjunto no menciona programa común. Que cada coalición use el programa del socio mayor es una deducción, no lo dicen los partidos»"
   },
   "resultados": {

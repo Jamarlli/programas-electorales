@@ -1,0 +1,63 @@
+cup-0018: «Erradiquem» → «Erradiquemos» (exhortativo); el catalán no distingue indicativo y subjuntivo y también podría ser «Erradicamos». En el resto de encabezados de la CUP, indicativo («Recuperamos», «Plantamos cara», «Ponemos», «Levantamos»).
+cup-0019: el extracto empieza en minúscula, como el original; guiones dobles «--» unificados con las rayas «–» del mismo párrafo.
+cup-0021: «oposem-nos» → «opongámonos» (imperativo, como el original); «dels i les treballadores» → «de los y las trabajadoras».
+cup-0022: «Recuperem el control… aixequem els peatges!» → «Recuperemos… ¡levantemos los peajes!», por la exclamación; en indicativo sería «Recuperamos».
+cup-0023: «dels pobles i els treballadores» (errata) → «de los pueblos y las trabajadoras»; «una Mediterrània» → «una Mediterránea», femenino mantenido.
+cup-0025: «agredeixen i especulen amb el territori» → «agreden el territorio y especulan con él» (régimen de los verbos en castellano).
+cup-0027: «Una recuperació… i aturar» → mezcla de nombre e infinitivo mantenida.
+cup-0032: «Treballem totes, treballem menys» → «Trabajemos todas, trabajemos menos» (lema; exhortativo).
+cup-0037: «lamina drets socials» → «lamina derechos sociales», literal.
+bng (general): mismos criterios que en 2023: «Galiza» → «Galicia», «concellos» → «ayuntamientos», «nomeadamente» → «en especial», «ensino» → «enseñanza», «crianzas» → «criaturas»; guiones cortos de inciso como en el original. Los puntos que se repiten de 2023 (0013–0026, 0125–0140, 0153, 0156–0163) siguen aquella versión revisada.
+bng-0001: «após decorreren» → «después de celebrarse»; «a representación… esquecen… e se limita» → «olvida… y se limita» (concordancia).
+bng-0002: «as persoas que os votaron para faceren o que lles mandan»: literal, con el mismo «los» sin antecedente claro.
+bng-0004: «senteza» (errata) → «sentencia»; «exixe do pobo galego máis consciente, convicción e firmeza»: literal; quizá quería decir «máis conciencia».
+bng-0005, 0029: «Feixoo» y «Feixóo» copiados como en el original (nombre de persona).
+bng-0007: «motivo condutor» → «motivo conductor» (leitmotiv), literal.
+bng-0008: «A negativa… sacaron» → «sacó» (concordancia).
+bng-0010: quitado el punto suelto («da Galiza. . A asunción»); «no mínimo que for» → «por mínimo que sea»; «limitacións do punto de vista democrático» → «desde el punto de vista democrático».
+bng-0011: «non é… apenas unha cuestión identitaria» → «solo» (lusismo; no es el «apenas» castellano).
+bng-0022: «Traspaso AP-9» sin preposición, como en 2023; en 0025, «Traspaso competencias» → «Traspaso de competencias».
+bng-0028: «polo miúdo» → «al detalle»; «paquete de dúas medidas» → «paquete de dos medidas» (el «two-pack» de la UE).
+bng-0029: «unha das máis altas do mundo, que representan» → «que representa» (concordancia con la deuda).
+bng-0030: «aferrolladas… atadas… hipotecadas» → femenino plural sin antecedente, mantenido; «ficar presas» → «quedar presos» (concuerda con «condenados»); «non se pode verificar» literal («verificar» = realizarse).
+bng-0033, 0042: «Valorización» de salarios y pensiones, literal (quizá «revalorización»); igual en 0106, «índice de valorización» (el nombre legal es «de revalorización»).
+bng-0051: «límites ao cobro… e de obriga da transparencia» literal, construcción confusa en el original.
+bng-0054: «a pescar artesanal» (errata) → «la pesca artesanal»; «TAC's» → «TAC»; «cotas» → «cuotas».
+bng-0056: «participará nas negociación» → «participará en las negociaciones»; verbo en singular con «el gobierno gallego», lo demás es inciso.
+bng-0070: «consonte a» → «conforme a»; repetición de «iniciativa» mantenida.
+bng-0071: «canastro do finanzamento» → «cesta de la financiación»; «Axencia Tributaria Galega» → «Agencia Tributaria Gallega», literal.
+bng-0073: «a pesar de representarmos» → «a pesar de que representamos»; «209€», «259€» con el formato del original; «vila» → «villa».
+bng-0074: «penaliza as rendas do traballo e os impostos indirectos» literal; «que beneficia» en singular (sujeto: la complicidad); «En troca» → «A cambio».
+bng-0076: «As políticas… condicionados» → «condicionadas» (concordancia).
+bng-0077, 0082: «Racionalidade e Sustentabilidade» → «Racionalidad y Sostenibilidad», sin corregir (el nombre legal es «Racionalización»); «(Lei… e da Lei…)» → «y la Ley».
+bng-0077: «pular polo incremento» → «impulsar el incremento».
+bng-0079: «ben de modo… como por medio» → «bien de modo… o bien por medio» (correlación rota en el original).
+bng-0081: «Real Decreto 20/2012 de 3 de Xullo» copiado (es un real decreto-ley de 13 de julio); el mes, en minúscula; en 0152, «Real Decreto Ley 16/2012 de 20 de abril».
+bng-0084: «a taxas» → «la tasa» (errata).
+bng-0087: «as falsas/os autónomas/os» literal, como en 2023.
+bng-0095: «a pobreza enerxética e das persoas que…» → «y la de las personas que…».
+bng-0101: «Plan Retorna» se deja (marca).
+bng-0103: «nmellorar» → «mejorar», «idade de xubilacións» → «edad de jubilación» (erratas); «65% das pensións» → «el 65 % de las pensiones», igual en 0131 («el 7 %»).
+bng-0105: «idade xubilación» → «edad de jubilación»; paréntesis de cierre sobrante mantenido.
+bng-0105, 0106: «factor de substantibilidade/sustantibilidade» → «factor de sostenibilidad»; «RD/ 23/ 2013» → «RD/23/2013», solo quitados los espacios.
+bng-0110: «revogando as reformas de extensión da idade… e o período» → alcance ambiguo mantenido.
+bng-0115: «ingreso vital mínimo» en el orden del original (no «ingreso mínimo vital»).
+bng-0116: «alicerce» → «cimiento».
+bng-0123: «un servizo público que só unha Galiza soberana… pode garantir uns parámetros» (frase rota) → «un servicio público y de que solo una Galicia soberana… puede garantizar unos parámetros»; quitadas la coma entre sujeto y verbo y la coma repetida.
+bng-0126: «para estabelecer, mentres non se supriman, os concertos educativos» literal.
+bng-0138: «para evitar que continúen…, e favorezan» → «y favorecer», como en 2023: literalmente diría evitar que favorezcan; «1.5%» → «1,5 %».
+bng-0139: «Centro Superior de Investigacións Científicas» se deja «Centro» (el nombre oficial es «Consejo»), como en 2023.
+bng-0143: «R/D 43/2015» copiado.
+bng-0144: «retratan estes anos do goberno español e galego» → «del gobierno», en singular, como el original.
+bng-0152: «rematar… coa exclusión sanitaria e a restitución dun sistema»: literal; por el sentido, la restitución es un objetivo, no algo con lo que se quiera acabar.
+bng-0156: «dereitos lingüístido» (errata) → «derechos lingüísticos»; «en canto a Galiza non tiver» → «mientras Galicia no tenga»; igual en 0165 y 0173.
+bng-0166: «A falta… unido a… fan preciso» → «unida a… hace preciso» (concordancia); en 0173, «a falta… teñen lastrado» → «ha lastrado».
+bng-0180: «barrigas de aluguer» → «vientres de alquiler», «aluguer de barrigas» → «alquiler de vientres» (expresión asentada).
+bng-0184: «a proporción dunha renda» → «la provisión de una renta» (el sentido es «proporcionar»).
+bng-0188: «tráfico ilegal» se deja («trata» sería otra palabra).
+bng-0189, 0194: «LGBT» y «LGTBI» como en cada extracto; «Desde os eu compromiso» → «Desde su compromiso»; «pinkwashing» sin traducir.
+bng-0192: «a cargo cunha profesional» (errata) → «a cargo de una profesional», femenino mantenido.
+bng-0197: «Conscientes tamén de esas políticas responden a un modelos» → «de que esas políticas responden a un modelo» (erratas).
+bng-0207: «que impliquen… ao uso do medio e obtención de recursos» literal, oscuro en el original.
+bng-0209: «Pór en marcha de medidas» → «Poner en marcha medidas».
+bng-0210: «complexo pasteiro» → «complejo pastero» (de pasta de papel); añadida la coma entre «Lourizán» y «ría de Pontevedra».

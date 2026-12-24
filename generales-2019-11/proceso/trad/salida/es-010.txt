@@ -1,0 +1,779 @@
+@@@ encomun-0664
+@t
+635. **Democratizar las campañas electorales.** Garantía de realización de al menos dos debates entre los o las candidatas a la Presidencia del Gobierno, de los que al menos uno se celebrará en la televisión pública.
+@@@ encomun-0665
+@t
+636. **Abaratamiento de las campañas.** Implantación de un sistema de envío único de papeletas que permitirá ahorrar millones de euros de dinero público. Limitación del volumen de propaganda o publicidad directa e indirecta que se destina a promover el voto a las candidaturas.
+@@@ encomun-0666
+@t
+637. **Estipulación de un tope de gasto.** Fijación de un tope máximo para la cantidad de gasto en campaña y ejecución efectiva de las sanciones por incumplimiento de la normativa de limitación de gastos.
+@@@ encomun-0667
+@t
+638. **Desarrollo de la cultura democrática y la democracia participativa.** Establecer mecanismos de participación a todos los niveles de la esfera pública, incluyendo en la Constitución el desarrollo de la participación como un derecho y obligando al establecimiento de mecanismos de participación ciudadana en los distintos niveles de gobierno y respecto a las distintas materias, y especialmente en las decisiones con impacto socioeconómico. Establecer la democracia participativa en la estructura social como eje vertebrador, incluyendo a los sindicatos y partidos políticos. Una implicación directa del Estado en la educación democrática de los adultos, de niños y niñas y jóvenes, para fomentar y facilitar los procesos de participación.
+@@@ encomun-0668
+@t
+639. **Reforma del procedimiento de Iniciativa Legislativa Popular.** Para que permita realmente la participación ciudadana en el procedimiento legislativo:
+ - Permitiendo su utilización tanto para la creación como para la reforma o derogación de normas jurídicas en cualquier órgano con competencia normativa.
+ - Reduciendo el número de firmas exigido para su inicio.
+ - Estableciendo la obligatoria participación de los proponentes en el debate y procedimiento en las Cámaras Legislativas.
+ - Estableciendo límites en el plazo de la tramitación.
+ - Eliminando las restricciones respecto de las materias que pueden tratarse y en especial permitiendo la reforma constitucional por esa vía.
+@@@ encomun-0669
+@t
+640. **Fortalecer los cauces de participación ciudadana.** Con una nueva regulación que abra nuevos espacios participativos, como la deliberación ciudadana en la elaboración, gestión y control de las políticas públicas, la gestión de bienes y servicios públicos, presupuestos participativos del Estado, o la participación en los procesos legislativos en las Cortes Generales; que avance en una mayor presencia de consultas populares; y que constituya las bases para que la participación avance en los ámbitos territoriales autonómico y local.
+@@@ encomun-0670
+@t
+641. **Consultas populares.** Se suprimirá la necesidad de autorización del Consejo de Ministros para la celebración de consultas populares locales en el ámbito de sus competencias.
+@@@ encomun-0671
+@t
+642. **Revocación ciudadana de cargos públicos.** Se regulará el proceso revocatorio, por parte de la propia ciudadanía, de presidentes/as de los gobiernos estatal y autonómicos, de alcaldes, diputados/as y senadores/as. El procedimiento de revocación se podrá poner en marcha transcurrida la mitad del período de ejercicio del cargo, y deberá estar sustentado por un mínimo de un 15 % o un 20 % del censo electoral, dependiendo del cargo. El proceso terminará con un referéndum en el que se decida de manera vinculante si el cargo en cuestión debe dimitir. De ser así, y en caso de tratarse de un presidente/a estatal o autonómico, se convocarán nuevas elecciones.
+@@@ encomun-0672
+@t
+643. **Creación de un Observatorio Ciudadano de Evaluación de Políticas Públicas y Rendición de Cuentas.** Incorporar la fase de evaluación a todas las políticas públicas, al servicio de los intereses generales, con mecanismos de participación ciudadana y publicidad de los procesos.
+@@@ encomun-0673
+@t
+644. **Participación ciudadana para la ejecución de grandes infraestructuras.** Estableceremos mecanismos de transparencia y participación ciudadana en las contrataciones de grandes infraestructuras. Estos nuevos métodos de decisión incluirán las variables social, ambiental y económica, de forma que los proyectos a emprender siempre resulten sostenibles en estos tres ámbitos.
+@@@ encomun-0674
+@t
+645. **Auditorías de grandes infraestructuras.** Realizaremos una auditoría de las grandes infraestructuras para clarificar la naturaleza de las decisiones de cada construcción y sus costes reales, a fin de establecer responsabilidades y evitar que se repitan los casos de aeropuertos fantasma, autopistas de peaje vacías, etc.
+@@@ encomun-0675
+@t
+646. **Participación y democracia en los partidos.** Incorporación de la paridad no solo a las listas electorales, sino también a los órganos internos de los partidos políticos. Los partidos políticos deben emplear métodos democráticos para elegir a los responsables de sus órganos ejecutivos.
+@@@ encomun-0676
+@t
+647. **Participación y democracia en las empresas.** Por un lado, se prestará apoyo a las empresas de la economía social, en las que es la misma parte que aporta su trabajo y su creatividad en el día a día la que dirige la empresa. Por otro, se impulsará la participación de los trabajadores y trabajadoras en la dirección de las empresas, como ya ocurre en Alemania y Francia, para que nuestra economía aproveche ese talento y las decisiones estratégicas de las empresas sean mejores.
+@@@ encomun-0677
+@t
+648. **Ley de participación sindical** en los cambios organizativos de la empresa que regule la participación y presencia sindical en los consejos de dirección de las empresas. Los representantes del personal deben disponer de derechos democráticos para participar en las decisiones estratégicas de producción y de inversión (naturaleza, localización, etc.) y poder tener así en cuenta las consecuencias sobre las condiciones sociales y la salud de los trabajadores/as, así como las repercusiones sobre el medio ambiente.
+@@@ encomun-0678
+@t
+649. **Fin de la ley mordaza y de los delitos de ofensa a los sentimientos religiosos e injurias a la Corona.** Es imprescindible que se derogue la ley mordaza para acabar con la criminalización de nuestras libertades. De esta manera se pondría fin a la Ley de Seguridad Ciudadana y a la reforma del Código penal aprobada en 2015, que son un límite a la acción política libre de la ciudadanía y atentan contra derechos y libertades fundamentales, como la libertad de expresión y opinión, la libertad de reunión o el derecho a huelga.
+@q
+Es imprescindible que se derogue la ley mordaza para acabar con la criminalización de nuestras libertades
+@q
+Fin de la ley mordaza y de los delitos de ofensa a los sentimientos religiosos e injurias a la Corona
+@@@ encomun-0679
+@t
+650. **Prohibir que los partidos políticos puedan financiar sus campañas electorales mediante créditos bancarios.** Establecimiento de la normativa necesaria para evitar las relaciones de dependencia y clientelismo entre partidos políticos y bancos, de tal manera que se garantice la independencia del poder político en la toma de decisiones y se fortalezca el criterio del interés general.
+@q
+Prohibir que los partidos políticos puedan financiar sus campañas electorales mediante créditos bancarios
+@@@ encomun-0680
+@t
+651. **Información clara y veraz sobre las deudas de los partidos políticos.** Se dará cuenta de cualquier modificación de las condiciones de deuda con las entidades financieras al Tribunal de Cuentas y al Banco de España. Si estas modificaciones comportasen la condonación de la deuda, estarán sujetas a informes previos del Tribunal de Cuentas, de sus equivalentes autonómicos y del Banco de España, con posterior información al Congreso de los Diputados y a los Parlamentos Autonómicos.
+@q
+Se dará cuenta de cualquier modificación de las condiciones de deuda con las entidades financieras al Tribunal de Cuentas y al Banco de España
+@@@ encomun-0681
+@t
+652. **Transparencia en las cuentas de los partidos políticos.** Los registros y archivos del Tribunal de Cuentas y sus equivalentes autonómicos, que acojan documentación contable que los partidos, federaciones, coaliciones o agrupaciones de electores hayan librado a los tribunales, serán de acceso público.
+@@@ encomun-0682
+@t
+653. **Sanciones por falta de transparencia.** No se harán efectivas subvenciones públicas a las formaciones políticas que no hayan cumplido con los deberes de transparencia ante el Tribunal de Cuentas, a modo de sanción administrativa.
+@@@ encomun-0683
+@t
+654. **Creación de cuentas corrientes específicas para las subvenciones** públicas y privadas de los partidos, debidamente identificadas para facilitar el control y fiscalización de su utilización.
+@@@ encomun-0684
+@t
+655. **Creación de un registro público único** y de fácil acceso para el conjunto de los ingresos y gastos de los partidos.
+@@@ encomun-0685
+@t
+656. **Despolitizar la justicia.** Despolitizar el Tribunal Constitucional, con un sistema de nombramientos en el que prime el consenso y no las cuotas partidistas, contraproducentes para la elección de juristas de reconocido prestigio y para garantizar su independencia respecto de los partidos políticos en el ejercicio de su cargo.
+@@@ encomun-0686
+@t
+657. **Derogar la “reforma exprés” de la Ley Orgánica del Tribunal Constitucional,** llevada a cabo unilateralmente y por el procedimiento de urgencia por el PP en 2015, que le atribuyó competencias ejecutivas como la suspensión de funciones a autoridades, propias de la jurisdicción ordinaria pero impropias de la neutralidad institucional del máximo intérprete de la Constitución Española.
+@q
+Derogar la “reforma exprés” de la Ley Orgánica del Tribunal Constitucional, llevada a cabo unilateralmente y por el procedimiento de urgencia por el PP en 2015, que le atribuyó competencias ejecutivas
+@@@ encomun-0687
+@t
+658. **Reforma del Consejo General del Poder Judicial (CGPJ) para reforzar su independencia.** Proponemos un sistema de elección directa por la ciudadanía, y hasta que se apruebe la necesaria reforma constitucional, exigiremos la mejora del sistema parlamentario de elección de vocales, para aumentar la pluralidad y la transparencia de la elección de las doce vocalías de procedencia judicial, incluyendo la posibilidad de propuesta de candidaturas avaladas por la ciudadanía y las comparecencias públicas iguales a las de procedencia no judicial. El CGPJ deberá cumplir escrupulosamente en todos los nombramientos discrecionales los principios de mérito, capacidad y paridad de género, compensando la actual infrarrepresentación de mujeres en la cúpula judicial.
+@q
+Reforma del Consejo General del Poder Judicial (CGPJ) para reforzar su independencia. Proponemos un sistema de elección directa por la ciudadanía
+@@@ encomun-0688
+@t
+659. **Supresión de los aforamientos del Tribunal Supremo.** Con la supresión de los aforamientos del Tribunal Supremo, la sala segunda, de lo penal, tendrá menos peso. Asimismo, la aplicación estricta de los principios de mérito, capacidad y paridad de género restablecerá el prestigio perdido de todas sus salas, en especial la tercera.
+@q
+Supresión de los aforamientos del Tribunal Supremo
+@@@ encomun-0689
+@t
+660. **Fiscalización de las cuentas públicas.** Reforzamiento de la función fiscalizadora del Tribunal de Cuentas sobre el sector público, las instituciones y las formaciones políticas, con el fin de vigilar el buen uso de los recursos públicos.
+@@@ encomun-0690
+@t
+661. **Establecimiento de sanciones económicas imperativas por el Tribunal de Cuentas** del Estado y sus equivalentes autonómicos.
+@@@ encomun-0691
+@t
+662. **Sanciones a ayuntamientos no cumplidores.** Imposibilidad de cobrar subvenciones a los Ayuntamientos que no presenten sus cuentas anuales;
+@@@ encomun-0692
+@t
+663. **Agilización de los procesos.** Generalización de la implantación telemática de rendición de cuentas para los ayuntamientos.
+@@@ encomun-0693
+@t
+664. **Facilidades para municipios pequeños.** Simplificación del procedimiento establecido para los Ayuntamientos con menos de 5.000 habitantes.
+@@@ encomun-0694
+@t
+665. **Reforzamiento de las auditorías y fiscalización de la gestión de los recursos públicos,** que serán obligadas en el caso de procesos judiciales que afecten a la Administración.
+@@@ encomun-0695
+@t
+666. **Prohibir que los bancos y los fondos de inversión sean propietarios de los medios de comunicación.** Medidas encaminadas a velar por la libertad de información y la independencia de los medios respecto a los poderes económicos, para evitar situaciones como la actual en la cual, según la CNMV, solo la banca ya tiene acciones por valor de más de 600 millones de euros en medios de comunicación, controlando en muchos casos más del 50 % de su capital.
+@@@ encomun-0696
+@t
+667. **Recuperar los 60.000 millones del rescate bancario y depurar responsabilidades**. Recuperación de las ayudas públicas al sector financiero, que se elevaron hasta los 9.000 millones de euros en el caso de Galicia, en un plazo de una década, mediante la implantación de un impuesto a las transacciones financieras, una reforma del impuesto de sociedades respecto a la tributación de las grandes corporaciones y un impuesto específico a la banca. Todo el rescate equivaldría, por ejemplo, a construir las 20.000 escuelas infantiles que nos permitirían cuidar a todos los niños y las niñas menores de 3 años, pagar la pensión de medio millón de personas jubiladas durante 10 años o levantar 375.000 viviendas públicas para cubrir las necesidades de miles de familias.
+@@@ encomun-0697
+@t
+668. **Asunción de responsabilidades penales, civiles y administrativas** por los responsables y copartícipes en las malas prácticas desarrolladas en el proceso de gestación y explosión de la burbuja financiera e inmobiliaria, así como en aquellas actuaciones realizadas en el marco del programa de rescate y reestructuración del sector financiero que resultaron lesivas para el interés general, en seguimiento de lo atestiguado en el Dictamen de la Comisión de Investigación de la Crisis Financiera aprobado en el Congreso.
+@@@ encomun-0698
+@t
+669. **Reforzar las leyes antimonopolio.** En línea con la actual legislación estadounidense, se desarrollarán leyes que doten a la Administración de instrumentos efectivos para evitar la desigualdad de fuerzas entre los oligopolios empresariales por un lado y las pymes, las familias y las administraciones públicas por el otro, lo cual produce relaciones de dependencia perjudiciales, pérdida de la soberanía, acumulación de la riqueza y un lastre para el adecuado desarrollo socioeconómico.
+@@@ encomun-0699
+@t
+670. **Reforzamiento de la Comisión Nacional de los Mercados y de la Competencia** (CNMC), estableciendo el nombramiento de sus miembros por parte del Congreso, con los recursos necesarios para evitar que su poder esté muy por debajo del que tienen las grandes empresas que tiene que controlar.
+@@@ encomun-0700
+@t
+671. **Proteger a autónomos/as y pymes frente a las grandes corporaciones.** Implantación de medidas legales para que a la hora de relacionarse con el oligopolio eléctrico, bancario o de telecomunicaciones, pymes y autónomos cuenten con derechos asimilables a los del consumidor/a.
+@@@ encomun-0701
+@t
+672. **Establecimiento de plazos máximos de pago de las grandes empresas a autónomos y pymes** suministradores de bienes y servicios.
+@@@ encomun-0702
+@t
+673. **Fiscalización de las condiciones aparejadas a los contratos mercantiles de autónomos y pymes con grandes empresas,** como la obligación de realizar determinadas inversiones que a medio plazo solo favorecen a la gran empresa a costa de endeudar al pequeño empresariado.
+@@@ encomun-0703
+@t
+674. **Llevar la democracia a las finanzas internacionales.** Impulso a la aprobación de un marco jurídico internacional para los procesos de reestructuración de deudas soberanas.
+@@@ encomun-0704
+@t
+675. **Prohibición de los productos financieros complejos.** Se impulsará también la prohibición internacional de los productos financieros altamente especulativos, superando los Acuerdos de Basilea III.
+@@@ encomun-0705
+@t
+676. **Lucha contra los paraísos fiscales.** Se promoverá la lucha contra los paraísos fiscales, proponiendo la creación de una agencia fiscal internacional y de un impuesto global sobre la riqueza.
+@@@ encomun-0706
+@t
+677. **Tratados internacionales democráticos.** Se promoverá la transparencia y la democratización en la adopción de nuevos Tratados internacionales, especialmente de tratados comerciales de nueva generación como el TTIP y el CETA. Estos deberán ser siempre sometidos a control parlamentario y, en su caso, a referéndum vinculante.
+@@@ encomun-0707
+@t
+678. **Atrancar las puertas giratorias en la política, en altos cargos de la Administración y en el Poder Judicial.** El objetivo de las medidas a implantar es el de acabar con una situación en la que la promesa de ocupar puestos en los consejos de administración de grandes empresas o de beneficiarse de sus altas retribuciones al salir del servicio público dispone contra su pueblo y a favor de unos pocos a personas clave dentro de las instituciones del Estado, a la vez que es caldo de cultivo para la corrupción. Para ello se ampliará la incompatibilidad a las empresas que cotizan en bolsa, y se incrementará hasta los 5 años la prohibición de pasar del sector público al sector privado con el que haya conflicto, tipificando como delito los casos graves de puertas giratorias.
+@@@ encomun-0708
+@t
+679. **Extensión del Régimen de Incompatibilidades a los Diputados y Senadores.** Para dotar de mayor efectividad el marco jurídico vigente en materia de incompatibilidades y conflicto de intereses de miembros del Gobierno, de altos cargos de la Administración y demás cargos públicos; para garantizar la separación entre las actividades privadas y las públicas; y para que ejerzan sus funciones oficiales en régimen de dedicación exclusiva.
+@@@ encomun-0709
+@t
+680. **Regular los lobbies y hacer transparente su incidencia política.** Medidas para el registro, regulación y fiscalización de los lobbies, con objeto de dotar de transparencia y márgenes estrictos de maniobra a las actuaciones de los grupos de presión sobre los cargos públicos o de un partido, los altos cargos de la Administración, miembros del Gobierno, diputados/as, senadores/as y jueces/zas de los altos tribunales, entre otros. De esta manera se reforzará el control democrático sobre la influencia de determinados intereses privados organizados para incidir en las normas jurídicas y en las decisiones de los poderes públicos, incluido el manejo de sus recursos.
+@@@ encomun-0710
+@t
+681. **Reforma del Código penal y la aprobación de una ley integral anticorrupción** para introducir el delito de enriquecimiento ilícito para cargos políticos que, sin intervenir directamente en los delitos de corrupción, sí hayan obtenido un beneficio de los mismos, así como un tipo agravado de prevaricación administrativa en las contrataciones públicas, cohecho, tráfico de influencias y fraudes a la Administración cuando se cometan a través de partidos políticos.
+@@@ encomun-0711
+@t
+682. **Ampliación del personal de las Fuerzas y Cuerpos de Seguridad del Estado destinados a la lucha contra la corrupción y los delitos económicos,** como el blanqueo de capitales. Estará coordinado por un organismo independiente del poder político, integrado por perfiles técnicos de la Administración y actores relevantes de la sociedad civil en esta materia, para prevenir la corrupción, asesorar al Poder Judicial y asegurar medios seguros de denuncia y protección a quienes se comprometan en la lucha contra la corrupción.
+Prestará asesoramiento técnico y formación actualizada a los agentes especializados en la prevención y persecución de la corrupción y al conjunto de trabajadores/as del sector público.
+@@@ encomun-0712
+@t
+683. **Implantación de un sistema de protección real a las personas denunciantes,** que casi siempre se enfrentan en soledad a la maquinaria de la corrupción sufriendo graves consecuencias personales, a la vez que se habilitarán formas seguras y veraces de denuncia que protejan la identidad de la persona denunciante.
+@@@ encomun-0713
+@t
+684. **Pago de costes y daños.** Los corruptos tendrán que asumir los costes directos e indirectos que resultan de sus acciones delictivas: aquello evadido o dañado, perjuicios a terceros, costes de restitución del derecho lesionado y costes judiciales.
+@@@ encomun-0714
+@t
+685. **Ley expropiatoria de bienes adquiridos mediante prácticas corruptas,** para garantizar que se devuelve por parte de los delincuentes todo lo robado.
+@@@ encomun-0715
+@t
+686. **Ampliación de los tipos penales y endurecimiento de las penas establecidas en el Código penal para los corruptos y para los corruptores** públicos y privados, especialmente para los delitos en materia urbanística y de ordenación del territorio, malversación o apropiación indebida de caudales públicos, prevaricación con fines de lucro, cohecho, soborno, tráfico de influencias, uso de información privilegiada, alteración de precios en concursos y subastas públicas, enriquecimiento injustificado con recursos públicos o privados, omisión del deber de perseguir delitos, blanqueo de capitales y cohecho impropio, es decir, aquel en el que no se pueda probar contraprestación a los obsequios recibidos por un cargo público.
+@@@ encomun-0716
+@t
+687. **Ampliación hasta 30 años de la inhabilitación para ocupar cualquier cargo** público electo, de libre designación o por concurso público para los condenados por los delitos señalados en el punto anterior.
+@@@ encomun-0717
+@t
+688. **Inclusión en el Código penal del delito de cohecho impropio.**
+@@@ encomun-0718
+@t
+689. **Inclusión en el Código penal del delito de financiación ilegal de los partidos políticos.**
+@@@ encomun-0719
+@t
+690. **Endurecimiento de las penas por delito fiscal.** Establecimiento de penas agravadas cuando el delito se cometa a través de la utilización de paraísos fiscales.
+@@@ encomun-0720
+@t
+691. **Imprescriptibilidad de los delitos de corrupción.** Medidas efectivas para la recuperación de las cantidades sustraídas, incluyendo las medidas cautelares pertinentes.
+@@@ encomun-0721
+@t
+692. **Establecimiento de procedimientos de urgencia** en los expedientes judiciales en los que se encuentren imputados cargos públicos.
+@@@ encomun-0722
+@t
+693. **Derogar la reforma de la Ley de Enjuiciamiento Criminal que limita el plazo de instrucción** (investigación). De esta forma se evita la actual limitación, a 6 meses prorrogables hasta 18 meses a petición de la Fiscalía, lo que hace imposible aplicar la justicia a estos casos.
+@@@ encomun-0723
+@t
+694. **Creación de un organismo independiente contra la corrupción.** Integrado por la Administración, organizaciones no gubernamentales y actores relevantes de la sociedad civil. Su ámbito de actuación abarcará las diferentes administraciones territoriales del Estado. Sus principales objetivos serán los siguientes: promover una mayor implicación de la sociedad civil, así como de expertos, en el compromiso contra la corrupción; implementar y perfeccionar mecanismos preventivos que se adapten a la dinámica realidad delictiva; dotar de recursos y adaptar las técnicas adecuadas para lograr una persecución eficaz y sostenible; asegurar una constante formación de los agentes especializados y una mayor coordinación entre ellos; facilitar la formación entre los funcionarios para la detección y denuncia de este tipo de conductas; y dotar de mecanismos reales de protección a los denunciantes de hechos delictivos.
+@@@ encomun-0724
+@t
+695. **Supresión de aforamientos a cargos públicos.** Acción articulada para la supresión de aforamientos desde las Comunidades Autónomas y el Estado. Eliminación del aforamiento de los Diputados y Senadores, Presidente y miembros del Gobierno de forma que solo quede restringido a hechos relacionados con las actuaciones en órganos de representación política y no a delitos relacionados con la actividad pública o privada.
+@q
+Eliminación del aforamiento de los Diputados y Senadores, Presidente y miembros del Gobierno de forma que solo quede restringido a hechos relacionados con las actuaciones en órganos de representación política
+@@@ encomun-0725
+@t
+696. **Supresión de la inviolabilidad del Rey.** Al mismo tiempo se trabajará en una reforma constitucional para eliminar la ausencia de responsabilidad del Rey establecida en el artículo 56.3 de la Constitución, de tal manera que se haga efectivo el artículo 14, que proclama que los españoles son iguales ante la ley.
+@q
+Supresión de la inviolabilidad del Rey. Al mismo tiempo se trabajará en una reforma constitucional para eliminar la ausencia de responsabilidad del Rey establecida en el artículo 56.3 de la Constitución
+@@@ encomun-0726
+@t
+697. **Comisión de investigación sobre los negocios de la monarquía,** con el objetivo de determinar si es una institución idónea para nuestra democracia.
+@@@ encomun-0727
+@t
+698. **Eliminación de los privilegios de los políticos.** Actuaciones para acabar con los privilegios de los cargos electos (diputadas y diputados, senadoras y senadores), tanto de aquellos de los que disfrutan durante el ejercicio de sus funciones como de los que les son atribuidos una vez que concluyeron sus respectivos mandatos. En esta dirección, se rebajarán las retribuciones de los miembros electos de las Cortes, de manera que en ningún caso sea superior a la de los cuerpos de funcionarios del Estado, y se revisarán los complementos económicos (gastos de representación, libre disposición, indemnizaciones, etc.). Se establecerán mecanismos de control de las dietas y desplazamientos y se eliminarán las indemnizaciones por cese, las llamadas “pensiones de oro” de los exparlamentarios, de manera que sus derechos sean como los del resto de las personas trabajadoras.
+@@@ encomun-0728
+@t
+699. **Ley de Acceso a la Información Pública.** Se desarrollará la normativa correspondiente siguiendo criterios de transparencia y accesibilidad, considerando que el derecho de acceso a la información es un derecho fundamental de toda persona, que debe aplicarse sin discriminación por razón de nacionalidad o carácter del solicitante y que debe poder ejercerse sin necesidad de justificar las razones por las que se solicita la información. Este derecho de acceso se aplicará a todas las entidades públicas, a todos los poderes del Estado y a todas aquellas entidades privadas que realicen funciones públicas. Asimismo, será de aplicación para toda la información elaborada, recibida o en posesión de las entidades públicas, sin importar cómo esté almacenada. No se podrá imponer ninguna condición o restricción a la reutilización de la información recibida. El secreto y la denegación de la información serán la excepción y solo podrán fundamentarse en razones específicas incluidas en la ley de acceso a la información, como la seguridad nacional o la investigación de delitos.
+@@@ encomun-0729
+@t
+700. **Cumplimiento del Servicio Postal Universal.** Se dotarán las partidas económicas adecuadas y suficientes para la dotación de medios y personal que permitan, por parte de la Sociedad Estatal Correos y Telégrafos S.A., cumplir de manera eficiente el Servicio Postal Universal, con atención a la cobertura adecuada en todos los territorios, especialmente a las zonas rurales, para avanzar en la cohesión territorial de los servicios. De igual manera, se establecerán las medidas oportunas para garantizar la estabilidad en el empleo del personal de Correos, así como el cumplimiento de los derechos laborales y unas remuneraciones dignas.
+@@@ encomun-0730
+@t
+701. **Independencia y capacidad de la Agencia EFE.** Se llevará a cabo un Plan de desarrollo de un Estatuto para la Agencia EFE como garante de la pervivencia y relevancia de este servicio de información de carácter público. Este plan garantizará el afianzamiento del carácter público de la Agencia EFE, así como el cumplimiento del mandato normativo establecido en el artículo 20.3 de la Constitución, que determina la necesidad de que la Ley regule la organización y el control parlamentario de los medios de comunicación social dependientes del Estado o de cualquier ente público, así como garantizar el acceso de los grupos sociales y políticos significativos a dichos medios, respetando el pluralismo de la sociedad y de las diversas lenguas de España. Se fomentará la participación de la Agencia EFE en los planes estatales para la superación de todo tipo de brecha digital en la ciudadanía. Se dotará de un Estatuto de la Información y de un Consejo de Redacción propios, tal y como exige el Código Deontológico Europeo del periodismo. Se habilitará un Consejo Social Asesor para la Agencia EFE, con competencias reales y suficientes que permitan velar por su cumplimiento en tanto servicio público y, especialmente, por el derecho al acceso y atención de las minorías. Asimismo se suscribirán contratos-programa plurianuales con la Agencia EFE que permitan su planificación prolongada y la evaluación independiente y democrática en la gestión. Dichos contratos se ratificarán en el Parlamento. Por último, se realizará una aportación financiera suficiente por parte del Estado para garantizar el reconocimiento de la actividad de la Agencia EFE como Servicio de Interés Económico General (SIEG) realizado por la Comisión Europea.
+@@@ encomun-0731
+@t
+702. **Televisión pública neutral y democrática.** Para que no haya más viernes negros. Reforma del marco legal de las televisiones públicas para garantizar entes democráticos e independientes. Impulso de un plan de reforma de CRTVG, RTVE y sus sociedades, que nos coloque a la altura del modelo de la BBC inglesa, con el objetivo de garantizar la independencia respecto a poderes públicos y privados, la transparencia, la participación, la neutralidad informativa, la profesionalización de sus gestores y cuadros intermedios, el prestigio del servicio público y la consolidación del proceso de renovación de sus cúpulas vía concurso público. Para ello se fomentará y coordinará la participación directa de la audiencia, se dará voz en horario relevante a grupos políticos y sociales significativos, y se realizarán auditorías semestrales con participación rotativa de los propios profesionales de las corporaciones y la sociedad civil. También se atenderá a la independencia de sus profesionales y a la garantía de unas condiciones laborales dignas, con mecanismos que fiscalicen el efectivo cumplimiento de sus derechos, así como el cumplimiento estricto de la Ley de medios y la obligación de contar con un Consejo informativo independiente formado por profesionales del ente. Se asegurará un Programa de Inversión en producción propia para el ámbito digital, asumiendo de manera directa los programas esenciales del servicio público, de manera que la externalización de servicios informativos quede excluida, y se alcanzarán progresivamente los niveles de dotación presupuestaria previos a los recortes iniciados en 2012.
+@q
+asumiendo de manera directa los programas esenciales del servicio público, de manera que la externalización de servicios informativos quede excluida
+@@@ encomun-0732
+@t
+703. **Protección y promoción de los medios de comunicación comunitarios.** Los medios comunitarios son instrumentos de participación ciudadana que deben tener asegurado un segmento del espacio radioeléctrico, garantizando así el acceso a este bien público por parte de la sociedad civil. Sus informaciones e informadores/as deberán estar sujetos a las mismas obligaciones que los medios tradicionales, y deberán gozar de las mismas protecciones jurídicas y de acceso a las fuentes de información en igualdad de condiciones, evitando la criminalización de los mismos y la penalización de las entidades privadas sin ánimo de lucro frente a las comerciales.
+@@@ encomun-0733
+@t
+704. **Total transparencia en el proceso de concesión de licencias de radio y televisión.** Se buscará un sistema de concesiones equitativo, claro y simplificado entre los distintos operadores públicos, privados comerciales y privados sin ánimo de lucro, con un sistema de concesiones por períodos claramente determinados. Cada uno de los operadores accederá a las licencias a través de concursos diferenciados, sin tasas y simplificando los trámites de solicitud en los concursos del Tercer Sector.
+@@@ encomun-0734
+@t
+705. **Recuperar los bienes inmatriculados indebidamente por la Iglesia.** Reversión de las operaciones que se basaron en el privilegio concedido hasta 2015 de inscribir en el registro de la propiedad, por parte de la Iglesia católica, bienes a partir de declaraciones de sus propios miembros. De esta manera se restaurará la propiedad y uso público o comunitario de estos bienes, entre los que se pueden destacar la Mezquita de Córdoba, diferentes ermitas de muchas ciudades y villas, o edificaciones civiles como quioscos y plazas.
+@@@ encomun-0735
+@t
+706. **Libertad para morir dignamente.** Reconocimiento del derecho y la libertad para tener una muerte digna para toda persona que padezca un sufrimiento irreversible. Igualmente, establecimiento de garantías para los y las profesionales que las asisten.
+@q
+Reconocimiento del derecho y la libertad para tener una muerte digna para toda persona que padezca un sufrimiento irreversible. Igualmente, establecimiento de garantías para los y las profesionales que las asisten.
+@@@ encomun-0736
+@t
+707. **Dignidad y derechos para la diversidad funcional.** Reformar el artículo 49 de la Constitución, que habla de disminuidos físicos, sensoriales y psíquicos, para actualizar la terminología y dotarlo de rango de derecho fundamental, adaptando su enfoque y contenido al paradigma de los derechos humanos de la Convención Internacional sobre los Derechos de las Personas con Discapacidad.
+@@@ encomun-0737
+@t
+708. **Prohibición de la esterilización de mujeres y niñas con diversidad funcional,** y consideración de este delito como vulneración de los derechos humanos.
+@@@ encomun-0738
+@t
+709. **Derecho a la identidad de nuestros emigrantes.** Se reconocerá la nacionalidad española a las personas descendientes de progenitores/as españoles/as nacidas en el extranjero en cualquier momento. Estas personas podrán optar por la nacionalidad española en el caso de que sus madres, padres, abuelas o abuelos hubiesen adquirido la nacionalidad del país de acogida. A esto se añaden los casos de quienes perdieron la nacionalidad en el exilio causado por la Guerra Civil y la Dictadura, a quienes se les reconocerá saldando esa deuda histórica.
+@@@ encomun-0739
+@t
+710. **Derecho del emigrante al conocimiento de la cultura y la lengua propias.** Se ofrecerá la enseñanza de las lenguas cooficiales y la pluralidad cultural de España. En los lugares donde existan al menos doce solicitudes, se ofrecerán clases presenciales de un mínimo de tres horas a la semana, junto a sistemas de educación a distancia donde no haya solicitudes suficientes.
+@@@ encomun-0740
+@t
+711. **Vías legales y seguras de entrada en España.** Las migraciones deben darse en condiciones de seguridad para las personas y el Estado debe articular los mecanismos para garantizar los Derechos Humanos, especialmente el derecho a la vida. Para ello se implantarán medidas como flexibilizar los procesos de reagrupación familiar; recuperar la posibilidad de solicitar asilo en embajadas y consulados de terceros países; articular visados humanitarios; aumentar los programas de reasentamientos y relocalizaciones; y crear nuevas modalidades de visado, como el de búsqueda de empleo.
+@q
+crear nuevas modalidades de visado, como el de búsqueda de empleo
+@@@ encomun-0741
+@t
+712. **Fin de la irregularidad sobrevenida.** Se flexibilizarán los procesos de arraigo, dejando de vincular exclusivamente la renovación de las autorizaciones de residencia a un contrato en vigor u oferta de empleo.
+@q
+Se flexibilizarán los procesos de arraigo, dejando de vincular exclusivamente la renovación de las autorizaciones de residencia a un contrato en vigor u oferta de empleo
+@@@ encomun-0742
+@t
+713. **Adquisición de la nacionalidad española.** Se acortarán los plazos requeridos para adquirir la nacionalidad y se suprimirán las trabas burocráticas y requisitos discrecionales en el procedimiento de adquisición, como puede ser el examen de nacionalidad.
+@q
+Se acortarán los plazos requeridos para adquirir la nacionalidad y se suprimirán las trabas burocráticas y requisitos discrecionales en el procedimiento de adquisición, como puede ser el examen de nacionalidad
+@@@ encomun-0743
+@t
+714. **Derechos civiles de los inmigrantes.** Se derogará la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, por constituirse como un marco normativo que margina a estas personas como ciudadanos de tercera.
+@q
+Se derogará la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
+@@@ encomun-0744
+@t
+715. **Derecho a sufragio.** El derecho a sufragio municipal de las personas extranjeras dejará de estar vinculado a tratados internacionales bilaterales.
+@q
+El derecho a sufragio municipal de las personas extranjeras dejará de estar vinculado a tratados internacionales bilaterales
+@@@ encomun-0745
+@t
+716. **Objetivo 2020: 0 muertes en el Mediterráneo.** Se reforzará el Servicio de Salvamento Marítimo, para que siga siendo un servicio público y civil cuya única función sea la salvaguarda de la vida en el mar. Para ello se dotará de recursos y personal estable a las tripulaciones, a la vez que se realizará una inversión en la mejora y modernización de la flota y los equipos de salvamento.
+@@@ encomun-0746
+@t
+717. **Protección de las ONG.** Se protegerá el trabajo de las ONG de rescate y salvamento en el Mediterráneo Central, cesando las prohibiciones de salida.
+@q
+Se protegerá el trabajo de las ONG de rescate y salvamento en el Mediterráneo Central, cesando las prohibiciones de salida
+@@@ encomun-0747
+@t
+718. **Derechos en las fronteras.** Garantizaremos el respeto absoluto a los Derechos Humanos en la Frontera Sur, de acuerdo con la normativa internacional, vigilando que no se produzca ninguna devolución en caliente o exprés ilegal. En la misma línea se prohibirán las llamadas “plataformas de desembarco” o similares.
+@q
+Garantizaremos el respeto absoluto a los Derechos Humanos en la Frontera Sur, de acuerdo con la normativa internacional, vigilando que no se produzca ninguna devolución en caliente o exprés ilegal.
+@@@ encomun-0748
+@t
+719. **Garantía del derecho de asilo.** Se impulsará una nueva Ley de Asilo adaptada a la nueva realidad global actual, incluyendo a quienes tienen que huir de su residencia por cuestiones ambientales. Hasta entonces se desarrollará de manera urgente el reglamento de la actual Ley de asilo y se revisarán los criterios de la Oficina de Asilo y Refugio para asegurar que no se basan en estereotipos de ninguna clase y se desbloquean los miles de expedientes que actualmente están en evaluación. Se pondrá especial atención a la garantía del derecho de asilo de los colectivos LGTBI y víctimas de trata.
+@@@ encomun-0749
+@t
+720. **Cierre de los Centros de Internamiento de Extranjeros (CIEs).** Para acabar con esta excepción jurídica y democrática, y siguiendo el criterio de que ningún modelo de privación de libertad de personas según su situación administrativa es adecuado para la recepción y acogida de personas migrantes.
+@q
+Cierre de los Centros de Internamiento de Extranjeros (CIEs).
+@@@ encomun-0750
+@t
+721. **Contra el racismo.** Se impulsará una ley integral para la igualdad de trato y el fomento de la convivencia. La “Ley 14” establecerá medidas para evitar el racismo y otras discriminaciones en todos los ámbitos y creará un organismo específico de asistencia a víctimas que recogerá denuncias, investigará eventos en colaboración con la Justicia y podrá participar en procedimientos judiciales.
+@@@ encomun-0751
+@t
+722. **Plan estatal integral de convivencia,** con medidas de formación a empleados públicos, difusión en medios de comunicación, para la reparación de las víctimas en las fronteras y para el avance en el proceso de descolonización simbólica.
+@@@ encomun-0752
+@t
+723. **Ley Integral contra la Trata de Personas.** Las víctimas de trata serán consideradas como sujetos de derecho. La ley asegurará la coordinación de todas las Administraciones, prohibirá la deportación o el encierro de víctimas en CIEs y las eximirá de responsabilidad penal si están en situación administrativa irregular. La ley irá acompañada de planes de formación para empleados públicos y se crearán mecanismos de atención integral a las víctimas con un enfoque integrador, transcultural, de protección efectiva en el caso de denuncia y más allá del juicio.
+@@@ encomun-0753
+@t
+724. **Comisión nacional de la memoria histórica y la reconciliación con el pueblo Romaní en España.** En la comisión participarán diputados/as y senadores/as, personal de la Administración y personas romaníes expertas. Esta Comisión formará parte de una estrategia estatal para la erradicación del antigitanismo, que reconocerá el impacto diferencial que tanto la realidad histórica romaní, como la configuración institucional presente, ejercen hoy día sobre sus derechos y desarrollará y hará efectivo el derecho internacional respecto al tratamiento de la población romaní asumido por España con carácter vinculante.
+@@@ encomun-0754
+@t
+725. **Derechos de las personas presas.** Revisión y reforma del sistema de visitas a los presos y presas, para evitar restricciones de tipo arbitrario que atentan contra sus derechos.
+@@@ encomun-0755
+@t
+726. **Tratamiento de la hepatitis C** en los casos que se dan entre la población recluida en prisiones de Galicia.
+@@@ encomun-0756
+@t
+727. **Transferencia de las competencias a Galicia de la sanidad penitenciaria** para mejorar su eficacia.
+@q
+Transferencia de las competencias a Galicia de la sanidad penitenciaria para mejorar su eficacia
+@@@ encomun-0757
+@t
+728. **Acercamiento de presos gallegos** a penales de Galicia.
+@@@ encomun-0758
+@t
+729. **Ampliación del CIS Carmen Avendaño** de Vigo.
+@@@ encomun-0759
+@t
+730. **Remodelación de prisiones.** Dotaciones presupuestarias a través de la entidad pública SIEPSA para la mejora de las instalaciones de los penales de Galicia.
+@@@ encomun-0760
+@t
+731. **Derecho a una justicia gratuita y de calidad.** La justicia debe ser un servicio público de acceso universal, por lo que la Ley de tasas judiciales se reformará para que nadie quede fuera del sistema por motivos económicos. Se dotará también de manera suficiente el sistema de asistencia jurídica gratuita, con una retribución digna a sus profesionales.
+@@@ encomun-0761
+@t
+732. **Formación y capacitación del personal.** Es imprescindible una mayor dotación de recursos en la formación y especialización de los profesionales de la justicia, especialmente en materias como la perspectiva de género y la lucha contra las violencias machistas, donde se detectan lagunas importantes.
+@@@ encomun-0762
+@t
+733. **Creación de nuevos órganos judiciales.** Con objeto de paliar las carencias en el ámbito judicial de Galicia, y en seguimiento de la memoria judicial de Galicia, aprobada el 30 de julio de 2018, el Gobierno llevará a cabo las actuaciones necesarias, en colaboración con el Consejo General del Poder Judicial, el Tribunal Superior de Justicia de Galicia y la Xunta de Galicia, para la creación de 4 Juzgados de lo Social, uno en A Coruña, otro en Santiago de Compostela, otro en Lugo y otro en Vigo; una plaza en la Sala de lo Social del TSJ de Galicia; un Juzgado de Primera Instancia y otro de lo Mercantil, ambos en A Coruña; un Juzgado de Primera Instancia en Vigo; una plaza para la Sección 6ª de la Audiencia Provincial de Pontevedra con sede en Vigo; un juzgado de 1ª Instancia en Ourense; una plaza en la Sección 1ª, con competencia civil, de la Audiencia Provincial de Lugo; y una plaza de magistrado en la sección penal de la Audiencia Provincial de A Coruña. Este proyecto se dotará con el correspondiente crédito que permita realizar las actuaciones con la máxima brevedad posible.
+@@@ encomun-0763
+@t
+734. **Plan de autorrefuerzo voluntario y retribuido para los juzgados de Galicia.** Dotación presupuestaria al Consejo General del Poder Judicial para hacer frente al pago de horas extraordinarias de aquellos jueces, funcionarios judiciales y letrados que realicen trabajos fuera de los horarios laborales para la puesta al día de los asuntos y expedientes atrasados, con objeto de paliar los enormes problemas que en este ámbito se dan en los juzgados de Galicia y de agilizar los servicios prestados a la ciudadanía.
+@@@ encomun-0764
+@t
+735. **Modernización de la carrera judicial.** Se modernizará el sistema de acceso a la carrera judicial, con inspiración en los mejores elementos de los sistemas europeos de carrera única judicial y fiscal, que supere el sistema de oposición memorística y de preparación privada, que perpetúa el rumbo económico y vicios de formación del poder judicial. El proceso selectivo estará compuesto por una fase de formación universitaria pública de posgrado, avalada por la Escuela Judicial; unas pruebas de acceso a la Escuela Judicial, con preparación integrada en centros públicos de estudios jurídicos, que incluya test psicológicos; una prueba escrita anonimizada y corregida por el sistema de doble ciego, y una prueba oral de argumentación jurídica; y una última fase de formación inicial que incluya conocimientos jurídicos y habilidades y capacidades específicas para un ejercicio acorde a sus fines constitucionales.
+@q
+Se modernizará el sistema de acceso a la carrera judicial, con inspiración en los mejores elementos de los sistemas europeos de carrera única judicial y fiscal, que supere el sistema de oposición memorística y de preparación privada
+@@@ encomun-0765
+@t
+736. **Continuación de los trabajos de la Comisión Parlamentaria de Investigación sobre el accidente ferroviario del Alvia** ocurrido en Santiago de Compostela el 24 de julio de 2013. Estos trabajos quedaron sin conclusión por el precipitado fin de la legislatura.
+@@@ encomun-0766
+@t
+737. **Investigación del accidente de Angrois por la CIAF.** Además, inicio de una nueva investigación del accidente por parte de la CIAF, bajo criterios de independencia y objetividad, dando cumplimiento a las recomendaciones efectuadas por la Agencia Ferroviaria Europea a petición de la Eurocámara y de la Comisión de Peticiones del Parlamento Europeo.
+@@@ encomun-0767
+@t
+738. **Recuperación de enclaves, terrenos y edificaciones para el uso público como bienes comunes:** traspaso de la Isla de Tambo a la Xunta de Galicia; cesión del edificio del apeadero de Franza al Ayuntamiento de Mugardos; de los terrenos de dominio público marítimo-terrestre localizados en el Puerto y Fábrica de Massó en Cangas; del antiguo edificio de aduanas al Ayuntamiento de Ferrol; del Campo de Tiro de Penizas al Ayuntamiento de Marín; del espacio de Cabo Silleiro al ayuntamiento de Baiona; de los antiguos edificios de Hacienda y de la Guardia Civil al Ayuntamiento de Pontevedra; de las antiguas viviendas de ferroviarios al Ayuntamiento de Ribadavia; de la zona ocupada por el antiguo muelle carbonero para el Ayuntamiento de Ferrol; de la antigua Cárcel Provincial de A Coruña al Ayuntamiento de A Coruña; y de la fachada marítima para el ayuntamiento de A Coruña.
+@@@ encomun-0768
+@t
+739. **Rescate del Pazo de Meirás para el pueblo gallego.** El Gobierno participará en los órganos creados para la recuperación del Pazo de Meirás al patrimonio público y colaborará en ejercitar las acciones administrativas y jurídicas correspondientes. Este bien patrimonial se destinará a la creación de un espacio público dedicado a la Memoria Histórica.
+@@@ encomun-0769
+@t
+740. **Recuperación de bienes patrimoniales objeto de expolio por parte del dictador Franco y su familia,** como la Casa Cornide o las esculturas de Abraham/Jeremías e Isaac/Ezequiel del Maestro Mateo, y su incorporación al patrimonio público.
+@@@ encomun-0770
+@t
+741. **Nulidad de las sentencias de los Consejos de Guerra franquistas.** Anulación de las sentencias de los Consejos de Guerra, tras el golpe militar de 1936, contra los defensores del orden constitucional, entre ellas la anulación del Consejo sumarísimo de guerra y la condena a muerte a Alexandre Bóveda, uno de los impulsores del Estatuto de Autonomía de Galicia.
+@@@ encomun-0771
+@t
+742. **Aprobación de una Ley integral de memoria democrática y de reconocimiento y reparación a las víctimas del franquismo y de la transición.** Una Ley cuyos contenidos principales respondan a la satisfacción de los derechos de las víctimas; a las demandas del movimiento memorialista que, en gran medida, permanecen sin ser asumidas por las instituciones públicas; y a las obligaciones internacionales que el Estado español tiene con las víctimas del franquismo. Igualmente, la Ley debe garantizar el establecimiento de la dotación presupuestaria y la estructura institucional necesaria para desarrollar políticas de satisfacción de los derechos de las víctimas, así como para coordinar las políticas de memoria que se pongan en marcha por las diferentes Administraciones del Estado. Las medidas a estipular mediante esta Ley encuentran su fundamento y apoyo en los Informes emitidos por el Grupo de Trabajo sobre las Desapariciones Forzadas o Involuntarias (2014), por el Relator Especial sobre la promoción de la verdad, la justicia, la reparación y las garantías de no repetición (2014), y por el Comité de Derechos Humanos de Naciones Unidas (2015).
+@q
+Aprobación de una Ley integral de memoria democrática y de reconocimiento y reparación a las víctimas del franquismo y de la transición
+@@@ encomun-0772
+@t
+743. **Derecho a la verdad.** Asunción explícita por parte del Estado español de la responsabilidad de garantizar el derecho a la verdad de las víctimas del franquismo y del conjunto de la sociedad española, conforme a las recomendaciones de las Naciones Unidas.
+@@@ encomun-0773
+@t
+744. **Elaboración de un censo de víctimas,** que constituya un registro administrativo de carácter público, que determine la posibilidad de acceder a las compensaciones, ayudas y prestaciones que se establezcan para las víctimas.
+@@@ encomun-0774
+@t
+745. **Elaboración de un mapa de fosas del Estado español.** Será el Gobierno español quien deba elaborar el mapa integrado, en colaboración con las comunidades autónomas.
+@@@ encomun-0775
+@t
+746. **Las administraciones públicas garantizarán el acceso a los archivos públicos, militares y eclesiásticos** existentes en relación con las personas desaparecidas. En todo caso, el Estado velará por la conservación del patrimonio documental contenido en estos archivos.
+@@@ encomun-0776
+@t
+747. **Reconocimiento del derecho de las víctimas del franquismo para interponer recursos** para la investigación y, en su caso, sanción de las violaciones de derechos humanos cometidas durante la dictadura y la transición.
+@@@ encomun-0777
+@t
+748. **Imprescriptibilidad de los crímenes contra la humanidad.** Interpretación y aplicación de todas las leyes del Estado español, incluida la Ley 46/1977, de Amnistía, de acuerdo con los principios del Derecho internacional que reconocen la imprescriptibilidad y el carácter no amnistiable de los crímenes contra la humanidad. En consecuencia, declaración legal de nulidad de los epígrafes e) y f) del art. 2 de la Ley de Amnistía, por ser contraria al derecho internacional.
+@@@ encomun-0778
+@t
+749. **Creación de una Fiscalía especial para las desapariciones forzadas y la sustracción forzada de menores,** con la dotación presupuestaria necesaria para desarrollar las investigaciones en la materia.
+@@@ encomun-0779
+@t
+750. **Apertura de investigaciones.** La investigación sobre los hechos que pudiesen ser constitutivos de delito se iniciará de oficio o a instancia del Ministerio Fiscal o de las víctimas.
+@@@ encomun-0780
+@t
+751. **Responsabilidades de los tribunales españoles.** Los tribunales del Estado español serán los competentes para proceder a la localización, exhumación e identificación de los restos de las víctimas de las desapariciones forzadas producidas durante la dictadura. Debido a su carácter de delito de lesa humanidad, este es imprescriptible y no amnistiable, siendo su investigación y, en su caso, castigo de los culpables un mandato internacional para el Estado español.
+@@@ encomun-0781
+@t
+752. **Tratamiento de las desapariciones forzadas de menores.** Igual consideración, tratamiento y mecanismos de investigación tendrán los casos de desaparición forzada de menores. Las autoridades españolas estarán obligadas a impulsar de forma efectiva la búsqueda de los menores sustraídos bajo el amparo de las autoridades franquistas y el posfranquismo.
+@@@ encomun-0782
+@t
+753. **Anulación por vía legal de todas las sentencias dictadas por tribunales franquistas** en vulneración de derechos humanos, como las de los Consejos de Guerra, el Tribunal de Represión de la Masonería y el Comunismo, el Tribunal de Orden Público, los Tribunales de Responsabilidades Políticas y cualesquiera otros órganos penales o administrativos de la dictadura franquista.
+@@@ encomun-0783
+@t
+754. **Reconocimiento del derecho de todas las víctimas a la reparación integral por parte del Estado.** Una reparación, por tanto, que ha de ser tanto económica como moral.
+@@@ encomun-0784
+@t
+755. **Reconocimiento y reparación de todas las formas de opresión ejercidas.** Especial reconocimiento de forma oficial de la violencia y represión ejercida contra las mujeres, incorporando la perspectiva de género en las acciones de reparación que se desarrollen por las instituciones públicas. Asimismo, reconocimiento específico a las personas represaliadas por razón de orientación sexual e identidad y expresión de género.
+@@@ encomun-0785
+@t
+756. **Establecimiento de mecanismos de reparación económica a las víctimas,** acordes con la gravedad de las violaciones de derechos y las existentes en el ordenamiento jurídico para otras categorías de víctimas.
+@@@ encomun-0786
+@t
+757. **Desarrollo de medidas de reparación moral,** tales como declaraciones institucionales, actos oficiales, lugares de memoria, con participación en su diseño y desarrollo por parte de las víctimas y entidades memorialistas.
+@@@ encomun-0787
+@t
+758. **Reconocimiento del derecho individual y colectivo a la memoria democrática** y de la obligatoriedad de los poderes públicos de desarrollar políticas culturales, educativas, archivísticas, urbanísticas y de cualquier otra índole, para satisfacerlo.
+@@@ encomun-0788
+@t
+759. **Desarrollo y conservación de lugares de memoria democrática** en aquellos espacios que sean relevantes para la explicación del pasado violento del Estado español, así como de la defensa de la democracia frente al golpe de estado y la dictadura franquista.
+@@@ encomun-0789
+@t
+760. **Eliminación del espacio público de cualquier simbología que sea contraria a la memoria democrática del Estado español y a la dignidad de las víctimas del franquismo,** incluyendo nombres de espacios públicos, estatuas, inscripciones o alusiones que supongan exaltación del golpe militar de 1936 o la dictadura. Todos los elementos contrarios a la memoria democrática deben ser retirados del espacio público.
+@@@ encomun-0790
+@t
+761. **Desacralización y resignificación del Valle de los Caídos a los efectos de convertirse en un lugar de memoria donde se expliquen los crímenes del franquismo.** Asimismo, desmantelamiento de los elementos, como la cruz-espada, que existen en el conjunto del lugar y que son incompatibles con los valores democráticos y de respeto a los derechos humanos.
+@@@ encomun-0791
+@t
+762. **Creación de un museo estatal de la memoria democrática,** cuya finalidad sea la salvaguarda y promoción de la memoria democrática de los diferentes pueblos de España.
+@@@ encomun-0792
+@t
+763. **Educación en memoria democrática.** El Ministerio de Educación, en colaboración con las comunidades autónomas, velará por la incorporación en el núcleo curricular del sistema educativo, así como en las estructuras de formación del profesorado, de los contenidos necesarios para la recuperación de la memoria democrática, así como de la enseñanza de la represión ejercida por el franquismo y de los valores democráticos de la segunda República.
+@@@ encomun-0793
+@t
+764. **Cultura democrática.** Impulso por las administraciones públicas de las políticas educativas y culturales sobre memoria democrática, dirigidas especialmente a la juventud, como elemento de pedagogía ciudadana y garantía de no repetición frente a las vulneraciones de derechos humanos.
+@@@ encomun-0794
+@t
+765. **Proyecto Memoria Democrática.** Creación de un archivo audiovisual con entrevistas y testimonios de las personas participantes en estos movimientos para recuperar la memoria de la transición y de los movimientos sociales, sindicales y feministas durante la transición.
+@@@ encomun-0795
+@t
+766. **Espacios para la memoria.** Plan de localización y señalización de monumentos, edificios o lugares significativos en relación con la memoria de la lucha democrática, sindical, feminista u obrera con información de los mismos (contextual, histórica). Destacar estos espacios y habilitar una página web donde estén todos recogidos con la consiguiente explicación de los mismos.
+@@@ encomun-0796
+@t
+767. **Democratización de la memoria histórica.** Habilitar una página web de referencia sobre la memoria democrática, capaz de contener información de archivos, documentos y publicaciones sobre esta cuestión. Digitalizar estos documentos y ponerlos a disposición de la ciudadanía. También recogida de testimonios de víctimas y protagonistas de esos hechos.
+@@@ encomun-0797
+@t
+768. **Reconocimiento civil de los animales.** Su reconocimiento civil, abandonando la naturaleza legal de bienes que tienen en la actualidad, ya se estableció en otros países europeos. Esto ofrecerá mayores garantías tanto a los animales como a aquellos y aquellas con quienes conviven en procesos de embargo, en los que los animales no podrán ser un bien más contenido en la propiedad; crisis familiares, en las que tendrán que tener una consideración como parte de la familia que son, y en situaciones de protección, en las que no se podrá obligar a las personas a separarse de sus animales, entre otras implicaciones jurídicas y morales.
+@@@ encomun-0798
+@t
+769. **Proteger los derechos de los animales.** Se aprobará una Ley de Bienestar Animal, que determine un nuevo modelo de trato atendiendo a la mejora de las condiciones de vida y la limitación de prácticas que les supongan sufrimiento.
+@@@ encomun-0799
+@t
+770. **Derecho de acompañamiento**. Implantación de mejoras en el control de los animales domésticos y la posibilidad de incluirlos sin problemas en medios de transporte, centros públicos, albergues e instituciones de protección, como las destinadas a víctimas de las violencias machistas.
+@@@ encomun-0800
+@t
+771. **Elevación de penas al abandono de animales,** para eliminar una práctica que provoca sufrimiento a los propios animales y puede tener repercusiones sobre la salud y seguridad de las personas.
+@@@ encomun-0801
+@t
+772. **Desarrollo de protocolos de salvamento** y cuidado de animales en emergencias.
+@@@ encomun-0802
+@t
+773. **Positivación del deber de asistencia** en atropellos o colisiones con animales domésticos.
+@@@ encomun-0803
+@t
+774. **Mejoras en el control de la producción de animales de consumo,** con la instalación de medidas de registro audiovisual, el incremento de las inspecciones y la fiscalización del cumplimiento de la exigencia del aturdimiento previo al sacrificio.
+@@@ encomun-0804
+@t
+775. **Control poblacional.** Instauración de métodos éticos y no letales para el control poblacional de animales silvestres.
+@@@ encomun-0805
+@t
+776. **Restricciones al comercio.** Adopción de medidas para evitar el comercio de diferentes especies animales, como los primates.
+@@@ encomun-0806
+@t
+777. **Delimitación legal de la caza** deportiva y la caza dirigida al control de poblaciones.
+@@@ encomun-0807
+@t
+778. **Prohibición de la caza y de la pesca en espacios bajo alguna figura de protección,** desde Red Natura hasta los Parques Nacionales, con el objetivo de preservar al máximo estos terrenos singulares, impulsando medidas de coexistencia con la fauna a través de programas de disuasión y prevención no letales.
+@q
+Prohibición de la caza y de la pesca en espacios bajo alguna figura de protección, desde Red Natura hasta los Parques Nacionales
+@@@ encomun-0808
+@t
+779. **Protección de especies en peligro de extinción.** Prohibición de la caza y pesca de aquellas especies animales sobre cuyo estado poblacional delicado se haya advertido desde la Unión Europea y veto completo a las capturas de aves cantoras.
+@q
+Prohibición de la caza y pesca de aquellas especies animales sobre cuyo estado poblacional delicado se haya advertido desde la Unión Europea y veto completo a las capturas de aves cantoras.
+@@@ encomun-0809
+@t
+780. **Supresión de la munición de plomo** para acabar con la contaminación ambiental, los envenenamientos y los riesgos para las personas, así como el acoso de especies.
+@@@ encomun-0810
+@t
+781. **Limitaciones legales a la importación de animales con fines cinegéticos** y obligada justificación científica.
+@@@ encomun-0811
+@t
+782. **Revisión del estatus de la caza y la pesca como prácticas deportivas** reconocidas por el Consejo Superior de Deportes.
+@@@ encomun-0812
+@t
+783. **Veto a la participación de personas menores de edad,** de forma activa o pasiva, como acompañantes o espectadores, en las acciones cinegéticas.
+@q
+Veto a la participación de personas menores de edad, de forma activa o pasiva, como acompañantes o espectadores, en las acciones cinegéticas.
+@@@ encomun-0813
+@t
+784. **Restricción en la concesión de licencias.** Revisar y endurecer las condiciones para la concesión de licencias de caza, de pesca y de armas.
+@q
+Revisar y endurecer las condiciones para la concesión de licencias de caza, de pesca y de armas.
+@@@ encomun-0814
+@t
+785. **Tipificación del delito de malos tratos de animales salvajes.** Reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para tipificar como delito el maltrato o el ejercicio de la crueldad hacia animales pertenecientes a especies silvestres o salvajes en cautividad.
+@@@ encomun-0815
+@t
+786. **Fiestas sin maltrato animal.** Eliminación de las proclamaciones, etiquetas o reconocimiento de promoción e interés turístico de los eventos en los que se vean implicados animales, que supongan maltrato o crueldad, con independencia de su supuesta tradición a lo largo del tiempo.
+@@@ encomun-0816
+@t
+787. **Supresión de las excepcionalidades autonómicas** que posibilitan las fiestas con maltrato animal.
+@@@ encomun-0817
+@t
+788. **Veto al uso de animales en espectáculos circenses** y fin de las ayudas económicas a los mismos si emplean seres vivos, potenciando y apoyando la reconversión o reformulación de aquellas empresas que apuesten por funciones libres de animales.
+@@@ encomun-0818
+@t
+789. **Cuerpos de seguridad especializados.** Incremento en la protección de los animales a través de la creación de unidades especializadas en los Cuerpos y Fuerzas de Seguridad del Estado.
+@@@ encomun-0819
+@t
+790. **Protección del toro.** Derogación de la Ley 18/2013 para la regulación de la tauromaquia como patrimonio cultural, y convocatoria de un referéndum vinculante al respecto de estas prácticas de crueldad con los animales.
+@q
+Derogación de la Ley 18/2013 para la regulación de la tauromaquia como patrimonio cultural, y convocatoria de un referéndum vinculante al respecto de estas prácticas de crueldad con los animales.
+@@@ encomun-0820
+@t
+791. **Eliminación de las ayudas y subvenciones** relacionadas con la tauromaquia.
+@q
+Eliminación de las ayudas y subvenciones relacionadas con la tauromaquia.
+@@@ encomun-0821
+@t
+792. **Revisión de la aplicación del IVA cultural** a los espectáculos taurinos.
+@@@ encomun-0822
+@t
+793. **Revisión de los horarios de emisión de los espectáculos taurinos en la televisión** en relación con el cumplimiento del horario de protección para menores estipulado en la Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual.
+@@@ encomun-0823
+@t
+794. **Protección de menores.** Prohibición de acceso y participación en eventos taurinos, activa o pasiva, de las personas menores de 18 años, atendiendo a las recomendaciones del Comité de los Derechos del Niño de las Naciones Unidas.
+@@@ encomun-0824
+@t
+795. **Protección de los derechos animales en la PAC.** Vinculación de los fondos de la Política Agraria Común, desarrollo rural y regional a mayores estándares de bienestar animal, previniendo prácticas de crueldad y de subsidio de grandes explotaciones agroganaderas.
+@@@ encomun-0825
+@t
+796. **Registro de maltratadores de animales.** Establecimiento normativo de la creación de un registro de personas maltratadoras de animales a disposición de las autoridades y de las fuerzas de seguridad, para el mejor cumplimiento de las penas e infracciones relacionadas con la retirada de tenencia, custodia, comercio o profesión relacionada con animales tal y como establecen algunas normativas autonómicas.
+@@@ encomun-0826
+@t
+797. **Sensibilizar sobre la empatía hacia los animales.** Apuesta por la colaboración con las comunidades autónomas en la promoción de campañas e iniciativas para fomentar la convivencia responsable con los animales, añadiendo en el currículo escolar la propuesta “Educación en la empatía hacia los animales como estrategia de prevención del bullying escolar”.
+@@@ encomun-0827
+@t
+798. **La alimentación y la salud animal como servicios básicos.** Se introducirá una rebaja del IVA de los servicios veterinarios del 21 % actual al 10 %, y por los productos de alimentación animal del 10 % actual al 4 %.
+@@@ encomun-0828
+@t
+Hoy sabemos que la herencia derivada de la Transición nos llevó a una democracia débil, raquítica, plagada de taras derivadas de la fuerza que aún tenían aquellos que extendieron una larga noche de piedra durante 40 años. Entraron en democracia mudando simplemente de chaqueta, y así conquistaron instituciones democráticas para perpetuar el silencio sobre su responsabilidad. Así pudieron asentarse modelo monárquico, modelo territorial y modelo religioso. Encima, ellos mismos convirtieron en papel mojado los principales derechos consagrados en la Constitución Española, a la que atacaron de forma ultrajante cuando reformaron el artículo 135 para dar cobijo a las políticas de recortes del neoliberalismo.
+
+En una democracia el pueblo elige el modelo de Estado. Y elige a las personas que representan a ese Estado. Por eso estamos en contra de la Monarquía; una institución no democrática heredada de tiempos ya pasados, con potestades y derechos que solo ella tiene, lo que contraviene la noción de igualdad, y que ya pasó a la historia en la mayor parte del mundo occidental, donde muchos estados adoptan la forma de República.
+@@@ encomun-0829
+@t
+En pro de la igualdad, la libertad y la democracia, el Estado debe ser Social y Laico. Un Estado que ponga en el centro de su actuación la garantía de los derechos humanos, sin distinción de jerarquía ni relevancia entre ellos. Por eso es necesario anular los Acuerdos con el Vaticano de 1979, para avanzar en el deseo de un Estado que exprese una clara neutralidad en materia religiosa en los asuntos de la res publica, y que ninguna religión tenga estatus de oficial.
+
+Y también apostamos por la unidad federal de los territorios, desde el reconocimiento a la realidad plurinacional y basada en la libre voluntad de las partes en unirse en un proyecto común, como una elección libre y democrática de los pueblos, donde las naciones y los pueblos se vinculen entre ellos de forma solidaria. Una federación que defienda la igualdad de derechos y servicios básicos para toda la ciudadanía viva donde viva, con plena igualdad de prestaciones y derechos en todos los territorios federados. En este marco el reconocimiento de la singularidad nacional de Galicia debe ir acompañado de la correspondiente transferencia de competencias, derechos y autonomía.
+@q
+es necesario anular los Acuerdos con el Vaticano de 1979, para avanzar en el deseo de un Estado que exprese una clara neutralidad en materia religiosa
+@q
+el reconocimiento de la singularidad nacional de Galicia debe ir acompañado de la correspondiente transferencia de competencias, derechos y autonomía
+@q
+Y también apostamos por la unidad federal de los territorios, desde el reconocimiento a la realidad plurinacional y basada en la libre voluntad de las partes en unirse en un proyecto común
+@@@ encomun-0830
+@t
+También, es necesario convertir el Senado en una verdadera cámara territorial, lo que daría sentido a su existencia y dispondría una representación más horizontal y equilibrada. La participación de Galicia, y el resto de entes territoriales, en los órganos constitucionales e institucionales del Estado. Y superar el modelo de las diputaciones, avanzando hacia la mayor autonomía y capacitación de los municipios y las comarcas como eje de la intervención pública más próxima a la ciudadanía.
+
+Igualmente, y para responder a las necesidades de los gallegos y gallegas, es necesaria una nueva Ley de Financiación de las administraciones autonómicas y locales, así como un nuevo modelo fiscal. Después de cinco años de crecimiento del PIB es necesario cambiar la orientación de la política fiscal. En el Estado, y desde luego en Galicia, no tenemos un problema de exceso de gasto sino de falta de ingresos. Por eso es inaceptable la propuesta de las derechas de seguir rebajando impuestos, porque el resultado de ese modelo fiscal es menos ingresos, menos gasto, más recortes y también un reparto injusto de la carga fiscal, ya que siempre son las rentas del capital y las grandes fortunas las que se benefician más de esas rebajas impositivas.
+@q
+superar el modelo de las diputaciones, avanzando hacia la mayor autonomía y capacitación de los municipios y las comarcas como eje de la intervención pública más próxima a la ciudadanía
+@q
+es necesario convertir el Senado en una verdadera cámara territorial, lo que daría sentido a su existencia
+@@@ encomun-0831
+@t
+Nosotros proponemos un modelo fiscal radicalmente diferente: precisamos de más ingresos para tener mejores servicios públicos y mejor protección social, más ingresos logrados a través de una mayor contribución de los niveles de renta más altos, de las rentas del capital, de los beneficios empresariales y del gravamen de la especulación financiera al tiempo que se combate la elusión, la ingeniería financiera y el fraude fiscal. Más recursos que deben servir para recuperar el nivel de ingresos y superar los destrozos de los años de la austeridad y los recortes, lo que obliga a reformar el modelo de financiación autonómico.
+
+Y más allá de nuestras fronteras proponemos lo mismo que en nuestra casa. Solo mediante la construcción cotidiana de relaciones entre los pueblos basadas en la igualdad y el respeto estaremos aportando los cimientos de una cultura de la paz, entendida no solo como la mera no violencia física, sino como la construcción de sociedades en libertad y con bienestar. Las muertes en el Mar Mediterráneo responden a una política securitaria que militarizó y bunkerizó Europa. Una Europa de los Pueblos no puede aceptar en su conciencia más muertes en nombre de unas fronteras que los capitales violan todos los días.
+@q
+precisamos de más ingresos para tener mejores servicios públicos y mejor protección social, más ingresos logrados a través de una mayor contribución de los niveles de renta más altos, de las rentas del capital, de los beneficios empresariales
+@q
+más ingresos logrados a través de una mayor contribución de los niveles de renta más altos, de las rentas del capital, de los beneficios empresariales y del gravamen de la especulación financiera
+@@@ encomun-0832
+@t
+Encima, el Parlamento Europeo, la única institución electa de manera democrática de la UE, no tiene competencias vinculantes en política exterior y seguridad, por lo que las decisiones se hacen de manera opaca y nada transparente, para único beneficio de las oligarquías económicas. Los tratados comerciales y de inversión de nueva generación se hacen en consonancia con estos intereses, sin atender a las demandas y necesidades de la sociedad civil, las pymes o el medio ambiente. Queremos una política realmente comercial, de intercambio y cooperación entre los pueblos. Queremos democratizar la política exterior de la UE. Es necesario para que podamos desarrollar nuestra política exterior de cooperación y de cultura de paz, asentada en la solidaridad, en el acuerdo pacífico y en la reciprocidad.
+@@@ encomun-0833
+@t
+799. **Referéndum para elegir el modelo de Estado.** Realización de un referéndum vinculante en el que la ciudadanía decida entre Monarquía o República, entre Estado centralizado y Estado federal.
+@q
+Realización de un referéndum vinculante en el que la ciudadanía decida entre Monarquía o República, entre Estado centralizado y Estado federal
+@@@ encomun-0834
+@t
+800. **Superar el marco institucional de las diputaciones provinciales.** Apertura de un debate de Estado para actualizar la organización municipal desde las premisas de ir más allá de la estructura de las diputaciones provinciales y generar una institucionalidad capaz de frenar la fragmentación y debilitamiento de los municipios pequeños, así como de poder gestionar de manera democrática un aumento de los servicios comunes, por ejemplo a través de las instituciones comarcales. Un primer paso será la implantación inmediata de la Ley 45/2007 para el desarrollo sostenible del medio rural, para estudiar al mismo tiempo vías de mejora y superación de este marco.
+@q
+Superar el marco institucional de las diputaciones provinciales. Apertura de un debate de Estado para actualizar la organización municipal desde las premisas de ir más allá de la estructura de las diputaciones provinciales
+@@@ encomun-0835
+@t
+801. **Fomentar la Autonomía Local.** Promoción de los ayuntamientos como la administración más próxima a los ciudadanos y, por tanto, donde deben realizarse las prestaciones de servicios públicos de forma más accesible y democrática. Es necesario dotar a los entes locales de autonomía, competencias y recursos suficientes para atender de manera adecuada y eficiente a sus funciones.
+@@@ encomun-0836
+@t
+802. **Reforma de la Ley de Bases de Régimen Local, de la Ley de Gobierno local y de la Ley de financiación de las Haciendas Locales.** Para que todos los alcaldes/esas y concejales/as tengan la obligación de depositar su declaración de bienes e intereses en un registro público; para que a partir de cierto importe económico o más de un año de duración, las licencias, convenios y contratos, especialmente los contratos de obras y servicios de larga duración (agua, residuos, seguridad, espacios públicos), sean adoptados por el Pleno municipal y no se limite su decisión al debate en la Comisión de gobierno, en la que no está representada la oposición; y para que todos los grupos municipales estén representados en las empresas públicas y en las mesas de contratación.
+@@@ encomun-0837
+@t
+803. **Transformar el Senado en una verdadera cámara de representación territorial.** Con mayor representación de las comunidades autónomas, participación en las leyes y las partidas presupuestarias, nombramientos de miembros del Tribunal Constitucional y pieza clave de las relaciones verticales y horizontales entre administraciones.
+@q
+Transformar el Senado en una verdadera cámara de representación territorial
+@@@ encomun-0838
+@t
+804. **Resolución democrática del conflicto catalán.** La gestión viable del conflicto en Cataluña pasa por construir un proceso de reconciliación que permita el diálogo y llegar a acuerdos. Apostamos por un referéndum pactado con una opción que incluya que Cataluña siga formando parte de España con un nuevo encaje.
+@q
+La gestión viable del conflicto en Cataluña pasa por construir un proceso de reconciliación que permita el diálogo y llegar a acuerdos. Apostamos por un referéndum pactado
+@q
+Apostamos por un referéndum pactado con una opción que incluya que Cataluña siga formando parte de España con un nuevo encaje
+@@@ encomun-0839
+@t
+805. **Estado laico**. Anulación del Concordato entre Iglesia y Estado de 1979 para acabar con los actuales privilegios fiscales y educativos de la Iglesia Católica.
+@q
+Anulación del Concordato entre Iglesia y Estado de 1979 para acabar con los actuales privilegios fiscales y educativos de la Iglesia Católica
+@@@ encomun-0840
+@t
+806. **Traspaso de competencias a Galicia.** Reactivación de la Comisión Bilateral de Cooperación entre la Administración General del Estado y la Comunidad Autónoma de Galicia para impulsar los traspasos de competencias pendientes a la Xunta de Galicia.
+@q
+Reactivación de la Comisión Bilateral de Cooperación entre la Administración General del Estado y la Comunidad Autónoma de Galicia para impulsar los traspasos de competencias pendientes a la Xunta de Galicia.
+@@@ encomun-0841
+@t
+807. **Derecho a decidir del pueblo gallego.** En el marco de una política del avance en la cuestión democrática, exigimos el derecho para decidirlo todo por parte de la sociedad gallega, en concreto todas las materias de índole pública que les afecten de manera directa, ya sean tratadas en el ámbito estatal o internacional.
+@q
+Derecho a decidir del pueblo gallego. En el marco de una política del avance en la cuestión democrática, exigimos el derecho para decidirlo todo por parte de la sociedad gallega
+@@@ encomun-0842
+@t
+808. **Viabilizar las transferencias pendientes.** En particular, las referidas a: titularidad y competencias de la Autopista del Atlántico (AP-9); Inspección de Trabajo y de la Seguridad Social; transferencias en materia de tráfico, circulación de vehículos y seguridad viaria; puertos de interés general del Estado; Salvamento marítimo y lucha contra la contaminación marina; sanidad penitenciaria; y titularidad de la AP-53, tramo Santiago-Santo Domingo (Dozón).
+@q
+Viabilizar las transferencias pendientes. En particular, las referidas a: titularidad y competencias de la Autopista del Atlántico (AP-9); Inspección de Trabajo y de la Seguridad Social; transferencias en materia de tráfico, circulación de vehículos y seguridad viaria
+@@@ encomun-0843
+@t
+809. **Acabar con la arquitectura de la austeridad.** Reforma del marco normativo que restringe de forma importante la capacidad de toma de decisiones, el cumplimiento de obligaciones y la capacidad de gasto e inversión de los gobiernos a diferentes niveles territoriales. De esta manera se trata de desligar normativamente el equilibrio de las cuentas públicas del objetivo real de reducir el gasto público y la capacidad de las administraciones para intervenir en la economía, atender las necesidades sociales y redistribuir la riqueza. Las propuestas principales en este ámbito son las siguientes:
+@@@ encomun-0844
+@t
+810. **Anular la reforma del artículo 135 de la Constitución Española,** que impone la prioridad del pago del servicio de la deuda por encima de cualquier otro gasto o inversión pública, en especial los de carácter social.
+@q
+Anular la reforma del artículo 135 de la Constitución Española, que impone la prioridad del pago del servicio de la deuda por encima de cualquier otro gasto o inversión pública
+@@@ encomun-0845
+@t
+811. **Derogar la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera,** que impone un criterio extraordinariamente restrictivo en la evolución del gasto público -el techo de gasto- con incrementos del mismo por debajo tanto de las necesidades sociales como de los propios ingresos públicos, con el fin último de ir reduciendo el peso de lo público en la economía.
+@q
+Derogar la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera
+@@@ encomun-0846
+@t
+812. **Derogar la Ley 27/2013, de 27 de diciembre, de racionalización y sostenibilidad de la Administración Local,** con el objetivo de establecer un paquete de medidas urgentes para permitir a los ayuntamientos prestar los servicios esenciales necesarios, garantizar los derechos de su ciudadanía y dar un nuevo impulso a la autonomía local y sus competencias para primar la gestión directa de servicios municipales y reducir los sobrecostes de la externalización. Esta Ley también limita gravemente la autonomía de los ayuntamientos, ya que les impide destinar los superávits presupuestarios a mejorar el bienestar de la ciudadanía, obligando a dedicar los mayores recursos a amortizar la deuda bancaria, invadiendo las competencias municipales para gestionar los recursos disponibles siguiendo el criterio del interés general.
+@q
+Derogar la Ley 27/2013, de 27 de diciembre, de racionalización y sostenibilidad de la Administración Local, con el objetivo de establecer un paquete de medidas urgentes para permitir a los ayuntamientos prestar los servicios esenciales necesarios
+@q
+dar un nuevo impulso a la autonomía local y sus competencias para primar la gestión directa de servicios municipales y reducir los sobrecostes de la externalización
+@@@ encomun-0847
+@t
+813. **Reformar el sistema de financiación autonómica.** Para dar respuesta a las necesidades de la ciudadanía gallega necesitamos un modelo nuevo que asegure la suficiencia, la soberanía fiscal, la cohesión territorial y la solidaridad del sistema, potenciando la capacidad financiera de Galicia en un marco compartido de corresponsabilidad de las comunidades autónomas, que haga compatible un mayor autogobierno con una armonización fiscal que impida la desfiscalización competitiva entre territorios. El objetivo mínimo deberá ser que la Xunta de Galicia recupere el nivel de ingresos/gastos previos a la crisis y a la política de austeridad y de recortes, una cifra que se puede cuantificar en 2.000 millones de euros.
+@@@ encomun-0848
+@t
+814. **Reforma fiscal integral y profunda en el conjunto del Estado** y en el total de las figuras tributarias para incrementar de forma sensible y a medio plazo la recaudación hasta aproximarnos a los valores medios de la UE, que están alrededor de 8 puntos de PIB (alrededor de 96.000 millones de euros) por encima de la media española.
+@q
+Reforma fiscal integral y profunda en el conjunto del Estado y en el total de las figuras tributarias para incrementar de forma sensible y a medio plazo la recaudación hasta aproximarnos a los valores medios de la UE
+@@@ encomun-0849
+@t
+815. **Avanzar en la descentralización de los ingresos** acorde a la realizada en el gasto: las comunidades autónomas son las que tienen las competencias en los servicios públicos de mayor coste -sanidad, enseñanza, política social- y para financiarlos necesitan disponer de un porcentaje mayor de los recursos públicos, por la vía de combatir el fraude fiscal, eliminar bonificaciones y exenciones fiscales, y mejorar la eficiencia del sistema tributario actual.
+@@@ encomun-0850
+@t
+816. **Lograr una mayor soberanía y autonomía fiscal,** porque no podemos renunciar a controlar y gestionar una mayor parte de los recursos fiscales que son necesarios para llevar a cabo estrategias de desarrollo a largo plazo y ser totalmente responsables de las mismas. La soberanía fiscal supone dar más poder fiscal a las comunidades autónomas para que las que así lo decidan puedan incrementar sus ingresos actuando sobre las actuales figuras tributarias o creando otras nuevas y adaptadas a los cambios económicos que se han dado en los últimos años.
+@@@ encomun-0851
+@t
+817. **Potenciar la autonomía financiera de las comunidades autónomas,** dándoles una mayor capacidad normativa y por lo tanto también más responsabilidad en la gestión de sus propios ingresos, avanzando desde los mecanismos actuales de participaciones territorializadas e impuestos compartidos, con escasa capacidad tributaria efectiva, hacia otro en el que las comunidades autónomas tengan un espacio fiscal propio, bien diferenciado y suficientemente amplio para dar posibilidad al ejercicio de la autonomía.
+@@@ encomun-0852
+@t
+818. **Reforzar la cohesión territorial,** porque reconocer la capacidad para controlar y gestionar del modo que se considere más apropiado los recursos fiscales que se generan en Galicia no implica renunciar a una política de solidaridad entre los diferentes territorios del Estado. La cohesión territorial tiene que ser un elemento central del sistema, con el objetivo de reducir la exclusión y de que se le asegure a toda la población, independientemente de su lugar de nacimiento, el acceso a unos servicios públicos de calidad.
+@@@ encomun-0853
+@t
+819. **Combatir el dumping fiscal entre los territorios,** estableciendo unos mínimos -especialmente sobre los impuestos que gravan la riqueza- que impidan que los territorios con más recursos inicien una estrategia de devaluación fiscal competitiva que acaba trasladándose a todo el Estado. Así sería precisa, por ejemplo, la homogeneización del tramo más bajo del impuesto de patrimonio o del impuesto de sucesiones.
+@q
+Así sería precisa, por ejemplo, la homogeneización del tramo más bajo del impuesto de patrimonio o del impuesto de sucesiones
+@@@ encomun-0854
+@t
+820. **Desarrollar una Agencia Tributaria consorciada** entre la Agencia Tributaria Gallega -con competencias directas en la gestión de los impuestos transferidos- y la Agencia Tributaria estatal, para gestionar de forma conjunta impuestos propios y cedidos íntegramente, dándole más eficiencia recaudatoria y asegurando la capacidad real de la Xunta para participar en la gestión tributaria en pie de igualdad con el Gobierno central.
+@q
+Desarrollar una Agencia Tributaria consorciada entre la Agencia Tributaria Gallega -con competencias directas en la gestión de los impuestos transferidos- y la Agencia Tributaria estatal, para gestionar de forma conjunta impuestos propios y cedidos íntegramente
+@@@ encomun-0855
+@t
+821. **Reformular el FCI cumpliendo el principio constitucional del equilibrio territorial establecido en el artículo 138 de la Constitución Española.** Fortalecimiento del Fondo de Compensación Interterritorial (FCI) en una doble dirección: un incremento sensible de la cuantía global del FCI y la redefinición de los criterios de reparto para que Galicia vuelva a tener la participación que tuvo históricamente. En concreto, proponemos que la dotación global del FCI sea equivalente al 2 % del gasto no financiero de la Administración General del Estado, lo que equivale a 3.000 millones de euros anuales, y un porcentaje de participación de Galicia del 13 % que le aportaría unos recursos de 400 millones de euros anuales.
+@@@ encomun-0856
+@t
+822. **Reformar el sistema de financiación local.** Impulso a la financiación municipal, articulando el criterio poblacional para el reparto de fondos públicos con otros como la dispersión, el envejecimiento o el coste efectivo de los servicios públicos, de tal manera que los municipios de tamaño pequeño y mediano mejoren su situación respecto a las grandes ciudades. Establecimiento de fondos de compensación del valor natural y forestal que aumenten la contribución del conjunto del Estado al sostenimiento de los bienes comunes ligados al mundo rural.
+@@@ encomun-0857
+@t
+823. **Cláusulas sociales y contratación pública como instrumentos de generación de valor social y económico.** Introducción de cláusulas sociales en los pliegos de contratación de las administraciones públicas, con un peso importante en la valoración de ofertas, de tal manera que se potencie la generación de riqueza con justicia, con buenas condiciones laborales, con respeto de las normas ambientales y de la igualdad de género, a la vez que impulsan la producción y los servicios basados en la economía local. Será obligatorio acompañar estudios de impacto social y empleo para todas las inversiones en obras y servicios por parte de las Administraciones Públicas, que deberán observar en sus prioridades ese impacto.
+@@@ encomun-0858
+@t
+824. **Reestructuración coordinada de las deudas públicas en el marco de la zona euro.** La reestructuración se implantaría a través de una modificación en los plazos de vencimiento de las deudas europeas en circulación, mediante una permuta de bonos que facilite que los viejos títulos sean sustituidos por nuevos títulos que se mantengan a perpetuidad. El BCE sería la institución que adquiriría, al valor nominal, los viejos títulos y los canjearía por otros nuevos, al 0 % de interés y con el objetivo de mantenerlos a perpetuidad en su balance. El BCE reestructuraría las deudas públicas de las economías de la zona euro que excedan del 60 % del PIB.
+@q
+Reestructuración coordinada de las deudas públicas en el marco de la zona euro.
+@@@ encomun-0859
+@t
+825. **IRPF justo y progresivo.** Un IRPF más justo y progresivo donde no toda la carga recaiga en quienes más trabajan. Se reducirá el tipo del primer tramo no exento del IRPF, el tramo más bajo, al 18 %. Las rentas de más de 100.000 euros anuales contribuirán un poco más que en la actualidad, con un 47 %, que llegará hasta el 55 % para rentas superiores a 300.000 euros anuales, y se corregirá la injusticia de que las rentas del capital (por productos financieros e inversiones) tributen mucho menos que las rentas del trabajo. Se eliminarán también las deducciones que benefician solo a quienes tienen rentas más altas.
+@q
+Las rentas de más de 100.000 euros anuales contribuirán un poco más que en la actualidad, con un 47 %, que llegará hasta el 55 % para rentas superiores a 300.000 euros anuales
+@q
+se corregirá la injusticia de que las rentas del capital (por productos financieros e inversiones) tributen mucho menos que las rentas del trabajo
+@@@ encomun-0860
+@t
+826. **Un IVA ajustado al producto.** Bajar el IVA al tipo del 4 % al pescado y más alimentos básicos y bebidas no alcohólicas, del 10 % a todos los suministros básicos (calefacción, gas, electricidad) de los consumidores vulnerables. E impulsar al mismo tiempo una reforma de la Directiva del IVA para establecer un plus del 4 % a los artículos de lujo que dejaría el IVA de estos productos en el 25 %. También se bajará el IVA de los servicios veterinarios del 21 % actual al 10 % y por los productos de higiene femenina y de alimentación animal del 10 % actual al 4 %.
+@q
+Bajar el IVA al tipo del 4 % al pescado y más alimentos básicos y bebidas no alcohólicas, del 10 % a todos los suministros básicos (calefacción, gas, electricidad) de los consumidores vulnerables
+@@@ encomun-0861
+@t
+827. **Recuperación para la gente del impuesto de las hipotecas.** Las personas hipotecadas recuperarán todos los impuestos relacionados con las hipotecas que no debieron pagar, tal como indicó la primera sentencia del Tribunal Supremo. La Agencia Tributaria solicitará estos impuestos de los bancos con carácter retroactivo.
+@@@ encomun-0862
+@t
+828. **Un impuesto de sucesiones que no sea una carga.** Hacer el impuesto sobre sucesiones y donaciones más justo, en colaboración con las comunidades autónomas, para hacerlo más progresivo, con lo que se consigue que las personas herederas con menor patrimonio preexistente y mayor grado de consanguinidad tengan cuotas reducidas e introduciendo facilidades de pago, como fraccionamientos o dación en pago en bienes hipotecados. Al mismo tiempo se armonizará este impuesto a escala estatal, a partir de un mínimo de tributación que evite la competencia fiscal entre territorios.
+@q
+se armonizará este impuesto a escala estatal, a partir de un mínimo de tributación que evite la competencia fiscal entre territorios
+@@@ encomun-0863
+@t
+829. **Impuesto de Sociedades efectivo y proporcional.** Eliminar los privilegios fiscales de las grandes corporaciones en el Impuesto de Sociedades y bajárselo a las pymes. Puede regularse un Impuesto de Sociedades más eficaz y justo, manteniendo un tipo nominal del 25 % para grandes empresas y un 30 % para los bancos, pero con un tipo efectivo mínimo del 15 % sobre el rendimiento neto positivo para los grupos empresariales, que se ampliaría hasta el 20 % para las entidades financieras y empresas de hidrocarburos. Al mismo tiempo se rebajará el tipo nominal para las pequeñas empresas (aquellas que facturen menos de un millón de euros) del 25 % al 23 %, que estaría sujeto a exenciones.
+@q
+con un tipo efectivo mínimo del 15 % sobre el rendimiento neto positivo para los grupos empresariales, que se ampliaría hasta el 20 % para las entidades financieras y empresas de hidrocarburos
+@@@ encomun-0864
+@t
+830. **Creación de un Impuesto a las Grandes Fortunas que grave los grandes patrimonios.** Para recaudar un 1 % del PIB de patrimonios superiores a 1 millón de euros y de forma progresiva, de manera que la mayor parte del impuesto recaiga sobre los 1.000 patrimonios más altos. Se trata de un impuesto similar al que se está proponiendo para la UE y Estados Unidos. El impuesto tendrá un mínimo exento por primera vivienda de 400.000 euros, y gravará con un 2 % los patrimonios de más de 1 millón de euros, con un 2,5 % los patrimonios de más de 10 millones de euros, con un 3 % los patrimonios superiores a los 50 millones y un 3,5 % para los patrimonios de más de 100 millones de euros. Este impuesto sustituirá al actual Impuesto de Patrimonio, que es inoperativo, y no podrá bonificarse por las comunidades autónomas.
+@q
+Creación de un Impuesto a las Grandes Fortunas que grave los grandes patrimonios
+@@@ encomun-0865
+@t
+831. **Impuesto contra la especulación.** Impuesto a las Transacciones Financieras, que grave las ventas brutas en el mismo día, y no solo las netas, e incluya otras operaciones distintas a la compraventa de acciones (por ejemplo, derivados). Hay una gran diferencia entre un pequeño ahorrador que invierte una parte de sus ahorros en acciones y las operaciones de compraventa de activos financieros varias veces en el mismo día e incluso durante la misma hora o minuto, que se hacen con ánimo especulativo y no son beneficiosas para la estabilidad económica. Este impuesto afectaría al segundo tipo de operaciones financieras especulativas.
+@@@ encomun-0866
+@t
+832. **Impuesto a la Banca.** Aumento de 10 puntos del tipo impositivo de las entidades financieras en el impuesto de sociedades. Del mismo modo que el rescate bancario fue una operación específica destinada al sector bancario y no se extendió para rescatar a autónomos, familias, pymes ni otros sectores económicos, es de justicia establecer un impuesto específico para recuperar, junto a otras reformas, los 60.000 millones de dinero público empleados en el rescate bancario, entre ellos alrededor de 9.000 millones de euros dirigidos al saneamiento del sistema financiero gallego para luego venderlo a una entidad privada a precio de saldo.
+@@@ encomun-0867
+@t
+833. **Impuesto a la economía digital.** Impuesto para operaciones de la economía digital que no tributan, como publicidad e intermediación online y venta de datos, limitado a empresas con ingresos anuales totales mundiales de al menos 500 millones de euros y con ingresos en España superiores a los 3 millones de euros.
+@@@ encomun-0868
+@t
+834. **Medidas fiscales para el cambio de modelo ecológico.**
+ - Bajar el impuesto de matriculación y circulación a los coches híbridos y eléctricos.
+ - Reforma del IRPF para establecer desgravaciones por el uso de abonos de transporte público y por la adquisición de electricidad 100 % renovable.
+ - Impuesto a las empresas energéticas que grave la producción de energías no renovables.
+ - Tipo agravado en el impuesto de sociedades para desincentivar las actividades contaminantes y aumentar la contribución de las grandes empresas con más responsabilidad en la transición ecológica.
+@q
+Impuesto a las empresas energéticas que grave la producción de energías no renovables.
+@@@ encomun-0869
+@t
+835. **Eliminación de la exención del IBI a la Iglesia.** La Iglesia goza de privilegios fiscales gracias al mantenimiento de acuerdos firmados en tiempos de la Dictadura de Franco. Uno de estos privilegios es la exención de pagar el impuesto de bienes inmuebles (IBI) por los bienes que posee, a la vez que hizo provisión de viviendas y edificaciones que no tienen un uso religioso. Esto se suma a que la Iglesia recibe fondos directos del Estado a partir de los impuestos que paga la ciudadanía. Para acabar con esta situación injusta, se propone que la Iglesia pague el IBI por todos sus inmuebles en propiedad, exceptuando los destinados al culto religioso, aquellos cuya finalidad principal sea su utilización por parte de Cáritas para la acción social, u otro tipo de bienes que gozan de dicha exención por motivos generales.
+@@@ encomun-0870
+@t
+836. **Evitar el uso de paraísos fiscales para la elusión fiscal en el Impuesto de Sociedades.** Muchas grandes corporaciones evitan pagar el Impuesto de sociedades en España alegando la llamada doble tributación, es decir, que ya pagan impuestos por esos beneficios en otro país. Sin embargo, algunos de esos países son paraísos fiscales o al menos países con una tributación por sociedades mucho más baja que la nuestra. Por eso se reforzarán las inspecciones, y se aplicará la fiscalidad salvo en el caso de que hayan tributado al menos un 15 % efectivo en otro país. Esto eliminará la posibilidad de utilizar sociedades como pantallas para la elusión fiscal, para disminuir la tributación de rentas obtenidas en el extranjero o para canalizar rentas particulares.
+@@@ encomun-0871
+@t
+837. **Eliminación de privilegios fiscales a sociedades de inversión.** Eliminación del régimen fiscal privilegiado de Entidades de Tenencia de Valores Extranjeros (ETVEs), y la tributación privilegiada de SICAVs, fondos y sociedades de inversión mobiliaria e inmobiliaria (SOCIMIS), y fondos de pensiones, que solo pagan entre un 0 % y un 1 % de sus beneficios. Se eliminará también el Régimen de Impatriados que actualmente permite a personas que se desplazan a España a trabajar, con rentas de hasta 600.000 euros, acogerse a pagar un marginal de IRPF del 24 %, en lugar del marginal máximo que les correspondería.
+@q
+Eliminación del régimen fiscal privilegiado de Entidades de Tenencia de Valores Extranjeros (ETVEs), y la tributación privilegiada de SICAVs, fondos y sociedades de inversión mobiliaria e inmobiliaria (SOCIMIS), y fondos de pensiones
+@q
+Eliminación del régimen fiscal privilegiado de Entidades de Tenencia de Valores Extranjeros (ETVEs), y la tributación privilegiada de SICAVs, fondos y sociedades de inversión mobiliaria e inmobiliaria (SOCIMIS)
+@@@ encomun-0872
+@t
+838. **Prohibir la utilización de sociedades pantalla como instrumento para disfrutar de la vivienda habitual pagando menos impuestos.** Se trata de la práctica que conocemos con frecuencia últimamente de tener como vivienda habitual una casa no bajo un título de propiedad directa, sino bajo la titularidad de una sociedad pantalla de la misma persona, su familia o persona de confianza, creada con el fin de ponerla a disposición de quien la disfruta pagando menos impuestos por su adquisición y tenencia. La prohibición dejaría sin efecto estas operaciones interpuestas y atribuiría la propiedad de la vivienda directamente a quien la pague y la disfrute, abonando los correspondientes impuestos como hacen todos los españoles y españolas. Las sociedades mercantiles deben servir para participar en la actividad mercantil, no para eludir impuestos en el disfrute privado de los bienes y servicios.
+@@@ encomun-0873
+@t
+839. **Estrategia contra el fraude fiscal.** Reforma de la Agencia Tributaria y las administraciones tributarias de las comunidades autónomas para dotarlas de un carácter federal y de mayores recursos, así como de completa autonomía respecto al poder político y económico. A su vez, se creará una única Base de Datos Fiscales, que integre toda la información necesaria para combatir el fraude.
+@@@ encomun-0874
+@t
+840. **Oficina de Lucha contra Grandes Defraudadores,** dotada con medios suficientes para realizar campañas específicas contra los principales focos de fraude fiscal.
+@@@ encomun-0875
+@t
+841. **Incremento de los plazos de prescripción tributaria y penal a 5 años o 10 años,** incluyendo mayores penas en el Código penal y haciéndolas extensibles a los colaboradores o responsables solidarios del fraude. Situar el umbral para considerar delito de defraudación a la Hacienda Estatal, Autonómica, Foral y Local en 50.000 euros.
+@@@ encomun-0876
+@t
+842. **Publicación inmediata de la lista de amnistiados/as fiscales** de los gobiernos anteriores y prohibir los decretos de amnistías fiscales con rango constitucional, ya que una simple previsión legal puede cambiarse con la siguiente mayoría parlamentaria.

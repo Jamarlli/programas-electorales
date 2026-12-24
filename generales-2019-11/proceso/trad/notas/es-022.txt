@@ -1,0 +1,74 @@
+general: mismos criterios que en los lotes de Compromís y de la CUP de generales-2023-07 donde el texto se repite: «País Valencià» → «País Valenciano», «Països Catalans» → «Países Catalanes», «Generalitat» sin traducir; «haver de» → «tener que»; «cal» → «hay que / es necesario / hace falta»; «ocupació» → «empleo»; «atur» → «paro»; «donar suport» → «dar apoyo»; «xiquets i xiquetes» → «niños y niñas»; «jovent» → «la juventud»; «tràfic» y «tracta» → «trata»; «LGTBI-fòbia/LGTBIfòbia» según la grafía de cada pasaje.
+general: «estado/Estado» y «gobierno/Gobierno» con la caja del original; mezcla de infinitivos, sustantivos y futuros mantenida; sin punto final donde el original no lo lleva; porcentajes con espacio.
+compromis-0799: «a les CCAA a competències transferides» → «a las CCAA con competencias transferidas» (preposición errónea).
+compromis-0800: «dret a la ciutadania, així com del personal judicial, d'utilitzar» → «derecho a la ciudadanía, así como al personal judicial, de utilizar»; se mantiene el orden, aunque «derecho a la ciudadanía» se presta a otra lectura.
+compromis-0802: «fer-ne redistribució» → «redistribuirlo» (el trabajo).
+compromis-0806: «substituint-lo» → «sustituyéndolos» (concordancia con «puestos»).
+compromis-0808: «constituido para imponer, por motivos políticos…»: en el original falta el objeto de «imponer» (la ley dice «condenas o sanciones»); literal, sin añadirlo.
+compromis-0809: «Valle de los Caidos» → «Valle de los Caídos» (tilde).
+compromis-0811: la cita de la ley usa «sublevación militar» por «revolta militar», como el artículo 15 en castellano; el resto, literal del original, que la abrevia.
+compromis-0815: “Fondo de papel moneda puesto en circulación por el enemigo”, nombre oficial en castellano.
+compromis-0816: «Guerra del 1936-1939 i la posterior dictadura» → literal; el título oficial de la Ley 52/2007 dice «la guerra civil y la dictadura».
+compromis-0819: «Ley 26/1996» copiada, aunque es la 26/1992.
+compromis-0821: «así como a empezar una campaña», sintaxis suelta mantenida.
+compromis-0825: «condició aconfessionalitat» → «condición de aconfesionalidad» (falta la preposición).
+compromis-0830: «tot i posant-hi els mitjans» → «poniendo los medios» (errata de «tot posant-hi»).
+compromis-0848: «les quotidianes violències quotidianes» → «las violencias cotidianas» (palabra repetida); quitado el punto suelto tras «impregnar todo.».
+compromis-0849: «fer sorgir les discriminacions» → «hacer aflorar las discriminaciones»; «hacer surgir» se entendería como crearlas.
+compromis-0853: «contracta pública» → «contrata pública», literal (quizá «contratación pública»).
+compromis-0859: «Impulsarem que… es vincularan… i s'unificaran» → subjuntivo («se vinculen», «se unifiquen»).
+compromis-0860: «acolliment» → «acogimiento» (nombre del permiso, como en 2023); erratas «dels permisos» → «los permisos» y «en el cas, que els xiquets…» → «en el caso de los niños…».
+compromis-0862: errata «la transposició… totes les tipologies» → «de todas las tipologías».
+compromis-0867: «puters» → «puteros»; «tercera locativa» → «tercería locativa»; «garantizando la independencia económica y sus hijas e hijos», literal (el original parece incompleto).
+compromis-0871: «embaràs i part remunerat» → «remunerado» en singular, como el original (referente dudoso).
+compromis-0882: «i així mateix promourà» → «y asimismo promoverá», singular mantenido (quizá quería decir «promourem»).
+compromis-0884: cambio de tiempos («demostramos… cuando salíamos… y cuando pedimos») mantenido; «els governs de PP» → «del PP»; «Tracte Just» → «Trato Justo».
+compromis-0894: «vivenda protegida de Protecció Oficial, de Preu taxat i de lloguer» literal.
+compromis-0901: «que desenvolupen» leído en indicativo («que desarrollan»); la forma valenciana sirve también para el subjuntivo.
+compromis-0909: LOMQE → LOMCE (sigla oficial en castellano).
+compromis-0914: «Reconéixer i impuls de» → «Reconocimiento e impulso de» (mezcla de infinitivo y sustantivo).
+compromis-0925: «violències malalties físiques» → «violencias, enfermedades físicas» (falta una coma; el mismo texto la lleva en otro punto del programa).
+compromis-0932: «però en especial el som nosaltres, el jovent qui més patirem» → «pero en especial somos nosotros, la juventud, quienes más sufriremos» (sintaxis defectuosa).
+compromis-0944: «en aquelles on és escàs» → «donde es escaso», sin sujeto, como el original (se referirá al transporte); «Gandia-Dènia» → «Gandia-Dénia» (acento de la forma oficial).
+compromis-0948: «considere… i introduirà… i protegisca» → «considere… e introduzca… y proteja» (un futuro suelto en la serie).
+compromis-0951: errata «Recuperació l'espai» → «Recuperación del espacio».
+compromis-0957: numeración doble «5. 5.» mantenida; «recomanacions per l'Organització» → «recomendaciones de la Organización».
+compromis-0958: «Programa europeu… Progrés» → «Progress», nombre oficial del programa de la UE también en castellano.
+compromis-0959: «Promourem Vigilància» → «Promoveremos la Vigilancia» (falta el artículo).
+compromis-0961: falta un punto entre «identidad de género» y «Desarrollo de campañas»; añadido.
+compromis-0972: «vinguenestablits» → «vengan establecidos» (palabras pegadas).
+compromis-0976: «empresaris/ àries» → «empresarios/as».
+compromis-0979: «s'ha aprofundit» → «se han profundizado» (sujeto compuesto); «mai ha de ser» → «nunca debe ser».
+compromis-0980: erratas «les capacitat» → «las capacidades» y «destinada en enfortir» → «destinada a fortalecer».
+compromis-0982: «reformes… que garantisquen» → «que garanticen», en plural (concuerda con «reformas»).
+compromis-0986: «finançant accions a facilitar» → «financiando acciones para facilitar».
+compromis-0992: «Ni guerres ni morts» → «Ni guerras ni muertes»; «morts» puede ser también «muertos».
+compromis-0993: «cooperant salvaguardant» → «cooperando, salvaguardando» (añadida una coma).
+compromis-0999: «dels recursos de què puga disposar» → «de los que puedan disponer» (concuerda con «Comunidades Autónomas»).
+compromis-1001 y 1002: una misma frase partida en dos propuestas en el original; mantenida así.
+compromis-1009: «cossos i forces» → «cuerpos y fuerzas», orden del original; «informació policíaca» → «información policial».
+compromis-1013: «comandaments i funcionaris investiguen casos de corrupció» no se entiende (puede faltar «que» o ser errata de «investigats per»: separar a los que investigan o a los investigados). Dejado literal, «funcionarios investigan casos», sin elegir. A comprobar.
+compromis-1014: «garantirem el respecte cap a les polítiques migratòries» → literal.
+compromis-1017: «les de víctimes de tracta» → «las víctimas de trata» (sobra «de»).
+compromis-1019: «d'immediatels Centres d'Internamentd'Estrangers» → palabras separadas.
+compromis-1020: errata «Adoptaren» → «Adoptaremos».
+compromis-1021: añadida una coma entre «Policía Nacional» y «a las oficinas de extranjería», como en 2023; «com als registres civils» → «así como a los registros civiles».
+compromis-1022: errata «se'ls brinde d'oportunitats» → «se les brinden oportunidades»; «article 18 Llei» → «artículo 18 de la Ley».
+compromis-1023: «esta expulsión», aunque antes solo habla de interceptar, como en 2023; «s'acomplirà a la jurisprudència» → «se dará cumplimiento a la jurisprudencia».
+compromis-1025: «a la signatura de països que no respecten» → «a la firma de países que no respetan», literal (parece faltar «acuerdos con»).
+compromis-1027: errata «un nivell de vida dignes» → «un nivel de vida digno».
+compromis-1030: «casos tracta» → «casos de trata».
+compromis-1031: «adaptats a les realitats…, de les condicions…, així com dels criteris» → preposiciones del original mantenidas.
+compromis-1032: “mares” i colles → “maras” y pandillas (las maras centroamericanas, no «madres»).
+cup-0001: «CUP-Per la Ruptura» sin traducir (nombre de la candidatura).
+cup-0002: «Això, sí,» → «Eso sí,».
+cup-0003, 0015: errata «tot els aparells» → «todos los aparatos».
+cup-0004: «durant al llarg de tota la campanya» → «a lo largo de toda la campaña»; «rebel·lia» → «rebeldía» en todo el texto («rebel·lió» → «rebelión» en 0002).
+cup-0005: «els acords pactes de governabilitat» → «los acuerdos, pactos de gobernabilidad» (falta algo entre las dos palabras); «dispuestas», femenino del original (concuerda con «izquierdas»).
+cup-0006: errata «únicament a en l'àmbit» → «únicamente en el ámbito».
+cup-0008 y 0009: las dos llevan la letra «a)» en el original; mantenido.
+cup-0009: «status quo» → «statu quo» (forma correcta en castellano).
+cup-0010: guion de inciso «--» sin cerrar, como en el original; errata «la l'acció» → «la acción».
+cup-0011: «Esdevenir» → «Convertirnos en», por la primera persona del plural del pasaje.
+cup-0014: «els diputats i les diputades… escollides» → «elegidos» (concordancia).
+cup-0016: femeninos genéricos («las trabajadoras», «las exiliadas») mantenidos.

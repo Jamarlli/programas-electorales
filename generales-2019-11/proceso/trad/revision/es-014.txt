@@ -1,0 +1,15 @@
+# erc-0652: concordancia: «destinar-los» es una errata del original (el antecedente es «l’estoc», singular); en castellano «destinarlos» apuntaba a los fondos de inversión. Regla 11: forma correcta
+@@@ erc-0652
+@t
+El acceso a la vivienda es un principio rector en la Constitución; a pesar de ello, las instituciones del Estado no han hecho ninguna política efectiva para afrontar la grave crisis residencial que sufre la ciudadanía. Por el contrario, la inacción de las políticas de vivienda ha comportado que hayamos pasado de una burbuja inmobiliaria a una crisis en el modelo de alquiler que ha permitido la expansión del modelo de negocio especulativo gestionado por fondos de inversión internacionales sin ningún valor social añadido.
+
+La crisis de la vivienda de alquiler y el mantenimiento de la precariedad laboral está expulsando a decenas de familias cada día de su casa ante la imposibilidad de destinar el 60 % o más de sus ingresos fijos al pago de este alquiler.
+
+Paralelamente, las mayorías políticas de los grandes partidos han bloqueado sistemáticamente las iniciativas encaminadas a luchar contra lacras como los desahucios o la implementación de la dación en pago, que tenía que impedir que una familia tuviera que seguir haciendo frente a la deuda hipotecaria pendiente y quedara en la calle sin tener garantizada una alternativa residencial.
+
+Esta situación injusta, que los tribunales europeos han denunciado repetidamente, se sigue produciendo mientras el stock de vivienda rescatado a los bancos con dinero público se está subastando a fondos de inversión internacionales en lugar de destinarlo a un parque público de vivienda.
+
+# erc-0672: el PDF (p. 103) dice eso mismo, «planificació. **a territorial** del govern»: no es un fallo de la extracción; parece el resto de una frase borrada en el original. «planificación territorial del gobierno» era una interpretación; se deja literal (regla 11)
+@@@ erc-0672
+@t
+- **Reformular las comarcas** como mancomunidad voluntaria de los servicios municipales, promoción de la singularidad y planificación. **a territorial** del gobierno y de relación política y administrativa con el mundo local.

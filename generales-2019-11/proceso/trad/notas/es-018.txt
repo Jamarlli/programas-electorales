@@ -1,0 +1,74 @@
+general: muchos extractos repiten casi palabra por palabra el programa de Junts de 2023; donde el original coincide se han seguido las traducciones ya revisadas de generales-2023-07 (es-006 a es-009).
+general: mismos criterios que en 2023: «Generalitat de Catalunya», «Rodalies», «Rodalies de Catalunya», «Mossos d'Esquadra» y «Camp de Tarragona» en catalán; «País Valencià» → «País Valenciano»; «haver de» → «tener que»; «cal» → «hay que / es necesario»; «donar suport» → «dar apoyo»; «ocupació» → «empleo»; «estat», «govern» y «ministeri» con la mayúscula o minúscula del original.
+general: organismos y nombres descriptivos traducidos: «Autoridad del Transporte Metropolitano» (0611), «Autoridad Catalana de la Movilidad» (0613), «Agencia Catalana de Ciberseguridad» (0648), «Consejo de Justicia de Cataluña» (0717), «Corporación Catalana de Medios Audiovisuales» (0765, 0766). Se dejan ACCIÓ (0557) e «Infraestructures Ferroviàries de Catalunya», IFERCAT (0577).
+general: «M€» y «MEUR» copiados como en el original; «PIMES/PIMEs/pimes» → «PYMES/PYMEs/pymes» con la misma caja; «art.155» → «art. 155» (0685 a 0691); quitados los espacios sobrantes (0589, 0593, 0686).
+junts-0563: «La política econòmica ha mirar» → «tiene que mirar» (falta «de»); «els tipus efectius… és molt superior» → «son muy superiores» (concordancia).
+junts-0564: «presentin… i després dilaten» → «presenten… y después dilatan», mezcla de modos mantenida.
+junts-0574: «titularitat estatals» → «titularidad estatal» (errata).
+junts-0577: «Infraestructures Ferroviàries de Catalunya. IFERCAT, la qual» → coma en lugar del punto, que parte la frase.
+junts-0578: «uns serveis… que permeti» → «que permitan» (concordancia).
+junts-0579: el paréntesis de «(en línies de metro…» no se cierra y se ha quitado; «Maresme» sale dos veces en la lista y se ha dejado; «amb les comarques» → «con las comarcas», literal.
+junts-0581: «entre 130 – 170 M€» tal cual.
+junts-0582: «a Montcada, de l'Hospitalet i de Sant Feliu»: preposiciones desiguales mantenidas.
+junts-0590: «l'l'A-27» → «la A-27» (errata).
+junts-0591: el original acaba en coma y se mantiene; «4art Cinturó» → «4.º Cinturón».
+junts-0592: «vinyeta» → «viñeta» (pegatina de pago por uso de las carreteras), con las comillas del original.
+junts-0595: «cal que estableixi…, eliminarà les barreres»: frase suelta en futuro mantenida (en 2023 ya era «per eliminar»).
+junts-0597: «dependents del ministeri de l'Interior» → «dependientes», plural mantenido; «ministerio» en minúscula.
+junts-0599: «les operacions a aeronaus que arribin fora de l'espai Schengen» → «las operaciones de aeronaves que lleguen de fuera del espacio Schengen», leído como errata («arribin de fora»), igual que en 2023.
+junts-0601: «fons marítims» → «fondos marinos».
+junts-0606: «Port Schenguen» → «Puerto Schengen» (errata en el nombre).
+junts-0615: «capçaleres de demarcació» → «capitales de demarcación», como en 2023.
+junts-0617: «polítics..» → un solo punto; «XIIª legislatura» → «XII legislatura».
+junts-0618: tras «de manera que:» sigue un infinitivo («Priorizar»), como en el original.
+junts-0626, 0639, 0714, 0777: sin punto final, como en el original.
+junts-0637, 0638: una sola frase partida en dos extractos (corte del PDF); se mantiene el corte. «cloud computin» → «cloud computing» (errata).
+junts-0643: «solucions urbòtiques» → «soluciones urbóticas» (neologismo de «urbótica», domótica aplicada a la ciudad).
+junts-0646: «els ciutadans i les ciutadans» → «los ciudadanos y las ciudadanas» (errata).
+junts-0648: «tenir impugnada la Llei… pel Tribunal Constitucional» literal: quien impugna es el Estado, no el Tribunal, pero no se corrige.
+junts-0650: «així com de la millora» → «así como la mejora» (sobra «de»).
+junts-0652: «ens els joves i especialment entre les nois» → «entre los jóvenes y especialmente entre las chicas»: «les nois» leído como errata de «les noies».
+junts-0653: «visió ciutadà-cèntrica» → «visión ciudadano-céntrica», literal.
+junts-0657: «utilitzant… i usar-los correctament» → «utilizando… y usarlos», sintaxis suelta mantenida.
+junts-0661: «inversions… que garanteixin… i preservi» → «garanticen… y preserven», plural concordado con «inversiones», como en 2023; el singular también podría referirse a «la gestión».
+junts-0662: «presenta encara fragilitats i millores que requereixen inversions» literal; «continuem format part» → «continuemos formando parte» (errata).
+junts-0663: «GEH» → «GEI», sigla asentada en castellano; mezcla de infinitivo y futuro («Impulsar… y promoveremos») mantenida.
+junts-0666: «del riscos» → «de los riesgos» (errata).
+junts-0679: «impactes ambientals associat» → «asociados» (concordancia); la enumeración sin verbo tras «frenar» se deja literal.
+junts-0686: añadido el «¡» de apertura que pide el castellano; el inciso va desde «pero».
+junts-0687, 0688: «dret a mida», «es va tornar a fer el dret a mida» → «derecho a medida», «se volvió a hacer el derecho a medida».
+junts-0690: «llars d'infants» → «guarderías».
+junts-0692: «demanar als catalans si…» → «preguntar».
+junts-0696: «aquelles lleis, decisions que impliquin» → sin conjunción, como en el original.
+junts-0698: «entre elles» → «entre ellos» (el antecedente son los ayuntamientos, de 0697); podría referirse a las administraciones.
+junts-0699: «Llei de Reforma i Sostenibilitat de l'Administració Local (LRSAL)» copiado; el nombre oficial es «de racionalización y sostenibilidad».
+junts-0702: «El retorn al Govern de Catalunya de les eines» → «La devolución al Gobierno de Cataluña de las herramientas».
+junts-0707: «Consell General del Poder» → «Consejo General del Poder», sin «Judicial», como en el original.
+junts-0712: «gravar la multireincidència» → «gravar», literal (= agravar la pena).
+junts-0713: «representants del electors» → «de los electores» (errata).
+junts-0715: «no ha de poder ser sotmès» → «no debe poder ser sometido»: «no tiene que» podría leerse como falta de obligación.
+junts-0723, 0724: en una lista de cosas que el Estado «se ha negado a desarrollar» (0716) aparecen «El menosprecio…» y «La limitación…»; literal.
+junts-0724: «malgrat que Catalunya considerem» → «a pesar de que en Cataluña consideramos» (falta «a»).
+junts-0725: «o per transferir la titularitat» → «o transferir» (sobra «per»).
+junts-0727: «al reformar el Codi Penal que, la qual pot» → «al reformar el Código Penal, la cual puede» (sobra «que»).
+junts-0736: «el Parlament… va fer seva una Proposició… presentada pel Parlament de Catalunya»: repetición del original mantenida.
+junts-0740: «el responsable d'exercici totes les funcions» → «de ejercer todas las funciones» (errata).
+junts-0742: «Seguirem reclamant que l'Estat els 800 MEUR» → «Seguiremos reclamando al Estado los 800 MEUR» (frase sin verbo en el original; también podría ser «que el Estado pague»).
+junts-0743: «L'actualització… s'hauran de fer» → «se tendrá que hacer» (concordancia).
+junts-0745: «Promourem… Dedicar una especial atenció»: cambio a infinitivo mantenido.
+junts-0751, 0752: «mossos d'esquadra», «mossos» en minúscula, como en el original.
+junts-0756: «Els continuats problemes… és un exemple» → «son un ejemplo» (concordancia).
+junts-0761: «programes armamentistes» → «programas armamentísticos», como en 2023; «a banda de» → «al margen de».
+junts-0762: «on es violen… i es cometi o faciliti» → «donde se violen… y se cometa o facilite» (los dos en subjuntivo).
+junts-0764: «destinar-lo» → «destinarlo», singular mantenido (el cuartel).
+junts-0767: «Promoure la iniciativa… pretén garantir» literal, con el infinitivo como sujeto.
+junts-0768: «fent-les fora de l'àmbit lingüístic» → «dejándolas fuera», como en 2023; «fer fora» también es «echar».
+junts-0773: «en base al model… i a les institucions» → «sobre la base del modelo… y de las instituciones».
+junts-0776: «per la seva vocació democràtic i liberal» → «democrática»; sin aclarar de quién es la vocación.
+junts-0779: «reintegració… mitjançant un procediment ràpid de re-integració»: repetición mantenida, sin guion.
+junts-0784: «és l'Estat amb més expedients sancionadors té oberts» → «es el Estado que más expedientes sancionadores tiene abiertos» (sintaxis rota).
+junts-0788: «econòmics culturals» → «económicos, culturales» (falta la coma).
+junts-0790: «la vigent llei dels servei exterior espanyola» → «la vigente ley del servicio exterior española» (errata; «española» concuerda con «ley»).
+junts-0792: «Organització per a la Seguretat i la Cooperació per a Europa» → «en Europa» (nombre oficial).
+junts-0799: «gestionar-los de naturalesa descentralitzada» → «de forma descentralizada».
+junts-0801, 0802: «cooperació amb el desenvolupament» → «cooperación al desarrollo», como en 2023.

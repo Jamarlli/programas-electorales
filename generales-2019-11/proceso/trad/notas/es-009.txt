@@ -1,0 +1,41 @@
+General: el original gallego tiene muchos tramos que parecen traducidos a máquina del castellano; se traduce lo que dice el gallego, con las erratas claras corregidas (abajo). Solo hay @t: no hay citas.
+General: «sustentable/sustentabilidade» → «sostenible/sostenibilidad»; «concellos» → «ayuntamientos» («municipios» en 0615, donde es el territorio); «autoestrada(s)» y «autopista(s)» → «autopista(s)»; porcentajes con espacio («30 %»); comillas “ ” como el original.
+General: topónimos oficiales gallegos mantenidos (A Coruña, Ourense, Ferrolterra, Os Ancares, O Courel, As Pontes, A Lanzada, O Grove, Pobra do Caramiñal); las contracciones se deshacen («dos Ancares» → «de Os Ancares», «da Xunqueira» → «de A Xunqueira», «do Areal» → «de O Areal»). Los nombres de los caminos jacobeos, en castellano (0465).
+encomun-0455: «peche das pesqueiras» → «cierre de las pesquerías».
+encomun-0458: «penalidade» y «penosidade» se distinguen: «penalidad» y «penosidad».
+encomun-0468: «electro intensivas» → «electrointensivas»; «si non lle seguimos» → «si no les seguimos» (concordancia); «sector publico» → «sector público» (errata).
+encomun-0470: «para a formación de… e impulsar» sin paralelismo, literal.
+encomun-0480: «Navantía» → «Navantia» (así en 0482 y es el nombre de la empresa).
+encomun-0483: «alicerces» → «pilares»; «Caixa Postal» → «Caja Postal».
+encomun-0490: «chans regulatorios» → «suelos regulatorios»; «calquera outros… que foren necesarios» → «cualesquiera otros… que sean necesarios» (futuro de subjuntivo).
+encomun-0491: «entre eles» → «entre ellas» (se refiere a «prácticas»).
+encomun-0506: «dirixidas» → «dirigidos» (normativa y planes, concordancia).
+encomun-0511: «adecuados e suficientes» se mantiene en masculino (con «control y supervisión»), como el original.
+encomun-0513: «Reinstaurar polo Banco de España» y «obrigatoriedade da necesidade» literales.
+encomun-0519: «O 10% do tráfico as instalacións actuais e das novas» → «del tráfico de las instalaciones actuales y de las nuevas» (errata «as» por «das»). «Tarifas accesibles» → «asequibles»; igual en 0597 («prezos accesibles»).
+encomun-0522: «o rural galego» → «el medio rural gallego»; «ocasiona» → «ocasionan» (concordancia).
+encomun-0529: «elemento crave» → «elemento clave» («crave» es una mala traducción de «clave»); «sector de repartición pública» → «sector de reparto público».
+encomun-0539: «respondan as demandas» → «respondan a las demandas» (errata).
+encomun-0547: «para o técnico, administrativo e de servizos» literal, con «personal» sobrentendido.
+encomun-0556: la sigla «DOURA» se copia tal cual (regla 11); la declaración es conocida como DORA y «DOURA» parece una traducción automática de «dora».
+encomun-0564, 0565, 0568, 0598: «tren/rede/conexións de proximidade» → «de cercanías» y «os proximidades» → «los cercanías»; en 0565 («conexións de proximidade») podría ser también «conexiones de proximidad».
+encomun-0565: «Vigo-Porto» → «Vigo-Oporto».
+encomun-0575: «Ferrol-San Cribrao» copiado tal cual (el nombre es San Cibrao); «estado» en minúscula como el original, también en 0578.
+encomun-0592: «acougado de tráfico» → «calmado de tráfico»; «seguranza viaria» → «seguridad vial».
+encomun-0599: «trianuais» y 0601 «trianual» → «trienales», «trienal» (de tres años, por el contexto); «establecerase» → «se establecerán» (concordancia).
+encomun-0608, 0634: «dá» → «de la» (errata por «da»).
+encomun-0614: «ás que lle caduquen a concesión» → «a las que les caduque la concesión» (concordancia).
+encomun-0617: «machadazo» → «hachazo».
+encomun-0618: «oconsumo» → «el consumo» (errata).
+encomun-0621: «vales puntuais» → «valles puntuales» (de generación).
+encomun-0622: «loita contra a pobreza, as desigualdades e a sustentabilidade ambiental» literal, aunque así dicho la lucha es también contra la sostenibilidad.
+encomun-0638: «públicos Concellos) ou privados» → «públicos (Ayuntamientos) o privados» (falta el paréntesis de apertura); «acompañando o aproveitamento… coa conservación» literal; «lle asesora» → «les asesora».
+encomun-0639: «protección de leste» → «protección de este» (el paisaje): «leste» es el punto cardinal, mala traducción de «este»; «sobre el» → «sobre él».
+encomun-0641: «es pazos» → «espacios» (errata).
+encomun-0643: «autoestrada A-57… unha autovía paralela a esta, a AP-9» literal, aunque la AP-9 es autopista.
+encomun-0652: «mais» = «pero» al empezar; «democracia mais deliberativa» → «más» (errata por «máis»); falta el punto final del segundo párrafo, como en el original.
+encomun-0653: «para anoxo da Democracia» → «para enojo de la Democracia»; «cloacas salferidas das escoitas» → «cloacas salpicadas por las escuchas».
+encomun-0654: «que se contrapón á democracia mesmo representativa» → «incluso representativa», literal; «expulse ou marxine o goberno das persoas polo goberno das leis» literal; «mais ben» → «más bien».
+encomun-0655: «Mais democracia é tamén saber ser…» → «Más democracia es también…» (errata por «máis»: el apartado se titula «Máis democracia…»); también cabría «Pero democracia es también…». «convertéuse», «favoreceron», «aplicaron» → pretérito perfecto compuesto (el gallego no distingue los dos).
+encomun-0656: «cómpre» → «es necesario» (dos veces; «compre» es errata).
+encomun-0659: «só romperá se beneficia» → «solo se romperá si beneficia».

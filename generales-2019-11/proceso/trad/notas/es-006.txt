@@ -1,0 +1,58 @@
+general: «haver de» → «tener que»; «cal» → «hay que / es necesario / hace falta»; «donar suport» → «dar apoyo»; «desplegar/desplegament» → «desplegar/despliegue»; «apoderar» → «empoderar»; «vegueria» → «veguería»; «Estatut» → «Estatuto»; «ocupació» laboral → «empleo»; «atur» → «paro», como en los lotes de generales-2023-07.
+general: «govern espanyol», «govern d'Espanya», «estat» en minúscula o mayúscula según el original; los nombres de leyes orgánicas y códigos, con la mayúscula habitual en castellano («Ley de Seguridad Ciudadana», «Ley de Enjuiciamiento Criminal», «Ley Orgánica del Poder Judicial»).
+general: «NNUU», «PIE», «LRSAL», «LGCA», «TCA», «CCCTB», «CBCR» se copian; «EE.UU» y «EEUU» → «EE. UU.» (glosario).
+general: «Síndic de Greuges» se deja en catalán (1270).
+ecp-1230: «codi ètic… que la incompleixin» → «que lo incumplan» (concordancia).
+ecp-1236: «tràfic d'éssers humans» → «trata de seres humanos» (glosario).
+ecp-1242: «una vulneració… desmereixedores» → «desmerecedora» (concuerda con «vulneración»; también podría referirse a «acciones»). El resto de la frase, con la sintaxis suelta del original.
+ecp-1245: «un triangle els tres angles són» → «un triángulo cuyos tres ángulos son» (falta el relativo en el original); «la descentralització i amb una alta capacitat» se deja literal.
+ecp-1246: «que hauria de plasmar en» → «que se debería plasmar en» (falta el pronombre).
+ecp-1248: «TFEU» se copia, aunque la sigla en castellano es TFUE.
+ecp-1251: indicativo mantenido («Garantizar que… adopta»); igual en 1397 («cumple»).
+ecp-1260: «reglamentació… desfasat» → «desfasada» (concordancia).
+ecp-1261, 1275, 1349, 1404: acaban sin punto (1261, en coma), como en el original.
+ecp-1262: «Reduir hores de quadrant mensual i els permisos retribuïts» → literal; tal como está, dice que también se reducen los permisos retribuidos.
+ecp-1270: «Ley 24/2009, de la Autoridad Catalana para la Prevención de la Tortura», literal (el título oficial es Ley del Síndic de Greuges).
+ecp-1271: «articles… de la Llei… que amplia… i hi restringeix»: verbos en singular como en el original, sin coma antes de «que».
+ecp-1275: «Drets Lingüístics de les ciutadania» → «de la ciudadanía»; «fent efectiu els drets» → «haciendo efectivos»; «Carta Europea de Lenguas Regionales y Minoritarias» literal (el nombre oficial es «de las Lenguas Regionales o Minoritarias»).
+ecp-1277: «politització… que tant n'han afectat» → «que tanto ha afectado» (concuerda con «politización»; también podría ir con «instituciones»).
+ecp-1278: «criteris memorístics per coneixements i meritocràtics» → literal, sentido oscuro.
+ecp-1284: el extracto empieza sin sujeto (se refiere a la Audiencia Nacional, que no se nombra): se deja así; «i que no té» → «y no tiene».
+ecp-1290: «Consell Estatal de Serveis Audiovisuals (CESA)» → literal con la sigla copiada; «han de ser elegits… i reforçar les seves incompatibilitats» literal.
+ecp-1318: «dels seus i les seves representants» → «de sus representantes» (en castellano no marca género).
+ecp-1328: «cientisme» → «cientificismo».
+ecp-1333: «revolta militar» → «sublevación militar», las palabras de la Ley 52/2007, que el texto parafrasea.
+ecp-1337: «segle xx» → «siglo XX»; «d'una banda… d'un altre» → «por un lado… por otro».
+ecp-1342: «amb els nom» → «con los nombres» (concordancia).
+ecp-1345: quitada la coma entre sujeto y verbo; igual en 1246, 1288, 1294 y 1376.
+ecp-1347: «impulsar les mesures:» → literal, «impulsar las medidas:».
+ecp-1349: «les competències… que en règim local té Catalunya que així ho contempla en l'Estatut, a la qual li correspondrà…» → literal; quitado el espacio antes del punto.
+ecp-1358: «regla de la despesa» → «regla de gasto»; «a qui li proveeïx» → «a quien les provee» (concuerda con «Ayuntamientos»).
+ecp-1359: «les deutes» → «las deudas»; «sostre de despesa» → «techo de gasto».
+ecp-1361: segunda frase sin verbo («y por tanto alinear»), literal; «europees» en plural → «europeas».
+ecp-1364: «el compliment… poden generar» → «puede generar» (concordancia).
+ecp-1366: «multilaterialisme» → «multilateralismo» (errata).
+ecp-1367: «es faci de contrapès als intents de desballestament… i la preservació dels principals acords» → literal; la coordinación es ambigua en el original.
+ecp-1369: «La lluita… i els compromisos… ha d'assegurar-se» → «tienen que asegurarse» (concordancia).
+ecp-1373: «fins que aquest no demostri» → «hasta que este no demuestre», con «este» referido a Israel como en el original.
+ecp-1376: «que la travessen» → «que la atraviesan», en femenino como el original (Venezuela, no «país»).
+ecp-1377: «Xinesa» con mayúscula → «china» (gentilicio).
+ecp-1380: «La Unió Europea… haurien de dur» → «debería llevar» (concuerda con «Unión Europea»; también podría incluir a los miembros permanentes); «consell seguretat» → «Consejo de Seguridad».
+ecp-1383: «en la marc» → «en el marco» (errata). ecp-1384: «Aquests objectiu» → «Estos objetivos» (concordancia).
+ecp-1386: quitado el punto repetido del final.
+ecp-1389: «les ONG al desenvolupament» → «las ONG en el desarrollo»; también podría ser «las ONG de desarrollo».
+ecp-1390: «0'7%» → «0,7 %» (formato castellano).
+ecp-1394: «dels pressupost» → «del presupuesto»; también podría ser «de los presupuestos».
+ecp-1396: «recerca i desenvolupament respecte el desenvolupament» → repetición mantenida.
+ecp-1399: «a més de millor la seva eficiència» → «además de mejorar su eficiencia» (verbo sin conjugar).
+ecp-1400: «òptima estrictament nacional» → «óptica» (errata); «Mentre no s'assoleix» → «Mientras no se alcanza», sin decir qué, como en el original.
+ecp-1405: «la promoció… constitueixen» → «constituye» (concordancia).
+ecp-1408: «dislocacióz» → «dislocación» (errata); añadido el artículo en «el empequeñecimiento».
+ecp-1409: «deconstituent» → «deconstituyente».
+ecp-1410: «equalització» → «igualación»; «contra reformes» → «contrarreformas»; «fonamentat amb» → «fundamentado en».
+ecp-1411: «la capacitat dels parcs nacionals i estatals» → «los marcos nacionales y estatales» (errata evidente de «marcs»). Comprobar. «punyent» → «punzante».
+ecp-1412: «Som conscients que limitar-nos a dir… es corren diversos perills» → «de que al limitarnos a decir… se corren» (anacoluto; añadido «al»).
+ecp-1414: «congrés del diputats» → «Congreso de los Diputados» (glosario).
+ecp-1418: «austeritària» → «austeritaria»; «els calendari» → «los calendarios»; «el càrrec del deute» → «la carga de la deuda».
+ecp-1419: el guion largo queda sin cerrar, como en el original.
+ecp-1423: «harmonització tipus impositius» → «armonización de tipos impositivos» (falta la preposición).

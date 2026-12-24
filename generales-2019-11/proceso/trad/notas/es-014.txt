@@ -1,0 +1,50 @@
+general: unos 70 extractos repiten casi palabra por palabra el programa de ERC de 2023; donde el original coincide se ha seguido la traducción ya revisada de generales-2023-07 (es-001 a es-006), ajustada a lo que cambia en 2019.
+general: «País Valencià» → «País Valenciano», «Països Catalans» → «Países Catalanes», «vegueria» → «veguería»; se dejan en catalán «Generalitat de Catalunya», «Govern de les Illes Balears» y «Rodalies»; «Lleida», «Xàtiva-Alcoi», «Gandia-Dénia» y «Montcada i Reixac» en su forma oficial; «València» (puerto) → «Valencia», «Alacant» → «Alicante», «Saragossa» → «Zaragoza».
+general: «haver de» → «tener que» (en 0637 y 0686, «deber»); «caldrà / cal» → «habrá que / hay que»; «tothom» → «todo el mundo»; «emprenedoria» → «emprendimiento»; «malbaratament» → «despilfarro»; «estat/Estat» con la caja del original.
+general: quitados los espacios sobrantes junto a las cursivas (0557, 0592, 0613, 0656, 0688, 0730, 0738).
+erc-0563: «preveure el fet que» → «prever el hecho de que», literal (en 2023 el original decía «contemplar»).
+erc-0565: «els controls… a què els sotmet l'administració a les actuacions»: sintaxis del original mantenida, como en 2023.
+erc-0573: «una ciutats i uns pobles» → «unas ciudades y unos pueblos» (errata).
+erc-0575: «ràting zero» → «zero rating», que es como se llama en castellano a esa práctica (también «tarifa cero»).
+erc-0578: «l **'Agència…» → «la **Agencia Nacional de Ciberseguridad de Cataluña**» (negrita y espacio mal extraídos).
+erc-0583: «no tan sols…, sinó la creació mitjançant la fundació d'un ecosistema» se deja literal, sin añadir «también»; «fundación» puede ser la entidad o el acto de fundar, como en el original.
+erc-0585, 0655, 0739: «Tanmateix» → «No obstante», como en es-012; en 0585 parece querer decir «asimismo».
+erc-0590: «els serveis que li siguin propis» → «les sean propios» (concuerda con «comunidades autónomas»).
+erc-0593: «fita» → «hito», como en 2023.
+erc-0594: «reduir despeses de desplaçament als ciutadans i protecció mediambiental»: construcción suelta mantenida.
+erc-0603: «models de contracció per compte aliè» (errata) → «modelos de contratación por cuenta ajena».
+erc-0603, 0606, 0617: «cessió legal de treballadors» → «cesión legal», literal, aunque por el contexto parece «ilegal».
+erc-0604: «Tribunal Laboral de Catalunya» → «Tribunal Laboral de Cataluña».
+erc-0613: «_Treball i Formació_» (programa) → «_Trabajo y Formación_», nombre descriptivo; se mantienen los dos «garantice… garanticen».
+erc-0622: «els i les feministes i ecologistes» → «los y las feministas y ecologistas», personas, como dice el original (en 2023 pasó a «valores feministas»).
+erc-0624: «reconeixement explícit de la legitimitat… i a la seva capacitat» → «y de su capacidad» (régimen corregido).
+erc-0629: «una nou sistema» → «un nuevo sistema» (errata).
+erc-0631: «Retornar la capacitat negociadora als treballadors, a la cultura laboral…» → «Devolver…», literal.
+erc-0634: «ras i curt» → «lisa y llanamente».
+erc-0644: «la presa de decisions… es decideixi» → «la toma de decisiones… se decida», redundancia mantenida; José María Aznar «leonés», como en el original.
+erc-0645: «el conseller Joaquim Nadal» → «el consejero», «la conselleria» → «la consejería»; «se n'han materialitzat el 12%» → «se ha materializado» (concordancia).
+erc-0646: «tres veces más» con 15 % y 15 % frente a 22 % y 56 %: cifras copiadas tal cual.
+erc-0648: «el 1988, Parlament Europeu va aprovar» → añadido el artículo que falta, como en 2023.
+erc-0650: «acaba esdevenint de peatge» → «acaba pasando a ser de peaje»; «A2» y «AP7» sin guion, como en el original.
+erc-0652: «fonts d'inversió» (errata de «fons») → «fondos de inversión»; «estoc… destinar-los» → «stock… destinarlos», falta de concordancia mantenida, como en 2023.
+erc-0657: «no ha fet possible una programa» → «no han hecho posible un programa» (concordancia); «assignatures pendents que necessiten prendre decisions» literal; «CO 2» → «CO2».
+erc-0658: «4.700.000 euros» se copia, aunque por el contexto deberían ser 4.700 millones.
+erc-0660: «embulls institucionals» / «l'embolic institucional» → «embrollos institucionales» / «el enredo institucional», dos palabras distintas como en el original.
+erc-0664: «les mesures… és una obligació» → «son una obligación» (concordancia); «determinació de les desigualtats i exclusió social»: pasaje oscuro, literal.
+erc-0669: «en base a» → «con base en».
+erc-0672: «planificació. **a territorial** del govern» (texto roto por la extracción) → «planificación **territorial** del gobierno»; conviene mirarlo en el PDF.
+erc-0678: «Sindicatura de Comptes» → «Sindicatura de Cuentas».
+erc-0685: «models… com poden ser la xarxa» → «como puede ser la red» (concordancia).
+erc-0687: «els sistema de finançament» → «los sistemas de financiación» (errata; podría ser singular).
+erc-0688: «Destinant… i no destinar» → «Destinando… y no destinar», construcción del original mantenida.
+erc-0689: «La finalització… són una oportunitat» → «es una oportunidad» (concordancia).
+erc-0693: sin punto final, como en el original.
+erc-0695: «quan preveu» → «cuando prevé», literal (singular: el planeamiento).
+erc-0696: «Llei costes» → «Ley de costas» (falta la preposición).
+erc-0705: «persones físiques;. augment» → «personas físicas; aumento» (punto sobrante); «llogater» → «inquilino».
+erc-0709: «Proposició de llei de per recuperar el pisos» → «Proposición de ley para recuperar los pisos» (erratas).
+erc-0713: «lliure de monopolis» → «libre», singular, referido a «mercado energético».
+erc-0719: «unes ràtios objectius» → «unas ratios objetivo», leído como nombre (ratios que son la meta); podría ser «objetivas».
+erc-0727: «Agenda 2030 d'objectiu de desenvolupament sostenible» → singular mantenido, como en 2023.
+erc-0738: «plurilingüística» → «plurilingüe».
+erc-0740: «malgrat que siguin oficials i estiguin reconegudes»: el sujeto (las lenguas) no aparece en el original y no se añade.

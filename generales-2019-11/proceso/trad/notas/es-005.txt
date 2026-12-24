@@ -1,0 +1,41 @@
+Términos (todo el lote): «gent gran» y «persones grans» → «personas mayores» (no se distinguen); «gent jove» → «gente joven», «jovent» → «juventud»; «atur» → «paro», «prestació d'atur» → «prestación por desempleo»; «ha de» → «tiene que», como en 2023, y «debe» solo donde «tiene que» chocaba (1102, 1124, 1130, 1182); «Estatut» → «Estatuto», como en 2023; «Generalitat de Catalunya» y «Rodalies» sin traducir; «ILPs» → «ILP».
+ecp-0962: el original pone “trata” en castellano y entre comillas, y después «tràfic»; los dos → «trata». Se deja «En comú Podem» con esa caja.
+ecp-1043, ecp-1044: «tràfic de persones» → «trata de personas» (glosario). ecp-1046: «tracta» → «trata».
+ecp-0970: sentido oscuro («dificultats d'ocupació i de cotització que permeti una protecció social adequada»); literal, con «permita» en singular.
+ecp-0976: errata «mercantilitzarels habitatges» → «mercantilizar las viviendas». Se mantiene el indicativo «que se alejan».
+ecp-0982: «programes… difondre-les» → «difundirlos» (concordancia).
+ecp-0987: «mesures que garanteixen» (indicativo) → «medidas que garanticen»; parece errata por «garanteixin». Comprobar.
+ecp-0988, ecp-1092: punto final repetido en el original; se deja uno.
+ecp-0992: «Creat un pla integral» → «Crear un plan integral» (errata; el resto de la lista va en infinitivo).
+ecp-1015: «Real Decret 16/2012» → «Real Decreto 16/2012»; es un real decreto-ley, pero se copia como está (regla 11).
+ecp-1020 y siguientes: «vot pregat» → «voto rogado».
+ecp-1021: «Cens Electoral dels Residents Absents (CERA)» → «Censo Electoral de los Residentes Ausentes (CERA)»; el nombre oficial no lleva «los».
+ecp-1023: «doni veu l'emigració» → «dé voz a la emigración» (falta la «a» en el original).
+ecp-1029: pasaje oscuro («la possibilitat del vot exterior al ser comptabilitzat»); literal.
+ecp-1039: pasaje oscuro («Reconèixer l'accés a la contractació pública de l'experiència laboral»); literal.
+ecp-1042: «mpulsar» → «Impulsar». Se mantiene la ambigüedad de «nacidos en el Exterior» (hijos o progenitores).
+ecp-1053: «ius soli (dret de lloc)» → «derecho de lugar», literal.
+ecp-1054: «cap nen i jove» → «ningún niño ni joven».
+ecp-1056: «instar el Parlament Europeu la suspensió» → «instar al Parlamento Europeo a la suspensión» (falta la preposición en el original).
+ecp-1057: «donant acollida als compromisos de reubicació»; literal.
+ecp-1070: se conservan el punto delante del paréntesis y la frase que no concuerda («Ambos instrumentos son restrictivos… e impulsar un sistema alternativo»).
+ecp-1073: quitada la coma entre el verbo y su complemento («Eliminar definitivament, els Centres»).
+ecp-1075: comilla de apertura mal puesta en el original (”), corregida.
+ecp-1080: se deja «En COMU PODEM» como en el original (sin tilde).
+ecp-1085: «afectava el l 26%» → «afectaba al 26 %».
+ecp-1096: «judici del procés» → «juicio del procés». «Necessitem asseure i reconstruir confiances»: ambiguo (sentarse o asentar), literal «sentar y reconstruir confianzas».
+ecp-1099: «Blinda i reforçar» → «Blindar y reforzar»; «catalunya» en minúscula → «Cataluña».
+ecp-1100: «els presos i les prestes» → «los presos y las presas».
+ecp-1101: «prt» → «para»; «catalunya i espanya» → «Cataluña y España»; «l'encàrrec treballar» → «el encargo de trabajar»; «taules… que incorpori» → «mesas… que incorporen».
+ecp-1102: palabras partidas en el original («condi cions», «res olució»), unidas. La frase sin verbo principal «Respectant les propostes…» se deja suelta, como está.
+ecp-1103: «amb el marc d'un Estat Plurinacional» → «con el marco de…», literal.
+ecp-1105: «Congrés de Diputats» → «Congreso de los Diputados»; «El pilars» → «Los pilares».
+ecp-1117, ecp-1134: el original acaba cortado o sin punto; se deja igual.
+ecp-1130: «basc» → «vasco»; «plurilingüístic» → «plurilingüístico», literal.
+ecp-1144: «coneixedor/es» → «conocedor/es», con la barra.
+ecp-1149: «publicitar totes les persones» → «publicitar a todas las personas», literal; el sentido es hacerlas públicas.
+ecp-1155: «sou màxim» → «sueldo máximo»; «sou mínim interprofessional» → «salario mínimo interprofesional» (glosario).
+ecp-1162: «cal modificar de l'article 71» → «hay que modificar el artículo 71» (sobra «de»).
+ecp-1183: el original incluye una nota interna de redacción («M'atreviria de dir que és permès. Si és així el que podríem posar és:»); se traduce tal cual.
+ecp-1194: «els i les menors… privades» → «los y las menores… privados» (concordancia).
+ecp-1210: «unes i altres» → «unas y otros»; «altres» no marca género en catalán.

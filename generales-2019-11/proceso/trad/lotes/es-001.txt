@@ -1,0 +1,787 @@
+@@@ psc-0001
+@t
+Ara, no hi ha temps a perdre, cal seguir avançant. Ara, més responsabilitat i més sentit d’Estat. Ara, més generositat i més consens. Ara, més confiança. Ara, ni un pas enrere en llibertats. Ara, més alçada de mires. Ara, igualtat real entre dones i homes. Ara, zero tolerància amb la violència masclista. Ara, més justícia social. Ara, continuar lluitant contra el canvi climàtic. Perquè ara ens disposem a transformar aquest país en l’Espanya que ens mereixem.
+@@@ psc-0002
+@t
+1. Pensions protegides per sempre mitjançant el blindatge constitucional. El 2020, a més, actualitzarem les pensions amb l’IPC real.
+@q
+El 2020, a més, actualitzarem les pensions amb l’IPC real.
+@@@ psc-0003
+@t
+2. Increment del Salari Mínim Interprofessional (SMI). Augment del SMI de forma progressiva, fins a situar-lo en el 60% del salari mitjà al final de la legislatura.
+@@@ psc-0004
+@t
+3. Ocupació digna. Derogarem els aspectes més lesius de la reforma laboral. Revisarem la normativa sobre treball a temps parcial i els falsos autònoms, així com la regulació de l’acomiadament i la legislació sobre subcontractació laboral.
+@q
+Derogarem els aspectes més lesius de la reforma laboral
+@@@ psc-0005
+@t
+4. Suport als autònoms. Equipararem gradualment els seus drets amb els dels treballadors per compte aliè.
+@@@ psc-0006
+@t
+5. Apostar pels emprenedors a partir de l’estratègia Espanya nació emprenedora, que promourà una profunda transformació del nostre teixit productiu.
+@@@ psc-0007
+@t
+6. Racionalització d’horaris per afavorir la corresponsabilitat entre homes i dones i la conciliació de la vida personal, familiar i laboral. Equipararem permisos de paternitat i maternitat, que s’estendran fins a 16 setmanes i seran retribuïts al 100%.
+@q
+Equipararem permisos de paternitat i maternitat, que s’estendran fins a 16 setmanes i seran retribuïts al 100%.
+@@@ psc-0008
+@t
+7. NO a la violència sexual ni a la violència de gènere. Reforma de la legislació penal per garantir que la manca de consentiment sigui clau en la qualificació dels delictes sexuals.
+@@@ psc-0009
+@t
+8. Abolició de la prostitució. Impulsarem una llei integral contra la tracta amb fins d’explotació sexual.
+@q
+Abolició de la prostitució. Impulsarem una llei integral contra la tracta amb fins d’explotació sexual
+@@@ psc-0010
+@t
+9. Un ingrés mínim com a base de la llibertat i els drets de totes les persones.
+@q
+Un ingrés mínim com a base de la llibertat i els drets de totes les persones
+@@@ psc-0011
+@t
+10. Farem del dret a l’habitatge una realitat. Impulsarem una oferta d’habitatge de lloguer segur i estable a preus assequibles.
+@@@ psc-0012
+@t
+11. No més copagaments. Eliminació progressiva dels copagaments sanitaris, començant pels pensionistes en situació de major vulnerabilitat.
+@q
+No més copagaments. Eliminació progressiva dels copagaments sanitaris, començant pels pensionistes en situació de major vulnerabilitat.
+@@@ psc-0013
+@t
+12. Més prestacions sanitàries dins el sistema públic. L’atenció bucodental, màxima atenció a les malalties rares, més mitjans per combatre el càncer infantil i adolescent i per a l’atenció a la salut mental.
+@q
+Més prestacions sanitàries dins el sistema públic. L’atenció bucodental, màxima atenció a les malalties rares
+@@@ psc-0014
+@t
+13. Regulació de l’eutanàsia. Compromís d’aprovar la Llei de drets i garanties de la dignitat de la persona davant el procés final de la seva vida.
+@q
+Regulació de l’eutanàsia. Compromís d’aprovar la Llei de drets i garanties de la dignitat de la persona davant el procés final de la seva vida.
+@@@ psc-0015
+@t
+14. Prioritat per als que mai haurien d’esperar. Reduirem en almenys un 75% les llistes d’espera en Atenció a la Dependència, procurant la igualtat en l’atenció a tots els territoris.
+@@@ psc-0016
+@t
+15. Cobrir les necessitats bàsiques. Els subministraments bàsics de la llar estaran garantits. Prohibirem el tall de subministraments bàsics quan l’impagament es degui a pobresa sobrevinguda o en persones en situació de vulnerabilitat.
+@@@ psc-0017
+@t
+16. La igualtat d’oportunitats comença de 0 a 3. Universalització de l’educació infantil per a nens i nenes menors de 3 anys a través d’una xarxa de recursos integrada, pública i gratuïta.
+@q
+Universalització de l’educació infantil per a nens i nenes menors de 3 anys a través d’una xarxa de recursos integrada, pública i gratuïta.
+@@@ psc-0018
+@t
+17. Pacte Educatiu que permeti una Nova Llei bàsica d’Educació al servei de la comunitat educativa per superar la LOMCE. Blindar l’educació pública amb més recursos: la inversió educativa a Espanya arribarà el 5% del PIB l’any 2025.
+@q
+Blindar l’educació pública amb més recursos: la inversió educativa a Espanya arribarà el 5% del PIB l’any 2025
+@@@ psc-0019
+@t
+18. Vèncer el fracàs escolar. Al final de la legislatura aconseguirem que almenys el 90% dels joves compti amb estudis postobligatoris.
+@@@ psc-0020
+@t
+19. Digitalitzar l’educació per liderar l’era digital. Millorarem la connectivitat digital dels centres educatius, farem transversals els continguts digitals en tota l’FP i modernitzar els espais educatius per adaptar-los a l’aprenentatge cooperatiu.
+@@@ psc-0021
+@t
+20. Que la universitat sigui un èxit personal i no un privilegi. Incrementarem la dotació del sistema de beques i ajudes a l’estudi per reduir l’efecte dels llindars de renda.
+@@@ psc-0022
+@t
+21. Una fiscalitat justa, la base solidària d’una societat justa. Els que més capacitat econòmica tenen han de contribuir en major mesura a la garantia dels drets socials. Combatrem el frau i l’elusió fiscal.
+@@@ psc-0023
+@t
+22. Creació de l’Autoritat de Protecció del Client Financer. Una autoritat administrativa de protecció que reforci les funcions de reclamació actuals en l’àmbit d’entitats de crèdit, d’inversió i assegurances.
+@@@ psc-0024
+@t
+23. Lluita contra la corrupció. El Govern aprovarà un pla sobre regeneració democràtica, incloent-hi una Llei integral de lluita contra la corrupció que contempli la protecció del denunciant.
+@@@ psc-0025
+@t
+24. Llibertat d’expressió i de reunió pacífica. Una nova llei que substitueixi la “Llei mordassa”, per garantir l’exercici del dret a la llibertat d’expressió.
+@q
+Una nova llei que substitueixi la “Llei mordassa”, per garantir l’exercici del dret a la llibertat d’expressió
+@@@ psc-0026
+@t
+25. Defensa de la diversitat mitjançant mesures en favor de la igualtat de tracte, la no discriminació i la valoració positiva de la diversitat.
+@@@ psc-0027
+@t
+26. Cap el “Green New Deal“ a la UE a partir d’un acord per mobilitzar la inversió pública i privada necessària per abordar la transició ecològica.
+@@@ psc-0028
+@t
+27. Respostes concretes davant l’emergència climàtica. Una aposta decidida per la generació d’electricitat renovable. El nostre objectiu és assolir el 2030 un percentatge d’electricitat produïda amb energies renovables del 74%, en paral·lel a un calendari de tancament de centrals de carbó i nuclears que promogui una transició justa i sense augment dels preus de l’electricitat.
+@q
+un calendari de tancament de centrals de carbó i nuclears que promogui una transició justa i sense augment dels preus de l’electricitat
+@@@ psc-0029
+@t
+28. Impuls del vehicle elèctric. Donarem suport al desenvolupament de l’acord del Govern amb el sector de l’automoció per facilitar a Espanya el ràpid avenç del vehicle elèctric.
+@@@ psc-0030
+@t
+29. Una agricultura més sostenible i saludable. El Govern promourà la reducció de l’ús de substàncies químiques en l’agricultura, així com un major control públic sobre el consum de l’aigua. Ajudarem els agricultors, ramaders i silvicultors realitzar la transició cap a formes de producció més sostenibles, mantenint la rendibilitat de les seves explotacions.
+@@@ psc-0031
+@t
+30. Garanties per al benestar dels animals. Llei de benestar animal que garanteixi una relació respectuosa cap a tots els éssers vius.
+@@@ psc-0032
+@t
+31. Un país modern a l’alçada dels més digitalitzats. Promourem la capacitació digital de la població, la transformació de les pimes i del sector públic.
+@@@ psc-0033
+@t
+32. Inversió real en ciència perquè cap científic marxi fora d’Espanya. Augmentarem la inversió pública en R + D + i i estimularem la privada. Al final de la legislatura, la inversió total arribarà al 2% del PIB.
+@@@ psc-0034
+@t
+33. Un país interconnectat amb més justícia. Atendrem les demandes de l’Espanya buidada fomentant una política d’infraestructures dissenyada en forma de xarxa i no radial. Augmentarem la inversió en rodalies ferroviàries i culminarem els corredors mediterrani i atlàntic.
+@@@ psc-0035
+@t
+34. Amb la Constitució i els estatuts d’autonomia. Amb Europa. Apostem per un Estat de les Autonomies fort i cohesionat. Millorarem la col·laboració institucional amb totes les comunitats autònomes i abordarem el conflicte de convivència a Catalunya impulsant el diàleg entre catalans i també entre el Govern d’Espanya i la Generalitat de Catalunya, sempre en el marc de la Constitució.
+@q
+abordarem el conflicte de convivència a Catalunya impulsant el diàleg entre catalans i també entre el Govern d’Espanya i la Generalitat de Catalunya, sempre en el marc de la Constitució
+@q
+Apostem per un Estat de les Autonomies fort i cohesionat
+@@@ psc-0036
+@t
+35. Compliment dels nostres compromisos. Constituirem consells sectorials de verificació en què participarà directament la societat civil per avaluar el compliment dels compromisos aquest programa.
+@@@ psc-0037
+@t
+**Manuel Cruz** Cap de llista al Senat
+
+**Meritxell Batet** Cap de llista al Congrés
+@@@ psc-0038
+@t
+**PER BARCELONA:** Manuel CRUZ, Elia TORTOLERO, Carles MARTÍ
+
+**PER GIRONA:** Ferran CAMAS, Pepa CELAYA, Xavier RANGEL
+
+**PER LLEIDA:** Víctor ORRIT, Montserrat PARRA, Pasión-Gador ROMERO
+
+**PER TARRAGONA:** Santiago CASTELLÀ, Joan Castor GONELL, M. Jesús SEQUERA
+@@@ ecp-0001
+@t
+Les properes eleccions generals de 10 de novembre de 2019 són d’una especial transcendència política. En Comú Podem estem compromeses en la defensa de Catalunya i dels drets socials i ambientals. Ens cal avançar en les llibertats col·lectives i individuals; avançar en un canvi de model productiu a través d’una economia social verda que lluiti contra el canvi climàtic. Avançar, en definitiva, cap a una veritable transformació de progrés de Catalunya i Espanya.
+
+Hem de ser conscients que només hi ha dos escenaris postelectorals possibles:
+
+La Gran coalició de l’IBEX-35: Un acord entre el PSOE i Cs o PP que recuperi el pacte entre Sánchez i Rivera de 2016, socioliberal en el camp econòmic i uniformitzador en el territorial o tanqui una restauració del règim en clau bipartidista: noeliberal i recentralitzador.
+
+Un govern progressista en clau plurinacional Una majoria progressista que ens permeti desbloquejar la situació política per l’esquerra i avençar en drets i llibertats, en qüestions socials i ambientals i en el diàleg amb Catalunya. Només amb aquesta majoria progressista serà possible derogar la reforma laboral, garantir unes pensions dignes, regular els lloguers o derogar la llei mordassa.
+
+Enfront el bloqueig, el bipartidisme i les velles receptes: solucions.
+@@@ ecp-0002
+@t
+Un govern progressista en clau plurinacional és l’únic escenari que aporta expectatives als reptes socials i nacionals i que pot posar en l’horitzó una sortida política al conflicte a Catalunya. Només aquest acord pot frenar el feixisme i els interessos dels poderosos. Som la garantia de consolidar els avenços de progrés social. Anem aquestes eleccions a guanyar, per avançar i per transformar. No anem a les eleccions a bloquejar amb la tàctica hipòcrita de quan pitjor millor.
+
+Per això ens cal un gran resultat d’En Comú Podem, que obligui el PSOE a atendre els reptes que ha ignorat o ha incomplert en aquests nou mesos de legislatura.
+
+En aquestes eleccions estan en joc els drets democràtics, la solució al conflicte territorial i institucional més greu de la democràcia, i una sortida de la crisi, a partir de posicions neoliberals o des d’un canvi de model productiu amb la creació de llocs de treball dignes i de qualitat a través d’un Nou Acord Social Verd i Feminista.
+@@@ ecp-0003
+@t
+És imprescindible que En Comú Podem sigui forta, per construir un nou futur per al nostre país. Un futur millor per a milions de treballadors i treballadores precàries i per als centenars de milers de joves que han migrat per manca d’expectatives de tenir un projecte vital autònom. És urgent ajudar les famílies que han estat desnonades, que no podem pagar el lloguer perquè un fons voltor els ha fet fora o les persones que han hagut de tancar la seva petita empresa o el seu comerç, o a les persones malaltes que amb prou feines arriben a pagar-se els seus medicaments i als jubilats i jubilades que han hagut de tornar a sostenir a les seves famílies, aquesta vegada amb la seva pensió. Hem de garantir l’accés i el control democràtic dels béns comuns: l’aigua i l’energia. No hi ha res més urgent que recuperar la inversió segrestada a la sanitat pública i a l’educació pública; als serveis socials i a les persones dependents; a la R+D+I, a les infraestructures, a la cultura i a l’esport. És vital posar fi al robatori sistemàtic de diners públics durant dècades de corrupció amb total impunitat i avançar cap una política transparent, participativa i amb control de la ciutadania.
+@@@ ecp-0004
+@t
+Les polítiques de reformes antisocials del PP, Cs i CiU a Espanya com la reforma laboral o les retallades en salut, cultura, educació i serveis socials del Govern de JxC i ERC, poden deixar un deute social a la generació més jove, que no podrà gaudir de les mateixes oportunitats, i una hipoteca que comporta l’increment de les desigualtats, la fractura social i les inseguretats individuals i col·lectives. Aquestes polítiques austericides contreuen encara més l’economia, incrementen l’atur i allunyen la reactivació econòmica.
+@@@ ecp-0005
+@t
+Aquestes eleccions són una oportunitat. Podem decidir que continuem amb les mateixes polítiques o canviar de política. I ara cal una mobilització massiva a favor del canvi. Ja sabem on ens porten les polítiques de retallades. Ara cal una transició ecològica cap a un model net i autosuficient que lluiti contra el canvi climàtic i que posi al centre de l’economia, les renovables i uns nous llocs de treball de qualitat i alt valor afegit. Aquestes eleccions són també una oportunitat per un vot contra el discurs de l’odi, el racisme, la xenofòbia i la lgtbifòbia. Un vot per guanyar el futur, per preservar una cultura i una educació que generi oportunitats per a tothom, el dret a una assistència sanitària de qualitat, a un habitatge i a un treball digne i estable. Ens hi juguem la pèrdua dels drets democràtics, socials i nacionals i ens juguem hipotecar el futur de les properes generacions.
+
+Estem convençudes que no només hi ha una altra política possible, sinó que aquesta és necessària per fer front a la crisi econòmica, democràtica, ecològica i nacional.
+@@@ ecp-0006
+@t
+En Comú Podem plantegem un futur que prioritzi una prosperitat ecològica i justícia social. Una alternativa que combat l’especulació, basada en la regulació i amb la creació d’una banca pública i el foment de la banca ètica que faciliti el crèdit a les empreses. Redistribuir, i no retallar. Cal deixar d’afavorir a les persones més riques, cal una fiscalitat justa que gravi el gran capital, l’especulació, la contaminació i que combati el frau fiscal; per garantir la sostenibilitat de la sanitat, l’educació i els serveis socials.
+
+Una nova economia basada en l’expansió dels serveis socials, la cultura, l’educació, la creació de parcs públics d’habitatges; i una economia verda baixa en CO2, basada en l’estalvi i l’eficiència en l’ús dels recursos, en les energies renovables i el tancament de les nuclears, la rehabilitació d’habitatges, el transport públic i el consum responsable. Una nova economia en la qual el treball d’autònoms i autònomes, petites empreses i el sector social i el cooperativisme tinguin un paper determinant.
+@@@ ecp-0007
+@t
+En Comú Podem som els únics que defensarem els interessos de la gent davant la nova recessió econòmica. Amb nosaltres no hi haurà una altra dècada perduda d’austeritat i retallades. De la mateixa manera, som el partit verd de referència a Catalunya i som els més fiables per donar resposta a l’actual emergència climàtica. Enfront l’emergència climàtica i la nova recessió econòmica: solucions.
+
+Per això, cal construir una democràcia des de baix. Amb la ciutadania, amb el municipalisme. Volem una reforma profunda del sistema polític i judicial. Cal garantir l’accés dels ciutadans i les ciutadanes a la informació pública, per controlar els lobbies i els grups d’interès, per obrir espais a la participació ciutadana en l’elaboració de lleis per al control ciutadà de la tasca política dels seus representants, per facilitar la celebració de referèndums i consultes obertes sobre els temes fonamentals i per desterrar la corrupció de la política. Impulsarem un canvi en la Llei electoral perquè sigui més justa i equitativa.
+@@@ ecp-0008
+@t
+Proposem abordar el conflicte territorial i institucional més greu de la democràcia espanyola obrint una via de diàleg. Creiem que és l’hora de trobar solucions. Solucions que parteixin del reconeixement mutu de totes les posicions. Des de Catalunya En Comú Podem pensem que l’única via per superar el bloqueig és la via política, amb la desjudvicialització del conflicte, un diàleg sense limitacions i la voluntat d’acord per sumar grans majories.
+
+Apostem per un diàleg que faci possible un acord entre les forces polítiques catalanes i que superi l’actual dinàmica de polarització. Les aspiracions polítiques que expressi el Parlament de Catalunya han de sustentar-se en majories àmplies, que vagin molt més enllà de les forces polítiques que donen suport al govern o al projecte independentista. Un diàleg, però, que ens porti a un nou escenari possible que, per a nosaltres, passa per la transformació d’Espanya en un Estat plurinacional que reconegui.
+
+Catalunya com a nació i el seu dret a decidir. Per avançar cap a la solució del conflicte cal la llibertat dels presos i les preses polítiques i una mesa de diàleg de forces polítiques catalanes i de l’Estat, impulsant alhora el diàleg bilateral entre el govern català i el govern de l’Estat per arribar acords que facilitin la solució del conflicte polític.
+@q
+cal la llibertat dels presos i les preses polítiques i una mesa de diàleg de forces polítiques catalanes i de l’Estat, impulsant alhora el diàleg bilateral entre el govern català i el govern de l’Estat
+@q
+Un diàleg, però, que ens porti a un nou escenari possible que, per a nosaltres, passa per la transformació d’Espanya en un Estat plurinacional
+@@@ ecp-0009
+@t
+Darrerament han aparegut esperançadores mobilitzacions. S’han produït importants moviments de resposta contra les retallades protagonitzades pels ciutadans i les ciutadanes en la sanitat i l’educació o en els serveis públics, i d’especial rellevància són les mobilitzacions feministes del 8 de març i el #FridaysForFuture, el moviment juvenil global que reclama una acció política contundent per aturar l’emergència climàtica.
+
+Plantegem, en aquest sentit, propostes innovadores: guanyar per avançar cap a un nou model de país plurinacional que doni resposta als problemes reals de la gent i que s’ajusti a les necessitats d’aquesta nova època. Proposem, en definitiva, un nou model de país que es desenvolupi i es gestioni des de la lògica del comú, és a dir, actuant en comú per a l’interès col·lectiu.
+@@@ ecp-0010
+@t
+En els darrers mesos s’ha instal·lat el marc de que l’economia mundial, en especial l’europea i la nord americana, s’encaminen cap a una recessió econòmica que sembla innegable. Una recessió relacionada amb tres grans causes macroeconòmiques:
+
+a) Guerra comercial entre Xina i EEUU amb la imposició mútua d’aranzels que alenteixen el comerç internacional. En un món interconnectat on les cadenes de producció són globals i on les economies estan interrelacionades un daltabaix comercial entre les dues grans potències econòmiques acaba afectant a tots els països que comercien amb elles. A més, aquesta guerra comercial que afecta a potències exportadores com Alemanya pot impactar de ple en una Eurozona fortament dependent del país germànic i de les relacions comercials amb Xina. El proteccionisme està fent mal a la indústria catalana.
+
+b) Incertesa davant del resultat del Brexit. El procés de sortida de la UE després de les diverses pròrrogues concedides per les institucions comunitàries acaba el 31 de gener de 2020, després de la convocatòria electoral al Regne Unit. Una correlació de forces parlamentària no favorable al principi d’acord amb la Unió Europea tindria un impacte en els mercats europeus, especialment els financers. Les relacions comercials també es ressentirien.
+@@@ ecp-0011
+@t
+c) El fracàs de la política monetària i de l’austeritat. El creixement econòmic que s’ha donat en alguns països després de la Gran Recessió de 2008 s’ha basat en una política monetària expansiva que ha permès als països i empreses endeutar-se a un preu més baix i ha calmat als mercats financers permetent més inversions i un creixement econòmic que s’ha traslladat a la pujada de l’ocupació, tot i que de molt baixa qualitat. Tanmateix, en el context de deteriorament comercial que es viu mostra les limitacions d’aquest mecanisme. L’obsessió per l’austeritat i la contenció del dèficit públic, el constrenyiment fiscal al que ens sotmet el Pacte d’Estabilitat i Creixement econòmic impulsat per les institucions europees i la seva concreció en la modificació de l’article 135 per part del PP i del PSOE i la Llei d’Estabilitat Pressupostària de 2012 del PP han reduït la capacitat fiscal de l’Estat per poder garantir un nivell de benestar digne a la majoria de la població i per realitzar les inversions necessàries per canviar el model productiu espanyol i adaptar-lo a les noves necessitats socials, econòmiques, laborals i ambientals que vivim. La manca de capacitat econòmica de l’Estat ens limita per donar una sortida més justa a la recessió que ve i no disposem de les eines i instruments per poder combatre-la.
+@@@ ecp-0012
+@t
+Per superar les crisis a les que ens han portat aquestes polítiques neoliberals, cal una altra política econòmica amb noves prioritats i nous eixos d’actuació per possibilitar la superació dels problemes socials i ambientals, a partir d’un canvi del model productiu que afavoreixi el creixement d’allò en què cal créixer, i el decreixement en allò que cal reduir o eliminar. Per evitar que les conseqüències de la crisi del 2010 es cronifiquin tal com està passant i poder afrontar en millors condicions aquesta nova recessió , és necessari i urgent superar el relat neoliberal. Després de 30 anys d’hegemonia d’aquesta ideologia, per fi sembla que s’obren escletxes i que la nova generació no està disposada a seguir contemplant les destrosses socials, mediambientals i polítiques que causa Hi ha alternativa al model neoliberal que ens tracten d’imposar basat en què augmenti el PIB sense generar ocupació ni benestar social, incrementant les desigualtats, invisibilitzant tots els treballs no remunerats, i provocant degradació ambiental. Cal acabar amb l’austeritat, proposant com a noves prioritats polítiques: la lluita contra la desigualtat, la plena ocupació en condicions dignes i estables, i la prestació sense retallades dels drets socials. Ha passat el temps de limitar-se a voler recuperar drets arrabassats durant la crisi. Ha arribat l’hora de tornar a mirar endavant, cercant una nova utopia que aprofiti l’enorme impuls tecnològic que la humanitat ha viscut en les dècades recents, per donar felicitat i esperança a tothom. En aquest nou model econòmic han de confluir les trajectòries d’innovació i democratització econòmica amb les reivindicacions dels treballadors i treballadores per unes millors condicions de vida i per la justícia intergeneracional, amb les mobilitzacions populars per la defensa del patrimoni i serveis públics, i amb la resposta davant la crisi ecològica i l’emergència climàtica, que ha de marcar qualsevol disseny de pla de futur. EN COMÚ PODEM promovem una economia que persegueixi el bé comú, la qual cosa entenem com reduir les desigualtats, combatre la pobresa i l’atur, propiciar una prosperitat compartida i recuperar l’equilibri ecològic, cap a una economia en pau amb el planeta, posant al centre les persones.
+@@@ ecp-0013
+@t
+Volem una economia que a la vegada que recuperi l’equilibri ecològic garanteixi l’eliminació de la pobresa i l’atur i la reducció de les desigualtats. En oposició a l’economia del creixement infinit proposem una economia ecològica, basada en la suficiència i en la justícia, que tingui en compte les limitacions físiques del planeta, la petjada ecològica i la distribució equitativa dels recursos naturals no renovables entre tota la població. Volem una economia en què el creixement econòmic i el consumisme deixin pas a les coses que realment importen a la gent, com la salut i el benestar psicològic, la seguretat en la feina i l’estabilitat econòmica, l’accés a un habitatge digne, a la formació en totes les etapes de la vida, a la cultura i al gaudi del temps lliure, a la participació en els afers comuns i a enfortir les relacions de col·laboració i cooperació per aconseguir una societat més cohesionada, solidària i resilient.
+@@@ ecp-0014
+@t
+- **Escala sostenible:** la dimensió de l’economia s’adapta a la capacitat dels ecosistemes de proveir de recursos i absorbir residus.
+@@@ ecp-0015
+@t
+- **Distribució justa:** les persones tenen les mateixes oportunitats d’obtenir riquesa i ingressos.
+@@@ ecp-0016
+@t
+- **Assignació eficient** dels recursos limitats.
+@@@ ecp-0017
+@t
+- **Alta qualitat de vida:** el creixement econòmic deixa pas a les coses que realment importen a la gent, com la salut, el benestar, l’ocupació segura, el temps lliure, la fortalesa comunitària i l’estabilitat econòmica.
+@@@ ecp-0018
+@t
+- **El foment de l’ús per davant de la possessió.** El foment de la venda de serveis en lloc de productes. La implantació de les 4 R (reutilitzar, reduir, reciclar i recuperar) i el foment de l’economia circular i de residu zero.
+@@@ ecp-0019
+@t
+- **Economia baixa en carboni**, transició energètica cap a les renovables, l’eficiència i l’estalvi. Augment dels llocs de treball dels sectors de l’estat del benestar i R+D.
+@@@ ecp-0020
+@t
+- **Enfortir les relacions de col·laboració i cooperació** per aconseguir una societat més cohesionada, solidària i resilient.
+@@@ ecp-0021
+@t
+- **Definir i calcular** sistemàticament nous indicadors complementaris al PIB per mesurar el benestar social, la qualitat de vida i la bona salut mediambiental amb criteris de sostenibilitat.
+@@@ ecp-0022
+@t
+Durant els darrers anys de crisi econòmica hem vist com el sector públic ha sufragat amb milers de milions els forats causats per la gran banca. La ciutadania estem pagant la ressaca d’una festa en la qual se n’han beneficiat pocs i poques i ara entre tots i totes en patim les conseqüències. Fruit d’això el deute públic s’ha disparat, però a sobre no hem vist com aquest fet ha anat acompanyat de polítiques que permetessin rescatar les persones i reactivar l’economia. Cal afrontar el deute de forma integral, i per això proposem:
+@@@ ecp-0023
+@t
+- **Impuls d’una auditoria ciutadana del deute**: una auditoria que haurà de comptar amb la participació ciutadana i transparència, per analitzar i valorar si una part del deute es pot considerar il·legítima (com ara, els recursos econòmics financers emprats en rescatar o ajudar el sistema financer i altres grups o projectes empresarials com les autopistes, les autovies, el dèficit tarifari de les companyies elèctriques...).
+@@@ ecp-0024
+@t
+- **Exigir la devolució del 64.349 milions d’Euros entregats a la banca durant el rescat** o d’un valor accionarial equivalent de les entitats actualment propietaries dels beneficiaris.
+@@@ ecp-0025
+@t
+- **Convocar una Conferència Europea del Deute** en què participarien totes les parts públiques implicades a nivell estatal, europeu i internacional, amb l’objectiu de trobar una solució negociada i adaptada a cada país que pugui incloure una reducció i/o reestructuració del deute, els terminis i els interessos del deute, i la introducció de “clàusules de creixement” per al reemborsament del deute.
+@q
+trobar una solució negociada i adaptada a cada país que pugui incloure una reducció i/o reestructuració del deute, els terminis i els interessos del deute
+@@@ ecp-0026
+@t
+- **Supressió de l’article 135 de la Constitució Espanyola**, reformat per PP i PSOE, que estableix com a prioritat màxima reduir el dèficit i no reduir l’atur o garantir els drets bàsics.
+@q
+Supressió de l’article 135 de la Constitució Espanyola, reformat per PP i PSOE, que estableix com a prioritat màxima reduir el dèficit
+@@@ ecp-0027
+@t
+- **Revisar els objectius de dèficit considerant la sostenibilitat** en termes de venciments per període i no en termes de quantitat total contra el PIB.
+@@@ ecp-0028
+@t
+- **Subordinar els imports màxims d’interessos del deute a pagar** per període a l’evolució del PIB establint un sostre i un terra. Establir un ordre en la prioritat de pagament a deutors i deutores en cas de problemes de liquiditat que discrimini en funció de la localització i la naturalesa de la persona deutora. Aquelles que tinguin la seu a paradisos fiscals o que estiguin immerses en plets legals contra països per motius fiscals obtindran la pitjor ràtio de prioritat.
+@@@ ecp-0029
+@t
+Des dels anys 80 s’ha estat intensificant el procés de financiarització de l’economia i s’ha fomentat la llibertat de moviments de capitals, i s’ha permès als bancs defugir el control legislatiu dels estats. La crisi financera del 2008 ha posat en evidència que es requereix una regulació adequada i ferma del sector financer. L’absència d’aquesta regulació i les relacions incestuoses que s’han produït entre el poder financer i el poder polític han derivat en un rescat bancari monumental. Totes aquestes ajudes, no obstant això, no han millorat l’accés al crèdit, i els bancs han prioritzat les inversions especulatives i han ofegat l‘economia. Enfront d’aquesta situació cal impulsar un nou model financer que tingui com a prioritat l’interès social enfront dels beneficis privats dels accionistes. Això passa per:
+@@@ ecp-0030
+@t
+- **Constituir una banca pública** per donar una orientació del crèdit d’acord amb les necessitats socials i que fomenti una economia sostenible, canalitzar l’estalvi de les classes populars cap a inversions ètiques tot donant una nova orientació social al crèdit, i facilitar la creació d’una banca pública per part de la Generalitat de Catalunya.
+@@@ ecp-0031
+@t
+- **Prioritzar, reforçar i promoure l’ús del sistema de finances ètiques i cooperatives.**
+@@@ ecp-0032
+@t
+- **Recuperar el paper de les caixes d’estalvi** limitant-ne l‘activitat a un àmbit de proximitat i assegurant-ne una gestió democràtica i ciutadana i controls també democràtics i ciutadans.
+@@@ ecp-0033
+@t
+- **Comprometre les entitats financeres a facilitar el crèdit necessari**, especialment els bancs que han estat rescatats.
+@@@ ecp-0034
+@t
+- **Sotmetre els bancs privats a una estricta regulació** per evitar que excedeixin un cert volum, limitant-ne les activitats especulatives i separant la banca comercial de la banca d’inversió.
+@@@ ecp-0035
+@t
+- **Reinstaurar les limitacions tradicionals de l’activitat bancària**, com són la separació entre banca comercial i banca d’inversió, la prohibició de donar crèdit a la borsa i l’obligació de consolidar en el balanç totes les societats satèl·lits (SIV).
+@@@ ecp-0036
+@t
+- **Prohibir a la borsa les pràctiques que de sempre se sap que són nocives** (venda a crèdit, compra a crèdit, etc.) i de les inventades recentment, com els productes derivats i els sintètics.
+@@@ ecp-0037
+@t
+- **Establir taxes que gravin** fortament les operacions sense període de maduració i especialment les relacionades amb el mercat intradia a la borsa.
+@@@ ecp-0038
+@t
+- **Impulsar l’existència de moltes llicències bancàries en mans de bancs petits** que competeixin entre ells i que en cas d’incompliment normatiu puguin ser tancats sense causar risc sistèmic.
+@@@ ecp-0039
+@t
+La concentració del sistema financer en unes poques entitats financeres, així com el deficient disseny del sistema monetari a la zona euro, permeten als bancs sotmetre els estats a un xantatge permanent. Durant molts anys s’ha fet creure que la gestió pública era inherentment ineficient, no obstant això, la crisi financera ha demostrat la falsedat d’aquesta premissa. Enfront d’aquesta situació cal impulsar un nou model financer que tingui com a prioritat l’interès social enfront dels beneficis privats dels accionistes. La creació d’una banca pública constitueix un instrument de poder en mans de l’Estat que li permet superar la pressió dels mercats financers privats sobre l’economia nacional i permet im pulsar polítiques de caràcter social i estratègic.
+
+La direcció d’un banc públic ha de gaudir d’uns estatuts que reflecteixin l’equilibri entre la gestió tècnica i eficaç i la vocació de servei públic que ha de tenir aquesta entitat.
+@@@ ecp-0040
+@t
+- **Impulsar el crèdit tenint com a prioritat l’interès social** i les inversions a llarg termini de caràcter estratègic i controlar els fluxos financers per reduir els capitals que s’amaguen als paradisos fiscals.
+@@@ ecp-0041
+@t
+- **Utilitzar el tipus d’interès de forma progressiva**, rebaixant els costos financers a les famílies amb dificultats i a les petites empreses i autònoms.
+@@@ ecp-0042
+@t
+- **Accedir a les línies de crèdit del BCE a tipus d’interès preferent**, sense necessitat d’ajudar-se dels mercats privats de deute.
+@@@ ecp-0043
+@t
+- **Mobilitzar els recursos financers suficients per recupera**r el control dels sectors estratègics de l’economia i incentivar el desenvolupament d’activitats productives sostenibles, apostant per una renovació del sistema energètic.
+@q
+Mobilitzar els recursos financers suficients per recuperar el control dels sectors estratègics de l’economia
+@@@ ecp-0044
+@t
+Les mal anomenades “polítiques d’austeritat” han suposat a la pràctica retallades dels serveis més essencials. No podem seguir fent passos enrere en la conquesta de serveis bàsics, al contrari: cal avançar cap a uns serveis públics més forts i universals. Proposem:
+@@@ ecp-0045
+@t
+- **Establir per llei que, independentment de les regles de despesa i equilibri financer, no es pugui reduir** per cap nivell d’administració l’import total anual de la despesa en salut, en cura i en serveis socials en les quals tingui competències, és a dir, fer impossibles per llei les “retallades” i tenir garantida la sostenibilitat de les polítiques socials i de salut.
+@@@ ecp-0046
+@t
+- **Aprovar una llei estatal bàsica de convergència** amb la mitjana de la UE-15 en els nivells de serveis socials, educació, salut i dependència. Si hi ha increment del PIB a nivell estatal, garantir una equiparació progressiva de la despesa en salut i serveis socials per càpita amb el nivell mitjà de la UE, com a màxim en dues legislatures. Es tracta de revertir la situació actual per la qual es condiciona l’estat del benestar als minvants recursos fiscals
+@@@ ecp-0047
+@t
+Es tracta d’una proposta rigorosa i ambiciosa que implica la creació de llocs de treball al conjunt de l’estat al llarg d’aquesta legislatura. Representa una millora de la igualtat d’oportunitats entre dones i homes, un reforçament de l’Estat del benestar i l’orientació del nostre país cap a un model econòmicament més sostenible, cap a l’economia verda. La proposta es basa en la imprescindible modernització del model productiu. Aquesta nova ocupació és menys vulnerable a les situacions de crisi: una estratègia per no recaure en els errors que han portat el nostre país a la pitjor crisi econòmica.
+@@@ ecp-0048
+@t
+- Sector de la cura de nens i nenes de 0 a 3 anys. Augmentar la taxa d’escolarització fins al nivell dels països europeus avançats. — Als països més avançats, fins a dues terceres parts dels nens i les nenes de menys de 3 anys assisteixen a llars d’infants 30 hores setmanals o més. De mitjana es crea un lloc de treball per a cada 9 infants atesos/ses.
+@@@ ecp-0049
+@t
+- Reforçar el sector escolar de 3 a 18 anys, reduir el fracàs escolar a la meitat, com a Europa. Potenciar el coneixement d‘idiomes estrangers. — Igualar la ràtio de persones ocupades en sector educatiu per habitant de la UE-15.
+@@@ ecp-0050
+@t
+- Àmbit de la formació no obligatòria. Millorar la qualificació i l’ocupabilitat de la força laboral mitjançant l’educació permanent i contínua, i reduir la precarització de l’ensenyament universitari. — Equiparar-se amb la UE-15 en la formació contínua no reglada del 25% de la força laboral.
+@@@ ecp-0051
+@t
+- Sector de la dependència i la cura de la gent gran. Professionalitzar el sector informal, atendre les necessitats existents i augmentar la taxa d’activitat de les dones que abandonen la feina per tenir cura de familiars grans. — Extrapolació al conjunt de l’estat de l’informe del Consell de Treball Econòmic i Social de Catalunya del 2008 sobre el sector de la dependència quantificant els llocs de feina que es crearan a Catalunya.
+@@@ ecp-0052
+@t
+- Avançar en la convergència en despesa sanitària amb l’Europa avançada en el sector sanitari i sociosanitari. — Igualar la ràtio de persones ocupades per habitant de la UE-15 en el sector sanitari i de serveis socials.
+@@@ ecp-0053
+@t
+- Serveis públics associats a la justícia, la inspecció (fiscal, laboral, ambiental) i el suport a polítiques laborals actives (assessoria en ocupabilitat). Convergir en qualitat i eficàcia de la prestació dels serveis públics amb els països avançats. — Aquestes mancances de personal en diferents serveis públics formen part del gran diferencial amb els països de la UE-15 quant a personal al servei de les administracions públiques. Pel que fa al personal orientador, a Espanya n’hi ha una persona per cada 190 aturades, a Holanda una cada 60, al Regne Unit una cada 34, a Alemanya una cada 31 i a França una cada 12. La IHE (Inspectores de Hacienda del Estado) reclama incrementar la plantilla d’inspectors/es i personal tècnic de suport en 5.600 efectius per a Espanya.
+@@@ ecp-0054
+@t
+- Recuperar ocupació en el sector primari, mitjançant una revalorització i una rendibilització social de les activitats, en estreta col·laboració amb les indústries agroalimentàries de qualitat, el sector d’energies renovables (biomassa, biocombustibles, etc.) i el sector dels serveis (turisme, educació, etc.). — Dades de l’informe sobre ocupació verda de l‘Observatori de la Sostenibilitat espanyol i l’informe Institut Sindical de Treball Ambient i Salut sobre ocupació en energies renovables, al sector de la biomassa i els biocarburants.
+@@@ ecp-0055
+@t
+- Polítiques de sostenibilitat: energies renovables i indústries i serveis complementaris, noves xarxes de distribució energètica intel·ligents, generalització dels gestors energètics per a habitatges, indústries i equipaments públics, increment del reciclatge fins als nivells europeus avançats. — Dades de l’informe sobre ocupació verda de l‘Observatori de la Sostenibilitat i espanyol l’informe ISTAS sobre ocupació en energies renovables.
+@@@ ecp-0056
+@t
+- Reconversió del sector de la construcció en rehabilitació energètica d’edificis. — Aplicar la ràtio de persones treballadores/habitatge al parc públic d’habitatge pendent de crear a Espanya. L‘agència catalana de l’habitatge gestiona actualment uns 14.000 habitatges de
+ - Potenciar la creació de noves empreses i, en especial, les d’economia social per generar, conjuntament amb els efectes de la reactivació derivada de la creació de llocs de treball dels objectius anteriors, llocs de treball addicionals, en especial en els sectors quinari, de serveis i indústries auxiliars empresarials i de serveis personals, impulsant també el canvi d’hàbits de consum cap a un model més sostenible.
+ - Lloguer públic i 600 altres actuacions (rehabilitacions, etc.) amb una plantilla de 350 treballadors i treballadores, o sigui, 36 habitatges per persona empleada. Amb aquesta ràtio 3000 nous gestors/es donarien per 108.000 habitatges. A la ciutat de Nova York, el patronat d’habitatge públic gestiona 178.000 apartaments de lloguer i 97.000 subvencions a l’habitatge, amb 11.600 empleats i empleades en plantilla (és el patronat d’habitatge més gran dels Estats Units), amb una ràtio de 24 empleats i empleades per habitatge gestionat.
+@@@ ecp-0057
+@t
+- Infraestructures públiques associades al nou model de sostenibilitat. Increment de l’ocupació lligada a la mobilitat sostenible (xarxes ferroviàries i de transport col·lectiu, xarxes d’electricitat per endollar els vehicles, logística intermodal, i adaptació de les infraestructures al canvi climàtic). Els plans d’infraestructures públiques anunciats, descomptades les darreres retallades, amb gran part de finançament privat, també han de facilitar la creació d’aquests llocs de treball addicionals. — Previsions de nova contractació del Ministeri de Foment aplicades a una major inversió d’infraestructures.
+@@@ ecp-0058
+@t
+- Ocupació qualificada en els sectors R+D, TIC i financer. Avançar cap al 3% de despesa en R+D. — Convergència amb la UE-15.
+@@@ ecp-0059
+@t
+- Potenciar la creació de noves empreses i, en especial, les d’economia social per generar, conjuntament amb els efectes de la reactivació derivada de la creació de llocs de treball dels objectius anteriors, llocs de treball addicionals, en especial en els sectors quinari, de serveis i indústries auxiliars empresarials i de serveis personals, impulsant també el canvi d’hàbits de consum cap a un model més sostenible.
+@@@ ecp-0060
+@t
+Impulsar el repartiment de la feina i tendir a la reducció generalitzada de la jornada laboral sense reducció de sous que permetria crear nous llocs en sectors tradicionals (bàsicament en serveis: comerç, turisme, logística, etc.) addicionals als previstos en els objectius an teriors —la resta es crearien entre els nous llocs generats en els objectius específics de l’Estratègia per la creació d’ocupació i el canvi de model productiu, entre els sectors públic i privat.
+
+També, de forma específica, fem una aposta ferma per un model global de turisme sostenible, tant en el vessant mediambiental com social, cultural i patrimonial, responsable amb el medi, amb el veïnat, l’entorn, els costums i les tradicions arrelades al territori. Apostem per un turisme inclusiu, just, fiscalment redistributiu, que aporti beneficis a la comunitat i al bé comú. Un model turístic que vetlli per unes condicions laborals justes per les persones treballadores del sector. Les competències de l’Estat espanyol en aquest camp són limitades, però en tot cas l’àrea de promoció ha de ser coherent amb aquests principis.
+
+Finançament:
+@@@ ecp-0061
+@t
+- **Inversió pública**.
+@@@ ecp-0062
+@t
+- **Una part de les inversions en modernització energètica** ha de ser autofinançada amb el propi rendiment, en forma d’estalvi elèctric.
+@@@ ecp-0063
+@t
+- **Buscar la complicitat i inversió privada** del sector afí a aquest nou model productiu i de l’economia social.
+@@@ ecp-0064
+@t
+- Cal **tenir en compte el retorn fiscal dels llocs de feina creats**, molta de l’ocupació creada passarà de ser receptora d’un subsidi d’atur a ser aportadora fiscal mitjançant el pagament de l’IRPF.
+@@@ ecp-0065
+@t
+Cal recuperar la vocació industrial, que els darrers anys ha estat ignorada i substituïda per projectes de l’economia especulativa, que han generat llocs de treball sense valor afegit i amb salaris baixos.
+@@@ ecp-0066
+@t
+- Realitzar les inversions en infraestructures pendents necessàries per afavorir el desenvolupament industrial i l’exportació: el corredor mediterrani, el tercer fil a Tarragona, el transport de mercaderies per ferrocarril, l’adequació dels polígons industrials.
+@@@ ecp-0067
+@t
+- Impulsar sectors industrials emergents (biomèdica, renovables, tecnologies de la informació i la comunicació, videojocs...), apostant per la innovació i la recerca i per la transferència de coneixements entre la universitat i la indústria d’acord amb l’Estratègia Europea 2020, per les energies renovables, per l’electrificació del transport, etc.
+@@@ ecp-0068
+@t
+- Impulsar la creació de cooperatives i d’empreses d’economia social i solidària com a eina per als processos de reconversió empresarial, vetllant per la participació de les persones treballadores en els processos, i de reindustrialització.
+@@@ ecp-0069
+@t
+- Aprofitar les possibilitats dels nous fons estructurals i socials de la Unió Europea per consolidar i potenciar projectes industrials que afavoreixin la implantació d’una economia verda.
+@@@ ecp-0070
+@t
+- Promoure la creació de clústers que vinculin indústries tradicionals amb indústries emergents relacionades, per tal de fomentar la innovació i la transformació industrial al conjunt de l’economia, aprofitant l’aplicació de tecnologies de propòsit general vinculades a les indústries emergents.
+@@@ ecp-0071
+@t
+- Fomentar projectes de recerca conjunta entre universitats, PIMES i organitzacions amb capacitat per adaptar la recerca universitària a les necessitats empresarials (la xarxa de centres Eurecat, empreses de serveis intensius en coneixement). Aquests projectes haurien de fomentar la innovació en industrial emergents, però també en indústries tradicionals, per tal de fomentar la seva transformació i adaptació als canvis econòmics.
+@@@ ecp-0072
+@t
+- Incrementar els recursos destinats a la xarxa de centres Eurecat, amb la finalitat de fomentar la seva capacitat de recerca, i la seva capacitat d’aportar serveis a les empreses, en particular a les PIMES de indústries emergents i tradicionals. L’objectiu és incrementar la capacitat dels centres Eurecat per ajudar a la innovació en Pimes d’indústries emergents i tradicionals.“
+@@@ ecp-0073
+@t
+Segons l‘Institut Nacional d’Estadística el 95% de totes les empreses de l’Estat Espanyol són autònomes, microempreses i petites em preses. El gruix de l’ocupació el generen aquestes unitats productives, que a diferència de les grans empreses no reben pràcticament cap recolzament institucional. Els principals problemes que afecten aquest sector productiu són la caiguda de la facturació com a conseqüència de les retallades salarials, la morositat derivada d’un sistema de pagament obsolet i desequilibrat, la falta d’accés a finançament en condicions òptimes motivat per la negligència del sistema financer privat que prioritza les inversions especulatives enfront de la funció social de donar crèdit al teixit productiu i per la competència deslleial de les economies d’escala que deslocalitzen la producció a entorns geogràfics on no es respecten els drets laborals. Si volem impulsar la contractació indefinida i de qualitat és necessari recolzar institucionalment el teixit productiu que constitueixen la petita empresa i els autònoms i autònomes. Per a això, proposem:
+@@@ ecp-0074
+@t
+- Millorar l’accés al finançament a través de la futura banca pública i l’Institut de Crèdit Oficial desvinculant el patrimoni familiar en els avals.
+@@@ ecp-0075
+@t
+- Establir quotes de la Seguretat Social percentuals i progressives en funció del rendiment net. Estudiar l’equiparació de les prestacions del Règim Especial de Treballadors Autònoms amb el Règim General de la Seguretat Social. Possibilitar el pagament trimestral, en lloc de mensual, de les cotitzacions, i només des de l’inici de l’activitat, i simplificar els tràmits. Analitzar la possibilitat de desenvolupar un règim de cotitzacions a temps parcial.
+@q
+Establir quotes de la Seguretat Social percentuals i progressives en funció del rendiment net.
+@@@ ecp-0076
+@t
+- Promoure un pla de microcrèdits a autònoms i pimes, a partir de plans de negoci i estudis de viabilitat que demostrin una orientació estratègica i operativa per aconseguir reflotar tècnicament i comercial cada empresa dins dels mercats elegits.
+@@@ ecp-0077
+@t
+- Donar suport amb assegurances públiques e les petites empresas i autònoms i autònomes enfront dels impagaments, i legislar per evitar els abusos en els pagaments a termini.
+@@@ ecp-0078
+@t
+- Llei de Segona Oportunitat, també per a pimes i autònoms. Impulsar aquesta reestructuració mitjançant un veritable règim de segona oportunitat i un procés simplificat de reestructuració i cancel·lació de deutes, tant per a persones físiques com per a persones jurídiques, que realment les alliberi de deutes passats, un cop la situació de fallida és efectiva. Els processos de resolució hauran d’incloure tots els deutes generats en l’activitat anterior, inclosos els deutes amb la Seguretat Social i amb Hisenda.
+@@@ ecp-0079
+@t
+- Introduir el criteri de l’IVA de caixa com a universal i obligatori. Tal i com està plantejat actualment, l’IVA de caixa no és útil per a les pimes, perquè les grans empreses rebutgen les pimes que la utilitzen per poder deduir l’IVA abans de pagar les factures. L’única forma de fer que resulti efectiu és fer-lo obligatori per a totes les empreses.
+@@@ ecp-0080
+@t
+- Modificar la llei concursal per garantir que els crèdits pendents de cobrament per part dels autònoms i autònomes dependents tinguin la mateixa prioritat i consideració que els deutes salarials.
+@@@ ecp-0081
+@t
+- Vetllar per un bon funcionament i fer un seguiment de la prestació per cessament d’activitat, que generarà possibles beneficiaris a partir del novembre d’aquest any (Mútues d’Accidents de Treball i Seguretat Social).
+@@@ ecp-0082
+@t
+- Impulsar una modificació de l’Estatut del Treball Autònom que garanteixi i ampliï els drets dels autònoms i autònomes dependents i del col·lectiu que es pot incloure sota aquesta denominació.
+@@@ ecp-0083
+@t
+- Impulsar la reivindicació que els autònoms i autònomes en situació de cessament de l’activitat professional tinguin dret, en les mateixes condicions que les persones provinents del món assalariat, a l’accés a les prestacions no contributives i als subsidis existents en cada moment.
+@@@ ecp-0084
+@t
+- Modificar la normativa per tal d’ampliar l’actual termini a un mínim de 5 anys, a fi que les persones assalariades, amb dret a prestació per desocupació i que sense esgotar-la s’hagin establert com a autònomes i cessin posteriorment en l’activitat com a tals, puguin cobrar les prestacions suspeses i no exhaurides en el seu dia.
+@@@ ecp-0085
+@t
+- Modificar l’actual normativa de les mútues per tal que els autònoms i autònomes també puguin accedir, com les empreses, als òrgans de govern i control.
+@@@ ecp-0086
+@t
+- Establir un pla específic per a la detecció de falsos autònoms i autònomes i el reconeixement de la condició de treballadors assalariats amb els drets inherents.
+@@@ ecp-0087
+@t
+Els darrers anys hem notat els efectes de la manca de regulació, control i participació ciutadana sobre sectors estratègics de la societat, que tenen un paper essencial en la garantia dels drets fonamentals i també en el funcionament del conjunt de l’economia d’un estat. Això és producte de l’onada privatitzadora i desreguladora que ha deixat qüestions clau com l’electricitat, el gas o l’aigua en mans de grans empreses privades que només busquen obtenir el màxim benefici. Cal que la ciutadania torni a poder actuar sobre aquests sectors clau per posar-los al servei de la gent, en un doble sentit:
+@@@ ecp-0088
+@t
+- Reapropiació pública de sectors estratègics com l’aigua, el gas o l’electricitat. Això implica en alguns casos, com ara en l’energia, la creació d’un operador públic potent, que recuperi la propietat pública de la xarxa elèctrica i actuï atenent a necessitats i interessos socials. En altres casos implicarà que la propietat i la gestió no puguin caure en mans d’interessos lucratius, com en el cas del suport a la remunicipalització de l’aigua. Aquests processos s’han de dur a terme mitjançant el diàleg social i garantint la continuïtat de les plantilles i el reconeixement dels drets laborals adquirits.
+@q
+Reapropiació pública de sectors estratègics com l’aigua, el gas o l’electricitat. Això implica en alguns casos, com ara en l’energia, la creació d’un operador públic potent
+@q
+la propietat i la gestió no puguin caure en mans d’interessos lucratius, com en el cas del suport a la remunicipalització de l’aigua
+@@@ ecp-0089
+@t
+- Participació del teixit social i d’economia social: per una gestió convenient d’aquests serveis volem que no només hi participin les institucions públiques sinó també el teixit social i ciutadà, els agents socials, així com les empreses de l’economia social i col·laborativa, que incorporin les necessitats de la majoria de la ciutadania en les decisions sobre la seva gestió.
+@@@ ecp-0090
+@t
+- Millorar-lo per fer-lo més just, sostenible i competitiu, frenant la implantació desmesurada de grans cadenes, centres comercials allunyats de la trama urbana consolidada, creant serveis que donin valor afegit al comerç local i de proximitat, tot garantint l’accés al finançament, a l’associacionisme comercial i a la formació continuada, i facilitant el relleu generacional.
+@@@ ecp-0091
+@t
+- Garantir la capacitat de decisió del Govern Català sobre les condicions d’accés i d’exercici de l’activitat econòmica, derogant els aspectes de la Llei 20/2013 de garantia de la unitat de mercat que ho impedeixen i que imposen la “llicència comercial única”.
+@q
+Garantir la capacitat de decisió del Govern Català sobre les condicions d’accés i d’exercici de l’activitat econòmica, derogant els aspectes de la Llei 20/2013 de garantia de la unitat de mercat que ho impedeixen
+@@@ ecp-0092
+@t
+- Mantenir les limitacions a la instal·lació d’equipaments comercials fora de la trama urbana consolidada (TUC) i controlar les operacions urbanístiques de gran magnitud que porten aparellades actuacions comercials seguint aquest model.
+@@@ ecp-0093
+@t
+- Modificar la legislació laboral pertinent per tal de millorar les condicions laborals de les persones treballadores del sector especialment les autònomes i les que treballen a la gran distribució.
+@@@ ecp-0094
+@t
+- Territorialitzar tots els recursos que l’Estat destina a polítiques de comerç per tal que les gestioni directament la Generalitat de Catalunya a partir de la realitat i les necessitats del sector.
+@@@ ecp-0095
+@t
+- Afavorir el model comercial propi integrat a la ciutat, de proximitat i de qualitat, que respecti els drets de les persones consumidores i treballadores, derogant els aspectes del RD 20/2012 que ho impedeixen, com la llibertat d’horaris, els períodes de rebaixes, etc.
+@q
+que respecti els drets de les persones consumidores i treballadores, derogant els aspectes del RD 20/2012 que ho impedeixen, com la llibertat d’horaris, els períodes de rebaixes, etc.
+@@@ ecp-0096
+@t
+Reformar el sistema i l’administració fiscals per tal d’assolir la suficiència financera de les administracions públiques i l’equilibri pres supostari i arribar a una fiscalitat més justa, igualitària i progressiva, augmentant del pes dels impostos directes, lluitant de forma efectiva contra el frau i l’evasió fiscals, i modernitzant el sistema tributari en el seu conjunt dins el marc europeu i estatal deguda ment harmonitzats. Avui, la causa principal del dèficit públic és el nivell elevat de frau fiscal que realitzen, principalment, les grans fortunes i els grans grups empresarials, i una economia submergida equivalent al 23% del PIB.
+
+Per això ens comprometem a:
+@@@ ecp-0097
+@t
+- Crear censos obligatoris de béns i drets radicats a l’Estat i a fora.
+@@@ ecp-0098
+@t
+- Lluitar decididament contra els paradisos fiscals. Prioritzar decididament les entitats financeres i empreses que no operin en paradisos fiscals. No reconèixer personalitat jurídica a les societats constituïdes en paradisos fiscals per intervenir en el tràfic mercantil espanyol.
+@@@ ecp-0099
+@t
+- Reduir al màxim els pagaments en efectiu, avançar cap a un model de transaccions electròniques 100%.
+@@@ ecp-0100
+@t
+- Fer les reformes legals necessàries per poder investigar el frau fiscal internacional, sigui quin sigui l’origen de la informació que el denúncia, i evitar que grans defraudadors quedin sense pena per qüestions formals.
+@@@ ecp-0101
+@t
+- Introduir mecanismes per impedir l’enginyeria fiscal.
+@@@ ecp-0102
+@t
+- Fer la inspecció fiscal immediata dels patrimonis i les rendes que van declarar els amnistiats fiscals del PP.
+@@@ ecp-0103
+@t
+- Crear una oficina antifrau (OAF) a nivell estatal adscrita i depenent de la Direcció General de l’AEAT. Seria un organisme multidisciplinari amb competències d’investigació del frau fiscal organitzat i del contraban i el blanqueig de capitals associat, encarregat de l’auxili judicial, i amb funcionaris/es propis i el Ministeri Fiscal.
+@@@ ecp-0104
+@t
+- Incrementar fortament els efectius humans i els recursos tècnics i legals de l’Agència Estatal d’Administració Tributària i dels òrgans autonòmics equivalents per tal de perseguir el frau fiscal i l’economia submergida. Les agències i les inspeccions tributàries autonòmiques hauran de treballar coordinadament amb l’Agència Estatal d’Administració Tributària i d’altres organismes de fora d’Espanya per cooperar en la lluita contra el frau fiscal i lluitar contra l’evasió fiscal. Reduint un 30% el frau fiscal obtindríem al voltant de 27.000 milions d’euros si considerem el frau fiscal de 90.000 milions d’euros estimat a Espanya pel 2013.
+@@@ ecp-0105
+@t
+- Aprovar un nou estatut orgànic per a l’AEAT de manera que esdevingui una administració tributària al servei de l’estat però independent políticament, i al servei de tots els nivells d’administracions públiques.
+@@@ ecp-0106
+@t
+Disposar d’un Estat del benestar al nivell dels estàndards europeus requereix una fiscalitat que tingui capacitat de subministrar els recursos necessaris i que compleixi amb el principi de progressivitat (qui més té i guanya més contribueix), que recuperi la capacitat recaptatòria perduda i l’augmenti, i que incorpori també a la reforma fiscal la perspectiva de gènere. Cal augmentar els ingressos per tal de finançar i consolidar l’Estat del Benestar que és fruit de les lluites de tots i totes.
+@q
+requereix una fiscalitat que tingui capacitat de subministrar els recursos necessaris i que compleixi amb el principi de progressivitat (qui més té i guanya més contribueix), que recuperi la capacitat recaptatòria perduda i l’augmenti
+@@@ ecp-0107
+@t
+- Eliminar els beneficis fiscals de tot el sistema tributari espanyol que no corresponguin a finalitats de caràcter exclusivament d’interès i contingut socials o ecològics. Especialment, cal eliminar el règim de les Empreses de Tinença de Valors Estrangers (ETVE), que suposa un vehicle societari offshore per l’elusió fiscal internacional; i el règim d’exempcions a l’IRPF, que permet a les persones que es desplacen a treballar a Espanya i tenen rendes fins a 600.000€ anuals pagar un tipus marginal màxim del 24% i no tributar a Espanya per les rendes generades en altres països.
+@@@ ecp-0108
+@t
+- Per eliminar la discriminació que pateixen les rendes del treball en relació amb les del capital en l’IRPF proposem convergir entre els tipus impositius d’ambdós tipus de rendiments.
+@q
+Per eliminar la discriminació que pateixen les rendes del treball en relació amb les del capital en l’IRPF proposem convergir entre els tipus impositius d’ambdós tipus de rendiments
+@@@ ecp-0109
+@t
+- Garantir un tracte igualitari en l’impost de Societats per a les societats productives i les d’inversió, i que aquestes tributin al mateix tipus que les productives. En aquest sentit, estaríem parlant d’eliminar els privilegis fiscals de les de les Societats d’Inversió de Capital Variable (SICAV, tipus de gravamen 1%) i de les Societats Anònimes Cotitzades d’Inversió en el Mercat Immobiliari (SOCIMI, tipus del 0%) o d’altres figures societàries que es graven al 18%.
+@q
+eliminar els privilegis fiscals de les de les Societats d’Inversió de Capital Variable (SICAV, tipus de gravamen 1%) i de les Societats Anònimes Cotitzades d’Inversió en el Mercat Immobiliari (SOCIMI, tipus del 0%)
+@@@ ecp-0110
+@t
+- Gravar en major mesura els nivells més alts de renda en l’IRPF. En aquest sentit, proposem un nou tram en l’IRPF amb un tipus marginal del 50% per a rendes superiors a 100.000 € anuals, en convergència amb els països nòrdics.
+@q
+proposem un nou tram en l’IRPF amb un tipus marginal del 50% per a rendes superiors a 100.000 € anuals
+@@@ ecp-0111
+@t
+- Crear un impost que superi l’antic impost de Patrimoni, amb el nou Impost sobre la Riquesa (IR) cedit al 100% a les comunitats autònomes.
+@q
+Crear un impost que superi l’antic impost de Patrimoni, amb el nou Impost sobre la Riquesa (IR) cedit al 100% a les comunitats autònomes
+@@@ ecp-0112
+@t
+- Crear un impost que gravi les entitats financeres i les entitats vinculades per la possessió sense ocupar o per les plusvàlues obtingudes amb la venda d’habitatges situats a l’estat espanyol i adquirits en ambdós casos mitjançant processos hipotecaris, desnonaments o dacions en pagament de deutes. L’impost tindria dos fets imposables: Per la propietat dels habitatges descrits anteriorment que als sis mesos de l’adquisició no s’hagin venut o no estiguin llogats a preus socials (fins a 500 euros/mes) es gravarà la propietat de l’habitatge amb un impost creixent en funció del temps que quedi buit.
+@q
+es gravarà la propietat de l’habitatge amb un impost creixent en funció del temps que quedi buit
+@@@ ecp-0113
+@t
+- Per l’increment de valor obtingut pel propietari o propietària amb la venda dels habitatges descrits abans, que serà calculat com a diferència entre el valor registral d’adquisició per part de l’entitat financera o de l’entitat vinculada i el valor real de mercat en la venda a un tercer o tercera, es gravarà aquest benefici al tipus únic del 99% de la plusvàlua obtinguda.
+@@@ ecp-0114
+@t
+- Incorporar una modificació a l’actual impost estatal sobre els dipòsits de la banca consistent en: Cedir-lo a les comunitats autònomes d’acord amb el criteri del lloc de residència del titular dels dipòsits.
+@@@ ecp-0115
+@t
+- Establir dos trams impositius d’acord amb els diners que en forma de dipòsits de tercers gestionen les entitats: fins a 600 milions, del 0,4%, i més de 600 milions, del 0,5%.
+@@@ ecp-0116
+@t
+- En la mesura en què rebutgem l’increment de l’IVA imposat pel PP i proposem la derogació del RD 20/2012, perquè considerem que és un increment fiscal injust i indiscriminat que està afectant majoritàriament les classes populars, restituir el tipus d’IVA reduït i superreduït per tots els béns que han canviat de classificació, com els serveis culturals, el material escolar, les ulleres... Treballar per impulsar les reformes legals necessàries a l’Estat i a la UE per establir un impost sobre els béns de luxe amb un tipus més elevat que el tipus normal.
+@@@ ecp-0117
+@t
+- Per avançar en l’equitat i fer un IBI progressiu, establir-ne una escala de gravamen creixent en funció del valor de l’immoble, així com la potestat d’establir bonificacions en funció de les circumstàncies econòmiques, personals i/o familiars.
+@@@ ecp-0118
+@t
+- Imposar de forma immediata una Taxa Tobin sobre les Transaccions Financeres que a més de garantir ingressos també és una taxa per lluitar contra l’especulació financera. Auditar els acords bilaterals de doble imposició.
+@@@ ecp-0119
+@t
+- Evitar el dúmping fiscal en els impostos en què les comunitats autònomes tinguin capacitat normativa.
+@@@ ecp-0120
+@t
+- Establir un impost específic sobre les vendes realitzades per Internet o mitjançant altres mecanismes de facturació des de seus internacionals, que es pagui en proporció d’aquestes vendes al propi país.
+@@@ ecp-0121
+@t
+Cal introduir mesures noves de fiscalitat ambiental que promoguin els canvis en el comportament de les persones i les empreses cap a un consum més responsable i que faciliti la transició cap a una societat sostenible i cap a una reducció de la petjada ecològica. La proposta va en un doble vessant, amb modificacions d’alguns impostos ja existents i la inclusió de noves figures impositives. Per això ens comprometem a:
+@@@ ecp-0122
+@t
+- Aprovar un pla d’incentius fiscals específics per fomentar l’adquisició de vehicles elèctrics i als vehicles adscrits a un règim de carsharing reconegut per l’autoritat municipal competent i la introducció de l’eurovinyeta amb criteris de fiscalitat ambiental.
+@q
+la introducció de l’eurovinyeta amb criteris de fiscalitat ambiental
+@@@ ecp-0123
+@t
+- Modificar els actuals impostos: IRPF: introduir una deducció per adquisició d’abonaments de transport públic. Ampliar els supòsits de desgravació fiscal de l’IRPF per a actuacions i inversions en finques en custòdia i espais naturals protegits.
+@@@ ecp-0124
+@t
+- IVA: aplicar el tipus normal en comptes del reduït als serveis com la fumigació de plantacions o el transport aeri, i aplicar, en canvi, el reduït a les rehabilitacions i els habitatges protegits.
+@@@ ecp-0125
+@t
+- Impost sobre determinats mitjans de transport (matriculació): eliminar l’exempció de la qual gaudien fins ara totes les embarcacions d’esbarjo i les aeronaus, i vehicles i motocicletes, i reforçar el vincle entre el tipus impositiu i les emissions de CO2 augmentant el nombre de categories.
+@@@ ecp-0126
+@t
+- Modificar els impostos locals per tal de bonificar les inversions en instal·lacions d’estalvi, d’eficiència i que introdueixin les renovables.
+@@@ ecp-0127
+@t
+- Tendir progressivament a anivellar l’impost sobre el petroli i el gasoil amb la mitjana europea, en funció de les emissions contaminants, i crear un impost sobre l’energia nuclear i l’emmagatzematge de residus radioactius, la recaptació del qual es destinaria en part a un fons, gestionat per les comunitats autònomes, per al desenvolupament alternatiu de les zones on se situen les centrals, per millorar-ne el teixit econòmic.
+@q
+crear un impost sobre l’energia nuclear i l’emmagatzematge de residus radioactius
+@@@ ecp-0128
+@t
+- Aprovar un impost per l’abocament i la incineració de residus, els ingressos del qual es cedirien a les comunitats autònomes si no el tenen ja establert.
+@@@ ecp-0129
+@t
+- Crear un impost sobre substàncies d’elevat nivell de preocupació, com les classificades per la normativa com a carcinògenes, mutàgenes o tòxiques per a la reproducció.
+@@@ ecp-0130
+@t
+- Crear un gravamen sobre les activitats que es beneficien directament o indirecta del patrimoni natural per finançar la creació d’un fons públic de conservació. Aquesta proposta ja es du a terme a països com Àustria.
+@@@ ecp-0131
+@t
+L’economia social, solidària i col·laborativa constitueix una realitat empresarial transformadora basada en l’autogestió i la cogestió, en la presa democràtica de decisions, en la propietat en mans dels treballadors i treballadores i cooperativistes que adquireixen la capacitat de decisió sobre l’empresa i la manera d’organitzar-se. Promou per tant la primacia de la persona i de l’objecte social per sobre del capital, l’adhesió voluntària i oberta, el control democràtic pels seus integrants, la conjunció dels interessos de les persones usuàries i de l’interès general, la defensa i aplicació dels principis de solidaritat i responsabilitat, autonomia de gestió i independència respecte dels poders públics i el destí dels excedents a la consecució dels objectius a favor del desenvolupament sostenible, de l’interès dels seus integrants i de l’interès general.
+@@@ ecp-0132
+@t
+L’economia social i solidària té un pes important a l’economia del país. Representa com a mínim el 12% del PIB en facturació i 2.210.000 llocs d’ocupació. Però aspirem a fer que aquesta realitat representi com a mínim el 30% del PIB a parts iguals amb l’economia pública i amb una economia convencional molt més responsable. Proposem fer-ho mitjançant les següents mesures:
+@@@ ecp-0133
+@t
+- Impulsar polítiques específiques de finançament per al sector per mitjà de l’aplicació de deduccions en l’impost de la Renda de les Persones Físiques per a la inversió tant en capital social com en préstec en qualsevol de les seves modalitats a cooperatives, societats laborals, empreses d’inserció i centres especials de treball, equiparables a les deduccions per inversió en empreses noves o de recent creació.
+@@@ ecp-0134
+@t
+- Potenciar la posada en marxa de fons d’inversió socials per mitjà d’una normativa pròpia i d’estímuls fiscals.
+@@@ ecp-0135
+@t
+- Dissenyar polítiques que facilitin que empreses en crisi puguin ser recuperades per persones treballadores per mitjà de cooperatives de treball associat.
+@@@ ecp-0136
+@t
+- Establir programes d’ajudes a entitats representatives de l’economia social per a la creació de plataformes empresarials que possibilitin la intercooperació, creant sinergies que millorin la capacitat competitiva de les empreses d’economia social.
+@@@ ecp-0137
+@t
+De la mateixa manera que cal un canvi polític, cal un canvi econòmic. La política econòmica no només “no funciona” sinó que reforça un model productiu que té —ja d’abans de la crisi— greus problemes estructurals que el fan insostenible (especialització en sectors d’escàs valor afegit, productivitat feble, dependència energètica, debilitat externa) i caduc, ja que no aprofita els avantatges comparatius de la societat catalana vers la creativitat social i la innovació econòmica. Tot i la retòrica de les reformes econòmiques, el Govern no ha abordat aquests problemes.
+@@@ ecp-0138
+@t
+Mentrestant creix la producció col·laborativa procomú basada en el coneixement obert. Les possibilitats de comunicació que han obert les noves tecnologies han tingut com a resultat un augment de dinàmiques d’agrupació i col·laboració al voltant d’objectius o interessos comuns, la qual cosa s’ha traduït en un nou model productiu i de distribució entorn de la construcció col·laborativa de recursos. El model de producció procomú entre iguals es refereix a la producció i compartició de recursos comuns a partir de la col·laboració (en ocasions a gran escala) d’individus a través de plataformes en línia. Hi ha diverses tendències: la producció col·laborativa de recursos de coneixement obert, l’economia col·laborativa basada en un model de consum que afavoreix la compartició de recursos, el finançament col·lectiu o les monedes socials. Aquest nou model productiu ha tingut un gran impacte en indústries com ara la de producció de programari en el qual s’ha convertit en un referent clau, i s’està qüestionant la producció d’altres continguts audiovisuals i de coneixement (per exemple en el sector educatiu i acadèmic, encara que aquest últim sector està mostrant més reticències al canvi). Ara bé, cal desemmascarar i rebutjar la falsa economia col·laborativa d’aquelles corporacions sustentades per grans firmes de capital risc que operen a escala global desafiant les lleis fiscals i laborals i precaritzant les condicions laborals de treballadors i treballadores. En aquest sentit, creiem que és un excel·lent fonament la Declaració impulsada per l’Ajuntament de Barcelona sobre els Principis i Compromisos de les Ciutats Col·laboratives, que busca protegir els drets dels veïns i veïnes i els treballadors i treballadores.
+@@@ ecp-0139
+@t
+Les noves modalitats de producció requereixen, d’una banda, una regulació adequada de les activitats. Sobretot respecte a la regulació de l’activitat de les empreses transnacionals que ofereixen infraestructura i serveis a l’economia procomú a Catalunya. Catalunya ha estat una regió clau a Europa en el desenvolupament d’aquest model, amb un gran capital creatiu i d’innovació, i ha comptat amb un gran potencial per a la consolidació d’un sector productiu robust i per consolidar-se com a regió de referència al món. El sector pot ser un motor d’internacionalització i d’augment de les exportacions catalanes.
+
+Per tot això proposem una nova llei de promoció de l’economia col·laborativa i procomú que contempli:
+@@@ ecp-0140
+@t
+- Promocionar el procomú com a tercer model productiu, que reforça una economia més social i eficient i que dóna una sortida propública i d’obertura de les administracions en la involucració de la ciutadania en la resolució de problemes públics. La promoció des de les administracions de models d’economia col·laborativa en el vessant procomú, basats en el promoció del coneixement. El coneixement obert es basa en unes condicions d’accés que afavoreixen l’us i el reus dels recursos (copyleft enfront de copyright a través de llicències com la GPL o les llicències Creative Commons), i que concep el coneixement com un bé comú. Les noves tecnologies han obert moltes oportunitats per democratitzar l’accés al coneixement i als mitjans de producció. El coneixement obert incentiva la creativitat i la innovació.
+@@@ ecp-0141
+@t
+- Impulsar nous indicadors de valor.
+@@@ ecp-0142
+@t
+- Regular per potenciar la figura del ciutadà o ciutadana com a generador de valor. Reconèixer el valor procomú generat. Afavorir l’activitat econòmica col·laborativa i en xarxa i autònoma (autònoms).
+@@@ ecp-0143
+@t
+- Potenciar les ciutats col·laboratives. Dotar les ciutats i poblacions de protocols que permetin tenir iniciatives de cura i cobrir necessitats en l’espai comú.
+@@@ ecp-0144
+@t
+- Afavorir la creació de nous sistemes de distribució col·laboratius i basats en la intel·ligència col·lectiva per promoure xarxes col·laboratives globals en favor de la producció i el consum locals, i les pimes (enfront de grans conglomerats econòmics deslocalitzats).
+@@@ ecp-0145
+@t
+- Desenvolupar un pla d’economia col·laborativa procomú basada en el coneixement obert. Aquest pla ha de desenvolupar un model productiu integral i sostenible basat en el coneixement col·laboratiu i lliure (que garanteixi els drets d’ús, còpia, modificació i redistribució).
+@@@ ecp-0146
+@t
+- Es donarà suport i s’impulsarà l’emprenedoria col·lectiva en el sector de l’economia col·laborativa procomú, mitjançant l’impuls de hubs (centres, comunitats) d’innovació.
+@@@ ecp-0147
+@t
+- S’afavorirà l’accés a espais de treball i de coworking (llocs de treball compartits) a les incubadores d’emprenedors/es i empreses start-up, de manera que s’arribi a crear una xarxa d’espais de col·laboració (Fablabs, makerspaces, etcètera) que permetin a petits i petites emprenedores la mutualització de recursos, l’oferir serveis compartits i el facilitar la innovació de forma descentralitzada, de manera que la ciutadania i el teixit productiu se’n beneficiïn. Impulsarem els fons públics d’inversió en aquests sectors i la col·laboració público-privada en la generació d’aplicacions digitals d’interès general.
+@@@ ecp-0148
+@t
+- Es promourà la integració, la col·laboració sectorial i l’escalabilitat del sector (que permetin la mutualització de recursos, l’oferta de serveis compartits i la facilitació de la innovació de forma descentralitzada). Promocionar Catalunya com una regió favorable al procomú.
+@@@ ecp-0149
+@t
+- Es crearà un clúster d’innovació.
+@@@ ecp-0150
+@t
+- Es definirà un marc de desenvolupament sectorial integrat basat en la integració de multitud de petits i petites proveïdores de serveis per a la creació conjunta de grans indústries competitives internacionalment.
+@@@ ecp-0151
+@t
+- S’afavoriran sinergies entre l’economia digital i l’economia social i solidària a Catalunya.
+@@@ ecp-0152
+@t
+Des d’una perspectiva transformadora, les polítiques relacionades amb les Tecnologies de la Informació i la Comunicació s’han de plantejar de manera completa i transversal per a poder abordar l’objectiu prioritari d’igualtat i cohesió social que volem per la nova la Societat de la Informació i del Coneixement.
+@@@ ecp-0153
+@t
+L’adopció de les noves tecnologies de la informació ha comportat una possibilitat més gran d’accés i distribució de recursos immaterials, com ara informació, cultura o coneixement. També s’ha produït un canvi qualitatiu en el nombre de persones amb accés a instruments (de gravació, mescla, disseny, entre d’altres) per a la creació cultural o de coneixement, tot ampliant molt la disposició a “crear”, intervenir creativament i qüestionar decisions i fonts d’autoritat.
+
+En altres paraules, ha crescut el nombre de persones que es consideren avui creatives o que desenvolupen activitats creatives. Les generacions digitals desenvolupen identitats interactives o creatives (enfront de la identitat de “consum” d’espectacles); creen i adapten continguts i alimenten les seves pròpies audiències; estan més (i millor) informades; i tenen una disposició més gran a crear la seva pròpia opinió i qüestionar l’autoritat basada en posicions de “saber”. Cal facilitar des de les administracions la transició de les indústries lligades a la cultura i al coneixement per adaptació dels models de negoci al nou entorn d’Internet i posar èmfasi en l’adveniment de nous models de sostenibilitat per a les noves pràctiques creatives.
+
+Per això proposem:
+@@@ ecp-0154
+@t
+- Garantir el dret d’accés, ús i còpia privada als coneixements i cultures (en contingut, format i infraestructures), tot reforçant les clàusules d’ús legítim que encara permetin els tractats internacionals signats.
+@@@ ecp-0155
+@t
+- Dret a la còpia privada.
+@@@ ecp-0156
+@t
+- Adopció de llicències lliures copyleft per als continguts de les administracions.
+@@@ ecp-0157
+@t
+- Introduir clàusules que assegurin que les inversions de caràcter públic en la producció, promoció i difusió d’obres culturals, educatives, científiques, de programari, disseny o de qualsevol altre mena potencialment subjectes a propietat intel·lectual, siguin públiques de debò i que es publiquin en formats i amb llicències lliures (GPL, CC-by-sa o equivalents).
+@@@ ecp-0158
+@t
+- D’acord amb els marcs normatius existents, les institucions públiques han d’utilitzar exclusivament estàndards oberts i cal vetllar que així sigui, a tots els contractes de la administració
+@@@ ecp-0159
+@t
+- Redefinir el full de ruta d’implantació del programari lliure a les administracions i impulsar un compromís per executar-lo. Cal un suport ferm al desplegament del programari lliure en l’àmbit de l’escola.
+@@@ ecp-0160
+@t
+- Tots els continguts creats des de les administracions han de passar al domini públic i ser publicats en llicències lliures (copyleft). Cal crear repositoris i espais documentals per facilitar l’accés a aquests continguts i fer actuacions de promoció i divulgació sobre els usos i beneficis de les llicències lliures. D’acord amb això, també farem una avaluació de tots els contractes d’externalització dels serveis informàtics, tot potenciant l‘ús de programari lliure. Establir polítiques que afavoreixin l’ús social i cooperatiu i el desenvolupament de programari lliure i de codi obert a tot l’estat, per fomentar l’adopció i la creació d’estàndards oberts de programari i promoure la generació de solucions que només existeixen en forma de programari propietari en el cas d’aplicacions d’ús ciutadà.
+@@@ ecp-0161
+@t
+- Promoure la creació per part dels organismes de l’Estat (CENATIC) d’una base de dades, on tota la ciutadania pugui consultar i accedir a les aplicacions i eines de programari lliure disponibles i actualitzades.
+@@@ ecp-0162
+@t
+- Fomentar des dels mitjans de comunicació públics la informació i difusió del programari lliure, amb campanyes per l’alfabetització digital i les opcions disponibles envers el programari privatiu.
+@@@ ecp-0163
+@t
+- Incloure en els plans de formació de tota l’Administració de l’Estat, dirigits al personal o a la ciutadania, una formació orientada a la utilització de programari lliure, que ens apropi en coneixements als països del nostre entorn.
+@@@ ecp-0164
+@t
+Internet té un potencial democratitzador enorme. Tanmateix, han estat nombrosos els intents per part de grans corporacions de controlar i limitar el seu accés i els seus continguts. Perquè la xarxa sigui al servei de tothom, cal garantir que sigui neutral i per això proposem:
+@@@ ecp-0165
+@t
+- Potenciar la neutralitat de la xarxa per garantir que es limita el paper de les empreses que proveeixen el suport a la comunicació i preservar que el servei ofert pels prestadors dels serveis no distingeixi ni prioritzi de manera arbitrària els continguts, serveis, aplicacions o altres amb criteris de propietat, marca, font d’origen o preferència.
+@@@ ecp-0166
+@t
+- No es pot imposar cap restricció als drets i les llibertats fonamentals sense una resolució judicial. La llei ha de garantir la protecció de dades, la neutralitat a la xarxa i la definició d’Internet com un servei universal gratuït per al conjunt de la ciutadania. La normativa legal ha de consolidar l’ampliació de l’actual servei per fer-lo universal i ha d’assegurar una velocitat mínima suficient i ampliable en funció dels avenços tecnològics.
+@@@ ecp-0167
+@t
+El cas d’Edward Snowden, que va destapar la xarxa d’espionatge secret per part de la CIA, no ha fet més que fer visible la manca de privacitat que patim en fer servir Internet. Cal garantir els drets més fonamentals, per la qual cosa proposem:
+@@@ ecp-0168
+@t
+- Garantir que en l’ús de les TIC es protegeixi el dret a la intimitat i el dret a saber qui té les nostres dades personals, com s’hi ha accedit, per a què s’utilitzen i possibilitar-ne el seu control i cancel·lació.
+@@@ ecp-0169
+@t
+- La gestió del tractament de dades massives (conegut a l’entorn professional com a big data) obtingudes pels serveis de les administracions públiques, en especial les referides a la salut de les persones, ha d’estar sota el lideratge exclusiu de l’administració pública i sempre per a projectes de recerca encarregats per aquesta i amb clars objectius d’interès públic.
+@@@ ecp-0170
+@t
+- Garantir que la velocitat de les connexions a Internet sigui almenys equiparable a la dels països més avançats en aquest àmbit.
+@@@ ecp-0171
+@t
+Considerem el desplegament d’infraestructures de telecomunicacions des del sector públic per a la ciutadania, les empreses i les mateixes administracions, com la millor garantia per poder disposar de nous serveis, de qualitat, a preus competitius i arreu del país. És la garantia que aquestes infraestructures siguin de propietat pública i ofereixin un servei públic. Per tant:
+@@@ ecp-0172
+@t
+- Cal afavorir la compartició d’infraestructures entre operadors/es, tot establint sistemes de contraprestació i exigint inversions reals als operadors que vulguin actuar en el mercat de les telecomunicacions.
+@@@ ecp-0173
+@t
+- Entenem els nous models de desplegament de xarxes de fibra òptica que proposa la Xarxa Oberta de Catalunya com una experiència de model que ha de permetre accelerar l’extensió territorial. Demanem que el Govern sigui transparent en explicar els acords i contractes i que aquests aportin plena competència en serveis i qualitat.
+@@@ ecp-0174
+@t
+- S’ha de garantir el dret a l’accés a Internet amb la potenciació de les xarxes obertes com Guifi.net
+@@@ ecp-0175
+@t
+- Hem de desenvolupar lleis destinades a impedir els monopolis en els mitjans de comunicació amb la limitació del percentatge d’un mateix àmbit comunicacional (o en tots ells), que pot tenir un mateix grup o empresa (de ràdio, televisió, Internet...).
+@@@ ecp-0176
+@t
+_desregulació_ absoluta del mercat de treball i la pèrdua de força dels treballadors i treballadores, així com de les organitzacions que els representen.
+
+En el cas de l’Estat espanyol, un dels principals laboratoris neoliberals dels últims anys, les dues reformes laborals de major profunditat, la del PSOE al 2011 i del PP al 2012, les dues amb el suport de CiU (abstenció necessària el 2011 i vot a favor el 2012), han estat una màquina de generar atur, però sobretot la causa de la destrucció de drets socials i laborals més important dels darrers 30 anys, que s’ha traduït en un increment insostenible de la precarietat vital de la majoria de la població.
+
+Una situació que els últims anys del Gobierno del PP ha agreujat, accelerant el deteriorament de les condicions laborals, amb impacte també sobre el salari indirecte, els drets de ciutadania associats als serveis públics com a garantia d’igualtat; i el salari diferit, amb una contínua retallada del sistema públic de pensions, en la clara voluntat política de fer del sector públic un nou jaciment de negoci per al sector privat. Una realitat que el Gobierno del PSOE no ha entomat com una de les seves prioritats principals en l’acció de govern, mantenint plenament vigents tant les reformes laborals com les del sistema públic de pensions.
+@@@ ecp-0177
+@t
+Davant el fracàs d’aquest model de desregulació, precarietat, desigualtat i baixos costos laborals, En Comú Podem apostem per la creació de treball digne, estable, segur, de qualitat i amb drets, un component essencial per a una societat ,més justa i igualitària, també al plànol laboral. Reduir l’atur i crear llocs de treball de qualitat, que afavoreixin la conciliació personal i facilitin la desmercantilització de la vida, en l’horitzó de la plena ocupació, en sectors de transició energètica i ecològica i de l’estat del benestar. a partir d’un Pla de creació d’ocupació i d’atenció a la igualtat d’oportunitats
+@@@ ecp-0178
+@t
+Afavorir la conciliació personal i facilitar la desmercantilització de la vida, en l’horitzó de la plena ocupació, en sectors de transició energètica i ecològica i de l’estat del benestar és un dels compromisos del nostre espai polític.
+
+Cal combatre aquesta opció política de repartiment insolidari de l’ocupació amb l’objectiu en primer lloc de promoure el dret al treball, tal i com regula l’art. 35 de la CE. Un objectiu que no depèn només de reformes legals, que no obstant són absolutament necessàries, sinó també d’un canvi radical a les polítiques econòmiques del Govern de l’Estat, que posin les persones i les seves necessitats al centre de la política econòmica, per això ens comprometem a:
+@@@ ecp-0179
+@t
+- Repartir el treball mitjançant la reducció generalitzada de la jornada laboral, per llei, sense reducció de sous. Penalitzar les empreses que realitzin hores extra. Evitar que es feminitzi el treball involuntari a temps parcial. Fomentar noves formes de repartiment sense biaix de gènere com jubilacions parcials amb noves contractacions, etc...
+@@@ ecp-0180
+@t
+- Crear ocupació en sectors clau com l’economia verda (combat canvi climàtic, impuls energies renovables, mobilitat sostenible, rehabilitació estructural i energètica d’habitatges), serveis públics bàsics (cura de les persones, autonomia personal, educació, salut, cultura, polítiques laborals actives), recerca, innovació i cultura finançats amb un avenç en la convergència en pressió fiscal amb la UE–15.
+@q
+finançats amb un avenç en la convergència en pressió fiscal amb la UE–15
+@@@ ecp-0181
+@t
+- Comprometre l’administració perquè, mitjançant la contractació directa i indirecta (compra pública de béns i serveis) garanteixi l’ocupació d’aquells col·lectius amb més risc d’exclusió social o menor ocupabilitat.
+@@@ ecp-0182
+@t
+- Regular el dret a la jubilació avançada i a la jubilació parcial com a mecanisme de creació d’ocupació.
+@@@ ecp-0183
+@t
+Els Governs del PSOE i el PP han imposat reformes legals que han provocat forts desequilibris en les relacions laborals, augmentant la capacitat d’imposició de les empreses, i afeblint el sistema de convenis col·lectius amb conseqüències com destrucció massiva de llocs de treball, precarització extrema dels drets i condicions laborals i disminució preocupant dels salaris. Cal un canvi en profunditat en l’orientació del model de relacions laborals, per fer front a aquesta realitat proposem:

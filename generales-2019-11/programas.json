@@ -1,0 +1,351 @@
+[
+ {
+  "id": "psoe",
+  "titulo": "Ahora, progreso.",
+  "corto": "PSOE",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+  "url_origen": "https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf",
+  "origen": "oficial (psoe.es), copia de archive.org del 9 de noviembre de 2019 (la web del PSOE bloquea la descarga); es el mismo fichero que hoy sirve la web del PSIB-PSOE (psib-psoe.org)",
+  "paginas": 54,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 189,
+  "avisos": [
+   "Copia de archive.org del 9-11-2019 del PDF oficial: la web del PSOE bloquea la descarga."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "psc",
+  "titulo": "Ara sí.",
+  "corto": "PSC-PSOE",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://www.socialistes.cat/wp-content/uploads/2022/03/35_compromisos_socials.pdf",
+  "url_origen": "https://www.socialistes.cat/wp-content/uploads/2022/03/35_compromisos_socials.pdf",
+  "origen": "oficial (socialistes.cat), en su sección de historia electoral; solo resumen: «Ara sí. 35 compromisos socials», los 35 compromisos sociales del PSOE en catalán con la marca del PSC, no un programa completo, que no se ha encontrado; el texto no nombra la elección, que se deduce de su lema, de su contenido y de su sitio en el archivo; el PDF se modificó en enero de 2020 y se subió a la web en 2022; la portada es una imagen sin texto",
+  "paginas": 8,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 38,
+  "avisos": [
+   "Es un resumen, «35 compromisos socials», no un programa completo, que no se ha encontrado. El texto no nombra la elección; el PDF se subió a la web del PSC en 2022."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "pp",
+  "titulo": "Por todo lo que nos une. Programa electoral 2019",
+  "corto": "PP",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://www.pp.es/storage/2019/10/pp_programa_electoral_2019.pdf",
+  "url_origen": "https://www.pp.es/storage/2019/10/pp_programa_electoral_2019.pdf",
+  "origen": "oficial (pp.es); la p. 2 es una foto sin texto",
+  "paginas": 59,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 204,
+  "avisos": [],
+  "url_web": null
+ },
+ {
+  "id": "vox",
+  "titulo": "100 medidas para la España Viva",
+  "corto": "Vox",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20191124110055if_/https://www.voxespana.es/biblioteca/espana/2018m/gal_c2d72e181103013447.pdf",
+  "url_origen": "https://www.voxespana.es/biblioteca/espana/2018m/gal_c2d72e181103013447.pdf",
+  "origen": "oficial (voxespana.es), copia de archive.org del 24 de noviembre de 2019 (la URL oficial da hoy 403; el fichero es el mismo en todas las capturas de diciembre de 2018 a 2020); es «100 medidas para la España Viva», el documento de 2018 que la página «Programa electoral» de Vox enlazaba durante la campaña del 10N, no un programa nuevo para esta elección; Vox publicó además un programa económico, que va aparte (vox-economia); la portada y la contraportada no tienen texto",
+  "paginas": 25,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 100,
+  "avisos": [
+   "Es «100 medidas para la España Viva», de 2018, el documento que la web de Vox enlazaba como programa electoral en la campaña de noviembre de 2019. No hay un programa general nuevo para esta elección. La copia es de archive.org: el fichero no cambió entre diciembre de 2018 y 2020."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "vox-economia",
+  "titulo": "Programa económico. Resumen ejecutivo",
+  "corto": "Vox (economía)",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20191108102110if_/https://www.voxespana.es/wp-content/uploads/2019/11/programa_economico_vox_10_n_web_1.pdf",
+  "url_origen": "https://www.voxespana.es/wp-content/uploads/2019/11/programa_economico_vox_10_n_web_1.pdf",
+  "origen": "oficial (voxespana.es), copia de archive.org del 8 de noviembre de 2019 (la misma URL sirve hoy otro documento, de 2025); es el «Programa económico. Resumen ejecutivo» del 10N, un programa sectorial que completa las «100 medidas» (vox), no el programa general",
+  "paginas": 17,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 74,
+  "avisos": [
+   "Es el resumen del programa económico de Vox para noviembre de 2019, que completa las «100 medidas», no su programa general. Copia de archive.org del 8-11-2019: la misma dirección da hoy otro documento."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "up",
+  "titulo": "Las razones siguen intactas",
+  "corto": "Unidas Podemos",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+  "url_origen": "https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
+  "origen": "oficial (podemos.info); es el programa de Podemos («Las razones siguen intactas»), no un programa común firmado por la coalición: la prensa lo presentó como programa de Unidas Podemos (El Mirón de Soria, 15-10-2019) y el texto pide el voto para Unidas Podemos; IU publicó aparte su propia síntesis de programa, que no se ha procesado; el PDF guardaba, en blanco y oculto bajo el texto visible, parte del texto de la versión del 28 de abril, que se ha quitado de la copia que se procesa",
+  "paginas": 119,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 306,
+  "avisos": [
+   "Lo firma Podemos y pide el voto para Unidas Podemos; IU publicó aparte su propia síntesis, que no está aquí. El PDF guarda, en blanco sobre blanco, restos del programa de abril, que se han quitado."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "ecp",
+  "titulo": "Si vols solucions, vota solucions. Programa eleccions generals En Comú Podem novembre 2019",
+  "corto": "ECP",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20191109170646if_/http://encomupodem.cat/content/uploads/2019/11/programa_ecp.10n.pdf",
+  "url_origen": "http://encomupodem.cat/content/uploads/2019/11/programa_ecp.10n.pdf",
+  "origen": "oficial (encomupodem.cat), copia de archive.org del 9 de noviembre de 2019 (la web ya no responde); el documento se presenta como de En Comú Podem y no nombra a Guanyem el Canvi",
+  "paginas": 168,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 1446,
+  "avisos": [
+   "Copia de archive.org del 9-11-2019: la web de En Comú Podem ya no responde."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "encomun",
+  "titulo": "Conta con nós",
+  "corto": "En Común-UP",
+  "idioma": "gl",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20220426160213if_/https://www.encomun.gal/wp-content/uploads/2019/10/GEC_Programa_10N_v1.pdf",
+  "url_origen": "https://www.encomun.gal/wp-content/uploads/2019/10/GEC_Programa_10N_v1.pdf",
+  "origen": "oficial (encomun.gal), copia de archive.org del 26 de abril de 2022, la más antigua del PDF (la web ya no responde); hay otra captura de 2024 con otro contenido, que no se ha podido comparar; el nombre del fichero lleva «v1»",
+  "paginas": 124,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 884,
+  "avisos": [
+   "Copia de archive.org del 26-4-2022, la más antigua que hay del PDF: la web ya no responde."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "erc",
+  "titulo": "Tornarem més forts",
+  "corto": "ERC",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://static.esquerra.cat/arxius/programes/e2019-2_programa.pdf",
+  "url_origen": "https://static.esquerra.cat/arxius/programes/e2019-2_programa.pdf",
+  "origen": "oficial (esquerra.cat); es el programa de las candidaturas de Esquerra Republicana al Congreso y al Senado del 10N y no nombra a Sobiranistes",
+  "paginas": 124,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 857,
+  "avisos": [],
+  "url_web": null
+ },
+ {
+  "id": "cs",
+  "titulo": "Programa electoral elecciones generales 2019 - 10N",
+  "corto": "Cs",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://www.ciudadanos-cs.org/programa-electoral",
+  "url_origen": "https://www.ciudadanos-cs.org/programa-electoral",
+  "origen": "oficial (ciudadanos-cs.org): publicado como página web (250 medidas en diez bloques), de la que se ha generado un PDF con el texto del programa; la página sigue hoy en la web oficial; no se ha encontrado un PDF oficial; el PDF de 49 páginas que publicó okdiario («Borrador_Pro Cs_10N») no es copia oficial y no se ha procesado",
+  "paginas": 32,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 250,
+  "avisos": [
+   "Publicado solo como página web: no tiene páginas. Los números de página son los de un PDF hecho con su texto."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "junts",
+  "titulo": "Eleccions al Congrés i al Senat. Programa electoral. 10 de novembre de 2019",
+  "corto": "JxCat-Junts",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20260212013234if_/https://www.partitdemocrata.cat/media/pdecat/Programa%20Electoral%20Eleccions%20Generals%2010%20novembre%202019_20191114101701.pdf",
+  "url_origen": "https://www.partitdemocrata.cat/media/pdecat/Programa%20Electoral%20Eleccions%20Generals%2010%20novembre%202019_20191114101701.pdf",
+  "origen": "oficial (partitdemocrata.cat, la web del PDeCAT), copia de archive.org del 12 de febrero de 2026 (el dominio ya no es del PDeCAT); el documento lo firma Junts per Catalunya; empieza con un manifiesto electoral de 10 puntos",
+  "paginas": 112,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 851,
+  "avisos": [
+   "Copia de archive.org del 12-2-2026 de la web del PDeCAT, que ya no es suya. El documento lo firma Junts per Catalunya."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "pnv",
+  "titulo": "Programa electoral. Elecciones generales 2019-2023",
+  "corto": "PNV",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://www.eaj-pnv.eus/es/adjuntos-documentos/19437/pdf/programa-electoral-elecciones-generales-2019-10n",
+  "url_origen": "https://www.eaj-pnv.eus/es/adjuntos-documentos/19437/pdf/programa-electoral-elecciones-generales-2019-10n",
+  "origen": "oficial (eaj-pnv.eus); la portada dice «Elecciones generales 2019-2023», sin fecha: es del 10N por su texto, que cuenta el bloqueo posterior al 28 de abril; las pp. 2 y 4 están en blanco; no se ha buscado la versión en euskera",
+  "paginas": 35,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 226,
+  "avisos": [],
+  "url_web": null
+ },
+ {
+  "id": "maspais",
+  "titulo": "Programa. Elecciones generales 10N. Reducido",
+  "corto": "Más País",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20191109173832if_/https://maspais.es/uploads/programa.pdf",
+  "url_origen": "https://maspais.es/uploads/programa.pdf",
+  "origen": "oficial (maspais.es), copia de archive.org del 9 de noviembre de 2019 (el dominio ya no es del partido); solo resumen: la portada dice «Reducido» y las cabeceras «(RESUMEN)», aunque la web lo enlazaba como «Documento completo»; los programas sectoriales que enlazaba la misma página no se han procesado",
+  "paginas": 102,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 370,
+  "avisos": [
+   "Es un resumen: la portada dice «Reducido» y las cabeceras «(RESUMEN)». Los programas por temas que enlazaba la web no están aquí. Copia de archive.org del 9-11-2019."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "compromis",
+  "titulo": "Programa electoral 2019",
+  "corto": "Més Compromís",
+  "idioma": "va",
+  "publicacion": "publicado",
+  "url_pdf": "https://imparables.compromis.net/docs/programa_complet_VAL.pdf",
+  "url_origen": "https://imparables.compromis.net/docs/programa_complet_VAL.pdf",
+  "origen": "oficial (imparables.compromis.net); es el programa de Compromís para las elecciones del 28 de abril de 2019, que Més Compromís asumió para el 10N según su acuerdo con Más País (Valencia Plaza, 30-9-2019); el PDF junta las secciones de las elecciones a las Corts Valencianes y las de las generales: se procesan solo la portada y las de las generales, según su índice",
+  "paginas": 138,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 1038,
+  "avisos": [
+   "Es el programa de Compromís para las generales del 28 de abril de 2019, que Més Compromís mantuvo en noviembre. El PDF trae también el de las autonómicas valencianas, que no está aquí."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "cup",
+  "titulo": "Combatem el règim, estenem la rebel·lia",
+  "corto": "CUP-PR",
+  "idioma": "ca",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20191109170237if_/http://10n.cup.cat/programa/PROGRAMA%20cup%2010N.pdf",
+  "url_origen": "http://10n.cup.cat/programa/PROGRAMA%20cup%2010N.pdf",
+  "origen": "oficial (10n.cup.cat, la web de campaña de la CUP), copia de archive.org del 9 de noviembre de 2019 (la web ya no lo sirve); no es un programa completo: es una «proposta d'intervenció» de 10 páginas, y el propio texto dice que la CUP-PR no presenta un programa exhaustivo; hay versión en castellano, que no se ha procesado; la contraportada no tiene texto",
+  "paginas": 10,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 38,
+  "avisos": [
+   "No es un programa completo: es una «proposta d’intervenció» de 10 páginas, y el texto lo dice. Copia de archive.org del 9-11-2019: la web ya no lo da. Hay también versión en castellano; esta es la catalana."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "cc",
+  "titulo": "Acuerdo de constitución de Coalición Electoral para las Elecciones Generales de 10 de noviembre de 2019 entre Coalición Canaria y Nueva Canarias",
+  "corto": "CCa-PNC-NC",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://coalicioncanaria.org/wp-content/uploads/2019/10/10N_ACUERDO_Y_MANIFIESTO.pdf",
+  "url_origen": "https://coalicioncanaria.org/wp-content/uploads/2019/10/10N_ACUERDO_Y_MANIFIESTO.pdf",
+  "origen": "oficial (coalicioncanaria.org); no es un programa extenso: es el acuerdo de coalición entre Coalición Canaria y Nueva Canarias, con su manifiesto electoral (bases programáticas, pp. 2-22) y, al final (pp. 22-33), las normas de funcionamiento de la coalición; CC publica el mismo texto, maquetado a doble página, como su programa electoral de noviembre de 2019",
+  "paginas": 33,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 120,
+  "avisos": [
+   "No es un programa largo: es el acuerdo de coalición entre Coalición Canaria y Nueva Canarias, con su manifiesto electoral."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "bng",
+  "titulo": "Programa electoral do BNG. Xerais novembro 2019",
+  "corto": "BNG",
+  "idioma": "gl",
+  "publicacion": "publicado",
+  "url_pdf": "https://bnggaliza.opennemas.com/media/bnggaliza/files/2019/10/11/19_bng_xerais_programa.pdf",
+  "url_origen": "https://bnggaliza.opennemas.com/media/bnggaliza/files/2019/10/11/19_bng_xerais_programa.pdf",
+  "origen": "oficial (bng.gal), enlazado en su página de programas electorales (el fichero está en bnggaliza.opennemas.com, el gestor de contenidos del BNG); el BNG publicó también dos resúmenes, que no se han procesado",
+  "paginas": 53,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 286,
+  "avisos": [],
+  "url_web": null
+ },
+ {
+  "id": "teruel",
+  "titulo": "Programa electoral Teruel Existe",
+  "corto": "Teruel Existe",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://teruelexiste.info/programa-electoral-teruel-existe/",
+  "url_origen": "https://teruelexiste.info/programa-electoral-teruel-existe/",
+  "origen": "oficial (teruelexiste.info): publicado como entrada de su web (2 de noviembre de 2019), de la que se ha generado un PDF con su texto; es un programa corto, de unas 1.100 palabras en cinco ejes; la entrada trae también el programa como imagen, que no se ha procesado",
+  "paginas": 3,
+  "fecha_descarga": "2026-12-21",
+  "extractos": 27,
+  "avisos": [
+   "Publicado solo como entrada de su web: no tiene páginas. Los números de página son los de un PDF hecho con su texto."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "pp-foro",
+  "titulo": "Programa específico para Asturias",
+  "corto": "PP-Foro",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://web.archive.org/web/20190528165056if_/https://www.foroasturias.es/pdf/programa_pp_foro_2019.pdf",
+  "url_origen": "https://www.foroasturias.es/pdf/programa_pp_foro_2019.pdf",
+  "origen": "oficial (foroasturias.es), copia de archive.org del 28 de mayo de 2019 (la web de Foro ya no lo sirve); es el «Programa específico para Asturias» que firmaron el PP y Foro el 5 de marzo de 2019, para las generales de abril, y que la coalición mantuvo en noviembre: la portada de Foro del 31 de octubre de 2019 lo enlazaba como «Programa Foro/PP 2019 10-N»; son cinco páginas escaneadas sin capa de texto",
+  "paginas": 5,
+  "fecha_descarga": "2026-12-24",
+  "extractos": 31,
+  "avisos": [
+   "Es el programa para Asturias que firmaron el PP y Foro el 5-3-2019, para las generales de abril, y que la coalición mantuvo en noviembre. Son cinco páginas escaneadas, transcritas a mano. Copia de archive.org del 28-5-2019."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "eh-bildu",
+  "titulo": "Compromisos de EH Bildu",
+  "corto": "EH Bildu",
+  "idioma": "es",
+  "publicacion": "sin-copia-oficial",
+  "url_pdf": "https://web.archive.org/web/20220617071222/https://es.slideshare.net/20minutos/programa-electoral-bildu",
+  "url_origen": "https://www.slideshare.net/slideshow/programa-electoral-bildu/189271790",
+  "origen": "copia de terceros (20minutos la subió a SlideShare el 1 de noviembre de 2019 como «Programa electoral Bildu»); son dos documentos de EH Bildu, «Compromiso político» y «Compromiso social», con el lema de su campaña de noviembre, «Un paso más. Erabaki baietz!»; el texto no nombra la elección y no es el mismo que EH Bildu publicó para las de abril con esos dos títulos; no se ha encontrado copia en su web",
+  "paginas": 9,
+  "fecha_descarga": "2026-12-24",
+  "extractos": 26,
+  "avisos": [
+   "Copia de terceros: la publicó 20minutos en SlideShare el 1-11-2019 como programa de EH Bildu, y no se ha encontrado en la web del partido. Son dos documentos cortos, «Compromiso político» y «Compromiso social», que no nombran la elección."
+  ],
+  "url_web": null
+ },
+ {
+  "id": "prc",
+  "titulo": "Cantabria gana",
+  "corto": "PRC",
+  "idioma": "es",
+  "publicacion": "publicado",
+  "url_pdf": "https://docs.prc.es/web_prc/docs/Encarte_BAJ.pdf",
+  "url_origen": "https://docs.prc.es/web_prc/docs/Encarte_BAJ.pdf",
+  "origen": "oficial (docs.prc.es); es «Cantabria gana», el folleto con el que el PRC se presentó a las generales del 28 de abril de 2019 (el texto pide el voto para ese día); el PRC dijo el 6 de noviembre de 2019 que presentaba «el mismo programa reivindicativo»",
+  "paginas": 24,
+  "fecha_descarga": "2026-12-24",
+  "extractos": 35,
+  "avisos": [
+   "Es el folleto del PRC para las generales del 28-4-2019, y pide el voto para ese día. El partido dijo en noviembre que presentaba «el mismo programa reivindicativo»."
+  ],
+  "url_web": null
+ }
+]

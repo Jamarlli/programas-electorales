@@ -1,0 +1,33 @@
+{
+ "boe.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14801",
+  "descripcion": "BOE-A-2019-14801 (BOE núm. 248, 15-10-2019): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+  "descargado": "2026-12-24T16:44:57+01:00"
+ },
+ "boe-correccion-BOE-A-2019-14857.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14857",
+  "descripcion": "BOE-A-2019-14857 (BOE núm. 249, 16-10-2019): corrección de errores de las candidaturas proclamadas",
+  "descargado": "2026-12-24T16:45:00+01:00"
+ },
+ "boe-correccion-BOE-A-2019-15006.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-15006",
+  "descripcion": "BOE-A-2019-15006 (BOE núm. 251, 18-10-2019): corrección de errores de las candidaturas proclamadas; solo nombres de candidatos",
+  "descargado": "2026-12-24T16:45:03+01:00"
+ },
+ "boe-correccion-BOE-A-2019-15224.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-15224",
+  "descripcion": "BOE-A-2019-15224 (BOE núm. 255, 23-10-2019): corrección de errores de las candidaturas proclamadas; proclama listas de CONTIGO y PDSJE en Las Palmas",
+  "descargado": "2026-12-24T16:45:06+01:00"
+ },
+ "jec-cuadros.xml": {
+  "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-18147",
+  "descripcion": "BOE-A-2019-18147 (BOE núm. 304, 18-12-2019): corrección de la Junta Electoral Central que vuelve a publicar los cuadros II y III; votos y escaños definitivos al Congreso por circunscripción",
+  "descargado": "2026-12-24T16:45:09+01:00"
+ },
+ "jec-relaciones.txt": {
+  "url": "https://www.boe.es/boe/dias/2019/12/02/pdfs/BOE-A-2019-17344.pdf",
+  "descripcion": "El texto del PDF de la resolución de la Junta Electoral Central (BOE-A-2019-17344, BOE núm. 289, 2-12-2019): el cuadro I y las relaciones de diputados y senadores electos",
+  "sha256_pdf": "e0f00d6aab720757a538181682f854d50f851d42ce8cc01cf41b73deede6c51b",
+  "descargado": "2026-12-24T16:45:14+01:00"
+ }
+}

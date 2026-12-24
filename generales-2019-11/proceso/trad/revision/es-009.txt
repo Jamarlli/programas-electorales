@@ -1,0 +1,15 @@
+# encomun-0652: concordancia (regla 11): «La actual distancia y desafecto que separan… solo puede reducirse» → «pueden reducirse»
+@@@ encomun-0652
+@t
+Pero lo que no debemos hacer nunca es emplear sus herramientas para pensar ingenuamente que lo venceremos. Ese fue el gran error histórico de la socialdemocracia: privatizar servicios públicos, aplicar copagos para acceder a dichos servicios, degradar derechos laborales y otros, mantener en situación irregular a miles de personas, rebajar impuestos a la oligarquía, sin tener en cuenta, o sí, que sería peor, que así favorecían la imposición de este sistema hoy hegemónico.
+
+Una de las herramientas empleadas es convencer a la ciudadanía de que la política es algo malo, algo negativo, y que los políticos son todos iguales, mentirosos y corruptos. Quieren exteriorizar la idea de sujeto político y suspender la cultura crítica, democrática. Así, tienen vía libre para imponernos sus “soluciones” austericidas, disfrazadas de sentido común y cientificismo. Todo esto crea desafecto por la política, individualismo y una reducción de las pretensiones para que cada cual se preocupe solo de sus propios asuntos
+
+La actual distancia y desafecto que separan a la ciudadanía de las personas que la representan solo pueden reducirse si se ponen en marcha procesos que permitan caminar hacia una democracia más deliberativa y participativa. Poder intervenir y decidir en los asuntos de la res publica solo puede incidir en mejorar y fortalecer nuestra democracia.
+
+# encomun-0655: concordancia (regla 11): «El racismo frío…, unido a la crisis…, han favorecido» → «ha favorecido»; «ámbitos…, tal como» para dar ejemplos → «tales como»
+@@@ encomun-0655
+@t
+Al mismo tiempo, es necesario disponer las herramientas necesarias para luchar contra el fraude fiscal y desmontar la ingeniería fiscal destinada a dilapidar recursos de lo público para lucrar los bolsillos de unos pocos. Son muchos los ámbitos que merecen una actuación preventiva rigurosa en materia de corrupción, tales como los planeamientos urbanísticos, recalificaciones de suelo público y las licencias, convenios y acuerdos de diversa índole.
+
+Más democracia es también saber ser tierra de acogida y de convivencia intercultural. Bajo una óptica criminalizadora, la persona migrante se ha convertido en rechazada por el sistema institucional debido a una mala Ley de Extranjería que es necesario derogar. El racismo frío de la norma institucional, unido a la crisis y la ausencia de una verdadera política de inclusión y convivencia intercultural, ha favorecido el surgimiento del racismo caliente, lo que da aliento a organizaciones de ultraderecha. Pero todas las organizaciones políticas con responsabilidad de gobierno han aplicado las devoluciones en caliente, violando derechos humanos fundamentales u organizando vuelos de deportación de migrantes. Estas prácticas deben ser borradas del quehacer del Estado que queremos.

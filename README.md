@@ -2,7 +2,7 @@
 
 **Lo que propone cada partido en su programa electoral, con el texto literal y su página, junto a las candidaturas oficiales y sus escaños.**
 
-Los datos de cada elección en España en ficheros JSON: las candidaturas proclamadas en el BOE, los resultados oficiales y el programa de cada partido, troceado y clasificado por temas. Sirven igual a una persona, a un script o a un asistente de IA. Están las generales del 29 de noviembre de 2026 y las del 23 de julio de 2023.
+Los datos de cada elección en España en ficheros JSON: las candidaturas proclamadas en el BOE, los resultados oficiales y el programa de cada partido, troceado y clasificado por temas. Sirven igual a una persona, a un script o a un asistente de IA. Están las generales del 29 de noviembre de 2026, las del 23 de julio de 2023 y las del 10 de noviembre de 2019.
 
 [![Código: MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-blue.svg)](LICENSE)
 [![Clasificación: CC BY 4.0](https://img.shields.io/badge/clasificaci%C3%B3n-CC%20BY%204.0-lightgrey.svg)](#licencia)
@@ -12,14 +12,14 @@ Los datos de cada elección en España en ficheros JSON: las candidaturas procla
 
 ## Qué hay
 
-Las cifras son de las generales de 2026; las de 2023, más abajo.
+Las cifras son de las generales de 2026; las de 2023 y 2019, más abajo.
 
 - **Todas las candidaturas del BOE, ni una más.** 83 candidaturas y sus 895 listas (534 al Congreso y 361 al Senado), con el nombre y las siglas tal como los escribe el BOE.
 - **Los resultados de Interior, lista a lista.** Votos y diputados por provincia, senadores por circunscripción: 350 diputados y 209 senadores, que `comprobar.py` cuadra con los totales de Interior.
 - **Cada programa, entero.** 32 programas con texto, en 10.612 extractos con su página del PDF, en el idioma en que se publicaron (castellano, catalán, valenciano y gallego) y con su traducción al castellano.
 - **Por temas y por choques.** Cada extracto lleva su tema y subtema, y cada programa su postura en las preguntas en que los partidos chocan, como «¿Qué hacer con el IRPF?», con la cita que la justifica.
 - **Un programa, varias candidaturas.** El del PSOE lo llevan también el PSC, el PSdeG, el PSE-EE, el PSN y el PSIB; el Frente Amplio y Comuns se presentan con programas distintos y van por separado.
-- **Lo que no se sabe, se dice.** Una coalición sin programa publicado no hereda el de un socio: lleva el estado del suyo (anunciado, en papel, sin copia oficial…) y una nota con su fuente.
+- **Lo que no se sabe, se dice.** Una coalición sin programa publicado lleva el estado del suyo (anunciado, en papel, sin copia oficial…) y una nota con su fuente. Las de EH Bildu y ERC al Senado llevan además el de cada socio, que sigue siendo del socio.
 
 ### Las generales de 2023
 
@@ -27,9 +27,21 @@ Las cifras son de las generales de 2026; las de 2023, más abajo.
 - 15 programas en 7.832 extractos: los de las candidaturas con escaño. Falta el de la Agrupación Socialista Gomera (un senador), que no hemos encontrado: si lo tienes, abre una issue o una pull request. La coalición de EH Bildu y ERC al Senado, sin programa común, lleva los de sus dos socios. De las demás todavía no se ha buscado el programa, y su estado lo dice (`no-buscado`).
 - Interior ya no sirve los resultados de 2023. La Junta no da códigos de Interior, votos por lista al Senado ni % escrutado: van a `null`. `agrupacion_jec` es la formación con que la Junta suma los votos de cada candidatura.
 
+### Las generales de noviembre de 2019
+
+- 91 candidaturas y sus 1.276 listas (628 al Congreso y 648 al Senado), con los resultados **definitivos** de la Junta Electoral Central: 350 diputados y 208 senadores.
+- 21 programas en 7.396 extractos, en castellano, catalán, valenciano y gallego: los de todas las candidaturas con escaño menos dos. Vox lleva dos documentos: las «100 medidas», que son de 2018, y su programa económico.
+- 144 preguntas en que chocan, con 1.581 posturas y su cita.
+- Faltan los de Navarra Suma y la Agrupación Socialista Gomera, que no hemos encontrado. Si tienes alguno, abre una issue o una pull request.
+- Algunos no son un programa completo o no son de esa elección: los del PSC y Más País son resúmenes, el de la CUP es una propuesta de diez páginas y los de Compromís, el PRC y el PP con Foro son los de abril de 2019. El de EH Bildu es una copia que publicó un periódico. Lo dicen sus `avisos`.
+
 ## Usarlo desde un asistente
 
-Hay un servidor MCP que sirve estos datos, de solo lectura, a Claude, ChatGPT, Cursor o cualquier otro cliente. **Todavía no está publicado**; cuando lo esté, aquí se dirá cómo añadirlo. Mientras tanto, los ficheros se leen con un script, como se explica más abajo.
+Hay un servidor MCP que sirve estos datos, de solo lectura, a Claude, Cursor o cualquier otro cliente que lance servidores en tu ordenador: [programas-electorales-mcp](https://github.com/Jamarlli/programas-electorales-mcp). En Claude Code se añade así:
+
+```sh
+claude mcp add programas-electorales -- npx -y github:Jamarlli/programas-electorales-mcp
+```
 
 Con él basta con preguntar: *«¿Qué proponen el PP y el PSOE sobre el alquiler?»*, *«¿Quién quiere subir el IRPF a las rentas altas y quién bajarlo?»*. Las ocho herramientas:
 
@@ -89,6 +101,7 @@ generales-2026-11/
   choques.jsonl     las posturas de cada programa en las preguntas en que chocan
   proceso/          los pasos intermedios, de los que salen programas, temas, extractos y choques
 generales-2023-07/  lo mismo
+generales-2019-11/  lo mismo
 ```
 
 Así es una candidatura, la del PSdeG, con dos de sus cuatro listas (datos del 17 de diciembre de 2026):
@@ -138,12 +151,12 @@ No se atribuye a una candidatura un programa que nadie ha declarado. Un vínculo
 
 - `propio`, si el documento es suyo;
 - `declarado`, si hay una fuente que dice que lo usa, y esa fuente está escrita en `manual.json`;
-- `estatal`, si es el programa estatal de su partido y no consta uno propio, pero ninguna fuente de la época dice que lo usara. Solo vale para las federaciones de un mismo partido (en 2023, el PSdeG y el PSN), y lleva una `nota` que lo cuenta;
-- `socio`, si es el programa de uno de los partidos de una coalición. Sigue siendo de ese partido, no de la coalición: ni sus propuestas ni sus posturas se le atribuyen a ella, y lleva una `nota` que lo cuenta. Se decide caso a caso; de momento, solo en la coalición de EH Bildu y ERC al Senado de 2023, que lleva los dos.
+- `estatal`, si es el programa estatal de su partido y no consta uno propio, pero ninguna fuente de la época dice que lo usara. Solo vale para las federaciones de un mismo partido (en 2023, el PSdeG y el PSN; en 2019, el PSdeG y el PSE-EE), y lleva una `nota` que lo cuenta;
+- `socio`, si es el programa de uno de los partidos de una coalición. Sigue siendo de ese partido, no de la coalición: ni sus propuestas ni sus posturas se le atribuyen a ella, y lleva una `nota` que lo cuenta. Se decide caso a caso; de momento, solo en las coaliciones de EH Bildu y ERC al Senado, en 2023 y en 2026, que llevan los dos.
 
 En las que no tienen programa, `sin_programa` dice el estado. `no-encontrado` es que se ha buscado y no aparece; `no-buscado`, que todavía no se ha buscado.
 
-Las coaliciones sin programa común publicado (el Senado de Progreso, EH Bildu-ERC, ERC-EH Bildu y otras) no llevan programa, aunque en algunas lo probable sea que usen el de un socio. Los socios de cada coalición van aparte, y solo los que salen del nombre o las siglas del BOE.
+Las demás coaliciones sin programa común publicado (el Senado de Progreso y otras) no llevan programa, aunque en algunas lo probable sea que usen el de un socio. Los socios de cada coalición van aparte, y solo los que salen del nombre o las siglas del BOE.
 
 En `programas.json`, `publicacion` es `publicado` solo si la copia viene de la web oficial del partido. Si viene de otro sitio, como las del PSOE y Podemos, que son de democrata.es, es `sin-copia-oficial`.
 
@@ -169,6 +182,11 @@ python scripts/comprobar.py --eleccion generales-2026-11 --exportacion generales
 python -I pipeline/exportar.py generales-2023-07
 python scripts/construir.py generales-2023-07/proceso/exportar --eleccion generales-2023-07
 python scripts/comprobar.py --eleccion generales-2023-07 --exportacion generales-2023-07/proceso/exportar
+
+# noviembre de 2019
+python -I pipeline/exportar.py generales-2019-11
+python scripts/construir.py generales-2019-11/proceso/exportar --eleccion generales-2019-11
+python scripts/comprobar.py --eleccion generales-2019-11 --exportacion generales-2019-11/proceso/exportar
 ```
 
 `construir.py` da siempre los mismos bytes con las mismas entradas. `comprobar.py` revisa, entre otras cosas, que estén todas las listas proclamadas en el BOE y cada una en su candidatura, que los votos y escaños de cada lista sean los de Interior o los de la Junta Electoral Central y los de cada candidatura la suma de sus listas, y que vínculos, socios y estados sean los de `manual.json`. Las cifras de cada elección salen de sus fuentes y de su `manual.json`, no del código.

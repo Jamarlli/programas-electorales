@@ -1,0 +1,78 @@
+general: gran parte del lote repite el programa de En Comú Podem de generales-2023-07 (es-002 a es-004); se han seguido sus decisiones ya revisadas: «haver de» → «tener que»; «cal» → «hay que / es necesario»; «donar suport» → «dar apoyo»; «esdevenir» → «convertirse en»; «infants» → «niños»; «nens i nenes» → «niños y niñas»; «gent gran» → «personas mayores»; «rodalies/rodalia» → «cercanías»; «assequible» → «asequible»; «tenidor» → «tenedor»; «estat espanyol» con la caja del original; sin punto final donde el original no lo lleva.
+ecp-0436: «recerca d'alternatives locals» → «investigación de alternativas locales»; también podría ser «búsqueda».
+ecp-0437: «comunitat pagesa» → «comunidad campesina».
+ecp-0439: punto y coma añadido entre «marins» y «per això» (faltaba la puntuación), como en 2023.
+ecp-0441: «establir unit a incentius per evitar» → «establecer unido a incentivos», pasaje oscuro, literal; «el 2017» se mantiene aunque no cuadra con un programa de 2019.
+ecp-0442: «estocs» → «stocks»; errata «del descarts» → «de los descartes».
+ecp-0443: «que s'ha centralitzat» → «que se ha centralizado»: el antecedente (la gestión, la línea, las ayudas) queda abierto como en el original.
+ecp-0445: segunda frase sin verbo principal («la prohibición del arrastre…»), literal.
+ecp-0446: «compleció» → «compleción»; «infraestructures rodades» → «infraestructuras rodadas», literal.
+ecp-0458: «així com els centres» → «así como a los centros» (concordancia con «a las grandes empresas»).
+ecp-0463: «vinyeta» → «viñeta» (sistema de peaje).
+ecp-0464: el original solo tiene la comilla de cierre («l'AVE per a tots i totes”»); se ha puesto la de apertura, como en 2023.
+ecp-0469: «la redacció la reobertura i/ o posada en marxa» → literal, falta algo en el original.
+ecp-0471: segunda frase rota («des de Catalunya pugui assumir plenament»), literal y sin punto final.
+ecp-0475: «molt majors» → «mucho mayores», concordado con «contaminantes».
+ecp-0478: «taxació» → «tributación» (fiscal); «taxar» en 0477 → «gravar».
+ecp-0481: errata «centralitzada actuals» → «centralizada actual»; «para que las gestionen» (femenino sin antecedente claro), como el original y como en 2023.
+ecp-0482, 0483: dos propuestas casi iguales en el original («la primera gestora» / «el primer gestor»), se mantiene la diferencia.
+ecp-0486: errata «substituint – los» → «sustituyéndolos».
+ecp-0487: «aeroport del Prat» → «aeropuerto de El Prat»; «Girona» sin castellanizar, como en 2023.
+ecp-0491: «a casa nostra» → «en nuestro país» (modismo); mayúscula en «Organizaciones» tras punto (el original la lleva en minúscula).
+ecp-0494: «projecte de BCN» copiado tal cual (parece BCN World); remisión «8.5» mantenida.
+ecp-0497: «Terres de l'Ebre» en catalán, como en 2023; el guion de apertura queda sin cerrar.
+ecp-0502: añadida la coma que falta en «equipaments serveis».
+ecp-0505: sintaxis confusa («les vinculades al reg, de les construccions històriques…»), literal.
+ecp-0508, 0669: «sostre» → «techo» (término urbanístico: superficie edificable).
+ecp-0513: «que apueste» en singular, sin sujeto claro, como el original; guiones desiguales mantenidos.
+ecp-0518, 0520: propuesta repetida en el original.
+ecp-0519, 0544: quitado un punto suelto en mitad de la frase («obra nova. i garantir-ne», «Estat del Benestar. i fent pagar»).
+ecp-0535: «fons patrimoni» → «fondo patrimonio», literal; «El 2020, Espanya va incomplir» se mantiene en pasado aunque el programa es de 2019.
+ecp-0536: errata «una pla» → «un plan»; «ocupació verda» → «empleo verde».
+ecp-0540: errata «Aprovar d'un Pla» → «Aprobar un Plan».
+ecp-0541: «la seva incorporació a navegar d'espècies silvestres» → literal «a navegar de»: es un error del original (el RD 139/2011 regula el «Listado» de Especies Silvestres en Régimen de Protección Especial); no se ha corregido por la regla 11. Comprobar.
+ecp-0542: «que sent les bases» (castellanismo) → «que siente las bases»; la coordinación con «y que el Código Penal amplíe» se deja como está.
+ecp-0544: «CIU» copiado tal cual; «que situa… que vetllarà» sin nexo, literal.
+ecp-0545: «Tindrà dret… les persones» → «Tendrán derecho» (concordancia); «rendes garantides» → «rentas garantizadas».
+ecp-0550: «persones… té dificultats» → «tienen» (concordancia).
+ecp-0557: errata «per per aplicar» → «para aplicar».
+ecp-0561: «la ciudadanía… donde residan», plural como el original y como en 2023.
+ecp-0563: añadida la «de» que falta en «casos privatització».
+ecp-0569: «que es tanquin a funcions burocratitzades» → «que se encierren en funciones burocratizadas»: lectura por el contexto (quedar limitados a esas funciones); comprobar.
+ecp-0570: «la política de retallades aplicades» → «la política de recortes aplicados», participio con «recortes» como el original; errata «El serveis» → «Los servicios».
+ecp-0573: «Reial Decret 20/2012» copiado (es el Real Decreto-ley 20/2012).
+ecp-0574: «dividint-les» → «dividiéndolas» (las prestaciones), como el original.
+ecp-0578: errata «ntegració» → «Integración».
+ecp-0579: «Sistema de Cura» → «Sistema de Cuidado»; en 0578, «cures» → «cuidados».
+ecp-0590: errata «que incloses a» → «incluidas en».
+ecp-0593: «Primer la llar» → «Primero el hogar».
+ecp-0595: la palabra «Comunidades / Autónomas» está partida en dos párrafos en el original y se mantiene así; «darrera legislatura» → «última legislatura».
+ecp-0606: «La ciutadania però, ha gaudit» → «La ciudadanía, sin embargo, ha disfrutado».
+ecp-0609: «Real Decret-llei» y «Sistema Nacional de Salud», medio en castellano en el original → «Real Decreto-ley 7/2018».
+ecp-0610: «Invertirem més i major en salut» → «más y mayor», literal (parece errata por «més i millor»).
+ecp-0611: «inequitats» → «inequidades»; «Consejo Interterritorial», ya en castellano en el original.
+ecp-0613: «cultural» → «culturales» (concordancia).
+ecp-0614: «que li assignin la revisió» → «que les asigne la revisión» (concordancia).
+ecp-0620: «acompliment» → «cumplimiento».
+ecp-0624: «malalties minoritàries» → «enfermedades minoritarias» (literal; también se dice «raras»).
+ecp-0627: «substituir la promoció d'objectius comercials, amb comitès» → literal, con la coma y el «con» del original.
+ecp-0628: «així com a l'avaluació» → «así como la evaluación» (depende de «priorice»).
+ecp-0629: «tenint molta cura que així sigui» → «teniendo mucho cuidado de que así sea», referente ambiguo mantenido.
+ecp-0632: erratas «dels personal», «els seu drets» → «del personal», «sus derechos».
+ecp-0636: se mantienen los dos puntos finales («ciudadanía. .»).
+ecp-0638: «no pot estar» → «no pueden estar» (concordancia).
+ecp-0642: «es dediquin… un mínim» → «se dedique un mínimo» (concordancia); «avançament electoral» → «adelanto electoral»; «Declaració universal…» y «Pacte internacional…» con la caja del original.
+ecp-0644: erratas «pel CiU», «al les persones» → «por CiU», «a las personas»; «any 2009» → «año 2009».
+ecp-0645: «els desnonaments oberts implementada», pasaje oscuro, literal; el nombre del decreto, en castellano en el original, se deja tal cual (con su raya en «Decreto–ley»).
+ecp-0647: «no es tracta d'un gran tenidor/a» → «no es un gran tenedor/a» (con «el propietario o propietaria» como sujeto).
+ecp-0648: «llançament» → «lanzamiento» (término judicial).
+ecp-0650…0652: sigla FHS copiada, aunque en castellano no coincide con «Fondo de Vivienda Social».
+ecp-0655: «hi puguin dur a terme»: el «hi» se da por redundante con «als habitatges» y no se traduce.
+ecp-0656: «El conjunto… se declararán», plural como el original.
+ecp-0671: «limitar l'ús… a àmbits de forta demanda» → «en ámbitos» (el catalán admite «en» y «a»), como en 2023; comprobar.
+ecp-0672: «reducció de mesures financeres i altres mesures d'ordre», literal (el título oficial dice «reducción de carga financiera y otras medidas de orden social»); frases repetidas en el original, mantenidas.
+ecp-0677: «inferior al que… haurien pogut alliberar-se» → «a aquel por el que» (preposición que falta); «mantenir e les mateixes persones» → «mantener en las mismas personas», como en 2023.
+ecp-0678: quitado el espacio antes de la coma.
+ecp-0679: «500.000€» con el formato del original.
+ecp-0687: «fita» → «hito», como en 2023 (también «meta»).
+ecp-0688: «no permetre que cap persona no hi pugui accedir» → «que ninguna persona no pueda acceder»: la doble negación se mantiene; «aprofundint» → «profundizar»; errata «formar part l'agenda» → «formar parte de la agenda».

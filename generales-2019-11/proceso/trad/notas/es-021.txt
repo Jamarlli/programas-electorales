@@ -1,0 +1,64 @@
+general: se siguen las decisiones revisadas de Compromís en generales-2023-07 (es-016 y es-017): «País Valencià» → «País Valenciano», «haver de» → «tener que», «cal» → «hay que», «Gandia», «Dénia», «Xàtiva» y «Alcoi» en su forma original; los pasajes que se repiten en 2023 siguen aquella traducción.
+general: «llaurador» → «agricultor» (0499, 0508, 0513, 0525); el original usa también «agricultor» en 0508, así que la distinción se pierde.
+general: la forma valenciana en -en/-e sirve para indicativo y subjuntivo. En subjuntivo: 0496 («que fomenten»), 0523 («que se incorporen»), 0529 y 0592 («generen», «permitan»), 0530 («que permitan»), 0567 («se sitúen»), 0587 («que amenacen»), 0590 y 0626 («demuestren»), 0594 («signifiquen»), 0603 («vulneren»). En indicativo: 0516 («disponen»), 0517 («modelos que priorizan»), 0593 («trabajan»), 0602 («se justifican»), 0633 («soportan»), 0672 («protegen», «reclaman»).
+general: sin punto final donde el original no lo lleva (0521, 0559, 0562, 0627, 0662, 0732); separadas las palabras pegadas por el PDF (0498, 0522, 0530, 0555, 0559, 0573, 0588, 0606, 0627, 0633, 0634).
+compromis-0496: «l'aplicació de polítiques… són fonamentals» → «es fundamental» (concordancia); el plural podría ir con «políticas».
+compromis-0500: «bacteri de la Xil·lella» → «bacteria de la Xylella», nombre habitual en castellano; «garantir» en infinitivo, mantenido.
+compromis-0502: «OGM» → «OMG», sigla castellana asentada de un término común.
+compromis-0503: UNEP se copia (en castellano se usa PNUMA).
+compromis-0508: «normatives…, adaptada…, que garantisca» → «adaptadas…, que garanticen» (concordancia con «normativas»).
+compromis-0509: «obradors blancs» → «obradores blancos», literal.
+compromis-0510: «Llei de millora del funcionament de la Cadena Alimentària»: literal, no es el título oficial de la ley.
+compromis-0515: «Recuperarem… i investigar» → «investigaremos» (verbo sin conjugar).
+compromis-0516: «Almenys un 10%… disposen… i són» → en indicativo, literal, aunque parece un objetivo y no un hecho.
+compromis-0517: «procés de capacitació de professionalització» → literal.
+compromis-0522: «per tal que a les indústries… puguen» → «para que las industrias… puedan» (sobra «a»); «TICs» → «TIC», y en 0514.
+compromis-0524: «amb especialment atenció» → «con especial atención» (errata).
+compromis-0526: «el coeficient que s'apliquen» → «que se aplica» (concordancia).
+compromis-0527: «tant el del… com en el de» → «tanto el del… como el de»; falta un punto antes de «per tot això», añadido.
+compromis-0532: «despoblament» → «despoblamiento» y «despoblació» → «despoblación», también en 0527, 0531, 0533 y 0656.
+compromis-0545: «Vinaròs» en su forma original; «Orihuela», «Torrevieja», «Vega Baja», «El Altet», en castellano.
+compromis-0547: «per l'Horta, La Ribera i el Vinalopó» → «en l'Horta…» («por» se leería como agente); comarcas en su forma original.
+compromis-0549: «vehicles amb elèctrics i híbrids» → «vehículos eléctricos e híbridos» (errata).
+compromis-0553: «pèrdues… que pot ser compensada» → «que pueden ser compensadas» (concordancia).
+compromis-0570: «substituir-les per els incentius… i d'una fiscalitat favorable» → «y una fiscalidad favorable» (sobra «de»).
+compromis-0573: «no han de ser aprovats més que quan» → «no deben ser aprobados», porque «no tienen que» puede leerse como falta de obligación (igual que en erc-0331).
+compromis-0576: «l'economia i la societat valenciana ha patit» → «han sufrido» (concordancia).
+compromis-0587: «TTIP, TISA CETA» copiado, sin coma, como en 2023.
+compromis-0593: «S'impulsaran els centres… i a les empreses» → «Se impulsará a los centros… y a las empresas»; «centres especials de treball» → «centros especiales de empleo» (nombre legal).
+compromis-0595: «Sol·licitarem… de la divulgació» → «Solicitaremos… la divulgación» (sobra «de»).
+compromis-0598: «productes primers» → «productos primeros», literal; quizá quiere decir «de primera necesidad».
+compromis-0606: «Promourem l'ocupació verda perquè… cree més llocs» → «para que… cree», según el subjuntivo del original; por el contexto podría ser una errata de «porque… crea».
+compromis-0607: «A més estalvia… i fomenta» en singular, sujeto dudoso (el Plan o las energías), mantenido.
+compromis-0612: «La tecnologia i l'automatització… ha de convertir-se» → «tienen que»; «per produir millor i fent possible» → «y hacer posible».
+compromis-0615: «Abaratint el cost i l'accessibilitat» → literal.
+compromis-0618: «inputs» → «insumos».
+compromis-0619: «Impulsarem per l'emprenedorisme» → «Impulsaremos el emprendimiento» (sobra «per»; quizá era «Apostarem per»).
+compromis-0632: «qui rep debades» → «quien recibe de balde».
+compromis-0638: importes con el formato del original («50.000€» y «120.000 €»).
+compromis-0672, 0678: «Govern del Botànic» → «Gobierno del Botànic».
+compromis-0675: «reprensió penal» → «reprensión penal», literal; quizá era «repressió» (represión).
+compromis-0678: «lobbys» → «lobbies».
+compromis-0693: «cremallera ampla» → «cremallera amplia».
+compromis-0694: «vot pregat» → «voto rogado», el nombre real del sistema.
+compromis-0701: «Eliminació l'aforament» → «Eliminación del aforamiento» (errata).
+compromis-0705: «Prohibició de l'administració pública de relacionar-se» → «Prohibición a la administración pública de relacionarse».
+compromis-0707: «i en previnga el delicte» → «y prevenga el delito»; el pronombre «en» no se recoge porque su referente no está claro.
+compromis-0712: «Llei de Contractes Públic» → «Ley de Contratos Públicos» (concordancia; no es el nombre oficial de la ley).
+compromis-0719: «implantant mecanismes…, i de sistemes» → «y sistemas» (sobra «de»).
+compromis-0724: «quan els funcionaris necessiten» → «los necesitan» (falta el complemento).
+compromis-0725: «inclusió de les comunicacions amb l'administració» → literal.
+compromis-0731: «per fer-hi acords» → «para hacer acuerdos»; el «hi» no se recoge.
+compromis-0739: «l'1'4%… 2'4%» → «1,4 %… 2,4 %».
+compromis-0742: «l'Adolescènci» → «la Adolescencia» (errata).
+compromis-0743: «xiquets i xiquetes… escoltades» → «escuchados»; «que els afecta» → «que les afecten», como en 2023.
+compromis-0744: «incrementar-la fins als 180 euros i de fills o filles… de 250 euros» → literal, frase mal construida.
+compromis-0745: «tracta» → «trata».
+compromis-0746: «18 d'edat» → «18 años de edad» (falta «anys»); «acolliment» → «acogida», como en 2023; en 0756, «acolliment familiar» → «acogimiento familiar».
+compromis-0748: «infància víctimes» → «infancia víctima» (concordancia).
+compromis-0751: «monoparenalitat» → «monoparentalidad» (errata).
+compromis-0757: «sense parella home» → «sin pareja masculina»; «Introducció… dels serveis amb biaix discriminatori» → literal.
+compromis-0763: «s'incrementaran com a mínim en un 60%» → «en un 60 %», literal, aunque parece querer decir «hasta el 60 %».
+compromis-0784: «no només en…, així com als jutges» → «no solo en…, así como a los jueces», correlación suelta mantenida.
+compromis-0786: «la Intervenció dels òrgans judicials i fiscals» → literal, referente ambiguo mantenido.
+compromis-0787: «Dotació d'instruments… i, en determinats casos, del traspàs» → literal, enlace dudoso mantenido.

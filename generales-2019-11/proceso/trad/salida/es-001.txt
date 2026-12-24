@@ -1,0 +1,787 @@
+@@@ psc-0001
+@t
+Ahora, no hay tiempo que perder, hay que seguir avanzando. Ahora, más responsabilidad y más sentido de Estado. Ahora, más generosidad y más consenso. Ahora, más confianza. Ahora, ni un paso atrás en libertades. Ahora, más altura de miras. Ahora, igualdad real entre mujeres y hombres. Ahora, tolerancia cero con la violencia machista. Ahora, más justicia social. Ahora, continuar luchando contra el cambio climático. Porque ahora nos disponemos a transformar este país en la España que nos merecemos.
+@@@ psc-0002
+@t
+1. Pensiones protegidas para siempre mediante el blindaje constitucional. En 2020, además, actualizaremos las pensiones con el IPC real.
+@q
+En 2020, además, actualizaremos las pensiones con el IPC real.
+@@@ psc-0003
+@t
+2. Incremento del Salario Mínimo Interprofesional (SMI). Aumento del SMI de forma progresiva, hasta situarlo en el 60 % del salario medio al final de la legislatura.
+@@@ psc-0004
+@t
+3. Empleo digno. Derogaremos los aspectos más lesivos de la reforma laboral. Revisaremos la normativa sobre trabajo a tiempo parcial y los falsos autónomos, así como la regulación del despido y la legislación sobre subcontratación laboral.
+@q
+Derogaremos los aspectos más lesivos de la reforma laboral
+@@@ psc-0005
+@t
+4. Apoyo a los autónomos. Equipararemos gradualmente sus derechos con los de los trabajadores por cuenta ajena.
+@@@ psc-0006
+@t
+5. Apostar por los emprendedores a partir de la estrategia España nación emprendedora, que promoverá una profunda transformación de nuestro tejido productivo.
+@@@ psc-0007
+@t
+6. Racionalización de horarios para favorecer la corresponsabilidad entre hombres y mujeres y la conciliación de la vida personal, familiar y laboral. Equipararemos permisos de paternidad y maternidad, que se extenderán hasta 16 semanas y serán retribuidos al 100 %.
+@q
+Equipararemos permisos de paternidad y maternidad, que se extenderán hasta 16 semanas y serán retribuidos al 100 %.
+@@@ psc-0008
+@t
+7. NO a la violencia sexual ni a la violencia de género. Reforma de la legislación penal para garantizar que la falta de consentimiento sea clave en la calificación de los delitos sexuales.
+@@@ psc-0009
+@t
+8. Abolición de la prostitución. Impulsaremos una ley integral contra la trata con fines de explotación sexual.
+@q
+Abolición de la prostitución. Impulsaremos una ley integral contra la trata con fines de explotación sexual
+@@@ psc-0010
+@t
+9. Un ingreso mínimo como base de la libertad y los derechos de todas las personas.
+@q
+Un ingreso mínimo como base de la libertad y los derechos de todas las personas
+@@@ psc-0011
+@t
+10. Haremos del derecho a la vivienda una realidad. Impulsaremos una oferta de vivienda de alquiler seguro y estable a precios asequibles.
+@@@ psc-0012
+@t
+11. No más copagos. Eliminación progresiva de los copagos sanitarios, empezando por los pensionistas en situación de mayor vulnerabilidad.
+@q
+No más copagos. Eliminación progresiva de los copagos sanitarios, empezando por los pensionistas en situación de mayor vulnerabilidad.
+@@@ psc-0013
+@t
+12. Más prestaciones sanitarias dentro del sistema público. La atención bucodental, máxima atención a las enfermedades raras, más medios para combatir el cáncer infantil y adolescente y para la atención a la salud mental.
+@q
+Más prestaciones sanitarias dentro del sistema público. La atención bucodental, máxima atención a las enfermedades raras
+@@@ psc-0014
+@t
+13. Regulación de la eutanasia. Compromiso de aprobar la Ley de derechos y garantías de la dignidad de la persona ante el proceso final de su vida.
+@q
+Regulación de la eutanasia. Compromiso de aprobar la Ley de derechos y garantías de la dignidad de la persona ante el proceso final de su vida.
+@@@ psc-0015
+@t
+14. Prioridad para los que nunca deberían esperar. Reduciremos en al menos un 75 % las listas de espera en Atención a la Dependencia, procurando la igualdad en la atención en todos los territorios.
+@@@ psc-0016
+@t
+15. Cubrir las necesidades básicas. Los suministros básicos del hogar estarán garantizados. Prohibiremos el corte de suministros básicos cuando el impago se deba a pobreza sobrevenida o en personas en situación de vulnerabilidad.
+@@@ psc-0017
+@t
+16. La igualdad de oportunidades empieza de 0 a 3. Universalización de la educación infantil para niños y niñas menores de 3 años a través de una red de recursos integrada, pública y gratuita.
+@q
+Universalización de la educación infantil para niños y niñas menores de 3 años a través de una red de recursos integrada, pública y gratuita.
+@@@ psc-0018
+@t
+17. Pacto Educativo que permita una Nueva Ley básica de Educación al servicio de la comunidad educativa para superar la LOMCE. Blindar la educación pública con más recursos: la inversión educativa en España llegará al 5 % del PIB en el año 2025.
+@q
+Blindar la educación pública con más recursos: la inversión educativa en España llegará al 5 % del PIB en el año 2025
+@@@ psc-0019
+@t
+18. Vencer el fracaso escolar. Al final de la legislatura conseguiremos que al menos el 90 % de los jóvenes cuente con estudios postobligatorios.
+@@@ psc-0020
+@t
+19. Digitalizar la educación para liderar la era digital. Mejoraremos la conectividad digital de los centros educativos, haremos transversales los contenidos digitales en toda la FP y modernizaremos los espacios educativos para adaptarlos al aprendizaje cooperativo.
+@@@ psc-0021
+@t
+20. Que la universidad sea un éxito personal y no un privilegio. Incrementaremos la dotación del sistema de becas y ayudas al estudio para reducir el efecto de los umbrales de renta.
+@@@ psc-0022
+@t
+21. Una fiscalidad justa, la base solidaria de una sociedad justa. Los que más capacidad económica tienen deben contribuir en mayor medida a la garantía de los derechos sociales. Combatiremos el fraude y la elusión fiscal.
+@@@ psc-0023
+@t
+22. Creación de la Autoridad de Protección del Cliente Financiero. Una autoridad administrativa de protección que refuerce las funciones de reclamación actuales en el ámbito de entidades de crédito, de inversión y seguros.
+@@@ psc-0024
+@t
+23. Lucha contra la corrupción. El Gobierno aprobará un plan sobre regeneración democrática, incluyendo una Ley integral de lucha contra la corrupción que contemple la protección del denunciante.
+@@@ psc-0025
+@t
+24. Libertad de expresión y de reunión pacífica. Una nueva ley que sustituya a la “Ley mordaza”, para garantizar el ejercicio del derecho a la libertad de expresión.
+@q
+Una nueva ley que sustituya a la “Ley mordaza”, para garantizar el ejercicio del derecho a la libertad de expresión
+@@@ psc-0026
+@t
+25. Defensa de la diversidad mediante medidas en favor de la igualdad de trato, la no discriminación y la valoración positiva de la diversidad.
+@@@ psc-0027
+@t
+26. Hacia el “Green New Deal” en la UE a partir de un acuerdo para movilizar la inversión pública y privada necesaria para abordar la transición ecológica.
+@@@ psc-0028
+@t
+27. Respuestas concretas ante la emergencia climática. Una apuesta decidida por la generación de electricidad renovable. Nuestro objetivo es alcanzar en 2030 un porcentaje de electricidad producida con energías renovables del 74 %, en paralelo a un calendario de cierre de centrales de carbón y nucleares que promueva una transición justa y sin aumento de los precios de la electricidad.
+@q
+un calendario de cierre de centrales de carbón y nucleares que promueva una transición justa y sin aumento de los precios de la electricidad
+@@@ psc-0029
+@t
+28. Impulso del vehículo eléctrico. Daremos apoyo al desarrollo del acuerdo del Gobierno con el sector de la automoción para facilitar en España el rápido avance del vehículo eléctrico.
+@@@ psc-0030
+@t
+29. Una agricultura más sostenible y saludable. El Gobierno promoverá la reducción del uso de sustancias químicas en la agricultura, así como un mayor control público sobre el consumo del agua. Ayudaremos a los agricultores, ganaderos y silvicultores a realizar la transición hacia formas de producción más sostenibles, manteniendo la rentabilidad de sus explotaciones.
+@@@ psc-0031
+@t
+30. Garantías para el bienestar de los animales. Ley de bienestar animal que garantice una relación respetuosa hacia todos los seres vivos.
+@@@ psc-0032
+@t
+31. Un país moderno a la altura de los más digitalizados. Promoveremos la capacitación digital de la población, la transformación de las pymes y del sector público.
+@@@ psc-0033
+@t
+32. Inversión real en ciencia para que ningún científico se marche fuera de España. Aumentaremos la inversión pública en I + D + i y estimularemos la privada. Al final de la legislatura, la inversión total llegará al 2 % del PIB.
+@@@ psc-0034
+@t
+33. Un país interconectado con más justicia. Atenderemos las demandas de la España vaciada fomentando una política de infraestructuras diseñada en forma de red y no radial. Aumentaremos la inversión en cercanías ferroviarias y culminaremos los corredores mediterráneo y atlántico.
+@@@ psc-0035
+@t
+34. Con la Constitución y los estatutos de autonomía. Con Europa. Apostamos por un Estado de las Autonomías fuerte y cohesionado. Mejoraremos la colaboración institucional con todas las comunidades autónomas y abordaremos el conflicto de convivencia en Cataluña impulsando el diálogo entre catalanes y también entre el Gobierno de España y la Generalitat de Catalunya, siempre en el marco de la Constitución.
+@q
+abordaremos el conflicto de convivencia en Cataluña impulsando el diálogo entre catalanes y también entre el Gobierno de España y la Generalitat de Catalunya, siempre en el marco de la Constitución
+@q
+Apostamos por un Estado de las Autonomías fuerte y cohesionado
+@@@ psc-0036
+@t
+35. Cumplimiento de nuestros compromisos. Constituiremos consejos sectoriales de verificación en los que participará directamente la sociedad civil para evaluar el cumplimiento de los compromisos de este programa.
+@@@ psc-0037
+@t
+**Manuel Cruz** Cabeza de lista al Senado
+
+**Meritxell Batet** Cabeza de lista al Congreso
+@@@ psc-0038
+@t
+**POR BARCELONA:** Manuel CRUZ, Elia TORTOLERO, Carles MARTÍ
+
+**POR GIRONA:** Ferran CAMAS, Pepa CELAYA, Xavier RANGEL
+
+**POR LLEIDA:** Víctor ORRIT, Montserrat PARRA, Pasión-Gador ROMERO
+
+**POR TARRAGONA:** Santiago CASTELLÀ, Joan Castor GONELL, M. Jesús SEQUERA
+@@@ ecp-0001
+@t
+Las próximas elecciones generales de 10 de noviembre de 2019 son de una especial trascendencia política. En Comú Podem estamos comprometidas en la defensa de Cataluña y de los derechos sociales y ambientales. Necesitamos avanzar en las libertades colectivas e individuales; avanzar en un cambio de modelo productivo a través de una economía social verde que luche contra el cambio climático. Avanzar, en definitiva, hacia una verdadera transformación de progreso de Cataluña y España.
+
+Tenemos que ser conscientes de que solo hay dos escenarios postelectorales posibles:
+
+La Gran coalición del IBEX-35: Un acuerdo entre el PSOE y Cs o PP que recupere el pacto entre Sánchez y Rivera de 2016, socioliberal en el campo económico y uniformizador en el territorial o cierre una restauración del régimen en clave bipartidista: neoliberal y recentralizador.
+
+Un gobierno progresista en clave plurinacional Una mayoría progresista que nos permita desbloquear la situación política por la izquierda y avanzar en derechos y libertades, en cuestiones sociales y ambientales y en el diálogo con Cataluña. Solo con esta mayoría progresista será posible derogar la reforma laboral, garantizar unas pensiones dignas, regular los alquileres o derogar la ley mordaza.
+
+Frente al bloqueo, el bipartidismo y las viejas recetas: soluciones.
+@@@ ecp-0002
+@t
+Un gobierno progresista en clave plurinacional es el único escenario que aporta expectativas a los retos sociales y nacionales y que puede poner en el horizonte una salida política al conflicto en Cataluña. Solo este acuerdo puede frenar el fascismo y los intereses de los poderosos. Somos la garantía de consolidar los avances de progreso social. Vamos a estas elecciones a ganar, para avanzar y para transformar. No vamos a las elecciones a bloquear con la táctica hipócrita de cuanto peor mejor.
+
+Por eso necesitamos un gran resultado de En Comú Podem, que obligue al PSOE a atender los retos que ha ignorado o ha incumplido en estos nueve meses de legislatura.
+
+En estas elecciones están en juego los derechos democráticos, la solución al conflicto territorial e institucional más grave de la democracia, y una salida de la crisis, a partir de posiciones neoliberales o desde un cambio de modelo productivo con la creación de puestos de trabajo dignos y de calidad a través de un Nuevo Acuerdo Social Verde y Feminista.
+@@@ ecp-0003
+@t
+Es imprescindible que En Comú Podem sea fuerte, para construir un nuevo futuro para nuestro país. Un futuro mejor para millones de trabajadores y trabajadoras precarias y para los centenares de miles de jóvenes que han migrado por falta de expectativas de tener un proyecto vital autónomo. Es urgente ayudar a las familias que han sido desahuciadas, que no pueden pagar el alquiler porque un fondo buitre las ha echado o a las personas que han tenido que cerrar su pequeña empresa o su comercio, o a las personas enfermas que a duras penas llegan a pagarse sus medicamentos y a los jubilados y jubiladas que han tenido que volver a sostener a sus familias, esta vez con su pensión. Tenemos que garantizar el acceso y el control democrático de los bienes comunes: el agua y la energía. No hay nada más urgente que recuperar la inversión secuestrada a la sanidad pública y a la educación pública; a los servicios sociales y a las personas dependientes; a la I+D+i, a las infraestructuras, a la cultura y al deporte. Es vital poner fin al robo sistemático de dinero público durante décadas de corrupción con total impunidad y avanzar hacia una política transparente, participativa y con control de la ciudadanía.
+@@@ ecp-0004
+@t
+Las políticas de reformas antisociales del PP, Cs y CiU en España como la reforma laboral o los recortes en salud, cultura, educación y servicios sociales del Gobierno de JxC y ERC, pueden dejar una deuda social a la generación más joven, que no podrá disfrutar de las mismas oportunidades, y una hipoteca que comporta el incremento de las desigualdades, la fractura social y las inseguridades individuales y colectivas. Estas políticas austericidas contraen todavía más la economía, incrementan el paro y alejan la reactivación económica.
+@@@ ecp-0005
+@t
+Estas elecciones son una oportunidad. Podemos decidir que continuamos con las mismas políticas o cambiar de política. Y ahora es necesaria una movilización masiva a favor del cambio. Ya sabemos adónde nos llevan las políticas de recortes. Ahora es necesaria una transición ecológica hacia un modelo limpio y autosuficiente que luche contra el cambio climático y que ponga en el centro de la economía, las renovables y unos nuevos puestos de trabajo de calidad y alto valor añadido. Estas elecciones son también una oportunidad para un voto contra el discurso del odio, el racismo, la xenofobia y la lgtbifobia. Un voto para ganar el futuro, para preservar una cultura y una educación que genere oportunidades para todo el mundo, el derecho a una asistencia sanitaria de calidad, a una vivienda y a un trabajo digno y estable. Nos jugamos en ellas la pérdida de los derechos democráticos, sociales y nacionales y nos jugamos hipotecar el futuro de las próximas generaciones.
+
+Estamos convencidas de que no solo hay otra política posible, sino que esta es necesaria para hacer frente a la crisis económica, democrática, ecológica y nacional.
+@@@ ecp-0006
+@t
+En Comú Podem planteamos un futuro que priorice una prosperidad ecológica y justicia social. Una alternativa que combate la especulación, basada en la regulación y con la creación de una banca pública y el fomento de la banca ética que facilite el crédito a las empresas. Redistribuir, y no recortar. Hay que dejar de favorecer a las personas más ricas, es necesaria una fiscalidad justa que grave el gran capital, la especulación, la contaminación y que combata el fraude fiscal; para garantizar la sostenibilidad de la sanidad, la educación y los servicios sociales.
+
+Una nueva economía basada en la expansión de los servicios sociales, la cultura, la educación, la creación de parques públicos de viviendas; y una economía verde baja en CO2, basada en el ahorro y la eficiencia en el uso de los recursos, en las energías renovables y el cierre de las nucleares, la rehabilitación de viviendas, el transporte público y el consumo responsable. Una nueva economía en la que el trabajo de autónomos y autónomas, pequeñas empresas y el sector social y el cooperativismo tengan un papel determinante.
+@@@ ecp-0007
+@t
+En Comú Podem somos los únicos que defenderemos los intereses de la gente ante la nueva recesión económica. Con nosotros no habrá otra década perdida de austeridad y recortes. Del mismo modo, somos el partido verde de referencia en Cataluña y somos los más fiables para dar respuesta a la actual emergencia climática. Frente a la emergencia climática y la nueva recesión económica: soluciones.
+
+Por eso, hay que construir una democracia desde abajo. Con la ciudadanía, con el municipalismo. Queremos una reforma profunda del sistema político y judicial. Hay que garantizar el acceso de los ciudadanos y las ciudadanas a la información pública, para controlar los lobbies y los grupos de interés, para abrir espacios a la participación ciudadana en la elaboración de leyes para el control ciudadano de la tarea política de sus representantes, para facilitar la celebración de referéndums y consultas abiertas sobre los temas fundamentales y para desterrar la corrupción de la política. Impulsaremos un cambio en la Ley electoral para que sea más justa y equitativa.
+@@@ ecp-0008
+@t
+Proponemos abordar el conflicto territorial e institucional más grave de la democracia española abriendo una vía de diálogo. Creemos que es la hora de encontrar soluciones. Soluciones que partan del reconocimiento mutuo de todas las posiciones. Desde Catalunya En Comú Podem pensamos que la única vía para superar el bloqueo es la vía política, con la desjudicialización del conflicto, un diálogo sin limitaciones y la voluntad de acuerdo para sumar grandes mayorías.
+
+Apostamos por un diálogo que haga posible un acuerdo entre las fuerzas políticas catalanas y que supere la actual dinámica de polarización. Las aspiraciones políticas que exprese el Parlamento de Cataluña deben sustentarse en mayorías amplias, que vayan mucho más allá de las fuerzas políticas que dan apoyo al gobierno o al proyecto independentista. Un diálogo, sin embargo, que nos lleve a un nuevo escenario posible que, para nosotros, pasa por la transformación de España en un Estado plurinacional que reconozca.
+
+Cataluña como nación y su derecho a decidir. Para avanzar hacia la solución del conflicto es necesaria la libertad de los presos y las presas políticas y una mesa de diálogo de fuerzas políticas catalanas y del Estado, impulsando a la vez el diálogo bilateral entre el gobierno catalán y el gobierno del Estado para llegar a acuerdos que faciliten la solución del conflicto político.
+@q
+es necesaria la libertad de los presos y las presas políticas y una mesa de diálogo de fuerzas políticas catalanas y del Estado, impulsando a la vez el diálogo bilateral entre el gobierno catalán y el gobierno del Estado
+@q
+Un diálogo, sin embargo, que nos lleve a un nuevo escenario posible que, para nosotros, pasa por la transformación de España en un Estado plurinacional
+@@@ ecp-0009
+@t
+Últimamente han aparecido esperanzadoras movilizaciones. Se han producido importantes movimientos de respuesta contra los recortes protagonizados por los ciudadanos y las ciudadanas en la sanidad y la educación o en los servicios públicos, y de especial relevancia son las movilizaciones feministas del 8 de marzo y el #FridaysForFuture, el movimiento juvenil global que reclama una acción política contundente para detener la emergencia climática.
+
+Planteamos, en este sentido, propuestas innovadoras: ganar para avanzar hacia un nuevo modelo de país plurinacional que dé respuesta a los problemas reales de la gente y que se ajuste a las necesidades de esta nueva época. Proponemos, en definitiva, un nuevo modelo de país que se desarrolle y se gestione desde la lógica del común, es decir, actuando en común para el interés colectivo.
+@@@ ecp-0010
+@t
+En los últimos meses se ha instalado el marco de que la economía mundial, en especial la europea y la norteamericana, se encamina hacia una recesión económica que parece innegable. Una recesión relacionada con tres grandes causas macroeconómicas:
+
+a) Guerra comercial entre China y EE. UU. con la imposición mutua de aranceles que ralentizan el comercio internacional. En un mundo interconectado donde las cadenas de producción son globales y donde las economías están interrelacionadas un descalabro comercial entre las dos grandes potencias económicas acaba afectando a todos los países que comercian con ellas. Además, esta guerra comercial que afecta a potencias exportadoras como Alemania puede impactar de lleno en una Eurozona fuertemente dependiente del país germánico y de las relaciones comerciales con China. El proteccionismo está haciendo daño a la industria catalana.
+
+b) Incertidumbre ante el resultado del Brexit. El proceso de salida de la UE después de las diversas prórrogas concedidas por las instituciones comunitarias acaba el 31 de enero de 2020, después de la convocatoria electoral en el Reino Unido. Una correlación de fuerzas parlamentaria no favorable al principio de acuerdo con la Unión Europea tendría un impacto en los mercados europeos, especialmente los financieros. Las relaciones comerciales también se resentirían.
+@@@ ecp-0011
+@t
+c) El fracaso de la política monetaria y de la austeridad. El crecimiento económico que se ha dado en algunos países después de la Gran Recesión de 2008 se ha basado en una política monetaria expansiva que ha permitido a los países y empresas endeudarse a un precio más bajo y ha calmado a los mercados financieros permitiendo más inversiones y un crecimiento económico que se ha trasladado a la subida del empleo, aunque de muy baja calidad. Sin embargo, en el contexto de deterioro comercial que se vive muestra las limitaciones de este mecanismo. La obsesión por la austeridad y la contención del déficit público, el constreñimiento fiscal al que nos somete el Pacto de Estabilidad y Crecimiento económico impulsado por las instituciones europeas y su concreción en la modificación del artículo 135 por parte del PP y del PSOE y la Ley de Estabilidad Presupuestaria de 2012 del PP han reducido la capacidad fiscal del Estado para poder garantizar un nivel de bienestar digno a la mayoría de la población y para realizar las inversiones necesarias para cambiar el modelo productivo español y adaptarlo a las nuevas necesidades sociales, económicas, laborales y ambientales que vivimos. La falta de capacidad económica del Estado nos limita para dar una salida más justa a la recesión que viene y no disponemos de las herramientas e instrumentos para poder combatirla.
+@@@ ecp-0012
+@t
+Para superar las crisis a las que nos han llevado estas políticas neoliberales, es necesaria otra política económica con nuevas prioridades y nuevos ejes de actuación para posibilitar la superación de los problemas sociales y ambientales, a partir de un cambio del modelo productivo que favorezca el crecimiento de aquello en lo que hay que crecer, y el decrecimiento en aquello que hay que reducir o eliminar. Para evitar que las consecuencias de la crisis de 2010 se cronifiquen tal como está pasando y poder afrontar en mejores condiciones esta nueva recesión, es necesario y urgente superar el relato neoliberal. Después de 30 años de hegemonía de esta ideología, por fin parece que se abren grietas y que la nueva generación no está dispuesta a seguir contemplando los destrozos sociales, medioambientales y políticos que causa. Hay alternativa al modelo neoliberal que nos tratan de imponer basado en que aumente el PIB sin generar empleo ni bienestar social, incrementando las desigualdades, invisibilizando todos los trabajos no remunerados, y provocando degradación ambiental. Hay que acabar con la austeridad, proponiendo como nuevas prioridades políticas: la lucha contra la desigualdad, el pleno empleo en condiciones dignas y estables, y la prestación sin recortes de los derechos sociales. Ha pasado el tiempo de limitarse a querer recuperar derechos arrebatados durante la crisis. Ha llegado la hora de volver a mirar adelante, buscando una nueva utopía que aproveche el enorme impulso tecnológico que la humanidad ha vivido en las décadas recientes, para dar felicidad y esperanza a todo el mundo. En este nuevo modelo económico deben confluir las trayectorias de innovación y democratización económica con las reivindicaciones de los trabajadores y trabajadoras por unas mejores condiciones de vida y por la justicia intergeneracional, con las movilizaciones populares por la defensa del patrimonio y servicios públicos, y con la respuesta ante la crisis ecológica y la emergencia climática, que debe marcar cualquier diseño de plan de futuro. EN COMÚ PODEM promovemos una economía que persiga el bien común, lo que entendemos como reducir las desigualdades, combatir la pobreza y el paro, propiciar una prosperidad compartida y recuperar el equilibrio ecológico, hacia una economía en paz con el planeta, poniendo en el centro a las personas.
+@@@ ecp-0013
+@t
+Queremos una economía que a la vez que recupere el equilibrio ecológico garantice la eliminación de la pobreza y el paro y la reducción de las desigualdades. En oposición a la economía del crecimiento infinito proponemos una economía ecológica, basada en la suficiencia y en la justicia, que tenga en cuenta las limitaciones físicas del planeta, la huella ecológica y la distribución equitativa de los recursos naturales no renovables entre toda la población. Queremos una economía en la que el crecimiento económico y el consumismo dejen paso a las cosas que realmente importan a la gente, como la salud y el bienestar psicológico, la seguridad en el trabajo y la estabilidad económica, el acceso a una vivienda digna, a la formación en todas las etapas de la vida, a la cultura y al disfrute del tiempo libre, a la participación en los asuntos comunes y a fortalecer las relaciones de colaboración y cooperación para conseguir una sociedad más cohesionada, solidaria y resiliente.
+@@@ ecp-0014
+@t
+- **Escala sostenible:** la dimensión de la economía se adapta a la capacidad de los ecosistemas de proveer de recursos y absorber residuos.
+@@@ ecp-0015
+@t
+- **Distribución justa:** las personas tienen las mismas oportunidades de obtener riqueza e ingresos.
+@@@ ecp-0016
+@t
+- **Asignación eficiente** de los recursos limitados.
+@@@ ecp-0017
+@t
+- **Alta calidad de vida:** el crecimiento económico deja paso a las cosas que realmente importan a la gente, como la salud, el bienestar, el empleo seguro, el tiempo libre, la fortaleza comunitaria y la estabilidad económica.
+@@@ ecp-0018
+@t
+- **El fomento del uso por delante de la posesión.** El fomento de la venta de servicios en lugar de productos. La implantación de las 4 R (reutilizar, reducir, reciclar y recuperar) y el fomento de la economía circular y de residuo cero.
+@@@ ecp-0019
+@t
+- **Economía baja en carbono**, transición energética hacia las renovables, la eficiencia y el ahorro. Aumento de los puestos de trabajo de los sectores del estado del bienestar e I+D.
+@@@ ecp-0020
+@t
+- **Fortalecer las relaciones de colaboración y cooperación** para conseguir una sociedad más cohesionada, solidaria y resiliente.
+@@@ ecp-0021
+@t
+- **Definir y calcular** sistemáticamente nuevos indicadores complementarios al PIB para medir el bienestar social, la calidad de vida y la buena salud medioambiental con criterios de sostenibilidad.
+@@@ ecp-0022
+@t
+Durante los últimos años de crisis económica hemos visto cómo el sector público ha sufragado con miles de millones los agujeros causados por la gran banca. La ciudadanía estamos pagando la resaca de una fiesta de la que se han beneficiado pocos y pocas y ahora entre todos y todas sufrimos las consecuencias. Fruto de ello la deuda pública se ha disparado, pero encima no hemos visto que este hecho haya ido acompañado de políticas que permitieran rescatar a las personas y reactivar la economía. Hay que afrontar la deuda de forma integral, y por eso proponemos:
+@@@ ecp-0023
+@t
+- **Impulso de una auditoría ciudadana de la deuda**: una auditoría que deberá contar con la participación ciudadana y transparencia, para analizar y valorar si una parte de la deuda se puede considerar ilegítima (como los recursos económicos financieros empleados en rescatar o ayudar al sistema financiero y otros grupos o proyectos empresariales como las autopistas, las autovías, el déficit tarifario de las compañías eléctricas...).
+@@@ ecp-0024
+@t
+- **Exigir la devolución de los 64.349 millones de Euros entregados a la banca durante el rescate** o de un valor accionarial equivalente de las entidades actualmente propietarias de los beneficiarios.
+@@@ ecp-0025
+@t
+- **Convocar una Conferencia Europea de la Deuda** en la que participarían todas las partes públicas implicadas a nivel estatal, europeo e internacional, con el objetivo de encontrar una solución negociada y adaptada a cada país que pueda incluir una reducción y/o reestructuración de la deuda, los plazos y los intereses de la deuda, y la introducción de “cláusulas de crecimiento” para el reembolso de la deuda.
+@q
+encontrar una solución negociada y adaptada a cada país que pueda incluir una reducción y/o reestructuración de la deuda, los plazos y los intereses de la deuda
+@@@ ecp-0026
+@t
+- **Supresión del artículo 135 de la Constitución Española**, reformado por PP y PSOE, que establece como prioridad máxima reducir el déficit y no reducir el paro o garantizar los derechos básicos.
+@q
+Supresión del artículo 135 de la Constitución Española, reformado por PP y PSOE, que establece como prioridad máxima reducir el déficit
+@@@ ecp-0027
+@t
+- **Revisar los objetivos de déficit considerando la sostenibilidad** en términos de vencimientos por periodo y no en términos de cantidad total contra el PIB.
+@@@ ecp-0028
+@t
+- **Subordinar los importes máximos de intereses de la deuda a pagar** por periodo a la evolución del PIB estableciendo un techo y un suelo. Establecer un orden en la prioridad de pago a deudores y deudoras en caso de problemas de liquidez que discrimine en función de la localización y la naturaleza de la persona deudora. Aquellas que tengan la sede en paraísos fiscales o que estén inmersas en pleitos legales contra países por motivos fiscales obtendrán la peor ratio de prioridad.
+@@@ ecp-0029
+@t
+Desde los años 80 se ha estado intensificando el proceso de financiarización de la economía y se ha fomentado la libertad de movimientos de capitales, y se ha permitido a los bancos eludir el control legislativo de los estados. La crisis financiera de 2008 ha puesto en evidencia que se requiere una regulación adecuada y firme del sector financiero. La ausencia de esta regulación y las relaciones incestuosas que se han producido entre el poder financiero y el poder político han derivado en un rescate bancario monumental. Todas estas ayudas, no obstante, no han mejorado el acceso al crédito, y los bancos han priorizado las inversiones especulativas y han ahogado la economía. Frente a esta situación hay que impulsar un nuevo modelo financiero que tenga como prioridad el interés social frente a los beneficios privados de los accionistas. Esto pasa por:
+@@@ ecp-0030
+@t
+- **Constituir una banca pública** para dar una orientación del crédito de acuerdo con las necesidades sociales y que fomente una economía sostenible, canalizar el ahorro de las clases populares hacia inversiones éticas dando una nueva orientación social al crédito, y facilitar la creación de una banca pública por parte de la Generalitat de Catalunya.
+@@@ ecp-0031
+@t
+- **Priorizar, reforzar y promover el uso del sistema de finanzas éticas y cooperativas.**
+@@@ ecp-0032
+@t
+- **Recuperar el papel de las cajas de ahorros** limitando su actividad a un ámbito de proximidad y asegurando una gestión democrática y ciudadana y controles también democráticos y ciudadanos.
+@@@ ecp-0033
+@t
+- **Comprometer a las entidades financieras a facilitar el crédito necesario**, especialmente a los bancos que han sido rescatados.
+@@@ ecp-0034
+@t
+- **Someter a los bancos privados a una estricta regulación** para evitar que excedan un cierto volumen, limitando sus actividades especulativas y separando la banca comercial de la banca de inversión.
+@@@ ecp-0035
+@t
+- **Reinstaurar las limitaciones tradicionales de la actividad bancaria**, como son la separación entre banca comercial y banca de inversión, la prohibición de dar crédito a la bolsa y la obligación de consolidar en el balance todas las sociedades satélites (SIV).
+@@@ ecp-0036
+@t
+- **Prohibir en la bolsa las prácticas que de siempre se sabe que son nocivas** (venta a crédito, compra a crédito, etc.) y las inventadas recientemente, como los productos derivados y los sintéticos.
+@@@ ecp-0037
+@t
+- **Establecer tasas que graven** fuertemente las operaciones sin periodo de maduración y especialmente las relacionadas con el mercado intradía en la bolsa.
+@@@ ecp-0038
+@t
+- **Impulsar la existencia de muchas licencias bancarias en manos de bancos pequeños** que compitan entre ellos y que en caso de incumplimiento normativo puedan ser cerrados sin causar riesgo sistémico.
+@@@ ecp-0039
+@t
+La concentración del sistema financiero en unas pocas entidades financieras, así como el deficiente diseño del sistema monetario en la zona euro, permiten a los bancos someter a los estados a un chantaje permanente. Durante muchos años se ha hecho creer que la gestión pública era inherentemente ineficiente; no obstante, la crisis financiera ha demostrado la falsedad de esta premisa. Frente a esta situación hay que impulsar un nuevo modelo financiero que tenga como prioridad el interés social frente a los beneficios privados de los accionistas. La creación de una banca pública constituye un instrumento de poder en manos del Estado que le permite superar la presión de los mercados financieros privados sobre la economía nacional y permite impulsar políticas de carácter social y estratégico.
+
+La dirección de un banco público debe gozar de unos estatutos que reflejen el equilibrio entre la gestión técnica y eficaz y la vocación de servicio público que debe tener esta entidad.
+@@@ ecp-0040
+@t
+- **Impulsar el crédito teniendo como prioridad el interés social** y las inversiones a largo plazo de carácter estratégico y controlar los flujos financieros para reducir los capitales que se esconden en los paraísos fiscales.
+@@@ ecp-0041
+@t
+- **Utilizar el tipo de interés de forma progresiva**, rebajando los costes financieros a las familias con dificultades y a las pequeñas empresas y autónomos.
+@@@ ecp-0042
+@t
+- **Acceder a las líneas de crédito del BCE a tipo de interés preferente**, sin necesidad de ayudarse de los mercados privados de deuda.
+@@@ ecp-0043
+@t
+- **Movilizar los recursos financieros suficientes para recuperar** el control de los sectores estratégicos de la economía e incentivar el desarrollo de actividades productivas sostenibles, apostando por una renovación del sistema energético.
+@q
+Movilizar los recursos financieros suficientes para recuperar el control de los sectores estratégicos de la economía
+@@@ ecp-0044
+@t
+Las mal llamadas “políticas de austeridad” han supuesto en la práctica recortes de los servicios más esenciales. No podemos seguir dando pasos atrás en la conquista de servicios básicos, al contrario: hay que avanzar hacia unos servicios públicos más fuertes y universales. Proponemos:
+@@@ ecp-0045
+@t
+- **Establecer por ley que, independientemente de las reglas de gasto y equilibrio financiero, no se pueda reducir** por ningún nivel de administración el importe total anual del gasto en salud, en cuidados y en servicios sociales en los que tenga competencias, es decir, hacer imposibles por ley los “recortes” y tener garantizada la sostenibilidad de las políticas sociales y de salud.
+@@@ ecp-0046
+@t
+- **Aprobar una ley estatal básica de convergencia** con la media de la UE-15 en los niveles de servicios sociales, educación, salud y dependencia. Si hay incremento del PIB a nivel estatal, garantizar una equiparación progresiva del gasto en salud y servicios sociales per cápita con el nivel medio de la UE, como máximo en dos legislaturas. Se trata de revertir la situación actual por la que se condiciona el estado del bienestar a los menguantes recursos fiscales
+@@@ ecp-0047
+@t
+Se trata de una propuesta rigurosa y ambiciosa que implica la creación de puestos de trabajo en el conjunto del estado a lo largo de esta legislatura. Representa una mejora de la igualdad de oportunidades entre mujeres y hombres, un refuerzo del Estado del bienestar y la orientación de nuestro país hacia un modelo económicamente más sostenible, hacia la economía verde. La propuesta se basa en la imprescindible modernización del modelo productivo. Este nuevo empleo es menos vulnerable a las situaciones de crisis: una estrategia para no recaer en los errores que han llevado a nuestro país a la peor crisis económica.
+@@@ ecp-0048
+@t
+- Sector del cuidado de niños y niñas de 0 a 3 años. Aumentar la tasa de escolarización hasta el nivel de los países europeos avanzados. — En los países más avanzados, hasta dos terceras partes de los niños y las niñas de menos de 3 años asisten a guarderías 30 horas semanales o más. De media se crea un puesto de trabajo por cada 9 niños/as atendidos/as.
+@@@ ecp-0049
+@t
+- Reforzar el sector escolar de 3 a 18 años, reducir el fracaso escolar a la mitad, como en Europa. Potenciar el conocimiento de idiomas extranjeros. — Igualar la ratio de personas ocupadas en sector educativo por habitante de la UE-15.
+@@@ ecp-0050
+@t
+- Ámbito de la formación no obligatoria. Mejorar la cualificación y la empleabilidad de la fuerza laboral mediante la educación permanente y continua, y reducir la precarización de la enseñanza universitaria. — Equipararse con la UE-15 en la formación continua no reglada del 25 % de la fuerza laboral.
+@@@ ecp-0051
+@t
+- Sector de la dependencia y el cuidado de las personas mayores. Profesionalizar el sector informal, atender las necesidades existentes y aumentar la tasa de actividad de las mujeres que abandonan el trabajo para cuidar de familiares mayores. — Extrapolación al conjunto del estado del informe del Consejo de Trabajo, Económico y Social de Cataluña de 2008 sobre el sector de la dependencia cuantificando los puestos de trabajo que se crearán en Cataluña.
+@@@ ecp-0052
+@t
+- Avanzar en la convergencia en gasto sanitario con la Europa avanzada en el sector sanitario y sociosanitario. — Igualar la ratio de personas ocupadas por habitante de la UE-15 en el sector sanitario y de servicios sociales.
+@@@ ecp-0053
+@t
+- Servicios públicos asociados a la justicia, la inspección (fiscal, laboral, ambiental) y el apoyo a políticas laborales activas (asesoría en empleabilidad). Converger en calidad y eficacia de la prestación de los servicios públicos con los países avanzados. — Estas carencias de personal en diferentes servicios públicos forman parte del gran diferencial con los países de la UE-15 en cuanto a personal al servicio de las administraciones públicas. Por lo que respecta al personal orientador, en España hay una persona por cada 190 paradas, en Holanda una cada 60, en el Reino Unido una cada 34, en Alemania una cada 31 y en Francia una cada 12. La IHE (Inspectores de Hacienda del Estado) reclama incrementar la plantilla de inspectores/as y personal técnico de apoyo en 5.600 efectivos para España.
+@@@ ecp-0054
+@t
+- Recuperar empleo en el sector primario, mediante una revalorización y una rentabilización social de las actividades, en estrecha colaboración con las industrias agroalimentarias de calidad, el sector de energías renovables (biomasa, biocombustibles, etc.) y el sector de los servicios (turismo, educación, etc.). — Datos del informe sobre empleo verde del Observatorio de la Sostenibilidad español y el informe del Instituto Sindical de Trabajo, Ambiente y Salud sobre empleo en energías renovables, en el sector de la biomasa y los biocarburantes.
+@@@ ecp-0055
+@t
+- Políticas de sostenibilidad: energías renovables e industrias y servicios complementarios, nuevas redes de distribución energética inteligentes, generalización de los gestores energéticos para viviendas, industrias y equipamientos públicos, incremento del reciclaje hasta los niveles europeos avanzados. — Datos del informe sobre empleo verde del Observatorio de la Sostenibilidad español y el informe ISTAS sobre empleo en energías renovables.
+@@@ ecp-0056
+@t
+- Reconversión del sector de la construcción en rehabilitación energética de edificios. — Aplicar la ratio de personas trabajadoras/vivienda al parque público de vivienda pendiente de crear en España. La agencia catalana de la vivienda gestiona actualmente unas 14.000 viviendas de
+ - Potenciar la creación de nuevas empresas y, en especial, las de economía social para generar, conjuntamente con los efectos de la reactivación derivada de la creación de puestos de trabajo de los objetivos anteriores, puestos de trabajo adicionales, en especial en los sectores quinario, de servicios e industrias auxiliares empresariales y de servicios personales, impulsando también el cambio de hábitos de consumo hacia un modelo más sostenible.
+ - Alquiler público y otras 600 actuaciones (rehabilitaciones, etc.) con una plantilla de 350 trabajadores y trabajadoras, o sea, 36 viviendas por persona empleada. Con esta ratio 3000 nuevos gestores/as darían para 108.000 viviendas. En la ciudad de Nueva York, el patronato de vivienda pública gestiona 178.000 apartamentos de alquiler y 97.000 subvenciones a la vivienda, con 11.600 empleados y empleadas en plantilla (es el patronato de vivienda más grande de los Estados Unidos), con una ratio de 24 empleados y empleadas por vivienda gestionada.
+@@@ ecp-0057
+@t
+- Infraestructuras públicas asociadas al nuevo modelo de sostenibilidad. Incremento del empleo ligado a la movilidad sostenible (redes ferroviarias y de transporte colectivo, redes de electricidad para enchufar los vehículos, logística intermodal, y adaptación de las infraestructuras al cambio climático). Los planes de infraestructuras públicas anunciados, descontados los últimos recortes, con gran parte de financiación privada, también deben facilitar la creación de estos puestos de trabajo adicionales. — Previsiones de nueva contratación del Ministerio de Fomento aplicadas a una mayor inversión de infraestructuras.
+@@@ ecp-0058
+@t
+- Empleo cualificado en los sectores I+D, TIC y financiero. Avanzar hacia el 3 % de gasto en I+D. — Convergencia con la UE-15.
+@@@ ecp-0059
+@t
+- Potenciar la creación de nuevas empresas y, en especial, las de economía social para generar, conjuntamente con los efectos de la reactivación derivada de la creación de puestos de trabajo de los objetivos anteriores, puestos de trabajo adicionales, en especial en los sectores quinario, de servicios e industrias auxiliares empresariales y de servicios personales, impulsando también el cambio de hábitos de consumo hacia un modelo más sostenible.
+@@@ ecp-0060
+@t
+Impulsar el reparto del trabajo y tender a la reducción generalizada de la jornada laboral sin reducción de sueldos que permitiría crear nuevos puestos en sectores tradicionales (básicamente en servicios: comercio, turismo, logística, etc.) adicionales a los previstos en los objetivos anteriores —el resto se crearían entre los nuevos puestos generados en los objetivos específicos de la Estrategia para la creación de empleo y el cambio de modelo productivo, entre los sectores público y privado.
+
+También, de forma específica, hacemos una apuesta firme por un modelo global de turismo sostenible, tanto en la vertiente medioambiental como social, cultural y patrimonial, responsable con el medio, con el vecindario, el entorno, las costumbres y las tradiciones arraigadas en el territorio. Apostamos por un turismo inclusivo, justo, fiscalmente redistributivo, que aporte beneficios a la comunidad y al bien común. Un modelo turístico que vele por unas condiciones laborales justas para las personas trabajadoras del sector. Las competencias del Estado español en este campo son limitadas, pero en todo caso el área de promoción debe ser coherente con estos principios.
+
+Financiación:
+@@@ ecp-0061
+@t
+- **Inversión pública**.
+@@@ ecp-0062
+@t
+- **Una parte de las inversiones en modernización energética** debe ser autofinanciada con el propio rendimiento, en forma de ahorro eléctrico.
+@@@ ecp-0063
+@t
+- **Buscar la complicidad e inversión privada** del sector afín a este nuevo modelo productivo y de la economía social.
+@@@ ecp-0064
+@t
+- Hay que **tener en cuenta el retorno fiscal de los puestos de trabajo creados**, mucho del empleo creado pasará de ser receptor de un subsidio de paro a ser aportador fiscal mediante el pago del IRPF.
+@@@ ecp-0065
+@t
+Hay que recuperar la vocación industrial, que en los últimos años ha sido ignorada y sustituida por proyectos de la economía especulativa, que han generado puestos de trabajo sin valor añadido y con salarios bajos.
+@@@ ecp-0066
+@t
+- Realizar las inversiones en infraestructuras pendientes necesarias para favorecer el desarrollo industrial y la exportación: el corredor mediterráneo, el tercer hilo en Tarragona, el transporte de mercancías por ferrocarril, la adecuación de los polígonos industriales.
+@@@ ecp-0067
+@t
+- Impulsar sectores industriales emergentes (biomédica, renovables, tecnologías de la información y la comunicación, videojuegos...), apostando por la innovación y la investigación y por la transferencia de conocimientos entre la universidad y la industria de acuerdo con la Estrategia Europea 2020, por las energías renovables, por la electrificación del transporte, etc.
+@@@ ecp-0068
+@t
+- Impulsar la creación de cooperativas y de empresas de economía social y solidaria como herramienta para los procesos de reconversión empresarial, velando por la participación de las personas trabajadoras en los procesos, y de reindustrialización.
+@@@ ecp-0069
+@t
+- Aprovechar las posibilidades de los nuevos fondos estructurales y sociales de la Unión Europea para consolidar y potenciar proyectos industriales que favorezcan la implantación de una economía verde.
+@@@ ecp-0070
+@t
+- Promover la creación de clústeres que vinculen industrias tradicionales con industrias emergentes relacionadas, con el fin de fomentar la innovación y la transformación industrial en el conjunto de la economía, aprovechando la aplicación de tecnologías de propósito general vinculadas a las industrias emergentes.
+@@@ ecp-0071
+@t
+- Fomentar proyectos de investigación conjunta entre universidades, PYMES y organizaciones con capacidad para adaptar la investigación universitaria a las necesidades empresariales (la red de centros Eurecat, empresas de servicios intensivos en conocimiento). Estos proyectos deberían fomentar la innovación en industrias emergentes, pero también en industrias tradicionales, con el fin de fomentar su transformación y adaptación a los cambios económicos.
+@@@ ecp-0072
+@t
+- Incrementar los recursos destinados a la red de centros Eurecat, con la finalidad de fomentar su capacidad de investigación, y su capacidad de aportar servicios a las empresas, en particular a las PYMES de industrias emergentes y tradicionales. El objetivo es incrementar la capacidad de los centros Eurecat para ayudar a la innovación en Pymes de industrias emergentes y tradicionales.“
+@@@ ecp-0073
+@t
+Según el Instituto Nacional de Estadística el 95 % de todas las empresas del Estado Español son autónomas, microempresas y pequeñas empresas. El grueso del empleo lo generan estas unidades productivas, que a diferencia de las grandes empresas no reciben prácticamente ningún apoyo institucional. Los principales problemas que afectan a este sector productivo son la caída de la facturación como consecuencia de los recortes salariales, la morosidad derivada de un sistema de pago obsoleto y desequilibrado, la falta de acceso a financiación en condiciones óptimas motivada por la negligencia del sistema financiero privado que prioriza las inversiones especulativas frente a la función social de dar crédito al tejido productivo y por la competencia desleal de las economías de escala que deslocalizan la producción a entornos geográficos donde no se respetan los derechos laborales. Si queremos impulsar la contratación indefinida y de calidad es necesario apoyar institucionalmente al tejido productivo que constituyen la pequeña empresa y los autónomos y autónomas. Para ello, proponemos:
+@@@ ecp-0074
+@t
+- Mejorar el acceso a la financiación a través de la futura banca pública y el Instituto de Crédito Oficial desvinculando el patrimonio familiar en los avales.
+@@@ ecp-0075
+@t
+- Establecer cuotas de la Seguridad Social porcentuales y progresivas en función del rendimiento neto. Estudiar la equiparación de las prestaciones del Régimen Especial de Trabajadores Autónomos con el Régimen General de la Seguridad Social. Posibilitar el pago trimestral, en lugar de mensual, de las cotizaciones, y solo desde el inicio de la actividad, y simplificar los trámites. Analizar la posibilidad de desarrollar un régimen de cotizaciones a tiempo parcial.
+@q
+Establecer cuotas de la Seguridad Social porcentuales y progresivas en función del rendimiento neto.
+@@@ ecp-0076
+@t
+- Promover un plan de microcréditos a autónomos y pymes, a partir de planes de negocio y estudios de viabilidad que demuestren una orientación estratégica y operativa para conseguir reflotar técnica y comercialmente cada empresa dentro de los mercados elegidos.
+@@@ ecp-0077
+@t
+- Dar apoyo con seguros públicos a las pequeñas empresas y autónomos y autónomas frente a los impagos, y legislar para evitar los abusos en los pagos a plazo.
+@@@ ecp-0078
+@t
+- Ley de Segunda Oportunidad, también para pymes y autónomos. Impulsar esta reestructuración mediante un verdadero régimen de segunda oportunidad y un proceso simplificado de reestructuración y cancelación de deudas, tanto para personas físicas como para personas jurídicas, que realmente las libere de deudas pasadas, una vez que la situación de quiebra es efectiva. Los procesos de resolución deberán incluir todas las deudas generadas en la actividad anterior, incluidas las deudas con la Seguridad Social y con Hacienda.
+@@@ ecp-0079
+@t
+- Introducir el criterio del IVA de caja como universal y obligatorio. Tal y como está planteado actualmente, el IVA de caja no es útil para las pymes, porque las grandes empresas rechazan a las pymes que lo utilizan para poder deducir el IVA antes de pagar las facturas. La única forma de hacer que resulte efectivo es hacerlo obligatorio para todas las empresas.
+@@@ ecp-0080
+@t
+- Modificar la ley concursal para garantizar que los créditos pendientes de cobro por parte de los autónomos y autónomas dependientes tengan la misma prioridad y consideración que las deudas salariales.
+@@@ ecp-0081
+@t
+- Velar por un buen funcionamiento y hacer un seguimiento de la prestación por cese de actividad, que generará posibles beneficiarios a partir de noviembre de este año (Mutuas de Accidentes de Trabajo y Seguridad Social).
+@@@ ecp-0082
+@t
+- Impulsar una modificación del Estatuto del Trabajo Autónomo que garantice y amplíe los derechos de los autónomos y autónomas dependientes y del colectivo que se puede incluir bajo esta denominación.
+@@@ ecp-0083
+@t
+- Impulsar la reivindicación de que los autónomos y autónomas en situación de cese de la actividad profesional tengan derecho, en las mismas condiciones que las personas provenientes del mundo asalariado, al acceso a las prestaciones no contributivas y a los subsidios existentes en cada momento.
+@@@ ecp-0084
+@t
+- Modificar la normativa para ampliar el actual plazo a un mínimo de 5 años, a fin de que las personas asalariadas, con derecho a prestación por desempleo y que sin agotarla se hayan establecido como autónomas y cesen posteriormente en la actividad como tales, puedan cobrar las prestaciones suspendidas y no agotadas en su día.
+@@@ ecp-0085
+@t
+- Modificar la actual normativa de las mutuas para que los autónomos y autónomas también puedan acceder, como las empresas, a los órganos de gobierno y control.
+@@@ ecp-0086
+@t
+- Establecer un plan específico para la detección de falsos autónomos y autónomas y el reconocimiento de la condición de trabajadores asalariados con los derechos inherentes.
+@@@ ecp-0087
+@t
+En los últimos años hemos notado los efectos de la falta de regulación, control y participación ciudadana sobre sectores estratégicos de la sociedad, que tienen un papel esencial en la garantía de los derechos fundamentales y también en el funcionamiento del conjunto de la economía de un estado. Esto es producto de la ola privatizadora y desreguladora que ha dejado cuestiones clave como la electricidad, el gas o el agua en manos de grandes empresas privadas que solo buscan obtener el máximo beneficio. Es necesario que la ciudadanía vuelva a poder actuar sobre estos sectores clave para ponerlos al servicio de la gente, en un doble sentido:
+@@@ ecp-0088
+@t
+- Reapropiación pública de sectores estratégicos como el agua, el gas o la electricidad. Esto implica en algunos casos, como en la energía, la creación de un operador público potente, que recupere la propiedad pública de la red eléctrica y actúe atendiendo a necesidades e intereses sociales. En otros casos implicará que la propiedad y la gestión no puedan caer en manos de intereses lucrativos, como en el caso del apoyo a la remunicipalización del agua. Estos procesos se deben llevar a cabo mediante el diálogo social y garantizando la continuidad de las plantillas y el reconocimiento de los derechos laborales adquiridos.
+@q
+Reapropiación pública de sectores estratégicos como el agua, el gas o la electricidad. Esto implica en algunos casos, como en la energía, la creación de un operador público potente
+@q
+la propiedad y la gestión no puedan caer en manos de intereses lucrativos, como en el caso del apoyo a la remunicipalización del agua
+@@@ ecp-0089
+@t
+- Participación del tejido social y de economía social: para una gestión conveniente de estos servicios queremos que no solo participen en ella las instituciones públicas sino también el tejido social y ciudadano, los agentes sociales, así como las empresas de la economía social y colaborativa, que incorporen las necesidades de la mayoría de la ciudadanía en las decisiones sobre su gestión.
+@@@ ecp-0090
+@t
+- Mejorarlo para hacerlo más justo, sostenible y competitivo, frenando la implantación desmesurada de grandes cadenas, centros comerciales alejados de la trama urbana consolidada, creando servicios que den valor añadido al comercio local y de proximidad, garantizando el acceso a la financiación, al asociacionismo comercial y a la formación continuada, y facilitando el relevo generacional.
+@@@ ecp-0091
+@t
+- Garantizar la capacidad de decisión del Gobierno Catalán sobre las condiciones de acceso y de ejercicio de la actividad económica, derogando los aspectos de la Ley 20/2013 de garantía de la unidad de mercado que lo impiden y que imponen la “licencia comercial única”.
+@q
+Garantizar la capacidad de decisión del Gobierno Catalán sobre las condiciones de acceso y de ejercicio de la actividad económica, derogando los aspectos de la Ley 20/2013 de garantía de la unidad de mercado que lo impiden
+@@@ ecp-0092
+@t
+- Mantener las limitaciones a la instalación de equipamientos comerciales fuera de la trama urbana consolidada (TUC) y controlar las operaciones urbanísticas de gran magnitud que llevan aparejadas actuaciones comerciales siguiendo este modelo.
+@@@ ecp-0093
+@t
+- Modificar la legislación laboral pertinente con el fin de mejorar las condiciones laborales de las personas trabajadoras del sector especialmente las autónomas y las que trabajan en la gran distribución.
+@@@ ecp-0094
+@t
+- Territorializar todos los recursos que el Estado destina a políticas de comercio con el fin de que las gestione directamente la Generalitat de Catalunya a partir de la realidad y las necesidades del sector.
+@@@ ecp-0095
+@t
+- Favorecer el modelo comercial propio integrado en la ciudad, de proximidad y de calidad, que respete los derechos de las personas consumidoras y trabajadoras, derogando los aspectos del RD 20/2012 que lo impiden, como la libertad de horarios, los periodos de rebajas, etc.
+@q
+que respete los derechos de las personas consumidoras y trabajadoras, derogando los aspectos del RD 20/2012 que lo impiden, como la libertad de horarios, los periodos de rebajas, etc.
+@@@ ecp-0096
+@t
+Reformar el sistema y la administración fiscales con el fin de alcanzar la suficiencia financiera de las administraciones públicas y el equilibrio presupuestario y llegar a una fiscalidad más justa, igualitaria y progresiva, aumentando el peso de los impuestos directos, luchando de forma efectiva contra el fraude y la evasión fiscales, y modernizando el sistema tributario en su conjunto dentro del marco europeo y estatal debidamente armonizados. Hoy, la causa principal del déficit público es el nivel elevado de fraude fiscal que realizan, principalmente, las grandes fortunas y los grandes grupos empresariales, y una economía sumergida equivalente al 23 % del PIB.
+
+Por eso nos comprometemos a:
+@@@ ecp-0097
+@t
+- Crear censos obligatorios de bienes y derechos radicados en el Estado y fuera.
+@@@ ecp-0098
+@t
+- Luchar decididamente contra los paraísos fiscales. Priorizar decididamente las entidades financieras y empresas que no operen en paraísos fiscales. No reconocer personalidad jurídica a las sociedades constituidas en paraísos fiscales para intervenir en el tráfico mercantil español.
+@@@ ecp-0099
+@t
+- Reducir al máximo los pagos en efectivo, avanzar hacia un modelo de transacciones electrónicas 100 %.
+@@@ ecp-0100
+@t
+- Hacer las reformas legales necesarias para poder investigar el fraude fiscal internacional, sea cual sea el origen de la información que lo denuncia, y evitar que grandes defraudadores queden sin pena por cuestiones formales.
+@@@ ecp-0101
+@t
+- Introducir mecanismos para impedir la ingeniería fiscal.
+@@@ ecp-0102
+@t
+- Hacer la inspección fiscal inmediata de los patrimonios y las rentas que declararon los amnistiados fiscales del PP.
+@@@ ecp-0103
+@t
+- Crear una oficina antifraude (OAF) a nivel estatal adscrita y dependiente de la Dirección General de la AEAT. Sería un organismo multidisciplinar con competencias de investigación del fraude fiscal organizado y del contrabando y el blanqueo de capitales asociado, encargado del auxilio judicial, y con funcionarios/as propios y el Ministerio Fiscal.
+@@@ ecp-0104
+@t
+- Incrementar fuertemente los efectivos humanos y los recursos técnicos y legales de la Agencia Estatal de Administración Tributaria y de los órganos autonómicos equivalentes con el fin de perseguir el fraude fiscal y la economía sumergida. Las agencias y las inspecciones tributarias autonómicas deberán trabajar coordinadamente con la Agencia Estatal de Administración Tributaria y otros organismos de fuera de España para cooperar en la lucha contra el fraude fiscal y luchar contra la evasión fiscal. Reduciendo un 30 % el fraude fiscal obtendríamos alrededor de 27.000 millones de euros si consideramos el fraude fiscal de 90.000 millones de euros estimado en España para 2013.
+@@@ ecp-0105
+@t
+- Aprobar un nuevo estatuto orgánico para la AEAT de manera que se convierta en una administración tributaria al servicio del estado pero independiente políticamente, y al servicio de todos los niveles de administraciones públicas.
+@@@ ecp-0106
+@t
+Disponer de un Estado del bienestar al nivel de los estándares europeos requiere una fiscalidad que tenga capacidad de suministrar los recursos necesarios y que cumpla con el principio de progresividad (quien más tiene y gana más contribuye), que recupere la capacidad recaudatoria perdida y la aumente, y que incorpore también a la reforma fiscal la perspectiva de género. Hay que aumentar los ingresos con el fin de financiar y consolidar el Estado del Bienestar que es fruto de las luchas de todos y todas.
+@q
+requiere una fiscalidad que tenga capacidad de suministrar los recursos necesarios y que cumpla con el principio de progresividad (quien más tiene y gana más contribuye), que recupere la capacidad recaudatoria perdida y la aumente
+@@@ ecp-0107
+@t
+- Eliminar los beneficios fiscales de todo el sistema tributario español que no correspondan a finalidades de carácter exclusivamente de interés y contenido sociales o ecológicos. Especialmente, hay que eliminar el régimen de las Empresas de Tenencia de Valores Extranjeros (ETVE), que supone un vehículo societario offshore para la elusión fiscal internacional; y el régimen de exenciones en el IRPF, que permite a las personas que se desplazan a trabajar a España y tienen rentas de hasta 600.000€ anuales pagar un tipo marginal máximo del 24 % y no tributar en España por las rentas generadas en otros países.
+@@@ ecp-0108
+@t
+- Para eliminar la discriminación que sufren las rentas del trabajo en relación con las del capital en el IRPF proponemos converger entre los tipos impositivos de ambos tipos de rendimientos.
+@q
+Para eliminar la discriminación que sufren las rentas del trabajo en relación con las del capital en el IRPF proponemos converger entre los tipos impositivos de ambos tipos de rendimientos
+@@@ ecp-0109
+@t
+- Garantizar un trato igualitario en el impuesto de Sociedades para las sociedades productivas y las de inversión, y que estas tributen al mismo tipo que las productivas. En este sentido, estaríamos hablando de eliminar los privilegios fiscales de las Sociedades de Inversión de Capital Variable (SICAV, tipo de gravamen 1 %) y de las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario (SOCIMI, tipo del 0 %) o de otras figuras societarias que se gravan al 18 %.
+@q
+eliminar los privilegios fiscales de las Sociedades de Inversión de Capital Variable (SICAV, tipo de gravamen 1 %) y de las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario (SOCIMI, tipo del 0 %)
+@@@ ecp-0110
+@t
+- Gravar en mayor medida los niveles más altos de renta en el IRPF. En este sentido, proponemos un nuevo tramo en el IRPF con un tipo marginal del 50 % para rentas superiores a 100.000 € anuales, en convergencia con los países nórdicos.
+@q
+proponemos un nuevo tramo en el IRPF con un tipo marginal del 50 % para rentas superiores a 100.000 € anuales
+@@@ ecp-0111
+@t
+- Crear un impuesto que supere el antiguo impuesto de Patrimonio, con el nuevo Impuesto sobre la Riqueza (IR) cedido al 100 % a las comunidades autónomas.
+@q
+Crear un impuesto que supere el antiguo impuesto de Patrimonio, con el nuevo Impuesto sobre la Riqueza (IR) cedido al 100 % a las comunidades autónomas
+@@@ ecp-0112
+@t
+- Crear un impuesto que grave las entidades financieras y las entidades vinculadas por la posesión sin ocupar o por las plusvalías obtenidas con la venta de viviendas situadas en el estado español y adquiridas en ambos casos mediante procesos hipotecarios, desahucios o daciones en pago de deudas. El impuesto tendría dos hechos imponibles: Por la propiedad de las viviendas descritas anteriormente que a los seis meses de la adquisición no se hayan vendido o no estén alquiladas a precios sociales (hasta 500 euros/mes) se gravará la propiedad de la vivienda con un impuesto creciente en función del tiempo que quede vacía.
+@q
+se gravará la propiedad de la vivienda con un impuesto creciente en función del tiempo que quede vacía
+@@@ ecp-0113
+@t
+- Por el incremento de valor obtenido por el propietario o propietaria con la venta de las viviendas descritas antes, que será calculado como diferencia entre el valor registral de adquisición por parte de la entidad financiera o de la entidad vinculada y el valor real de mercado en la venta a un tercero o tercera, se gravará este beneficio al tipo único del 99 % de la plusvalía obtenida.
+@@@ ecp-0114
+@t
+- Incorporar una modificación al actual impuesto estatal sobre los depósitos de la banca consistente en: Cederlo a las comunidades autónomas de acuerdo con el criterio del lugar de residencia del titular de los depósitos.
+@@@ ecp-0115
+@t
+- Establecer dos tramos impositivos de acuerdo con el dinero que en forma de depósitos de terceros gestionan las entidades: hasta 600 millones, del 0,4 %, y más de 600 millones, del 0,5 %.
+@@@ ecp-0116
+@t
+- En la medida en que rechazamos el incremento del IVA impuesto por el PP y proponemos la derogación del RD 20/2012, porque consideramos que es un incremento fiscal injusto e indiscriminado que está afectando mayoritariamente a las clases populares, restituir el tipo de IVA reducido y superreducido para todos los bienes que han cambiado de clasificación, como los servicios culturales, el material escolar, las gafas... Trabajar para impulsar las reformas legales necesarias en el Estado y en la UE para establecer un impuesto sobre los bienes de lujo con un tipo más elevado que el tipo normal.
+@@@ ecp-0117
+@t
+- Para avanzar en la equidad y hacer un IBI progresivo, establecer una escala de gravamen creciente en función del valor del inmueble, así como la potestad de establecer bonificaciones en función de las circunstancias económicas, personales y/o familiares.
+@@@ ecp-0118
+@t
+- Imponer de forma inmediata una Tasa Tobin sobre las Transacciones Financieras que además de garantizar ingresos también es una tasa para luchar contra la especulación financiera. Auditar los acuerdos bilaterales de doble imposición.
+@@@ ecp-0119
+@t
+- Evitar el dumping fiscal en los impuestos en los que las comunidades autónomas tengan capacidad normativa.
+@@@ ecp-0120
+@t
+- Establecer un impuesto específico sobre las ventas realizadas por Internet o mediante otros mecanismos de facturación desde sedes internacionales, que se pague en proporción de estas ventas en el propio país.
+@@@ ecp-0121
+@t
+Hay que introducir medidas nuevas de fiscalidad ambiental que promuevan los cambios en el comportamiento de las personas y las empresas hacia un consumo más responsable y que facilite la transición hacia una sociedad sostenible y hacia una reducción de la huella ecológica. La propuesta va en una doble vertiente, con modificaciones de algunos impuestos ya existentes y la inclusión de nuevas figuras impositivas. Por eso nos comprometemos a:
+@@@ ecp-0122
+@t
+- Aprobar un plan de incentivos fiscales específicos para fomentar la adquisición de vehículos eléctricos y a los vehículos adscritos a un régimen de carsharing reconocido por la autoridad municipal competente y la introducción de la euroviñeta con criterios de fiscalidad ambiental.
+@q
+la introducción de la euroviñeta con criterios de fiscalidad ambiental
+@@@ ecp-0123
+@t
+- Modificar los actuales impuestos: IRPF: introducir una deducción por adquisición de abonos de transporte público. Ampliar los supuestos de desgravación fiscal del IRPF para actuaciones e inversiones en fincas en custodia y espacios naturales protegidos.
+@@@ ecp-0124
+@t
+- IVA: aplicar el tipo normal en vez del reducido a los servicios como la fumigación de plantaciones o el transporte aéreo, y aplicar, en cambio, el reducido a las rehabilitaciones y las viviendas protegidas.
+@@@ ecp-0125
+@t
+- Impuesto sobre determinados medios de transporte (matriculación): eliminar la exención de la que gozaban hasta ahora todas las embarcaciones de recreo y las aeronaves, y vehículos y motocicletas, y reforzar el vínculo entre el tipo impositivo y las emisiones de CO2 aumentando el número de categorías.
+@@@ ecp-0126
+@t
+- Modificar los impuestos locales con el fin de bonificar las inversiones en instalaciones de ahorro, de eficiencia y que introduzcan las renovables.
+@@@ ecp-0127
+@t
+- Tender progresivamente a nivelar el impuesto sobre el petróleo y el gasóleo con la media europea, en función de las emisiones contaminantes, y crear un impuesto sobre la energía nuclear y el almacenamiento de residuos radiactivos, cuya recaudación se destinaría en parte a un fondo, gestionado por las comunidades autónomas, para el desarrollo alternativo de las zonas donde se sitúan las centrales, para mejorar su tejido económico.
+@q
+crear un impuesto sobre la energía nuclear y el almacenamiento de residuos radiactivos
+@@@ ecp-0128
+@t
+- Aprobar un impuesto por el vertido y la incineración de residuos, cuyos ingresos se cederían a las comunidades autónomas si no lo tienen ya establecido.
+@@@ ecp-0129
+@t
+- Crear un impuesto sobre sustancias de elevado nivel de preocupación, como las clasificadas por la normativa como carcinógenas, mutágenas o tóxicas para la reproducción.
+@@@ ecp-0130
+@t
+- Crear un gravamen sobre las actividades que se benefician directa o indirectamente del patrimonio natural para financiar la creación de un fondo público de conservación. Esta propuesta ya se lleva a cabo en países como Austria.
+@@@ ecp-0131
+@t
+La economía social, solidaria y colaborativa constituye una realidad empresarial transformadora basada en la autogestión y la cogestión, en la toma democrática de decisiones, en la propiedad en manos de los trabajadores y trabajadoras y cooperativistas que adquieren la capacidad de decisión sobre la empresa y la manera de organizarse. Promueve por tanto la primacía de la persona y del objeto social por encima del capital, la adhesión voluntaria y abierta, el control democrático por sus integrantes, la conjunción de los intereses de las personas usuarias y del interés general, la defensa y aplicación de los principios de solidaridad y responsabilidad, autonomía de gestión e independencia respecto de los poderes públicos y el destino de los excedentes a la consecución de los objetivos a favor del desarrollo sostenible, del interés de sus integrantes y del interés general.
+@@@ ecp-0132
+@t
+La economía social y solidaria tiene un peso importante en la economía del país. Representa como mínimo el 12 % del PIB en facturación y 2.210.000 puestos de empleo. Pero aspiramos a hacer que esta realidad represente como mínimo el 30 % del PIB a partes iguales con la economía pública y con una economía convencional mucho más responsable. Proponemos hacerlo mediante las siguientes medidas:
+@@@ ecp-0133
+@t
+- Impulsar políticas específicas de financiación para el sector por medio de la aplicación de deducciones en el impuesto de la Renta de las Personas Físicas para la inversión tanto en capital social como en préstamo en cualquiera de sus modalidades a cooperativas, sociedades laborales, empresas de inserción y centros especiales de empleo, equiparables a las deducciones por inversión en empresas nuevas o de reciente creación.
+@@@ ecp-0134
+@t
+- Potenciar la puesta en marcha de fondos de inversión sociales por medio de una normativa propia y de estímulos fiscales.
+@@@ ecp-0135
+@t
+- Diseñar políticas que faciliten que empresas en crisis puedan ser recuperadas por personas trabajadoras por medio de cooperativas de trabajo asociado.
+@@@ ecp-0136
+@t
+- Establecer programas de ayudas a entidades representativas de la economía social para la creación de plataformas empresariales que posibiliten la intercooperación, creando sinergias que mejoren la capacidad competitiva de las empresas de economía social.
+@@@ ecp-0137
+@t
+Del mismo modo que es necesario un cambio político, es necesario un cambio económico. La política económica no solo “no funciona” sino que refuerza un modelo productivo que tiene —ya de antes de la crisis— graves problemas estructurales que lo hacen insostenible (especialización en sectores de escaso valor añadido, productividad débil, dependencia energética, debilidad externa) y caduco, ya que no aprovecha las ventajas comparativas de la sociedad catalana hacia la creatividad social y la innovación económica. Pese a la retórica de las reformas económicas, el Gobierno no ha abordado estos problemas.
+@@@ ecp-0138
+@t
+Mientras tanto crece la producción colaborativa procomún basada en el conocimiento abierto. Las posibilidades de comunicación que han abierto las nuevas tecnologías han tenido como resultado un aumento de dinámicas de agrupación y colaboración alrededor de objetivos o intereses comunes, lo que se ha traducido en un nuevo modelo productivo y de distribución en torno a la construcción colaborativa de recursos. El modelo de producción procomún entre iguales se refiere a la producción y compartición de recursos comunes a partir de la colaboración (en ocasiones a gran escala) de individuos a través de plataformas en línea. Hay varias tendencias: la producción colaborativa de recursos de conocimiento abierto, la economía colaborativa basada en un modelo de consumo que favorece la compartición de recursos, la financiación colectiva o las monedas sociales. Este nuevo modelo productivo ha tenido un gran impacto en industrias como la de producción de software en el que se ha convertido en un referente clave, y se está cuestionando la producción de otros contenidos audiovisuales y de conocimiento (por ejemplo en el sector educativo y académico, aunque este último sector está mostrando más reticencias al cambio). Ahora bien, hay que desenmascarar y rechazar la falsa economía colaborativa de aquellas corporaciones sustentadas por grandes firmas de capital riesgo que operan a escala global desafiando las leyes fiscales y laborales y precarizando las condiciones laborales de trabajadores y trabajadoras. En este sentido, creemos que es un excelente fundamento la Declaración impulsada por el Ayuntamiento de Barcelona sobre los Principios y Compromisos de las Ciudades Colaborativas, que busca proteger los derechos de los vecinos y vecinas y los trabajadores y trabajadoras.
+@@@ ecp-0139
+@t
+Las nuevas modalidades de producción requieren, por un lado, una regulación adecuada de las actividades. Sobre todo respecto a la regulación de la actividad de las empresas transnacionales que ofrecen infraestructura y servicios a la economía procomún en Cataluña. Cataluña ha sido una región clave en Europa en el desarrollo de este modelo, con un gran capital creativo y de innovación, y ha contado con un gran potencial para la consolidación de un sector productivo robusto y para consolidarse como región de referencia en el mundo. El sector puede ser un motor de internacionalización y de aumento de las exportaciones catalanas.
+
+Por todo ello proponemos una nueva ley de promoción de la economía colaborativa y procomún que contemple:
+@@@ ecp-0140
+@t
+- Promocionar el procomún como tercer modelo productivo, que refuerza una economía más social y eficiente y que da una salida propública y de apertura de las administraciones en la involucración de la ciudadanía en la resolución de problemas públicos. La promoción desde las administraciones de modelos de economía colaborativa en la vertiente procomún, basados en la promoción del conocimiento. El conocimiento abierto se basa en unas condiciones de acceso que favorecen el uso y la reutilización de los recursos (copyleft frente a copyright a través de licencias como la GPL o las licencias Creative Commons), y que concibe el conocimiento como un bien común. Las nuevas tecnologías han abierto muchas oportunidades para democratizar el acceso al conocimiento y a los medios de producción. El conocimiento abierto incentiva la creatividad y la innovación.
+@@@ ecp-0141
+@t
+- Impulsar nuevos indicadores de valor.
+@@@ ecp-0142
+@t
+- Regular para potenciar la figura del ciudadano o ciudadana como generador de valor. Reconocer el valor procomún generado. Favorecer la actividad económica colaborativa y en red y autónoma (autónomos).
+@@@ ecp-0143
+@t
+- Potenciar las ciudades colaborativas. Dotar a las ciudades y poblaciones de protocolos que permitan tener iniciativas de cuidados y cubrir necesidades en el espacio común.
+@@@ ecp-0144
+@t
+- Favorecer la creación de nuevos sistemas de distribución colaborativos y basados en la inteligencia colectiva para promover redes colaborativas globales en favor de la producción y el consumo locales, y las pymes (frente a grandes conglomerados económicos deslocalizados).
+@@@ ecp-0145
+@t
+- Desarrollar un plan de economía colaborativa procomún basada en el conocimiento abierto. Este plan debe desarrollar un modelo productivo integral y sostenible basado en el conocimiento colaborativo y libre (que garantice los derechos de uso, copia, modificación y redistribución).
+@@@ ecp-0146
+@t
+- Se dará apoyo y se impulsará el emprendimiento colectivo en el sector de la economía colaborativa procomún, mediante el impulso de hubs (centros, comunidades) de innovación.
+@@@ ecp-0147
+@t
+- Se favorecerá el acceso a espacios de trabajo y de coworking (lugares de trabajo compartidos) en las incubadoras de emprendedores/as y empresas start-up, de manera que se llegue a crear una red de espacios de colaboración (Fablabs, makerspaces, etcétera) que permitan a pequeños y pequeñas emprendedoras la mutualización de recursos, el ofrecer servicios compartidos y el facilitar la innovación de forma descentralizada, de manera que la ciudadanía y el tejido productivo se beneficien de ello. Impulsaremos los fondos públicos de inversión en estos sectores y la colaboración público-privada en la generación de aplicaciones digitales de interés general.
+@@@ ecp-0148
+@t
+- Se promoverá la integración, la colaboración sectorial y la escalabilidad del sector (que permitan la mutualización de recursos, la oferta de servicios compartidos y la facilitación de la innovación de forma descentralizada). Promocionar Cataluña como una región favorable al procomún.
+@@@ ecp-0149
+@t
+- Se creará un clúster de innovación.
+@@@ ecp-0150
+@t
+- Se definirá un marco de desarrollo sectorial integrado basado en la integración de multitud de pequeños y pequeñas proveedoras de servicios para la creación conjunta de grandes industrias competitivas internacionalmente.
+@@@ ecp-0151
+@t
+- Se favorecerán sinergias entre la economía digital y la economía social y solidaria en Cataluña.
+@@@ ecp-0152
+@t
+Desde una perspectiva transformadora, las políticas relacionadas con las Tecnologías de la Información y la Comunicación se deben plantear de manera completa y transversal para poder abordar el objetivo prioritario de igualdad y cohesión social que queremos para la nueva Sociedad de la Información y del Conocimiento.
+@@@ ecp-0153
+@t
+La adopción de las nuevas tecnologías de la información ha comportado una posibilidad mayor de acceso y distribución de recursos inmateriales, como información, cultura o conocimiento. También se ha producido un cambio cualitativo en el número de personas con acceso a instrumentos (de grabación, mezcla, diseño, entre otros) para la creación cultural o de conocimiento, ampliando mucho la disposición a “crear”, intervenir creativamente y cuestionar decisiones y fuentes de autoridad.
+
+En otras palabras, ha crecido el número de personas que se consideran hoy creativas o que desarrollan actividades creativas. Las generaciones digitales desarrollan identidades interactivas o creativas (frente a la identidad de “consumo” de espectáculos); crean y adaptan contenidos y alimentan sus propias audiencias; están más (y mejor) informadas; y tienen una disposición mayor a crear su propia opinión y cuestionar la autoridad basada en posiciones de “saber”. Hay que facilitar desde las administraciones la transición de las industrias ligadas a la cultura y al conocimiento por adaptación de los modelos de negocio al nuevo entorno de Internet y poner énfasis en el advenimiento de nuevos modelos de sostenibilidad para las nuevas prácticas creativas.
+
+Por eso proponemos:
+@@@ ecp-0154
+@t
+- Garantizar el derecho de acceso, uso y copia privada a los conocimientos y culturas (en contenido, formato e infraestructuras), reforzando las cláusulas de uso legítimo que todavía permitan los tratados internacionales firmados.
+@@@ ecp-0155
+@t
+- Derecho a la copia privada.
+@@@ ecp-0156
+@t
+- Adopción de licencias libres copyleft para los contenidos de las administraciones.
+@@@ ecp-0157
+@t
+- Introducir cláusulas que aseguren que las inversiones de carácter público en la producción, promoción y difusión de obras culturales, educativas, científicas, de software, diseño o de cualquier otro tipo potencialmente sujetas a propiedad intelectual, sean públicas de verdad y que se publiquen en formatos y con licencias libres (GPL, CC-by-sa o equivalentes).
+@@@ ecp-0158
+@t
+- De acuerdo con los marcos normativos existentes, las instituciones públicas deben utilizar exclusivamente estándares abiertos y hay que velar por que así sea, en todos los contratos de la administración
+@@@ ecp-0159
+@t
+- Redefinir la hoja de ruta de implantación del software libre en las administraciones e impulsar un compromiso para ejecutarla. Es necesario un apoyo firme al despliegue del software libre en el ámbito de la escuela.
+@@@ ecp-0160
+@t
+- Todos los contenidos creados desde las administraciones deben pasar al dominio público y ser publicados en licencias libres (copyleft). Hay que crear repositorios y espacios documentales para facilitar el acceso a estos contenidos y hacer actuaciones de promoción y divulgación sobre los usos y beneficios de las licencias libres. De acuerdo con esto, también haremos una evaluación de todos los contratos de externalización de los servicios informáticos, potenciando el uso de software libre. Establecer políticas que favorezcan el uso social y cooperativo y el desarrollo de software libre y de código abierto en todo el estado, para fomentar la adopción y la creación de estándares abiertos de software y promover la generación de soluciones que solo existen en forma de software propietario en el caso de aplicaciones de uso ciudadano.
+@@@ ecp-0161
+@t
+- Promover la creación por parte de los organismos del Estado (CENATIC) de una base de datos, donde toda la ciudadanía pueda consultar y acceder a las aplicaciones y herramientas de software libre disponibles y actualizadas.
+@@@ ecp-0162
+@t
+- Fomentar desde los medios de comunicación públicos la información y difusión del software libre, con campañas para la alfabetización digital y las opciones disponibles frente al software privativo.
+@@@ ecp-0163
+@t
+- Incluir en los planes de formación de toda la Administración del Estado, dirigidos al personal o a la ciudadanía, una formación orientada a la utilización de software libre, que nos acerque en conocimientos a los países de nuestro entorno.
+@@@ ecp-0164
+@t
+Internet tiene un potencial democratizador enorme. Sin embargo, han sido numerosos los intentos por parte de grandes corporaciones de controlar y limitar su acceso y sus contenidos. Para que la red esté al servicio de todo el mundo, hay que garantizar que sea neutral y por eso proponemos:
+@@@ ecp-0165
+@t
+- Potenciar la neutralidad de la red para garantizar que se limita el papel de las empresas que proveen el soporte a la comunicación y preservar que el servicio ofrecido por los prestadores de los servicios no distinga ni priorice de manera arbitraria los contenidos, servicios, aplicaciones u otros con criterios de propiedad, marca, fuente de origen o preferencia.
+@@@ ecp-0166
+@t
+- No se puede imponer ninguna restricción a los derechos y las libertades fundamentales sin una resolución judicial. La ley debe garantizar la protección de datos, la neutralidad en la red y la definición de Internet como un servicio universal gratuito para el conjunto de la ciudadanía. La normativa legal debe consolidar la ampliación del actual servicio para hacerlo universal y debe asegurar una velocidad mínima suficiente y ampliable en función de los avances tecnológicos.
+@@@ ecp-0167
+@t
+El caso de Edward Snowden, que destapó la red de espionaje secreto por parte de la CIA, no ha hecho más que hacer visible la falta de privacidad que sufrimos al utilizar Internet. Hay que garantizar los derechos más fundamentales, por lo que proponemos:
+@@@ ecp-0168
+@t
+- Garantizar que en el uso de las TIC se proteja el derecho a la intimidad y el derecho a saber quién tiene nuestros datos personales, cómo se ha accedido a ellos, para qué se utilizan y posibilitar su control y cancelación.
+@@@ ecp-0169
+@t
+- La gestión del tratamiento de datos masivos (conocido en el entorno profesional como big data) obtenidos por los servicios de las administraciones públicas, en especial los referidos a la salud de las personas, debe estar bajo el liderazgo exclusivo de la administración pública y siempre para proyectos de investigación encargados por esta y con claros objetivos de interés público.
+@@@ ecp-0170
+@t
+- Garantizar que la velocidad de las conexiones a Internet sea al menos equiparable a la de los países más avanzados en este ámbito.
+@@@ ecp-0171
+@t
+Consideramos el despliegue de infraestructuras de telecomunicaciones desde el sector público para la ciudadanía, las empresas y las propias administraciones, como la mejor garantía para poder disponer de nuevos servicios, de calidad, a precios competitivos y en todo el país. Es la garantía de que estas infraestructuras sean de propiedad pública y ofrezcan un servicio público. Por tanto:
+@@@ ecp-0172
+@t
+- Hay que favorecer la compartición de infraestructuras entre operadores/as, estableciendo sistemas de contraprestación y exigiendo inversiones reales a los operadores que quieran actuar en el mercado de las telecomunicaciones.
+@@@ ecp-0173
+@t
+- Entendemos los nuevos modelos de despliegue de redes de fibra óptica que propone la Xarxa Oberta de Catalunya como una experiencia de modelo que debe permitir acelerar la extensión territorial. Pedimos que el Gobierno sea transparente al explicar los acuerdos y contratos y que estos aporten plena competencia en servicios y calidad.
+@@@ ecp-0174
+@t
+- Se debe garantizar el derecho al acceso a Internet con la potenciación de las redes abiertas como Guifi.net
+@@@ ecp-0175
+@t
+- Tenemos que desarrollar leyes destinadas a impedir los monopolios en los medios de comunicación con la limitación del porcentaje de un mismo ámbito comunicacional (o en todos ellos), que puede tener un mismo grupo o empresa (de radio, televisión, Internet...).
+@@@ ecp-0176
+@t
+_desregulación_ absoluta del mercado de trabajo y la pérdida de fuerza de los trabajadores y trabajadoras, así como de las organizaciones que los representan.
+
+En el caso del Estado español, uno de los principales laboratorios neoliberales de los últimos años, las dos reformas laborales de mayor profundidad, la del PSOE en 2011 y del PP en 2012, las dos con el apoyo de CiU (abstención necesaria en 2011 y voto a favor en 2012), han sido una máquina de generar paro, pero sobre todo la causa de la destrucción de derechos sociales y laborales más importante de los últimos 30 años, que se ha traducido en un incremento insostenible de la precariedad vital de la mayoría de la población.
+
+Una situación que los últimos años del Gobierno del PP han agravado, acelerando el deterioro de las condiciones laborales, con impacto también sobre el salario indirecto, los derechos de ciudadanía asociados a los servicios públicos como garantía de igualdad; y el salario diferido, con un continuo recorte del sistema público de pensiones, en la clara voluntad política de hacer del sector público un nuevo yacimiento de negocio para el sector privado. Una realidad que el Gobierno del PSOE no ha asumido como una de sus prioridades principales en la acción de gobierno, manteniendo plenamente vigentes tanto las reformas laborales como las del sistema público de pensiones.
+@@@ ecp-0177
+@t
+Ante el fracaso de este modelo de desregulación, precariedad, desigualdad y bajos costes laborales, En Comú Podem apostamos por la creación de trabajo digno, estable, seguro, de calidad y con derechos, un componente esencial para una sociedad más justa e igualitaria, también en el plano laboral. Reducir el paro y crear puestos de trabajo de calidad, que favorezcan la conciliación personal y faciliten la desmercantilización de la vida, en el horizonte del pleno empleo, en sectores de transición energética y ecológica y del estado del bienestar, a partir de un Plan de creación de empleo y de atención a la igualdad de oportunidades
+@@@ ecp-0178
+@t
+Favorecer la conciliación personal y facilitar la desmercantilización de la vida, en el horizonte del pleno empleo, en sectores de transición energética y ecológica y del estado del bienestar es uno de los compromisos de nuestro espacio político.
+
+Hay que combatir esta opción política de reparto insolidario del empleo con el objetivo en primer lugar de promover el derecho al trabajo, tal y como regula el art. 35 de la CE. Un objetivo que no depende solo de reformas legales, que no obstante son absolutamente necesarias, sino también de un cambio radical en las políticas económicas del Gobierno del Estado, que pongan a las personas y sus necesidades en el centro de la política económica, por eso nos comprometemos a:
+@@@ ecp-0179
+@t
+- Repartir el trabajo mediante la reducción generalizada de la jornada laboral, por ley, sin reducción de sueldos. Penalizar a las empresas que realicen horas extra. Evitar que se feminice el trabajo involuntario a tiempo parcial. Fomentar nuevas formas de reparto sin sesgo de género como jubilaciones parciales con nuevas contrataciones, etc...
+@@@ ecp-0180
+@t
+- Crear empleo en sectores clave como la economía verde (combate cambio climático, impulso energías renovables, movilidad sostenible, rehabilitación estructural y energética de viviendas), servicios públicos básicos (cuidado de las personas, autonomía personal, educación, salud, cultura, políticas laborales activas), investigación, innovación y cultura financiados con un avance en la convergencia en presión fiscal con la UE–15.
+@q
+financiados con un avance en la convergencia en presión fiscal con la UE–15
+@@@ ecp-0181
+@t
+- Comprometer a la administración para que, mediante la contratación directa e indirecta (compra pública de bienes y servicios) garantice el empleo de aquellos colectivos con más riesgo de exclusión social o menor empleabilidad.
+@@@ ecp-0182
+@t
+- Regular el derecho a la jubilación adelantada y a la jubilación parcial como mecanismo de creación de empleo.
+@@@ ecp-0183
+@t
+Los Gobiernos del PSOE y el PP han impuesto reformas legales que han provocado fuertes desequilibrios en las relaciones laborales, aumentando la capacidad de imposición de las empresas, y debilitando el sistema de convenios colectivos con consecuencias como destrucción masiva de puestos de trabajo, precarización extrema de los derechos y condiciones laborales y disminución preocupante de los salarios. Es necesario un cambio en profundidad en la orientación del modelo de relaciones laborales, para hacer frente a esta realidad proponemos:

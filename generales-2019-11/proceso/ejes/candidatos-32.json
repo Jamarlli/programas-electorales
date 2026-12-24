@@ -1,0 +1,129 @@
+[
+ {
+  "eje": "eje-estabilidad-presupuestaria",
+  "pregunta": "¿Qué hacer con los límites legales al déficit y al gasto público?",
+  "posiciones": [
+   {
+    "id": "derogar",
+    "nombre": "Derogar el artículo 135 de la Constitución o la ley de estabilidad"
+   },
+   {
+    "id": "flexibilizar",
+    "nombre": "Reformarlos para dar más margen de gasto"
+   },
+   {
+    "id": "cumplir",
+    "nombre": "Cumplirlos o exigir que los cumplan todas las Administraciones"
+   }
+  ],
+  "candidatos": [
+   {
+    "id": "psoe-0086",
+    "partido": "psoe",
+    "titular": "Permitir a los ayuntamientos saneados invertir superávit en escuelas infantiles y vivienda",
+    "marca_actual": [],
+    "texto": "- Dentro del catálogo de Inversiones Financieramente Sostenibles (IFS), ampliaremos la posibilidad de que los ayuntamientos que tengan cuentas públicas saneadas dediquen parte de su **superávit** a la financiación y mejora de las **escuelas infantiles**, fomento del **empleo** y construcción o rehabilitación de **viviendas**, para lo cual se llevarán a cabo las correspondientes modificaciones normativas."
+   }
+  ]
+ },
+ {
+  "eje": "eje-educacion-0-3",
+  "pregunta": "¿Qué hacer con la educación de los niños de 0 a 3 años?",
+  "posiciones": [
+   {
+    "id": "publica",
+    "nombre": "Universalizarla con plazas gratuitas"
+   },
+   {
+    "id": "cheque",
+    "nombre": "Dar a las familias un cheque para guardería o cuidados"
+   }
+  ],
+  "candidatos": [
+   {
+    "id": "bng-0123",
+    "partido": "bng",
+    "titular": "Educación pública, universal, gratuita y gallega de 0 a 18 años",
+    "marca_actual": [],
+    "texto": "Para o BNG, a educación, é un piar básico na construción dunha sociedade galega xusta, solidaria e igualitaria. Por tanto, os poderes públicos teñen que garantir unha educación pública, universal e gratuíta de 0 a 18 anos que contribúa para formar persoas críticas e libres, para transformación social, para a normalización lingüística, para valorar e coñecer a nosa cultura e historia e para o desenvolvemento integral da Galiza.\n\nSó o ensino público pode asegurar unha educación galega, laica, coeducativa e democrática. Partimos de que a educación constitúe un servizo público que só unha Galiza soberana, con todas a competencias para a ordenación a nivel galego, pode garantir uns parámetros de calidade, a igualdade de oportunidades e unha educación inclusiva para o conxunto do pobo galego.\n\nDurante estes últimos anos a crise económica foi o pretexto para asestar numerosos e graves ataques ao ensino público. As políticas neoliberais aplicadas aumentaron a privatización e a mercantilización do ensino. Foron suprimidos millares de postos de profesorado, desatendida a atención á diversidade, reducidos os orzamentos para educación, minguadas as bolsas e axudas ao estudo, , masificadas as aulas, etc."
+   }
+  ]
+ },
+ {
+  "eje": "eje-impuestos-electricidad",
+  "pregunta": "¿Qué hacer con los impuestos sobre la electricidad?",
+  "posiciones": [
+   {
+    "id": "bajar",
+    "nombre": "Suprimirlos o bajarlos"
+   },
+   {
+    "id": "gravar",
+    "nombre": "Crear o subir impuestos o cargos a ciertas centrales, como las nucleares"
+   }
+  ],
+  "candidatos": [
+   {
+    "id": "encomun-0860",
+    "partido": "encomun",
+    "titular": "IVA: 4 % en alimentos básicos y 25 % en artículos de lujo",
+    "marca_actual": [],
+    "texto": "826. **Un IVE axustado ao produto.** Baixar o IVE ao tipo do 4% ao peixe e máis alimentos básicos e bebidas non alcohólicas, do 10% a todas as subministracións básicas (calefacción, gas, electricidade) dos consumidores vulnerables. E impulsar ao mesmo tempo unha reforma da Directiva do IVE para establecer un plus do 4% aos artigos de luxo que deixaría o IVE destes produtos no 25%. Tamén se baixará o IVE dos servizos veterinarios do 21% actual ao 10% e polos produtos de hixiene feminina e de alimentación animal do 10% actual ao 4%."
+   }
+  ]
+ },
+ {
+  "eje": "eje-competencias-autonomicas-2019-11",
+  "pregunta": "¿Qué hacer con el reparto de competencias entre el Estado y las comunidades?",
+  "posiciones": [
+   {
+    "id": "devolver",
+    "nombre": "Devolver al Estado competencias de las comunidades"
+   },
+   {
+    "id": "cerrar",
+    "nombre": "Cerrar el reparto, sin más transferencias a las comunidades"
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Transferir más competencias o servicios a las comunidades"
+   }
+  ],
+  "candidatos": [
+   {
+    "id": "cc-0077",
+    "partido": "cc",
+    "titular": "Gestión propia de los aeropuertos canarios, menos tasas y Quinta Libertad aérea",
+    "marca_actual": [],
+    "texto": "- Promoveremos la competitividad de nuestras estructuras de transporte portuarias y aeroportuarias, así como la conectividad marítima y aérea, y favoreceremos un papel más activo de los aeropuertos, defendiendo medidas como la reducción de las tasas aeroportuarias y la gestión de nuestros propios aeropuertos. Trabajaremos para exigir al Gobierno de España que aplique la Quinta Libertad, incluida en la reforma del REF, de tal manera que se facilite a las compañías aéreas establecer conexiones con Canarias."
+   }
+  ]
+ },
+ {
+  "eje": "eje-competencias-educacion",
+  "pregunta": "¿Qué hacer con las competencias de las comunidades autónomas en educación?",
+  "posiciones": [
+   {
+    "id": "estado",
+    "nombre": "Devolverlas al Estado"
+   },
+   {
+    "id": "control",
+    "nombre": "Reforzar la inspección y el control del Estado sobre ellas"
+   },
+   {
+    "id": "ampliar",
+    "nombre": "Ampliarlas, con más traspasos o una ley educativa propia"
+   }
+  ],
+  "candidatos": [
+   {
+    "id": "ecp-1116",
+    "partido": "ecp",
+    "titular": "Transferir a Cataluña competencias en vivienda, ferrocarril, justicia y acogida",
+    "marca_actual": [],
+    "texto": "- **Noves transferències.** Impulsarem nous traspassos de funcions i serveis a la Generalitat, en compliment de l’Estatut, i que afecten a matèries com la gestió de les beques universitàries, l’execució de la legislació laboral, l’ocupació i la formació professional o les mútues de treball, entre altres. Aprovarem un paquet de noves competències a ser transferides de forma immediata a Catalunya a través de l’article 150.2 de la Constitució Espanyola. De forma prioritària es transferirien les següents competències:\n - Habitatge -legislació hipotecària i d’arrendaments urbans.\n - b) Ferrocarril -infraestructures ferroviàries d’ample ibèric.\n - Justícia -creació del Consell de Justícia de Catalunya.\n - Acollida -acollida de persones migrades i interlocució directa amb la Unió Europea sobre la matèria."
+   }
+  ]
+ }
+]

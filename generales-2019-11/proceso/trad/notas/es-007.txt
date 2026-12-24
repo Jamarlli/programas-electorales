@@ -1,0 +1,60 @@
+general (ecp): «haver de» → «tener que»; «Generalitat» sin traducir; mayúsculas del original mantenidas aunque sean irregulares («alcance Europeo», «Acabar» tras punto y coma, «Parlamento europeo»). Igual en encomun: «Carta social Europea» (0033), «Código penal Militar» (0075), «Trabajo digno» (0019), «derecho Constitucional de Huelga» (0043).
+general (encomun): «financiamento» → «financiación»; «investimento» → «inversión»; «concellos» → «ayuntamientos»; «até/ata» → «hasta»; «polo menos» → «por lo menos»; «cadros de persoal» → «plantillas»; «mocidade» → «juventud»; «mozos», «mozos/as» → «jóvenes» (0010, 0127, 0188, 0193).
+ecp-1427: «institucions europees que ja hi ha mostrat interès» → «que ya han mostrado interés en ello» (concordancia); «assegurament d'atur» → «aseguramiento de desempleo».
+ecp-1430: falta en el original el paréntesis de cierre después de «efectiva»; no se añade.
+ecp-1430: «entre d'altes» → «entre otras» (errata).
+ecp-1431: numeración «a)… b)» y punto intermedio como en el original, aunque parten la frase.
+ecp-1434: «tenidor de bons» → «tenedor de bonos».
+ecp-1435: «desvinculant – los» → «desvinculándolos» (errata).
+ecp-1436: «entre d'altres» → «entre otros» (permisos y derechos); también podría referirse a las elecciones («entre otras»).
+ecp-1437, 1438: «delsacords», «deparadís» → espacios corregidos.
+ecp-1440: «serà més reduïda.» es un resto suelto en el original; se deja literal: «será más reducida.».
+ecp-1441: «els contingent» → «los contingentes» (concordancia).
+ecp-1442: «Organització Mundial del Treball» copiado como «Organización Mundial del Trabajo» (sería Internacional).
+ecp-1444: «NN.UU» → «NN. UU.»; «participació directe» → «directa» (concordancia).
+encomun-0001 y encomun-0017: el original acaba sin punto final; se deja así.
+encomun-0003: «asulaga» → «inunda».
+encomun-0004: «teranos xuntas» → «nos tendrán juntas» (errata de «terannos»). Femenino genérico «juntas», «solas» mantenido, también en 0007.
+encomun-0005: «xii lexislatura» → «XII legislatura».
+encomun-0008: «sentido do común» → «sentido de lo común», literal: parece juego de palabras con «lo común» y el nombre de la candidatura, no «sentido común». «Conta con nós» → «Cuenta con nosotros» (nós no marca género); igual en 0005, 0015 y 0016.
+encomun-0009: «o cortello formado polo paro» → «la pocilga formada por el paro», literal (quizá quería decir «cortejo»). «un 14% das persoas… é considerada pobre» → «son consideradas pobres» (concordancia).
+encomun-0012: «desafiuzamentos cotiáns» → «desahucios diarios».
+encomun-0016: «mausoleo fraguián do Gaiás» → «mausoleo fraguiano del Gaiás» (de Fraga). «todas as condicionantes» → «todos los condicionantes».
+encomun-0017: «dos pobos que o conforman»: «lo» sin antecedente (el Estado), literal.
+encomun-0020: «ser a norma é o contrato temporal» → «ser la norma y el contrato temporal» (errata).
+encomun-0021: «restrinxido o seu numero» → «restringido su número», literal.
+encomun-0034: «parta combater» → «para combatir» (errata).
+encomun-0035: «O excedente… computadas» → «computado» (concordancia). «Serán consideradas» se deja en femenino plural, sin sujeto claro (las cantidades).
+encomun-0044: «a opción entre indemnización ou readmisión ao traballador» literal: no aclara quién elige.
+encomun-0051: «entre a causas» → «entre las causas» (errata).
+encomun-0061: «dos persoais» → «del personal» (en castellano no se usa el plural).
+encomun-0062: «publicidade de libre concorrencia» y «omisión manifesta do acceso ao emprego público por procedemento regulado» literales, aunque suenan raro.
+encomun-0064: «debe de ter» → «debe tener» (obligación).
+encomun-0070: «aspiradoras de calzado» literal; casi seguro es errata de «aparadoras» (oficio del calzado). Decidir si se corrige. «redeiras» → «rederas» (también en 0151); «marisqueiras» → «mariscadoras».
+encomun-0074: «a participación da vida sindical» → «la participación en la vida sindical» (régimen).
+encomun-0083: «as e os funcionarios» → «las y los funcionarios».
+encomun-0095: «campañas de alta sinistralidade» → «campañas», literal, aunque puede querer decir «compañías».
+encomun-0114: «190.000 millóns de euros anuais» con «anual» repetido, como el original; el final de la frase ya estaba en castellano («destinados a los planes europeos de empleo»).
+encomun-0116: «reduzo» → «redujo» (errata de «reduciu»).
+encomun-0120, 0147, 0148: «supuxesen», «cotizasen» → «hubiesen supuesto», «hubiesen cotizado» (el gallego no tiene tiempos compuestos).
+encomun-0127: «contratación de mozas» → «mujeres jóvenes»; encomun-0171: «mozas en idade de escolarización obrigatoria» → «chicas». Femenino literal, aunque quizá quería decir «jóvenes» de ambos sexos.
+encomun-0137: «ocupación adecuada» literal (el término legal es «colocación adecuada»).
+encomun-0145: punto doble final corregido.
+encomun-0152: «recargas» → «recargos»; «impostas» → «impuestas» (concuerda con «sanciones», como el original).
+encomun-0155: «destácase como nova fonte… as transferencias» → «se destacan» (concordancia).
+encomun-0158: «OXE» → «PGE» (sigla asentada de los Presupuestos Generales del Estado).
+encomun-0159: «fondos plans de pensións privados» → «fondos planes de pensiones privados», literal: falta algo en el original («y» o «de»).
+encomun-0165: la frase «Ademais disto, a través dun cambio…» no tiene verbo principal; se deja igual.
+encomun-0170: «acompanhamento» → «acompañamiento»; «previla» → «prevenirla» (la soledad).
+encomun-0172: «integrada», «complementaria», «equiparable» en femenino (la atención) y «baseado» en masculino (el sistema), como el original.
+encomun-0173: «CCAA» copiado.
+encomun-0179: «con discapacidade visual» copiado (el título de la Ley 27/2007 dice «auditiva»); «xordo cegas» → «sordociegas».
+encomun-0184: «ata que as vítimas cumprisen» → «hasta que las víctimas cumplan» (tiempo verbal).
+encomun-0186: «acollementos» → «acogimientos»; «garante» → «garantiza».
+encomun-0190: «baseada» → «basado» (concuerda con «procedimiento»).
+encomun-0196: «que facilite» en singular, como el original (el diseño); «as relación» → «las relaciones» (errata).
+encomun-0198, 0199: «Valedor do Pobo» se deja en gallego (nombre propio de la institución); en 0198 «Defensor del Pueblo» ya estaba en castellano.
+encomun-0199: «Tampouco posúe equipos» → «Tampoco posee», singular mantenido, sin sujeto claro.
+encomun-0205: «promovan a aplicación teorías» → «la aplicación de teorías»; «incida» → «incidan» (erratas).
+encomun-0213: «materia de feminismos» → «asignatura de feminismos».
+encomun-0214: «cuxa financiamento» → «cuya financiación» (concordancia).

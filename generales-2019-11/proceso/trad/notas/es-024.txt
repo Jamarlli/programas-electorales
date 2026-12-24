@@ -1,0 +1,33 @@
+general: donde el original coincide con el programa del BNG de 2023, se siguen las traducciones ya revisadas de generales-2023-07 (es-010 y es-011): «Galiza» → «Galicia», «concellos» → «ayuntamientos», «mudanzas» → «cambios», «para alén de» → «además de», «partillar» → «compartir», «cota Hare» → «cuota Hare», «faixas» → «pancartas»; futuro de subjuntivo → presente de subjuntivo.
+general: se mantiene la caja del original en «estado» (0237), «gobierno» (0222), «código penal» (0223), «ley de costas» (0247), «transición» (0226) y «País» (0242).
+bng-0216: «as distintas variedades… para ser considerada especie invasora» → «consideradas» (concordancia).
+bng-0218: «crianzas» → «criaturas», como en 2023 (son niños y niñas); «touradas» → «corridas de toros», también en 0219.
+bng-0219: «Suprimir as axudas e de calquera tipo de apoio» → «las ayudas y cualquier tipo de apoyo» (sobra «de»).
+bng-0220: «co obxetivo» → «con el objetivo» (errata).
+bng-0221: «Unión europea» → «Unión Europea» (nombre propio).
+bng-0222: «mellor garante de facer cumprir» → «mejor garante de hacer cumplir», literal.
+bng-0225: «Lei da mordaza» → «Ley mordaza», el nombre usado en castellano; en 0279, «“Ley mordaza”».
+bng-0227: «Francisco Francoa e a súa familia» → «Francisco Franco y su familia» (errata).
+bng-0228: «referendos vinculantes asuntos de interese» → «vinculantes en asuntos de interés» (falta la preposición, que sí está en 2023).
+bng-0229: «materia de relixión» → «asignatura de religión», como en 2023; «etc...» como en el original.
+bng-0231: «eliminación porcentaxes mínimas» → «eliminación de porcentajes mínimos» (falta la preposición); «garantía de debates… e asegurar» → mezcla de formas mantenida.
+bng-0233: «que cometan fraude fiscal e se detecten operacións» → «y se detecten», literal, aunque el sentido parece ser «o cuando se detecten» (así en 2023); «seuentorno» → «su entorno» (errata).
+bng-0238: «provinciaIs» (con i mayúscula) → «provinciales».
+bng-0246: «Remate de conexións» → «Finalización de conexiones».
+bng-0249: «que aposta no respecto… e na resolución» → «apuesta por»; «contribúe para mudar… por unha relación» → «contribuye a cambiar… por una relación»; «cos demais pobos» al final de la frase, con el mismo alcance ambiguo.
+bng-0251: «aocupación ou agresión militar» → «la ocupación o agresión militar» (errata).
+bng-0258: «medio oriente» → «Oriente Medio»; «causas radicais» → «causas radicales» (de raíz), literal, como en 2023; «en definitiva, inxerencia externa» literal.
+bng-0259: «respectuosa co dereito de asilo político, dos dereitos sociais e laborais e do desenvolvemento» → «con… con… con…» (régimen de «respetuosa»; 2023 dice «co… cos… co»).
+bng-0260: «ameazas antiterroristas» → «amenazas antiterroristas», literal (parece querer decir «terroristas»).
+bng-0263: «Concordamos na idea» → «Coincidimos en la idea».
+bng-0270: «tecnoloxías de ofrezan» → «que ofrezcan» (errata).
+bng-0271: «tanto no persoal específico… como da cidadanía» → «tanto del personal… como de la ciudadanía» (concordancia de la correlación).
+bng-0273: «Colexio de Xornalistas de Galiza» → «Colegio de Periodistas de Galicia»; «d@s xornalistas» → «de l@s periodistas».
+bng-0277: «educación regulada» → «educación reglada» (término habitual en castellano).
+bng-0279: «procesos e institucións tuitivas» → «tuitivas», alcance ambiguo mantenido; «os dereitos lingüísticos desenvolvido no punto 6» → «desarrollados» (concuerda con «derechos»; podría ser «desarrolladas», las propuestas).
+bng-0281: «programa rexistro da pegada de carbono» → «programa registro de la huella de carbono», sin preposición, como el original; ORGACCMM se copia.
+bng-0282: «dotar a profesión» → «dotar a la profesión»; «adecuar a denominación… aos cargos ocupados» literal.
+bng-0284, 0285: propuestas de la AGAL en gallego reintegracionista (casi portugués): se traducen al castellano, porque son contenido del programa y no un lema.
+bng-0284: «em 20 por cento» → «en el 20 por ciento» (artículo); «raia» → «raya» (la frontera con Portugal); «não apenas a culta» → «no solo la culta».
+bng-0285: «trocas» → «intercambios»; «em seguimento da LPA» → «en seguimiento de la LPA», literal (LPA = Ley Paz Andrade, sigla copiada); «Carta Europeia das Línguas Regionais e Minoritárias» → «Regionales y Minoritarias», literal (el nombre oficial es «Regionales o Minoritarias»).
+bng-0286: «tamén a propostas tales como» → «también propuestas tales como» (sobra «a»); OXE (Orzamentos Xerais do Estado) → PGE, sigla asentada en castellano; «BAMAD Galicia» se copia.

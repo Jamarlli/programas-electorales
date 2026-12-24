@@ -1,0 +1,11 @@
+# ecp-0987: «mesures que garanteixen» es indicativo en catalán (el subjuntivo sería «garanteixin»); se mantiene, como «que s’allunyen» en ecp-0976
+@@@ ecp-0987
+@t
+- Penalizar la práctica de terapias y la venta de productos sin probada eficacia científica sobre la salud, así como el intrusismo en este sector. Al mismo tiempo, impulsar medidas que garantizan la salud y la protección de los y las menores de edad, independientemente de las creencias de sus familias.
+# ecp-1099: cambio de número: «anys de retrocés» es singular (el plural sería «retrocessos»)
+@@@ ecp-1099
+@t
+- Blindar y reforzar el autogobierno de Cataluña. Después de años de retroceso y recentralización hay que abrir una nueva etapa, basada en el respeto a Cataluña y en poner fin a las amenazas de intervención del autogobierno. Una nueva etapa de estabilidad institucional, que permita a Cataluña desarrollar todas las herramientas disponibles -sin trabas y con suficiencia competencial y de recursos- para la lucha contra las desigualdades sociales y la emergencia climática. Por eso, hay que poner en marcha, de la forma más inmediata posible, las siguientes herramientas de autogobierno recogidas en el marco legislativo actual:
+ - Blindaje de las competencias propias, del modelo de escuela catalana y de inmersión lingüística.
+ - Cumplimiento de la disposición adicional tercera del Estatuto de Autonomía de Cataluña y transferencia de los recursos e inversiones pendientes.
+ - Revisión del sistema de financiación para Cataluña y el resto de comunidades infrafinanciadas.

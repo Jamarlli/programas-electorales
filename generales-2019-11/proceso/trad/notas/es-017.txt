@@ -1,0 +1,55 @@
+general: muchos extractos repiten casi palabra por palabra el programa de Junts de 2023; donde el original coincide se ha seguido la traducción ya revisada de generales-2023-07 (es-006 a es-008).
+general: «haver de» → «tener que»; «cal» → «hay que»; «donar suport» → «dar apoyo»; «mitjana» → «media», «salari mitjà» → «salario medio»; «atur» → «paro» (salvo «prestaciones por desempleo»); «ocupació» → «empleo»; «recerca» → «investigación»; «minorar/minoració» → «minorar/minoración»; «estat/Estat» y «govern/Govern» con la caja del original; comillas “ ” como en el original.
+general: siglas con forma castellana asentada: ERO → ERE (0331), R+D+I → I+D+i, pimes → pymes, PIMEs → PYMEs (0444, 0445), y CET → CEE, «centros especiales de empleo» (0394, 0397), como en la versión revisada de 2023. PPP (0318), CS (0321), CCAA y SII se copian.
+general: importes con el espacio normal («16.500 M€», «900 €/mes»). Sin punto final donde el original no lo lleva (0300, 0372, 0388, 0437, 0473, 0499, 0509, 0512, 0516).
+junts-0298: «sis anys de retard… ha comportat» → «han comportado» (concordancia); «en España mucho hablar de igualdad» y «es absurdo», sintaxis suelta mantenida.
+junts-0299: «els que no se'n senten» → «los que no se sienten independentistas» (el castellano obliga a repetir el adjetivo), como en 2023; «presa de pèl» → «tomadura de pelo».
+junts-0300: «la injusta discriminació que el sistema… atorga» → «otorga», literal.
+junts-0301: comilla de apertura de “Orden PRE/2454/2015 sin cerrar en el original; se deja igual.
+junts-0303: «aplicat a l'any 2008» → «aplicado», concuerda con «Estatuto», como en 2023.
+junts-0305: «rodalies» en minúscula → «cercanías»; en 0310 «Pla de Rodalies» y «Pla d'Actuacions prioritàries de Rodalies» → «Plan de Rodalies…», como en 2023. «executat a Catalunya 66%» → «el 66 %» (falta el artículo).
+junts-0309: «nivell conveniat» → «nivel convenido», literal (la ley de dependencia lo llama también «nivel acordado»).
+junts-0315: «segueix vinculat al FFF» → «vinculada» (concuerda con la Generalitat).
+junts-0317: «compensar les retallades i austeritat de recursos que la Generalitat i altres CCAA han destinat a despesa» literal, pasaje oscuro.
+junts-0321: «segon trimestres» → «segundo trimestre» (errata); «amb suport PSOE i CS» → «con apoyo PSOE y CS», sin preposición como el original.
+junts-0324, 0360: «reocupació» → «recolocación»; «reocupar» → «volver a emplear», como en 2023.
+junts-0336: «el govern popular» (del PP) → «el gobierno popular», literal.
+junts-0352: «no estigui cobert» → «cubierta» (la población).
+junts-0353: «dels sistema» → «del sistema» (errata).
+junts-0354: «els fraus laboral, fiscal i a la seguretat social que més afecten» → relativa sin coma, como el original.
+junts-0362: «del vals menjador» → «los vales de comida»; «in itínere» → «in itinere» (latín).
+junts-0368: «cal incentivar-la» → femenino mantenido, sin antecedente claro (actividad o contratación).
+junts-0376: «percentualment a la seva facturació» literal.
+junts-0377: «doble utilitat de particulars i empresarials» literal.
+junts-0378: «ajornar el pagament de l'IVA pels treballadors autònoms» → «para los» (en este programa «pels» vale por «per als», como en 0377 y 0379).
+junts-0388: «Inclouran» → «Incluirán», plural sin sujeto claro, mantenido.
+junts-0403: última línea «orientada… al nostre teixit productiu que… i als sectors», literal.
+junts-0404: «Mentre no disposem… però els catalans seguim pagant» → «Mientras no dispongamos… pero los catalanes sigamos pagando».
+junts-0407: «destinar-hi» → «destinar a ello», neutro porque no está claro si es la inversión o la I+D.
+junts-0413: «perfils de formació professionals i universitari» → «perfiles de formación profesionales y universitarios» (concordancia).
+junts-0415: «avançar, als primers mesos de l'any, les seves convocatòries» → «adelantar, a los primeros meses del año», como en 2023.
+junts-0420: «a l'Estat espanyol és un dels llocs on» → «el Estado español es uno de los lugares donde» (sintaxis corregida, como en 2023).
+junts-0422, 0431, 0435, 0443, 0537: erratas de puntuación corregidas (espacio antes del punto o de los dos puntos, «..», coma antes del paréntesis, «..)., »).
+junts-0445: «tancar buits legals que evitin la deslocalització» literal, aunque dice lo contrario de lo que parece querer decir.
+junts-0451: «s'ha eximir» → «se tiene que eximir» (falta «de»).
+junts-0453: «es va afrontat» → «se afrontó» (errata); «Xª legislatura» → «X legislatura».
+junts-0456: «recuperar el màxim de recursos públics que se'ls hi ha concedit» → «se les ha concedido», singular mantenido.
+junts-0461: «està impulsant» → «están impulsando» y quitada la coma entre sujeto y verbo; también quitada esa coma en 0497.
+junts-0463: «més i tot si és té en compte» → «más aún si se tienen en cuenta» (errata).
+junts-0467: «en el seu transport» → «en su transporte», literal, referente poco claro.
+junts-0470: «l'any el 2030» → «en el año 2030» (errata).
+junts-0479: añadida una coma ante «que es una de las medidas» (relativa explicativa: se refiere a la creación).
+junts-0483: «per tal la CNMC pugui» → «para que la CNMC pueda» (faltan palabras en el original).
+junts-0491: «MIDGAS» se copia (parece errata de MidCat).
+junts-0493: «beneficiari pel bo social elèctric o del bo social tèrmic» → «del… o del».
+junts-0494: «S'ha d'ampliar els beneficiaris» → «Se tienen que ampliar» (concordancia); «viviendas destinadas» deja abierto si concuerda con entidades o viviendas (en catalán, «destinades» concuerda con «entitats»).
+junts-0510: «Seguretat de les activitats de les instal·lacions, dels equips…» literal (en el Estatuto son actividades, instalaciones, equipos…).
+junts-0516: «e-comerce» → «e-commerce» (errata del término inglés).
+junts-0518: «Canal Aragó-Catalunya» → «Canal Aragón-Cataluña», con guion como el original; «compatibilidad entre los caudales… con el abastecimiento» literal.
+junts-0519: ríos en su forma catalana y en masculino («el Noguera Ribagorçana»), como en 2023.
+junts-0520, 0523: «PAC 20212027» y «PAC 20142020» copiados (falta el guion: 2021-2027, 2014-2020).
+junts-0523: «des quals» → «de los cuales» (errata).
+junts-0524: «pagès genuí» → «agricultor genuino» (término de la PAC); «per un altri» → «por cuenta ajena».
+junts-0530: «amb la qual cosa… pugui obtenir» → «con lo cual… pueda obtener», literal.
+junts-0535: «dels viatges deguts a la fallida» → «viajes debidos a», literal (lo que se debe a la quiebra es la cancelación).
+junts-0550: «pera» → «para» (errata); «acompanyades» → «acompañadas», concuerda con infraestructuras.

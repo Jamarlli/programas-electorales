@@ -1,0 +1,5 @@
+# ecp-1427: «assegurament d’atur» es el seguro de desempleo; «aseguramiento de desempleo» es un calco que no se entiende
+@@@ ecp-1427
+@t
+- Para hacer frente a los choques asimétricos económicos hay que empezar a implementar estabilizadores automáticos a escala europea. En este sentido proponemos que España, junto con otros gobiernos e instituciones europeas que ya han mostrado interés en ello, lidere el desarrollo de una propuesta para avanzar en un seguro de desempleo común en la eurozona, ampliable a los países de la UE que lo deseen.
+

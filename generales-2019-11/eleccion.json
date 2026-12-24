@@ -1,0 +1,63 @@
+{
+ "id": "generales-2019-11",
+ "nombre": "Elecciones generales del 10 de noviembre de 2019",
+ "tipo": "generales",
+ "fecha": "2019-11-10",
+ "legislatura": "XIV",
+ "camaras": [
+  "congreso",
+  "senado"
+ ],
+ "resultados": "definitivo",
+ "fuente_resultados": "Junta Electoral Central",
+ "escrutado": {
+  "congreso": null,
+  "senado": null
+ },
+ "fecha_escrutinio": {
+  "congreso": null,
+  "senado": null
+ },
+ "fuentes": [
+  {
+   "archivo": "boe.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14801",
+   "descripcion": "BOE-A-2019-14801 (BOE núm. 248, 15-10-2019): candidaturas proclamadas al Congreso y al Senado por las juntas electorales provinciales",
+   "descargado": "2026-12-24T16:44:57+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2019-14857.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-14857",
+   "descripcion": "BOE-A-2019-14857 (BOE núm. 249, 16-10-2019): corrección de errores de las candidaturas proclamadas",
+   "descargado": "2026-12-24T16:45:00+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2019-15006.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-15006",
+   "descripcion": "BOE-A-2019-15006 (BOE núm. 251, 18-10-2019): corrección de errores de las candidaturas proclamadas; solo nombres de candidatos",
+   "descargado": "2026-12-24T16:45:03+01:00"
+  },
+  {
+   "archivo": "boe-correccion-BOE-A-2019-15224.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-15224",
+   "descripcion": "BOE-A-2019-15224 (BOE núm. 255, 23-10-2019): corrección de errores de las candidaturas proclamadas; proclama listas de CONTIGO y PDSJE en Las Palmas",
+   "descargado": "2026-12-24T16:45:06+01:00"
+  },
+  {
+   "archivo": "jec-cuadros.xml",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2019-18147",
+   "descripcion": "BOE-A-2019-18147 (BOE núm. 304, 18-12-2019): corrección de la Junta Electoral Central que vuelve a publicar los cuadros II y III; votos y escaños definitivos al Congreso por circunscripción",
+   "descargado": "2026-12-24T16:45:09+01:00"
+  },
+  {
+   "archivo": "jec-relaciones.txt",
+   "url": "https://www.boe.es/boe/dias/2019/12/02/pdfs/BOE-A-2019-17344.pdf",
+   "descripcion": "El texto del PDF de la resolución de la Junta Electoral Central (BOE-A-2019-17344, BOE núm. 289, 2-12-2019): el cuadro I y las relaciones de diputados y senadores electos",
+   "descargado": "2026-12-24T16:45:14+01:00"
+  }
+ ],
+ "fecha_datos": "2026-12-24",
+ "fecha_programas": "2026-12-24",
+ "fuente": "Candidaturas: BOE-A-2019-14801 (candidaturas proclamadas, 15-10-2019) con sus correcciones BOE-A-2019-14857, BOE-A-2019-15006 y BOE-A-2019-15224, Agencia Estatal Boletín Oficial del Estado. Resultados: los definitivos de la Junta Electoral Central (BOE-A-2019-17344, 2-12-2019, con los cuadros corregidos en BOE-A-2019-18147). Programas: programas-electorales (github.com/Jamarlli/programas-electorales), a partir de los que publicó cada partido. El texto de los programas es de cada partido. La traducción al castellano de los que están en otra lengua es automática y no tiene licencia propia. Titulares, clasificación y posturas están hechos con IA, bajo CC BY 4.0.",
+ "web": null
+}

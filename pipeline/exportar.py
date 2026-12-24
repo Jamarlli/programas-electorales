@@ -88,10 +88,12 @@ def cargar(E):
     por_huella = {h: i for i, h in huella.items()}
     marcas = [[e, i if huella.get(i) == h else por_huella[h], pos, cita]
               for e, h, pos, cita, i in marcas_h if h in por_huella]
+    # sin revisar, la postura que puso quien clasificó; no la de una pregunta que ya se ha quitado
+    por_revisar = {e['id'] for e in tax['ejes']} - ejes_revisados
     for f in extractos:
         c = clasif.get(clave(f['partido'], f['texto']), {})
         for e in c.get('ejes', []):
-            if e['eje'] not in ejes_revisados:
+            if e['eje'] in por_revisar:
                 marcas.append([e['eje'], f['id'], e['posicion'], ''])
 
     partidos = []
